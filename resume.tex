@@ -15,7 +15,7 @@ Selected Coursework: Algorithms, Operating Systems, Software Engineering, Comput
 \section{Work Experience}
 \role{NewsBreak}{Software Engineering Intern}{May -- August 2026}{Mountain View, CA}
 \begin{itemize}
-  \item Shipped \href{https://apps.apple.com/app/id6762649287}{SportsBreak} to the App Store as the team's sole SwiftUI engineer and primary backend author; the app reached $\sim$6{,}000 installs and 1{,}119 peak daily active users.
+  \item Shipped \href{https://apps.apple.com/app/id6762649287}{SportsBreak} to the App Store as the team's primary iOS engineer and sole backend author; the app reached $\sim$6{,}000 installs and 1{,}119 peak daily active users.
   \item Built the FastAPI and MongoDB backend from its first commit to 89 REST endpoints and 7 Kubernetes CronJobs on AWS EKS, with $\sim$1{,}450 offline tests gating every merge in CI (ruff, pyright, pytest).
   \item Cut the World feed from 25--30 client requests to one backend call, and fixed a cache that never hit because it was keyed per user (13.2\,MB each) by sharing one 10.9\,MB copy as the pod neared its memory limit.
   \item Built a personalized breaking-news alert pipeline (embeddings, LLM scoring, LLM duplicate check); ran it in shadow mode on production traffic for 11 days before launch, cutting filler alerts from 34\% to 4\%.
