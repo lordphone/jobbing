@@ -4,7 +4,7 @@ Common behavioral question types and the inventory stories that fit. **Bold** = 
 
 | Type | Common wording | Stories |
 |---|---|---|
-| Working with AI tools | "An agent gave you code that was wrong", "What are AI tools bad at" | **agent-cache**, **push-to-start**; `pj-badminton-courts` (personal tool built with AI; day-to-day use, `questions/ai-tools.md`) |
+| Working with AI tools | "An agent gave you code that was wrong", "What are AI tools bad at" | **agent-cache**, **push-to-start**; `pj-badminton-courts` (personal tool built with AI; day-to-day use, `questions/ai-tools.md`); `pj-jobbing` (side project built with agents, how he checks their work; Lumos 2026-10-29) |
 | Hardest bug | "Toughest bug you've debugged" | **push-to-start**; `nb-cronjob-outage` (5-day silent CronJob outage); `nb-llm-failure` (65% failure rate, another team's pipeline); `nb-ads-max` (dead-stripped ad adapters); `nb-eks-standup` (DNS → TLS → admission-policy chain) |
 | Failure / mistake | "A time you were wrong", "A decision you reversed" | **retired-detector** (deleted own detector after 19 h of data, net −882 lines); `nb-third-party-proxy` (ESPN proxy rolled back in 2.5 h); **agent-cache** |
 | Data-driven decision / tradeoff | "A decision you made with data", "A tradeoff you made" | `nb-llm-pipeline` (hand-graded alerts, added a gate; rejected a rule that killed the top real alerts); `nb-agentic-search` (rejected embeddings for entity resolution with measurements); `nb-retired-detector` |

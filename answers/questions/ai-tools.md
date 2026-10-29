@@ -58,3 +58,41 @@ I host a group of CMU badminton players every weekend, and one of my favorite to
 
 However, the downside is that you really have to dig into the quirks of large language models. For example, they can get tunnel vision if they latch onto one piece of evidence instead of stepping back to look at the big picture. They also tend to overengineer with unnecessary guards, which adds tech debt and more things you need to keep track of.
 ```
+
+---
+
+## What AI tools you use today and how
+
+- question: What AI tools are you currently using today and how are you using them?
+- company: Glean (Software Engineer, University Grad)
+- date: 2026-10-28
+- story: `pj-badminton-courts`; profile.md (Claude Code use)
+
+```text
+I use Claude Code heavily, for almost anything I do on my computer, across school, work and personal projects.
+
+At NewsBreak, much of my code was written with AI agents, so most of the time my job shifted toward directing and reviewing those agents. In every planning session with the coding tool, I discuss the design and review for clean code that scales.
+
+I also often use AI to build small tools for my personal life. For example, I host a group of CMU badminton players every weekend, and I built a tool that manages everyone's court-booking accounts so we always have courts to play on.
+```
+
+---
+
+## Something you built with AI coding agents beyond your job
+
+- question: Tell us about something you built using AI coding agents that went beyond what your job required (a side project, an internal tool, an open source contribution). What did it do, how did you use agents to build it, and how did you check their work? Include a link if you can.
+- company: Lumos (Software Engineer, AI Agent Governance)
+- date: 2026-10-29
+- story: `pj-jobbing` (inventory/projects.md)
+
+```text
+I'm applying to new grad roles right now, so I built my own job search system with Claude Code: github.com/lordphone/jobbing
+
+It checks about 1,900 companies' career pages for 2027 new grad roles, split across Sonnet agents with 20 companies each. It also writes a tailored one-page resume for every job I apply to. I've used it for 130+ applications so far.
+
+Most of my time went into writing the rules the agents follow and the scripts that check their work. Agents can be wrong in ways that look right, so I don't take their output at face value. A job only counts as open if the agent found it on the company's own site, not on a third-party tracker. After each run, a script goes through every agent's results, and if a file is missing or a posting disappeared without a reason, that company gets rerun.
+
+For resumes, the rule is the agent can't make anything up. Every bullet has to trace back to a fact I wrote down, and it saves a file showing which facts it used so I can check it.
+
+I've started having it fill out application forms too. It can't type passwords, and it can't submit anything until I say yes.
+```

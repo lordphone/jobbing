@@ -90,3 +90,16 @@ notes:
 - these files support C experience, not C++ experience
 approved:
 - default: Implemented a pthread-based quicksort in C for UW–Madison operating systems coursework and contributed xv6 system-call entry points and a clone wrapper with pointer-argument validation.
+
+## pj-jobbing
+
+tags: llm, agents, personal
+facts:
+- https://github.com/lordphone/jobbing (public), started 2026-09-14
+- personal job-search system built and run with Claude Code: agent skills plus Python scripts
+- tracks 2027 new-grad hiring at ~1,900 companies; Sonnet sub-agents research 20 companies each, using only each company's own job board as proof a role is open
+- validate.py checks every agent's research file and sends failures back for a rerun (missing or stale file, a status outside the format, a posting from the last run dropped with no reason)
+- tailors a one-page LaTeX resume per application from an experience bank; rule: never invent a metric, tool, title or outcome; each resume gets a selection.md mapping every bullet to inventory facts, and a page-fill check (pdftotext bounding boxes, then a visual render)
+- 130+ tailored applications logged in a tracker
+- form-filling skill: the agent fills applications in a browser but never types passwords or solves CAPTCHAs, and submits only after his explicit yes per form
+note: facts read from the repo on 2026-10-29.
