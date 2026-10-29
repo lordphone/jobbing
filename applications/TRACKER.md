@@ -4,6 +4,7 @@ Newest first. Status is one of: `draft` · `applied` · `oa` · `screen` · `int
 
 | Date | Company | Role | Link | Status | Outreach | Folder | NB title | Notes |
 |------|---------|------|------|--------|----------|--------|----------|-------|
+| 2026-10-28 | Addepar | Full Stack Software Engineer - Alts & Data Management | https://job-boards.greenhouse.io/addepar1/jobs/8912699002 | draft | — | 2026-10-28-addepar-full-stack-software-engineer-alts-data-management | Full-Stack Engineer Intern | 8912699002; New York; $114–178K; no sponsorship incl. F-1/OPT |
 | 2026-10-28 | Rubrik | Software Engineer - Entra ID | https://www.rubrik.com/company/careers/departments/job.8267709?gh_jid=8267709 | draft | — | 2026-10-28-rubrik-software-engineer-entra-id | Backend Engineer Intern | 8267709; Palo Alto HQ; $122.8–184.2K; C++/Azure/Entra ID/IAM not in inventory |
 | 2026-10-28 | Glean | Software Engineer, University Grad | https://job-boards.greenhouse.io/gleanwork | draft | — | 2026-10-28-glean-software-engineer-university-grad | Software Engineering Intern | no job ID; Mountain View hybrid (Palo Alto M/W/F per form); $115–150K; Backend / Product / ML tracks |
 | 2026-10-27 | Mixpanel | Software Engineer, Growth | https://job-boards.greenhouse.io/mixpanel/jobs/8157627 | draft | — | 2026-10-27-mixpanel-software-engineer-growth | Full-Stack Engineer Intern | 8157627; SF hybrid; asks 2+ yrs full-stack; no salary listed |
