@@ -4,6 +4,7 @@ Newest first. Status is one of: `draft` · `applied` · `oa` · `screen` · `int
 
 | Date | Company | Role | Link | Status | Outreach | Folder | NB title | Notes |
 |------|---------|------|------|--------|----------|--------|----------|-------|
+| 2026-10-29 | Ascensus | AI Software Engineer | https://ascensushr.wd1.myworkdayjobs.com/ascensuscareers/job/Remote-Nationwide/AI-Software-Engineer_R0021417 | draft | — | 2026-10-29-ascensus-ai-software-engineer | AI Engineer Intern | R0021417; US remote; $65–150K; no sponsorship and no OPT, applying on TN; video assessment within 7 days |
 | 2026-10-29 | Thoughtworks | Associate (Graduate) Developer | https://www.thoughtworks.com/careers/jobs/8333236?gh_jid=8333236 | draft | — | 2026-10-29-thoughtworks-associate-graduate-developer | Software Engineering Intern | 8333236; Toronto hybrid, must be in GTA; $96K CAD; Python preferred |
 | 2026-10-29 | Lumos | Software Engineer, AI Agent Governance | https://jobs.ashbyhq.com/lumos/37ecfa5a-f047-4b70-a29b-79cc885df706 | applied | — | 2026-10-29-lumos-software-engineer-ai-agent-governance | Backend Engineer Intern | US remote (±4h PT); $133.5–150K; asks 1+ yrs; gRPC/OpenSearch not in inventory |
 | 2026-10-29 | Airbnb | Software Engineer, Payments | https://careers.airbnb.com/positions/8332157/?gh_jid=8332157 | draft | — | 2026-10-29-airbnb-software-engineer-payments | Full-Stack Engineer Intern | 8332157; Payments Growth (Earnings Dashboard); US remote; $160–180K; asks 2+ years; GraphQL not in inventory |
