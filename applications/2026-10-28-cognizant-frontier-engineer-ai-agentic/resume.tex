@@ -1,0 +1,58 @@
+% Cognizant — Frontier Engineer (AI/Agentic) (47924)
+\documentclass[11pt, letterpaper]{article}
+\input{../../shared/preamble}
+
+\begin{document}
+
+\header{Mountain View, CA}
+
+\section{Education}
+\edu{Carnegie Mellon University}{M.S.\ in Software Engineering \ $|$ \ GPA: 4.0 / 4.0}{Expected May 2027}{}
+Selected Coursework: Large Language Model Systems, Distributed Systems, Foundations of Software Engineering\\[1pt]
+\edu{University of Wisconsin--Madison}{B.S.\ in Computer Science \& B.S.\ in Computer Engineering \ $|$ \ GPA: 3.72 / 4.0}{May 2024}{}
+Selected Coursework: Algorithms, Data Structure \& Programming III, Large Language Models in Practice
+
+\section{Work Experience}
+\role{NewsBreak}{AI Engineer Intern}{May -- August 2026}{Mountain View, CA}
+\begin{itemize}
+  \item Built an SSE LLM search API over hybrid retrieval (keyword + bge vector, fused by RRF): deterministic RAG first, then a capped tool-calling agent (5 tools, $\le$3 hops) with server-resolved citations the model cannot author; fixed 20/20 logged queries that used to return nothing.
+  \item Built a personalized LLM alert pipeline as a Kubernetes CronJob (embed $\to$ LLM-score $\to$ LLM dedupe); hand-graded outputs, added a categorical gate, and ran 11 days in production shadow, cutting filler 34\% $\to$ 4\%.
+  \item Sole backend author for \href{https://apps.apple.com/app/id6762649287}{SportsBreak} ($\sim$6{,}000 installs): built the Python FastAPI / MongoDB service from its first commit to 89 REST endpoints on AWS EKS, with $\sim$1{,}450 offline tests gating every merge in CI.
+  \item Diagnosed a 65\% failure rate in another team's LLM pipeline, via Langfuse traces, as an unbounded reasoning loop hitting a 16{,}384-token ceiling; sized a 2{,}048-token cap against p95 1{,}197 tokens.
+  \item Stood up the service on production EKS (Helm, Jenkins, Docker) on day 3, moved nine third-party integrations server-side so the iOS app ships zero API credentials, and set up Prometheus / Grafana monitoring.
+  \item Wrote 34 contract-first API specs and $\sim$10{,}000 lines of engineering docs, introduced the team's Jira backlog unprompted, and onboarded the team's second engineer.
+\end{itemize}
+
+\role{Haddee Education}{Engineering Lead}{June -- September 2025}{San Diego, CA}
+\begin{itemize}
+  \item Designed database schemas and REST APIs for LangChain LLM features (resume parsing, improvement suggestions, AI job matching), and reviewed the API structure.
+  \item Led an 8-intern team through Agile sprints to ship a React, Next.js, FastAPI, and Supabase web app on GCP App Engine; broke down user stories, led PR reviews, and mentored interns on Git workflows and testing.
+\end{itemize}
+
+\role{ZenAI --- MiraclePlus (Formerly YC China) F23}{Full Stack Developer}{September -- December 2023}{Beijing, China}
+\begin{itemize}
+  \item Sole engineer on a VC-backed startup's LLM mock-interview app (React, Next.js, Supabase, PostgreSQL); owned auth, session state, and the database, iterating with clients until three mid-sized firms signed.
+\end{itemize}
+
+\role{Control \& Learning Group --- Carnegie Mellon University}{Graduate Researcher}{February -- June 2026}{}
+\begin{itemize}
+  \item Mapped natural-language instructions to formal safety specs with multi-turn LLMs and implemented Bayesian estimators for real-time road-friction adaptation (LuGre tire models).
+\end{itemize}
+
+\section{Skills}
+\begin{tabularx}{\textwidth}{@{}l @{\hspace{7pt}} >{\raggedright\arraybackslash}X@{}}
+  \textbf{Languages} & Python, Java, JavaScript, TypeScript, SQL, Go, C, Bash \\[1pt]
+  \textbf{AI \& LLMs} & LLM tool calling / agents, RAG, LangChain, Langfuse, Claude Code / AI coding tools \\[1pt]
+  \textbf{Full-Stack} & React, Next.js, FastAPI, REST APIs, MongoDB, PostgreSQL, Supabase \\[1pt]
+  \textbf{Cloud \& Tools} & AWS, GCP, Kubernetes (EKS), Docker, Git, GitHub Actions, CI/CD, Prometheus, Grafana \\[1pt]
+  \textbf{Certifications} & AWS Certified Solutions Architect -- Associate, AWS Certified Cloud Practitioner \\
+\end{tabularx}
+
+\section{Projects \& Leadership}
+\begin{itemize}
+  \item \textbf{codingplans:} Building a site that rates LLM coding plans; bought Z.AI, MiniMax, and Kimi plans and benchmarked KV caching, long context, and needle-in-a-haystack to expose nerfed caching and quantization.
+  \item \textbf{my-av:} Built a PyTorch CNN-GRU that predicts steering and speed from 1s video, with a data pipeline over 33 hours of Comma2k19 (shuffling, temporal windowing, frame processing).
+  \item \textbf{ECE Leadership \& Engagement Fellow} (CMU, Aug 2026 -- present): Own budgeting, marketing, and outreach for ECE student programs --- company-sponsored hackathons, alumni events, and tech event outings.
+\end{itemize}
+
+\end{document}
