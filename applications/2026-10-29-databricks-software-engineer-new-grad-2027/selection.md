@@ -16,7 +16,7 @@ Own the full lifecycle (design, development, testing, operating in production); 
 - hd-lead-mvp + hd-langchain-apis, hd-mentor-process: end-to-end MVP, team lead.
 - za-mock-interview + za-auth-db, za-demos-contracts: 0→1 sole engineer.
 - cm-nl-safety: research fill.
-- pj-cs537-os (default): C, threading, xv6 syscalls — JD asks for algorithms / systems and C++-class languages.
+- pj-my-av (default): PyTorch data pipeline and streaming inference on GCP Vertex AI (his pick, 2026-10-29).
 - ld-ece-fellow: leadership.
 
 ## Skipped
@@ -25,7 +25,8 @@ Own the full lifecycle (design, development, testing, operating in production); 
 - nb-app-store, nb-live-activities, nb-ads-max, nb-server-driven-ui, nb-morning-digest: mobile / product detail, less relevant.
 - nb-dramabreak-*, nb-coaching-marketplace, nb-manual-broadcast, nb-cross-dept: lower value for this JD.
 - cm-psc: second research line did not fit.
-- pj-my-av, pj-codingplans, pj-jobbing, pj-wisconsin-autonomous: OS coursework fits the systems / algorithms ask better.
+- pj-cs537-os: swapped out for my-av at his request.
+- pj-codingplans, pj-jobbing, pj-wisconsin-autonomous: lower fit, no space.
 - Skills dropped for space: Helm, Jenkins, Linux.
 
 ## Coursework
@@ -34,6 +35,6 @@ CMU: Distributed Systems, Large Language Model Systems, Machine Learning (data +
 ## Page-fill check
 - Pages: 1
 - Bottom margin: 0.36in = 25.92 pt → content limit y = 766.08 pt
-- Last content yMax: 756.78 pt
-- Unused height: 9.3 pt
-- Visual check: rendered at 90 dpi; fixed a wrapped one-word skills row ("Grafana") by dropping Helm. No empty strip, clipping, overlap or cramped text. Haddee bullet 2 ends in a short third line.
+- Last content yMax: 757.33 pt
+- Unused height: 8.8 pt
+- Visual check: rendered at 90 dpi; fixed a wrapped one-word skills row ("Grafana") by dropping Helm. No empty strip, clipping, overlap or cramped text. Haddee bullet 2 ends in a short third line. Rechecked after the my-av swap.
