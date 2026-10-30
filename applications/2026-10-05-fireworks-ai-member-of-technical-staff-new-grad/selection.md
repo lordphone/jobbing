@@ -33,11 +33,24 @@ Header: Mountain View, CA (San Mateo office is in the Bay).
 - First compile spilled to two pages: the new ML & LLMs row and the Practices row (with Claude Code) each wrapped. Trimmed those rows rather than touching spacing.
 - No OSS, competitive programming, publications, fine-tuning, or GPU kernel work in inventory — not claimed.
 
-## Verification (final PDF)
+## Update 2026-10-30
+
+Rebuilt against current inventory (NewsBreak corrections of 2026-10-22 and the believability rules of 2026-10-20). JD unchanged.
+
+- NewsBreak: "Sole SwiftUI engineer" → "primary iOS engineer and sole backend author" (nb-ownership default/believable). Split ownership and backend into two bullets (nb-fastapi-backend believable: 89 endpoints, 7 CronJobs, ~1,450 tests); dropped 344/340 PRs (interview trivia).
+- Alert pipeline: nb-llm-pipeline believable (11-day shadow, 34% → 4%); dropped ~1,200 calls/day and 4,100+ decisions to keep two headline numbers.
+- Search: 0% → 100% P@1 → 20/20 logged queries (denominator rule); dropped 0.4 ms / 206-entity / RRF / ≤3 hops.
+- Cache: nb-catalog-cache new default (13.2 MB per user → one 10.9 MB copy); dropped the bare 78× and 9.0 → 0.89 ms.
+- Debugging: nb-llm-failure backend line + nb-cronjob-outage; dropped p95 detail.
+- Swapped the SwiftUI/analytics bullet out (iOS is in the ownership bullet; this JD is backend / AI systems).
+- ZenAI: second bullet now names the outcome (three 200–500-person companies signed contracts), as on the Databricks resume.
+- Projects: added **pj-codingplans** (KV caching, long context, quantization — inference-provider topics), dropped Wisconsin Autonomous.
+
+## Verification (final PDF, 2026-10-30)
 
 - Compiled fresh with tectonic → Lordphone_Wen_Resume.pdf.
 - Page count: **1**, Letter, 792 pt.
 - Bottom margin: 0.36 in = **25.92 pt**.
-- Last content bottom (pdftotext -bbox yMax, "Jetson." line): **755.49 pt** from the top.
-- Unused height: 792 − 25.92 − 755.49 = **10.59 pt** (passes 0–12 pt).
+- Last content bottom (pdftotext -bbox yMax, "outings." line): **754.16 pt** from the top.
+- Unused height: 792 − 25.92 − 754.16 = **11.92 pt** (passes 0–12 pt).
 - Rendered at 90 dpi and inspected: no clipping, overlap, cramped text, or empty bottom strip.
