@@ -20,7 +20,7 @@ Selected Coursework: Operating Systems, Algorithms, Computer Architecture
   \item Built the Python FastAPI and MongoDB backend from its first commit to 89 REST endpoints and 7 Kubernetes CronJobs on AWS EKS, with $\sim$1{,}450 offline tests gating every merge in CI (ruff, pyright, pytest).
   \item Built a personalized LLM alert pipeline as a Kubernetes CronJob (ingest $\to$ embed $\to$ LLM-score $\to$ LLM same-story dedupe $\to$ push); ran it in shadow on production traffic for 11 days, cutting filler alerts 34\% $\to$ 4\%.
   \item Built an SSE-streaming LLM search API: RAG over hybrid retrieval on the first question, a capped tool-calling agent on follow-ups, and server-resolved citations; fixed 20/20 logged queries that returned nothing.
-  \item Cut the World feed from 25--30 client requests to one backend call, and fixed a cache that never hit because it was keyed per user (13.2\,MB each) by sharing one 10.9\,MB copy as the pod neared its memory limit.
+  \item Cut the World feed from 25--30 client requests to one backend call, and replaced a per-user cache key (a 13.2\,MB copy per user, zero hits, pushing the pod toward its 512\,MiB limit) with one shared copy.
   \item Diagnosed a 65\% failure rate in another team's LLM pipeline, via Langfuse traces, as an unbounded reasoning loop hitting a 16{,}384-token ceiling; root-caused a 5-day silent CronJob outage and fixed it with paired deadlines.
 \end{itemize}
 

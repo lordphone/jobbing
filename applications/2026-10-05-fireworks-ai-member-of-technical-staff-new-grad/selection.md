@@ -40,7 +40,7 @@ Rebuilt against current inventory (NewsBreak corrections of 2026-10-22 and the b
 - NewsBreak: "Sole SwiftUI engineer" → "primary iOS engineer and sole backend author" (nb-ownership default/believable). Split ownership and backend into two bullets (nb-fastapi-backend believable: 89 endpoints, 7 CronJobs, ~1,450 tests); dropped 344/340 PRs (interview trivia).
 - Alert pipeline: nb-llm-pipeline believable (11-day shadow, 34% → 4%); dropped ~1,200 calls/day and 4,100+ decisions to keep two headline numbers.
 - Search: 0% → 100% P@1 → 20/20 logged queries (denominator rule); dropped 0.4 ms / 206-entity / RRF / ≤3 hops.
-- Cache: nb-catalog-cache new default (13.2 MB per user → one 10.9 MB copy); dropped the bare 78× and 9.0 → 0.89 ms.
+- Cache: nb-catalog-cache, reworded so the per-user growth is the point (13.2 MB copy per user, zero hits, toward the 512 MiB pod limit → one shared copy); dropped 10.9 MB (reads as a 17% saving on a small cache), the bare 78×, and 9.0 → 0.89 ms.
 - Debugging: nb-llm-failure backend line + nb-cronjob-outage; dropped p95 detail.
 - Swapped the SwiftUI/analytics bullet out (iOS is in the ownership bullet; this JD is backend / AI systems).
 - ZenAI: second bullet now names the outcome (three 200–500-person companies signed contracts), as on the Databricks resume.
