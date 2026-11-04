@@ -54,3 +54,24 @@ Rebuilt against current inventory (NewsBreak corrections of 2026-10-22 and the b
 - Last content bottom (pdftotext -bbox yMax, "outings." line): **754.16 pt** from the top.
 - Unused height: 792 − 25.92 − 754.16 = **11.92 pt** (passes 0–12 pt).
 - Rendered at 90 dpi and inspected: no clipping, overlap, cramped text, or empty bottom strip.
+
+## Update 2026-11-04
+
+Rebuilt from inventory against `jd.md` (asked for "a better one"). Title and header unchanged (Software Engineering Intern, Mountain View, CA).
+
+- NewsBreak reordered so the LLM / evaluation / debugging work comes first after the ownership line: alert pipeline (nb-llm-pipeline, "tuned 11 days in shadow" = the JD's evaluation), agentic search (nb-agentic-search), LLM failure diagnosis (nb-llm-failure, now with the fact that the 2,048-token cap truncates none of the observed successes; no claim the failure rate dropped).
+- Backend bullet gains Prometheus / Grafana (nb-observability, JD: observability).
+- Dropped the CronJob-outage half of the old debugging bullet to keep six NewsBreak bullets and two headline numbers each.
+- Opening verbs varied: old page opened five bullets with "Built"; now no verb opens more than two.
+- ZenAI bullet 1: "Built" → "Engineered" (za-mock-interview sole).
+- Projects: dropped **ld-ece-fellow** (weakest line for this JD), added **pj-jobbing** (JD minimum qual: "fluency with AI coding harnesses"). Section renamed Projects. codingplans: "nerfed" → "cut caching" (tone rule).
+- Skills: each row one line; removed the "Unit Testing, pytest, TDD" redundancy; added Prometheus, Grafana, asyncio, Redis Streams (nb-llm-failure), MCP, SSE; dropped HTML, CSS, MySQL, Supabase, Firebase, Jenkins, Linux, Pydantic, bge embeddings for space.
+- Coursework order: LLM Systems first (CMU); Computer Architecture before Algorithms (UW).
+- Still not used: cm-psc / cm-nl-safety (research needs a section; no room), nb-cronjob-outage, nb-eks-standup.
+
+### Verification (final PDF, 2026-11-04)
+
+- Page count: **1**, Letter, 792 pt. Bottom margin 25.92 pt.
+- Last content bottom (pdftotext -bbox yMax, "facts." line): **754.76 pt**.
+- Unused height: 792 − 25.92 − 754.76 = **11.32 pt** (passes 0–12 pt).
+- Rendered at 90 dpi: no clipping, overlap, cramped text, empty strip, or one-to-two-word widows.

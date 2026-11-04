@@ -9,19 +9,19 @@
 
 \section{Education}
 \edu{Carnegie Mellon University}{M.S.\ in Software Engineering \ $|$ \ GPA: 4.0 / 4.0}{Expected May 2027}{}
-Selected Coursework: Distributed Systems, Large Language Model Systems, Machine Learning\\[1pt]
+Selected Coursework: Large Language Model Systems, Distributed Systems, Machine Learning\\[1pt]
 \edu{University of Wisconsin--Madison}{B.S.\ in Computer Science \& B.S.\ in Computer Engineering \ $|$ \ GPA: 3.72 / 4.0}{May 2024}{}
-Selected Coursework: Operating Systems, Algorithms, Computer Architecture
+Selected Coursework: Operating Systems, Computer Architecture, Algorithms
 
 \section{Work Experience}
 \role{NewsBreak}{Software Engineering Intern}{May -- August 2026}{Mountain View, CA}
 \begin{itemize}
-  \item Owned \href{https://apps.apple.com/app/id6762649287}{SportsBreak} from design to production as the team's primary iOS engineer and sole backend author; the app reached $\sim$6{,}000 installs and 1{,}119 peak daily active users.
-  \item Built the Python FastAPI and MongoDB backend from its first commit to 89 REST endpoints and 7 Kubernetes CronJobs on AWS EKS, with $\sim$1{,}450 offline tests gating every merge in CI (ruff, pyright, pytest).
-  \item Built a personalized LLM alert pipeline as a Kubernetes CronJob (ingest $\to$ embed $\to$ LLM-score $\to$ LLM same-story dedupe $\to$ push); ran it in shadow on production traffic for 11 days, cutting filler alerts 34\% $\to$ 4\%.
-  \item Built an SSE-streaming LLM search API: RAG over hybrid retrieval on the first question, a capped tool-calling agent on follow-ups, and server-resolved citations; fixed 20/20 logged queries that returned nothing.
-  \item Cut the World feed from 25--30 client requests to one backend call, and replaced a per-user cache key (a 13.2\,MB copy per user, zero hits, pushing the pod toward its 512\,MiB limit) with one shared copy.
-  \item Diagnosed a 65\% failure rate in another team's LLM pipeline, via Langfuse traces, as an unbounded reasoning loop hitting a 16{,}384-token ceiling; root-caused a 5-day silent CronJob outage and fixed it with paired deadlines.
+  \item Shipped \href{https://apps.apple.com/app/id6762649287}{SportsBreak} to the App Store as the team's primary iOS engineer and sole backend author; the app reached $\sim$6{,}000 installs and 1{,}119 peak daily active users.
+  \item Designed a personalized news-alert pipeline that LLM-scores each article, gates on per-topic percentiles, and LLM-checks for duplicates; tuned it for 11 days in shadow on production traffic, cutting filler alerts 34\% $\to$ 4\%.
+  \item Developed an SSE-streaming LLM search API with hybrid-retrieval RAG, a capped tool-calling agent for follow-ups, and server-resolved citations; entity resolution answered 20/20 logged queries that returned nothing.
+  \item Traced a 65\% failure rate in another team's LLM pipeline, via Langfuse traces, to an unbounded reasoning loop hitting a 16{,}384-token ceiling, then sized a 2{,}048-token cap that truncates none of the observed successful calls.
+  \item Built the FastAPI / MongoDB backend from its first commit to 89 REST endpoints and 7 Kubernetes CronJobs on AWS EKS, with $\sim$1{,}450 offline tests gating CI and Prometheus / Grafana monitoring.
+  \item Cut the World feed from 25--30 client requests to one backend call, and fixed a cache keyed per user (a 13.2\,MB copy each, so it never hit) that pushed the pod toward its 512\,MiB limit as users grew, by sharing one copy.
 \end{itemize}
 
 \vspace{1pt}
@@ -34,25 +34,25 @@ Selected Coursework: Operating Systems, Algorithms, Computer Architecture
 \vspace{1pt}
 \role{ZenAI --- MiraclePlus (Formerly YC China) F23}{Full Stack Developer}{September -- December 2023}{Beijing, China}
 \begin{itemize}
-  \item Built a VC-backed startup's LLM mock-interview web app from 0$\to$1 as the sole engineer in React, Next.js, Supabase, and PostgreSQL; owned authentication, session state, and database interactions.
-  \item Demoed to clients and iterated AI scoring and UI from user testing, working with recruiters so scoring matched real hiring, until three 200--500-person companies signed contracts.
+  \item Engineered a VC-backed startup's LLM mock-interview web app from 0$\to$1 as the sole engineer in React, Next.js, Supabase, and PostgreSQL; owned authentication, session state, and database interactions.
+  \item Iterated AI scoring and UI from user testing and with recruiters, so scoring matched real hiring, and demoed to clients until three 200--500-person companies signed contracts.
 \end{itemize}
 
 \section{Skills}
 \begin{tabularx}{\textwidth}{@{}l @{\hspace{7pt}} >{\raggedright\arraybackslash}X@{}}
-  \textbf{Languages} & Python, Go, TypeScript, C, SQL, Swift, JavaScript, Java, HTML, CSS \\[1pt]
+  \textbf{Languages} & Python, Go, TypeScript, C, SQL, Swift, Java, JavaScript \\[1pt]
   \textbf{ML \& LLMs} & PyTorch, CUDA, LLM tool calling / agents, RAG, hybrid retrieval, Langfuse \\[1pt]
-  \textbf{Cloud \& Infra} & AWS, GCP, Kubernetes (EKS), Docker, Helm, Jenkins, GitHub~Actions, CI/CD, Linux \\[1pt]
-  \textbf{Frameworks \& Data} & FastAPI, React, Next.js, PostgreSQL, MongoDB, MySQL, Supabase, SwiftUI, Firebase \\[1pt]
-  \textbf{Practices} & Claude Code / AI coding tools, Git, REST APIs, Unit Testing, pytest, TDD \\[1pt]
+  \textbf{Cloud \& Infra} & AWS, GCP, Kubernetes (EKS), Docker, Helm, Prometheus, Grafana, GitHub~Actions \\[1pt]
+  \textbf{Frameworks \& Data} & FastAPI, asyncio, MongoDB, PostgreSQL, Redis Streams, React, Next.js, SwiftUI \\[1pt]
+  \textbf{Practices} & Claude Code / AI coding tools, MCP, REST APIs, SSE, CI/CD, pytest, Git \\[1pt]
   \textbf{Certifications} & AWS Certified Solutions Architect -- Associate, AWS Certified Cloud Practitioner \\
 \end{tabularx}
 
-\section{Projects \& Leadership}
+\section{Projects}
 \begin{itemize}
-  \item \textbf{\href{https://github.com/lordphone/my-av}{my-av}:} Built a PyTorch CNN-GRU that predicts steering angle and speed from 1\,s video; built a data pipeline over 33 hours of Comma2k19 and trained on local CUDA and GCP Vertex AI, with streaming inference.
-  \item \textbf{codingplans:} Building a site that rates LLM coding plans; bought Z.AI, MiniMax, and Kimi plans and tested KV caching, long context, and needle-in-a-haystack to show which providers nerfed caching or heavily quantized models.
-  \item \textbf{ECE Leadership \& Engagement Fellow} (CMU, Aug 2026 -- present): Own budgeting, marketing, and outreach for ECE student programs --- company-sponsored hackathons, alumni events, and tech event outings.
+  \item \textbf{\href{https://github.com/lordphone/my-av}{my-av}:} Trained a PyTorch CNN-GRU that predicts steering angle and speed from 1\,s video on local CUDA and GCP Vertex AI, with a data pipeline over 33 hours of Comma2k19 and streaming inference.
+  \item \textbf{codingplans:} Building a site that rates paid LLM coding plans (Z.AI, MiniMax, Kimi) with KV-cache, long-context, and needle-in-a-haystack tests that expose cut caching or heavily quantized models.
+  \item \textbf{\href{https://github.com/lordphone/jobbing}{jobbing}:} Orchestrated Claude Code skills, Sonnet sub-agents (20 companies each), and Python validators that track new-grad hiring at $\sim$1{,}900 companies, rerunning any agent whose research fails validation, and tailor each resume with every claim mapped to source facts.
 \end{itemize}
 
 \end{document}
