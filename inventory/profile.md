@@ -31,6 +31,7 @@
 - screening questions: answer so he is not disqualified (his rule, 2026-10-29). FINRA registration: No. Ever terminated or suspended: No. Related to a company employee: No. Bound by a non-compete or restrictive covenant: No. Able to work overtime: Yes. Can perform essential functions: Yes. Legal age to work: Yes. Other languages: Yes (Mandarin). Professional certifications: Yes (AWS)
 - work authorization questions are answered truthfully, never as citizen / permanent resident
 - consent / biometric / terms checkboxes: tick them for him (his rule, 2026-11-04)
+- consent to record / transcribe interviews: Yes, always (his rule, 2026-11-05)
 - currently employed: No
 - Health Care Provider and other questions that do not apply to him (government official, licensed professional and similar): No
 - how he heard about the role: the company's official website

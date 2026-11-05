@@ -7,6 +7,8 @@ Pick 2–4 courses per school. Reorder so JD-relevant courses come first. Do not
 - degree: M.S. in Software Engineering
 - gpa: 4.0 / 4.0
 - dates: Expected May 2027
+- start: January 2026 (for application forms; resume prints only the end date)
+- college: College of Engineering (for application forms)
 - coursework:
   - Machine Learning
   - Distributed Systems
@@ -20,6 +22,7 @@ Pick 2–4 courses per school. Reorder so JD-relevant courses come first. Do not
 - degree: B.S. in Computer Science & B.S. in Computer Engineering
 - gpa: 3.72 / 4.0
 - dates: May 2024
+- start: September 2019 (for application forms; resume prints only the end date)
 - coursework:
   - Algorithms
   - Operating Systems

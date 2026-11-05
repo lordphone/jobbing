@@ -2,7 +2,7 @@
 name: submit-application
 description: >-
   Fills in and submits an online job application (Ashby, Greenhouse, Lever,
-  Workday and similar) in the built-in browser, using the application's
+  Workday and similar) in Claude in Chrome, using the application's
   tailored resume, inventory/profile.md, and the answers/ bank. Use when he
   says "apply to X", "submit this application", or pastes an application-form
   URL and wants it filled.
@@ -20,13 +20,13 @@ The resume is built first. This skill fills the form and submits it. His "apply 
 
 ## Fill the form
 
-1. Use Claude in Chrome (load the chrome-browser skill; its `file_upload` tool can attach the resume). Fall back to the built-in browser only if Chrome is not connected. Open the application URL in a new tab. Ashby loads the form a second or two after the page; wait, then `find` / `read_page` to list every field and its options. On Workday, always choose **Apply Manually**, never "Use My Last Application" or "Autofill with Resume".
+1. Use Claude in Chrome (load the chrome-browser skill; its `file_upload` tool can attach the resume). Always use Chrome, never the built-in browser (his rule, 2026-11-05). If Chrome is not connected, stop and ask him to connect the extension, then continue once it is. Open the application URL in a new tab. Ashby loads the form a second or two after the page; wait, then `find` / `read_page` to list every field and its options. On Workday, always choose **Apply Manually**, never "Use My Last Application" or "Autofill with Resume".
 2. Fill what the inventory answers, with `form_input`:
    - name, email, phone, LinkedIn, GitHub, location from `profile.md`
    - school, degree, GPA, dates from `inventory/education.md`
    - work history: the roles on that application's resume. Leave China Unicom (`inventory/china-unicom.md`) off unless the form already lists it; then keep it
    - EEO (gender, race, veteran, disability) from the "Application forms" section of `profile.md`
-3. Resume upload: call Chrome's `file_upload` on the Resume file input with the absolute path to `applications/<folder>/Lordphone_Wen_Resume.pdf`. Never click the upload button (it opens a native picker). Pick the Resume field's input, not the "autofill from resume" one, which overwrites fields already filled. In the built-in browser there is no upload tool: ask him to drag the file in.
+3. Resume upload: call Chrome's `file_upload` on the Resume file input with the absolute path to `applications/<folder>/Lordphone_Wen_Resume.pdf`. Never click the upload button (it opens a native picker). Pick the Resume field's input, not the "autofill from resume" one, which overwrites fields already filled.
 4. Verify by script before review: read back every text value, the checked radios (via their `label[for=id]`), and the uploaded file name.
 5. Written questions: follow `.agents/skills/answers/SKILL.md`. Reuse a saved answer when the wording matches; otherwise write a new one from `answers/stories.md` and inventory. Copy-paste rules from AGENTS.md apply (no semicolons). Never invent a fact; if a story is missing what the question asks (a link, how he checked the work), ask him for it.
 6. Anything `profile.md` lists as "not given yet", or any question the inventory does not answer: ask him. This is the only reason to stop before submitting. Put all open questions in one message. Record each answer in `profile.md` so the next form does not ask again.

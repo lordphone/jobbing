@@ -4,6 +4,7 @@ Newest first. Status is one of: `draft` · `applied` · `oa` · `screen` · `int
 
 | Date | Company | Role | Link | Status | Outreach | Folder | NB title | Notes |
 |------|---------|------|------|--------|----------|--------|----------|-------|
+| 2026-11-05 | D. E. Shaw | Full-Stack Software Engineer | https://www.deshaw.com/careers/full-stack-software-engineer-5871 | applied | — | 2026-11-05-de-shaw-full-stack-software-engineer | Full-Stack Engineer Intern | GAI Services; NYC only; $225–325K; no job ID |
 | 2026-11-04 | Google | Software Engineer II, Early Career | https://www.google.com/about/careers/applications/jobs/results/109116638069957318-software-engineer-ii-early-career | draft | — | 2026-11-04-google-software-engineer-ii-early-career | Software Engineering Intern | min quals ask 1 yr industry experience |
 | 2026-10-29 | Databricks | Software Engineer - New Grad (2027 Start) | https://databricks.com/company/careers/open-positions/job?gh_jid=6865698002 | draft | talking | 2026-10-29-databricks-software-engineer-new-grad-2027 | Software Engineering Intern | 6865698002; Bellevue/MV/SF/Vancouver, apply to one location; $145–155K zone 1; one application per 30 days; ref: Christine Li (agreed) |
 | 2026-10-29 | Ascensus | AI Software Engineer | https://ascensushr.wd1.myworkdayjobs.com/ascensuscareers/job/Remote-Nationwide/AI-Software-Engineer_R0021417 | draft | — | 2026-10-29-ascensus-ai-software-engineer | AI Engineer Intern | R0021417; US remote; $65–150K; no sponsorship and no OPT, applying on TN; video assessment within 7 days |
