@@ -1,0 +1,20 @@
+# Outreach — L3Harris, Associate SWE
+
+## Search
+
+- [L3Harris Carnegie Mellon](https://www.linkedin.com/search/results/people/?keywords=L3Harris%20Carnegie%20Mellon)
+- [L3Harris University of Wisconsin](https://www.linkedin.com/search/results/people/?keywords=L3Harris%20University%20of%20Wisconsin)
+- [L3Harris embedded software](https://www.linkedin.com/search/results/people/?keywords=L3Harris%20embedded%20software)
+
+## Note
+
+```text
+Hi [Name]! I'm at CMU for my master's and applying for L3Harris's Associate SWE role. Would you be open to taking a look at my resume, and referring me if it seems like a fit? Kept it short out of respect for your time, but I'd love to chat more if you're open to it. Thanks!
+```
+
+Length: 279 characters ([Name] counted as 10).
+
+## Contacts
+
+| Name | Link | Type | Sent | Status | Notes |
+|------|------|------|------|--------|-------|
