@@ -1,7 +1,7 @@
 {
   "company": "Commure",
   "tier": 4,
-  "checked": "2026-10-27",
+  "checked": "2026-11-03",
   "status": "open",
   "postings": [
     {
@@ -12,7 +12,7 @@
       "date_source": "tracker first seen",
       "deadline": null,
       "grad_window": "graduating recently or within the upcoming academic year",
-      "live_verified": "api",
+      "live_verified": "browser",
       "level": "new-grad title",
       "level_basis": "Title 'Early Career 2027'; graduating recently or within the upcoming academic year",
       "no_sponsorship": false
@@ -27,7 +27,7 @@
       "grad_window": null,
       "live_verified": "api",
       "level": "unlabeled",
-      "level_basis": "Bachelor's degree; 1+ years of professional experience in software engineering or a similar role",
+      "level_basis": "Bachelor's degree; 1+ years of professional experience in software engineering or a similar role; $130K-$190K",
       "no_sponsorship": false
     },
     {
@@ -40,7 +40,7 @@
       "grad_window": null,
       "live_verified": "api",
       "level": "unlabeled",
-      "level_basis": "'Strong new grads who can show they pick up new technologies quickly are encouraged to apply'; asks 1–4 years",
+      "level_basis": "'1-4 years of professional software development experience. Strong new grads ... are encouraged to apply'",
       "no_sponsorship": false
     }
   ],
@@ -51,7 +51,7 @@
   "no_sponsorship": false,
   "jobs_page": "https://jobs.ashbyhq.com/Commure",
   "jobs_spec": "ashby:Commure",
-  "evidence": "Ashby board (82) screened 2026-10-27. Early Career 2027 SWE (API publishedDate 2026-09-24) is unlisted (isListed false) but the Ashby posting API returns its full description, so kept. FDE asks 1+ yrs. Scribe AI SWE says new grads encouraged, 1-4 yrs. Other SWE ask 2-3+ yrs or are senior.",
-  "confidence": "medium",
-  "jobs_spec_basis": "kept ashby:Commure; list omits Early Career posting (isListed false) but Ashby posting API returns it"
+  "jobs_spec_basis": "careers page Apply links go to Ashby Commure board",
+  "evidence": "Ashby board (84) screened 2026-11-03. Early Career 2027 SWE (tracker first seen 2026-09-11) is unlisted on the board but its page serves full description, datePosted 2026-09-24, directApply true; kept. FDE (1+ yrs) and Scribe AI (new grads encouraged) still listed and kept; other US SWE ask 2-3+ yrs or Senior.",
+  "confidence": "medium"
 }

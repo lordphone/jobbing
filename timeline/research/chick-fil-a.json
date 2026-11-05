@@ -1,21 +1,16 @@
 {
-  "company": "Chick-fil-A",
-  "tier": 5,
-  "checked": "2026-10-27",
-  "status": "closed",
+  "checked": "2026-11-03",
   "postings": [],
-  "dropped": [
-    {
-      "url": "https://careers.chick-fil-a.com/corporate/jobs/20298",
-      "reason": "gone: page returns 404 and the Jibe API (76 jobs) does not list it"
-    }
-  ],
+  "dropped": [],
   "last_cycle_opened": null,
   "last_cycle_basis": "no tracker first-seen in window; nothing found",
   "excluded_reason": null,
   "no_sponsorship": false,
+  "company": "Chick-fil-A",
+  "tier": 5,
+  "status": "closed",
   "jobs_page": "https://careers.chick-fil-a.com/corporate/jobs",
   "jobs_spec": null,
-  "evidence": "Jibe API read 2026-10-27 (76 jobs): tech roles are Sr. Lead Software/Data Engineer, Director, Lead analysts, Leadership Development Program. Digital Fellow req 20298 (seen 2026-08-17 by earlier run) returns 404 and keyword search finds nothing. No live entry-level SWE; closed.",
+  "evidence": "careers.chick-fil-a.com jobs API read 2026-11-03 (78 jobs): tech roles are Sr. Lead SWE, Sr. Lead Data Engineer, Lead Systems Analyst, Director; leadership development programs are not SWE. No entry-level SWE. Earlier Digital Fellow req 20298 gone, so closed.",
   "confidence": "medium"
 }

@@ -1,6 +1,7 @@
 {
  "company": "Credit Karma",
  "tier": 4,
+ "checked": "2026-11-02",
  "status": "open",
  "postings": [
   {
@@ -11,25 +12,45 @@
    "date_source": "page text (JSON-LD datePosted)",
    "deadline": null,
    "grad_window": "degree completed within the last 12 months",
-   "live_verified": "api",
+   "live_verified": "browser",
    "level": "new-grad title",
-   "level_basis": "Category 'New College Grad'; 'less than 12 months of relevant professional work experience'; reposted from jobs.intuit.com/job/mountain-view/software-engineer-1/27595/87369448720 (now 404); this link's datePosted 2026-10-15",
+   "level_basis": "Category 'New College Grad'; 'less than 12 months of relevant professional experience'; reposted from jobs.intuit.com/job/mountain-view/software-engineer-1/27595/87369448720; this link's datePosted 2026-10-15",
+   "no_sponsorship": false
+  },
+  {
+   "title": "Software Developer 1 (Intuit-wide; Credit Karma is an Intuit company)",
+   "url": "https://jobs.intuit.com/job/toronto/software-developer-1/27595/102521439744",
+   "location": "Toronto, ON, Canada",
+   "opened": "2026-10-27",
+   "date_source": "page text (JSON-LD datePosted)",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "browser",
+   "level": "unlabeled",
+   "level_basis": "'0-2 years of professional software development experience. Internships and co-ops count'; Level 1",
+   "no_sponsorship": false
+  },
+  {
+   "title": "Software Developer 1 - API Management Platform (Intuit-wide)",
+   "url": "https://jobs.intuit.com/job/toronto/software-developer-1-api-management-platform/27595/102521440064",
+   "location": "Toronto, ON, Canada",
+   "opened": "2026-10-27",
+   "date_source": "page text (JSON-LD datePosted)",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "browser",
+   "level": "unlabeled",
+   "level_basis": "Level 1; bachelor's/master's plus coursework, internships or projects; no years asked",
    "no_sponsorship": false
   }
  ],
- "dropped": [
-  {
-   "url": "https://jobs.intuit.com/job/toronto/software-developer-1-canada-tax-content/27595/100815475200",
-   "reason": "gone: page returns 404 on 2026-10-26"
-  }
- ],
+ "dropped": [],
  "last_cycle_opened": "2025-08-14",
  "last_cycle_basis": "Intuit Software Engineer 1 page JSON-LD datePosted 2025-8-14 (https://jobs.intuit.com/job/mountain-view/software-engineer-1/27595/87369448720); tracker first seen 2025-10-22",
  "excluded_reason": null,
  "no_sponsorship": false,
  "jobs_page": "https://jobs.intuit.com/search-jobs/Credit%20Karma/27595/1",
  "jobs_spec": null,
- "evidence": "Credit Karma careers send to the Intuit board (123 results for Credit Karma, page 1 all Staff/Senior). Intuit-wide Software Engineer 1 (New College Grad, 5 US cities) still live with Apply, datePosted 2026-10-15 (repost). Toronto Software Developer 1 now 404. Not CK-branded; kept as an earlier run counted it.",
- "confidence": "medium",
- "checked": "2026-10-26"
+ "evidence": "Credit Karma careers send to the Intuit board (CK-branded roles senior). Intuit-wide Software Engineer 1 (New College Grad, 5 US cities) and two Toronto Software Developer 1 postings re-opened 2026-11-02: all show Apply Now. Intuit-wide, not CK-branded.",
+ "confidence": "medium"
 }

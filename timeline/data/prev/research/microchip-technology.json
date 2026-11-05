@@ -1,16 +1,21 @@
 {
- "company": "Microchip Technology",
- "tier": 5,
- "status": "closed",
- "postings": [],
- "last_cycle_opened": "2025-10-17",
- "last_cycle_basis": "tracker first seen: Engineer I - Software (FPGA Place and Route), San Jose CA 2025-10-17",
- "jobs_page": "https://microchiphr.wd5.myworkdayjobs.com/external",
- "jobs_spec": "wd:microchiphr/wd5/external",
- "evidence": "Workday full board (519) read 2026-10-26: Houston Engineer I-Software Development (R3961, opened 2026-10-01) gone earlier, so closed. Gresham Engineer I-IS (Equipment Automation) is fab equipment troubleshooting, not counted. Chandler Engineer I Corporate Applications is embedded firmware/hardware apps. Others senior, test, process or non-US.",
- "confidence": "medium",
- "checked": "2026-10-26",
- "dropped": [],
- "no_sponsorship": false,
- "excluded_reason": null
+  "checked": "2026-11-02",
+  "postings": [],
+  "dropped": [
+    {
+      "url": "https://microchiphr.wd5.myworkdayjobs.com/external/job/TX---Houston---Compaq-Center-Dr/Engineer-I-Software-Development_R3961-26",
+      "reason": "gone: absent from the full board list and the posting API returns 403 while live postings return 200"
+    }
+  ],
+  "last_cycle_opened": "2025-10-17",
+  "last_cycle_basis": "tracker first seen: Engineer I - Software (FPGA Place and Route), San Jose CA 2025-10-17",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_spec": "wd:microchiphr/wd5/external",
+  "company": "Microchip Technology",
+  "tier": 5,
+  "status": "closed",
+  "jobs_page": "https://microchiphr.wd5.myworkdayjobs.com/external",
+  "evidence": "Workday full board (508) read 2026-11-02: Houston Engineer I-Software Development (R3961, opened 2026-10-01) still absent, so closed. Santa Rosa Web GUI SWE needs 5+ yrs, Toronto SWE 7+ yrs; Engineer I roles are test, quality, product (hardware).",
+  "confidence": "medium"
 }

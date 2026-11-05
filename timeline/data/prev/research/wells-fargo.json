@@ -4,13 +4,13 @@
   "status": "closed",
   "last_cycle_opened": "2026-01-14",
   "last_cycle_basis": "tracker history: Engineering Associate postings (Chandler AZ / Irving TX) first seen 2026-01-14, more Mar-May 2026; Technology Analyst Development Program SWE (London only) 2025-10-29",
+  "excluded_reason": null,
+  "no_sponsorship": false,
   "jobs_page": "https://wf.wd1.myworkdayjobs.com/WellsFargoJobs",
   "jobs_spec": "wd:wf/wd1/WellsFargoJobs",
-  "evidence": "Workday full board (820) read 2026-10-26: US engineering roles are Lead/Senior/Principal/Manager; only 2027 programs are internships. Engineering Associate R-572941 (first seen 2026-09-30) is not on the board and its API now returns 403 while live reqs return data.",
+  "evidence": "Workday board read 2026-11-02 (counts vary 280-1140 per call, retried): US engineering titles are Lead/Senior; only unlabeled eng is Data Center Infrastructure Engineer (not SWE). No entry SWE live; earlier Engineering Associate not on board.",
   "confidence": "medium",
-  "checked": "2026-10-26",
-  "dropped": [],
+  "checked": "2026-11-02",
   "postings": [],
-  "excluded_reason": null,
-  "no_sponsorship": false
+  "dropped": []
 }

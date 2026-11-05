@@ -13,7 +13,7 @@
    "grad_window": "recent graduates or early-career (no class year)",
    "live_verified": "browser",
    "level": "new-grad title",
-   "level_basis": null,
+   "level_basis": "Entry-Level Engineer title; recent graduates and early-career, no years stated",
    "no_sponsorship": true
   },
   {
@@ -41,21 +41,29 @@
    "level": "unlabeled",
    "level_basis": "no years required; $65,000; bachelor's and/or master's degree; willingness to learn",
    "no_sponsorship": true
-  }
- ],
- "dropped": [
+  },
   {
-   "url": "https://careers.cognizant.com/us-en/jobs/00071043911/full-stack-software-developer/",
-   "reason": "gone: not rechecked this run; earlier run saw HTTP 404 and not in sitemap"
+   "title": "Frontier Engineer (AI/Agentic)",
+   "url": "https://careers.cognizant.com/us-en/jobs/47924/frontier-engineer-aiagentic/",
+   "location": "Plano, TX; Teaneck, NJ; Bridgewater, NJ; New York, NY; Chicago, IL; Atlanta, GA; San Francisco, CA",
+   "opened": "2026-10-28",
+   "date_source": "page text (published date)",
+   "deadline": null,
+   "grad_window": "join January 2027 or June 2027 by anticipated graduation date",
+   "live_verified": "browser",
+   "level": "new-grad title",
+   "level_basis": "Frontier Engineer program; bachelor's, academic/internship projects, no years required; $100,000",
+   "no_sponsorship": true
   }
  ],
+ "last_cycle_opened": null,
  "last_cycle_basis": "no dated first-party record of last cycle's US entry SWE posting",
  "jobs_page": "https://careers.cognizant.com/us-en/jobs/",
  "jobs_spec": null,
- "evidence": "2026-10-26: browser pane unavailable (Cloudflare blocks curl); fetched the three posting pages with WebFetch, each shows Apply now, $65K, no sponsorship, no years. Bridgewater and Full Stack carry 'not currently available' talent-community boilerplate and Aug/Sep 2026 start. Site keyword search did not filter.",
- "confidence": "low",
- "checked": "2026-10-26",
- "excluded_reason": null,
+ "evidence": "All four postings (47523, 47777, 46857, 47924) re-fetched 2026-11-02 with Apply now and no closed notice; published Oct 15, Sep 10, Oct 15, Oct 28 2026; each says no sponsorship. Full Stack posting has boilerplate 'not currently available'. Kept as counted.",
+ "confidence": "medium",
  "no_sponsorship": false,
- "last_cycle_opened": null
+ "checked": "2026-11-02",
+ "dropped": [],
+ "excluded_reason": null
 }

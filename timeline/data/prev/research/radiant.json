@@ -1,22 +1,21 @@
 {
-  "checked": "2026-10-26",
-  "dropped": [
-    {
-      "url": "https://jobs.ashbyhq.com/radiant-industries/1ec29cec-d18f-417d-adc6-31adda87c687",
-      "reason": "gone: posting page says 'Job not found' and it is not on the full Ashby board"
-    }
-  ],
-  "excluded_reason": null,
-  "no_sponsorship": false,
-  "postings": [],
-  "last_cycle_opened": "2025-09-08",
-  "company": "Radiant",
-  "tier": 4,
-  "status": "closed",
-  "last_cycle_basis": "Radiant Industries (El Segundo microreactor maker) posted 2027 New Graduate roles on this Ashby board; tracker first seen 2025-09-08",
-  "jobs_page": "https://jobs.ashbyhq.com/radiant-industries",
-  "jobs_spec": "ashby:radiant-industries",
-  "jobs_spec_basis": "tracker lead is a radiant-industries Ashby link; board lists 98 jobs in full and carries the company's own reactor roles",
-  "evidence": "Ashby full board (98) 2026-10-26: the 2027 New Graduate Software Engineer (El Segundo, published 2026-09-17) is gone: page in browser says 'Job not found' and it is not on the board. Remaining software roles are Senior Frontend and Principal Embedded.",
-  "confidence": "high"
+ "company": "Radiant",
+ "tier": 4,
+ "status": "closed",
+ "postings": [],
+ "dropped": [
+  {
+   "url": "https://jobs.ashbyhq.com/radiant-industries/1ec29cec-d18f-417d-adc6-31adda87c687",
+   "reason": "gone: jobs.py detail says NOT ON THE BOARD and it is not in the board list"
+  }
+ ],
+ "last_cycle_opened": "2025-09-08",
+ "last_cycle_basis": "Software Engineer – 2026 New Graduate, tracker first seen 2025-09-08",
+ "jobs_page": "https://jobs.ashbyhq.com/radiant-industries",
+ "jobs_spec": "ashby:radiant-industries",
+ "evidence": "Ashby full board (96) read 2026-11-02: the Software Engineer New Grad posting (first seen 2026-09-17, El Segundo) is gone. Remaining software roles are Senior Frontend and Principal Embedded.",
+ "confidence": "high",
+ "checked": "2026-11-02",
+ "excluded_reason": null,
+ "no_sponsorship": false
 }

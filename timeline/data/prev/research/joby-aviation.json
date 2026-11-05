@@ -1,16 +1,16 @@
 {
  "company": "Joby Aviation",
  "tier": 4,
- "checked": "2026-10-26",
  "status": "excluded",
  "postings": [],
  "dropped": [],
  "last_cycle_opened": null,
- "last_cycle_basis": "unknown; no new-grad SWE posting found",
+ "last_cycle_basis": "no new-grad SWE posting found",
  "excluded_reason": "us person / itar",
- "no_sponsorship": false,
  "jobs_page": "https://careers-jobyaviation.icims.com/jobs/intro",
  "jobs_spec": null,
- "evidence": "iCIMS list (175 links) fetched 2026-10-26. Only plausible entry SWE is Software Integration Engineer 5189 (2+ yrs, Santa Cruz), which says 'candidate must qualify as a \"US Person\" as defined by 22 C.F.R. 120.15'. Embedded SWE 5328 needs 3+ yrs (or master's + 1) and architect duties; other software roles senior.",
- "confidence": "medium"
+ "evidence": "iCIMS software keyword list (5 pages) fetched 2026-11-02: no entry-level SWE. The closest roles (Software Integration Engineer 5189, 2+ yrs; Autonomy UI Engineer 5398; GNC/flight research software) quote 'must qualify as a US Person as defined by 22 CFR' and 'US Person includes US Citizens, lawful permanent residents, refugees, or asylees'. Embedded SWE 5328 asks 3+ yrs or MS+1.",
+ "confidence": "medium",
+ "checked": "2026-11-02",
+ "no_sponsorship": false
 }

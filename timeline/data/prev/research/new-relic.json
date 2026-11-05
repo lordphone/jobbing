@@ -1,6 +1,7 @@
 {
   "company": "New Relic",
   "tier": 4,
+  "checked": "2026-11-02",
   "status": "open",
   "postings": [
     {
@@ -17,14 +18,18 @@
       "no_sponsorship": true
     }
   ],
+  "dropped": [
+    {
+      "url": "https://job-boards.greenhouse.io/newrelic/jobs/5390637008",
+      "reason": "gone: detail says NOT ON THE BOARD and it is absent from the full board list"
+    }
+  ],
   "last_cycle_opened": null,
   "last_cycle_basis": "no tracker history for New Relic",
+  "excluded_reason": null,
+  "no_sponsorship": false,
   "jobs_page": "https://job-boards.greenhouse.io/newrelic",
   "jobs_spec": "gh:newrelic",
-  "evidence": "Greenhouse board read in full (48) 2026-10-26: Associate Software Engineer- Infrastructure (Portland/Texas, first published 2026-07-21, API live) counted by title; says no visa sponsorship. Container Fabric and GTM AI Engineer are not entry.",
-  "confidence": "medium",
-  "checked": "2026-10-26",
-  "dropped": [],
-  "excluded_reason": null,
-  "no_sponsorship": false
+  "evidence": "Greenhouse full board (48) read 2026-11-02: Associate Software Engineer - Infrastructure live via API (updated 2026-10-30), counted by title, says visa sponsorship not available. Associate SWE Java posting 5390637008 still not on the board. Container Fabric SWE needs deep Kubernetes expertise, not entry.",
+  "confidence": "medium"
 }

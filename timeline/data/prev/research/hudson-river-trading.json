@@ -1,6 +1,7 @@
 {
  "company": "Hudson River Trading",
  "tier": 1,
+ "checked": "2026-11-02",
  "status": "open",
  "postings": [
   {
@@ -10,21 +11,20 @@
    "opened": "2026-07-13",
    "date_source": "greenhouse first_published",
    "deadline": null,
-   "grad_window": "eligible for full-time roles in 2027",
+   "grad_window": "2027 grads",
    "live_verified": "api",
    "level": "new-grad title",
    "level_basis": null,
    "no_sponsorship": false
   }
  ],
+ "dropped": [],
  "last_cycle_opened": "2025-10-30",
- "last_cycle_basis": "jobs.py history: Software Engineer \u2013 2026 Grads - C++ or Python (NYC, gh_jid=7053514) first seen 2025-10-30; lower job ID than Aug 2025 postings suggests earlier posting",
+ "last_cycle_basis": "jobs.py history: Software Engineer \u2013 2026 Grads - C++ or Python (NYC, gh_jid=7053514) first seen 2025-10-30",
+ "excluded_reason": null,
+ "no_sponsorship": false,
  "jobs_page": "https://job-boards.greenhouse.io/wehrtyou",
  "jobs_spec": "gh:wehrtyou",
- "evidence": "gh:wehrtyou full board (87) read 2026-10-26; SWE (C++ or Python) 2027 Grads live via Greenhouse API, no citizenship text. Left out: Junior Trading Systems Engineer (Linux ops), quant Algorithm Developer, trading support, hardware/DV, PhD, SWE C++/Python experienced roles (top-dev profile, $200K+).",
- "confidence": "high",
- "dropped": [],
- "checked": "2026-10-26",
- "excluded_reason": null,
- "no_sponsorship": false
+ "evidence": "gh:wehrtyou full board (84) read 2026-11-02; SWE (C++ or Python) 2027 Grads live via Greenhouse API (first_published 2026-07-13). Left out: Algorithm Developer (quant research), Junior Trading Systems/Support (2+ yrs Linux ops), hardware/DV, PhD, experienced SWE.",
+ "confidence": "high"
 }

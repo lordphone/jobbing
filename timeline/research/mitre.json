@@ -1,30 +1,31 @@
 {
-  "checked": "2026-10-27",
-  "postings": [
-    {
-      "title": "Software Engineer",
-      "url": "https://mitre.wd5.myworkdayjobs.com/MITRE/job/McLean-VA/Software-Engineer_R117614-1",
-      "location": "McLean, VA; Bedford, MA",
-      "opened": "2026-09-24",
-      "date_source": "workday startDate (cxs)",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "unlabeled",
-      "level_basis": "'early-career Software Engineer'; requires '0\u20132 years of relevant experience'; $86,000-$129,000; clearance required: None",
-      "no_sponsorship": false
-    }
-  ],
-  "dropped": [],
-  "last_cycle_opened": null,
-  "last_cycle_basis": "no tracker history for MITRE; no dated last-cycle posting found",
-  "excluded_reason": null,
-  "no_sponsorship": false,
-  "company": "MITRE",
-  "tier": 4,
-  "status": "open",
-  "jobs_page": "https://careers.mitre.org/us/en",
-  "jobs_spec": null,
-  "evidence": "Read careers.mitre.org Phenom index (195 jobs, all pages) 2026-10-27 and Workday detail. Software Engineer R117614 (early-career, 0-2 yrs, clearance None) live, counted. Associate cyber/modeler roles need US citizen; IC roles need TS/SCI; others senior.",
-  "confidence": "medium"
+ "company": "MITRE",
+ "postings": [
+  {
+   "title": "Software Engineer",
+   "url": "https://mitre.wd5.myworkdayjobs.com/MITRE/job/McLean-VA/Software-Engineer_R117614-1",
+   "location": "McLean, VA; Bedford, MA",
+   "opened": "2026-09-24",
+   "date_source": "workday startDate / careers page Posted Date",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "api",
+   "level": "unlabeled",
+   "level_basis": "early-career Software Engineer; requires 0-2 years of relevant experience; $86,000-$129,000; clearance required: None",
+   "no_sponsorship": false
+  }
+ ],
+ "dropped": [],
+ "last_cycle_opened": null,
+ "last_cycle_basis": null,
+ "excluded_reason": null,
+ "no_sponsorship": false,
+ "checked": "2026-11-03",
+ "tier": 4,
+ "status": "open",
+ "jobs_page": "https://careers.mitre.org/us/en",
+ "jobs_spec": null,
+ "jobs_spec_basis": "Workday MITRE list API returns 0 postings but job detail works; careers.mitre.org search renders in browser",
+ "evidence": "2026-11-03: R117614 Software Engineer (early-career, 0-2 yrs, clearance None) still live via Workday detail and shown first on careers.mitre.org 'software engineer' search (302 jobs). Other software titles on page 1 are Lead, Senior, Principal.",
+ "confidence": "medium"
 }

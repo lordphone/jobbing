@@ -1,17 +1,16 @@
 {
  "company": "First Citizens BancShares (Silicon Valley Bank, a division of First Citizens Bank)",
  "tier": 5,
- "checked": "2026-10-27",
  "status": "no_program_found",
  "postings": [],
- "dropped": [],
  "last_cycle_opened": null,
- "last_cycle_basis": "no this-cycle or last-cycle new-grad posting found",
- "excluded_reason": null,
- "no_sponsorship": false,
+ "last_cycle_basis": "none found; no tracker history",
  "jobs_page": "https://jobs.firstcitizens.com/jobs",
  "jobs_spec": null,
- "jobs_spec_basis": "Careers site uses Jibe API at jobs.firstcitizens.com/api/jobs; no jobs.py spec supported",
- "evidence": "Careers-site Jibe API 2026-10-27 (software, developer, engineer, graduate keyword searches, 345 jobs): software roles are Senior/Lead/II/III or Consultant. Data Engineer I - Data Platform (BS + 1 yr) is data engineering, not counted. Associate Development Program is banking; only 2027 interns otherwise. No entry SWE.",
- "confidence": "high"
+ "evidence": "Careers-site Jibe API read 2026-11-03 (software, developer, engineer searches): software roles are II/III/Lead/Senior/Consultant (Software Engineer Consultant needs 8 yrs). Data Engineer I (reqs 35893, 35896, 34622) is Snowflake/dbt analytics pipeline work, not counted. Interns are 2027 summer.",
+ "confidence": "medium",
+ "checked": "2026-11-03",
+ "dropped": [],
+ "excluded_reason": null,
+ "no_sponsorship": false
 }

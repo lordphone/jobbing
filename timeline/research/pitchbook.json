@@ -1,21 +1,31 @@
 {
-  "company": "PitchBook (Morningstar)",
-  "tier": 5,
-  "status": "closed",
-  "postings": [],
-  "dropped": [
-    {
-      "url": "https://morningstar.wd5.myworkdayjobs.com/morningstar/job/Chicago/Associate-Software-Engineer_REQ-058508-1",
-      "reason": "gone: absent from the Morningstar Workday board (full 166) and its keyword search on 2026-10-27; posting API returns 403"
-    }
-  ],
-  "last_cycle_opened": "2025-12-19",
-  "last_cycle_basis": "Tracker history: Associate Machine Learning Engineer (NYC, Seattle) first seen 2025-12-19; Morningstar Associate Software Engineer Chicago 2025-12-01",
-  "excluded_reason": null,
-  "no_sponsorship": false,
-  "jobs_page": "https://morningstar.wd5.myworkdayjobs.com/morningstar",
-  "jobs_spec": "wd:morningstar/wd5/morningstar",
-  "evidence": "Morningstar Workday full board (166) and gh:pitchbookdata (21) read 2026-10-27: no US/Toronto entry SWE. Chicago Associate SWE REQ-058508-1 still absent. Greenhouse ML Engineer (Seattle, 2026-10-15) needs 2+ yrs, guides junior engineers, paired with a Sr. posting; not counted.",
-  "confidence": "medium",
-  "checked": "2026-10-27"
+ "company": "PitchBook (Morningstar)",
+ "slug": "pitchbook",
+ "tier": 5,
+ "status": "leftover_2026",
+ "postings": [
+  {
+   "title": "Morningstar Development Program (MDP): Associate Software Engineer (Central Tech AI)",
+   "url": "https://morningstar.wd5.myworkdayjobs.com/morningstar/job/Chicago/Associate-Software-Engineer--Central-Tech-AI-_REQ-059108",
+   "location": "Chicago, IL",
+   "opened": "2026-10-30",
+   "date_source": "workday startDate",
+   "deadline": "2026-11-09",
+   "grad_window": "graduating by June 2026 or completed degree; start 2027-01-11",
+   "live_verified": "api",
+   "level": "new-grad title",
+   "level_basis": "MDP Associate Software Engineer; accepting applicants graduating in 2026",
+   "no_sponsorship": false
+  }
+ ],
+ "dropped": [],
+ "last_cycle_opened": "2025-12-19",
+ "last_cycle_basis": "Tracker history: Associate Machine Learning Engineer (NYC, Seattle) first seen 2025-12-19; Morningstar Associate Software Engineer Chicago 2025-12-01",
+ "excluded_reason": null,
+ "no_sponsorship": false,
+ "jobs_page": "https://morningstar.wd5.myworkdayjobs.com/morningstar",
+ "jobs_spec": "wd:morningstar/wd5/morningstar",
+ "evidence": "Only 2026-cycle leftover live: Morningstar Workday (166, full) MDP Associate SWE Chicago (apply by 2026-11-09) is for applicants graduating by June 2026. gh:pitchbookdata (23) ML Engineer Seattle asks 2+ yrs and guiding juniors, left out. Checked 2026-11-03.",
+ "confidence": "medium",
+ "checked": "2026-11-03"
 }

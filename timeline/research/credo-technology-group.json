@@ -1,31 +1,21 @@
 {
   "company": "Credo Technology Group",
   "tier": 4,
-  "checked": "2026-10-27",
-  "status": "open",
-  "postings": [
+  "checked": "2026-11-03",
+  "status": "closed",
+  "postings": [],
+  "dropped": [
     {
-      "title": "Software Engineer (Corporate Strategy, internal AI automation)",
       "url": "https://credo.careers.hibob.com/jobs/216f785c-669d-49de-a525-59625ef475ea",
-      "location": "San Jose, CA",
-      "opened": "2026-09-04",
-      "date_source": "hibob job-ad publishedAt",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "unlabeled",
-      "level_basis": "Requires \"2+ years writing production software\"; Bachelor's; $100,000-$135,000; no lead or mentor duties. Borderline.",
-      "no_sponsorship": false
+      "reason": "gone: no longer in the HiBob job-ad list (29 jobs) on 2026-11-03"
     }
   ],
-  "dropped": [],
   "last_cycle_opened": null,
   "last_cycle_basis": "no new-grad SWE found",
   "excluded_reason": null,
   "no_sponsorship": false,
   "jobs_page": "https://credosemi.com/about-credo/careers/",
   "jobs_spec": null,
-  "evidence": "HiBob job-ad API (36 jobs) 2026-10-27: only counted role is San Jose Software Engineer (internal AI automation), still listed live, requires 2+ yrs, $100-135K, embedded with business teams, no lead or mentor duties. Borderline unlabeled, kept per prior run. Other software roles are Senior Staff or Field Application Engineer.",
-  "confidence": "low",
-  "jobs_spec_basis": "Careers page is HiBob; public JSON at credo.careers.hibob.com/api/job-ad (header companyidentifier: credo) lists all jobs"
+  "evidence": "HiBob job-ad API (29 jobs) 2026-11-03: the Software Engineer (internal AI automation, 2+ yrs, borderline) counted earlier is still absent. Only software role is Senior Staff; others are hardware, design, application, test, IT or business.",
+  "confidence": "medium"
 }

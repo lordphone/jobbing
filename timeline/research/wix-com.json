@@ -1,16 +1,16 @@
 {
  "company": "Wix.com",
  "tier": 4,
- "status": "no_program_found",
+ "postings": [],
+ "dropped": [],
  "last_cycle_opened": null,
- "last_cycle_basis": "no first-party evidence of a US or Canada new-grad program; early-talent programs are Tel Aviv and Vilnius",
+ "last_cycle_basis": "none found",
+ "excluded_reason": null,
+ "no_sponsorship": false,
  "jobs_page": "https://careers.wix.com/positions",
  "jobs_spec": null,
- "evidence": "Browser pane unavailable 2026-10-27 (tab cap); positions page is JS-only. Web search shows only Tel Aviv, Kyiv and Vilnius entry-level roles. Kept 2026-10-26 browser read: 84 positions, no US/Canada entry-level engineering.",
- "confidence": "medium",
- "checked": "2026-10-27",
- "dropped": [],
- "postings": [],
- "excluded_reason": null,
- "no_sponsorship": false
+ "status": "no_program_found",
+ "confidence": "low",
+ "evidence": "careers.wix.com/positions is client-rendered; browser pane unavailable (tab cap) on 2026-11-03 so list not re-read. Prior run (2026-11-02) read all 83 positions: US roles sales/marketing/care plus DeviantArt SRE; engineering in Tel Aviv, Vilnius, Kyiv. Web search found only a Vilnius SWE internship and NY solutions/frontend roles, no new-grad SWE.",
+ "checked": "2026-11-03"
 }

@@ -1,25 +1,21 @@
 {
-  "company": "BCG X",
-  "tier": 5,
-  "checked": "2026-10-27",
-  "status": "closed",
-  "postings": [],
-  "dropped": [
-    {
-      "url": "https://careers.bcg.com/global/en/job/59067",
-      "reason": "gone: HTTP 410"
-    },
-    {
-      "url": "https://careers.bcg.com/global/en/job/59461",
-      "reason": "gone: page says the job has been filled"
-    }
-  ],
-  "last_cycle_opened": "2025-11-24",
-  "last_cycle_basis": "tracker: BCG X 'AI Engineer' (general, Boston/Seattle/SF etc.) first seen 2025-11-24, https://careers.bcg.com/global/en/job/55995",
-  "excluded_reason": null,
-  "no_sponsorship": false,
-  "jobs_page": "https://careers.bcg.com/global/en/search-results",
-  "jobs_spec": null,
-  "evidence": "Phenom widgets API search 2026-10-27 (engineer, software, AI engineer, campus): campus Forward Deployed AI Engineer 59067 (posted 2026-08-19) returns HTTP 410. FDE 59461 (Sep 22) page says filled. Only live campus FDE roles are Internships; others are senior/manager.",
-  "confidence": "medium"
+ "company": "BCG X",
+ "tier": 5,
+ "checked": "2026-11-03",
+ "status": "closed",
+ "postings": [],
+ "dropped": [
+  {
+   "url": "https://careers.bcg.com/global/en/job/59461",
+   "reason": "gone: page loads with no description or Apply; experienced-level FDE AI Engineer, no entry label"
+  }
+ ],
+ "last_cycle_opened": "2025-11-24",
+ "last_cycle_basis": "tracker 2025-11-24: BCG X AI Engineer, https://careers.bcg.com/global/en/job/55995 (not first-party)",
+ "excluded_reason": null,
+ "no_sponsorship": false,
+ "jobs_page": "https://careers.bcg.com/global/en/search-results",
+ "jobs_spec": null,
+ "evidence": "Phenom widgets API (8 keyword searches, US/Canada) 2026-11-03: only campus BCG X roles are FDE AI Engineer/Scientist internships. FDE AI Engineer 59461 still in search but page has no description or Apply. No live entry SWE.",
+ "confidence": "medium"
 }

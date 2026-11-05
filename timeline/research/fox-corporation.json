@@ -1,16 +1,21 @@
 {
  "company": "Fox Corporation",
  "tier": 5,
- "checked": "2026-10-27",
  "status": "closed",
- "postings": [],
- "dropped": [],
+ "dropped": [
+  {
+   "url": "https://fox.wd1.myworkdayjobs.com/Domestic/job/New-York-New-York-USA/Machine-Learning-Engineer-I_R50033154",
+   "reason": "gone: not on Workday board read 2026-11-03 (321 postings, full)"
+  }
+ ],
  "last_cycle_opened": "2025-09-03",
  "last_cycle_basis": "tracker first seen 2025-09-03: Software Engineer I - Android, Ohio (fox.wd1.myworkdayjobs.com/Domestic/job/Blue-Ash-Ohio-USA/Software-Engineer-I--Android_R50029814)",
- "excluded_reason": null,
- "no_sponsorship": false,
  "jobs_page": "https://fox.wd1.myworkdayjobs.com/Domestic",
  "jobs_spec": "wd:fox/wd1/Domestic",
- "evidence": "Workday full board 2026-10-27 (318): no US entry SWE; only Staff Backend SWE, Staff iOS, Director roles, interns, Bengaluru ML. This-cycle Machine Learning Engineer I NYC (R50033154, first seen 2026-07-21) is not on the board. Closed.",
- "confidence": "medium"
+ "evidence": "Workday full board (321) read 2026-11-03. New Software Engineer II (LA/NY, ad tech) is 'mid-level', 2+ yrs, so not entry-level. Software Developer LA needs Salesforce AI experience. This-cycle ML Engineer I gone. Closed.",
+ "confidence": "medium",
+ "checked": "2026-11-03",
+ "postings": [],
+ "no_sponsorship": false,
+ "excluded_reason": null
 }

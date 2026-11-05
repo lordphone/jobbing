@@ -1,16 +1,30 @@
 {
- "postings": [],
- "dropped": [],
- "excluded_reason": null,
- "no_sponsorship": false,
- "checked": "2026-10-27",
- "company": "Ideogram",
- "tier": 3,
- "status": "no_program_found",
- "last_cycle_opened": "2026-01-11",
- "last_cycle_basis": "Tracker first seen 'Software Engineer - ML Data Infrastructure' Toronto/NYC, unlabeled, now off the board",
- "jobs_page": "https://jobs.ashbyhq.com/ideogram",
- "jobs_spec": "ashby:ideogram",
- "evidence": "Ashby board (3, full) 2026-10-27 plus posting API: Applied Machine Learning (Toronto) asks 1+ yrs shipping ML products and to lead 0-to-1 projects, so not clearly entry-level; left out. Creative Technologist is not SWE. Other is sales.",
- "confidence": "medium"
+  "company": "Ideogram",
+  "tier": 3,
+  "status": "open",
+  "postings": [
+    {
+      "title": "Applied Machine Learning",
+      "url": "https://jobs.ashbyhq.com/ideogram/66610ff2-a888-44cf-b6cb-fd0116949697",
+      "location": "Toronto, ON, Canada",
+      "opened": "2026-07-06",
+      "date_source": "ashby publishedAt",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "requires '1+ years of building and shipping ML products'; no senior level in title",
+      "no_sponsorship": false
+    }
+  ],
+  "last_cycle_opened": "2026-01-11",
+  "last_cycle_basis": "Tracker first seen 'Software Engineer - ML Data Infrastructure' Toronto/NYC, unlabeled, now off the board",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://jobs.ashbyhq.com/ideogram",
+  "jobs_spec": "ashby:ideogram",
+  "evidence": "Ashby board (4, full) 2026-11-03: Applied Machine Learning (Toronto) listed and live via API, requires 1+ yrs, no senior title; borderline but kept per earlier run. Creative Technologist, BDR and Account Executive are not SWE.",
+  "confidence": "medium",
+  "checked": "2026-11-03",
+  "dropped": []
 }

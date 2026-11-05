@@ -1,17 +1,21 @@
 {
- "company": "DigiCert",
- "tier": 5,
- "status": "closed",
- "last_cycle_opened": "2024-12-20",
- "last_cycle_basis": "No posting in 2025-07 to 2026-01; earlier Junior Software Engineer (Remote USA) first seen 2024-12-20 per jobs.py history",
- "jobs_page": "https://job-boards.greenhouse.io/digicert",
- "jobs_spec": "gh:digicert",
- "evidence": "Greenhouse full board (48) 2026-10-27: only entry SWE is Bangalore (non-US). This-cycle Associate Backend Engineer (Sunnyvale, gh_jid 8637536002, first seen 2026-07-21) returns 404 on the Greenhouse API and is off the board: closed.",
- "confidence": "medium",
- "postings": [],
- "dropped": [],
- "checked": "2026-10-27",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_spec_basis": "saved board confirmed"
+  "company": "DigiCert",
+  "tier": 5,
+  "status": "closed",
+  "dropped": [
+    {
+      "url": "https://www.digicert.com/careers/?gh_jid=8637536002",
+      "reason": "gone: Associate Backend Engineer (Sunnyvale, opened 2026-07-21) returns 404 from the Greenhouse job API and is not on the board"
+    }
+  ],
+  "last_cycle_opened": "2024-12-20",
+  "last_cycle_basis": "tracker first seen 2024-12-20 'Junior Software Engineer' (2 yrs ago); this cycle's Associate Backend Engineer first seen 2026-07-21",
+  "jobs_page": "https://www.digicert.com/careers/",
+  "jobs_spec": "gh:digicert",
+  "evidence": "Greenhouse full board (48) 2026-11-03: only entry SWEs are Bangalore and Cape Town (non-US). This-cycle Associate Backend Engineer (Sunnyvale, 8637536002, 2026-07-21) is gone (API 404). US DevOps Engineer (Herndon) is not SWE.",
+  "confidence": "high",
+  "checked": "2026-11-03",
+  "postings": [],
+  "excluded_reason": null,
+  "no_sponsorship": false
 }

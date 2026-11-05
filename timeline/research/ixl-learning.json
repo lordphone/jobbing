@@ -1,7 +1,6 @@
 {
   "company": "IXL Learning",
   "tier": 4,
-  "checked": "2026-10-27",
   "status": "open",
   "postings": [
     {
@@ -9,35 +8,32 @@
       "url": "https://www.ixl.com/company/jobs?gh_jid=8862043002",
       "location": "San Mateo, CA",
       "opened": "2026-08-31",
-      "date_source": "greenhouse first_published (reposted 2026-10-07; earlier link first published 2026-08-31 per prior check)",
+      "date_source": "greenhouse first_published 2026-10-07 (repost); earlier link first published 2026-08-31 per prior check",
       "deadline": null,
       "grad_window": null,
       "live_verified": "api",
       "level": "new-grad title",
-      "level_basis": null,
-      "no_sponsorship": false
-    },
-    {
-      "title": "Software Engineer, New Grad",
-      "url": "https://www.ixl.com/company/jobs?gh_jid=8862049002",
-      "location": "Raleigh, NC",
-      "opened": "2026-08-31",
-      "date_source": "greenhouse first_published (reposted 2026-10-07; earlier link first published 2026-08-31 per prior check)",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "new-grad title",
-      "level_basis": null,
+      "level_basis": "title 'Software Engineer, New Grad'; asks Bachelor's or advanced degree, no years; H1B sponsorship available",
       "no_sponsorship": false
     }
   ],
-  "dropped": [],
+  "dropped": [
+    {
+      "url": "https://www.ixl.com/company/jobs?gh_jid=8862049002",
+      "reason": "gone: Greenhouse API job endpoint returns 404 and it is not on the 114-posting board"
+    },
+    {
+      "url": "https://www.ixl.com/company/jobs?gh_jid=8895549002",
+      "reason": "ruled out: San Mateo Software Engineer requires '3+ years of experience in software engineering'"
+    }
+  ],
   "last_cycle_opened": "2025-08-20",
   "last_cycle_basis": "tracker history: Software Engineer - New Grad, Raleigh NC and San Mateo CA, first seen 2025-08-20",
   "excluded_reason": null,
   "no_sponsorship": false,
   "jobs_page": "https://job-boards.greenhouse.io/ixllearning",
   "jobs_spec": "gh:ixllearning",
-  "evidence": "gh:ixllearning full board (119) and Greenhouse API 2026-10-27: two Software Engineer, New Grad postings (San Mateo, Raleigh) live, republished 2026-10-07 (earlier link 2026-08-31 kept), H1B sponsorship available. Other Software Engineer roles ask 3+ yrs; APM New Grad is not SWE.",
-  "confidence": "high"
+  "evidence": "gh:ixllearning full board (114) read 2026-11-03; San Mateo Software Engineer, New Grad live via API (H1B sponsorship available). Other SWE postings require 3+ years. Raleigh new grad posting gone.",
+  "confidence": "high",
+  "checked": "2026-11-03"
 }

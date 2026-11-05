@@ -1,7 +1,4 @@
 {
-  "company": "Dell",
-  "tier": 5,
-  "status": "open",
   "postings": [
     {
       "title": "Software Engineer 1 - IT (IT Development Program, AI-Native Software Engineer)",
@@ -13,18 +10,21 @@
       "grad_window": "Graduating Dec 2026 or May 2027",
       "live_verified": "api",
       "level": "new-grad title",
-      "level_basis": null,
+      "level_basis": "Campus requisition: 'Software Engineer 1', ITDP, recent graduates, grad Dec 2026 or May 2027",
       "no_sponsorship": false
     }
   ],
+  "dropped": [],
+  "no_sponsorship": false,
+  "excluded_reason": null,
   "last_cycle_opened": "2025-11-03",
   "last_cycle_basis": "jobs.py history: Software Engineer 1, Round Rock TX, first seen 2025-11-03 (also SWE Rotation Programs 2025-11-05)",
-  "excluded_reason": null,
-  "no_sponsorship": false,
+  "checked": "2026-11-02",
+  "company": "Dell",
+  "tier": 5,
+  "status": "open",
   "jobs_page": "https://iawmqy.fa.ocs.oraclecloud.com",
   "jobs_spec": "oracle:iawmqy.fa.ocs.oraclecloud.com/298784",
-  "evidence": "Oracle list (502, full) 2026-10-26 omits req 298784, but detail API returns it: Software Engineer 1 - IT, ITDP AI-Native SWE, Round Rock TX, grad Dec 2026 or May 2027. Other US software roles are SWE 2 or senior; Associate Systems Engineer is systems, not counted.",
-  "confidence": "medium",
-  "checked": "2026-10-26",
-  "dropped": []
+  "evidence": "Oracle list (460, full) 2026-11-02 omits req 298784, but the detail API still returns the full ITDP Software Engineer 1 description (grad Dec 2026/May 2027), kept. Other US software/AI roles are 5+ yrs, hardware, test, or interns; Taiwan 2027 campus roles are non-US.",
+  "confidence": "medium"
 }

@@ -1,32 +1,9 @@
 {
-  "checked": "2026-10-26",
+  "company": "Lowe's",
+  "tier": 5,
+  "checked": "2026-11-02",
+  "status": "open",
   "postings": [
-    {
-      "title": "Associate Software Engineer - Launchpad",
-      "url": "https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Lowes-Charlotte-Technology-Hub-3505/Associate-Software-Engineer---Launchpad_JR-02641559",
-      "location": "Charlotte, NC",
-      "opened": "2026-09-13",
-      "date_source": "tracker first seen (workday startDate 2026-09-14)",
-      "deadline": null,
-      "grad_window": "start date Jan 25, 2027",
-      "live_verified": "api",
-      "level": "new-grad title",
-      "level_basis": null,
-      "no_sponsorship": false
-    },
-    {
-      "title": "Associate Data Engineering - Launchpad",
-      "url": "https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Lowes-Charlotte-Technology-Hub-3505/Associate-Data-Engineering---Launchpad_JR-02641572",
-      "location": "Charlotte, NC",
-      "opened": "2026-09-13",
-      "date_source": "tracker first seen (workday startDate 2026-09-14)",
-      "deadline": null,
-      "grad_window": "start date Jan 25, 2027",
-      "live_verified": "api",
-      "level": "new-grad title",
-      "level_basis": null,
-      "no_sponsorship": false
-    },
     {
       "title": "Frontend Software Engineer - Frameworks & Dev Platforms",
       "url": "https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Lowes-Charlotte-Technology-Hub-3505/Software-Engineer_JR-02671814",
@@ -38,19 +15,6 @@
       "live_verified": "api",
       "level": "unlabeled",
       "level_basis": "Requires '2 years of experience in software development'; no leading or mentoring duties; owns medium-sized features",
-      "no_sponsorship": false
-    },
-    {
-      "title": "Software Engineer - ML",
-      "url": "https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Lowes-Charlotte-Technology-Hub-3505/Software-Engineer---AI_JR-02585888",
-      "location": "Charlotte, NC",
-      "opened": "2026-10-15",
-      "date_source": "workday startDate",
-      "deadline": "2026-10-30",
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "unlabeled",
-      "level_basis": "Minimum '2 years of experience' in software development; no senior duties or level in title",
       "no_sponsorship": false
     },
     {
@@ -67,21 +31,13 @@
       "no_sponsorship": false
     }
   ],
-  "dropped": [
-    {
-      "url": "https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Lowes-Charlotte-Technology-Hub-3505/Software-Engineer-Platform-Engineering---Kubernetes_JR-02671857",
-      "reason": "gone: browser page says 'The page you are looking for doesn't exist', Workday search returns none, deadline 2026-10-24 passed"
-    }
-  ],
+  "dropped": [],
   "last_cycle_opened": "2026-03-20",
   "last_cycle_basis": "tracker first seen: Associate Software Engineer, Charlotte NC (Workday, closed); spring opening",
   "excluded_reason": null,
   "no_sponsorship": false,
-  "company": "Lowe's",
-  "tier": 5,
-  "status": "open",
   "jobs_page": "https://lowes.wd5.myworkdayjobs.com/LWS_External_CS",
   "jobs_spec": "wd:lowes/wd5/LWS_External_CS",
-  "evidence": "Workday search-only board (2200 listed of 12674) and detail via API 2026-10-26: Launchpad ASE and Data Eng (start Jan 2027) live; Frontend, ML and LCE SWE need 2 yrs, no senior duties (kept). Kubernetes SWE now gone.",
+  "evidence": "Workday search-only board (12.7k) searched 2026-11-02: Frontend SWE (2 yrs) and SWE LCE (2+ yrs) still listed, no senior duties; both re-read via API. IAM Engineer (security) left out as unclear.",
   "confidence": "medium"
 }

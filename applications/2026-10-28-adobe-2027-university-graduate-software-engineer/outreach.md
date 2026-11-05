@@ -18,3 +18,4 @@ Hi [Name]! I'm at CMU for my master's and applying for Adobe's 2027 University G
 
 | Name | Link | Type | Sent | Status | Notes |
 |------|------|------|------|--------|-------|
+| Sarah Wang | https://www.linkedin.com/in/ACoAADCPZmsBhfsOuvHm4oreASrYKWTalYb9KjI | — | 10-28 | replied | asked for posting link and resume |

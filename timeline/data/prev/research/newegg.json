@@ -1,16 +1,17 @@
 {
-  "checked": "2026-10-26",
+  "status": "not_yet",
+  "evidence": "ADP career site searched in browser 2026-11-02: keyword 'engineer' returns only legal/sales roles, 'developer' returns only Business System Developer (experienced). Newegg Early Career Talent Program is a generic cross-BU program with no software-engineering duties, not counted. No entry SWE posting.",
+  "confidence": "medium",
+  "company": "Newegg",
+  "tier": 5,
+  "checked": "2026-11-02",
   "postings": [],
   "dropped": [],
   "last_cycle_opened": null,
-  "last_cycle_basis": "none found",
+  "last_cycle_basis": null,
   "excluded_reason": null,
   "no_sponsorship": false,
-  "company": "Newegg",
-  "tier": 5,
-  "status": "not_yet",
   "jobs_page": "https://myjobs.adp.com/newegg/?c=2176407&d=ExternalCareerSite",
   "jobs_spec": null,
-  "evidence": "ADP board read in browser via its job-requisitions API 2026-10-26 (26 reqs, full): only tech roles are Business System Developer (Ontario, 'proven experience', posted 2025-09) and the multi-department Early Career Talent Program (Diamond Bar, posted 2026-06-02, grads by Dec 2026, not SWE-specific). No entry-level SWE posting.",
-  "confidence": "medium"
+  "jobs_spec_basis": "no API board; ADP career site read in browser"
 }

@@ -1,16 +1,21 @@
 {
   "company": "1X Technologies",
   "tier": 3,
-  "status": "no_program_found",
+  "checked": "2026-11-03",
+  "status": "closed",
   "postings": [],
-  "dropped": [],
+  "dropped": [
+    {
+      "url": "https://jobs.ashbyhq.com/1x/6d41e7c8-75c3-4f54-8a76-5abbb3569341",
+      "reason": "gone: not on Ashby board, posting page returns 404"
+    }
+  ],
   "last_cycle_opened": null,
-  "last_cycle_basis": "no tracker or page history found",
+  "last_cycle_basis": "no tracker history",
   "excluded_reason": null,
   "no_sponsorship": false,
   "jobs_page": "https://jobs.ashbyhq.com/1x",
   "jobs_spec": "ashby:1x",
-  "evidence": "Ashby full board (104) read and screened 2026-10-27. SWE roles ask 5+/10+ yrs or pay $200K+ with no entry signal; rest hardware/manufacturing. AI Residency (San Carlos, fixed term) is a residency, not counted.",
-  "confidence": "high",
-  "checked": "2026-10-27"
+  "evidence": "Ashby full board (100) re-read 2026-11-03. Research Engineer, Robot Learning is gone: not on board, page returns 404. Software Engineer Backend asks 10+ yrs; AI Residency is fixed-term, not counted.",
+  "confidence": "medium"
 }

@@ -1,6 +1,7 @@
 {
   "company": "SpaceXAI (xAI)",
   "tier": 1,
+  "checked": "2026-11-02",
   "status": "open",
   "postings": [
     {
@@ -13,32 +14,22 @@
       "grad_window": null,
       "live_verified": "api",
       "level": "unlabeled",
-      "level_basis": "'early-career engineers can take on real ownership'; no years asked",
-      "no_sponsorship": false
-    },
-    {
-      "title": "Software Engineer - Evals",
-      "url": "https://job-boards.greenhouse.io/xai/jobs/5188230007",
-      "location": "Palo Alto, CA",
-      "opened": "2026-07-22",
-      "date_source": "greenhouse first_published",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "unlabeled",
-      "level_basis": "'We are open to all levels from new grads to senior engineers' (also lists 3+ years actively writing code); $175,000-$275,000",
+      "level_basis": "'early-career engineers can take on real ownership'; basic qualifications list only experience through internships, projects, research or open-source; no years",
       "no_sponsorship": false
     }
   ],
-  "dropped": [],
+  "dropped": [
+    {
+      "url": "https://job-boards.greenhouse.io/xai/jobs/5188230007",
+      "reason": "ruled out: BASIC QUALIFICATIONS: 3+ years of experience actively writing code"
+    }
+  ],
   "last_cycle_opened": "2025-07-20",
-  "last_cycle_basis": "jobs.py history / tracker first-seen for xAI software roles, 2025-07 (trackers, not first-party)",
+  "last_cycle_basis": "tracker first seen 2025-07-20",
   "excluded_reason": null,
   "no_sponsorship": false,
   "jobs_page": "https://x.ai/careers/open-roles",
   "jobs_spec": "gh:xai",
-  "jobs_spec_basis": "x.ai/careers open roles page links every job to gh:xai",
-  "evidence": "gh:xai full board (304) read and screened 2026-10-26; Ads Product SWE (early-career, no years) and Evals SWE (open to new grads, also 3+ yrs, borderline, kept) both live via API. Other SWE/MTS roles ask 2+ to 7+ yrs or none stated; internships excluded.",
-  "confidence": "medium",
-  "checked": "2026-10-26"
+  "evidence": "gh:xai full board (~310) screened 2026-11-02. Ads Product SWE is explicitly early-career with no years, live via API. Evals SWE needs 3+ yrs, dropped. Other SWE roles list no years but read mid/senior (pay to $440K), left out.",
+  "confidence": "medium"
 }

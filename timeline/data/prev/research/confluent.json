@@ -1,21 +1,16 @@
 {
   "company": "Confluent",
   "tier": 3,
-  "status": "closed",
+  "checked": "2026-11-02",
+  "status": "no_program_found",
   "postings": [],
-  "dropped": [
-    {
-      "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=131290",
-      "reason": "gone: not in the IBM careers search index (confluent keyword, 90 hits) 2026-10-26; page redirected home on 2026-10-23"
-    }
-  ],
+  "dropped": [],
   "last_cycle_opened": null,
   "last_cycle_basis": "tracker: 'New Grad 2025: Software Engineer' 2024-07-31 (two cycles ago); nothing in 2025-07..2026-01 window",
   "excluded_reason": null,
   "no_sponsorship": false,
   "jobs_page": "https://www.ibm.com/careers/search?q=confluent",
   "jobs_spec": null,
-  "evidence": "IBM careers search API (confluent keyword, 90 hits) 2026-10-26: US/Canada Confluent roles are Senior/Staff/Principal/Senior II. Software Developer - Cloud Platform (Canada, Entry Level, jobId 131290, listed 2026-10-07) still absent from the index. No entry-level Confluent SWE live.",
-  "confidence": "medium",
-  "checked": "2026-10-26"
+  "evidence": "Confluent posts on IBM careers; IBM careers search 'confluent' (89 items) read in browser 2026-11-02: software roles are Senior/Staff/Principal or India/UK/Germany. No entry-level Confluent SWE this or last cycle (last new grad 2024-07).",
+  "confidence": "medium"
 }

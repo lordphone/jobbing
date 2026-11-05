@@ -2,20 +2,15 @@
   "company": "Interactive Brokers",
   "tier": 4,
   "status": "closed",
-  "dropped": [
-    {
-      "url": "https://jobs.dayforcehcm.com/en-US/ibgllc/CANDIDATEPORTAL/jobs/2701",
-      "reason": "gone: page 2026-10-27 shows 'This job posting is no longer available' and the posting is absent from the full 185-job list"
-    }
-  ],
+  "postings": [],
+  "dropped": [],
   "last_cycle_opened": null,
-  "last_cycle_basis": "Nothing dated found; hires entry developers ad hoc.",
+  "last_cycle_basis": "nothing dated found; hires entry developers ad hoc",
+  "excluded_reason": null,
+  "no_sponsorship": false,
   "jobs_page": "https://jobs.dayforcehcm.com/en-US/ibgllc/CANDIDATEPORTAL",
   "jobs_spec": null,
-  "evidence": "Dayforce board paged in full 2026-10-27 (185 jobs). Software Engineer - Compliance Tech (1-2 yrs, posted 10-21) now says no longer available and is not listed. Remaining US SWE roles are III/Senior or ask 3-5+ yrs. Was open 10-26.",
-  "confidence": "medium",
-  "checked": "2026-10-27",
-  "postings": [],
-  "excluded_reason": null,
-  "no_sponsorship": false
+  "evidence": "Dayforce board is JS-only; browser pane unavailable (tab cap) and API 403 on 2026-11-03. Carried from 2026-11-02 browser read: US engineering roles are III/Sr/Senior, entry roles non-software analysts; earlier posting gone. Web search found no 2027 new-grad SWE posting; old Greenhouse boards 404.",
+  "confidence": "low",
+  "checked": "2026-11-03"
 }

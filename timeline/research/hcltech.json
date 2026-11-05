@@ -1,16 +1,16 @@
 {
   "company": "HCLTech",
   "tier": 5,
-  "checked": "2026-10-27",
-  "status": "no_program_found",
+  "status": "unknown",
+  "last_cycle_basis": "no US SWE new-grad history found (jobs.py history empty)",
+  "jobs_page": "https://careers.hcltech.com/search/?locationsearch=United+States",
+  "jobs_spec": null,
+  "evidence": "careers.hcltech.com (SuccessFactors) renders results with JavaScript: HTTP search and job pages carry no job data or location, sitemap lists ~15k jobs (Campus-* reqs have no location), hcltech.com/en-us/career-opportunities is 404, and the browser pane was unavailable (tab cap) on 2026-11-03. US list could not be read. Retry in browser.",
+  "confidence": "low",
+  "checked": "2026-11-03",
   "postings": [],
   "dropped": [],
   "last_cycle_opened": null,
-  "last_cycle_basis": "no US SWE new-grad history found",
   "excluded_reason": null,
-  "no_sponsorship": false,
-  "jobs_page": "https://careers.hcltech.com/search/?locationsearch=United+States",
-  "jobs_spec": null,
-  "evidence": "careers.hcltech.com search is JS-only and returned no US results; sitemap (15227 jobs) campus/early-career titles carry no location. Entry titles sampled earlier were India/Malaysia. No US entry SWE found; US list could not be filtered, so low confidence.",
-  "confidence": "low"
+  "no_sponsorship": false
 }

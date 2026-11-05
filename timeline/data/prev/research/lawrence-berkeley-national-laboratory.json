@@ -1,21 +1,16 @@
 {
   "company": "Lawrence Berkeley National Laboratory (Berkeley Lab)",
   "tier": 4,
-  "checked": "2026-10-26",
   "status": "closed",
   "postings": [],
-  "dropped": [
-    {
-      "url": "https://lbl.taleo.net/careersection/5/jobdetail.ftl?job=107332",
-      "reason": "gone: detail page says 'The job is no longer available' and it is not in the 76-job list"
-    }
-  ],
+  "dropped": [],
   "last_cycle_opened": "2025-10-07",
   "last_cycle_basis": "Tracker first seen: Controls Software Engineer, Berkeley CA (https://lbl.taleo.net/careersection/5/jobdetail.ftl?job=104583)",
   "excluded_reason": null,
   "no_sponsorship": false,
   "jobs_page": "https://lbl.taleo.net/careersection/5/jobsearch.ftl?searchType=1&lang=en",
   "jobs_spec": null,
-  "evidence": "Taleo list (all ~76) read through its JSON search 2026-10-26: no Software Engineer title. Controls Software Engineer 107332 (open 2026-08-18) no longer listed or available. Network Automation, Beamline Controls, HPC platform roles need 5+ yrs.",
-  "confidence": "medium"
+  "evidence": "Taleo job list (75, 73 titles read) in browser 2026-11-02: software titles are Quantum Simulations Software Developer, Network Automation Engineer, Group Lead, HPC Platform Engineer, all experienced. Controls Software Engineer 107332 (opened 2026-08-18) still absent; no entry-level SWE live.",
+  "confidence": "medium",
+  "checked": "2026-11-02"
 }

@@ -1,16 +1,17 @@
 {
  "company": "Ericsson",
  "tier": 5,
- "checked": "2026-10-26",
- "status": "closed",
+ "status": "no_program_found",
  "last_cycle_opened": null,
- "last_cycle_basis": "no tracker history; none found",
+ "last_cycle_basis": "none found",
  "jobs_page": "https://jobs.ericsson.com/careers",
  "jobs_spec": "eightfold:jobs.ericsson.com/ericsson.com",
- "evidence": "Eightfold board 2026-10-26 (104 US) read, postings opened via apply API. Early Career roles are RF (RAN optimization, 2 yrs desired) and Integration Engineer (Plano, 2+ yrs cloud integration), network deployment work not SWE. Baseband test is test; others need 2-8 or 5+ yrs. Earlier entry SWE-type posting gone, so closed. Postings say no sponsorship.",
+ "jobs_spec_basis": "board reachable again 2026-11-02 (prior 403); saved spec kept",
+ "evidence": "Eightfold US board (89, full) read 2026-11-02, postings opened via apply API. Early Career roles are RF Network Performance and Automation (RF-focused), Integration Engineer (5G core cloud deployment, 2+ yrs, network ops) and Engineer II Svcs RF: not software roles. Other eng roles are senior, ASIC, test or support.",
  "confidence": "medium",
- "no_sponsorship": true,
  "postings": [],
  "dropped": [],
- "excluded_reason": null
+ "excluded_reason": null,
+ "no_sponsorship": false,
+ "checked": "2026-11-02"
 }

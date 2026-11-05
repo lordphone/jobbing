@@ -1,6 +1,6 @@
 # Company List
 
-1870 companies.
+1942 companies.
 
 A company owned by another company gets its own entry if it hires under its own name, like Tinder, Slack, Twitch, X, or Hulu. Only merge entries that are the same company listed twice.
 
@@ -368,7 +368,7 @@ Tiers rank how much a new-grad offer is worth having: how hard it is to get, how
 - Rockstar Games
 - Pixar Animation Studios
 
-## 4. Solid (583)
+## 4. Solid (617)
 
 ### FAANG+ / Big Tech
 
@@ -437,6 +437,13 @@ Tiers rank how much a new-grad offer is worth having: how hard it is to get, how
 - InstaLILY
 - Netic
 - Lightfield
+- Goaly
+- Hive
+- Magical
+- Raydar
+- Ivo
+- Sim
+- Genesis Therapeutics
 
 ### Late-stage / unicorns
 
@@ -544,6 +551,7 @@ Tiers rank how much a new-grad offer is worth having: how hard it is to get, how
 - Candid Health
 - Promise
 - Loop
+- Aptos Labs
 
 ### Quant / trading
 
@@ -576,6 +584,9 @@ Tiers rank how much a new-grad offer is worth having: how hard it is to get, how
 - Alphataraxia
 - Edgehog Trading
 - Ellipsis Labs
+- Boerboel
+- Connor, Clark & Lunn
+- Tanius Technology
 
 ### Banks, payments & financial data
 
@@ -628,6 +639,10 @@ Tiers rank how much a new-grad offer is worth having: how hard it is to get, how
 - Kikoff
 - Perpay
 - Parafin
+- Orderly Network
+- DriveWealth
+- Nium
+- Opto Investments
 
 ### Enterprise software & security
 
@@ -735,6 +750,19 @@ Tiers rank how much a new-grad offer is worth having: how hard it is to get, how
 - Cogent Security
 - Baselayer
 - iManage
+- FloQast
+- DataVisor
+- Dagster Labs
+- Lumos
+- Maybern
+- FourKites
+- Aledade
+- Stackline
+- ExtraHop
+- Jellyfish
+- Astronomer
+- Pulley
+- Plusgrade
 
 ### Chips, hardware & infrastructure
 
@@ -780,6 +808,8 @@ Tiers rank how much a new-grad offer is worth having: how hard it is to get, how
 - D-Wave Quantum
 - Backblaze
 - Freeform
+- Diligent Robotics
+- Lumafield
 
 ### Auto, aerospace & defense
 
@@ -961,6 +991,10 @@ Tiers rank how much a new-grad offer is worth having: how hard it is to get, how
 - Integral Ad Science
 - Zeta Global
 - Wanderlog
+- Shipt
+- Cape
+- Fetch
+- Slice
 
 ### Traditional companies with large tech orgs
 
@@ -983,7 +1017,7 @@ Tiers rank how much a new-grad offer is worth having: how hard it is to get, how
 - Brookhaven National Laboratory
 - National Laboratory of the Rockies (formerly NREL)
 
-## 5. Fallback (997)
+## 5. Fallback (1035)
 
 ### AI labs & AI-first
 
@@ -1158,6 +1192,9 @@ Tiers rank how much a new-grad offer is worth having: how hard it is to get, how
 - Integrity Marketing Group
 - Cincinnati Financial
 - GMO
+- Yodlee
+- Cetera Financial Group
+- Jackson Financial
 
 ### Enterprise software & security
 
@@ -1294,6 +1331,22 @@ Tiers rank how much a new-grad offer is worth having: how hard it is to get, how
 - PDI Technologies
 - Rocket Software
 - Global Relay
+- EBSCO
+- Vermont Information Processing
+- Remodel Health
+- Cision
+- Trend Health Partners
+- Koddi
+- Perseus Group
+- Strive Health
+- Omnicell
+- iTradeNetwork
+- Ascend Analytics
+- HHAeXchange
+- Zelus Analytics
+- Confluence Technologies
+- Exiger
+- R1 RCM
 
 ### Chips, hardware & infrastructure
 
@@ -1392,6 +1445,8 @@ Tiers rank how much a new-grad offer is worth having: how hard it is to get, how
 - Nidec
 - Daifuku
 - AutoStore
+- Thorlabs
+- ASM International
 
 ### Auto, aerospace & defense
 
@@ -1448,6 +1503,7 @@ Tiers rank how much a new-grad offer is worth having: how hard it is to get, how
 - GM
 - Scout Motors
 - Ultra (Ultra Electronics)
+- Gentex
 
 ### Consumer, media, gaming & retail tech
 
@@ -1632,6 +1688,10 @@ Tiers rank how much a new-grad offer is worth having: how hard it is to get, how
 - Texas Sports Academy
 - O'Reilly Auto Parts
 - Loblaw Companies
+- Nexxen
+- Zoro
+- 84.51°
+- Sinclair
 
 ### Consulting & IT services
 
@@ -1722,6 +1782,11 @@ Tiers rank how much a new-grad offer is worth having: how hard it is to get, how
 - Pariveda Solutions
 - CapTech Consulting
 - 66 Degrees
+- CrossCountry Consulting
+- Codazen
+- IMEG
+- CliftonLarsonAllen
+- Fujitsu
 
 ### Traditional companies with large tech orgs
 
@@ -2011,3 +2076,10 @@ Tiers rank how much a new-grad offer is worth having: how hard it is to get, how
 - LivaNova
 - MillerKnoll
 - Evolent
+- Canadian Tire
+- Smithfield Foods
+- Insperity
+- Cleveland-Cliffs
+- Sonepar
+- Terex
+- Exelixis

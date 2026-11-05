@@ -1,16 +1,34 @@
 {
-  "company": "HelloFresh",
-  "tier": 5,
-  "status": "no_program_found",
-  "last_cycle_opened": null,
-  "last_cycle_basis": "no tracker or careers-page evidence found",
-  "jobs_page": "https://job-boards.greenhouse.io/hellofresh",
-  "jobs_spec": "gh:hellofresh",
-  "evidence": "2026-10-27: gh:hellofresh full board (378): US tech roles are industrial Automation Engineer (2+ yrs engineering, facilities) and senior roles; Junior roles are maintenance and recipe, non-US.",
-  "confidence": "high",
-  "checked": "2026-10-27",
-  "dropped": [],
-  "postings": [],
-  "excluded_reason": null,
-  "no_sponsorship": false
+ "company": "HelloFresh",
+ "tier": 5,
+ "status": "closed",
+ "postings": [],
+ "last_cycle_opened": null,
+ "last_cycle_basis": "not found",
+ "excluded_reason": null,
+ "no_sponsorship": false,
+ "jobs_page": "https://job-boards.greenhouse.io/hellofresh",
+ "jobs_spec": "gh:hellofresh",
+ "evidence": "gh:hellofresh full board (386) read 2026-11-03. The four WMS Software Engineer/Developer postings counted earlier (first published 2026-10-29) are gone: Greenhouse API 404 and not in board list. No entry-level SWE in US/Toronto; US tech roles are maintenance, automation or senior.",
+ "confidence": "medium",
+ "dropped": [
+  {
+   "url": "https://careers.hellofresh.com/global/en/job/8313385?gh_jid=8313385",
+   "reason": "gone: Greenhouse API 404, not in board list, job-boards redirect to /hellofresh?error=true"
+  },
+  {
+   "url": "https://careers.hellofresh.com/global/en/job/8334962?gh_jid=8334962",
+   "reason": "gone: Greenhouse API 404, not in board list, job-boards redirect to /hellofresh?error=true"
+  },
+  {
+   "url": "https://careers.hellofresh.com/global/en/job/8334705?gh_jid=8334705",
+   "reason": "gone: Greenhouse API 404, not in board list, job-boards redirect to /hellofresh?error=true"
+  },
+  {
+   "url": "https://careers.hellofresh.com/global/en/job/8313383?gh_jid=8313383",
+   "reason": "gone: Greenhouse API 404, not in board list, job-boards redirect to /hellofresh?error=true"
+  }
+ ],
+ "checked": "2026-11-03",
+ "jobs_spec_basis": "saved board confirmed; board read 2026-11-02"
 }

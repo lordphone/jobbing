@@ -1,7 +1,6 @@
 {
  "company": "Synopsys",
  "tier": 3,
- "checked": "2026-10-27",
  "status": "open",
  "postings": [
   {
@@ -9,22 +8,23 @@
    "url": "https://careers.synopsys.com/job/canonsburg/hpc-software-engineer/44408/87085299616",
    "location": "Canonsburg, PA",
    "opened": "2026-09-24",
-   "date_source": "page text (Date posted)",
+   "date_source": "careers site results Posted date",
    "deadline": null,
    "grad_window": null,
    "live_verified": "api",
    "level": "unlabeled",
-   "level_basis": "Minimum: Bachelor's ... with 2+ years of experience, or Master's degree in a related field; $101,000-$151,000 (borderline)",
+   "level_basis": "Minimum: Bachelor's with 2+ years of experience, or Master's degree in a related field; no lead duties",
    "no_sponsorship": false
   }
  ],
- "dropped": [],
  "last_cycle_opened": null,
- "last_cycle_basis": "jobs.py history found 0 tracker postings for Synopsys 2025-07..2026-01; no early-career page dates found",
+ "last_cycle_basis": "No dated last-cycle US new-grad SWE posting found",
  "excluded_reason": null,
  "no_sponsorship": false,
  "jobs_page": "https://careers.synopsys.com/search-jobs",
  "jobs_spec": null,
- "evidence": "careers.synopsys.com results endpoint 2026-10-27, all 679 postings read: US/Canada engineering titles are senior/principal/architect, silicon/hardware, applications, IT or sales, except HPC Software Engineer (Canonsburg PA, posted 2026-09-24, page live with Apply; BS+2 yrs or Master's). Borderline, kept from earlier run.",
- "confidence": "medium"
+ "evidence": "careers.synopsys.com results endpoint (~670 jobs over 8 keyword searches) read 2026-11-03: only entry-level US SWE is HPC Software Engineer (Canonsburg, posted 2026-09-24, BS+2 or MS), page loaded. Other US roles are hardware/EDA design, sales, senior, HR rotation.",
+ "confidence": "medium",
+ "checked": "2026-11-03",
+ "dropped": []
 }

@@ -1,8 +1,5 @@
 {
-  "company": "Seagate",
-  "tier": 5,
-  "checked": "2026-10-27",
-  "status": "open",
+  "checked": "2026-11-03",
   "postings": [
     {
       "title": "Embedded Software Engineer (Master's Level, Early Career)",
@@ -16,41 +13,24 @@
       "level": "new-grad title",
       "level_basis": "Early Career title; Master's level",
       "no_sponsorship": false
-    },
-    {
-      "title": "Embedded Software Engineer I",
-      "url": "https://seagatecareers.com/job/Longmont-Embedded-Software-Engineer-I-CO-80501/1443157100/",
-      "location": "Longmont, CO; Shakopee, MN",
-      "opened": "2026-10-23",
-      "date_source": "page text (Posting Start Date)",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "browser",
-      "level": "unlabeled",
-      "level_basis": "Engineer I; requires bachelor's and \"0+ years of experience\"",
-      "no_sponsorship": false
     }
   ],
   "dropped": [
     {
-      "url": "https://seagatecareers.com/job/Engineer-%28Storage-Virtualization-and-Data-Path%29-Early-Career%29/14815-en_US",
-      "reason": "gone: page shows \"You can't view this job because it's not available at this time\" and it is absent from the RSS feed 2026-10-26"
-    },
-    {
-      "url": "https://seagatecareers.com/job/Embedded-Software-Engineer-%28Bachelor&apos;s-Level%2C-Early-Career%29/15166-en_US",
-      "reason": "gone: previously not available, not in the RSS feed"
-    },
-    {
-      "url": "https://seagatecareers.com/job/Software-Engineer-Early-Career/15334-en_US",
-      "reason": "gone: not available at this time"
+      "url": "https://seagatecareers.com/job/Longmont-Embedded-Software-Engineer-I-CO-80501/1443157100/",
+      "reason": "gone: page 2026-11-02 returns an empty job template (no title or description) and the id is absent from the 303-job sitemap"
     }
   ],
   "last_cycle_opened": "2025-08-29",
   "last_cycle_basis": "tracker first seen 2025-08-29 (Firmware Engineer - Early Career, Longmont CO)",
   "excluded_reason": null,
   "no_sponsorship": false,
+  "confidence": "medium",
+  "company": "Seagate",
+  "tier": 5,
+  "status": "open",
   "jobs_page": "https://seagatecareers.com",
   "jobs_spec": null,
-  "evidence": "Seagate sitemap (312 jobs) and posting pages fetched 2026-10-27: Master's Embedded SWE (start 10/7/26) and Embedded SWE I (10/23/26, 0+ yrs) both show Apply Now. Earlier dropped reqs still absent. No citizenship lines.",
-  "confidence": "high"
+  "evidence": "Sitemap and posting page fetched 2026-11-03: Master's Embedded SWE (Early Career, posted 10/7/26, Software Engineering org, C/C++) loads with Apply Now, no citizenship limit. Embedded SWE I (10/23/26) still gone (empty template, not in sitemap). Other US Early Career roles are non-software or senior.",
+  "jobs_spec_basis": "No API; seagatecareers.com sitemap lists all jobs and posting pages load by fetch"
 }

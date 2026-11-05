@@ -1,33 +1,32 @@
 {
  "company": "Epsilon",
  "tier": 5,
- "checked": "2026-10-27",
  "status": "open",
  "postings": [
-  {
-   "title": "Software Engineer (Entry level, Data Practice)",
-   "url": "https://careers.publicisgroupe.com/jobs/166907",
-   "location": "Westminster, CO",
-   "opened": "2026-09-09",
-   "date_source": "page text (Publicis Jibe API posted_date)",
-   "deadline": "2026-11-09",
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "unlabeled",
-   "level_basis": "board seniority 'Entry'; 1-3 years of experience and/or related coursework; $73,500-$136,500",
-   "no_sponsorship": false
-  },
   {
    "title": "Associate, Client Integrations Engineer (New Grad Program)",
    "url": "https://careers.publicisgroupe.com/jobs/174428",
    "location": "Chicago, IL",
    "opened": "2026-10-05",
-   "date_source": "page text (Publicis Jibe API posted_date)",
-   "deadline": "2026-12-08",
+   "date_source": "publicis jibe api posted_date",
+   "deadline": null,
    "grad_window": null,
    "live_verified": "api",
    "level": "new-grad title",
-   "level_basis": null,
+   "level_basis": "Description: 'participate in our New Grad Program'; $73,000",
+   "no_sponsorship": false
+  },
+  {
+   "title": "Big Data Engineer (listed 2026-09-09 as Software Engineer (Entry level, Data Practice))",
+   "url": "https://careers.publicisgroupe.com/jobs/166907",
+   "location": "Westminster, CO",
+   "opened": "2026-09-09",
+   "date_source": "earlier run first-party check; api shows reposted 2026-11-03",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "api",
+   "level": "unlabeled",
+   "level_basis": "Requires 1-3 years; BS; earlier title said Entry level; $73,500-$136,500",
    "no_sponsorship": false
   },
   {
@@ -35,12 +34,12 @@
    "url": "https://careers.publicisgroupe.com/jobs/176815",
    "location": "Chicago, IL",
    "opened": "2026-10-20",
-   "date_source": "page text (Publicis Jibe API posted_date)",
-   "deadline": "2026-11-16",
+   "date_source": "publicis jibe api posted_date",
+   "deadline": null,
    "grad_window": null,
    "live_verified": "api",
    "level": "unlabeled",
-   "level_basis": "board seniority 'Entry'; requires 2+ years; $73,500-$136,500",
+   "level_basis": "Requires 2+ years; no lead duties; $73,500-$136,500",
    "no_sponsorship": false
   },
   {
@@ -48,22 +47,23 @@
    "url": "https://careers.publicisgroupe.com/jobs/174433",
    "location": "Irving, TX",
    "opened": "2026-10-07",
-   "date_source": "page text (Publicis Jibe API posted_date)",
-   "deadline": "2026-12-08",
+   "date_source": "publicis jibe api posted_date",
+   "deadline": null,
    "grad_window": null,
    "live_verified": "api",
    "level": "unlabeled",
-   "level_basis": "board seniority 'Entry'; two or three years of Java; $73,500-$136,500; no lead duties",
+   "level_basis": "Requires two or three years Java; no lead duties; $73,500-$136,500; borderline, kept from earlier run",
    "no_sponsorship": false
   }
  ],
- "dropped": [],
  "last_cycle_opened": "2025-08-22",
- "last_cycle_basis": "tracker first-seen: 'New Grad 2025: Associate, Software Engineer', Irving, TX, 2025-08-22; Chicago 2025-09-07",
+ "last_cycle_basis": "GitHub tracker first seen 2025-08-22",
  "excluded_reason": null,
  "no_sponsorship": false,
  "jobs_page": "https://careers.publicisgroupe.com/jobs?brand=Epsilon",
  "jobs_spec": null,
- "evidence": "Publicis Jibe API full pull (3248 jobs, 89 Epsilon US) 2026-10-27: four US entry-level engineering postings still live (Westminster, Irving, 2 Chicago); deadlines are 'anticipated' per posting text. Senior, Lead, front-end 3-5 yrs roles and Summer 2027 interns not counted; New Grad Business Systems Analyst is not SWE.",
- "confidence": "high"
+ "evidence": "Publicis Jibe API (3210 jobs, Epsilon iCIMS apply links) read 2026-11-03: four entry-level US SWE postings live with Apply enabled. Big Data Engineer retitled and reposted under same req. Business Systems Analyst new-grad role is not SWE.",
+ "confidence": "medium",
+ "checked": "2026-11-03",
+ "dropped": []
 }

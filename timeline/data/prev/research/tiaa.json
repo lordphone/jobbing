@@ -1,16 +1,16 @@
 {
   "company": "TIAA",
   "tier": 5,
+  "checked": "2026-11-02",
   "status": "closed",
   "postings": [],
+  "dropped": [],
   "last_cycle_opened": "2025-09-15",
-  "last_cycle_basis": "tracker: 'Early Talent Rotational Program: Technology' first seen 2025-09-15 (Charlotte/Dallas/NY)",
+  "last_cycle_basis": "tracker: Early Talent Rotational Program: Technology first seen 2025-09-15 (Charlotte/Dallas/NY)",
+  "excluded_reason": null,
+  "no_sponsorship": false,
   "jobs_page": "https://tiaa.wd1.myworkdayjobs.com/Search",
   "jobs_spec": "wd:tiaa/wd1/Search",
-  "evidence": "Workday full board (198) and keyword search 2026-10-26: 2027 Early Talent Rotational Program Technology (R260900410, seen by an earlier run) is not listed or found by search. Live 2027 programs are non-tech internships and MBA rotation. Associate Full Stack Developer is Mumbai. Page not opened, so closed rests on the API board.",
-  "confidence": "medium",
-  "checked": "2026-10-26",
-  "dropped": [],
-  "no_sponsorship": false,
-  "excluded_reason": null
+  "evidence": "Workday full board (151) read 2026-11-02: 2027 Early Talent items are non-tech internships and an MBA rotation. Technology Rotational Program R260900410 is absent from board and search, posting API returns 403. US dev roles are Lead; entry dev roles are India.",
+  "confidence": "low"
 }

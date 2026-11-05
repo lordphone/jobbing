@@ -1,22 +1,6 @@
 {
-  "company": "Rivian",
-  "tier": 3,
-  "checked": "2026-10-26",
-  "status": "open",
+  "checked": "2026-11-02",
   "postings": [
-    {
-      "title": "Software Engineer",
-      "url": "https://careers.rivian.com/careers-home/jobs/34249",
-      "location": "Palo Alto, CA; Vancouver, Canada",
-      "opened": "2026-10-19",
-      "date_source": "rivian careers API posted_date",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "unlabeled",
-      "level_basis": "requires '1+ Years of experience in software development'; no lead/mentor duties in qualifications",
-      "no_sponsorship": false
-    },
     {
       "title": "Software Engineer, Edge AI",
       "url": "https://jobs.ashbyhq.com/rivianvw.tech/45773489-7107-4942-92d0-3f9c48ef79e0",
@@ -31,13 +15,17 @@
       "no_sponsorship": false
     }
   ],
+  "dropped": [],
   "last_cycle_opened": "2025-12-03",
   "last_cycle_basis": "tracker first seen: Software Engineer - Engineering Productivity - Infotainment Platform, Palo Alto (careers.rivian.com/jobs/27934)",
   "excluded_reason": null,
   "no_sponsorship": false,
+  "company": "Rivian",
+  "tier": 3,
+  "status": "open",
   "jobs_page": "https://careers.rivian.com/careers-home/jobs",
   "jobs_spec": null,
-  "evidence": "Rivian careers API (945 jobs, full) and Rivian-VW Tech JV Ashby (157, full) 2026-10-26: Software Engineer 34249 (1+ yrs) and JV Edge AI (BS/MS accepted) counted. Left out: SWE II (II level, 2+ yrs), Early Career Cloud/AppSec (May, 2+ yrs), ES&D Low Voltage, Systems Architecture SWE, other roles 2-8+ yrs.",
-  "confidence": "medium",
-  "dropped": []
+  "jobs_spec_basis": "careers.rivian.com has a JSON jobs API (936 jobs, full); no jobs.py spec. VW JV roles post on ashby:rivianvw.tech",
+  "evidence": "2026-11-02: careers API (936, full): Early Career roles are mechanical/electrical, AppSec Vancouver (security), Cloud Ops Atlanta (left out); SWE II Vancouver asks 2+ yrs backend Java, II-level, left out. Rivian-VW Tech Ashby (162, full): Edge AI SWE (BS/MS accepted, live) kept.",
+  "confidence": "medium"
 }

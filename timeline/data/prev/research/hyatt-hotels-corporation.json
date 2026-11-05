@@ -1,16 +1,16 @@
 {
   "company": "Hyatt Hotels Corporation",
   "tier": 5,
-  "checked": "2026-10-26",
-  "status": "no_program_found",
+  "checked": "2026-11-02",
   "postings": [],
   "dropped": [],
   "last_cycle_opened": null,
-  "last_cycle_basis": "no tracker or page history found",
+  "last_cycle_basis": "no tracker history for this company",
   "excluded_reason": null,
   "no_sponsorship": false,
   "jobs_page": "https://careers.hyatt.com/en-US/careers/careers/technology",
   "jobs_spec": null,
-  "evidence": "2026-10-26: careers.hyatt.com and Taleo sitemap returned 403/404 to me, browser pane unavailable; a web search found no 2027 new-grad tech posting (internships cover finance, marketing, ops). Relies on the 2026-10-23 full Taleo sitemap read (2912 jobs): US/Canada tech roles all Senior/Lead/Director, no entry SWE.",
+  "status": "unknown",
+  "evidence": "careers.hyatt.com returned HTTP 403 to curl and WebFetch on 2026-11-02 and the browser pane was unavailable (tab cap), so the board was not re-read. Prior read 2026-10-30 of Technology filter (18 jobs) found only senior/director, hotel IT manager and Network DevOps roles. One web search found no entry-level Hyatt posting.",
   "confidence": "low"
 }

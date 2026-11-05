@@ -1,21 +1,16 @@
 {
-  "company": "BMO (Bank of Montreal)",
-  "tier": 5,
-  "checked": "2026-10-27",
-  "status": "closed",
-  "postings": [],
-  "dropped": [
-    {
-      "url": "https://bmo.wd3.myworkdayjobs.com/Campus/job/Irving-TX-USA/Software-Developer---Early-Career---15_R260021450-1",
-      "reason": "gone: not on Campus board list (18 full) and job API returns permission denied (earlier browser check: page does not exist)"
-    }
-  ],
-  "last_cycle_opened": "2025-08-09",
-  "last_cycle_basis": "tracker first-seen 2025-08-09 'Software Engineer (New or Recent Graduate)' Chicago",
-  "excluded_reason": null,
-  "no_sponsorship": false,
-  "jobs_page": "https://bmo.wd3.myworkdayjobs.com/External",
-  "jobs_spec": "wd:bmo/wd3/External",
-  "evidence": "Workday External (994) and Campus (18) full 2026-10-27: Irving TX Software Developer (Early Career) is off the Campus list and its job page is gone, so closed. Toronto Associate DevOps (experienced) and Data Engineer (2 yrs, mentoring duty, data eng) not counted.",
-  "confidence": "high"
+ "company": "BMO (Bank of Montreal)",
+ "tier": 5,
+ "status": "not_yet",
+ "last_cycle_opened": "2025-08-09",
+ "last_cycle_basis": "tracker first-seen 2025-08-09 'Software Engineer (New or Recent Graduate)' Chicago",
+ "excluded_reason": null,
+ "no_sponsorship": false,
+ "jobs_page": "https://bmo.wd3.myworkdayjobs.com/External",
+ "jobs_spec": "wd:bmo/wd3/External",
+ "evidence": "Workday External (968) and Campus (26) full boards read 2026-11-03: Associate DevOps (Toronto) is capital markets, Quant Developer needs trading C++, other engineers need 3-7 yrs; Campus is co-ops/banking. No 2027 new-grad SWE yet; old file said closed, but only last cycle's postings existed.",
+ "confidence": "medium",
+ "checked": "2026-11-03",
+ "postings": [],
+ "dropped": []
 }

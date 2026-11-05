@@ -1,7 +1,7 @@
 {
  "company": "United Airlines",
  "tier": 5,
- "checked": "2026-10-27",
+ "checked": "2026-11-03",
  "status": "open",
  "postings": [
   {
@@ -9,12 +9,51 @@
    "url": "https://careers.united.com/us/en/job/WHQ00026870",
    "location": "Chicago, IL",
    "opened": "2026-09-30",
-   "date_source": "page text (Phenom postedDate)",
+   "date_source": "page text (earlier run)",
    "deadline": "2026-11-23",
    "grad_window": null,
    "live_verified": "browser",
    "level": "unlabeled",
-   "level_basis": "requires 2+ years software development; provides support to the software development leads (Ex: Senior Developer)",
+   "level_basis": "requires 2+ years software development; $89,965-$117,212; developer supports leads",
+   "no_sponsorship": true
+  },
+  {
+   "title": "Java Developer - Information Technology",
+   "url": "https://careers.united.com/us/en/job/WHQ00026828/Developer-Information-Technology",
+   "location": "Arlington Heights, IL",
+   "opened": "2026-10-28",
+   "date_source": "page text (earlier run)",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "browser",
+   "level": "unlabeled",
+   "level_basis": "requires 2+ years or completion of United DT Early Career Digital Leadership Program",
+   "no_sponsorship": true
+  },
+  {
+   "title": "Developer - Information Technology",
+   "url": "https://careers.united.com/us/en/job/WHQ00026982/Developer-Information-Technology",
+   "location": "Chicago, IL",
+   "opened": "on or before 2026-11-02",
+   "date_source": "jsonld datePosted",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "browser",
+   "level": "unlabeled",
+   "level_basis": "requires 2 or more years hands-on production software; $89,965-$117,212",
+   "no_sponsorship": true
+  },
+  {
+   "title": ".NET Developer",
+   "url": "https://careers.united.com/us/en/job/HSC00001096/-NET-Developer",
+   "location": "Houston, TX",
+   "opened": "on or before 2026-11-03",
+   "date_source": "jsonld datePosted",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "browser",
+   "level": "unlabeled",
+   "level_basis": "requires 2+ years software development or United DT Early Career Digital Leadership Program; $89,965-$117,212",
    "no_sponsorship": true
   }
  ],
@@ -22,9 +61,9 @@
  "last_cycle_opened": null,
  "last_cycle_basis": "unknown; tracker shows only 2026 analyst roles and Developer - IT Front End (Houston, 2026-07-23, closed); United runs an Early Career Digital Leadership Program",
  "excluded_reason": null,
- "no_sponsorship": true,
+ "no_sponsorship": false,
  "jobs_page": "https://careers.united.com/us/en/search-results",
  "jobs_spec": null,
- "evidence": "Phenom job pages read 2026-10-27 (keyword searches: software, engineer, graduate, early career, entry level, developer, data): Software Developer - Customer Care Technology (Chicago) live, closes 2026-11-23, 2+ yrs, no-sponsorship line, supports senior leads, kept as borderline. Developer - Information Technology (WHQ00026982) mentors engineers, ruled out. Associate Engineer is aircraft Tech Ops.",
- "confidence": "low"
+ "evidence": "2026-11-03: United Phenom search (paged by keyword, 124 hits) and each job page loaded with data: 4 US developer roles, each 2+ yrs (two accept the Early Career Digital Leadership Program), no sponsorship, pay $90-117K; borderline unlabeled, kept. Data Engineer (2+ yrs) not counted. Site offline Dec 4-12 2026.",
+ "confidence": "medium"
 }

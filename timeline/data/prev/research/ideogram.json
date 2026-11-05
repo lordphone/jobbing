@@ -1,16 +1,30 @@
 {
- "company": "Ideogram",
- "tier": 3,
- "status": "no_program_found",
- "last_cycle_opened": "2026-01-11",
- "last_cycle_basis": "Tracker first seen 'Software Engineer - ML Data Infrastructure' Toronto/NYC (jobs.ashbyhq.com/ideogram/c6d67226-cca4-453d-b818-efd9d815e55f), unlabeled, now off the board",
- "jobs_page": "https://jobs.ashbyhq.com/ideogram",
- "jobs_spec": "ashby:ideogram",
- "evidence": "Ashby board (3, full) 2026-10-26: Applied Machine Learning (Toronto) asks 1+ yrs shipping ML products, leads 0-to-1 projects, so not clearly entry-level; left out. Creative Technologist (Toronto, new 2026-10-26) is not a SWE role. Other is sales.",
- "confidence": "medium",
- "postings": [],
- "dropped": [],
- "excluded_reason": null,
- "no_sponsorship": false,
- "checked": "2026-10-26"
+  "postings": [
+    {
+      "title": "Applied Machine Learning",
+      "url": "https://jobs.ashbyhq.com/ideogram/66610ff2-a888-44cf-b6cb-fd0116949697",
+      "location": "Toronto, ON, Canada",
+      "opened": "2026-07-06",
+      "date_source": "ashby publishedAt",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "requires '1+ years of building and shipping ML products'; no senior level in title",
+      "no_sponsorship": false
+    }
+  ],
+  "dropped": [],
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "checked": "2026-11-02",
+  "company": "Ideogram",
+  "tier": 3,
+  "status": "open",
+  "last_cycle_opened": "2026-01-11",
+  "last_cycle_basis": "Tracker first seen 'Software Engineer - ML Data Infrastructure' Toronto/NYC, unlabeled, now off the board",
+  "jobs_page": "https://jobs.ashbyhq.com/ideogram",
+  "jobs_spec": "ashby:ideogram",
+  "evidence": "Ashby board (4, full) 2026-11-02: Applied Machine Learning (Toronto) still listed, requires 1+ yrs, no senior title, kept as unlabeled though it says 'lead 0 to 1 projects' (borderline). Creative Technologist, BDR and Account Executive are not SWE.",
+  "confidence": "medium"
 }

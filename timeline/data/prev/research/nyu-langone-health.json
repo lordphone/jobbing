@@ -8,25 +8,12 @@
    "url": "https://jobs.nyulangone.org/job/23595549/research-engineer-new-york-ny/",
    "location": "New York, NY",
    "opened": "2026-10-08",
-   "date_source": "cws jobs API open_date (earlier run)",
+   "date_source": "cws jobs API open_date",
    "deadline": null,
    "grad_window": null,
-   "live_verified": "browser",
+   "live_verified": "api",
    "level": "unlabeled",
    "level_basis": "Minimum: 'Masters degree in computer science... or a bachelors degree with at least one year of relevant work experience'; $84,578-$110,000",
-   "no_sponsorship": false
-  },
-  {
-   "title": "Research Engineer (CSTAR, NYU Grossman School of Medicine)",
-   "url": "https://jobs.nyulangone.org/job/23417563/research-engineer-new-york-ny/",
-   "location": "New York, NY",
-   "opened": "2026-05-22",
-   "date_source": "cws jobs API open_date (earlier run)",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "browser",
-   "level": "unlabeled",
-   "level_basis": "Minimum: 'Masters degree in computer engineering or a bachelor's degree... with at least 2 years of relevant work experience'; builds ML backend and frontend tools; $84,578-$130,000",
    "no_sponsorship": false
   }
  ],
@@ -36,9 +23,14 @@
  "no_sponsorship": false,
  "jobs_page": "https://jobs.nyulangone.org/job-search-results/",
  "jobs_spec": null,
- "evidence": "Both Research Engineer pages (ML, CSTAR) re-opened 2026-10-26 with Apply button and full description; masters or BS plus 1-2 yrs, kept as earlier run counted them. Full list of 1536 jobs paged earlier via CWS API; no new-grad program.",
+ "evidence": "CWS jobs API (1529 jobs) read 2026-11-02: Research Engineer (ML) 23595549 open, masters or BS plus 1 yr. CSTAR req 404 and gone. Applied AI Engineer (1-3/3-5 yrs, mixed levels) and senior roles left out. No new-grad program.",
  "confidence": "medium",
- "dropped": [],
- "checked": "2026-10-26",
- "jobs_spec_basis": "site uses m-cloud CWS API (org 1637); full list of 1536 jobs paged, no board spec supported"
+ "dropped": [
+  {
+   "url": "https://jobs.nyulangone.org/job/23417563/research-engineer-new-york-ny/",
+   "reason": "gone: page returns 404 'no longer available' and the CWS jobs API (1529 jobs) no longer lists it"
+  }
+ ],
+ "checked": "2026-11-02",
+ "jobs_spec_basis": "site uses m-cloud CWS API (org 1637, jobsapi-internal.m-cloud.io/api/job); full list of 1529 jobs paged"
 }

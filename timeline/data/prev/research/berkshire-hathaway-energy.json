@@ -1,6 +1,7 @@
 {
   "company": "Berkshire Hathaway Energy",
   "tier": 5,
+  "checked": "2026-11-02",
   "status": "open",
   "postings": [
     {
@@ -8,23 +9,22 @@
       "url": "https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10004529",
       "location": "Des Moines, IA; Davenport, IA; Sioux City, IA; Reno, NV; Richmond, VA",
       "opened": "2026-06-29",
-      "date_source": "oracle cloud posted date",
+      "date_source": "oracle posted date",
       "deadline": null,
       "grad_window": null,
       "live_verified": "api",
       "level": "new-grad title",
-      "level_basis": "title Software Engineer 1 (entry rung of SE 1/2/3 ladder); requires basic knowledge, prior internship",
+      "level_basis": null,
       "no_sponsorship": true
     }
   ],
-  "no_sponsorship": true,
+  "dropped": [],
   "last_cycle_opened": "2025-07-04",
-  "last_cycle_basis": "tracker first seen for 'Software Engineer 1 - Corporate Applications' (Salt Lake City/Las Vegas/Des Moines) via jobs.py history",
+  "last_cycle_basis": "tracker first seen: Software Engineer 1 - Corporate Applications",
+  "excluded_reason": null,
+  "no_sponsorship": false,
   "jobs_page": "https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions",
   "jobs_spec": "oracle:fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/CX_1",
-  "evidence": "Oracle CX_1 board (109, full) read 2026-10-26; Software Engineer 1 req 10004529 live (posted 2026-06-29), Des Moines/Davenport/Sioux City/Reno/Richmond; posting says no immigration sponsorship. SE 2/3, Sr and analyst roles not counted.",
-  "confidence": "high",
-  "checked": "2026-10-26",
-  "dropped": [],
-  "excluded_reason": null
+  "evidence": "Oracle CX_1 board (120, full) read 2026-11-02; Software Engineer 1 req 10004529 live via API (posted 2026-06-29, entry level, prior internship required), 5 locations, no immigration sponsorship. SE 2/3, Sr and network roles are mid or senior. Posted just before cycle start but live and entry-level.",
+  "confidence": "high"
 }

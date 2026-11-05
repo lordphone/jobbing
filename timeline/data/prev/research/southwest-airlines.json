@@ -1,21 +1,21 @@
 {
   "company": "Southwest Airlines",
   "tier": 5,
-  "checked": "2026-10-26",
-  "status": "unknown",
-  "postings": [],
+  "status": "closed",
+  "last_cycle_opened": "2025-09-25",
+  "last_cycle_basis": "tracker history: Associate Software Engineer / Associate Data Engineer - Direct College Hire (Dallas) first seen 2025-09-25",
+  "jobs_page": "https://swa.wd1.myworkdayjobs.com/external",
+  "jobs_spec": "wd:swa/wd1/external",
+  "evidence": "Workday full board (25) read 2026-11-02. This-cycle Associate Software Engineer - Direct College Hire (Dallas, first seen 2026-09-21) and Operations Research Developer are absent and their API pages now return 403, so closed. Remaining software roles are India-based or tech lead.",
+  "confidence": "medium",
   "dropped": [
     {
       "url": "https://swa.wd1.myworkdayjobs.com/external/job/TX-Dallas/Operations-Research-Developer_R-2026-73737",
-      "reason": "gone: not in full Workday board (30) on 2026-10-26; cxs detail returns 403 permission denied (a made-up id returns 404), WebFetch page blank, browser pane unavailable; page not seen"
+      "reason": "gone: not on full Workday board (25) 2026-11-02, API page returns 403"
     }
   ],
-  "last_cycle_opened": "2025-09-25",
-  "last_cycle_basis": "tracker history: Associate Software Engineer / Associate Data Engineer - Direct College Hire (Dallas) first seen 2025-09-25",
+  "checked": "2026-11-02",
+  "postings": [],
   "excluded_reason": null,
-  "no_sponsorship": false,
-  "jobs_page": "https://swa.wd1.myworkdayjobs.com/external",
-  "jobs_spec": "wd:swa/wd1/external",
-  "evidence": "Workday full board (30) 2026-10-26: the previously counted Operations Research Developer (Dallas) is no longer listed and its detail API returns 403, page unreadable, so likely closed but not seen. Other engineering roles are India. Retry in browser to confirm.",
-  "confidence": "low"
+  "no_sponsorship": false
 }

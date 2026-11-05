@@ -1,30 +1,21 @@
 {
- "company": "3Red Partners",
- "tier": 4,
- "checked": "2026-10-26",
- "status": "open",
- "postings": [
-  {
-   "title": "Graduate C++ Developer (2027 Incoming Graduate, Full-Time)",
-   "url": "https://job-boards.greenhouse.io/3redpartners/jobs/8631086002",
-   "location": "Chicago, IL",
-   "opened": "2026-07-17",
-   "date_source": "greenhouse first_published",
-   "deadline": null,
-   "grad_window": "graduating by Aug 2027",
-   "live_verified": "api",
-   "level": "new-grad title",
-   "level_basis": "title Graduate; \"graduating in 2027 by August 2027\"",
-   "no_sponsorship": false
-  }
- ],
- "dropped": [],
- "last_cycle_opened": null,
- "last_cycle_basis": "no last-cycle date found; tracker history shows only 2024 reqs and 2026-07-17",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://job-boards.greenhouse.io/3redpartners",
- "jobs_spec": "gh:3redpartners",
- "evidence": "Greenhouse full board (8) 2026-10-26: Graduate C++ Developer (2027, Chicago) live via API, first published 2026-07-17. Graduate Trader is not SWE. Older C++/Quant Developer reqs (2019) not entry-level.",
- "confidence": "high"
+  "company": "3Red Partners",
+  "tier": 4,
+  "status": "closed",
+  "postings": [],
+  "dropped": [
+    {
+      "url": "https://job-boards.greenhouse.io/3redpartners/jobs/8631086002",
+      "reason": "gone: URL redirects to the board with error=true, API says Job not found, not on the 7-posting board (2026-11-02)"
+    }
+  ],
+  "last_cycle_opened": null,
+  "last_cycle_basis": "no last-cycle date found; tracker history shows only 2024 reqs and 2026-07-17",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://job-boards.greenhouse.io/3redpartners",
+  "jobs_spec": "gh:3redpartners",
+  "evidence": "Greenhouse full board (7) read 2026-11-02: Graduate C++ Developer 8631086002 (2027, Chicago, opened 2026-07-17) is gone (URL redirects to board with error=true, API 404 Job not found). Only Graduate Trader remains, not SWE. 2019 evergreen C++/Quant Developer reqs ask more than 2 years.",
+  "confidence": "high",
+  "checked": "2026-11-02"
 }

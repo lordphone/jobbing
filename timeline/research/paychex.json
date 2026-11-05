@@ -1,17 +1,17 @@
 {
   "company": "Paychex",
   "tier": 5,
+  "checked": "2026-11-03",
   "status": "no_program_found",
+  "postings": [],
+  "dropped": [],
   "last_cycle_opened": null,
-  "last_cycle_basis": "no tracker or careers-page evidence found",
+  "last_cycle_basis": "none found",
+  "excluded_reason": null,
+  "no_sponsorship": false,
   "jobs_page": "https://careers.paychex.com/careers/jobs",
   "jobs_spec": null,
-  "jobs_spec_basis": "careers.paychex.com is a Jibe site; /api/jobs lists all postings, no jobs.py spec",
-  "evidence": "careers.paychex.com Jibe API read in full 2026-10-27 (498 jobs): US tech roles are CCaaS Platform Engineer III (Rochester NY) and Data Solutions Engineer (7 yrs, mentors juniors); Full-Stack Python roles are Belgrade. No US entry SWE.",
-  "confidence": "high",
-  "checked": "2026-10-27",
-  "dropped": [],
-  "postings": [],
-  "excluded_reason": null,
-  "no_sponsorship": false
+  "jobs_spec_basis": "no API spec; careers.paychex.com /api/jobs read directly",
+  "evidence": "careers.paychex.com jobs API read 2026-11-03 (486 jobs, all pages): only software posting is Software Engineer III (Webster NY); no entry-level US SWE, no new-grad track.",
+  "confidence": "high"
 }

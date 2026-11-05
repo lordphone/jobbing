@@ -1,21 +1,30 @@
 {
  "company": "Yext",
  "tier": 5,
- "status": "closed",
- "postings": [],
- "last_cycle_opened": "2025-12-02",
- "last_cycle_basis": "tracker first seen; Software Engineer, Washington DC: https://job-boards.greenhouse.io/yext/jobs/7011931",
- "jobs_page": "https://job-boards.greenhouse.io/yext",
- "jobs_spec": "gh:yext",
- "evidence": "Greenhouse full board (23) 2026-10-26: NYC Software Engineer 8296161 (first published 2026-10-22, 1+ yrs) is gone: API 404 and page redirects to board error. Budapest SWE (2+) is non-US; DC Senior SWE and managers senior. Status changed from open to closed.",
- "confidence": "medium",
- "checked": "2026-10-26",
- "dropped": [
+ "checked": "2026-11-02",
+ "status": "open",
+ "postings": [
   {
-   "url": "https://job-boards.greenhouse.io/yext/jobs/8296161",
-   "reason": "gone: not on gh:yext board (23, full), Greenhouse API 404, and the posting page redirects to the board with error=true"
+   "title": "Software Engineer",
+   "url": "https://job-boards.greenhouse.io/yext/jobs/8334973",
+   "location": "New York, NY",
+   "opened": "2026-11-02",
+   "date_source": "greenhouse first_published",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "api",
+   "level": "unlabeled",
+   "level_basis": "Required: 'BS or above in Computer Science' with no years; '2-5 years' is listed under Bonus Points; $111.6K-$229K",
+   "no_sponsorship": false
   }
  ],
+ "dropped": [],
+ "last_cycle_opened": "2025-12-02",
+ "last_cycle_basis": "tracker first seen; Software Engineer, Washington DC: https://job-boards.greenhouse.io/yext/jobs/7011931",
  "excluded_reason": null,
- "no_sponsorship": false
+ "no_sponsorship": false,
+ "jobs_page": "https://job-boards.greenhouse.io/yext",
+ "jobs_spec": "gh:yext",
+ "evidence": "Greenhouse full board (26) 2026-11-02: new NYC Software Engineer 8334973 (first published 2026-11-02), required quals are a BS only, 2-5 yrs only a bonus point, so counted. Likely repost of gone 8296161 (2026-10-22). Budapest SWE non-US; others senior or 5-8 yrs.",
+ "confidence": "medium"
 }

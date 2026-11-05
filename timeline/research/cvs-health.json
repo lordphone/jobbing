@@ -1,21 +1,30 @@
 {
-  "company": "CVS Health",
-  "tier": 5,
-  "checked": "2026-10-27",
-  "status": "closed",
-  "postings": [],
-  "dropped": [
-    {
-      "url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/CT---Work-from-home/Full-Stack-Engineer-Training-Program---June-2027-Cohort_R1066830",
-      "reason": "gone: Workday CXS returns 404 on 2026-10-27, jobs.py detail says NOT ON THE BOARD, and searches for the title, 'Training Program', 'Full-Stack' and the req number do not list it (it was live 2026-10-26 with a 2026-10-27 end date)"
-    }
-  ],
-  "last_cycle_opened": "2025-06-29",
-  "last_cycle_basis": "jobs.py history: Associate Software Engineer (Irving TX) first seen 2025-06-29; Associate Software Development Engineer (Hartford) 2025-08-29",
-  "excluded_reason": null,
-  "no_sponsorship": false,
-  "jobs_page": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers",
-  "jobs_spec": "wd:cvshealth/wd1/CVS_Health_Careers",
-  "evidence": "Workday searched 2026-10-27 (19.7k postings, keyword searches plus CXS API). The Full-Stack Engineer Training Program June 2027 Cohort (R1066830, opened 2026-10-19, ended 2026-10-27) is gone, so closed. SDE roles ask 2+ yrs plus more or are senior; only 2027 internships otherwise.",
-  "confidence": "medium"
+ "company": "CVS Health",
+ "tier": 5,
+ "checked": "2026-11-03",
+ "status": "open",
+ "postings": [
+  {
+   "title": "Software Engineer (.NET/Python)",
+   "url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/RI---Work-from-home/Software-Engineer--NET-Python-_R1084915",
+   "location": "Remote (RI - Work from home)",
+   "opened": "2026-10-30",
+   "date_source": "workday startDate",
+   "deadline": "2026-11-20",
+   "grad_window": null,
+   "live_verified": "api",
+   "level": "unlabeled",
+   "level_basis": "requires 2+ years; works alongside senior engineers under guidance; separate Senior title exists; pay $79,310-$158,620",
+   "no_sponsorship": false
+  }
+ ],
+ "dropped": [],
+ "last_cycle_opened": "2025-06-29",
+ "last_cycle_basis": "jobs.py history: Associate Software Engineer (Irving TX) first seen 2025-06-29; Associate Software Development Engineer (Hartford) 2025-08-29",
+ "excluded_reason": null,
+ "no_sponsorship": false,
+ "jobs_page": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers",
+ "jobs_spec": "wd:cvshealth/wd1/CVS_Health_Careers",
+ "evidence": "Workday searched (19.3k, not full) 2026-11-03. Kept Software Engineer (.NET/Python) R1084915: live, Apply, 2+ yrs, borderline. Salesforce Developer R1081535 needs 3-5 yrs; other SDE are Senior/Staff. Status unchanged.",
+ "confidence": "medium"
 }

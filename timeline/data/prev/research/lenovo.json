@@ -1,46 +1,46 @@
 {
  "company": "Lenovo",
  "tier": 5,
- "checked": "2026-10-26",
+ "checked": "2026-11-02",
  "status": "open",
  "postings": [
-  {
-   "title": "AI Application Development (AI Developer – New Graduate)",
-   "url": "https://jobs.lenovo.com/en_US/careers/JobDetail/AI-Application-Development-Engineer/82677",
-   "location": "Morrisville, NC",
-   "opened": "2026-10-16",
-   "date_source": "page text (Date)",
-   "deadline": null,
-   "grad_window": "Start January 2027; recent graduates",
-   "live_verified": "browser",
-   "level": "new-grad title",
-   "level_basis": null,
-   "no_sponsorship": false
-  },
   {
    "title": "AI Engineer",
    "url": "https://jobs.lenovo.com/en_US/careers/JobDetail/AI-Engineer/82509",
    "location": "Morrisville, NC",
    "opened": "2026-10-16",
-   "date_source": "list page Posted",
+   "date_source": "page text",
    "deadline": null,
    "grad_window": null,
    "live_verified": "browser",
    "level": "unlabeled",
-   "level_basis": "\"Entry-level position; 0–2 years of relevant experience. Recent graduates are encouraged to apply.\"",
+   "level_basis": "\"Entry-level position; 0-2 years of relevant experience. Recent graduates are encouraged to apply.\"",
    "no_sponsorship": false
   },
   {
-   "title": "AI Engineer",
-   "url": "https://jobs.lenovo.com/en_US/careers/JobDetail/AI-Engineer/82510",
+   "title": "AI Application Engineer",
+   "url": "https://jobs.lenovo.com/en_US/careers/JobDetail/AI-Application-Engineer/82510",
    "location": "Morrisville, NC",
    "opened": "2026-10-16",
-   "date_source": "list page Posted",
+   "date_source": "page text",
    "deadline": null,
    "grad_window": null,
    "live_verified": "browser",
    "level": "unlabeled",
-   "level_basis": "\"Entry-level position; 0–2 years of relevant experience. Recent graduates are encouraged to apply.\"",
+   "level_basis": "\"Entry-level position; 0-2 years of relevant experience. Recent graduates are encouraged to apply.\"",
+   "no_sponsorship": false
+  },
+  {
+   "title": "On-Device AI Developer (Software Engineer)",
+   "url": "https://jobs.lenovo.com/en_US/careers/JobDetail/On-Device-AI-Developer/83271",
+   "location": "Morrisville, NC",
+   "opened": "2026-10-28",
+   "date_source": "page text",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "browser",
+   "level": "unlabeled",
+   "level_basis": "\"recent college graduate or early-career Software Engineer\"; no years required",
    "no_sponsorship": false
   },
   {
@@ -48,7 +48,7 @@
    "url": "https://jobs.lenovo.com/en_US/careers/JobDetail/AI-Enterprise-Engineer/80609",
    "location": "Chicago, IL",
    "opened": "2026-08-08",
-   "date_source": "list page Posted",
+   "date_source": "page text",
    "deadline": null,
    "grad_window": null,
    "live_verified": "browser",
@@ -57,13 +57,19 @@
    "no_sponsorship": false
   }
  ],
- "dropped": [],
+ "dropped": [
+  {
+   "url": "https://jobs.lenovo.com/en_US/careers/JobDetail/AI-Application-Development-Engineer/82677",
+   "reason": "gone: page returns 404 and the posting is absent from the AI application search"
+  }
+ ],
  "last_cycle_opened": "2025-10-31",
  "last_cycle_basis": "tracker first-seen: Model Development Engineer - Global Future Leaders Program 2026 (Morrisville, NC) 2025-10-31; Software Engineer - AI Productization (Chicago) 2025-10-30",
  "excluded_reason": null,
  "no_sponsorship": false,
  "jobs_page": "https://jobs.lenovo.com/en_US/careers/SearchJobs",
  "jobs_spec": null,
- "evidence": "jobs.lenovo.com search and posting pages fetched 2026-10-26: AI Developer New Graduate (82677, Jan 2027 start), two AI Engineer (0-2 yrs, Morrisville) and AI Enterprise Engineer (2+ yrs, Chicago) all show Apply. Backend AI Platform and Forward Deployed Engineer need 5+ yrs, left out. Japan/Taiwan grad roles not US.",
- "confidence": "medium"
+ "evidence": "jobs.lenovo.com search and detail pages read via WebFetch 2026-11-02: AI Engineer 82509, AI Application Engineer 82510, On-Device AI Developer 83271 (Morrisville), AI Enterprise Engineer 80609 (Chicago, 2+ yrs) live with Apply. 82677 now 404 and absent from search, so dropped. 82312 needs 5+ yrs.",
+ "confidence": "medium",
+ "jobs_spec_basis": "Lenovo Avature site has no API; read search and detail pages via WebFetch"
 }

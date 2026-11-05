@@ -1,16 +1,16 @@
 {
- "postings": [],
- "dropped": [],
- "last_cycle_opened": null,
- "last_cycle_basis": "no new-grad SWE posting found in tracker history or board",
- "excluded_reason": null,
- "no_sponsorship": false,
- "checked": "2026-10-27",
  "company": "Shutterstock (merging with Getty Images)",
  "tier": 5,
  "status": "no_program_found",
+ "last_cycle_opened": null,
+ "last_cycle_basis": "no tracker history; none found",
  "jobs_page": "https://shutterstock.wd1.myworkdayjobs.com/shutterstockcareers",
  "jobs_spec": "wd:shutterstock/wd1/shutterstockcareers",
- "evidence": "Workday full board (7) 2026-10-27: only a Senior SRE (GIPHY) plus sales, client and director roles. No entry engineering role during the Getty merger.",
- "confidence": "high"
+ "evidence": "Workday full board (3) read 2026-11-03: only sales and client partner roles outside the US, no engineering at all. shutterstock.com/careers returns 403 to HTTP fetch, so the company page itself could not be read. No entry engineering role during the Getty merger.",
+ "confidence": "medium",
+ "checked": "2026-11-03",
+ "dropped": [],
+ "postings": [],
+ "excluded_reason": null,
+ "no_sponsorship": false
 }

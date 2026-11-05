@@ -1,5 +1,7 @@
 {
-  "checked": "2026-10-26",
+  "company": "Stryker",
+  "tier": 5,
+  "status": "open",
   "postings": [
     {
       "title": "Software Engineering, R&D Engineering Development Program",
@@ -11,7 +13,7 @@
       "grad_window": "Graduation December 2026 or Spring 2027",
       "live_verified": "api",
       "level": "new-grad title",
-      "level_basis": "Development program for graduates; bachelor's in software / CS with 0+ years of experience",
+      "level_basis": "Development program for graduates; bachelor's in software / CS with 0+ years of work experience",
       "no_sponsorship": true
     },
     {
@@ -24,20 +26,19 @@
       "grad_window": "Graduating December 2026 or spring 2027",
       "live_verified": "api",
       "level": "new-grad title",
-      "level_basis": "RISE 2-year rotational engineering program for graduates; software design engineer track",
+      "level_basis": "RISE 2-year rotational program for graduates; software design engineer track",
       "no_sponsorship": true
     }
   ],
-  "dropped": [],
   "last_cycle_opened": null,
   "last_cycle_basis": "none found for Jul 2025 - Jan 2026; tracker saw Software Development Engineer (Fort Wayne) 2026-08-17 only",
+  "jobs_page": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers",
+  "jobs_spec": "wd:stryker/wd1/StrykerCareers",
+  "evidence": "Workday board (600, full) 2026-11-02: both program postings (Software Engineering R&D EDP Fort Lauderdale, Design Engineer Software RISE Portage) not in board list but detail returns them with descriptions; grads Dec 2026/spring 2027, no sponsorship. Interns not counted.",
+  "confidence": "medium",
+  "checked": "2026-11-02",
+  "dropped": [],
   "excluded_reason": null,
   "no_sponsorship": false,
-  "jobs_spec": "wd:stryker/wd1/StrykerCareers",
-  "company": "Stryker",
-  "tier": 5,
-  "status": "open",
-  "jobs_page": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers",
-  "evidence": "Workday board 2026-10-26 (220 listed): EDP (Fort Lauderdale) and Design Engineer - Software RISE (Portage) both live via detail, grads Dec 2026/spring 2027, no employment-based sponsorship. Interns/co-ops not counted.",
-  "confidence": "high"
+  "jobs_spec_basis": "saved wd board confirmed, lists Stryker jobs"
 }

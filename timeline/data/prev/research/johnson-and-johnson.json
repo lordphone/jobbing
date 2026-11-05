@@ -1,21 +1,16 @@
 {
  "company": "Johnson & Johnson",
  "tier": 5,
- "status": "closed",
+ "checked": "2026-11-02",
+ "status": "not_yet",
  "postings": [],
- "dropped": [
-  {
-   "url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Santa-Clara-California-United-States-of-America/Software-Engineer--GUI_R-103326-1",
-   "reason": "gone: not on the full Workday board (1900); detail lookup failed twice, earlier run saw 'page doesn't exist'"
-  }
- ],
+ "dropped": [],
  "last_cycle_opened": "2025-11-01",
- "last_cycle_basis": "tracker history: R&D Software Engineer 1 (Santa Clara) first seen 2025-11-01, reposted 2026-01-28",
+ "last_cycle_basis": "tracker first seen: R&D Software Engineer 1 (Santa Clara) 2025-11-01, reposted 2026-01-28, now closed",
  "excluded_reason": null,
  "no_sponsorship": false,
  "jobs_page": "https://jj.wd5.myworkdayjobs.com/JJ",
  "jobs_spec": "wd:jj/wd5/JJ",
- "evidence": "Workday full board (1900) read 2026-10-26: Software Engineer, GUI (Auris) not listed. Remaining US tech roles are senior (Global Platform Engineer $137K+, Service Innovation 4+ yrs), co-ops, or analysts. TLDP 2027 is Europe only; Cork grad automation is Ireland.",
- "confidence": "medium",
- "checked": "2026-10-26"
+ "evidence": "Workday full board (1667) re-read 2026-11-02: no US software/ML entry role. US engineers are R&D, quality, process or support; Dashboard Developer asks 3 yrs, Comm Ops Data Engineer 2+ yrs (data/BI role, not SWE), Oracle Cloud Developer 8+, Platform Engineer 10+. Co-ops only for software/data science.",
+ "confidence": "medium"
 }

@@ -3,14 +3,15 @@
  "tier": 4,
  "status": "no_program_found",
  "postings": [],
+ "dropped": [],
  "last_cycle_opened": null,
- "last_cycle_basis": "none found",
+ "last_cycle_basis": null,
+ "excluded_reason": null,
+ "no_sponsorship": false,
  "jobs_page": "https://www.disneycareers.com/lucasfilm-ilm-jobs",
  "jobs_spec": "wd:disney/wd5/disneycareer",
- "evidence": "Disney Workday (372, full) 2026-10-26 searched for Lucasfilm, ILM, Skywalker: engineering roles are Sr Software Engineer, Staff Data Engineer, Sr Staff R&D (Skywalker Sound), Manager Production Engineering (ILM SF). No entry-level SWE this cycle.",
- "confidence": "medium",
- "checked": "2026-10-26",
- "dropped": [],
- "excluded_reason": null,
- "no_sponsorship": false
+ "jobs_spec_basis": "parent Disney Workday board lists Lucasfilm, ILM and Skywalker Sound roles; Disney careers site links there",
+ "evidence": "Disney Workday (227, full) read 2026-11-02, filtered for Lucasfilm, ILM, Industrial Light, Skywalker: US engineering roles are Sr Software Engineer, Staff Data Engineer, Sr Staff R&D Engineer (Skywalker Sound), ILM production manager. Burbank Software Data Engineer asks 3+ yrs. No entry SWE.",
+ "confidence": "high",
+ "checked": "2026-11-02"
 }

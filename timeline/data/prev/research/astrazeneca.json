@@ -1,16 +1,22 @@
 {
  "company": "AstraZeneca",
  "tier": 5,
- "status": "not_yet",
+ "status": "closed",
+ "postings": [],
+ "dropped": [
+  {
+   "url": "https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US--Tarzana--CA/Digital-Automation-Engineer--Cell-Therapy_R-262614",
+   "reason": "gone: not on the full Workday board (1186) and the page shows 'The page you are looking for doesn't exist'"
+  }
+ ],
  "last_cycle_opened": "2025-11-10",
  "last_cycle_basis": "tracker first seen: 'R&D Data Sciences & AI Graduate Program - Boston - MA' 2025-11-10",
- "jobs_page": "https://astrazeneca.wd3.myworkdayjobs.com/Careers",
- "jobs_spec": "wd:astrazeneca/wd3/Careers",
- "evidence": "Workday full board (1312) 2026-10-26: no US/Canada software or ML entry roles; engineers are senior or process/automation; Operations Graduate Associates is not SWE. Same as 10-23.",
- "confidence": "medium",
- "postings": [],
- "dropped": [],
  "excluded_reason": null,
  "no_sponsorship": false,
- "checked": "2026-10-26"
+ "jobs_page": "https://astrazeneca.wd3.myworkdayjobs.com/Careers",
+ "jobs_spec": "wd:astrazeneca/wd3/Careers",
+ "jobs_spec_basis": "saved board confirmed: full read returned the company's own postings",
+ "evidence": "Workday full board (1186) 2026-11-02: no US entry-level software role; other US software roles are Senior/Principal/Director. The Tarzana Digital Automation Engineer posting from the prior run is gone from the board and its page shows page not found, so closed.",
+ "confidence": "medium",
+ "checked": "2026-11-02"
 }

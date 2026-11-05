@@ -2,20 +2,16 @@
   "company": "Northwell Health",
   "tier": 5,
   "status": "closed",
-  "postings": [],
-  "dropped": [
-    {
-      "url": "https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/192698",
-      "reason": "gone: jobs.py detail says NOT ON THE BOARD and absent from the full board (Associate Software Engineer, Manhasset, posted 2026-07-23)"
-    }
-  ],
   "last_cycle_opened": "2025-11-17",
   "last_cycle_basis": "tracker first-seen: Associate Software Engineer, Manhasset NY 2025-11-17",
-  "excluded_reason": null,
-  "no_sponsorship": false,
   "jobs_page": "https://eppr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/jobs",
   "jobs_spec": "oracle:eppr.fa.us2.oraclecloud.com/CX_2",
-  "evidence": "Oracle CX_2 board read in full (933) 2026-10-26: Associate Software Engineer (job 192698, posted 2026-07-23) is gone. Software Engineer FHIR & Healthcare APIs (191043, Melville) states no years but reads mid-level (Apigee proficiency, coordinates team tasks), so not counted.",
+  "jobs_spec_basis": "Saved Oracle CX_2 board confirmed live, lists Northwell jobs",
+  "evidence": "Oracle CX_2 board read in full (823) 2026-11-02: Associate Software Engineer 192698 (posted 2026-07-23) NOT ON THE BOARD both days (page fetch gave no content; browser unavailable), so closed. Only SWE listed is Senior Software Engineer. No entry SWE.",
   "confidence": "medium",
-  "checked": "2026-10-26"
+  "postings": [],
+  "dropped": [],
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "checked": "2026-11-02"
 }

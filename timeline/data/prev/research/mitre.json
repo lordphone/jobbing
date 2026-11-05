@@ -1,5 +1,7 @@
 {
-  "checked": "2026-10-26",
+  "company": "MITRE",
+  "tier": 4,
+  "status": "open",
   "postings": [
     {
       "title": "Software Engineer",
@@ -11,20 +13,19 @@
       "grad_window": null,
       "live_verified": "api",
       "level": "unlabeled",
-      "level_basis": "'early-career Software Engineer'; requires '0\u20132 years of relevant experience'; $86,000-$129,000; clearance required: None",
+      "level_basis": "early-career Software Engineer; requires 0-2 years of relevant experience; $86,000-$129,000; clearance required: None",
       "no_sponsorship": false
     }
   ],
-  "dropped": [],
   "last_cycle_opened": null,
   "last_cycle_basis": "no tracker history for MITRE; no dated last-cycle posting found",
   "excluded_reason": null,
-  "no_sponsorship": false,
-  "company": "MITRE",
-  "tier": 4,
-  "status": "open",
   "jobs_page": "https://careers.mitre.org/us/en",
   "jobs_spec": null,
-  "evidence": "Read careers.mitre.org Phenom index (382 jobs) and Workday API 2026-10-26. Software Engineer R117614 (0-2 yrs, early-career, clearance None, no citizenship line) live. Associate Gen AI Engineer and Associate AI and Decision Engineer need Secret and U.S. citizen, left out. Others senior or need citizen/TS.",
-  "confidence": "medium"
+  "jobs_spec_basis": "Workday MITRE list API returns 0 postings but job detail works; careers.mitre.org listing does not render",
+  "evidence": "2026-11-02 jobs.py detail on Workday R117614 Software Engineer (early-career, 0-2 yrs, clearance None) still live via API. Board list returns 0 jobs so other roles cannot be enumerated.",
+  "confidence": "medium",
+  "checked": "2026-11-02",
+  "dropped": [],
+  "no_sponsorship": false
 }

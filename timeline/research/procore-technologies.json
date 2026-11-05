@@ -1,7 +1,8 @@
 {
   "company": "Procore Technologies",
   "tier": 4,
-  "checked": "2026-10-27",
+  "checked": "2026-11-03",
+  "status": "no_program_found",
   "postings": [],
   "dropped": [],
   "last_cycle_opened": null,
@@ -10,7 +11,7 @@
   "no_sponsorship": false,
   "jobs_page": "https://careers.procore.com/jobs/search",
   "jobs_spec": null,
-  "status": "no_program_found",
-  "evidence": "careers.procore.com job search paged in the browser pane 2026-10-27: US engineering roles are Senior/Staff/Principal/Manager plus QA Engineer 2 (DroneDeploy, QA, not counted). Software Engineer 2 is Bengaluru only per earlier check. No new-grad program.",
-  "confidence": "medium"
+  "evidence": "careers.procore.com sitemap (job URLs) read 2026-11-03: US engineering roles are Senior/Staff/Principal/Manager plus QA Engineer 2 (DroneDeploy). Software Engineer 2 is Bengaluru only. Forward Deployment Engineer (Austin) left out, not entry level. No new-grad program.",
+  "confidence": "high",
+  "jobs_spec_basis": "Custom careers site, no API board; job list read from sitemap"
 }

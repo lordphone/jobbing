@@ -1,4 +1,18 @@
-- Added CrossCountry Consulting (tier 5, consulting & it services): posting Forward Deployed Software Engineer New Grad roles in Chicago and NYC.
-- Added override zs → ZS Associates (tracker name mismatch; ZS posts Business Technology Solutions Associate roles in Chicago and Princeton).
-- Added 6 reviewed names to skip_tracker_names.json: UK-only PA Consulting and Quantum, university-affiliated Johns Hopkins APL, Newrez (operations roles only), Super Micro Computer (hardware and technician roles only), NielsenIQ (analyst roles only).
-- Left Sim, Metron, Axtria, Deluxe, Thorlabs, Dyna Robotics, Harbor, Computershare, Fujitsu and the rest for a later run: roles not labeled entry level, cleared defense work, analyst-only so far, or no US roles yet.
+- Added Nexthop.ai (tier 4, chips, hardware & infrastructure): posts Software Engineer New Grad in Santa Clara and Burnaby, BC.
+- Added Chalk (tier 4, enterprise software & security): posted Software Engineer New Grad in San Francisco and New York.
+- Added Gumloop (tier 4, AI labs & AI-first): posts Software Engineer roles in San Francisco and Vancouver.
+- Added Aviatrix (tier 4, enterprise software & security): posted MTS – Software Development and Software Engineer in Urbana / Champaign, IL.
+- Added Endeavor AI (tier 4, AI labs & AI-first): posts Forward Deployed Engineer (new grad 2027) in Chicago.
+- Added BRM (tier 4, enterprise software & security): posted Entry Level Software Engineer in San Francisco.
+- Added Da Vinci (Da Vinci Derivatives) (tier 4, quant / trading): posted Graduate C++ Software Engineer in Miami.
+- Added Demiurge Studios (tier 4, consumer, media, gaming & retail tech): posts Associate Software Engineer each cycle (2027 remote US).
+- Added Versaterm (tier 5, enterprise software & security): posted Software Engineer I in Vancouver and Mesa, AZ.
+- Added Bombora (tier 5, enterprise software & security): posted Software Engineer I and Data Engineer I in Reno and New York.
+- Added Hyve Solutions (tier 5, chips, hardware & infrastructure): posted Software Engineer New Grad in Fremont, CA on its own Workday site.
+- Added Pentair (tier 5, traditional companies): posts a 2027 Engineering Leadership Development Program – Computer Science track.
+- Added Bio-Techne (tier 5, traditional companies): posted Software Engineer and Associate Web Developer.
+- Added Alliant Energy (tier 5, traditional companies): posted Enterprise Application Developer 1 in Madison, WI.
+- Added Frost Bank (tier 5, banks, payments & financial data): posted Engineer 1 - AI in San Antonio.
+- Added overrides mapping tracker names to existing entries: TD Securities → TD Bank, Mitsubishi UFG → MUFG, Banco Bilbao Vizcaya Argentaria → BBVA, Conde Nast → Condé Nast, QTS → QTS Data Centers, Varian → Siemens Healthineers (posts on its Workday); plus endeavorai com, da vinci, nexthop ai, frost for the new entries.
+- Added 4 names to skip_tracker_names.json: University of Maine System, SDSU Research Foundation (universities), Lilt (AI-training contractor roles only), Osmo (sensory panelist and senior roles only).
+- Left Dyna Robotics, Deluxe, Axtria, Via, Metron, Black Cape, Frontier Technology, Anima, Harbor and the rest for a later run: operator, analyst, data-only, UK-only or likely cleared roles so far.

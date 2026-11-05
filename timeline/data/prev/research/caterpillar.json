@@ -1,30 +1,44 @@
 {
- "company": "Caterpillar",
- "tier": 5,
- "status": "open",
- "postings": [
-  {
-   "title": "Software Engineer",
-   "url": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Chicago-Illinois/Software-Engineer_R0000392873",
-   "location": "Chicago, IL; Peoria, IL; Irving, TX",
-   "opened": "2026-09-06",
-   "date_source": "tracker first seen",
-   "deadline": "2026-11-14",
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "unlabeled",
-   "level_basis": "\"generally within the first 24 months of their career\"; \"0-2 years of relevant experience\"; internships or academic projects a plus; $89,210 start",
-   "no_sponsorship": true
-  }
- ],
- "last_cycle_opened": "2026-01-26",
- "last_cycle_basis": "tracker history: Software Engineer (Peoria/Chicago/Irving) first seen 2026-01-26; Early Career Software Engineer 2025-02-18 (spring)",
- "jobs_page": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers",
- "jobs_spec": "wd:cat/wd5/CaterpillarCareers",
- "evidence": "Workday board (968, full) 2026-10-26: Software Engineer R0000392873 (Chicago/Peoria/Irving) not in public list but detail API live (ends 2026-11-14, 0-2 yrs, first 24 months, no sponsorship). 2027 IT Foundation Program is rotational IT, not SWE; Data Eng, Embedded Specialist unclear, left out.",
- "confidence": "high",
- "checked": "2026-10-26",
- "dropped": [],
- "excluded_reason": null,
- "no_sponsorship": false
+  "company": "Caterpillar",
+  "tier": 5,
+  "checked": "2026-11-02",
+  "status": "open",
+  "postings": [
+    {
+      "title": "Software Engineer",
+      "url": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Chicago-Illinois/Software-Engineer_R0000392873",
+      "location": "Chicago, IL; Peoria, IL; Irving, TX",
+      "opened": "2026-09-06",
+      "date_source": "tracker first seen",
+      "deadline": "2026-11-14",
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "\"generally within the first 24 months of their career\"; \"0-2 years of relevant experience\"; internships or academic projects a plus; $89,210 start",
+      "no_sponsorship": true
+    },
+    {
+      "title": "2027 IT Analyst - Entry Level",
+      "url": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Irving-Texas/XMLNAME-2027-IT-Analyst---Entry-Level_R0000385332",
+      "location": "Irving, TX; East Peoria, IL",
+      "opened": "2026-10-28",
+      "date_source": "workday startDate",
+      "deadline": "2026-11-09",
+      "grad_window": "degree complete by start date",
+      "live_verified": "api",
+      "level": "new-grad title",
+      "level_basis": "2027 Entry Level title; 0-2 years of relevant experience; application design, integration and testing duties",
+      "no_sponsorship": true
+    }
+  ],
+  "dropped": [],
+  "last_cycle_opened": "2026-01-26",
+  "last_cycle_basis": "tracker history: Software Engineer (Peoria/Chicago/Irving) first seen 2026-01-26; Early Career Software Engineer 2025-02-18 (spring)",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers",
+  "jobs_spec": "wd:cat/wd5/CaterpillarCareers",
+  "evidence": "Workday board (910, full) 2026-11-02: Software Engineer R0000392873 (0-2 yrs, ends 11-14) and 2027 IT Analyst Entry Level (ends 11-09) live, no sponsorship. Left out: Autonomy Services and Chicago PIM Software Engineer (no years, no sponsorship), Embedded Platform (no level), Positioning (third career level).",
+  "confidence": "medium",
+  "jobs_spec_basis": "saved wd board confirmed, lists Caterpillar jobs"
 }

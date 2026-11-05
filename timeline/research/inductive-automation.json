@@ -1,7 +1,6 @@
 {
   "company": "Inductive Automation",
   "tier": 5,
-  "checked": "2026-10-27",
   "status": "open",
   "postings": [
     {
@@ -9,7 +8,7 @@
       "url": "https://jobs.ashbyhq.com/inductive-automation-llc/5413d62b-1f0c-4592-9ce6-b6f261674ecb",
       "location": "Folsom, CA",
       "opened": "2026-08-27",
-      "date_source": "tracker first seen",
+      "date_source": "ashby publishedDate",
       "deadline": null,
       "grad_window": null,
       "live_verified": "api",
@@ -21,11 +20,12 @@
   "dropped": [],
   "last_cycle_opened": "2025-12-12",
   "last_cycle_basis": "jobs.py history: Software Engineer 1, Folsom CA, first seen 2025-12-12 (Lever)",
-  "excluded_reason": null,
-  "no_sponsorship": true,
   "jobs_page": "https://jobs.ashbyhq.com/inductive-automation-llc",
   "jobs_spec": "ashby:inductive-automation-llc",
   "jobs_spec_basis": "inductiveautomation.com/careers job links go to jobs.ashbyhq.com/inductive-automation-llc",
-  "evidence": "Ashby full board (14) 2026-10-27 does not list Software Engineer I (page data isListed=false), but the page loads with full description (BS or 1 yr, $95-105K, Apply page 200); unlisted like Commure. Page says no sponsorship. QA Engineer I is test, not counted.",
-  "confidence": "medium"
+  "no_sponsorship": true,
+  "evidence": "Ashby board (14) 2026-11-03 does not list Software Engineer I, but Ashby's posting API returns it (isListed=false, published 2026-08-27, full description, no sponsorship). Unlisted, so medium. QA Engineer I is test; Software Solutions Engineer I (Columbia MD) is customer support, not counted.",
+  "confidence": "medium",
+  "checked": "2026-11-03",
+  "excluded_reason": null
 }

@@ -1,7 +1,6 @@
 {
   "company": "IXL Learning",
   "tier": 4,
-  "checked": "2026-10-26",
   "status": "open",
   "postings": [
     {
@@ -14,30 +13,23 @@
       "grad_window": null,
       "live_verified": "api",
       "level": "new-grad title",
-      "level_basis": null,
-      "no_sponsorship": false
-    },
-    {
-      "title": "Software Engineer, New Grad",
-      "url": "https://www.ixl.com/company/jobs?gh_jid=8862049002",
-      "location": "Raleigh, NC",
-      "opened": "2026-08-31",
-      "date_source": "greenhouse first_published (reposted 2026-10-07; earlier link first published 2026-08-31 per prior check)",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "new-grad title",
-      "level_basis": null,
+      "level_basis": "title 'Software Engineer, New Grad'; posting asks Bachelor's or advanced degree, no years",
       "no_sponsorship": false
     }
   ],
-  "dropped": [],
+  "dropped": [
+    {
+      "url": "https://www.ixl.com/company/jobs?gh_jid=8862049002",
+      "reason": "gone: Greenhouse API returns nothing for it, not on the 115-posting board, job page redirects to board with error=true"
+    }
+  ],
   "last_cycle_opened": "2025-08-20",
   "last_cycle_basis": "tracker history: Software Engineer - New Grad, Raleigh NC and San Mateo CA, first seen 2025-08-20",
   "excluded_reason": null,
   "no_sponsorship": false,
   "jobs_page": "https://job-boards.greenhouse.io/ixllearning",
   "jobs_spec": "gh:ixllearning",
-  "evidence": "gh:ixllearning full board (118) and Greenhouse API 2026-10-26: two Software Engineer, New Grad postings (San Mateo, Raleigh) live, republished 2026-10-07 (earlier link 2026-08-31 kept), H1B sponsorship available. Other Software Engineer roles ask 3+ yrs; APM New Grad is not SWE.",
-  "confidence": "high"
+  "evidence": "gh:ixllearning full board (115) 2026-11-02: San Mateo Software Engineer, New Grad live (H1B sponsorship available). Raleigh New Grad posting now gone. Other SWE roles ask 3+ yrs.",
+  "confidence": "high",
+  "checked": "2026-11-02"
 }

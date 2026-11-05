@@ -1,31 +1,21 @@
 {
   "company": "UPMC",
   "tier": 5,
-  "checked": "2026-10-26",
-  "status": "open",
-  "postings": [
+  "status": "closed",
+  "dropped": [
     {
-      "title": "Information Technology Rotation (ITR) Program",
       "url": "https://careers.upmc.com/job/23684048/information-technology-rotation-itr-program/",
-      "location": "Pittsburgh, PA",
-      "opened": "2026-08-25",
-      "date_source": "page metadata datePosted (earlier run)",
-      "deadline": null,
-      "grad_window": "Degree completed in or before June 2027; cohort starts July 2027",
-      "live_verified": "browser",
-      "level": "new-grad title",
-      "level_basis": null,
-      "no_sponsorship": false
+      "reason": "gone: 2026-11-02 page redirects to careers.upmc.com/job-not-found; Winter cohort posting 23684047 also not found"
     }
   ],
-  "dropped": [],
-  "last_cycle_opened": null,
   "last_cycle_basis": "unknown; UPMC posting timeline says applications run early August to end of October; no dated tracker record",
-  "excluded_reason": null,
-  "no_sponsorship": false,
   "jobs_page": "https://careers.upmc.com/job-search-results/?keyword=information%20technology%20rotation",
   "jobs_spec": null,
-  "jobs_spec_basis": "careers.upmc.com is a WordPress site backed by the m-cloud jobs API; no usable spec, browser used",
-  "evidence": "careers.upmc.com ITR posting opened in browser 2026-10-26: live with Apply now, full-time entry level, July 2027 cohort, bachelor's by June 2027. Rotations include software engineering plus PM and analyst, so partly SWE. Keyword search 'software engineer' shows no other entry-level SWE.",
-  "confidence": "medium"
+  "evidence": "2026-11-02: ITR Summer cohort posting 23684048 (July 2027 cohort, partly software engineering) and Winter cohort 23684047 both still redirect to job-not-found; seen live 2026-10-30, so closed after the Oct window. Seen via curl, browser pane unavailable.",
+  "confidence": "medium",
+  "checked": "2026-11-02",
+  "postings": [],
+  "last_cycle_opened": null,
+  "excluded_reason": null,
+  "no_sponsorship": false
 }

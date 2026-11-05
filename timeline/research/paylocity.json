@@ -1,16 +1,21 @@
 {
-  "company": "Paylocity",
-  "tier": 5,
-  "checked": "2026-10-27",
-  "status": "not_yet",
-  "postings": [],
-  "dropped": [],
-  "last_cycle_opened": null,
-  "last_cycle_basis": "No dated new-grad posting found; a Handshake listing for an Associate Software Engineer New College Grad Program is undated.",
-  "excluded_reason": null,
-  "no_sponsorship": false,
-  "jobs_page": "https://www.paylocity.com/company/careers/all-listings/",
-  "jobs_spec": null,
-  "evidence": "Careers page blocked WebFetch; read the 237-job list on 2000recruiting.paylocity.com 2026-10-27. US software roles are Senior/Staff/Manager ML and DevSecOps; Engineer Software and Data Engineer are Guadalajara. Early career is interns only (SWE Intern Rochester, AI Labs intern, some convert to Associate SWE). Programmer I - Custom Client Reports (remote US, SQL reporting, operations) left out as not SWE.",
-  "confidence": "medium"
+ "company": "Paylocity",
+ "tier": 5,
+ "status": "closed",
+ "dropped": [
+  {
+   "url": "https://www.paylocity.com/company/careers/all-listings.job.49063/",
+   "reason": "gone: Paylocity's recruiting system (2000recruiting.paylocity.com/Recruiting/Jobs/Details/49063) says 'job does not exist or is not currently active' and it is absent from the 235-job company list; the marketing page is bot-blocked over HTTP"
+  }
+ ],
+ "last_cycle_opened": null,
+ "last_cycle_basis": "No dated new-grad posting found; a Handshake listing for an Associate Software Engineer New College Grad Program is undated.",
+ "jobs_page": "https://www.paylocity.com/company/careers/all-listings/",
+ "jobs_spec": null,
+ "evidence": "Read Paylocity's recruiting-system list (2000recruiting.paylocity.com, 235 jobs) 2026-11-03 because the marketing page is bot-blocked and the browser pane had no free tab. Associate Machine Learning Engineer (49063, seen live 2026-11-02) is now gone. Other US engineering roles are Manager/Staff/Principal, interns or Programmer I - Custom Client Reports (Operations SQL/Crystal report writing, not SWE, left out); entry SWE roles are Guadalajara only.",
+ "confidence": "low",
+ "checked": "2026-11-03",
+ "postings": [],
+ "excluded_reason": null,
+ "no_sponsorship": false
 }

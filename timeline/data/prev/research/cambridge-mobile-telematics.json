@@ -1,16 +1,21 @@
 {
   "company": "Cambridge Mobile Telematics",
   "tier": 4,
-  "checked": "2026-10-26",
-  "status": "not_yet",
+  "checked": "2026-11-02",
+  "status": "closed",
   "postings": [],
-  "dropped": [],
+  "dropped": [
+    {
+      "url": "https://www.cmtelematics.com/who-we-are/join-our-team/job-posting/?gh_jid=8331436",
+      "reason": "gone: Software Engineer, Cloud no longer on the Greenhouse board; API returns 404 and the page redirects to the careers listing"
+    }
+  ],
   "last_cycle_opened": "2025-12-19",
-  "last_cycle_basis": "tracker history: 'Software Engineer - Backend' (Cambridge, MA) first seen 2025-12-19; earlier 'Software Engineer I' roles Oct 2024 to Feb 2025",
+  "last_cycle_basis": "tracker last-cycle first seen 2025-12-19 (Software Engineer - Backend, Cambridge MA)",
   "excluded_reason": null,
   "no_sponsorship": false,
   "jobs_page": "https://job-boards.greenhouse.io/cambridgemobiletelematics",
   "jobs_spec": "gh:cambridgemobiletelematics",
-  "evidence": "Greenhouse board (18, full) read 2026-10-26: US engineering is Principal/Senior; Software Engineer in Test (Embedded Firmware) is a test/firmware role; Budapest and Chennai roles are non-US. Software Engineer I posted in past cycles, none open now.",
-  "confidence": "high"
+  "evidence": "gh board (21, full) read 2026-11-02: Software Engineer, Cloud (Software Engineer I, Cambridge MA, first published 2026-10-28) still gone (API 404, not on board, greenhouse page redirects to company site). Remaining US engineering is Principal/Senior; SDET Embedded Firmware is test/firmware.",
+  "confidence": "medium"
 }

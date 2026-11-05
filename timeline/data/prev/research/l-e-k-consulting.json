@@ -1,33 +1,20 @@
 {
   "company": "L.E.K. Consulting",
   "tier": 5,
-  "checked": "2026-10-26",
-  "status": "open",
+  "checked": "2026-11-02",
+  "status": "unknown",
   "postings": [
-    {
-      "title": "Associate Data & AI Analyst",
-      "url": "https://lek.tal.net/vx/lang-en-GB/mobile-0/appcentre-2/brand-2/candidate/so/pm/1/pl/6/opp/4100-Associate-Data-AI-Analyst/en-GB",
-      "location": "Boston, MA",
-      "opened": "on or before 2026-10-07",
-      "date_source": "board first read 2026-10-07 (page shows no posted date); still listed 2026-10-26 with closing date 31 Dec 2026",
-      "deadline": "2026-12-31",
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "unlabeled",
-      "level_basis": "Associate title on the internal Data and AI Enablement team; requires '2-5 years of relevant experience' in ML / AI application development; no lead or mentoring duties",
-      "no_sponsorship": true
-    },
     {
       "title": "Associate Data & Automation Analyst",
       "url": "https://lek.tal.net/vx/lang-en-GB/mobile-0/appcentre-2/brand-2/candidate/so/pm/1/pl/6/opp/4099-Associate-Data-Automation-Analyst/en-GB",
       "location": "Boston, MA",
       "opened": "on or before 2026-10-07",
-      "date_source": "board first read 2026-10-07 (page shows no posted date); still listed 2026-10-26 with closing date 31 Dec 2026",
+      "date_source": "tracker first seen",
       "deadline": "2026-12-31",
       "grad_window": null,
-      "live_verified": "api",
+      "live_verified": "no",
       "level": "unlabeled",
-      "level_basis": "'This is an early-career role'; requires '1-3 years' and says strong internship or project experience may be considered; Python, Azure and REST API work",
+      "level_basis": "requires 1-3 years; early-career role",
       "no_sponsorship": true
     }
   ],
@@ -35,9 +22,9 @@
   "last_cycle_opened": null,
   "last_cycle_basis": "unknown; no tracker history. Campus programs are consulting tracks (U.S. Consultant 2027, Summer DDA Associate 2027).",
   "excluded_reason": null,
-  "no_sponsorship": true,
+  "no_sponsorship": false,
   "jobs_page": "https://lek.tal.net/vx/lang-en-GB/mobile-0/appcentre-2/brand-2/xf-f9ee24524658/candidate/jobboard/vacancy/3/adv/",
   "jobs_spec": null,
-  "evidence": "tal.net board (15 jobs) re-read 2026-10-26 via HTTP: both Boston Data & AI / Automation Analyst roles still listed with full text. 1-3 and 2-5 yrs, no lead duties, borderline SWE, kept from earlier run. Rest are consulting or senior. Both say no sponsorship.",
-  "confidence": "medium"
+  "evidence": "2026-11-02: lek.tal.net (linked from lek.com/careers Americas openings) shows a Quick Check bot-check page in the browser pane, so the board could not be read (not bypassed). Earlier run (10-30) saw Associate Data & Automation Analyst (Boston, 1-3 yrs, closes 2026-12-31) live; kept unverified. Retry later.",
+  "confidence": "low"
 }

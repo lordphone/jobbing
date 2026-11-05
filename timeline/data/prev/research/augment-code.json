@@ -1,16 +1,17 @@
 {
   "company": "Augment Code",
   "tier": 3,
-  "checked": "2026-10-26",
   "status": "no_program_found",
-  "postings": [],
-  "dropped": [],
   "last_cycle_opened": null,
-  "last_cycle_basis": "none found",
+  "last_cycle_basis": "no tracker history; no new-grad posting found",
   "excluded_reason": null,
   "no_sponsorship": false,
   "jobs_page": "https://www.augmentcode.com/careers",
   "jobs_spec": "gh:augmentcomputing",
-  "evidence": "Greenhouse board augmentcomputing (the careers page's source) returns 0 postings on 2026-10-26; careers page role list loads by script and was not readable. No postings of any level found, so no entry-level SWE.",
-  "confidence": "medium"
+  "jobs_spec_basis": "saved gh board lists 0; careers page lists no openings; footer shows Harness, Inc.",
+  "evidence": "augmentcode.com/careers rendered in browser 2026-11-02 shows \"No open positions at the moment\" (OPEN ROLES 0); Greenhouse augmentcomputing board has 0 postings; footer Harness, Inc. Nothing open this or last cycle.",
+  "confidence": "medium",
+  "postings": [],
+  "dropped": [],
+  "checked": "2026-11-02"
 }

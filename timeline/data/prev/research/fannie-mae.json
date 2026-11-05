@@ -5,17 +5,17 @@
   "dropped": [
     {
       "url": "https://fanniemae.wd1.myworkdayjobs.com/FannieMaeCareers/job/Reston-VA/Jr-Cloud-Automation-Engineer_JR2956",
-      "reason": "gone: not on the board; job API returns 403 permission denied while live reqs return 200"
+      "reason": "gone: not on the Workday board and its job API returns permission denied (403)"
     }
   ],
-  "last_cycle_opened": null,
   "last_cycle_basis": "No SWE new-grad tracker hit; tracker only shows non-SWE Analytics & Modeling program (2025-10-31, 2026-08-19).",
   "jobs_page": "https://fanniemae.wd1.myworkdayjobs.com/FannieMaeCareers",
   "jobs_spec": "wd:fanniemae/wd1/FannieMaeCareers",
-  "evidence": "Workday full board (54) 2026-10-26: Jr. Cloud Automation Engineer (JR2956, first seen 2026-10-13, Reston VA) is not listed and its API returns 403 while live postings return 200, so treated as closed (browser not used). Remaining engineers are Advisor/Senior/Lead; Technology Program is an internship.",
+  "evidence": "Workday full board (58) read 2026-11-02. Jr. Cloud Automation Engineer (JR2956, opened 2026-10-13) is no longer listed and its page is denied. Other engineers are Advisor, Senior or Lead; only Campus interns for entry. No entry SWE live.",
   "confidence": "medium",
-  "checked": "2026-10-26",
   "postings": [],
+  "checked": "2026-11-02",
   "excluded_reason": null,
-  "no_sponsorship": false
+  "no_sponsorship": false,
+  "last_cycle_opened": null
 }

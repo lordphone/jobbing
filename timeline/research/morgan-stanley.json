@@ -1,30 +1,21 @@
 {
   "company": "Morgan Stanley",
   "tier": 5,
-  "status": "open",
-  "postings": [
+  "status": "closed",
+  "dropped": [
     {
-      "title": "Associate, Software Engineer",
       "url": "https://ms.wd5.myworkdayjobs.com/External/job/New-York-New-York-United-States-of-America/Associate--Software-Engineer_JR042832",
-      "location": "New York, NY",
-      "opened": "2026-10-01",
-      "date_source": "workday startDate",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "unlabeled",
-      "level_basis": "requires \"two (2) years of experience in the position offered\"; software development team member, no lead duties",
-      "no_sponsorship": false
+      "reason": "gone: Workday CXS job API returns 403 permission denied (live postings return 200), search for JR042832 returns 0, not on the board"
     }
   ],
   "last_cycle_opened": "2025-10-16",
   "last_cycle_basis": "tracker history: 'Associate Software Engineer' NYC first seen 2025-10-16",
   "jobs_page": "https://ms.wd5.myworkdayjobs.com/External",
   "jobs_spec": "wd:ms/wd5/External",
-  "evidence": "Workday board (1160, full) read 2026-10-27: NYC Associate, Software Engineer JR042832 live via API (2 yrs). Alpharetta Associate SWEs need 5 yrs; other US SWE roles 4-8+ yrs or VP. No 2027 US SWE program.",
+  "evidence": "Workday full board (1220) read 2026-11-03. Earlier counted NYC Associate Software Engineer JR042832 (opened 2026-10-01) is gone. Remaining US SWE roles screened ask 3 to 10+ yrs or are VP/Lead (Back-end Data Platforms, Full Stack Java, Blockchain, FO Java, ML AVP). Status closed since a this-cycle posting was seen and is gone.",
   "confidence": "medium",
-  "checked": "2026-10-27",
-  "dropped": [],
+  "checked": "2026-11-03",
+  "postings": [],
   "excluded_reason": null,
   "no_sponsorship": false
 }

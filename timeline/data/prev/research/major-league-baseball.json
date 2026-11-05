@@ -1,16 +1,31 @@
 {
-  "company": "Major League Baseball (MLB)",
-  "tier": 5,
-  "checked": "2026-10-26",
-  "status": "not_yet",
-  "postings": [],
-  "dropped": [],
-  "last_cycle_opened": "2025-12-18",
-  "last_cycle_basis": "Tracker: Associate Software Engineer - Baseball Enterprise (Boulder) 2025-12-18, https://www.mlb.com/careers/opportunities?gh_jid=7476593; earlier 2024-09-11 New Grad Associate SWE (NYC)",
-  "excluded_reason": null,
-  "no_sponsorship": false,
-  "jobs_page": "https://www.mlb.com/careers/opportunities",
-  "jobs_spec": "gh:majorleaguebaseball",
-  "evidence": "gh:majorleaguebaseball full board (32) read 2026-10-26: only SWE postings (Boulder, New York) require 3+ years professional experience and mentoring; Replay broadcast engineers are part-time non-software. No new-grad SWE live.",
-  "confidence": "high"
+ "company": "Major League Baseball (MLB)",
+ "tier": 5,
+ "checked": "2026-11-02",
+ "postings": [
+  {
+   "title": "Software Engineer, Baseball Enterprise",
+   "url": "https://www.mlb.com/careers/jobs/league?gh_jid=8300921",
+   "location": "Boulder, CO",
+   "opened": "2026-10-29",
+   "date_source": "greenhouse first_published",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "api",
+   "level": "unlabeled",
+   "level_basis": "Required: 2+ years of professional experience; duties are build/maintain services and seek feedback, no lead or mentor role; no higher level in title",
+   "no_sponsorship": false
+  }
+ ],
+ "dropped": [],
+ "excluded_reason": null,
+ "no_sponsorship": false,
+ "status": "open",
+ "last_cycle_opened": "2025-12-18",
+ "last_cycle_basis": "Tracker: Associate Software Engineer - Baseball Enterprise (Boulder) 2025-12-18, https://www.mlb.com/careers/opportunities?gh_jid=7476593; earlier 2024-09-11 New Grad Associate SWE (NYC)",
+ "jobs_page": "https://www.mlb.com/careers/opportunities",
+ "jobs_spec": "gh:majorleaguebaseball",
+ "jobs_spec_basis": "gh:majorleaguebaseball confirmed; mlb.com careers embeds gh_jid",
+ "evidence": "gh:majorleaguebaseball full board (38) read 2026-11-02; Boulder Baseball Enterprise SWE (2+ yrs, no lead duties, mentorship only a culture line) live via Greenhouse API, counted unlabeled. Two SWEs and Fan Identity SWE ask 3+ yrs; Android senior.",
+ "confidence": "medium"
 }

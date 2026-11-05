@@ -1,29 +1,16 @@
 {
-  "company": "XPENG",
-  "tier": 5,
-  "checked": "2026-10-26",
-  "status": "closed",
-  "postings": [],
-  "dropped": [
-    {
-      "url": "https://job-boards.greenhouse.io/xpengmotors/jobs/8680015002",
-      "reason": "gone: not on the Greenhouse board; page URL shows the board index instead of the posting"
-    },
-    {
-      "url": "https://job-boards.greenhouse.io/xpengmotors/jobs/8680040002",
-      "reason": "gone: not on the Greenhouse board; page URL shows the board index instead of the posting"
-    },
-    {
-      "url": "https://job-boards.greenhouse.io/xpengmotors/jobs/8811971002",
-      "reason": "gone: not on the Greenhouse board; page URL shows the board index instead of the posting"
-    }
-  ],
-  "last_cycle_opened": "2025-08-14",
-  "last_cycle_basis": "tracker first seen: Autonomous Driving Center Full-Time Position, Santa Clara CA, https://job-boards.greenhouse.io/xpengmotors/jobs/8091749002",
-  "excluded_reason": null,
-  "no_sponsorship": false,
-  "jobs_page": "https://job-boards.greenhouse.io/xpengmotors",
-  "jobs_spec": "gh:xpengmotors",
-  "evidence": "Greenhouse full board (22) 2026-10-26: no entry role (Senior/Staff ML, interns, contractor IT). Three 2027 campus postings (8680015002, 8680040002, 8811971002) are not on the API board and their page URL shows the board index, so they are gone (earlier run counted them).",
-  "confidence": "medium"
+ "company": "XPENG",
+ "tier": 5,
+ "status": "closed",
+ "postings": [],
+ "last_cycle_opened": "2025-08-14",
+ "last_cycle_basis": "tracker first seen: Autonomous Driving Center Full-Time Position, Santa Clara CA, https://job-boards.greenhouse.io/xpengmotors/jobs/8091749002",
+ "excluded_reason": null,
+ "no_sponsorship": false,
+ "jobs_page": "https://job-boards.greenhouse.io/xpengmotors",
+ "jobs_spec": "gh:xpengmotors",
+ "evidence": "Greenhouse full board (19) 2026-11-02: no entry role (Senior/Staff ML, interns, managers). Three 2027 campus postings seen earlier (8680015002, 8680040002, 8811971002) are absent from the API, so gone. Closed.",
+ "confidence": "medium",
+ "checked": "2026-11-02",
+ "dropped": []
 }

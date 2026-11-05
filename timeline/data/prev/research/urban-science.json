@@ -1,17 +1,30 @@
 {
-  "company": "Urban Science",
-  "tier": 5,
-  "checked": "2026-10-26",
-  "status": "closed",
-  "postings": [],
-  "dropped": [],
-  "last_cycle_opened": null,
-  "last_cycle_basis": "no tracker history before 2026-08; none found",
-  "excluded_reason": null,
-  "no_sponsorship": false,
-  "jobs_page": "https://careers-urbanscience.icims.com/jobs/search",
-  "jobs_spec": null,
-  "jobs_spec_basis": "company careers site is the iCIMS portal careers-urbanscience.icims.com; no API spec",
-  "evidence": "iCIMS list (9 jobs) read 2026-10-26. Tracker-seen Associate Software Engineer - Serviceview (Detroit, job 5181) returns 'job could not be found'. Associate SWE live is Madrid only. Detroit Implementation Engineer (5227) needs min 2 yrs, SQL data pipeline duties, may mentor, no sponsorship: judged not entry SWE, left out.",
-  "confidence": "medium"
+ "checked": "2026-11-02",
+ "postings": [
+  {
+   "title": "Associate Software Engineer",
+   "url": "https://careers-urbanscience.icims.com/jobs/5234/associate-software-engineer/job",
+   "location": "Detroit, MI",
+   "opened": "2026-10-30",
+   "date_source": "page text",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "browser",
+   "level": "unlabeled",
+   "level_basis": "Associate Software Engineer title; no years of experience required, 'desire and ability to learn' stack; Agile team, no lead duties",
+   "no_sponsorship": true
+  }
+ ],
+ "dropped": [],
+ "last_cycle_opened": null,
+ "last_cycle_basis": "no tracker history before 2026-08; none found",
+ "excluded_reason": null,
+ "no_sponsorship": false,
+ "confidence": "medium",
+ "company": "Urban Science",
+ "tier": 5,
+ "status": "open",
+ "jobs_page": "https://careers-urbanscience.icims.com/jobs/search",
+ "jobs_spec": null,
+ "evidence": "iCIMS list (10 jobs) and posting page fetched over HTTP 2026-11-02: Associate Software Engineer (Detroit, job 5234, posted 2026-10-30, .NET/Angular, no years required, no immigration sponsorship) live. Madrid Associate SWE 5178 is non-US; Senior SWE and Implementation Engineer not counted."
 }

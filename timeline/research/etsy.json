@@ -1,21 +1,21 @@
 {
-  "company": "Etsy",
-  "tier": 4,
-  "status": "closed",
-  "dropped": [
-    {
-      "url": "https://etsy.wd5.myworkdayjobs.com/Etsy_Careers/job/Brooklyn-New-York/Software-Engineer-I--Marketplace-Makers_JR6037-1",
-      "reason": "gone: not on the full Workday board (74) on 2026-10-27; CXS job endpoint returns 403"
-    }
-  ],
-  "last_cycle_opened": "2025-12-01",
-  "last_cycle_basis": "tracker first seen: Software Engineer 1 - Machine Learning, Brooklyn (2025-12-01); Software Engineer 1 - Core Data 2026-01-07",
-  "jobs_page": "https://etsy.wd5.myworkdayjobs.com/Etsy_Careers",
-  "jobs_spec": "wd:etsy/wd5/Etsy_Careers",
-  "evidence": "Full Workday board (74) 2026-10-27: Software Engineer I, Marketplace Makers (opened 2026-10-21) still not listed. Rest are Senior, Staff or II; ML Engineer Search Ads/Recs (JR6022) is advertised at senior level ($182k-$246k per aggregator), left out. Posting pages not readable (403).",
-  "confidence": "medium",
-  "checked": "2026-10-27",
-  "excluded_reason": null,
-  "no_sponsorship": false,
-  "postings": []
+ "company": "Etsy",
+ "tier": 4,
+ "status": "closed",
+ "postings": [],
+ "dropped": [
+  {
+   "url": "https://etsy.wd5.myworkdayjobs.com/Etsy_Careers/job/Brooklyn-New-York/Software-Engineer-I--Marketplace-Makers_JR6037-1",
+   "reason": "gone: absent from the full Workday board list and the Workday posting API returns an error (tracker first seen 2026-10-20, now closed)"
+  }
+ ],
+ "last_cycle_opened": "2025-12-01",
+ "last_cycle_basis": "tracker first seen: Software Engineer 1 - Machine Learning, Brooklyn (2025-12-01); Software Engineer 1 - Core Data 2026-01-07",
+ "jobs_page": "https://etsy.wd5.myworkdayjobs.com/Etsy_Careers",
+ "jobs_spec": "wd:etsy/wd5/Etsy_Careers",
+ "evidence": "Workday board (73, full) 2026-11-03: Software Engineer I Marketplace Makers (JR6037-1, seen 2026-10-20) is no longer listed or readable. Remaining engineering roles are Senior, Staff or II; the Search MLE posting hires Senior and Staff levels.",
+ "confidence": "medium",
+ "checked": "2026-11-03",
+ "excluded_reason": null,
+ "no_sponsorship": false
 }

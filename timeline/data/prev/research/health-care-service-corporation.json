@@ -1,16 +1,21 @@
 {
- "company": "Health Care Service Corporation (HCSC)",
- "tier": 5,
- "checked": "2026-10-26",
- "status": "not_yet",
- "postings": [],
- "dropped": [],
- "last_cycle_opened": "2026-02-27",
- "last_cycle_basis": "tracker first seen: Associate Developer - Mainframe (Helena, MT) 2026-02-27 (off-cycle); Associate Automation Programmer 2026-04-29",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://hcsc.wd1.myworkdayjobs.com/HCSC_External",
- "jobs_spec": "wd:hcsc/wd1/HCSC_External",
- "evidence": "Workday full board (190) read 2026-10-26: Early Careers postings are interns (data, systems analyst, security, delivery analyst) and a New Grad Leadership Development Program for MHA/MBA students (not software). No developer or entry SWE role live.",
- "confidence": "high"
+  "company": "Health Care Service Corporation (HCSC)",
+  "tier": 5,
+  "checked": "2026-11-02",
+  "status": "closed",
+  "postings": [],
+  "dropped": [
+    {
+      "url": "https://hcsc.wd1.myworkdayjobs.com/HCSC_External/job/National-Remote/Developer_R0056051-1",
+      "reason": "gone: not on the Workday board (183, full); earlier browser check showed page not found"
+    }
+  ],
+  "last_cycle_opened": "2026-02-27",
+  "last_cycle_basis": "tracker first seen: Associate Developer - Mainframe (Helena, MT) 2026-02-27 (off-cycle); Associate Automation Programmer 2026-04-29",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://hcsc.wd1.myworkdayjobs.com/HCSC_External",
+  "jobs_spec": "wd:hcsc/wd1/HCSC_External",
+  "evidence": "Workday full board (183) 2026-11-02: entry-level Developer R0056051 (counted earlier, bachelor + 2 yrs) is absent from board (earlier browser check: page not found). Remaining Early Careers postings are interns or non-software; others senior.",
+  "confidence": "medium"
 }

@@ -1,7 +1,6 @@
 {
- "company": "Abridge",
- "tier": 3,
- "status": "open",
+ "checked": "2026-11-03",
+ "dropped": [],
  "postings": [
   {
    "title": "Member of Technical Staff, Early Career",
@@ -13,18 +12,19 @@
    "grad_window": null,
    "live_verified": "api",
    "level": "new-grad title",
-   "level_basis": "Early Career title; posting says new grads join in office in SF/NYC",
+   "level_basis": "Early Career title; posting seeks early-career Software Engineers and says new grads join in office in SF/NYC",
    "no_sponsorship": false
   }
  ],
+ "no_sponsorship": false,
+ "excluded_reason": null,
+ "company": "Abridge",
+ "tier": 3,
+ "status": "open",
  "last_cycle_opened": "2025-08-25",
  "last_cycle_basis": "tracker first seen: 'Full Stack Engineer - New Grad' (Ashby 55958eb5)",
- "excluded_reason": null,
- "no_sponsorship": false,
  "jobs_page": "https://jobs.ashbyhq.com/abridge",
  "jobs_spec": "ashby:abridge",
- "evidence": "Ashby API (39, full) read 2026-10-27: MTS Early Career still live and listed, publishedAt 2026-09-15, tracker saw same ID 2026-07-13; text says new grads work in office in SF/NYC; no sponsorship/citizenship text, no deadline. Other MTS roles are experienced or research.",
- "confidence": "high",
- "checked": "2026-10-27",
- "dropped": []
+ "evidence": "2026-11-03: Ashby API (37, full) and detail read: MTS Early Career live (publishedAt 2026-09-15; tracker saw it 2026-07-13). No sponsorship or citizenship text, no deadline. Other MTS roles need 3-5+ yrs.",
+ "confidence": "high"
 }

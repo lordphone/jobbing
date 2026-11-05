@@ -1,16 +1,31 @@
 {
   "company": "Smartsheet",
   "tier": 4,
-  "checked": "2026-10-27",
-  "status": "no_program_found",
-  "postings": [],
+  "status": "open",
+  "postings": [
+    {
+      "title": "Software Engineer I (Remote Eligible)",
+      "url": "https://job-boards.greenhouse.io/smartsheet/jobs/8347710",
+      "location": "Remote (US)",
+      "opened": "2026-11-02",
+      "date_source": "greenhouse first_published",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "new-grad title",
+      "level_basis": "Title 'Software Engineer I'; requires 1+ years programming experience; no lead or architecture duties",
+      "no_sponsorship": false
+    }
+  ],
   "dropped": [],
   "last_cycle_opened": null,
-  "last_cycle_basis": null,
+  "last_cycle_basis": "none in Jul 2025-Jan 2026; tracker saw Software Engineer 1 - Secure Platform Operations (Remote US) 2026-03-19",
   "excluded_reason": null,
   "no_sponsorship": false,
   "jobs_page": "https://job-boards.greenhouse.io/smartsheet",
   "jobs_spec": "gh:smartsheet",
-  "evidence": "Greenhouse full board (86) 2026-10-27: US SWE reqs are Sr I/II, principal or manager; Software Engineer II Full Stack (remote US, 8097667) is II level, asks 2+ yrs and 'Mentor junior engineers', not counted. Entry-level roles only in Bangalore/Bulgaria.",
-  "confidence": "high"
+  "jobs_spec_basis": "saved board confirmed; careers page links to Greenhouse smartsheet",
+  "evidence": "Greenhouse full board (76) read 2026-11-03: Software Engineer I (remote US, first published 2026-11-02) asks 1+ yrs, entry level, still live via API, counted. Other SWE roles are Sr/II/Principal or outside US.",
+  "confidence": "medium",
+  "checked": "2026-11-03"
 }

@@ -1,52 +1,30 @@
 {
  "company": "Charles Schwab",
  "tier": 5,
+ "checked": "2026-11-02",
  "status": "open",
  "postings": [
-  {
-   "title": "Software Engineer",
-   "url": "https://career-schwab.icims.com/jobs/128738/software-engineer/job",
-   "location": "Jersey City, NJ",
-   "opened": "2026-10-22",
-   "date_source": "page text (iCIMS Posted Date)",
-   "deadline": "2026-10-28",
-   "grad_window": null,
-   "live_verified": "browser",
-   "level": "unlabeled",
-   "level_basis": "Requires '2+ years of hands-on experience developing enterprise applications'; no lead duties",
-   "no_sponsorship": false
-  },
   {
    "title": "Software Development Engineer (React/.NET)",
    "url": "https://career-schwab.icims.com/jobs/124933/software-development-engineer-%28react-.net%29/job",
    "location": "Austin, TX",
-   "opened": "2026-10-15",
-   "date_source": "page text (iCIMS Posted Date)",
-   "deadline": "2026-10-30",
+   "opened": "2026-11-02",
+   "date_source": "page text",
+   "deadline": "2026-11-17",
    "grad_window": null,
-   "live_verified": "browser",
+   "live_verified": "api",
    "level": "unlabeled",
-   "level_basis": "Requires '2+ years of professional experience building web applications' (React, .NET, CI/CD); $135K-$148K; no lead duties",
+   "level_basis": "requires 'BA/BS degree in Computer Science or equivalent work experience. 2+ years of professional experience building web applications'; no lead or mentor duties; $135K-$148K",
    "no_sponsorship": false
   }
  ],
- "dropped": [
-  {
-   "url": "https://career-schwab.icims.com/jobs/127949/associate-software-engineer/job",
-   "reason": "gone: posting URL redirects to search results, deadline 10/24 passed"
-  },
-  {
-   "url": "https://career-schwab.icims.com/jobs/127125/c%23-.net--web-developer/job",
-   "reason": "gone: posting URL redirects to search results, deadline 10/25 passed"
-  }
- ],
+ "dropped": [],
  "last_cycle_opened": "2025-11-21",
  "last_cycle_basis": "tracker first seen 2025-11-21",
- "jobs_page": "https://career-schwab.icims.com",
- "jobs_spec": null,
- "evidence": "iCIMS 'software' search (83 jobs) plus associate/entry/graduate/junior/2027 searches read 2026-10-26 via curl. Two 2-year-ask SWE roles live. Associate Software Engineer 127949 and .NET Web Developer 127125 are gone. Most others are 4+ years or senior.",
- "confidence": "medium",
  "excluded_reason": null,
  "no_sponsorship": false,
- "checked": "2026-10-26"
+ "jobs_page": "https://career-schwab.icims.com",
+ "jobs_spec": null,
+ "evidence": "iCIMS search of software/engineer/developer/associate/data read over HTTP 2026-11-02. SDE (React/.NET) 124933 Austin is live again (datePosted 2026-11-02, deadline 11/17), requires 2+ yrs, no lead/mentor duties, counted unlabeled; earlier run saw it 410 Gone. Specialist SD&E 128852 (24 months, mentors junior staff) left out. Other roles need 3+ to 8+ yrs.",
+ "confidence": "medium"
 }

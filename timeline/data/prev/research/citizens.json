@@ -1,43 +1,25 @@
 {
- "company": "Citizens (Citizens Financial Group)",
- "tier": 5,
- "checked": "2026-10-26",
- "status": "open",
- "postings": [
-  {
-   "title": "Software Engineer | Enterprise Technology & Security Development Program",
-   "url": "https://hcgn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/49291",
-   "location": "Johnston, RI; Phoenix, AZ; Plano, TX",
-   "opened": "2026-09-11",
-   "date_source": "tracker first seen",
-   "deadline": null,
-   "grad_window": "Spring 2027 graduation (program start 2027-06-28)",
-   "live_verified": "api",
-   "level": "new-grad title",
-   "level_basis": null,
-   "no_sponsorship": true
-  },
-  {
-   "title": "Data Engineer | Enterprise Technology & Security Development Program",
-   "url": "https://hcgn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/49290",
-   "location": "Johnston, RI; Phoenix, AZ; Plano, TX",
-   "opened": "2026-09-11",
-   "date_source": "tracker first seen",
-   "deadline": null,
-   "grad_window": "Spring 2027 graduation (program start 2027-06-28)",
-   "live_verified": "api",
-   "level": "new-grad title",
-   "level_basis": null,
-   "no_sponsorship": true
-  }
- ],
- "dropped": [],
- "last_cycle_opened": "2025-10-30",
- "last_cycle_basis": "tracker first-seen 2025-10-30 (Data Engineer, Citizens Oracle board job 41913)",
- "excluded_reason": null,
- "no_sponsorship": true,
- "jobs_page": "https://hcgn.fa.us2.oraclecloud.com",
- "jobs_spec": "oracle:hcgn.fa.us2.oraclecloud.com/CX_1",
- "evidence": "Oracle board (502, full) 2026-10-26 omits the ETS programs, but the requisition detail API still returns ETS Software Engineer (49291) and Data Engineer (49290) with full text, Spring 2027 grads, start 2027-06-28, Johnston/Phoenix/Plano. Not in public list (no posted dates). Permanent work authorization required, no sponsorship.",
- "confidence": "medium"
+  "company": "Citizens (Citizens Financial Group)",
+  "tier": 5,
+  "status": "closed",
+  "dropped": [
+    {
+      "url": "https://hcgn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/49291",
+      "reason": "gone: browser page shows \"This job is no longer available\"; not on Oracle API"
+    },
+    {
+      "url": "https://hcgn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/49290",
+      "reason": "gone: browser page shows \"This job is no longer available\"; not on Oracle API"
+    }
+  ],
+  "last_cycle_opened": "2025-10-30",
+  "last_cycle_basis": "tracker first-seen 2025-10-30 (Data Engineer, Citizens Oracle board job 41913)",
+  "no_sponsorship": true,
+  "jobs_page": "https://hcgn.fa.us2.oraclecloud.com",
+  "jobs_spec": "oracle:hcgn.fa.us2.oraclecloud.com/CX_1",
+  "evidence": "2026-11-02: ETS Development Program Software Engineer (49291) and Data Engineer (49290), opened 2026-09-11, now show \"This job is no longer available\" in browser and are absent from the Oracle API (also 49903 SWE 1, 48633 AI SWE 1). No entry software role in board (99). Earlier note: permanent work authorization required, no sponsorship.",
+  "confidence": "high",
+  "checked": "2026-11-02",
+  "postings": [],
+  "excluded_reason": null
 }

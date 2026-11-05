@@ -1,30 +1,43 @@
 {
-  "company": "CLEAR (Clear Secure)",
-  "tier": 4,
-  "checked": "2026-10-27",
-  "status": "open",
-  "postings": [
-    {
-      "title": "Software Development Engineer I",
-      "url": "https://job-boards.greenhouse.io/clear/jobs/8241829",
-      "location": "Austin, TX",
-      "opened": "2026-10-14",
-      "date_source": "greenhouse first_published",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "unlabeled",
-      "level_basis": "\"looking for an early career Software Engineer\"; \"0-2 years of professional full-stack software engineering experience\"; $105,000-$125,000",
-      "no_sponsorship": false
-    }
-  ],
-  "dropped": [],
-  "last_cycle_opened": "2025-11-27",
-  "last_cycle_basis": "tracker last-cycle first seen 2025-11-27",
-  "excluded_reason": null,
-  "no_sponsorship": false,
-  "jobs_page": "https://job-boards.greenhouse.io/clear",
-  "jobs_spec": "gh:clear",
-  "evidence": "gh:clear full board (64) read 2026-10-27. SDE I (Austin, posted 2026-10-14) is early career, 0-2 yrs, live via API. Other SWE roles need 3+ yrs or are II/III/Senior/Staff.",
-  "confidence": "high"
+ "company": "CLEAR (Clear Secure)",
+ "tier": 4,
+ "status": "open",
+ "postings": [
+  {
+   "title": "Software Development Engineer I",
+   "url": "https://job-boards.greenhouse.io/clear/jobs/8241829",
+   "location": "Austin, TX",
+   "opened": "2026-10-14",
+   "date_source": "greenhouse first_published",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "api",
+   "level": "unlabeled",
+   "level_basis": "\"early career Software Engineer\"; \"0-2 years of professional full-stack software engineering experience\"; $105,000-$125,000",
+   "no_sponsorship": false
+  },
+  {
+   "title": "Forward Deployed AI Engineer I",
+   "url": "https://job-boards.greenhouse.io/clear/jobs/8259786",
+   "location": "New York, NY",
+   "opened": "2026-10-07",
+   "date_source": "greenhouse first_published",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "api",
+   "level": "unlabeled",
+   "level_basis": "Level I title; \"0-2 years of experience in software engineering, AI engineering, machine learning engineering\"; $129,500-$150,500",
+   "no_sponsorship": false
+  }
+ ],
+ "last_cycle_opened": "2025-11-27",
+ "last_cycle_basis": "tracker first seen 2025-11-27",
+ "excluded_reason": null,
+ "jobs_page": "https://job-boards.greenhouse.io/clear",
+ "jobs_spec": "gh:clear",
+ "evidence": "gh:clear full board (62) and screen 2026-11-03: SDE I Austin (0-2 yrs, early career) and Forward Deployed AI Engineer I NY (0-2 yrs) live via API, counted. ML Engineer (1-2 yrs but 'experienced', owns architecture, mentors) left out; other SWE roles 3+ yrs.",
+ "confidence": "high",
+ "checked": "2026-11-03",
+ "dropped": [],
+ "no_sponsorship": false
 }

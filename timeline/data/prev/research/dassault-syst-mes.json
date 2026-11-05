@@ -1,16 +1,43 @@
 {
- "company": "Dassault Syst\u00e8mes",
+ "company": "Dassault Systèmes",
  "tier": 5,
- "status": "no_program_found",
- "postings": [],
+ "status": "open",
+ "postings": [
+  {
+   "title": "Software Engineer",
+   "url": "https://www.3ds.com/careers/jobs/software-engineer-550016",
+   "location": "Waltham, MA",
+   "opened": "2026-10-27",
+   "date_source": "page text",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "browser",
+   "level": "unlabeled",
+   "level_basis": "Board experience level '0 to 3 years'; requires bachelor's and '1–4 years'; $110K-$138K",
+   "no_sponsorship": false
+  },
+  {
+   "title": "Fluids AI Engineer",
+   "url": "https://www.3ds.com/careers/jobs/fluids-ai-engineer-548989",
+   "location": "Johnston, RI",
+   "opened": "2026-10-20",
+   "date_source": "page text",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "browser",
+   "level": "unlabeled",
+   "level_basis": "Board experience level '0 to 3 years'; masters or PhD, no years stated; $116K-$140K",
+   "no_sponsorship": false
+  }
+ ],
  "dropped": [],
  "last_cycle_opened": null,
- "last_cycle_basis": "no tracker history; no graduate program posting found for US/Canada",
+ "last_cycle_basis": "no tracker history; only a '2026 Graduate Development Program - Technical Sales' (sales track)",
  "excluded_reason": null,
  "no_sponsorship": false,
  "jobs_page": "https://www.3ds.com/careers/jobs",
  "jobs_spec": null,
- "evidence": "3ds.com job search is JS-only and the browser pane was unavailable 2026-10-26; one web search found only Graduate Development Program Technical Sales (Bellevue), not SWE. Earlier browser read 2026-10-23 found US SWE roles at 2-5+ yrs or senior; kept no_program_found, worth a browser retry.",
- "confidence": "low",
- "checked": "2026-10-26"
+ "evidence": "Both posting pages re-read 2026-11-02 (HTTP 200, Apply shown, posted 10/27 and 10/20, Experience level 0 to 3 years). Borderline (Waltham asks 1-4 yrs), kept as earlier run counted them. Full job list not scanned (browser pane unavailable).",
+ "confidence": "medium",
+ "checked": "2026-11-02"
 }

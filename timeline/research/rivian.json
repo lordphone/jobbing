@@ -1,36 +1,22 @@
 {
-  "company": "Rivian",
-  "tier": 3,
-  "checked": "2026-10-27",
-  "status": "open",
-  "postings": [
-    {
-      "title": "Software Engineer, Edge AI",
-      "url": "https://jobs.ashbyhq.com/rivianvw.tech/45773489-7107-4942-92d0-3f9c48ef79e0",
-      "location": "Palo Alto, CA",
-      "opened": "2026-10-20",
-      "date_source": "ashby publishedAt",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "unlabeled",
-      "level_basis": "'2-4 years of software engineering experience, or a BS or MS in Computer Science... with equivalent demonstrated building experience' (hackathons, projects, internship count)",
-      "no_sponsorship": false
-    }
-  ],
-  "last_cycle_opened": "2025-12-03",
-  "last_cycle_basis": "tracker first seen: Software Engineer - Engineering Productivity - Infotainment Platform, Palo Alto (careers.rivian.com/jobs/27934)",
-  "excluded_reason": null,
-  "no_sponsorship": false,
-  "jobs_page": "https://careers.rivian.com/careers-home/jobs",
-  "jobs_spec": null,
-  "evidence": "2026-10-27: Rivian careers API (955, full) no longer lists Software Engineer 34249 (404). Rivian-VW Tech JV Ashby (158, full): Edge AI SWE (BS/MS accepted, live) stays. Other SWEs ask 1-6+ yrs or are II/senior. 2027 SWE internships only otherwise.",
-  "confidence": "medium",
-  "dropped": [
-    {
-      "url": "https://careers.rivian.com/careers-home/jobs/34249",
-      "reason": "gone: not in the full Rivian careers API list (955 jobs) and the job page returns 404"
-    }
-  ],
-  "jobs_spec_basis": "careers.rivian.com has a JSON jobs API (955 jobs, full); no jobs.py spec. JV roles post on ashby:rivianvw.tech"
+ "checked": "2026-11-03",
+ "postings": [],
+ "dropped": [
+  {
+   "url": "https://jobs.ashbyhq.com/rivianvw.tech/45773489-7107-4942-92d0-3f9c48ef79e0",
+   "reason": "gone: not in the rivianvw.tech Ashby board (159) and Ashby's posting page API returns no posting; browser pane unavailable"
+  }
+ ],
+ "last_cycle_opened": "2025-12-03",
+ "last_cycle_basis": "tracker first seen: Software Engineer - Engineering Productivity - Infotainment Platform, Palo Alto (careers.rivian.com/jobs/27934)",
+ "excluded_reason": null,
+ "no_sponsorship": false,
+ "company": "Rivian",
+ "tier": 3,
+ "status": "closed",
+ "jobs_page": "https://careers.rivian.com/careers-home/jobs",
+ "jobs_spec": null,
+ "jobs_spec_basis": "careers.rivian.com has a JSON jobs API (936 jobs, full); no jobs.py spec. VW JV roles post on ashby:rivianvw.tech",
+ "evidence": "2026-11-03: careers API (950, full): Early Career roles are mechanical/electrical, AppSec Vancouver (security), Cloud Ops Atlanta (ops infra, left out); SWE II Vancouver and Embedded SWE II are II-level. Rivian-VW Tech Ashby (159, full): Edge AI SWE seen 2026-11-02 is now gone, so status is closed. Systems Architecture SWE asks 1-3 yrs systems engineering, not counted.",
+ "confidence": "medium"
 }

@@ -1,22 +1,9 @@
 {
   "company": "Intercontinental Exchange (ICE)",
   "tier": 4,
-  "checked": "2026-10-27",
+  "checked": "2026-11-03",
   "status": "open",
   "postings": [
-    {
-      "title": "Associate Full Stack Developer (Full Stack Developer I)",
-      "url": "https://careers-ice.icims.com/jobs/13433/associate-full-stack-developer/job",
-      "location": "Jacksonville, FL",
-      "opened": "2026-10-01",
-      "date_source": "icims datePosted",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "browser",
-      "level": "unlabeled",
-      "level_basis": "Associate title; requires 1+ years of professional software development experience or equivalent",
-      "no_sponsorship": false
-    },
     {
       "title": "Full Stack Developer (Settlements platform)",
       "url": "https://careers-ice.icims.com/jobs/13120/full-stack-developer/job",
@@ -42,15 +29,33 @@
       "level": "unlabeled",
       "level_basis": "'We are hiring at the 2+ year experience level'; no lead or mentor duties; $130,000-160,000",
       "no_sponsorship": false
+    },
+    {
+      "title": "Java Developer (Settlements platform)",
+      "url": "https://careers-ice.icims.com/jobs/11195/java-developer/job",
+      "location": "Atlanta, GA",
+      "opened": "2025-09-05",
+      "date_source": "icims datePosted",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "browser",
+      "level": "unlabeled",
+      "level_basis": "requires 2+ yrs Java; 'with guidance from senior engineers', no lead or mentor duties; same profile as the counted Atlanta Full Stack Developer; posted 2025-09, still listed",
+      "no_sponsorship": false
     }
   ],
-  "dropped": [],
+  "dropped": [
+    {
+      "url": "https://careers-ice.icims.com/jobs/13433/associate-full-stack-developer/job",
+      "reason": "gone: page redirects to the job search with notFound=1"
+    }
+  ],
   "last_cycle_opened": "2026-02-24",
   "last_cycle_basis": "tracker history: 'Software Engineer 1' Jacksonville FL first seen 2026-02-24 (careers-ice.icims.com/jobs/12331)",
   "excluded_reason": null,
   "no_sponsorship": false,
   "jobs_page": "https://careers-ice.icims.com",
   "jobs_spec": null,
-  "evidence": "iCIMS search paged in browser 2026-10-27 and posting pages opened (Apply shown): Associate Full Stack Dev (Jacksonville, 1+), Atlanta Full Stack Dev (2+, guided), NYSE Full Stack SWE (2+) counted. Other devs ask 3+ yrs (Full Stack 13899/13441, Java 13825, Angular 13744) or senior/lead; 2027 interns otherwise.",
-  "confidence": "high"
+  "evidence": "iCIMS search (software/developer/engineer) and posting HTML read 2026-11-03: Atlanta Full Stack Dev 13120 (2+, guided), NYSE Full Stack SWE 13416 (2+), Atlanta Java Dev 11195 (2+, guided) still listed. Associate Full Stack Developer 13433 gone. Newer Java/Full Stack/Engineer II roles ask 3+ yrs.",
+  "confidence": "medium"
 }

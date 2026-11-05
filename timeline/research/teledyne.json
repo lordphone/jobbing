@@ -1,69 +1,31 @@
 {
- "company": "Teledyne",
- "tier": 5,
- "status": "excluded",
- "postings": [
-  {
-   "title": "Jr. Software Engineer",
-   "url": "https://flir.wd1.myworkdayjobs.com/flircareers/job/US---Huntsville-AL/Jr-Software-Engineer_REQ36188",
-   "location": "Huntsville, AL",
-   "opened": "2026-08-09",
-   "date_source": "tracker first seen",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "unlabeled",
-   "level_basis": "Entry Level Software Engineer (0-2 years)",
-   "no_sponsorship": false
-  },
-  {
-   "title": "Associate Software Engineer",
-   "url": "https://flir.wd1.myworkdayjobs.com/flircareers/job/US---Huntsville-AL/Associate-Software-Engineer_REQ36189",
-   "location": "Huntsville, AL",
-   "opened": "on or before 2026-08-13",
-   "date_source": "tracker first seen",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "new-grad title",
-   "level_basis": null,
-   "no_sponsorship": false
-  },
-  {
-   "title": "Associate Software Engineer",
-   "url": "https://flir.wd1.myworkdayjobs.com/flircareers/job/US---Huntsville-AL/Associate-Software-Engineer_REQ36190",
-   "location": "Huntsville, AL",
-   "opened": "on or before 2026-08-28",
-   "date_source": "tracker first seen",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "no",
-   "level": "new-grad title",
-   "level_basis": null,
-   "no_sponsorship": false
-  },
-  {
-   "title": "Jr. Modeling and Simulation Developer",
-   "url": "https://flir.wd1.myworkdayjobs.com/flircareers/job/US---Huntsville-AL/Jr-Modeling-and-Simulation-Developer_REQ36569-2",
-   "location": "Huntsville, AL",
-   "opened": "on or before 2026-08-28",
-   "date_source": "tracker first seen",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "no",
-   "level": "new-grad title",
-   "level_basis": null,
-   "no_sponsorship": false
-  }
- ],
- "last_cycle_opened": null,
- "last_cycle_basis": "jobs.py history: only Junior Modeling and Simulation Developer Huntsville (2026-03), not a clear new-grad SWE window",
- "excluded_reason": "clearance",
- "jobs_page": "https://flir.wd1.myworkdayjobs.com/flircareers",
- "jobs_spec": "wd:flir/wd1/flircareers",
- "evidence": "Workday flircareers full board (768) 2026-10-27. Huntsville Jr. SWE and Associate SWE: 'must be U.S. citizens and must be able to gain and maintain a DoD Secret level clearance'. Chestnut Ridge dev role needs 'U.S. Person'; Goleta Calibration SWE 'citizens or lawful permanent residents'. REQ36190 and M&S not on board list, lookups fail, kept.",
- "confidence": "high",
- "checked": "2026-10-27",
- "dropped": [],
- "no_sponsorship": false
+  "company": "Teledyne",
+  "tier": 5,
+  "checked": "2026-11-03",
+  "status": "excluded",
+  "postings": [
+    {
+      "title": "Associate Software Engineer",
+      "url": "https://flir.wd1.myworkdayjobs.com/flircareers/job/US---Huntsville-AL/Associate-Software-Engineer_REQ36189",
+      "location": "Huntsville, AL",
+      "opened": "on or before 2026-08-13",
+      "date_source": "tracker first seen",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "new-grad title",
+      "level_basis": null,
+      "no_sponsorship": false
+    }
+  ],
+  "dropped": [],
+  "last_cycle_opened": null,
+  "last_cycle_basis": "jobs.py history: only Junior Modeling and Simulation Developer Huntsville (2026-03), not a clear new-grad SWE window",
+  "excluded_reason": "clearance",
+  "no_sponsorship": false,
+  "jobs_page": "https://flir.wd1.myworkdayjobs.com/flircareers",
+  "jobs_spec": "wd:flir/wd1/flircareers",
+  "jobs_spec_basis": "saved board kept: flir careers is Teledyne FLIR's own Workday",
+  "evidence": "Workday flircareers board (766, full) read 2026-11-03: Huntsville Associate SWE REQ36189 live via API, quotes 'successful applicants must be U.S. citizens and must be able to gain and maintain a DoW Secret level clearance'. Other US software roles ask 5+ yrs or need US citizenship/Person.",
+  "confidence": "high"
 }

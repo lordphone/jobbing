@@ -1,21 +1,21 @@
 {
-  "company": "Bloomberg",
-  "tier": 3,
-  "status": "unknown",
-  "postings": [],
-  "last_cycle_opened": "2025-09-25",
-  "last_cycle_basis": "tracker history: Bloomberg Industry Group 'Software Engineering Associate' (Arlington, VA) first seen 2025-09-25; Bloomberg LP posted its 2025 New Grad SWE on 2024-09-17",
-  "jobs_page": "https://bloomberg.avature.net/careers",
-  "jobs_spec": null,
-  "evidence": "Avature list (341, all paged) 2026-10-26 has no US new-grad SWE (only Senior SWE, Client Quant Developer, 2027 Analytics/Support programmes in Asia). JobDetail/21414 2027 Software Engineer - New York has title and Apply only, no description, not in list: shell, not counted.",
-  "confidence": "medium",
-  "checked": "2026-10-26",
-  "dropped": [
-    {
-      "url": "https://bloomberg.avature.net/careers/JobDetail/21414",
-      "reason": "shell: no description, not in the job list"
-    }
-  ],
-  "no_sponsorship": false,
-  "excluded_reason": null
+ "company": "Bloomberg",
+ "tier": 3,
+ "status": "unknown",
+ "dropped": [
+  {
+   "url": "https://bloomberg.avature.net/careers/JobDetail/21414",
+   "reason": "shell: no description, not in the job list"
+  }
+ ],
+ "last_cycle_opened": "2025-09-25",
+ "last_cycle_basis": "tracker history: Bloomberg Industry Group 'Software Engineering Associate' (Arlington, VA) first seen 2025-09-25; Bloomberg LP posted 2025 New Grad SWE on 2024-09-17",
+ "excluded_reason": null,
+ "no_sponsorship": false,
+ "jobs_page": "https://bloomberg.avature.net/careers",
+ "jobs_spec": null,
+ "evidence": "Avature searches (2027, software, engineer, new grad) read over HTTP 2026-11-02: 2027 programmes are Asia/UK/Brazil analytics and support; software roles are Senior/Lead. JobDetail/21414 '2027 Software Engineer - New York' is still a shell (title and Apply only, no description, not listed), not counted.",
+ "confidence": "medium",
+ "checked": "2026-11-02",
+ "postings": []
 }

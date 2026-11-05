@@ -1,21 +1,16 @@
 {
- "company": "Johnson & Johnson",
- "tier": 5,
- "status": "closed",
- "postings": [],
- "dropped": [
-  {
-   "url": "https://jj.wd5.myworkdayjobs.com/JJ/job/Santa-Clara-California-United-States-of-America/Software-Engineer--GUI_R-103326-1",
-   "reason": "gone: not on the full Workday board (1924); API detail returns 403 permission denied, unlike live postings (200)"
-  }
- ],
- "last_cycle_opened": "2025-11-01",
- "last_cycle_basis": "tracker history: R&D Software Engineer 1 (Santa Clara) first seen 2025-11-01, reposted 2026-01-28",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://jj.wd5.myworkdayjobs.com/JJ",
- "jobs_spec": "wd:jj/wd5/JJ",
- "evidence": "Workday full board (1924) read 2026-10-27: Software Engineer, GUI (Auris) not listed. Remaining US tech roles are senior, co-ops, 2+ yr data engineer, or 6-8+ yr Oracle developer. TLDP 2027 is Europe only; Cork grad automation is Ireland.",
- "confidence": "medium",
- "checked": "2026-10-27"
+  "company": "Johnson & Johnson",
+  "tier": 5,
+  "status": "not_yet",
+  "last_cycle_opened": "2025-11-01",
+  "last_cycle_basis": "tracker first seen: R&D Software Engineer 1 (Santa Clara) 2025-11-01, reposted 2026-01-28, now closed",
+  "jobs_page": "https://jj.wd5.myworkdayjobs.com/JJ",
+  "jobs_spec": "wd:jj/wd5/JJ",
+  "evidence": "Workday full board (1676) read 2026-11-03: no US software/ML entry role. Dashboard Developer asks 3 yrs, Oracle Cloud Developer senior; software roles are co-ops only. Has a Technology Leadership Development Program in past cycles; none live.",
+  "confidence": "medium",
+  "checked": "2026-11-03",
+  "dropped": [],
+  "postings": [],
+  "excluded_reason": null,
+  "no_sponsorship": false
 }

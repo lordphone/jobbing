@@ -1,31 +1,31 @@
 {
- "checked": "2026-10-26",
+ "company": "Whatnot",
+ "tier": 3,
+ "status": "open",
  "postings": [
   {
    "title": "Software Engineer, 2027 New Grad",
    "url": "https://jobs.ashbyhq.com/whatnot/29bad846-de60-4be7-a222-69b97e044930",
    "location": "New York, NY; San Francisco, CA; Los Angeles, CA; Seattle, WA",
    "opened": "2026-08-31",
-   "date_source": "ashby publishedDate",
+   "date_source": "page text",
    "deadline": null,
-   "grad_window": "Graduating by Summer 2027",
-   "live_verified": "browser",
+   "grad_window": "Graduated by Summer 2027",
+   "live_verified": "api",
    "level": "new-grad title",
-   "level_basis": "title '2027 New Grad'; 'Graduated with a CS or Software Engineering degree by Summer 2027'",
+   "level_basis": "Title 'Software Engineer, 2027 New Grad'; 'join us post grad in 2027'",
    "no_sponsorship": false
   }
  ],
- "dropped": [],
  "last_cycle_opened": "2025-09-04",
- "last_cycle_basis": "tracker first-seen for prior cycle (carried from earlier research file; jobs.py history shows 2024-09-02 'New Grad 2025' and a 2026-07-13 NYC posting)",
- "excluded_reason": null,
- "no_sponsorship": false,
- "confidence": "high",
- "company": "Whatnot",
- "tier": 3,
- "status": "open",
- "jobs_page": "https://www.whatnot.com/careers/discover",
+ "last_cycle_basis": "tracker first seen 2025-09-04 (carried from earlier research file)",
+ "jobs_page": "https://jobs.ashbyhq.com/whatnot",
  "jobs_spec": null,
- "jobs_spec_basis": "Ashby public posting-api not available for whatnot; jobs.ashbyhq.com/whatnot GraphQL lists the board (145 postings)",
- "evidence": "Ashby posting page opened in browser 2026-10-26: Software Engineer, 2027 New Grad loads in full with description (Early Career, NY/LA/SF/Seattle, $155-160K, graduated by Summer 2027). Not enumerable via public API; other US SWE/ML roles seen 2026-10-22 asked 4-8+ yrs or were senior."
+ "jobs_spec_basis": "Ashby GraphQL board (144 postings) lists the posting; jobs.py ashby spec returned not found",
+ "evidence": "Ashby GraphQL board (141 postings) 2026-11-02 still lists Software Engineer, 2027 New Grad, id 29bad846, hubs NYC/SF/LA/Seattle. Other US SWE roles are Senior/Staff or mid-level. Summer 2027 intern excluded.",
+ "confidence": "high",
+ "checked": "2026-11-02",
+ "dropped": [],
+ "excluded_reason": null,
+ "no_sponsorship": false
 }

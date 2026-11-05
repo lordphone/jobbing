@@ -1,9 +1,18 @@
 {
- "company": "Google",
- "tier": 1,
- "checked": "2026-10-26",
- "status": "open",
  "postings": [
+  {
+   "title": "Software Engineer II, Early Career",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/109116638069957318-software-engineer-ii-early-career",
+   "location": "Mountain View, CA; Kirkland, WA; Los Angeles, CA; Madison, WI; New York, NY; Palo Alto, CA; Pittsburgh, PA; Raleigh, NC; Durham, NC; San Bruno, CA; Seattle, WA; Sunnyvale, CA",
+   "opened": "on or before 2026-11-02",
+   "date_source": "page text (no posted date shown)",
+   "deadline": "at least 2026-11-27",
+   "grad_window": null,
+   "live_verified": "browser",
+   "level": "new-grad title",
+   "level_basis": "Title says Early Career, listed under target_level=EARLY; min quals Bachelor's + 1 year software development; $123,000-$174,000",
+   "no_sponsorship": false
+  },
   {
    "title": "UX Engineer, HUE Futures",
    "url": "https://www.google.com/about/careers/applications/jobs/results/131685895836181190-ux-engineer-hue-futures",
@@ -13,18 +22,23 @@
    "deadline": null,
    "grad_window": null,
    "live_verified": "browser",
-   "level": "new-grad title",
-   "level_basis": "Listed under Google's own target_level=EARLY filter; requires 'Bachelor's degree' and '1 year of experience in front-end development, technical UX design, or prototyping'; JavaScript or TypeScript, HTML and CSS",
+   "level": "unlabeled",
+   "level_basis": "Listed under Google's own target_level=EARLY filter; requires Bachelor's and '1 year of experience in front-end development, technical UX design, or prototyping'",
    "no_sponsorship": false
   }
  ],
  "dropped": [],
  "last_cycle_opened": "2025-09-30",
- "last_cycle_basis": "tracker first-seen 2025-09-30, New Grad 2026: Software Engineer (jobs.py history)",
+ "last_cycle_basis": "tracker first-seen 2025-09-30, New Grad 2026: Software Engineer",
  "excluded_reason": null,
  "no_sponsorship": false,
+ "checked": "2026-11-02",
+ "company": "Google",
+ "tier": 1,
+ "status": "open",
  "jobs_page": "https://www.google.com/about/careers/applications/jobs/results/?target_level=EARLY&location=United%20States",
  "jobs_spec": null,
- "evidence": "Google careers pages (server-rendered) read 2026-10-26: EARLY-level US list (3 pages) and software engineer, early career, new grad 2027 queries. Early Career 2027 Start SWE postings are PhD-only. UX Engineer HUE Futures (EARLY level, 1 yr front-end JS/TS) is the one front-end role counted; posting date not shown.",
+ "jobs_spec_basis": "no API; google.com/about/careers is Google's own site",
+ "evidence": "Google careers pages fetched 2026-11-02, EARLY-level US list (5 pages): SWE II Early Career (1 yr, Apply present, open until at least 2026-11-27, 12 US cities) and UX Engineer HUE Futures live. 2027 Start SWE (Infrastructure, AI/ML) are PhD-only. Waterloo Software Developer II is outside Toronto/Vancouver.",
  "confidence": "medium"
 }

@@ -1,7 +1,7 @@
 {
  "company": "Check Point Software Technologies",
  "tier": 4,
- "checked": "2026-10-27",
+ "checked": "2026-11-03",
  "status": "no_program_found",
  "postings": [],
  "dropped": [],
@@ -11,7 +11,6 @@
  "no_sponsorship": false,
  "jobs_page": "https://careers.checkpoint.com/jobs",
  "jobs_spec": null,
- "evidence": "2026-10-27: careers.checkpoint.com returned 403 to fetch and the shared browser pane was unavailable (tab cap), so no fresh read. Carried forward 2026-10-26 full read (286 jobs, 29 pages): US/Canada jobs were sales, support, security response, marketing, no software/R&D. WebSearch found no US new-grad SWE posting.",
- "confidence": "low",
- "jobs_spec_basis": "careers.checkpoint.com/jobs is the company's own Next.js list; no jobs.py spec"
+ "evidence": "2026-11-03: careers.checkpoint.com returns 403 to fetch and the browser pane was unavailable (tab cap), so no fresh board read. Web search shows only Israel/Switzerland roles, a Nov 2025 San Jose SWE and experienced US AI security roles; no new-grad program. Relying on earlier full browser read.",
+ "confidence": "low"
 }

@@ -1,8 +1,8 @@
 {
  "company": "The ODP Corporation (Office Depot)",
  "tier": 5,
- "checked": "2026-10-27",
- "status": "unknown",
+ "checked": "2026-11-03",
+ "status": "no_program_found",
  "postings": [],
  "dropped": [],
  "last_cycle_opened": null,
@@ -11,7 +11,6 @@
  "no_sponsorship": false,
  "jobs_page": "https://careers.officedepot.com/search/jobs",
  "jobs_spec": null,
- "jobs_spec_basis": "browser pane loads careers.officedepot.com (Phenom-style search); no API spec",
- "evidence": "2026-10-27: careers.officedepot.com sits behind a Cloudflare challenge for curl and WebFetch (403) and the shared browser pane was at its tab cap, so the job search could not be read. 2026-10-26 browser check found no entry SWE (software search 8 results, all merchant/marketing); retry in browser.",
+ "evidence": "careers.officedepot.com and jobs.officedepot.com returned 403 (Cloudflare) to curl and WebFetch on 2026-11-03, and the browser pane had no free tab. Relying on 2026-11-01 browser check (engineer 0 results, software 8 non-engineering roles) and web search showing only senior SDE roles (3+ yrs).",
  "confidence": "low"
 }

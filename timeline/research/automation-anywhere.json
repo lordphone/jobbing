@@ -1,16 +1,16 @@
 {
   "company": "Automation Anywhere",
   "tier": 5,
-  "checked": "2026-10-27",
   "status": "closed",
+  "jobs_page": "https://automationanywhere.wd5.myworkdayjobs.com/AutomationAnywhereJobs",
+  "jobs_spec": "wd:automationanywhere/wd5/AutomationAnywhereJobs",
+  "last_cycle_basis": "jobs.py history: none found",
+  "evidence": "Workday full board (34) 2026-11-03: no US engineering roles; US roles are sales/director, engineering is India/Japan. Earlier this-cycle Software Engineer JR1492 (San Jose, first seen 2026-10-06) is absent from the board and its job endpoint returns 403 while other reqs return 200; browser pane unavailable.",
+  "confidence": "medium",
+  "checked": "2026-11-03",
   "postings": [],
   "dropped": [],
   "last_cycle_opened": null,
-  "last_cycle_basis": "jobs.py history: no prior-cycle new-grad SWE posting found",
   "excluded_reason": null,
-  "no_sponsorship": false,
-  "jobs_page": "https://automationanywhere.wd5.myworkdayjobs.com/AutomationAnywhereJobs",
-  "jobs_spec": "wd:automationanywhere/wd5/AutomationAnywhereJobs",
-  "evidence": "Workday full board (36) read 2026-10-27: Software Engineer JR1492 (San Jose, opened 2026-10-06) absent from board and earlier page showed does-not-exist, closed kept. Remaining US roles are sales/director/product; engineering openings non-US.",
-  "confidence": "medium"
+  "no_sponsorship": false
 }

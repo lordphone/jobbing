@@ -1,22 +1,22 @@
 {
- "company": "Liberty Mutual",
- "tier": 5,
- "status": "closed",
- "postings": [],
- "dropped": [
-  {
-   "url": "https://searchjobs.libertymutualgroup.com/careers/job/618519062757",
-   "reason": "gone: 2027 TechStart Full-Time Program is absent from the full 219-job listing, its page has no Apply button, and its iCIMS apply page (campus-libertymutual.icims.com/jobs/77144) shows no job"
-  }
- ],
- "last_cycle_basis": "unknown; no TechStart or entry SWE posting in tracker history for Jul 2025 - Jan 2026",
- "jobs_page": "https://searchjobs.libertymutualgroup.com/careers",
- "jobs_spec": null,
- "jobs_spec_basis": "Eightfold site: /api/apply/v2/jobs?domain=libertymutual.com lists all jobs from inside the page",
- "evidence": "Eightfold listing API read in browser 2026-10-26 (219 jobs, full): 2027 TechStart Full-Time Program (0-2 yrs, created Aug 2026) is not listed, page has no Apply button, iCIMS page empty. Other tech roles are Principal/Manager; remaining entry programs are claims, underwriting, analyst development, co-ops and internships.",
- "confidence": "medium",
- "checked": "2026-10-26",
- "last_cycle_opened": null,
- "excluded_reason": null,
- "no_sponsorship": false
+  "company": "Liberty Mutual",
+  "tier": 5,
+  "status": "closed",
+  "postings": [],
+  "last_cycle_opened": null,
+  "last_cycle_basis": "unknown; no TechStart or entry SWE posting in tracker history for Jul 2025 - Jan 2026 (tracker has Analyst 1 - Data Science 2025-12-09, not SWE)",
+  "excluded_reason": null,
+  "jobs_page": "https://searchjobs.libertymutualgroup.com/careers",
+  "jobs_spec": null,
+  "evidence": "Eightfold API 2026-11-02 (queries software engineer, developer, engineer, entry level, TechStart, associate software, graduate, technology, AI, data science): 2027 TechStart Full-Time Program (created 2026-08-11) not listed, so closed. Other tech roles are Principal/Senior/Manager; remaining entry roles are claims, co-ops, internships.",
+  "confidence": "medium",
+  "dropped": [
+    {
+      "url": "https://searchjobs.libertymutualgroup.com/careers/job/618519062757",
+      "reason": "gone: 2027 TechStart Full-Time Program (created 2026-08-11) is absent from the Eightfold listing API (query TechStart returns 0) and its iCIMS apply page campus-libertymutual.icims.com/jobs/77144 no longer works"
+    }
+  ],
+  "jobs_spec_basis": "Eightfold site: /api/apply/v2/jobs?domain=libertymutual.com lists jobs over plain HTTP",
+  "checked": "2026-11-02",
+  "no_sponsorship": false
 }

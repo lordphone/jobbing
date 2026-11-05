@@ -1,21 +1,22 @@
 {
- "company": "Lucid",
- "tier": 4,
- "status": "closed",
- "postings": [],
- "dropped": [
-  {
-   "url": "https://lucidmotors.com/careers/search/5242854007?gh_jid=5242854007",
-   "reason": "gone: Greenhouse API 404 for job 5242854007, not on the board list"
-  }
- ],
- "last_cycle_opened": null,
- "last_cycle_basis": "no Lucid Motors new-grad SWE in tracker history; the 2025-09-16 tracker hit is likely Lucid Software (a different company)",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://lucidmotors.com/careers/search",
- "jobs_spec": "gh:lucidmotors",
- "evidence": "gh:lucidmotors full board (445) 2026-10-26. ADAS Behavior Planning SWE (5242854007, counted earlier) is still gone (API 404). Perception SWE/MLE need MS or PhD and years, Data Infra 3+, ADAS Simulation 3+ (1+ with MS, automotive). ML Engineer (5254390007, MS or PhD, no years, independent research-level) judged not entry-level. No entry SWE live.",
- "confidence": "medium",
- "checked": "2026-10-26"
+  "company": "Lucid",
+  "tier": 4,
+  "checked": "2026-11-02",
+  "status": "closed",
+  "postings": [],
+  "dropped": [
+    {
+      "url": "https://lucidmotors.com/careers/search/5242854007?gh_jid=5242854007",
+      "reason": "gone: Greenhouse API 404 for job 5242854007, not on the board list"
+    }
+  ],
+  "last_cycle_opened": null,
+  "last_cycle_basis": "no Lucid Motors new-grad SWE in tracker history; the 2025-09-16 tracker hit is likely Lucid Software (a different company)",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://lucidmotors.com/careers/search",
+  "jobs_spec": "gh:lucidmotors",
+  "jobs_spec_basis": "careers page job links go to Greenhouse gh:lucidmotors",
+  "evidence": "gh:lucidmotors full board (449) 2026-11-02. ADAS Behavior Planning SWE (5242854007, counted earlier) returns 404 from the Greenhouse API and is off the board, so closed. Perception SWE, Data Infra, Sim Dev Body Controls and System Validation need 2-3+ yrs. ML Engineer (5254390007, GeoAI, MS or PhD, no years, research-level duties): left out as unclear.",
+  "confidence": "medium"
 }

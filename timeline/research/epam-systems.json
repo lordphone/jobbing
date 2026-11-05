@@ -1,16 +1,16 @@
 {
   "company": "EPAM Systems",
   "tier": 5,
-  "checked": "2026-10-27",
   "status": "unknown",
   "postings": [],
-  "dropped": [],
   "last_cycle_opened": null,
   "last_cycle_basis": "none found; EPAM hires US juniors only occasionally",
   "excluded_reason": null,
   "no_sponsorship": false,
   "jobs_page": "https://careers.epam.com/en/jobs/united_states_of_america",
   "jobs_spec": null,
-  "evidence": "Could not read the board this run: careers.epam.com is a JS app with no usable plain API, and the browser pane had no free tab. The 2026-10-26 browser read listed all 227 US jobs as Senior/Lead/Director/Management plus one Middle Node.js (4+ yrs), and an earlier Junior Android Engineer (seen 2026-09-29) was gone. Retry in the browser.",
-  "confidence": "low"
+  "evidence": "Careers site is JS-only; browser pane unavailable (tab cap) so postings could not be opened 2026-11-03. Prior browser read (11-02) found no junior US role, but search surfaced Junior Android Engineer and Junior Python AI Developer (Sunnyvale, CA; client roles, ~2 yrs max, hourly pay). Retry in browser.",
+  "confidence": "low",
+  "dropped": [],
+  "checked": "2026-11-03"
 }

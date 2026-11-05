@@ -1,7 +1,7 @@
 {
  "company": "New York Life Insurance Company",
  "tier": 5,
- "checked": "2026-10-26",
+ "checked": "2026-11-02",
  "status": "open",
  "postings": [
   {
@@ -33,12 +33,12 @@
  ],
  "dropped": [],
  "last_cycle_opened": null,
- "last_cycle_basis": "unknown; no tracker record found",
+ "last_cycle_basis": "none found",
  "excluded_reason": null,
  "no_sponsorship": false,
  "jobs_page": "https://careers.newyorklife.com/careers",
  "jobs_spec": null,
- "jobs_spec_basis": "Eightfold site; pcsx not enabled, but /api/apply/v2/jobs?domain=newyorklife.com lists the board",
- "evidence": "Eightfold apply API 2026-10-26: list search (queries engineer, developer, software, associate, graduate) shows only Senior Associate/CVP engineers and 2027 internships. Associate Full-Stack AI Engineer (1-3 yrs) and Associate Full Stack Developer (1+ yr) still served by id with full descriptions (updated Sep-Oct) but not in list search; kept from earlier run, not a shell.",
- "confidence": "low"
+ "jobs_spec_basis": "Eightfold-style site; jobs.py eightfold spec and pcsx search fail, /api/apply/v2/jobs works with domain=newyorklife.com",
+ "evidence": "2026-11-02: Eightfold apply API searched (software, developer, full stack, engineer, ML, associate): list shows only Senior Associate/CVP engineering roles. Associate Full-Stack AI Engineer (1-3 yrs) and Associate Full Stack Developer (1+ yr) still load by id via API with descriptions (created 2026-08-26, 2026-07-07), so kept.",
+ "confidence": "medium"
 }

@@ -1,14 +1,14 @@
 {
  "company": "Amazon/AWS",
  "tier": 2,
- "checked": "2026-10-27",
+ "checked": "2026-11-03",
  "status": "open",
  "postings": [
   {
    "date_source": "amazon.jobs search API posted_date",
    "deadline": null,
    "grad_window": "2027 early career (final graduation 2027)",
-   "live_verified": "browser",
+   "live_verified": "api",
    "level": "new-grad title",
    "level_basis": null,
    "no_sponsorship": false,
@@ -18,10 +18,23 @@
    "opened": "2026-10-19"
   },
   {
+   "date_source": "amazon board listing date",
+   "deadline": null,
+   "grad_window": "2027 early career; bachelor's or master's in progress",
+   "live_verified": "api",
+   "level": "new-grad title",
+   "level_basis": null,
+   "no_sponsorship": false,
+   "title": "Software Development Engineer (Database) Early Career- 2027 (US)",
+   "url": "https://www.amazon.jobs/en/jobs/10593902/software-development-engineer-database-early-career-2027-us",
+   "location": "Seattle, WA; Boston, MA; Austin, TX; Redmond, WA; East Palo Alto, CA",
+   "opened": "2026-10-30"
+  },
+  {
    "date_source": "amazon.jobs search API posted_date",
    "deadline": null,
    "grad_window": "2027 early career (final graduation 2027)",
-   "live_verified": "browser",
+   "live_verified": "api",
    "level": "new-grad title",
    "level_basis": null,
    "no_sponsorship": false,
@@ -70,19 +83,6 @@
    "no_sponsorship": false
   },
   {
-   "title": "Software Development Engineer I - AI/ML Network Infrastructure, Annapurna Labs",
-   "url": "https://www.amazon.jobs/en/jobs/10490741/software-development-engineer-i-ai-ml-network-infrastructure-annapurna-labs",
-   "location": "Cupertino, CA",
-   "opened": "2026-08-03",
-   "date_source": "amazon board listing date",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "new-grad title",
-   "level_basis": null,
-   "no_sponsorship": false
-  },
-  {
    "title": "Software Dev Engineer I, Graviton Software, Annapurna Labs",
    "url": "https://www.amazon.jobs/en/jobs/10526808/software-dev-engineer-i-graviton-software-annapurna-labs",
    "location": "Austin, TX",
@@ -119,19 +119,6 @@
    "live_verified": "api",
    "level": "unlabeled",
    "level_basis": "Title \"Software Engineer I\"; requires 1+ years non-internship experience",
-   "no_sponsorship": false
-  },
-  {
-   "title": "Software Engineer I, Memberships (Twitch)",
-   "url": "https://www.amazon.jobs/en/jobs/10515912/software-engineer-i-memberships",
-   "location": "Seattle, WA; San Francisco, CA",
-   "opened": "2026-08-26",
-   "date_source": "amazon board listing date",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "unlabeled",
-   "level_basis": "Title \"Software Engineer I\"; requires 1+ years professional experience",
    "no_sponsorship": false
   },
   {
@@ -174,23 +161,23 @@
    "no_sponsorship": false
   },
   {
-   "title": "Software Development Engineer I, AWS IoT Fleet Management",
-   "url": "https://www.amazon.jobs/en/jobs/10571756/software-development-engineer-i-aws-iot-fleet-management",
-   "location": "Seattle, WA",
-   "opened": "2026-10-07",
+   "title": "Software Development Engineer (Embedded Systems) Early Career - 2027 (US)",
+   "url": "https://www.amazon.jobs/en/jobs/10595839/software-development-engineer-embedded-systems-early-career-2027-us",
+   "location": "Seattle, WA; Cupertino, CA",
+   "opened": "2026-11-03",
    "date_source": "page text",
    "deadline": null,
    "grad_window": null,
    "live_verified": "api",
    "level": "new-grad title",
-   "level_basis": "SDE I; requires 1+ years non-internship software development experience",
+   "level_basis": "Early Career - 2027; \"in the process of obtaining a bachelor's or master's degree\"",
    "no_sponsorship": false
   }
  ],
  "dropped": [
   {
-   "url": "https://www.amazon.jobs/en/jobs/10563988/systems-development-engineer-i",
-   "reason": "ruled out: \"must currently possess and maintain an active TS/SCI security clearance\" (Herndon, VA)"
+   "url": "https://www.amazon.jobs/en/jobs/10515912/software-engineer-i-memberships",
+   "reason": "gone: page returns HTTP 404 and absent from amazon.jobs search"
   }
  ],
  "last_cycle_opened": "2025-07-05",
@@ -199,6 +186,6 @@
  "no_sponsorship": false,
  "jobs_page": "https://www.amazon.jobs",
  "jobs_spec": "amazon:",
- "evidence": "2026-10-27: amazon.jobs search API re-confirms all recorded postings live (Vancouver CAN 2027 posting verified by detail). Board search is not the full board. 2026 variants (Leo, ADC) are leftovers; Herndon SysDE I requires TS/SCI; Jr. SDE Detroit left out (year-round program).",
+ "evidence": "2026-11-03: amazon.jobs search API shows all listed postings live (board 3231, searched not full); Memberships posting now 404. Added Embedded Systems SDE Early Career 2027. Leo/ADC 2026 are leftovers; Herndon SysDE needs TS/SCI; Detroit Jr SDE is a student role.",
  "confidence": "high"
 }

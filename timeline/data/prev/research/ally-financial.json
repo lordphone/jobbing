@@ -1,16 +1,21 @@
 {
- "company": "Ally Financial",
- "tier": 5,
- "status": "not_yet",
- "last_cycle_opened": "2025-08",
- "last_cycle_basis": "tracker first seen 2025-08 (month only)",
- "jobs_page": "https://ally.wd1.myworkdayjobs.com/Ally",
- "jobs_spec": "wd:ally/wd1/Ally",
- "evidence": "Workday full board (89) 2026-10-26: 2027/2028 early talent live only for accounting/finance programs and Summer 2027 internships; software roles are Senior, Principal, Manager or Director. No tech early-career posting yet.",
- "confidence": "medium",
- "checked": "2026-10-26",
- "postings": [],
- "dropped": [],
- "excluded_reason": null,
- "no_sponsorship": false
+  "company": "Ally Financial",
+  "tier": 5,
+  "status": "closed",
+  "last_cycle_opened": "2025-08",
+  "last_cycle_basis": "tracker last cycle 2025-08; not confirmed on first-party board",
+  "jobs_page": "https://ally.wd1.myworkdayjobs.com/Ally",
+  "jobs_spec": "wd:ally/wd1/Ally",
+  "evidence": "Workday full board (81) read 2026-11-02: Software Engineer R2600942 (Charlotte, 1+ yrs, posted 2026-10-30) still absent from board, job API 403 while live reqs give 200. Other software roles Senior/Principal/Manager.",
+  "confidence": "medium",
+  "checked": "2026-11-02",
+  "postings": [],
+  "dropped": [
+    {
+      "url": "https://ally.wd1.myworkdayjobs.com/Ally/job/Charlotte-NC/Software-Engineer_R2600942",
+      "reason": "gone: absent from Workday board (81); raw job API returns 403 while live postings return 200"
+    }
+  ],
+  "excluded_reason": null,
+  "no_sponsorship": false
 }

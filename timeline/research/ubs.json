@@ -1,16 +1,17 @@
 {
-  "company": "UBS",
-  "tier": 5,
-  "checked": "2026-10-27",
-  "status": "closed",
+  "checked": "2026-11-03",
   "postings": [],
   "dropped": [],
   "last_cycle_opened": null,
   "last_cycle_basis": "UBS says US and Canada Graduate Talent Program applications typically open in September (graduate-talent-program page); no tracker history hit for UBS.",
   "excluded_reason": null,
   "no_sponsorship": false,
+  "company": "UBS",
+  "tier": 5,
+  "status": "closed",
   "jobs_page": "https://jobs.ubs.com",
   "jobs_spec": null,
-  "evidence": "Raleigh 2027 Graduate Talent Program Technology (349412) opened in browser 2026-10-27: 'expired or the position has already been filled'. Aggregators hint at NY/Raleigh GTP roles; keyword search UI unusable, so other US reqs not ruled out.",
+  "jobs_spec_basis": "jobs.ubs.com graduate board siteid=5176 is a BrassRing site with no API; needs a browser",
+  "evidence": "Could not open the BrassRing board this run (browser pane tab cap; WebFetch gets only a cookie shell). Carried from the 2026-11-02 browser read: 2027 GTP tech/SWE roles Zurich only, Raleigh 2027 GTP Technology expired. 2026-11-03 web search found no US 2027 GTP SWE, only NY/NJ intern.",
   "confidence": "low"
 }

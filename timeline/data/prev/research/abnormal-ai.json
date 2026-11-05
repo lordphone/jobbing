@@ -1,35 +1,16 @@
 {
   "company": "Abnormal AI",
   "tier": 3,
-  "checked": "2026-10-26",
-  "status": "open",
-  "postings": [
-    {
-      "title": "Software Engineer 1 - Cloud Infrastructure",
-      "url": "https://abnormal.ai/careers/jobs/8015179003?gh_jid=8015179003",
-      "location": "Remote (USA) (no city listed)",
-      "opened": "2026-10-17",
-      "date_source": "greenhouse first_published",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "new-grad title",
-      "level_basis": "'Software Engineer 1' entry title; requires '1-2 years of experience'; $122,400-$176,000",
-      "no_sponsorship": false
-    }
-  ],
+  "checked": "2026-11-02",
+  "status": "closed",
+  "postings": [],
+  "dropped": [],
   "last_cycle_opened": "2025-10-09",
-  "last_cycle_basis": "tracker first seen 'Software Engineer 1 - Identity Security' SF 2025-10-09; 'Software Engineer 1 - Data Platform' 2025-10-30 (both closed)",
+  "last_cycle_basis": "tracker first seen 'Software Engineer 1 - Identity Security' SF 2025-10-09; 'Software Engineer 1 - Data Platform' 2025-10-30",
+  "excluded_reason": null,
+  "no_sponsorship": false,
   "jobs_page": "https://job-boards.greenhouse.io/abnormalsecurity",
   "jobs_spec": "gh:abnormalsecurity",
-  "evidence": "2026-10-26: Greenhouse full board (85) read; US-remote Software Engineer 1 - Cloud Infrastructure live on API (1-2 yrs, SWE 1 title). SWE 1 Data Platforms is now gone. ML Engineer I (Singapore) and SWE 1 Platform (Bangalore) not US; SWE II roles are higher level.",
-  "confidence": "high",
-  "dropped": [
-    {
-      "url": "https://abnormal.ai/careers/jobs/8001641003?gh_jid=8001641003",
-      "reason": "gone: Greenhouse API returns Job not found and the posting is no longer on the board (board 86 -> 85)"
-    }
-  ],
-  "excluded_reason": null,
-  "no_sponsorship": false
+  "evidence": "Greenhouse full board (81) read 2026-11-02: US-remote Software Engineer 1 (8015179003, Cloud Infrastructure) is not on the board, API 404, and absent from the company open-roles list, though a stale abnormal.ai page still renders its text. ML Eng 1 Singapore, SWE 1 Bangalore not US.",
+  "confidence": "medium"
 }

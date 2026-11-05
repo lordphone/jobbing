@@ -1,17 +1,17 @@
 {
   "company": "Wisk",
   "tier": 4,
-  "checked": "2026-10-27",
   "status": "no_program_found",
-  "postings": [],
-  "dropped": [],
   "last_cycle_opened": null,
-  "last_cycle_basis": null,
+  "last_cycle_basis": "none found",
   "excluded_reason": null,
   "no_sponsorship": false,
   "jobs_page": "https://wisk.wd108.myworkdayjobs.com/Wisk_Careers",
   "jobs_spec": "wd:wisk/wd108/Wisk_Careers",
-  "jobs_spec_basis": "wisk.aero/careers 'Open roles' buttons link to wisk.wd108.myworkdayjobs.com/Wisk_Careers; board confirmed, lists 0 jobs",
-  "evidence": "Workday board lists 0 postings (CXS API total 0, re-queried 2026-10-27); careers page Open roles links to it and has an Internships section only. No software or new-grad postings; no tracker history.",
-  "confidence": "medium"
+  "jobs_spec_basis": "wisk.aero/careers Open roles links go to wisk.wd108.myworkdayjobs.com/Wisk_Careers",
+  "evidence": "Workday board (wd108/Wisk_Careers) lists 0 postings (full) on 2026-11-03; careers page links to it. wisk.aero/internships mentions only an internship program opening in November. No software or new-grad postings.",
+  "confidence": "medium",
+  "checked": "2026-11-03",
+  "dropped": [],
+  "postings": []
 }

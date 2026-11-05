@@ -1,29 +1,16 @@
 {
- "company": "WHOOP",
- "tier": 4,
- "checked": "2026-10-27",
- "status": "closed",
- "postings": [],
- "dropped": [
-  {
-   "url": "https://jobs.ashbyhq.com/whoop/2910a5f6-fb5e-4fe6-bb9a-24d6995d8173",
-   "reason": "gone: Ashby board no longer lists it and the posting page shows 'Job not found'"
-  },
-  {
-   "url": "https://jobs.ashbyhq.com/whoop/ae351985-e5cf-4bd8-b8a1-6f8c2d5b5de3",
-   "reason": "gone: Ashby board no longer lists it and the posting page shows 'Job not found'"
-  },
-  {
-   "url": "https://jobs.ashbyhq.com/whoop/f9985943-da11-4cbd-9c44-d2f7e421f65e",
-   "reason": "gone: Ashby board no longer lists it and the posting page shows 'Job not found'"
-  }
- ],
- "last_cycle_opened": "2025-10-30",
- "last_cycle_basis": "tracker first-seen: Android Engineer 1 - Growth, Boston (jobs.lever.co/whoop/c1ee90e7-697b-49c2-b805-fa2c1ee20e4f); 2024 cycle had 'New Grad: Software Engineer' 2024-08-22",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://jobs.ashbyhq.com/whoop",
- "jobs_spec": "ashby:whoop",
- "evidence": "Ashby full board (135) 2026-10-27: Android Engineer I, SWE I (Frontend, AI Platform) and iOS Engineer are off the board and their pages show 'Job not found'. Remaining software roles are II, Senior or Manager.",
- "confidence": "high"
+  "company": "WHOOP",
+  "tier": 4,
+  "status": "closed",
+  "postings": [],
+  "dropped": [],
+  "last_cycle_opened": "2025-10-30",
+  "last_cycle_basis": "tracker first-seen: Android Engineer 1 - Growth, Boston (jobs.lever.co/whoop/c1ee90e7-697b-49c2-b805-fa2c1ee20e4f); 2024 cycle had 'New Grad: Software Engineer' 2024-08-22",
+  "jobs_page": "https://jobs.ashbyhq.com/whoop",
+  "jobs_spec": "ashby:whoop",
+  "evidence": "Ashby full board (125) read 2026-11-03: earlier entry roles (Android Engineer I, SWE I, iOS Engineer; 3 Ashby URLs) are NOT ON THE BOARD and the posting page returns 404. Remaining software roles are II, Senior, Staff or Manager; Mechanical Engineer I is not software.",
+  "confidence": "medium",
+  "checked": "2026-11-03",
+  "excluded_reason": null,
+  "no_sponsorship": false
 }

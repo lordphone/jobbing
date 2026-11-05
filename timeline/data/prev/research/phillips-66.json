@@ -1,21 +1,16 @@
 {
-  "company": "Phillips 66",
-  "tier": 5,
-  "status": "closed",
-  "postings": [],
-  "last_cycle_opened": null,
-  "last_cycle_basis": "not found; jobs.py history shows only Advisor 1 Data Science (2026-06-12), outside the window; no IT university-hire timing known",
-  "excluded_reason": null,
-  "no_sponsorship": false,
-  "jobs_page": "https://careers.phillips66.com/go/New-Hire-Opportunities/9494000/",
-  "jobs_spec": null,
-  "evidence": "Browser 2026-10-26: 2027 University New Hire - Information Technology (Software Engineering track, opened 2026-09-10) now says 'this position has been filled' and is gone from the 7-listing new-hire page. Only a 2027 IT intern and non-software new-hire roles remain; keyword searches show no other entry software roles.",
-  "confidence": "medium",
-  "checked": "2026-10-26",
-  "dropped": [
-    {
-      "url": "https://careers.phillips66.com/job/Houston-2027-University-New-Hire-Information-Technology-TX-77042/1418697000/",
-      "reason": "gone: browser page 2026-10-26 says 'Sorry, this position has been filled.' and it is no longer in the new-hire list"
-    }
-  ]
+ "company": "Phillips 66",
+ "tier": 5,
+ "checked": "2026-11-02",
+ "status": "closed",
+ "postings": [],
+ "dropped": [],
+ "last_cycle_opened": null,
+ "last_cycle_basis": "not found; no IT university-hire timing known",
+ "excluded_reason": null,
+ "no_sponsorship": false,
+ "jobs_page": "https://careers.phillips66.com/go/New-Hire-Opportunities/9494000/",
+ "jobs_spec": null,
+ "evidence": "New Hire Opportunities page read in browser 2026-11-02 lists 8 open 2027 University New Hire roles (commercial, commercial risk Calgary, lubricants, marketing, HSE, midstream engineering, refining, MBA finance), none IT/software; search for 2027 IT shows only the IT intern. The 2027 IT New Hire posting seen opening 2026-09-10 is no longer listed.",
+ "confidence": "medium"
 }

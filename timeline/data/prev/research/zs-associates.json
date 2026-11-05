@@ -1,30 +1,31 @@
 {
- "company": "ZS Associates",
- "tier": 5,
- "status": "leftover_2026",
- "postings": [
-  {
-   "title": "Business Technology Solutions Associate",
-   "url": "https://jobs.zs.com/jobs/67648",
-   "location": "Evanston, IL",
-   "opened": "2026-09-22",
-   "date_source": "tracker first seen (Jibe posted_date now 2026-10-15)",
-   "deadline": null,
-   "grad_window": "degree completed, start full-time 2026 (posting text)",
-   "live_verified": "api",
-   "level": "new-grad title",
-   "level_basis": "Recent Graduate tag; 0-3+ yrs; Python/SQL tech solutions; Bachelor's/Master's CS/MIS",
-   "no_sponsorship": true
-  }
- ],
- "last_cycle_opened": null,
- "last_cycle_basis": "no tracker history found",
- "jobs_page": "https://jobs.zs.com/jobs",
- "jobs_spec": null,
- "evidence": "Jibe API (160 US jobs, all pages) 2026-10-26: only Recent Graduate tech role is Business Technology Solutions Associate (Evanston), text says start full-time in 2026, so last-cycle leftover. AI Engineer Associate Consultant is Experienced, no sponsorship; PhD/3-5yr data science roles.",
- "confidence": "medium",
- "dropped": [],
- "excluded_reason": null,
- "no_sponsorship": false,
- "checked": "2026-10-26"
+  "company": "ZS Associates",
+  "tier": 5,
+  "status": "leftover_2026",
+  "postings": [
+    {
+      "title": "Business Technology Solutions Associate",
+      "url": "https://jobs.zs.com/jobs/67648",
+      "location": "Evanston, IL",
+      "opened": "2026-09-22",
+      "date_source": "tracker first seen (Jibe posted_date now 2026-10-15)",
+      "deadline": null,
+      "grad_window": "degree completed, start full-time 2026 (posting text)",
+      "live_verified": "api",
+      "level": "new-grad title",
+      "level_basis": "Recent Graduate tag; 0-3+ yrs; Python/SQL tech solutions; Bachelor's/Master's CS/MIS",
+      "no_sponsorship": true
+    }
+  ],
+  "last_cycle_opened": null,
+  "last_cycle_basis": "no tracker history found",
+  "jobs_page": "https://jobs.zs.com/jobs",
+  "jobs_spec": null,
+  "evidence": "Jibe API (285 jobs, all pages) 2026-11-02: only US recent-grad tech role is BTS Associate (Evanston, 67648, live): text says 'available to start full-time employment in 2026' and no sponsorship, so leftover. AI Engineer Associate Consultant needs strong LLM/lead experience; Toronto LLM Engineers need 1-5 yrs.",
+  "confidence": "medium",
+  "checked": "2026-11-02",
+  "dropped": [],
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_spec_basis": "Jibe jobs.zs.com has no job-board API spec; list read via /api/jobs"
 }

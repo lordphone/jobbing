@@ -2,16 +2,16 @@
   "company": "Contextual AI",
   "tier": 4,
   "status": "unknown",
-  "postings": [],
+  "last_cycle_opened": null,
+  "last_cycle_basis": "none found",
   "jobs_page": "https://contextual.ai/careers",
   "jobs_spec": null,
-  "jobs_spec_basis": "careers page HTML has an Open roles heading but no roles or ATS link; Ashby, Greenhouse, Lever slugs 404",
-  "evidence": "contextual.ai/careers opened in the browser pane 2026-10-27: Open roles section lists no roles and has no ATS link or embed. gh/ashby/lever slugs (contextualai, contextual) not found. One web search found only third-party GTM and forward-deployed listings. First-party list empty or unreadable, so unknown.",
+  "jobs_spec_basis": "careers page Open Roles anchor links to no ATS; no gh/ashby/lever slug matches",
+  "evidence": "contextual.ai/careers (WebFetch/curl 2026-11-03) has an Open Roles anchor with no listings or ATS link; guessed gh/ashby/lever slugs 404. Browser pane unavailable (tab cap). Third-party boards show MTS Security and FDE only, unverified.",
   "confidence": "low",
-  "checked": "2026-10-27",
+  "checked": "2026-11-03",
   "dropped": [],
+  "postings": [],
   "excluded_reason": null,
-  "no_sponsorship": false,
-  "last_cycle_opened": null,
-  "last_cycle_basis": "none found"
+  "no_sponsorship": false
 }

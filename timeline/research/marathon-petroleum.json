@@ -1,21 +1,26 @@
 {
  "company": "Marathon Petroleum",
  "tier": 5,
- "checked": "2026-10-27",
  "status": "closed",
  "postings": [],
  "dropped": [
   {
    "url": "https://mpc.wd1.myworkdayjobs.com/MPCCareers/job/San-Antonio-TX/Data-Operations-Engineer_00023365",
-   "reason": "gone: not on the full Workday board (118); API detail returns 403 for it; stated deadline 2026-10-24 passed"
+   "reason": "gone: not on the full Workday board (117); stated deadline 2026-10-24 passed; cxs detail lookup returns 403"
+  },
+  {
+   "url": "https://mpc.wd1.myworkdayjobs.com/en-US/MPCCareers/job/San-Antonio-Texas/Associate-Software-Engineer_00023623",
+   "reason": "gone: Associate Software Engineer req 00023623 (first seen 2026-08-31) is not on the full Workday board (117)"
   }
  ],
- "last_cycle_opened": null,
- "last_cycle_basis": "no tracker history for entry SWE; Associate Software Engineer req 00023623 posted 2026-08-31 is gone",
+ "last_cycle_opened": "2026-08-31",
+ "last_cycle_basis": "tracker first seen: Associate Software Engineer 00023623 (Findlay OH; San Antonio TX) 2026-08-31",
  "excluded_reason": null,
  "no_sponsorship": false,
  "jobs_page": "https://mpc.wd1.myworkdayjobs.com/MPCCareers",
  "jobs_spec": "wd:mpc/wd1/MPCCareers",
- "evidence": "Workday full board (118) 2026-10-27: Data Operations Engineer (borderline, deadline 2026-10-24) is not on the board and API detail lookup fails (403), so gone. Platforms Engineer - ServiceNow (2+ yrs) is platform admin, not SWE. Associate Software Engineer (2026-08-31) also gone. Remaining SWE roles are Senior.",
- "confidence": "medium"
+ "jobs_spec_basis": "saved board confirmed: full read returned the company's own postings",
+ "evidence": "Workday full board (100) read 2026-11-03: Associate Software Engineer 00023623 and Data Operations Engineer no longer listed, so closed. Platforms Engineer postings (ServiceNow, Saviynt IAM admin) are platform administration, not SWE. Other SWE roles are Senior; the rest are intern/co-op or non-engineering.",
+ "confidence": "medium",
+ "checked": "2026-11-03"
 }

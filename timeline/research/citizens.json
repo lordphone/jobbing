@@ -1,43 +1,25 @@
 {
   "company": "Citizens (Citizens Financial Group)",
   "tier": 5,
-  "checked": "2026-10-27",
-  "status": "open",
-  "postings": [
+  "checked": "2026-11-03",
+  "status": "closed",
+  "postings": [],
+  "dropped": [
     {
-      "title": "Software Engineer | Enterprise Technology & Security Development Program",
       "url": "https://hcgn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/49291",
-      "location": "Johnston, RI; Phoenix, AZ; Plano, TX",
-      "opened": "2026-09-11",
-      "date_source": "tracker first seen",
-      "deadline": null,
-      "grad_window": "Spring 2027 graduation (program start 2027-06-28)",
-      "live_verified": "api",
-      "level": "new-grad title",
-      "level_basis": null,
-      "no_sponsorship": true
+      "reason": "gone: not on Oracle board, requisition API returns no item"
     },
     {
-      "title": "Data Engineer | Enterprise Technology & Security Development Program",
       "url": "https://hcgn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/49290",
-      "location": "Johnston, RI; Phoenix, AZ; Plano, TX",
-      "opened": "2026-09-11",
-      "date_source": "tracker first seen",
-      "deadline": null,
-      "grad_window": "Spring 2027 graduation (program start 2027-06-28)",
-      "live_verified": "api",
-      "level": "new-grad title",
-      "level_basis": null,
-      "no_sponsorship": true
+      "reason": "gone: not on Oracle board, requisition API returns no item"
     }
   ],
-  "dropped": [],
   "last_cycle_opened": "2025-10-30",
   "last_cycle_basis": "tracker first-seen 2025-10-30 (Data Engineer, Citizens Oracle board job 41913)",
   "excluded_reason": null,
   "no_sponsorship": true,
   "jobs_page": "https://hcgn.fa.us2.oraclecloud.com",
   "jobs_spec": "oracle:hcgn.fa.us2.oraclecloud.com/CX_1",
-  "evidence": "2026-10-27: Oracle board (500, full) omits the ETS programs, but requisition API still returns ETS Software Engineer (49291) and Data Engineer (49290), Spring 2027 grads. Permanent work authorization required, no sponsorship.",
+  "evidence": "Oracle board (99, full) read 2026-11-03: no entry software role listed. ETS Development Program Software Engineer (49291) and Data Engineer (49290), opened 2026-09-11, are absent from the board and the requisition detail API returns nothing, as does 49903 SWE 1 and 48633 AI SWE 1. Earlier note: permanent work authorization required.",
   "confidence": "medium"
 }

@@ -1,30 +1,16 @@
 {
   "company": "Nokia",
   "tier": 5,
+  "checked": "2026-11-02",
   "status": "excluded",
-  "postings": [
-    {
-      "title": "Software Developer",
-      "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/40564",
-      "location": "United States (no city listed)",
-      "opened": "2026-09-15",
-      "date_source": "oracle posted date",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "unlabeled",
-      "level_basis": "Requires BS or MS in CS; no years stated; NTN prototyping duties (entry plausible). Posting says 'Qualified candidates must be US Citizen or Greencard holder' and no sponsorship (NSA).",
-      "no_sponsorship": true
-    }
-  ],
+  "postings": [],
+  "dropped": [],
   "last_cycle_opened": "2026-01-15",
   "last_cycle_basis": "tracker first seen: Software Developer, Naperville IL",
-  "excluded_reason": "citizenship",
-  "no_sponsorship": true,
+  "excluded_reason": "green card",
+  "no_sponsorship": false,
   "jobs_page": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs",
   "jobs_spec": "oracle:fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/CX_1",
-  "evidence": "Oracle board (571, full) read 2026-10-26 with screen and detail: only entry-plausible US software role, Software Developer 40564 (Nokia Space Networks), says 'Qualified candidates must be US Citizen or Greencard holder'. Other US software roles ask 4+ or 5+ yrs.",
-  "confidence": "high",
-  "dropped": [],
-  "checked": "2026-10-26"
+  "evidence": "Oracle board (541, full) read 2026-11-02: other US/Canada SWE roles need 2-5+ yrs, co-ops are internships. Only entry-plausible Software Developer 40564 (US, posted 2026-09-15) says Qualified candidates must be US Citizen or Greencard holder.",
+  "confidence": "high"
 }

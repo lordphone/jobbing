@@ -1,17 +1,16 @@
 {
-  "company": "Check Point Software Technologies",
-  "tier": 4,
-  "checked": "2026-10-26",
-  "status": "no_program_found",
+  "checked": "2026-11-02",
   "postings": [],
   "dropped": [],
   "last_cycle_opened": null,
   "last_cycle_basis": "none found",
   "excluded_reason": null,
   "no_sponsorship": false,
-  "jobs_page": "https://careers.checkpoint.com/jobs",
   "jobs_spec": null,
-  "evidence": "careers.checkpoint.com job list (286 jobs, all 29 pages read 2026-10-26 via curl): 82 US and 11 Canada jobs are sales, sales engineering, security response, support and marketing. No software, R&D or new-grad engineering role in US, Toronto or Vancouver. Engineering roles are in Israel.",
-  "confidence": "high",
-  "jobs_spec_basis": "careers.checkpoint.com/jobs is the company's own Next.js list; no jobs.py spec"
+  "company": "Check Point Software Technologies",
+  "tier": 4,
+  "status": "no_program_found",
+  "jobs_page": "https://careers.checkpoint.com/jobs",
+  "evidence": "2026-11-02: careers.checkpoint.com returns 403 to fetch and browser pane unavailable, so no fresh board read. Search shows only Israel/India software roles. Relying on 2026-11-01 full browser read (272 jobs, 58 US/Canada, no software). Low-new-info rerun.",
+  "confidence": "medium"
 }

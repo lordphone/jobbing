@@ -1,25 +1,25 @@
 {
   "company": "Commvault",
   "tier": 5,
-  "checked": "2026-10-27",
+  "checked": "2026-11-03",
   "status": "closed",
   "postings": [],
   "dropped": [
     {
       "url": "https://job-boards.greenhouse.io/commvault/jobs/5233620008",
-      "reason": "gone: not on the board API (404) 2026-10-27 and not in the board list; page redirected with error=true earlier"
+      "reason": "gone: not on board, page redirects to board with error=true"
     },
     {
       "url": "https://job-boards.greenhouse.io/commvault/jobs/5233623008",
-      "reason": "gone: not on the board API (404) 2026-10-27 and not in the board list"
+      "reason": "gone: not on board, API returns not found"
     }
   ],
-  "last_cycle_opened": null,
-  "last_cycle_basis": "No 2025-07..2026-01 posting found; this cycle's Entry-Level Software Engineer - AI/ML (Shrewsbury, NJ) first seen 2026-07-16 per tracker history",
+  "last_cycle_opened": "2026-07-16",
+  "last_cycle_basis": "tracker history: Entry-Level Software Engineer - AI/ML (Shrewsbury, NJ) first seen 2026-07-16; this cycle posting now gone",
   "excluded_reason": null,
   "no_sponsorship": false,
   "jobs_page": "https://job-boards.greenhouse.io/commvault",
   "jobs_spec": "gh:commvault",
-  "evidence": "Greenhouse board (58, Coverage full) read 2026-10-27: no US entry SWE live. Entry-Level SWE AI/ML (5233620008, Shrewsbury NJ, first seen 2026-07-16) and Tinton Falls SWE AI/ML (5233623008) are off the board (API 404). Seoul/India SWEs out of scope.",
+  "evidence": "Greenhouse full board (57) read 2026-11-03: no US entry SWE (US roles are sales engineers and a technical content engineer). Entry-Level Software Engineer AI/ML (Shrewsbury NJ, first seen 2026-07-16) and Tinton Falls posting are absent from the board and their pages redirect to the board with error=true.",
   "confidence": "high"
 }

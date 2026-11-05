@@ -1,7 +1,7 @@
 {
   "company": "Honeywell Aerospace",
   "tier": 5,
-  "checked": "2026-10-26",
+  "checked": "2026-11-02",
   "status": "open",
   "postings": [
     {
@@ -11,33 +11,21 @@
       "opened": "2026-08-31",
       "date_source": "oracle posted",
       "deadline": null,
-      "grad_window": "Graduated or graduating Aug 2026 \u2013 May 2027",
-      "live_verified": "browser",
+      "grad_window": "Aug 2026 - May 2027",
+      "live_verified": "api",
       "level": "new-grad title",
-      "level_basis": "'Recent Grad 2027' in title; graduated or graduating Aug 2026 - May 2027",
-      "no_sponsorship": true
-    },
-    {
-      "title": "Information Systems, Cyber Engineer & Data Science Full Time Employee - Recent Grad 2027",
-      "url": "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/120511",
-      "location": "United States (no city listed)",
-      "opened": "2026-08-31",
-      "date_source": "oracle posted",
-      "deadline": null,
-      "grad_window": "Graduated or graduating Aug 2026 \u2013 May 2027",
-      "live_verified": "browser",
-      "level": "new-grad title",
-      "level_basis": "'Recent Grad 2027' in title; graduated or graduating Aug 2026 - May 2027",
+      "level_basis": null,
       "no_sponsorship": true
     }
   ],
   "dropped": [],
   "last_cycle_opened": "2025-09-26",
-  "last_cycle_basis": "tracker first seen: Software Engineer I, Clearwater FL / Fort Mill SC (jobs.py history)",
+  "last_cycle_basis": "tracker first seen: Software Engineer I, Clearwater FL / Fort Mill SC",
   "excluded_reason": null,
-  "no_sponsorship": true,
+  "no_sponsorship": false,
   "jobs_page": "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/jobs",
   "jobs_spec": "oracle:icfcjb.fa.ocs.oraclecloud.com/Aerospace",
-  "evidence": "Oracle board (749, full) 2026-10-26 lacks Recent Grad 2027 reqs 120524 (SWE) and 120511 (IS/Cyber/DS), but jobs.py detail loads both with descriptions, no end date, no sponsorship; kept. SWE I Clearwater 99125642 needs US citizen (excluded); Advanced SWEs need 3-5+ yrs.",
-  "confidence": "medium"
+  "jobs_spec_basis": "saved board confirmed: full read returned the company's own postings",
+  "evidence": "Oracle board (699, full) read 2026-11-02. Req 120524 Software Engineering Recent Grad 2027 live via API, grad Aug 2026-May 2027, no sponsorship, no US-person text. 120265 (U.S. Person) and Clearwater SWE I 99125642 (US citizen, clearance) excluded; Advanced SWE roles need more experience.",
+  "confidence": "high"
 }

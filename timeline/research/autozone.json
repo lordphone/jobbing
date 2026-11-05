@@ -1,21 +1,21 @@
 {
- "company": "AutoZone",
- "tier": 5,
- "checked": "2026-10-27",
- "status": "closed",
- "postings": [],
- "dropped": [
-  {
-   "url": "https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/130511",
-   "reason": "gone: page showed 'This job is no longer available' (prior browser check 2026-10-26); detail API returns no requisition and not on board 2026-10-27"
-  }
- ],
- "last_cycle_opened": "2026-07-27",
- "last_cycle_basis": "tracker first-seen date for 'Systems Engineer Associate', Memphis TN (this cycle)",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1",
- "jobs_spec": "oracle:egud.fa.us2.oraclecloud.com/CX_1",
- "evidence": "Oracle board (searched, not full) 2026-10-27: Systems Engineer Associate 130511 (tracker first seen 2026-07-27) now returns no requisition from the detail API and is not on the board. Associate Systems Engineer (Quality Engineering) asks 2-4 yrs testing, a test role. Other Memphis Systems Engineers need 3-8 yrs. Only 2027 interns live.",
- "confidence": "medium"
+  "company": "AutoZone",
+  "tier": 5,
+  "status": "closed",
+  "dropped": [
+    {
+      "url": "https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/130511",
+      "reason": "gone: not on the Oracle board 2026-11-03; earlier run's page showed 'This job is no longer available'"
+    }
+  ],
+  "last_cycle_opened": "2026-07-27",
+  "last_cycle_basis": "tracker first-seen date for 'Systems Engineer Associate', Memphis TN (this cycle)",
+  "jobs_page": "https://egud.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1",
+  "jobs_spec": "oracle:egud.fa.us2.oraclecloud.com/CX_1",
+  "evidence": "Oracle board 2026-11-03 (searched, 4082 of ~11300): Systems Engineer Associate 130511 gone. Associate Systems Engineer QE 157247 asks 2-4 yrs testing (QA, not counted); Memphis Systems Engineers need 3-8 yrs. Only 2027 interns live. Browser pane unavailable, so gone status rests on API plus earlier page check.",
+  "confidence": "medium",
+  "checked": "2026-11-03",
+  "postings": [],
+  "excluded_reason": null,
+  "no_sponsorship": false
 }

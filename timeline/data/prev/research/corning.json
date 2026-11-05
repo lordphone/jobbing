@@ -1,7 +1,7 @@
 {
   "company": "Corning",
   "tier": 5,
-  "checked": "2026-10-26",
+  "checked": "2026-11-02",
   "status": "open",
   "postings": [
     {
@@ -18,18 +18,13 @@
       "no_sponsorship": true
     }
   ],
+  "dropped": [],
   "last_cycle_opened": "2026-01-14",
   "last_cycle_basis": "tracker first-seen for 'IT Warehouse System Developer' (Wilmington, NC) 2026-01-14",
   "excluded_reason": null,
   "no_sponsorship": true,
   "jobs_page": "https://corningjobs.corning.com",
   "jobs_spec": null,
-  "evidence": "Corning SuccessFactors search (software, developer, US filter) and posting pages fetched 2026-10-26. Division Digital SWE (Concord NC, 1+ yr, Apply now, no sponsorship) live. Software Developer (Corning NY) still filled. Applications Developer (Hickory, 3+ yrs) and CORE (engineering-only rotational program) left out. Posting page opened via WebFetch (browser pane unavailable).",
-  "confidence": "medium",
-  "dropped": [
-    {
-      "url": "https://corningjobs.corning.com/job/Corning-Engineer,-Software-Developer-NY-14831/1436741900/",
-      "reason": "gone: page says 'Sorry, this position has either been filled or is not available' and it is absent from careers search on 2026-10-23"
-    }
-  ]
+  "evidence": "2026-11-02: Division Digital SWE (Concord NC, 1+ yrs, Apply now, no sponsorship) page re-fetched, live, dated Oct 26 (earlier Sep 27 kept). Corning keyword search needs JavaScript so other software roles were not re-listed; 2026-11-01 search showed IT/OT (5+ yrs) or science roles.",
+  "confidence": "medium"
 }

@@ -1,30 +1,30 @@
 {
  "company": "Mastercard",
  "tier": 4,
+ "checked": "2026-11-03",
  "status": "closed",
  "postings": [],
  "dropped": [
   {
    "url": "https://mastercard.wd1.myworkdayjobs.com/Campus/job/OFallon-Missouri/AI-Engineer-I--Launch-Program-2027---St-Louis--MO--US_R-284852",
-   "reason": "gone: not on the Workday board (full read 2026-10-27); earlier run saw 'page doesn't exist' in browser"
+   "reason": "gone: not on full Workday board 2026-11-02 (listing absent)"
   },
   {
    "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/OFallon-Missouri/Software-Engineer-I_R-291661",
-   "reason": "gone: not on the Workday board (full read 2026-10-27); earlier run saw 'page doesn't exist' in browser"
+   "reason": "gone: not on full Workday board 2026-11-02 (listing absent)"
   },
   {
    "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/OFallon-Missouri/Software-Engineer-I_R-292618-1",
-   "reason": "gone: not on the Workday board (full read 2026-10-27); earlier run saw 'page doesn't exist' in browser"
+   "reason": "gone: not on full Workday board 2026-11-02 (listing absent)"
   }
  ],
  "last_cycle_opened": "2025-11-12",
- "last_cycle_basis": "tracker history: 'Software Engineer I, Launch Program' (O'Fallon, MO, Campus Workday site) first seen 2025-11-12",
+ "last_cycle_basis": "tracker history: Software Engineer I, Launch Program (O'Fallon, MO, Campus Workday site) first seen 2025-11-12",
+ "excluded_reason": null,
+ "no_sponsorship": false,
  "jobs_page": "https://mastercard.wd1.myworkdayjobs.com/Campus",
  "jobs_spec": "wd:mastercard/wd1/Campus",
  "jobs_spec_basis": "Campus board confirmed via careers page; Workday API lists it",
- "evidence": "Campus (38, full) and CorporateCareers (160, full) Workday boards read 2026-10-27: Campus has only non-US grad/intern programs and a Platform Engineering Intern; no US entry SWE. Prior Software Engineer I and AI Engineer I postings are off the boards. Closed.",
- "confidence": "high",
- "checked": "2026-10-27",
- "excluded_reason": null,
- "no_sponsorship": false
+ "evidence": "Campus (35) and CorporateCareers (1000) Workday boards read 2026-11-03: Campus has only non-US grad/intern programs and a Platform Engineering Intern. No Software Engineer I or Launch Program SWE posting; US/Vancouver SWE roles are Software Engineer II, not entry level. Earlier SWE I and AI Engineer I postings remain absent.",
+ "confidence": "high"
 }

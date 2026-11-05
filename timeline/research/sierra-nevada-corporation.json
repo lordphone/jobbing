@@ -1,21 +1,16 @@
 {
  "company": "Sierra Nevada Corporation",
  "tier": 5,
- "status": "closed",
+ "status": "excluded",
  "postings": [],
- "dropped": [
-  {
-   "url": "https://snc.wd1.myworkdayjobs.com/snc_external_career_site/job/Plano-TX---TX_TP3/Software-Engineer-I_R0030529",
-   "reason": "gone: not on the full wd:snc board (390), absent from Workday search by req number, CXS lookup returns 403; detail lookup failed"
-  }
- ],
+ "dropped": [],
  "last_cycle_opened": "2025-07-09",
- "last_cycle_basis": "tracker history: Software Engineer I, Southern Pines NC/Reston VA first seen 2025-07-09",
- "excluded_reason": null,
+ "last_cycle_basis": "tracker first seen 2025-07-09",
+ "excluded_reason": "clearance",
  "no_sponsorship": false,
  "jobs_page": "https://snc.wd1.myworkdayjobs.com/snc_external_career_site",
  "jobs_spec": "wd:snc/wd1/snc_external_career_site",
- "evidence": "wd:snc full board (390) read 2026-10-27: Plano SWE I R0030529 (kept 2026-10-26) no longer listed or searchable, treated as gone. Lone Tree SWE I R0031025 requires clearance and US citizenship (excluded). Other SWE are II/III. DevOps Engineer I is infra.",
- "confidence": "low",
- "checked": "2026-10-27"
+ "evidence": "wd:snc full board (399) re-read 2026-11-03: Software Engineer I R0031025 (Lone Tree CO, 0-2+ yrs) states 'Security clearance is required' and 'U.S. Citizenship status is required'. Other software roles are II/III/Sr, interns or SkillBridge fellowships. Excluded.",
+ "confidence": "high",
+ "checked": "2026-11-03"
 }

@@ -17,6 +17,19 @@
       "no_sponsorship": true
     },
     {
+      "title": "Early Careers: AI Automation Engineer",
+      "url": "https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/24771",
+      "location": "Sunnyvale, CA",
+      "opened": "2026-10-23",
+      "date_source": "oracle posted date",
+      "deadline": null,
+      "grad_window": "graduating by the start date",
+      "live_verified": "api",
+      "level": "new-grad title",
+      "level_basis": "Title 'Early Careers'; 'looking for a new graduate'; $110,000-$170,000",
+      "no_sponsorship": true
+    },
+    {
       "title": "Software Development Engineer (GUI)",
       "url": "https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/24399",
       "location": "Sunnyvale, CA",
@@ -52,7 +65,7 @@
       "grad_window": null,
       "live_verified": "api",
       "level": "unlabeled",
-      "level_basis": "'Early Career Candidates with 0\u20132 years of professional experience, including recent graduates, are encouraged to apply'; $123,000-$151,000",
+      "level_basis": "'Early Career Candidates with 0–2 years of professional experience, including recent graduates, are encouraged to apply'; $123,000-$151,000",
       "no_sponsorship": true
     },
     {
@@ -65,7 +78,7 @@
       "grad_window": null,
       "live_verified": "api",
       "level": "unlabeled",
-      "level_basis": "\"Early Career Candidates with 0\u20132 years of professional experience, including recent graduates, are encouraged to apply\"; minimum 1 year; CAD 96,800-118,300",
+      "level_basis": "\"Early Career Candidates with 0–2 years of professional experience, including recent graduates, are encouraged to apply\"; minimum 1 year; CAD 96,800-118,300",
       "no_sponsorship": false
     }
   ],
@@ -75,8 +88,9 @@
   "no_sponsorship": true,
   "jobs_page": "https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/jobs",
   "jobs_spec": "oracle:edel.fa.us2.oraclecloud.com/CX_2001",
-  "evidence": "Oracle board (1038, full) read 2026-10-26. Kept Early Careers SDE Sunnyvale 24668 (0-3 yrs) and new 24770 (0-2 yrs), SDE (GUI) 24399, SDE Santa Clara 23408 (0-2 yrs), Burnaby Software Developer 19866 (0-2 yrs early career). Left out 3+ to 7+ yr roles and citizenship-required SDEs. US roles say no sponsorship.",
-  "confidence": "medium",
-  "checked": "2026-10-26",
-  "dropped": []
+  "evidence": "Oracle board (1056, full) re-read 2026-11-02; six counted postings all live via API (Early Careers SDE 24668 and 24770, AI Automation 24771, SDE GUI 24399, SDE Santa Clara 23408, Burnaby Software Developer 19866). New Early Careers QA/NPI 24851 and Embedded 24852 are test/firmware, not counted.",
+  "confidence": "high",
+  "checked": "2026-11-02",
+  "dropped": [],
+  "jobs_spec_basis": "saved Oracle board confirmed; careers listings are on edel.fa.us2.oraclecloud.com CX_2001"
 }

@@ -1,43 +1,43 @@
 {
-  "company": "Illinois Tool Works (ITW)",
-  "tier": 5,
-  "status": "open",
-  "last_cycle_opened": null,
-  "last_cycle_basis": "no tracker record for ITW itself in Jul 2025-Jan 2026 (only unrelated Kitware hits); summer 2027 SWE internships posted 2026-09/10",
-  "jobs_page": "https://careers.itw.com/us/en",
-  "jobs_spec": "wd:itw/wd5/External",
-  "postings": [
-    {
-      "title": "Software Engineer",
-      "url": "https://itw.wd5.myworkdayjobs.com/External/job/Rogers---55374/Software-Engineer_JR8874-1",
-      "location": "Rogers, MN",
-      "opened": "2026-07-07",
-      "date_source": "workday startDate",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "unlabeled",
-      "level_basis": "'seeking an early career Software Engineer'; Bachelor's CS/SE, no years asked; $68,000 - $84,000",
-      "no_sponsorship": false
-    },
-    {
-      "title": "Software Engineer (embedded, ITW Welding)",
-      "url": "https://itw.wd5.myworkdayjobs.com/External/job/Appleton-822-Comm/Software-Engineer_JR6591",
-      "location": "Appleton, WI",
-      "opened": "2026-02-20",
-      "date_source": "workday startDate",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "unlabeled",
-      "level_basis": "'minimum of 1+ years of industry experience'; contributor duties, no lead or mentor",
-      "no_sponsorship": false
-    }
-  ],
-  "evidence": "Workday board (789, full) 2026-10-26, software titles screened. Rogers MN early career SWE and Appleton embedded SWE (1+ yr) live via API. Left out: Orting SWE (2+ yrs), Grand Prairie (2+ yrs), embedded roles 4+ yrs, Troy ERP developer (D365 experience), interns.",
-  "confidence": "medium",
-  "checked": "2026-10-26",
-  "dropped": [],
-  "excluded_reason": null,
-  "no_sponsorship": false
+ "company": "Illinois Tool Works (ITW)",
+ "tier": 5,
+ "checked": "2026-11-02",
+ "status": "open",
+ "postings": [
+  {
+   "title": "Software Engineer",
+   "url": "https://itw.wd5.myworkdayjobs.com/External/job/Rogers---55374/Software-Engineer_JR8874-1",
+   "location": "Rogers, MN",
+   "opened": "2026-07-07",
+   "date_source": "workday startDate",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "api",
+   "level": "unlabeled",
+   "level_basis": "'seeking an early career Software Engineer'; Bachelor's CS/SE, no years asked; $68,000 - $84,000",
+   "no_sponsorship": false
+  },
+  {
+   "title": "Software Engineer (embedded, ITW Welding)",
+   "url": "https://itw.wd5.myworkdayjobs.com/External/job/Appleton-822-Comm/Software-Engineer_JR6591",
+   "location": "Appleton, WI",
+   "opened": "2026-02-20",
+   "date_source": "workday startDate",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "api",
+   "level": "unlabeled",
+   "level_basis": "'minimum of 1+ years of industry experience'; contributor duties, no lead or mentor",
+   "no_sponsorship": false
+  }
+ ],
+ "dropped": [],
+ "last_cycle_opened": null,
+ "last_cycle_basis": "no tracker record for ITW itself in Jul 2025-Jan 2026 (only unrelated Kitware hits); summer 2027 SWE internships posted 2026-09/10",
+ "excluded_reason": null,
+ "no_sponsorship": false,
+ "jobs_page": "https://careers.itw.com/us/en",
+ "jobs_spec": "wd:itw/wd5/External",
+ "evidence": "Workday board (720, full) and detail lookups 2026-11-02. Rogers MN early career SWE (JR8874-1) is on the board; Appleton embedded SWE (1+ yr, JR6591) still loads via API. Left out: Lake Bluff SWE (3+ yrs), Orting (2+ yrs, technical lead), MTS embedded (4 yrs), Appleton AI embedded (4-8 yrs), Troy ERP.",
+ "confidence": "medium"
 }

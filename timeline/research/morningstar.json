@@ -1,16 +1,35 @@
 {
  "company": "Morningstar",
  "tier": 5,
- "status": "closed",
- "postings": [],
+ "checked": "2026-11-03",
+ "status": "leftover_2026",
+ "postings": [
+  {
+   "title": "Morningstar Development Program (MDP): Associate Software Engineer (Central Tech AI)",
+   "url": "https://morningstar.wd5.myworkdayjobs.com/Morningstar/job/Chicago/Associate-Software-Engineer--Central-Tech-AI-_REQ-059108",
+   "location": "Chicago, IL",
+   "opened": "2026-10-30",
+   "date_source": "workday startDate (Posted Today)",
+   "deadline": "2026-11-09",
+   "grad_window": "graduating by June 2026 or completed degree",
+   "live_verified": "api",
+   "level": "new-grad title",
+   "level_basis": "Early-career development program; \"accepting applicants graduating in 2026\"",
+   "no_sponsorship": false
+  }
+ ],
+ "dropped": [
+  {
+   "url": "https://morningstar.wd5.myworkdayjobs.com/Morningstar/job/Toronto/Software-Engineer--Data-Processing-Backend_REQ-059027",
+   "reason": "gone: not on the full Workday board or cxs search 2026-10-30, cxs returns 403 (unlisted); needed 2+ yrs C#/.NET anyway"
+  }
+ ],
  "last_cycle_opened": "2025-12-01",
  "last_cycle_basis": "jobs.py history: Associate Software Engineer, Chicago, first seen 2025-12-01",
+ "excluded_reason": null,
+ "no_sponsorship": false,
  "jobs_page": "https://morningstar.wd5.myworkdayjobs.com/Morningstar",
  "jobs_spec": "wd:morningstar/wd5/Morningstar",
- "evidence": "Workday full board (166) and keyword search 2026-10-27: only Mumbai/New Delhi/London entry software roles; Toronto/Chicago ones are Senior/Lead. Chicago Associate Software Engineer REQ-058508-1 (first seen 2026-10-15) is absent from board and search; its page lookup is denied (403), so closed.",
- "confidence": "medium",
- "checked": "2026-10-27",
- "dropped": [],
- "excluded_reason": null,
- "no_sponsorship": false
+ "evidence": "Workday full board (166) 2026-11-03: MDP Associate SWE Central Tech AI Chicago (ends 2026-11-09) live but states 'accepting applicants graduating in 2026 / by June 2026 or completed degree', so counted as 2026 leftover. Other Chicago/Toronto SWE are Senior/Lead. Earlier Toronto SWE still not on board.",
+ "confidence": "medium"
 }

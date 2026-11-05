@@ -1,30 +1,35 @@
 {
-  "company": "IBC Bank",
-  "tier": 5,
-  "status": "open",
+  "checked": "2026-11-02",
   "postings": [
     {
       "title": "Management Services Developer I",
       "url": "https://ibc.wd5.myworkdayjobs.com/ibc_careers/job/San-Antonio-TX/Management-Services-Developer-I_R15652",
       "location": "San Antonio, TX",
-      "opened": "on or before 2026-09-20",
-      "date_source": "workday postedOn",
+      "opened": "2026-05-28",
+      "date_source": "workday startDate",
       "deadline": null,
       "grad_window": null,
       "live_verified": "api",
       "level": "new-grad title",
-      "level_basis": "Developer I; bachelor's in CS/IT preferred, equivalent experience (4+ years) as alternative, no years required with degree",
+      "level_basis": "Developer I title; SQL/SSRS report developer; bachelor's in CS/IT preferred, equivalent experience (4+ years) as alternative",
       "no_sponsorship": false
+    }
+  ],
+  "dropped": [
+    {
+      "url": "https://ibc.wd5.myworkdayjobs.com/ibc_careers/job/San-Antonio-TX/Developer-I_R16350",
+      "reason": "gone: not on the full 77-posting board"
     }
   ],
   "last_cycle_opened": "2025-11-28",
   "last_cycle_basis": "tracker: Power BI Developer 1 first seen 2025-11-28 (also Quantitative Analyst 1 2025-11-01); not a pure SWE track",
   "excluded_reason": null,
   "no_sponsorship": false,
+  "company": "IBC Bank",
+  "tier": 5,
+  "status": "open",
   "jobs_page": "https://ibc.wd5.myworkdayjobs.com/ibc_careers",
   "jobs_spec": "wd:ibc/wd5/ibc_careers",
-  "evidence": "Workday full board (76) read 2026-10-26: only dev role is Management Services Developer I (T-SQL/SSRS report developer, San Antonio, Workday startDate 2026-05-28), still on board and detail loads. Rest are bank branch/ops jobs. Borderline SWE fit, kept as earlier run counted it.",
-  "confidence": "medium",
-  "checked": "2026-10-26",
-  "dropped": []
+  "evidence": "Workday board (77, full) read 2026-11-02 lists Management Services Developer I (SQL/SSRS, San Antonio), posted 2026-05-28, API shows it live with Apply. Kept as earlier run counted it; borderline software fit (report developer). Developer I R16350 still absent. Rest are branch, teller, sales or ops.",
+  "confidence": "low"
 }

@@ -1,30 +1,21 @@
 {
   "company": "Paycom",
   "tier": 5,
-  "status": "open",
-  "postings": [
+  "status": "closed",
+  "postings": [],
+  "dropped": [
     {
-      "title": "Software Developer",
       "url": "https://www.paycomjobs.com/jobs/websitejobs/software-developer/570247/grapevine-tx",
-      "location": "Grapevine, TX (not remote)",
-      "opened": "2026-10-24",
-      "date_source": "paycomjobs get_all_jobs created",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "browser",
-      "level": "unlabeled",
-      "level_basis": "required: 'education, training, or experience in one or more of object-oriented programming, business intelligence tools, or mobile application development'; no years required; page metadata says 'Experienced'",
-      "no_sponsorship": true
+      "reason": "gone: page redirects to paycomjobs.com 404 landing and the job is absent from get_all_jobs (114 postings)"
     }
   ],
-  "dropped": [],
   "last_cycle_opened": null,
   "last_cycle_basis": "No tracker history found; unknown.",
   "excluded_reason": null,
   "no_sponsorship": false,
   "jobs_page": "https://www.paycomjobs.com/job-search/",
   "jobs_spec": null,
-  "evidence": "paycomjobs.com get_all_jobs 2026-10-26 (112 postings, all titles read): one Software Developer (Grapevine TX, created 2026-10-24, Apply Now live) asks no years, bachelor's degree, says not eligible for sponsorship; counted as borderline unlabeled. Rest sales, client success, IT admin, network security.",
-  "confidence": "low",
-  "checked": "2026-10-26"
+  "evidence": "paycomjobs.com get_all_jobs endpoint read 2026-11-02 (114 postings): no software developer role; IT is Datacenter Administrator and Network Security Engineer only. The Software Developer (Grapevine, created 2026-10-24) posting seen earlier is absent from the list. Rest are sales, client success (incl. a Collegiate CSM), HR, marketing.",
+  "confidence": "high",
+  "checked": "2026-11-02"
 }

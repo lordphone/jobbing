@@ -1,16 +1,21 @@
 {
   "company": "Ibotta",
   "tier": 4,
+  "checked": "2026-11-02",
   "status": "closed",
   "postings": [],
+  "dropped": [
+    {
+      "url": "https://jobs.ashbyhq.com/ibotta/b5cac3f7-fa1d-431f-8c09-9d06bec0873d",
+      "reason": "gone: not on Ashby board, detail finds no posting"
+    }
+  ],
   "last_cycle_opened": "2026-02-13",
   "last_cycle_basis": "tracker first-seen: Associate Software Engineer, Denver (after the 2025-07/2026-01 window)",
+  "excluded_reason": null,
+  "no_sponsorship": false,
   "jobs_page": "https://jobs.ashbyhq.com/ibotta",
   "jobs_spec": "ashby:ibotta",
-  "evidence": "Ashby board (50, full) read 2026-10-26: only SWE/Data Eng interns, a Manager, a Senior analytics role, and Data Engineer needing 3+ yrs. Associate Software Engineer (Denver, tracker first seen 2026-07-07) is not on the board, so closed; posting URL not available to open.",
-  "confidence": "medium",
-  "checked": "2026-10-26",
-  "dropped": [],
-  "no_sponsorship": false,
-  "excluded_reason": null
+  "evidence": "Ashby full board (44) 2026-11-02: only SWE/Data Eng interns and a Data Engineer (no years stated, not counted). Associate Software Engineer (Denver, opened 2026-07-07) is gone: not on board and not found by detail. Closed.",
+  "confidence": "high"
 }

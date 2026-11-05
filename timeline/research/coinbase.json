@@ -1,22 +1,9 @@
 {
   "company": "Coinbase",
   "tier": 2,
-  "checked": "2026-10-27",
+  "checked": "2026-11-03",
   "status": "open",
   "postings": [
-    {
-      "title": "Software Engineer, CDP - Stablecoin",
-      "url": "https://www.coinbase.com/careers/positions/8234278",
-      "location": "Remote (US)",
-      "opened": "2026-10-01",
-      "date_source": "greenhouse first_published",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "unlabeled",
-      "level_basis": "requires '2+ years of experience building and maintaining production backend services'; $152,405-$179,300; works 'with senior engineers on design', no lead/mentor duties",
-      "no_sponsorship": false
-    },
     {
       "title": "Software Engineer, Blockchain Platform Nodes",
       "url": "https://www.coinbase.com/careers/positions/8105437",
@@ -29,15 +16,33 @@
       "level": "unlabeled",
       "level_basis": "requires '2+ years of experience in software engineering'; $152,405-$179,300; execute/support duties, no lead/mentor",
       "no_sponsorship": false
+    },
+    {
+      "title": "Software Engineer - Crypto Data Foundations",
+      "url": "https://www.coinbase.com/careers/positions/8304038",
+      "location": "Remote (US)",
+      "opened": "2026-10-20",
+      "date_source": "greenhouse first_published",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "requires '2+ years of software engineering experience'; $152,405-$179,300; no lead or mentor duties (borderline: owns services end-to-end)",
+      "no_sponsorship": false
     }
   ],
-  "dropped": [],
+  "dropped": [
+    {
+      "url": "https://www.coinbase.com/careers/positions/8234278",
+      "reason": "gone: Greenhouse API returns 404 Job not found and the posting is absent from the full board"
+    }
+  ],
   "last_cycle_opened": null,
   "last_cycle_basis": "gh:coinbase tracker history shows only 2024-09/10 Data Engineer; nothing in the 2025-07 to 2026-01 window",
   "excluded_reason": null,
   "no_sponsorship": false,
   "jobs_page": "https://www.coinbase.com/careers/positions",
   "jobs_spec": "gh:coinbase",
-  "evidence": "gh:coinbase full board (227) 2026-10-27: no new-grad title. CDP Stablecoin and Blockchain Platform Nodes live via API, ask 2+ yrs, no lead duties (kept). Left out: Crypto Data Foundations, Money Movement (own/architect duties), Payment Acceptance (3+ yrs), senior roles.",
+  "evidence": "gh:coinbase full board (275) 2026-11-03: no new-grad title. Nodes and Crypto Data Foundations (both 2+ yrs, same pay, no lead duties) live via API, counted (borderline). CDP Stablecoin 404. Others ask 3+ or 5+ yrs, DRI duties, or senior.",
   "confidence": "medium"
 }

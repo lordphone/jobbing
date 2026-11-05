@@ -1,6 +1,7 @@
 {
   "company": "Nestlé",
   "tier": 5,
+  "checked": "2026-11-02",
   "status": "open",
   "postings": [
     {
@@ -13,18 +14,18 @@
       "grad_window": null,
       "live_verified": "browser",
       "level": "unlabeled",
-      "level_basis": "required: 'Bachelor's degree or equivalent relevant experience'; '3+ years' is listed as preferred; no lead duties",
+      "level_basis": "required: 'Bachelor’s degree or equivalent relevant experience'; '3+ years' is listed as preferred; no lead duties",
       "no_sponsorship": true
     }
   ],
+  "dropped": [],
   "last_cycle_opened": null,
   "last_cycle_basis": "no new-grad SWE tracker history found",
+  "excluded_reason": null,
+  "no_sponsorship": false,
   "jobs_page": "https://jobdetails.nestle.com",
   "jobs_spec": null,
-  "evidence": "Browser 2026-10-26: jobdetails.nestle.com US search (349 results across software, engineer, data, graduate queries) and the posting page: Nespresso Full Stack Engineer (NY) shows Apply now; bachelor's required, 3+ yrs preferred, -126K. Posting says not eligible for visa sponsorship. Other US tech roles are senior, controls or analyst; no new-grad SWE program.",
+  "evidence": "2026-11-02 page fetch of jobdetails.nestle.com: Nespresso Full Stack Engineer (NY) still shows Apply now, datePosted 2026-10-13, bachelor required, 3+ yrs preferred only, not eligible for Visa Sponsorship. Sitemap shows no other US entry SWE; UK graduate schemes are non-software. Browser pane unavailable this run.",
   "confidence": "medium",
-  "checked": "2026-10-26",
-  "dropped": [],
-  "excluded_reason": null,
-  "no_sponsorship": false
+  "jobs_spec_basis": "no API; SuccessFactors-style site jobdetails.nestle.com"
 }

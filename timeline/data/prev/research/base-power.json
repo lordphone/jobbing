@@ -1,7 +1,6 @@
 {
   "company": "Base Power",
   "tier": 3,
-  "checked": "2026-10-26",
   "status": "open",
   "postings": [
     {
@@ -14,7 +13,7 @@
       "grad_window": null,
       "live_verified": "api",
       "level": "unlabeled",
-      "level_basis": "requires 1\u20135 years of professional software experience; no lead/mentor duties",
+      "level_basis": "requires 1–5 years of professional software experience; no lead/mentor duties",
       "no_sponsorship": false
     },
     {
@@ -66,17 +65,44 @@
       "grad_window": null,
       "live_verified": "api",
       "level": "unlabeled",
-      "level_basis": "requires 2+ years building production software in product or full-stack engineering roles; no lead duties",
+      "level_basis": "requires 2+ years building production software in product or full-stack roles; no lead duties",
+      "no_sponsorship": false
+    },
+    {
+      "title": "Software Engineer, Core Experience",
+      "url": "https://jobs.ashbyhq.com/base-power/8526b173-27e7-4dac-a96f-c71214906758",
+      "location": "Austin, TX",
+      "opened": "2026-10-15",
+      "date_source": "ashby publishedAt",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "requires 2+ years building production software in product or full-stack roles; no lead/mentor duties",
+      "no_sponsorship": false
+    },
+    {
+      "title": "Full Stack Software Engineer, Core Experience",
+      "url": "https://jobs.ashbyhq.com/base-power/f7f3523e-70c0-4c4f-bf5d-6f8e39f68d1a",
+      "location": "Austin, TX",
+      "opened": "2026-10-15",
+      "date_source": "ashby publishedAt",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "requires 2+ years building production software in product or full-stack roles; no lead/mentor duties",
       "no_sponsorship": false
     }
   ],
-  "dropped": [],
-  "last_cycle_opened": null,
   "last_cycle_basis": "none found; no tracker history",
-  "excluded_reason": null,
-  "no_sponsorship": false,
   "jobs_page": "https://jobs.ashbyhq.com/base-power",
   "jobs_spec": "ashby:base-power",
-  "evidence": "2026-10-26: ashby API full board (187) read, SWE-type roles screened. Counted Backend (1-5 yrs), Supply Chain Tooling, two Growth SWE and Forward Deployed Engineer (2+ yrs), no lead duties. Left out Core Experience (designs system architecture), Infrastructure, Systems Integration (3-5 yrs), Data Engineer (5+), Backend (Security) and Algorithms (no years, unclear).",
-  "confidence": "medium"
+  "evidence": "Ashby full board (191) read 2026-11-02; all 5 earlier postings still listed, added the two Core Experience SWE roles (2+ yrs, same wording as Growth). Left out Infrastructure, Backend Security, Algorithms (no years stated), Systems Integration (3-5), Data Engineer (5+), Embedded.",
+  "confidence": "medium",
+  "checked": "2026-11-02",
+  "dropped": [],
+  "last_cycle_opened": null,
+  "excluded_reason": null,
+  "no_sponsorship": false
 }

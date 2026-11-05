@@ -1,6 +1,4 @@
 {
-  "company": "MuleSoft",
-  "tier": 5,
   "status": "open",
   "postings": [
     {
@@ -32,13 +30,14 @@
   ],
   "last_cycle_opened": "2025-08-12",
   "last_cycle_basis": "Salesforce-wide Software Engineering AMTS New Grad first seen 2025-08-12 (jobs.py history 'Salesforce'); not company-specific",
+  "evidence": "MuleSoft posts under Salesforce. Workday full board (1541) read 2026-11-02; jobs.py detail shows both postings (AMTS College Grad JR355250-1, AI Labs Rotational Fellowship JR363678-1) live, fellowship deadline Nov 6. Other AMTS/junior reqs are outside the US.",
+  "confidence": "medium",
+  "company": "MuleSoft",
+  "tier": 5,
+  "checked": "2026-11-02",
+  "dropped": [],
   "excluded_reason": null,
   "no_sponsorship": false,
   "jobs_page": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site",
-  "jobs_spec": "wd:salesforce/wd12/External_Career_Site",
-  "jobs_spec_basis": "MuleSoft posts under Salesforce; saved Workday spec returns full Salesforce board (1597) and works",
-  "evidence": "MuleSoft posts under Salesforce. Workday board 2026-10-26 (full, 1568): Software Engineering AMTS (College Grad) JR355250 and AI Labs Rotational Fellowship (deadline 2026-11-06) both live via API detail. Database Engineering Associate requires US citizenship, not counted. Salesforce-wide, not company-specific.",
-  "confidence": "high",
-  "dropped": [],
-  "checked": "2026-10-26"
+  "jobs_spec": "wd:salesforce/wd12/External_Career_Site"
 }

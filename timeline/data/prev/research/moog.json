@@ -1,21 +1,16 @@
 {
   "company": "Moog",
   "tier": 5,
-  "status": "closed",
+  "status": "excluded",
   "postings": [],
+  "dropped": [],
   "last_cycle_opened": "2025-08-09",
-  "last_cycle_basis": "tracker first seen; Associate Software Engineer, Torrance CA (moog.wd5.myworkdayjobs.com/.../Torrance-CA/Eng--Assc_R-25-13250)",
+  "last_cycle_basis": "tracker first seen 2025-08-09",
+  "excluded_reason": "us person / itar",
+  "no_sponsorship": false,
   "jobs_page": "https://moog.wd5.myworkdayjobs.com/moog_external_career_site",
   "jobs_spec": "wd:moog/wd5/moog_external_career_site",
-  "evidence": "Workday full board (442) read 2026-10-26. Buffalo Software Engineer - Test Systems (counted 2026-10-23) now 404 on the Workday API and off the board, so closed. Remaining SWE: AI SWE 5 yrs, embedded 2-3+ yrs, senior roles; Associate Systems Engineer not SWE.",
+  "evidence": "Workday full board (450) 2026-11-02: Phoenix Embedded Software Engineer (2+ yrs) says 'U.S. person (due to export controlled work)'. The Santa Barbara Associate Software Engineer (clearance, seen 2026-11-01) is no longer listed. AI Software Engineer Buffalo needs 5 yrs.",
   "confidence": "medium",
-  "checked": "2026-10-26",
-  "dropped": [
-    {
-      "url": "https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Buffalo-NY/Software-Engineer---Test-Systems_R-26-19037",
-      "reason": "gone: Workday cxs job API returns 404 and the posting is not on the 442-posting board (seen live 2026-10-23)"
-    }
-  ],
-  "no_sponsorship": false,
-  "excluded_reason": null
+  "checked": "2026-11-02"
 }

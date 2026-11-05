@@ -1,30 +1,21 @@
 {
-  "company": "Rover",
-  "tier": 4,
-  "checked": "2026-10-26",
-  "status": "open",
-  "postings": [
-    {
-      "title": "Entry Level Software Engineer, Recommendations",
-      "url": "https://jobs.lever.co/rover/303b3b2f-9679-4a77-8908-456e29240486",
-      "location": "Seattle, WA",
-      "opened": "2026-09-10",
-      "date_source": "lever createdAt",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "new-grad title",
-      "level_basis": null,
-      "no_sponsorship": true
-    }
-  ],
-  "dropped": [],
-  "last_cycle_opened": "2025-10-29",
-  "last_cycle_basis": "tracker history: Software Engineer I, Expansions, Seattle WA, first seen 2025-10-29",
-  "excluded_reason": null,
-  "no_sponsorship": false,
-  "jobs_page": "https://jobs.lever.co/rover",
-  "jobs_spec": "lever:rover",
-  "evidence": "Lever API (35, full) and detail 2026-10-26: Entry Level Software Engineer, Recommendations live (Seattle, created 2026-09-10); entry-level in title; no employer sponsorship. Other SWE roles non-US or senior.",
-  "confidence": "high"
+ "company": "Rover",
+ "tier": 4,
+ "status": "closed",
+ "postings": [],
+ "last_cycle_opened": "2025-10-29",
+ "last_cycle_basis": "tracker history: Software Engineer I, Expansions, Seattle WA, first seen 2025-10-29",
+ "jobs_page": "https://jobs.lever.co/rover",
+ "jobs_spec": "lever:rover",
+ "evidence": "Lever API (33, full) 2026-11-02: Entry Level SWE Recommendations (Seattle, opened 2026-09-10) was unlisted yesterday but its page loaded; today the page, apply page and API all return 404, so closed. Other SWE roles are Barcelona or Staff Engineer Seattle.",
+ "confidence": "medium",
+ "checked": "2026-11-02",
+ "dropped": [
+  {
+   "url": "https://jobs.lever.co/rover/303b3b2f-9679-4a77-8908-456e29240486",
+   "reason": "gone: posting page, apply page and Lever API all return 404 'The job posting you're looking for might have closed' on 2026-11-02; not on the board list"
+  }
+ ],
+ "excluded_reason": null,
+ "no_sponsorship": false
 }

@@ -1,35 +1,30 @@
 {
-  "company": "Mailchimp",
-  "tier": 4,
-  "checked": "2026-10-26",
-  "status": "open",
-  "postings": [
-    {
-      "title": "Software Engineer 1 (New College Grad, general posting)",
-      "url": "https://jobs.intuit.com/job/mountain-view/software-engineer-1/27595/102012325536",
-      "location": "Mountain View, CA; Atlanta, GA; Charlotte, NC; New York, NY; San Diego, CA",
-      "opened": "2025-08-14",
-      "date_source": "tracker first seen (earlier posting, reposted 2026-10-15 under a new link)",
-      "deadline": null,
-      "grad_window": "Degree completed within the last 12 months",
-      "live_verified": "browser",
-      "level": "new-grad title",
-      "level_basis": "Category 'Software Engineering, New College Grad'; 'Less than 12 months of relevant professional work experience'",
-      "no_sponsorship": false
-    }
-  ],
-  "dropped": [
-    {
-      "url": "https://jobs.intuit.com/job/toronto/software-developer-1-canada-tax-content/27595/100815475200",
-      "reason": "gone: page now returns 404 'Job Not Found - this job post no longer exists' (2026-10-26)"
-    }
-  ],
-  "last_cycle_opened": "2025-08-15",
-  "last_cycle_basis": "tracker first seen: Intuit Software Engineer 1 (Mountain View) 2025-08-15, Intuit-wide.",
-  "excluded_reason": null,
-  "no_sponsorship": false,
-  "jobs_page": "https://jobs.intuit.com",
-  "jobs_spec": null,
-  "evidence": "2026-10-26 fetched Intuit pages and search (Mailchimp posts under Intuit): SWE 1 New College Grad (MV, Atlanta, Charlotte, NY, San Diego; <12 months experience; JSON-LD datePosted 2026-10-15) shows Apply Now. Toronto Software Developer 1 now 'Job Not Found'. Other SWE roles are 2/Staff/Senior. Evergreen, not tied to 2027.",
-  "confidence": "medium"
+ "company": "Mailchimp",
+ "tier": 4,
+ "status": "open",
+ "postings": [
+  {
+   "title": "Software Engineer 1 (New College Grad, general posting)",
+   "url": "https://jobs.intuit.com/job/mountain-view/software-engineer-1/27595/102012325536",
+   "location": "Mountain View, CA; Atlanta, GA; Charlotte, NC; New York, NY; San Diego, CA",
+   "opened": "2025-08-14",
+   "date_source": "tracker first seen (earlier posting, reposted 2026-10-15 under a new link)",
+   "deadline": null,
+   "grad_window": "Degree completed within the last 12 months",
+   "live_verified": "browser",
+   "level": "new-grad title",
+   "level_basis": "Category Software Engineering, New College Grad; Less than 12 months of relevant professional work experience",
+   "no_sponsorship": false
+  }
+ ],
+ "last_cycle_opened": "2025-08-15",
+ "last_cycle_basis": "tracker first seen: Intuit Software Engineer 1 (Mountain View) 2025-08-15, Intuit-wide.",
+ "excluded_reason": null,
+ "no_sponsorship": false,
+ "jobs_page": "https://jobs.intuit.com",
+ "jobs_spec": null,
+ "evidence": "2026-11-02 refetched Intuit SWE 1 New College Grad page (Mailchimp posts under Intuit): Apply Now present, datePosted 2026-10-15, New College Grad, under 12 months experience. Evergreen general posting, not tied to 2027; earlier opened date kept.",
+ "confidence": "medium",
+ "checked": "2026-11-02",
+ "dropped": []
 }

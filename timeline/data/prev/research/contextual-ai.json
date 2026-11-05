@@ -3,15 +3,15 @@
   "tier": 4,
   "status": "unknown",
   "postings": [],
-  "jobs_page": "https://contextual.ai/careers",
-  "jobs_spec": null,
-  "jobs_spec_basis": "careers page HTML has an Open roles heading but no roles or ATS link; Ashby, Greenhouse, Lever slugs 404",
-  "evidence": "2026-10-26 contextual.ai/careers fetched: Open roles section lists no roles and has no ATS link (list may load by script; browser pane unavailable, tab cap). Ashby/Greenhouse/Lever slugs 404. Third-party listings show only GTM roles. First-party list unreadable, so unknown.",
-  "confidence": "low",
-  "checked": "2026-10-26",
   "dropped": [],
+  "last_cycle_opened": null,
+  "last_cycle_basis": "no dated prior-cycle posting found",
   "excluded_reason": null,
   "no_sponsorship": false,
-  "last_cycle_opened": null,
-  "last_cycle_basis": "none found"
+  "jobs_page": "https://contextual.ai/careers",
+  "jobs_spec": null,
+  "jobs_spec_basis": "saved Rippling board is titled Contextual.io and linked from no contextual.ai page; careers page has no apply links",
+  "evidence": "contextual.ai/careers (browser, 2026-11-02) has an empty Open Roles section with no ATS link or embed; no Greenhouse/Ashby/Lever board found by slug. Saved Rippling board (1 Sales AE) is branded Contextual.io, not confirmed as this company. No engineering posting seen anywhere.",
+  "confidence": "low",
+  "checked": "2026-11-02"
 }

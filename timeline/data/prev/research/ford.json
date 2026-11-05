@@ -1,21 +1,43 @@
 {
-  "company": "Ford",
-  "tier": 5,
-  "status": "closed",
-  "postings": [],
-  "dropped": [
-    {
-      "url": "https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/72609",
-      "reason": "gone: browser page says 'This job is no longer available' and it is not on the Oracle board"
-    }
-  ],
-  "last_cycle_opened": "2025-11-26",
-  "last_cycle_basis": "tracker first seen 2025-11-26 (2026 Ford Undergraduate Program - Tech & Data Automation)",
-  "jobs_page": "https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs",
-  "jobs_spec": "oracle:efds.fa.em5.oraclecloud.com/CX_1",
-  "evidence": "Oracle full board (901) 2026-10-26 screened. Prior Full Stack SWE 72609 gone. Full Stack SWE Ford Pro asks 3+ yrs; other US software roles ask 5+ yrs or senior. Early Career Program (72607) is a 6-month program, no sponsorship, not counted.",
-  "confidence": "medium",
-  "checked": "2026-10-26",
-  "excluded_reason": null,
-  "no_sponsorship": false
+ "company": "Ford",
+ "tier": 5,
+ "status": "open",
+ "postings": [
+  {
+   "title": "Full Stack Software Engineer - AI Applications",
+   "url": "https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/66418",
+   "location": "Dearborn, MI; Palo Alto, CA",
+   "opened": "2026-07-01",
+   "date_source": "oracle ExternalPostedStartDate",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "api",
+   "level": "unlabeled",
+   "level_basis": "requires '2+ years building and deploying full-stack applications in production'; no lead duties; pay from $85,400",
+   "no_sponsorship": false
+  },
+  {
+   "title": "Full Stack Software Engineer - AI Applications",
+   "url": "https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/67240",
+   "location": "Palo Alto, CA",
+   "opened": "2026-07-17",
+   "date_source": "oracle ExternalPostedStartDate",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "api",
+   "level": "unlabeled",
+   "level_basis": "requires '2+ years building and deploying full-stack applications in production'; no lead duties; pay from $85,400",
+   "no_sponsorship": false
+  }
+ ],
+ "dropped": [],
+ "last_cycle_opened": "2025-11-26",
+ "last_cycle_basis": "tracker first seen 2025-11-26 (2026 Ford Undergraduate Program - Tech & Data Automation)",
+ "jobs_page": "https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs",
+ "jobs_spec": "oracle:efds.fa.em5.oraclecloud.com/CX_1",
+ "evidence": "Oracle full board (883) read 2026-11-02; screened US/Canada software postings. Two Full Stack SWE - AI Applications (2+ yrs, pay from $85.4K) live, borderline. Other SWE roles ask 3-8 yrs. Early Career 72607 is a 6-month term with no sponsorship, not counted.",
+ "confidence": "medium",
+ "checked": "2026-11-02",
+ "excluded_reason": null,
+ "no_sponsorship": false
 }

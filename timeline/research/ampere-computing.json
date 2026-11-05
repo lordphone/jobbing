@@ -1,16 +1,16 @@
 {
   "company": "Ampere Computing",
   "tier": 4,
-  "status": "no_program_found",
+  "status": "unknown",
   "postings": [],
+  "dropped": [],
   "last_cycle_opened": null,
-  "last_cycle_basis": "not found",
+  "last_cycle_basis": "no tracker history found",
+  "excluded_reason": null,
+  "no_sponsorship": false,
   "jobs_page": "https://careers.amperecomputing.com/search/jobs",
   "jobs_spec": null,
-  "evidence": "Browser pane read 2026-10-27: careers site (99 jobs, 60 US; 18 software/firmware/AI/IT US roles) all Principal/Senior or BS+5 / MS+3 (AI Accelerator SWE Graph Optimization needs MS+3). Early Career page lists internships only. No entry-level SWE.",
-  "confidence": "medium",
-  "checked": "2026-10-27",
-  "dropped": [],
-  "excluded_reason": null,
-  "no_sponsorship": false
+  "evidence": "Could not read the board 2026-11-03: careers.amperecomputing.com and amperecomputing.com/careers return a Cloudflare challenge (403) to curl and WebFetch, and the browser pane had no free tab (tab cap). WebSearch found only interns and experienced roles. Retry in the browser pane.",
+  "confidence": "low",
+  "checked": "2026-11-03"
 }

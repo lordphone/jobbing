@@ -1,7 +1,7 @@
 {
   "company": "MathWorks",
   "tier": 4,
-  "checked": "2026-10-27",
+  "checked": "2026-11-03",
   "status": "open",
   "postings": [
     {
@@ -77,7 +77,7 @@
   "no_sponsorship": false,
   "jobs_page": "https://www.mathworks.com/company/jobs/opportunities.html",
   "jobs_spec": null,
-  "jobs_spec_basis": "no API; careers search blocks filtered URLs, read list and posting pages in browser",
-  "evidence": "2026-10-27: re-fetched the 5 EDG New Career SWE-track postings in Natick; each shows Apply Now. Undergrad ones say visa sponsorship will not be provided. Graduate ones: bachelor's + 3 yrs or master's. Non-SWE EDG and experienced roles left out.",
+  "jobs_spec_basis": "no API; read list and posting pages via fetch",
+  "evidence": "2026-11-03: all five EDG New Career postings (16217, 30606, 37818, 26222, 37817) re-fetched from mathworks.com, each shows Apply now, no closed notice; undergrad ones say no visa sponsorship. Pages show no posting date.",
   "confidence": "medium"
 }

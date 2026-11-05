@@ -1,30 +1,21 @@
 {
- "company": "USAA",
- "tier": 5,
- "status": "open",
- "postings": [
-  {
-   "title": "Software Engineer I",
-   "url": "https://usaa.wd1.myworkdayjobs.com/USAAJOBSWD/job/San-Antonio-Home-Office-I/Software-Engineer-I_R0120279-1",
-   "location": "San Antonio, TX",
-   "opened": "2026-10-05",
-   "date_source": "workday startDate",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "new-grad title",
-   "level_basis": "Software Engineer I title; requires 2 years; pay from $93,770",
-   "no_sponsorship": true
-  }
- ],
- "last_cycle_opened": "2025-08-27",
- "last_cycle_basis": "jobs.py history: Software Engineer Entry Level (Plano) first seen 2025-08-27",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://usaa.wd1.myworkdayjobs.com/USAAJOBSWD",
- "jobs_spec": "wd:usaa/wd1/USAAJOBSWD",
- "evidence": "Full Workday board (205) read 2026-10-26: Software Engineer I (San Antonio) live via API, asks 2 yrs, no visa sponsorship, no deadline. Mid-level, Intermediate, Senior, Developer (4+ yrs), Infrastructure Engineer I (4 yrs) not counted.",
- "confidence": "medium",
- "checked": "2026-10-26",
- "dropped": []
+  "company": "USAA",
+  "tier": 5,
+  "status": "closed",
+  "postings": [],
+  "dropped": [
+    {
+      "url": "https://usaa.wd1.myworkdayjobs.com/USAAJOBSWD/job/San-Antonio-Home-Office-I/Software-Engineer---Entry-Level_R0121057-1",
+      "reason": "gone: not on Workday board (222 full); earlier browser page showed 'page doesn't exist'; endDate was 2026-10-31"
+    }
+  ],
+  "last_cycle_opened": "2025-08-27",
+  "last_cycle_basis": "tracker first seen (tracker_last_cycle)",
+  "excluded_reason": null,
+  "no_sponsorship": true,
+  "jobs_page": "https://usaa.wd1.myworkdayjobs.com/USAAJOBSWD",
+  "jobs_spec": "wd:usaa/wd1/USAAJOBSWD",
+  "evidence": "Workday full board (222) read 2026-11-02. This-cycle Software Engineer - Entry Level (opened 2026-10-27, no visa sponsorship, endDate 2026-10-31) is not on the board and detail lookup fails; browser check 2026-11-01 showed page gone. Other software roles are Mid Level (4 yrs) or senior.",
+  "confidence": "high",
+  "checked": "2026-11-02"
 }

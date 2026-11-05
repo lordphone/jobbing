@@ -1,21 +1,16 @@
 {
-  "company": "Highmark Health",
-  "tier": 5,
-  "status": "closed",
-  "postings": [],
-  "dropped": [
-    {
-      "url": "https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/Pittsburgh-PA-15222-PAP-Penn-Avenue-Place/ETDP-Associate---Software-Engineering_J288020",
-      "reason": "gone: absent from the full Workday board list (1928 postings) on 2026-10-27; only ETDP Business Operations remained on 2026-10-26"
-    }
-  ],
-  "last_cycle_opened": "2025-12-03",
-  "last_cycle_basis": "tracker first-seen: Associate Software Engineer 2025-12-03",
-  "excluded_reason": null,
-  "no_sponsorship": false,
-  "jobs_page": "https://highmarkhealth.wd1.myworkdayjobs.com/highmark",
-  "jobs_spec": "wd:highmarkhealth/wd1/highmark",
-  "evidence": "Workday board (1928, full) 2026-10-27: ETDP Associate - Software Engineering (opened 2026-10-07) gone. Full Stack Developer needs 7 yrs; Associate InfoSec Engineer is security, not SWE; rest are interns, senior or non-software.",
-  "confidence": "medium",
-  "checked": "2026-10-27"
+ "company": "Highmark Health",
+ "tier": 5,
+ "status": "closed",
+ "last_cycle_opened": "2025-12-03",
+ "last_cycle_basis": "tracker first-seen: Associate Software Engineer 2025-12-03",
+ "jobs_page": "https://highmarkhealth.wd1.myworkdayjobs.com/highmark",
+ "jobs_spec": "wd:highmarkhealth/wd1/highmark",
+ "evidence": "Workday full board (1500) read 2026-11-03: no entry-level SWE. ETDP Associate Software Engineering J288020 (opened 2026-10-07) absent from board and ETDP search returns 0. Remaining: Senior/Lead/Principal, Full Stack Developer (7 yrs), Platform Engineer (3 yrs, US citizen), Summer 2027 interns.",
+ "confidence": "medium",
+ "dropped": [],
+ "postings": [],
+ "no_sponsorship": false,
+ "excluded_reason": null,
+ "checked": "2026-11-03"
 }

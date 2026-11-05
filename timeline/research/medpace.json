@@ -1,7 +1,7 @@
 {
   "company": "Medpace",
   "tier": 5,
-  "checked": "2026-10-27",
+  "checked": "2026-11-03",
   "status": "open",
   "postings": [
     {
@@ -9,22 +9,62 @@
       "url": "https://careers.medpace.com/jobs/12385",
       "location": "Cincinnati, OH",
       "opened": "2026-09-08",
-      "date_source": "jibe api posted_date",
+      "date_source": "page text",
       "deadline": null,
       "grad_window": null,
       "live_verified": "api",
       "level": "new-grad title",
-      "level_basis": "Jr. Software Engineer; Bachelor CS, 3.5 GPA, no years required; Catalyst Rotational Onboarding program",
+      "level_basis": "Junior title; Bachelor CS, 3.5 GPA, no years required; Catalyst Rotational Onboarding program",
+      "no_sponsorship": false
+    },
+    {
+      "title": "Junior Data Engineer",
+      "url": "https://careers.medpace.com/jobs/12454",
+      "location": "Cincinnati, OH",
+      "opened": "2026-09-08",
+      "date_source": "page text",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "new-grad title",
+      "level_basis": "Junior title; bachelor's, 'Internship or project experience in data or software engineering', no years required",
+      "no_sponsorship": false
+    },
+    {
+      "title": "Software Engineer",
+      "url": "https://careers.medpace.com/jobs/12287",
+      "location": "Cincinnati, OH",
+      "opened": "2026-09-08",
+      "date_source": "page text",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "Required: Bachelor's in CS and at least 2 years of software development experience; duties are contributing developer, no lead/architecture ownership",
+      "no_sponsorship": false
+    },
+    {
+      "title": "Software Engineer - Medical Imaging",
+      "url": "https://careers.medpace.com/jobs/11967",
+      "location": "Cincinnati, OH",
+      "opened": "2026-09-08",
+      "date_source": "jibe api posted_date",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "Required: Bachelor's in CS and 'at least 2 years of software development experience'; contributing developer duties, no lead role",
       "no_sponsorship": false
     }
   ],
   "dropped": [],
   "last_cycle_opened": "2025-09-10",
-  "last_cycle_basis": "tracker: Medpace Junior Data Engineer, Cincinnati, first seen 2025-09-10",
+  "last_cycle_basis": "2025-09-10 tracker: Medpace Junior Data Engineer, Cincinnati, first seen 2025-09-10",
   "excluded_reason": null,
   "no_sponsorship": false,
   "jobs_page": "https://careers.medpace.com/jobs",
   "jobs_spec": null,
-  "evidence": "Jibe API keyword searches 2026-10-27: Junior Software Engineer (Cincinnati, req 12385, posted 2026-09-08) listed, applyable, entry-level. Software Engineer Cincinnati asks 2+ yrs, Denver one states no years but provides technical assistance for juniors, left out. Junior Data Engineer is data, not counted.",
-  "confidence": "high"
+  "jobs_spec_basis": "Jibe careers site /api/jobs lists all jobs; no ATS board spec applies",
+  "evidence": "Jibe API full list (792) read 2026-11-03: Junior Software Engineer 12385, Junior Data Engineer 12454, Software Engineer 12287 and Medical Imaging SWE 11967 (2 yrs) live in Cincinnati. Denver SWE 12116 mentors juniors; Junior BI Engineer 13026 is BI pipelines, left out; AI roles need 1-3+ yrs.",
+  "confidence": "medium"
 }

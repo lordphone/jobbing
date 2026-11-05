@@ -1,16 +1,16 @@
 {
   "company": "Atos",
   "tier": 5,
+  "checked": "2026-11-02",
   "status": "no_program_found",
   "postings": [],
   "dropped": [],
   "last_cycle_opened": null,
-  "last_cycle_basis": "no tracker history for a US new-grad SWE role",
+  "last_cycle_basis": "no new-grad SWE found in tracker history or first-party board",
   "excluded_reason": null,
   "no_sponsorship": false,
   "jobs_page": "https://jobs.atos.net/search/?q=&locationsearch=United+States",
   "jobs_spec": null,
-  "evidence": "jobs.atos.net US-filtered list (111, all 3 pages) read 2026-10-26: US roles are sales, project, network, QA, architect, Java lead and Application Developers (Alpharetta, Phoenix, Memphis needs 5+ yrs). Other pages are UK/UAE only. No US entry-level SWE.",
-  "confidence": "medium",
-  "checked": "2026-10-26"
+  "evidence": "jobs.atos.net searches (software engineer, developer, graduate) paged over HTTP 2026-11-02; location filter did not apply so UK/EU mixed in. US roles are network, PM, Application Developer Phoenix/Alpharetta (4-6 yrs), Java lead. No entry-level SWE or grad program in US.",
+  "confidence": "medium"
 }

@@ -1,21 +1,16 @@
 {
-  "checked": "2026-10-26",
-  "postings": [],
-  "dropped": [
-    {
-      "url": "https://jobs.ea.com/en_US/careers/JobDetail/Software-Engineer-I/216357",
-      "reason": "gone: URL 302-redirects to SearchJobs, and role ID 216357 now lists as a different job (Producer, EA SPORTS F1); no Academy or Software Engineer I in the full 350-role list"
-    }
-  ],
-  "last_cycle_opened": "2025-09-24",
-  "last_cycle_basis": "tracker first seen 'Software Engineer 1', Vancouver BC (jobs.ea.com/en_US/careers/JobDetail/Software-Engineer-I/210201); EA Sports Academy (Orlando) posted 2025-12-15",
-  "excluded_reason": null,
-  "no_sponsorship": false,
-  "company": "Electronic Arts",
-  "tier": 4,
-  "status": "closed",
-  "jobs_page": "https://jobs.ea.com",
-  "jobs_spec": null,
-  "evidence": "jobs.ea.com full list (350, all pages, server-rendered) read 2026-10-26: the 2027 SE Academy (Orlando) posting seen 2026-10-23 is gone; its URL redirects to search. Remaining SWE roles are II/III/Senior, Vancouver mid-level, or Summer 2027 interns/co-ops. Browser pane unavailable, checked via HTTP.",
-  "confidence": "medium"
+ "company": "Electronic Arts",
+ "tier": 4,
+ "checked": "2026-11-02",
+ "status": "closed",
+ "postings": [],
+ "dropped": [],
+ "last_cycle_opened": "2025-09-24",
+ "last_cycle_basis": "tracker first seen 'Software Engineer 1', Vancouver BC (jobs.ea.com/en_US/careers/JobDetail/Software-Engineer-I/210201); EA Sports Academy (Orlando) posted 2025-12-15",
+ "excluded_reason": null,
+ "no_sponsorship": false,
+ "jobs_page": "https://jobs.ea.com",
+ "jobs_spec": null,
+ "evidence": "jobs.ea.com server-rendered search read 2026-11-02 (software engineer I, new grad, graduate, academy, early career): no Software Engineer I or Academy role; Software Engineer I/216357 (tracker lead first seen 2026-10-22) redirects to SearchJobs, gone. Remaining SWE roles ask 3-7+ yrs or show no entry signal; interns/co-ops excluded.",
+ "confidence": "medium"
 }

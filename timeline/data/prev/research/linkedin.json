@@ -1,22 +1,8 @@
 {
   "company": "LinkedIn",
   "tier": 2,
-  "checked": "2026-10-26",
   "status": "open",
   "postings": [
-    {
-      "title": "Software Engineer - AI Platform",
-      "url": "https://jobs.smartrecruiters.com/LinkedIn3/744000149684236",
-      "location": "Mountain View, CA",
-      "opened": "2026-09-15",
-      "date_source": "smartrecruiters releasedDate",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "unlabeled",
-      "level_basis": "basic qualifications 1+ years; preferred 2+ yrs; $120,000 - $195,000",
-      "no_sponsorship": false
-    },
     {
       "title": "Software Engineer - Systems and Infrastructure",
       "url": "https://jobs.smartrecruiters.com/LinkedIn3/744000149665989",
@@ -29,15 +15,29 @@
       "level": "unlabeled",
       "level_basis": "basic qualifications 1+ years; preferred 2+ yrs; $120,000 - $195,000",
       "no_sponsorship": false
+    },
+    {
+      "title": "Software Engineer, Systems and Infrastructure",
+      "url": "https://jobs.smartrecruiters.com/LinkedIn3/744000158161003",
+      "location": "Bellevue, WA",
+      "opened": "2026-10-27",
+      "date_source": "smartrecruiters releasedDate",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "basic qualifications 1+ years; preferred 2+ yrs; $120,000 - $195,000",
+      "no_sponsorship": false
     }
   ],
-  "dropped": [],
   "last_cycle_opened": "2025-09-02",
   "last_cycle_basis": "tracker first seen 2025-09-02: Associate Product Builder (APB) - Rotational Program, Mountain View / San Francisco",
-  "excluded_reason": null,
-  "no_sponsorship": false,
   "jobs_page": "https://linkedin.com/jobs",
   "jobs_spec": "sr:LinkedIn3",
-  "evidence": "sr:LinkedIn3 board (full, 201) read 2026-10-26: no new-grad SWE title. Two US SWE postings (AI Platform, Systems and Infrastructure, Mountain View) live via API, basic 1+ years, pay from $120K, counted as unlabeled. Data Center engineer roles are not software; India roles non-US.",
-  "confidence": "medium"
+  "evidence": "sr:LinkedIn3 full board (208) read and screened 2026-11-02: no new-grad title. Two US SWE Systems and Infrastructure postings (Mountain View, Bellevue) live; basic quals 1+ yrs, preferred 2+, pay 120-195K. Others senior, India, or data center ops.",
+  "confidence": "medium",
+  "dropped": [],
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "checked": "2026-11-02"
 }

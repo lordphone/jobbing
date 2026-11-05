@@ -1,16 +1,25 @@
 {
  "company": "Robinhood",
  "tier": 2,
- "checked": "2026-10-27",
- "status": "not_yet",
+ "status": "closed",
  "postings": [],
- "dropped": [],
  "last_cycle_opened": "2025-09-27",
- "last_cycle_basis": "tracker first seen 2025-09-27 (Software Engineer 1, Backend, gh 7263578)",
+ "last_cycle_basis": "tracker first seen 2025-09-27",
  "excluded_reason": null,
  "no_sponsorship": false,
  "jobs_page": "https://job-boards.greenhouse.io/robinhood",
  "jobs_spec": "gh:robinhood",
- "evidence": "gh:robinhood full board (158) read 2026-10-27: no new-grad title. SWE 1 Backend (last cycle) gone, no repost. Web3 Backend asks 2+ yrs but pays $166K-$195K and owns services (mid-level); Android/iOS/Full Stack ask 3+ yrs. Toronto Software Developer sets architecture, not entry-level.",
- "confidence": "medium"
+ "evidence": "Greenhouse board (159, full) read 2026-11-03: no new-grad title. Web3 Backend (2+ yrs, opened 2026-10-07, counted earlier) now gone, so closed. Remaining 2+ yr roles are lead/architect scope (Web Engineer, Intl Expansion full stack) or titled Software Engineer 2; Android/iOS/Full Stack ask 3+.",
+ "confidence": "medium",
+ "checked": "2026-11-03",
+ "dropped": [
+  {
+   "url": "https://boards.greenhouse.io/robinhood/jobs/8258305",
+   "reason": "gone: not on gh:robinhood board, boards-api 404, job-board page redirects to careers home"
+  },
+  {
+   "url": "https://boards.greenhouse.io/robinhood/jobs/8258307",
+   "reason": "gone: not on gh:robinhood board, boards-api 404, job-board page redirects to careers home"
+  }
+ ]
 }

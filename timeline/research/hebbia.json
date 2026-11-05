@@ -1,30 +1,21 @@
 {
-  "company": "Hebbia",
-  "tier": 3,
-  "status": "open",
-  "postings": [
-    {
-      "title": "Integrations Engineer",
-      "url": "https://jobs.ashbyhq.com/hebbia-ai/6cf5b93f-c465-497f-811a-008050c143e7",
-      "location": "New York, NY; San Francisco, CA",
-      "opened": "2026-03-20",
-      "date_source": "ashby publishedAt",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "unlabeled",
-      "level_basis": "requires '2\u20135 years of software engineering experience'; role pitched as a way 'to develop the skillset of a senior engineer'; no lead/mentor duties",
-      "no_sponsorship": false
-    }
-  ],
-  "last_cycle_basis": "no tracker history for Hebbia",
-  "jobs_page": "https://jobs.ashbyhq.com/hebbia-ai",
-  "jobs_spec": "ashby:hebbia-ai",
-  "evidence": "Ashby full board (22) screened 2026-10-27: Integrations Engineer (NYC/SF, live, $160K-$265K) asks 2-5 yrs with no lead/mentor duties, kept as an earlier run counted it. All other engineering roles ask 4-7+ yrs.",
-  "confidence": "low",
-  "checked": "2026-10-27",
-  "dropped": [],
-  "excluded_reason": null,
-  "no_sponsorship": false,
-  "last_cycle_opened": null
+ "company": "Hebbia",
+ "tier": 3,
+ "status": "closed",
+ "dropped": [
+  {
+   "url": "https://jobs.ashbyhq.com/hebbia-ai/6cf5b93f-c465-497f-811a-008050c143e7",
+   "reason": "gone: not on the ashby:hebbia-ai board (23, full) 2026-11-03"
+  }
+ ],
+ "last_cycle_opened": null,
+ "last_cycle_basis": "no tracker history for Hebbia",
+ "jobs_page": "https://jobs.ashbyhq.com/hebbia-ai",
+ "jobs_spec": "ashby:hebbia-ai",
+ "evidence": "Ashby full board (23) screened 2026-11-03: earlier counted Integrations Engineer (2-5 yrs) is gone (not on board). Remaining engineers ask 4-7+ yrs (Infrastructure 5+, FDE 5+, Frontend 4+, backend 5+). Closed because the one counted posting was removed.",
+ "confidence": "medium",
+ "checked": "2026-11-03",
+ "postings": [],
+ "excluded_reason": null,
+ "no_sponsorship": false
 }

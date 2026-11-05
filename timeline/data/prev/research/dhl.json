@@ -1,16 +1,31 @@
 {
- "postings": [],
+ "company": "DHL (DHL Group, US)",
+ "tier": 5,
+ "checked": "2026-11-02",
+ "status": "open",
+ "postings": [
+  {
+   "title": "Data Engineer I",
+   "url": "https://careers.dhl.com/global/en/job/DPDHGLOBAL11113014ENGLOBALEXTERNALTALENTREEF",
+   "location": "Whiteland, IN",
+   "opened": "2026-08-25",
+   "date_source": "page text (Phenom postedDate)",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "browser",
+   "level": "unlabeled",
+   "level_basis": "Data Engineer I title; required: 1+ years in data engineering, bachelor's degree",
+   "no_sponsorship": false
+  }
+ ],
  "dropped": [],
  "last_cycle_opened": null,
  "last_cycle_basis": "no new-grad SWE posting found in tracker history or on the site",
  "excluded_reason": null,
  "no_sponsorship": false,
- "checked": "2026-10-26",
- "company": "DHL (DHL Group, US)",
- "tier": 5,
- "status": "no_program_found",
  "jobs_page": "https://careers.dhl.com/amer/en/students-graduates",
  "jobs_spec": null,
- "evidence": "careers.dhl.com Phenom widgets search 2026-10-26 (US/Canada; software 10 hits, developer 1): Software Engineer II (Tempe, leads discussions, experienced), Application Cloud Engineer, BI Developer Manager, Sr roles. Data Engineer I (Whiteland IN, 2026-08-25, DHL Supply Chain) page is JS-only and unreadable, so left out; no US IT grad program (Americas early careers is supply-chain only).",
- "confidence": "medium"
+ "jobs_spec_basis": "Phenom site with no jobs.py spec; job page fetched over HTTP 2026-11-02",
+ "evidence": "careers.dhl.com job page fetched over HTTP 2026-11-02 (browser pane unavailable): Data Engineer I (Whiteland IN, postedDate 2026-08-25) served with description and apply link, 1+ yrs required; counted as entry-level data engineering, borderline role type. Site search not re-run. Americas early careers is supply chain only.",
+ "confidence": "low"
 }

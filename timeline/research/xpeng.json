@@ -1,29 +1,29 @@
 {
   "company": "XPENG",
   "tier": 5,
-  "checked": "2026-10-27",
   "status": "closed",
-  "postings": [],
   "dropped": [
     {
       "url": "https://job-boards.greenhouse.io/xpengmotors/jobs/8680015002",
-      "reason": "gone: Greenhouse API 404 'Job not found'; page redirects to board index with error=true"
+      "reason": "gone: 2027 campus posting returns 404 from the Greenhouse job API and is not on the board"
     },
     {
       "url": "https://job-boards.greenhouse.io/xpengmotors/jobs/8680040002",
-      "reason": "gone: Greenhouse API 404 'Job not found'; page redirects to board index with error=true"
+      "reason": "gone: 2027 campus posting returns 404 from the Greenhouse job API and is not on the board"
     },
     {
       "url": "https://job-boards.greenhouse.io/xpengmotors/jobs/8811971002",
-      "reason": "gone: Greenhouse API 404 'Job not found'; page redirects to board index with error=true"
+      "reason": "gone: 2027 campus posting returns 404 from the Greenhouse job API and is not on the board"
     }
   ],
   "last_cycle_opened": "2025-08-14",
   "last_cycle_basis": "tracker first seen: Autonomous Driving Center Full-Time Position, Santa Clara CA, https://job-boards.greenhouse.io/xpengmotors/jobs/8091749002",
-  "excluded_reason": null,
-  "no_sponsorship": false,
   "jobs_page": "https://job-boards.greenhouse.io/xpengmotors",
   "jobs_spec": "gh:xpengmotors",
-  "evidence": "Greenhouse full board (20) 2026-10-27: no entry role (Senior/Staff ML, interns, managers). Three 2027 campus postings (8680015002, 8680040002, 8811971002) return API 404 and redirect to the board index, so they are gone (earlier run counted them).",
-  "confidence": "medium"
+  "evidence": "Greenhouse full board (19) 2026-11-03: no entry role (Senior/Staff ML, interns, managers). Three 2027 campus postings seen earlier (8680015002, 8680040002, 8811971002) now 404 on the job API, so gone.",
+  "confidence": "medium",
+  "checked": "2026-11-03",
+  "postings": [],
+  "excluded_reason": null,
+  "no_sponsorship": false
 }

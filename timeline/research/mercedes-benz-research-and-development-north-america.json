@@ -1,17 +1,17 @@
 {
   "company": "Mercedes-Benz Research & Development North America",
   "tier": 5,
-  "checked": "2026-10-27",
-  "status": "no_program_found",
+  "status": "unknown",
+  "jobs_page": "https://jobs.mercedes-benz.com/en?ParentOrganization=%5B202%5D",
+  "jobs_spec": null,
+  "jobs_spec_basis": "lever:MBRDNA returns [] and mbrdna.com/careers links to jobs.mercedes-benz.com (Nuxt site); no API spec",
+  "evidence": "Saved Lever board is empty; mbrdna.com careers links to jobs.mercedes-benz.com, a JS site whose API ignores filters (2525 global jobs) and browser pane was unavailable. Web search shows only senior Sunnyvale roles and interns. Retry in browser.",
+  "confidence": "low",
+  "checked": "2026-11-03",
   "postings": [],
   "dropped": [],
   "last_cycle_opened": null,
-  "last_cycle_basis": "no record found",
+  "last_cycle_basis": "none found",
   "excluded_reason": null,
-  "no_sponsorship": false,
-  "jobs_page": "https://jobs.lever.co/MBRDNA",
-  "jobs_spec": "lever:MBRDNA",
-  "jobs_spec_basis": "mbrdna.com careers link goes to jobs.lever.co/MBRDNA; board is live but lists 0 jobs now",
-  "evidence": "mbrdna.com home page 'Careers' link goes to jobs.lever.co/MBRDNA, so the saved board is right. It shows 'No job postings currently open' on 2026-10-27 (API returns []); earlier run saw 4 senior/legal roles. No entry-level SWE or new-grad program.",
-  "confidence": "medium"
+  "no_sponsorship": false
 }

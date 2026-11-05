@@ -1,43 +1,30 @@
 {
-  "company": "Equifax",
-  "tier": 5,
-  "status": "open",
-  "postings": [
-    {
-      "title": "USIS Technology Rotational Development Program Employee",
-      "url": "https://equifax.wd5.myworkdayjobs.com/UR_External/job/USA---Georgia---Alpharetta---30005/USIS-Technology-Rotational-Development-Program-Employee_J00178469",
-      "location": "Alpharetta, GA",
-      "opened": "2026-10-08",
-      "date_source": "workday startDate",
-      "deadline": null,
-      "grad_window": "coursework complete by May 2027",
-      "live_verified": "api",
-      "level": "new-grad title",
-      "level_basis": null,
-      "no_sponsorship": false
-    },
-    {
-      "title": "Site Reliability Engineer - Rotational Development Program",
-      "url": "https://equifax.wd5.myworkdayjobs.com/UR_External/job/USA---Missouri---St-Louis---Lackland/Site-Reliability-Engineer---Rotational-Development-Program_J00178675",
-      "location": "St. Louis, MO",
-      "opened": "2026-09-01",
-      "date_source": "workday startDate",
-      "deadline": null,
-      "grad_window": "available for full-time by June 2027 (Spring 2027 graduation)",
-      "live_verified": "api",
-      "level": "new-grad title",
-      "level_basis": null,
-      "no_sponsorship": false
-    }
-  ],
-  "last_cycle_opened": "2025-09-04",
-  "last_cycle_basis": "workday startDate of 2025 'Rotational Technology Associate' (Alpharetta, May 2026 grads); tracker first seen 2025-09-04",
-  "jobs_page": "https://equifax.wd5.myworkdayjobs.com/UR_External",
-  "jobs_spec": "wd:equifax/wd5/UR_External",
-  "evidence": "Workday full board (16) 2026-10-27; USIS Technology RDP (Alpharetta, coursework by May 2027) and SRE RDP J00178675 (St. Louis, Spring 2027 grads) both live via API with canApply. No deadline. 2025 Rotational Technology Associate and SRE J00170527 are last-cycle leftovers.",
-  "confidence": "medium",
-  "dropped": [],
-  "excluded_reason": null,
-  "no_sponsorship": false,
-  "checked": "2026-10-27"
+ "company": "Equifax",
+ "tier": 5,
+ "status": "open",
+ "postings": [
+  {
+   "title": "Site Reliability Engineer - Rotational Development Program",
+   "url": "https://equifax.wd5.myworkdayjobs.com/UR_External/job/USA---Missouri---St-Louis---Lackland/Site-Reliability-Engineer---Rotational-Development-Program_J00178675",
+   "location": "St. Louis, MO",
+   "opened": "2026-09-01",
+   "date_source": "workday startDate",
+   "deadline": null,
+   "grad_window": "available for full-time by June 2027 (Spring 2027 graduation)",
+   "live_verified": "api",
+   "level": "new-grad title",
+   "level_basis": null,
+   "no_sponsorship": false
+  }
+ ],
+ "last_cycle_opened": "2025-09-04",
+ "last_cycle_basis": "workday startDate of 2025 'Rotational Technology Associate' (Alpharetta, May 2026 grads); tracker first seen 2025-09-04",
+ "excluded_reason": null,
+ "no_sponsorship": false,
+ "jobs_page": "https://equifax.wd5.myworkdayjobs.com/UR_External",
+ "jobs_spec": "wd:equifax/wd5/UR_External",
+ "evidence": "Workday full board (15) re-read 2026-11-03: SRE Rotational Development Program J00178675 (St. Louis, Spring 2027 grads) live via API. J00170527 SRE RDP and Rotational Technology Associate are 2026-grad leftovers. Data Analytics Rotational Development Associate (analytics) not counted. No deadline.",
+ "confidence": "high",
+ "checked": "2026-11-03",
+ "dropped": []
 }

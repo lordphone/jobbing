@@ -1,33 +1,32 @@
 {
  "company": "Visa",
  "tier": 4,
- "checked": "2026-10-27",
  "status": "open",
  "postings": [
   {
-   "title": "Software Engineer- Operations and Infrastructure",
-   "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/US---Austin-TX/Software-Engineer--Operations-and-Infrastructure_REF082600W",
+   "title": "Software Development Engineer- Product Reliability Engineering",
+   "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/US---Denver-CO/Software-Development-Engineer--Product-Reliability-Engineering_REF089580W",
+   "location": "Denver, CO",
+   "opened": "2026-10-30",
+   "date_source": "workday startDate",
+   "deadline": "2026-11-06",
+   "grad_window": null,
+   "live_verified": "api",
+   "level": "unlabeled",
+   "level_basis": "basic quals Bachelor's degree; '2023–2025 graduates preferred; December 2025 graduates welcome'; no immigration support",
+   "no_sponsorship": true
+  },
+  {
+   "title": "Software Development Engineer- Product Reliability Engineering",
+   "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/US---Austin-TX/Software-Development-Engineer--Product-Reliability-Engineering_REF081637W",
    "location": "Austin, TX",
-   "opened": "2026-10-06",
-   "date_source": "workday startDate / earlier run",
+   "opened": "2026-10-30",
+   "date_source": "workday startDate",
    "deadline": null,
    "grad_window": null,
    "live_verified": "api",
    "level": "unlabeled",
-   "level_basis": "'excellent opportunity for an early-career engineer'; basic quals Bachelor's degree, preferred 1-2 years",
-   "no_sponsorship": false
-  },
-  {
-   "title": "SW Engineer",
-   "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/US---Denver-CO/SW-Engineer_REF081049W",
-   "location": "Denver, CO",
-   "opened": "2026-09-10",
-   "date_source": "workday startDate / earlier run",
-   "deadline": "2026-10-31",
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "unlabeled",
-   "level_basis": "basic quals: Bachelor's degree; 'Works under close guidance'; 2+ yrs only preferred",
+   "level_basis": "basic quals Bachelor's degree; '2023–2025 graduates preferred; December 2025 graduates welcome'",
    "no_sponsorship": false
   },
   {
@@ -40,7 +39,7 @@
    "grad_window": null,
    "live_verified": "api",
    "level": "unlabeled",
-   "level_basis": "basic quals: Bachelors degree; 2 years only preferred; 'Visa is not supporting immigration support for this role'",
+   "level_basis": "basic quals Bachelors degree; 2 years only preferred; 'Visa is not supporting immigration support for this role'",
    "no_sponsorship": true
   },
   {
@@ -57,13 +56,19 @@
    "no_sponsorship": true
   }
  ],
- "dropped": [],
+ "dropped": [
+  {
+   "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/US---Austin-TX/Software-Engineer--Operations-and-Infrastructure_REF082600W",
+   "reason": "gone: absent from full Workday board (540) and detail lookup returns no page 2026-11-02"
+  }
+ ],
  "last_cycle_opened": "2025-09-11",
  "last_cycle_basis": "tracker history: 'Software Engineer - New College Grad' (Austin, TX, SmartRecruiters) first seen 2025-09-11",
  "excluded_reason": null,
  "no_sponsorship": false,
  "jobs_page": "https://visa.wd5.myworkdayjobs.com/Visa",
  "jobs_spec": "wd:visa/wd5/Visa",
- "evidence": "Workday full board (864) 2026-10-27, postings read via CXS API: no New College Grad title in the US. Four US SWE reqs kept (bachelor basic quals, entry cues); other Austin/Foster City SWE/SDET reqs have no entry cue, Android/iOS asks 3+ yrs, Chief roles senior.",
- "confidence": "medium"
+ "evidence": "Workday board (380, full) read 2026-11-03; screened all US SWE reqs via API. Four earlier-counted US reqs still live (two PRE SDE prefer 2023-2025 grads; Denver SWE and Cyber SWE 2 yr only). Other SW Engineer reqs unlabeled/3+ yrs, left out.",
+ "confidence": "medium",
+ "checked": "2026-11-03"
 }

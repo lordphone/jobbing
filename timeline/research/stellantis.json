@@ -1,16 +1,31 @@
 {
-  "checked": "2026-10-27",
-  "postings": [],
-  "dropped": [],
-  "last_cycle_opened": null,
-  "last_cycle_basis": "none found",
-  "excluded_reason": null,
-  "no_sponsorship": false,
-  "company": "Stellantis",
-  "tier": 5,
-  "status": "no_program_found",
-  "jobs_page": "https://careers.stellantis.com/job-search-results/",
-  "jobs_spec": null,
-  "evidence": "Stellantis m-cloud jobs API, all 716 postings paged 2026-10-27: US postings are 2027 internships (Technical Software, Business Software, AI/Data), student programs, GPSQ, CIE (EE/CE/ME rotational), and experienced IT/cloud roles. No US entry-level SWE posting.",
-  "confidence": "high"
+ "company": "Stellantis",
+ "tier": 5,
+ "checked": "2026-11-03",
+ "status": "open",
+ "postings": [
+  {
+   "title": "Software Developer",
+   "url": "https://careers.stellantis.com/job/24102455/software-developer-auburn-hills-mi/",
+   "location": "Auburn Hills, MI",
+   "opened": "2026-11-03",
+   "date_source": "page text",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "browser",
+   "level": "unlabeled",
+   "level_basis": "posting: 'seeking an Entry Level Software Developer'; requires 'minimum of 2 years of professional software development experience'; structured mentorship",
+   "no_sponsorship": false
+  }
+ ],
+ "dropped": [],
+ "last_cycle_opened": null,
+ "last_cycle_basis": "none found",
+ "excluded_reason": null,
+ "no_sponsorship": false,
+ "jobs_page": "https://careers.stellantis.com/job-search-results/",
+ "jobs_spec": null,
+ "evidence": "Careers search API and posting page 2026-11-03: new Entry Level Software Developer (AppMarket, Auburn Hills, posted Nov 3, Apply present, 2+ yrs, no citizenship text). Other US software roles senior; CIE rotational program is engineering-wide, not SWE; flipped from no_program_found.",
+ "confidence": "medium",
+ "jobs_spec_basis": "no board API in jobs.py; careers search backed by jobsapi-google.m-cloud.io, queried directly for software, developer, graduate"
 }

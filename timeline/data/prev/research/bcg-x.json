@@ -1,17 +1,21 @@
 {
   "company": "BCG X",
   "tier": 5,
+  "checked": "2026-11-02",
   "status": "closed",
   "postings": [],
+  "dropped": [
+    {
+      "url": "https://careers.bcg.com/global/en/job/59461",
+      "reason": "gone: careers.bcg.com page said the job has been filled (earlier run 2026-11-01); also no entry-level label"
+    }
+  ],
   "last_cycle_opened": "2025-11-24",
-  "last_cycle_basis": "tracker: BCG X 'AI Engineer' (general, Boston/Seattle/SF etc.) first seen 2025-11-24, https://careers.bcg.com/global/en/job/55995",
-  "jobs_page": "https://careers.bcg.com/global/en/search-results",
-  "jobs_spec": null,
-  "evidence": "Phenom widgets API searched 2026-10-26 (engineer, forward deployed, campus, data, AI). Campus Forward Deployed AI Engineer 59067 (posted 2026-08-19) is gone, page returns HTTP 410. FDE 59461 (Sep 22, Boston) is multi-level I to Senior ($120K level I), no years or class year, not counted. US campus FDE roles are internships.",
-  "confidence": "high",
-  "checked": "2026-10-26",
-  "dropped": [],
+  "last_cycle_basis": "tracker 2025-11-24: BCG X AI Engineer, https://careers.bcg.com/global/en/job/55995 (not first-party)",
   "excluded_reason": null,
   "no_sponsorship": false,
-  "jobs_spec_basis": "no API board; Phenom careers site searched via its widgets API"
+  "jobs_page": "https://careers.bcg.com/global/en/search-results",
+  "jobs_spec": null,
+  "evidence": "Phenom widgets API (4 keyword searches, US/Canada rows) 2026-11-02: only campus BCG X roles are Forward Deployed AI Engineer/Scientist internships (Boston). Earlier FDE AI Engineer 59461 (experienced portal, no entry label) filled per earlier run; no live entry-level SWE.",
+  "confidence": "medium"
 }

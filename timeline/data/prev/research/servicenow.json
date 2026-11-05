@@ -1,33 +1,17 @@
 {
-  "company": "ServiceNow",
-  "tier": 3,
-  "checked": "2026-10-26",
-  "status": "open",
+  "checked": "2026-11-02",
   "postings": [
     {
-      "title": "Software Engineer",
-      "url": "https://jobs.smartrecruiters.com/ServiceNow/744000152723759",
-      "location": "Santa Clara, CA",
-      "opened": "2026-09-30",
+      "title": "Associate Software Engineer, Core Infrastructure - Moveworks",
+      "url": "https://jobs.smartrecruiters.com/ServiceNow/744000107369741",
+      "location": "Mountain View, CA",
+      "opened": "2026-02-04",
       "date_source": "smartrecruiters releasedDate",
       "deadline": null,
       "grad_window": null,
       "live_verified": "api",
-      "level": "unlabeled",
-      "level_basis": "IC2; requires \"2-5 years of professional software development experience\"; $125,700 - $194,800",
-      "no_sponsorship": false
-    },
-    {
-      "title": "Software Engineer",
-      "url": "https://jobs.smartrecruiters.com/ServiceNow/744000153871309",
-      "location": "Santa Clara, CA",
-      "opened": "2026-10-06",
-      "date_source": "smartrecruiters releasedDate",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "unlabeled",
-      "level_basis": "IC2; requires \"2-5 years of professional software development experience\"; $125,700 - $194,800",
+      "level": "new-grad title",
+      "level_basis": "Associate Software Engineer title",
       "no_sponsorship": false
     },
     {
@@ -40,33 +24,7 @@
       "grad_window": null,
       "live_verified": "api",
       "level": "unlabeled",
-      "level_basis": "\"0-2+ years of experience with Java or a similar OO language\"",
-      "no_sponsorship": false
-    },
-    {
-      "title": "Associate Software Engineer, Core Infrastructure - Moveworks",
-      "url": "https://jobs.smartrecruiters.com/ServiceNow/744000107369741",
-      "location": "Mountain View, CA",
-      "opened": "2026-02-04",
-      "date_source": "smartrecruiters releasedDate",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "new-grad title",
-      "level_basis": "Associate title; still live on board",
-      "no_sponsorship": false
-    },
-    {
-      "title": "Machine Learning Engineer",
-      "url": "https://jobs.smartrecruiters.com/ServiceNow/744000156637254",
-      "location": "Santa Clara, CA",
-      "opened": "2026-09-30",
-      "date_source": "smartrecruiters releasedDate",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "unlabeled",
-      "level_basis": "\"Master's degree ... with 1 to 3 years of related experience\"; $158,900 - $178,100",
+      "level_basis": "requires '0-2+ years of experience with Java or a similar OO language'",
       "no_sponsorship": false
     },
     {
@@ -79,35 +37,26 @@
       "grad_window": null,
       "live_verified": "api",
       "level": "unlabeled",
-      "level_basis": "\"minimum of 2 years of related experience\"; $139,700 - $216,500",
-      "no_sponsorship": false
-    },
-    {
-      "title": "Software Engineer",
-      "url": "https://jobs.smartrecruiters.com/ServiceNow/744000151949130",
-      "location": "Santa Clara, CA",
-      "opened": "2026-09-25",
-      "date_source": "smartrecruiters releasedDate",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "unlabeled",
-      "level_basis": "\"2-5 years proficiency in Java, Javascript\"; $125,700 - $194,800",
+      "level_basis": "Typically requires a bachelor's degree and a minimum of 2 years of related experience",
       "no_sponsorship": false
     }
   ],
   "dropped": [
     {
-      "url": "https://jobs.smartrecruiters.com/ServiceNow/744000150444020",
-      "reason": "gone: board marks it as no longer taking applications"
+      "url": "https://jobs.smartrecruiters.com/ServiceNow/744000157571919",
+      "reason": "ruled out: 'only US citizens, US naturalized citizens or US Permanent Residents, holding a green card, will be considered'"
     }
   ],
   "last_cycle_opened": "2025-11-07",
-  "last_cycle_basis": "Tracker first seen 2025-11-07 (timeline tracker data)",
+  "last_cycle_basis": "tracker first seen 2025-11-07 (Associate Software Engineer)",
   "excluded_reason": null,
   "no_sponsorship": false,
+  "company": "ServiceNow",
+  "tier": 3,
+  "status": "open",
   "jobs_page": "https://jobs.smartrecruiters.com/ServiceNow",
   "jobs_spec": "sr:ServiceNow",
-  "evidence": "SR API full board (700) read 2026-10-26 plus screen; all 7 counted postings still listed live. New Associate Software Engineer (744000157571919, Santa Clara) says only US citizens or green card holders considered, so left out. Federal SWE and ATS (3+ yrs) left out.",
+  "jobs_spec_basis": "careers page links go to SmartRecruiters ServiceNow; board full",
+  "evidence": "SR API full board (728) read 2026-11-02. Three postings live via API (Moveworks Associate SWE, WPB SWE 0-2+ yrs, Data Platform SWE 2 yrs). Santa Clara Associate SWE requires US citizen/green card, left out. Other SWE roles ask 2-5+ yrs; Moveworks Agentic Search Infra (1+ yrs) unclear, not counted.",
   "confidence": "medium"
 }

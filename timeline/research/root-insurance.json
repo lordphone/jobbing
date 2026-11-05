@@ -1,16 +1,17 @@
 {
   "company": "Root Insurance",
   "tier": 5,
-  "checked": "2026-10-27",
   "status": "no_program_found",
   "postings": [],
   "dropped": [],
   "last_cycle_opened": null,
-  "last_cycle_basis": "No tracker history found for an entry-level SWE role",
+  "last_cycle_basis": null,
   "excluded_reason": null,
   "no_sponsorship": false,
   "jobs_page": "https://ats.rippling.com/joinroot/jobs",
   "jobs_spec": null,
-  "evidence": "Rippling board (ats.rippling.com/joinroot) read 2026-10-27, 16 roles: engineering all Director, Lead, Principal, Senior, Staff or Manager; data science Lead or Staff; no entry-level SWE.",
-  "confidence": "high"
+  "evidence": "Rippling board page (embedded JSON) read 2026-11-03, 17 roles: engineering and data are all Director, Lead, Principal, Senior, Staff or Manager. No entry-level software or new-grad title.",
+  "confidence": "high",
+  "jobs_spec_basis": "Rippling ATS has no jobs.py API; board is the one root.com careers links to",
+  "checked": "2026-11-03"
 }

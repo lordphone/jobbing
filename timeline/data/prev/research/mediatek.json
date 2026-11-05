@@ -1,17 +1,16 @@
 {
-  "company": "MediaTek",
-  "tier": 4,
-  "checked": "2026-10-26",
-  "status": "unknown",
   "postings": [],
   "dropped": [],
+  "no_sponsorship": false,
+  "excluded_reason": null,
   "last_cycle_opened": null,
   "last_cycle_basis": "none found",
-  "excluded_reason": null,
-  "no_sponsorship": false,
+  "checked": "2026-11-02",
+  "company": "MediaTek",
+  "tier": 4,
+  "status": "no_program_found",
   "jobs_page": "https://careers.mediatek.com/en/jobs",
   "jobs_spec": null,
-  "jobs_spec_basis": "Careers site tRPC API /api/trpc/job.getJobs (locale en_US, limit 100, page 1-7) lists all jobs; erroring on 2026-10-26",
-  "evidence": "2026-10-26: careers tRPC job.getJobs now returns HTTP 500 for every input, site pages redirect-loop in WebFetch, browser pane at tab cap, so board not re-read. Earlier read (2026-10-23, 620 jobs, 69 US) found only Sr Staff/Principal US software roles and hardware US new-grad roles; retry.",
-  "confidence": "low"
+  "evidence": "Read all 625 jobs via careers site trpc job.getJobs API 2026-11-02. US (MUS) software roles are Sr. Staff/Principal System Software, Firmware Principal, Sr GPU Compiler: all senior. US new-grad roles are hardware only (analog IC, DFT, Austin). UK graduate SWE only. No Toronto/Vancouver.",
+  "confidence": "high"
 }

@@ -1,16 +1,17 @@
 {
   "company": "Mercari",
   "tier": 4,
-  "checked": "2026-10-26",
   "status": "no_program_found",
-  "postings": [],
-  "dropped": [],
   "last_cycle_opened": null,
-  "last_cycle_basis": "no tracker history; no US new-grad program found",
+  "last_cycle_basis": "none found",
   "excluded_reason": null,
   "no_sponsorship": false,
   "jobs_page": "https://apply.workable.com/mercari",
   "jobs_spec": null,
-  "evidence": "Workable API 2026-10-26, all 139 postings read: every one is located in Japan (Tokyo/Fukuoka). A US location filter returns 0. No US, Toronto or Vancouver roles.",
-  "confidence": "high"
+  "jobs_spec_basis": "careers page apply.workable.com/mercari is Workable; public v3 jobs API read, no jobs.py spec",
+  "evidence": "Workable v3 API read 2026-11-02, all 138 postings: every one is located in Japan. No US, Toronto or Vancouver roles, no US new-grad program.",
+  "confidence": "high",
+  "checked": "2026-11-02",
+  "postings": [],
+  "dropped": []
 }

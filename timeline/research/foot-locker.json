@@ -1,21 +1,21 @@
 {
- "company": "Foot Locker (part of Dick's Sporting Goods)",
- "tier": 5,
- "status": "closed",
- "dropped": [
-  {
-   "url": "https://careers.footlocker.com/jobs/71916",
-   "reason": "gone: page returns 404 and the Jibe API no longer lists it"
-  }
- ],
- "last_cycle_opened": "2025-12-05",
- "last_cycle_basis": "tracker: Technology Development Program posting first seen 2025-12-05",
- "jobs_page": "https://careers.footlocker.com",
- "jobs_spec": null,
- "evidence": "Jibe API full crawl (2909 jobs) 2026-10-27: engineer roles are Sr/Lead/Integration or Boomi/Data engineers; no entry-level SWE. Earlier Associate Software Engineer 71916 (Sept 2026) is 404 and absent from API, so closed.",
- "confidence": "medium",
- "postings": [],
- "checked": "2026-10-27",
- "excluded_reason": null,
- "no_sponsorship": false
+  "company": "Foot Locker (part of Dick's Sporting Goods)",
+  "tier": 5,
+  "checked": "2026-11-03",
+  "status": "closed",
+  "postings": [],
+  "dropped": [
+    {
+      "url": "https://careers.footlocker.com/jobs/71916",
+      "reason": "gone: page returns 404 and the Jibe API search no longer lists it"
+    }
+  ],
+  "last_cycle_opened": "2025-12-05",
+  "last_cycle_basis": "tracker: Technology Development Program posting first seen 2025-12-05",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://careers.footlocker.com",
+  "jobs_spec": null,
+  "evidence": "Jibe API searches (software, associate software, graduate, developer, technology development) 2026-11-03: tech roles are Sr/Lead/Director, or Data & Analytics, Integration and Boomi engineers (earlier read 3+ yrs); only interns otherwise. Earlier Associate Software Engineer 71916 is 404 and absent from the API, so closed.",
+  "confidence": "medium"
 }

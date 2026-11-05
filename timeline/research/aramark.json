@@ -1,31 +1,31 @@
 {
-  "company": "Aramark",
-  "tier": 5,
-  "checked": "2026-10-27",
-  "status": "open",
-  "postings": [
-    {
-      "title": "Junior Data Engineer (req 677288)",
-      "url": "https://aramarkcareers.com/UnitedStates/job/Philadelphia-Junior-Data-Engineer-PA-19106/1426164400/",
-      "location": "Philadelphia, PA",
-      "opened": "2026-09-02",
-      "date_source": "aramarkcareers.com search listing date 9/2/26",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "browser",
-      "level": "unlabeled",
-      "level_basis": "Junior title; 'excellent entry point into a long-term data engineering career track'; no years required; writes code with senior engineers; BS or MS in CS expected",
-      "no_sponsorship": true
-    }
-  ],
-  "last_cycle_opened": null,
-  "last_cycle_basis": "no tracker history for an entry SWE; none found",
-  "jobs_page": "https://aramarkcareers.com/UnitedStates/search/",
-  "jobs_spec": null,
-  "evidence": "2026-10-27: Junior Data Engineer 677288 (Philadelphia) page still shows Apply now, no sponsorship, no deadline. Site RSS keyword searches (software, developer, engineer, junior, graduate) show only Senior Software Engineer and a 2027 IT Intern besides it. Keyword-only search, so partial.",
-  "confidence": "medium",
-  "dropped": [],
-  "excluded_reason": null,
-  "no_sponsorship": false,
-  "jobs_spec_basis": "Aramark careers is SuccessFactors-style site with RSS keyword search; no API board."
+ "checked": "2026-11-03",
+ "postings": [
+  {
+   "title": "Junior Data Engineer (req 677288)",
+   "url": "https://aramarkcareers.com/UnitedStates/job/Philadelphia-Junior-Data-Engineer-PA-19106/1426164400/",
+   "location": "Philadelphia, PA",
+   "opened": "2026-09-02",
+   "date_source": "aramarkcareers.com search listing date 9/2/26",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "browser",
+   "level": "unlabeled",
+   "level_basis": "Junior title; 'excellent entry point into a long-term data engineering career track'; no years required; writes code with senior engineers; BS or MS in CS expected",
+   "no_sponsorship": true
+  }
+ ],
+ "dropped": [],
+ "excluded_reason": null,
+ "no_sponsorship": false,
+ "company": "Aramark",
+ "tier": 5,
+ "status": "open",
+ "last_cycle_opened": null,
+ "last_cycle_basis": "no tracker history for an entry SWE; none found",
+ "jobs_page": "https://aramarkcareers.com/UnitedStates/search/",
+ "jobs_spec": null,
+ "jobs_spec_basis": "no API; aramarkcareers.com search is JS-rendered, read in browser pane",
+ "evidence": "2026-11-03 WebFetch (browser pane unavailable): Junior Data Engineer 677288 (Philadelphia) page shows Apply now and full description, no visa sponsorship, no deadline. Search listing was not readable this run; earlier browser read found other software/data roles Senior or mid, plus a 2027 IT intern.",
+ "confidence": "medium"
 }

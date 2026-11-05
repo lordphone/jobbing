@@ -1,44 +1,36 @@
 {
-  "company": "Infosys",
-  "tier": 5,
-  "status": "leftover_2026",
-  "postings": [
-    {
-      "title": "Specialist Programmer",
-      "url": "https://digitalcareers.infosys.com/global-careers/company-job/description/reqid/145643BR",
-      "location": "Austin, TX; Charlotte, NC; Phoenix, AZ; Raleigh, NC; Richardson, TX; Somerset, NJ",
-      "opened": "on or before 2026-09-27",
-      "date_source": "page text (no date shown); on board 2026-10-18",
-      "deadline": null,
-      "grad_window": "Dec 2024 - Aug 2026",
-      "live_verified": "browser",
-      "level": "new-grad title",
-      "level_basis": null,
-      "no_sponsorship": true
-    },
-    {
-      "title": "Associate - Campus",
-      "url": "https://digitalcareers.infosys.com/global-careers/company-job/description/reqid/152904BR",
-      "location": "Austin, TX; Charlotte, NC; Hartford, CT; Raleigh, NC; Richardson, TX; Somerset, NJ; Tempe, AZ",
-      "opened": "on or before 2026-10-08",
-      "date_source": "page text (no date shown); on board 2026-10-18",
-      "deadline": null,
-      "grad_window": "Dec 2024 - Aug 2026",
-      "live_verified": "browser",
-      "level": "new-grad title",
-      "level_basis": null,
-      "no_sponsorship": true
-    }
-  ],
-  "last_cycle_opened": null,
-  "last_cycle_basis": "jobs.py history has zero Infosys entries; rolling program with no dated source",
-  "excluded_reason": null,
-  "no_sponsorship": true,
-  "jobs_page": "https://digitalcareers.infosys.com/infosys/global-careers",
-  "jobs_spec": null,
-  "evidence": "Posting pages re-read 2026-10-26 (server-rendered, Apply now shown): Associate - Campus 152904BR and Specialist Programmer 145643BR still live, grad window Dec 2024-Aug 2026 (leftover), no sponsorship. Full board list not rescanned (no API); 2026-10-22 scan of 1251 listings found no other grad program.",
-  "confidence": "medium",
-  "checked": "2026-10-26",
-  "jobs_spec_basis": "Board search uses public Algolia index production_Infosys_jobs (application UM59DWRPA1); lists every job",
-  "dropped": []
+ "company": "Infosys",
+ "tier": 5,
+ "checked": "2026-11-02",
+ "status": "leftover_2026",
+ "postings": [
+  {
+   "title": "Specialist Programmer",
+   "url": "https://digitalcareers.infosys.com/global-careers/company-job/description/reqid/145643BR",
+   "location": "Austin, TX; Charlotte, NC; Phoenix, AZ; Raleigh, NC; Richardson, TX; Somerset, NJ",
+   "opened": "on or before 2026-09-27",
+   "date_source": "page text (no date shown); on board 2026-10-18",
+   "deadline": null,
+   "grad_window": "Dec 2024 - Aug 2026",
+   "live_verified": "browser",
+   "level": "new-grad title",
+   "level_basis": null,
+   "no_sponsorship": true
+  }
+ ],
+ "dropped": [
+  {
+   "url": "https://digitalcareers.infosys.com/global-careers/company-job/description/reqid/152904BR",
+   "reason": "gone: not in the full 1209-job board read 2026-11-02; page was a Dec 2024-Aug 2026 window leftover"
+  }
+ ],
+ "last_cycle_opened": null,
+ "last_cycle_basis": "no tracker history; rolling program with no dated source",
+ "excluded_reason": null,
+ "no_sponsorship": true,
+ "jobs_page": "https://digitalcareers.infosys.com/infosys/global-careers",
+ "jobs_spec": null,
+ "jobs_spec_basis": "Board is JS-rendered with no usable API",
+ "evidence": "2026-11-02: browser pane read all 1209 jobs on the Infosys board; no entry-level US SWE listed (Technology Analyst US asks 4-7 yrs; rest are consultant/experienced Java roles). Specialist Programmer 145643BR page (not in the list) still shows Apply now, grad window Dec 2024-Aug 2026 (leftover), no sponsorship.",
+ "confidence": "medium"
 }

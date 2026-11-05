@@ -1,21 +1,30 @@
 {
   "company": "Zebra Technologies",
   "tier": 5,
-  "status": "closed",
-  "postings": [],
-  "dropped": [
+  "checked": "2026-11-02",
+  "status": "open",
+  "postings": [
     {
-      "url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Lincolnshire-Illinois/Software-Engineer--Professional-I_JR103780",
-      "reason": "gone: browser page shows 'The page you are looking for doesn't exist.'; not in the 256-posting board; had Workday end date 2026-10-24"
+      "title": "Software Engineer, Professional I",
+      "url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Holtsville-New-York/Software-Engineer--Professional-I_JR103835",
+      "location": "Holtsville, NY",
+      "opened": "2026-10-30",
+      "date_source": "workday startDate",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "Professional I is the entry grade; duties 'less complex Android networking software components'; requires bachelor's, no years stated",
+      "no_sponsorship": false
     }
   ],
+  "dropped": [],
   "last_cycle_opened": "2026-02-02",
-  "last_cycle_basis": "tracker first seen: Software Engineer - I, Lake Grove NY 2026-02-02; SWE 1 reqs also 2026-08-24 to 2026-09-09 (Lincolnshire IL, Holtsville NY, Kennesaw GA)",
+  "last_cycle_basis": "tracker first seen 2026-02-02",
+  "excluded_reason": null,
+  "no_sponsorship": false,
   "jobs_page": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers",
   "jobs_spec": "wd:zebra/wd501/Zebra_careers",
-  "evidence": "Workday full board (256) 2026-10-26: no entry software role. SW Engineer/AI Enterprise Systems Analyst needs 5+ yrs; others Advanced/Senior. Professional I JR103780 (opened 2026-10-20) is gone in browser, so closed.",
-  "confidence": "high",
-  "checked": "2026-10-26",
-  "excluded_reason": null,
-  "no_sponsorship": false
+  "evidence": "Workday full board (~250) read 2026-11-02: Software Engineer, Professional I (Holtsville NY) live via API, entry grade with Android networking focus, counted as borderline. 2027 Summer Internships are interns. Other US SWE roles II/Senior/Lead.",
+  "confidence": "medium"
 }

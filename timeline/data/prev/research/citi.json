@@ -10,7 +10,7 @@
       "opened": "2026-10-23",
       "date_source": "workday startDate",
       "deadline": null,
-      "grad_window": "Dec 2026 \u2013 Jun 2027",
+      "grad_window": "Dec 2026 – Jun 2027",
       "live_verified": "api",
       "level": "new-grad title",
       "level_basis": "Full-Time Analyst 2027 program; 'Graduation between Dec 2026 and June 2027'",
@@ -23,7 +23,7 @@
       "opened": "2026-10-23",
       "date_source": "workday startDate",
       "deadline": null,
-      "grad_window": "Dec 2026 \u2013 Jun 2027",
+      "grad_window": "Dec 2026 – Jun 2027",
       "live_verified": "api",
       "level": "new-grad title",
       "level_basis": "Full-Time Analyst 2027 program; 'Graduation between Dec 2026 and June 2027'",
@@ -36,7 +36,7 @@
       "opened": "2026-10-23",
       "date_source": "workday startDate",
       "deadline": null,
-      "grad_window": "Dec 2026 \u2013 Jun 2027",
+      "grad_window": "Dec 2026 – Jun 2027",
       "live_verified": "api",
       "level": "new-grad title",
       "level_basis": "Full-Time Analyst 2027 program; 'Graduation between Dec 2026 and June 2027'",
@@ -49,30 +49,22 @@
       "opened": "2026-10-23",
       "date_source": "workday startDate",
       "deadline": null,
-      "grad_window": "Dec 2026 \u2013 Jun 2027",
+      "grad_window": "Dec 2026 – Jun 2027",
       "live_verified": "api",
       "level": "new-grad title",
       "level_basis": "Full-Time Analyst 2027 program; 'Graduation between Dec 2026 and June 2027'",
       "no_sponsorship": true
     }
   ],
-  "dropped": [
-    {
-      "url": "https://citi.wd5.myworkdayjobs.com/2/job/Irving-Texas-United-States/Angular-Developer---Frontend-Engineer--Entry-Level-_26999296",
-      "reason": "gone: absent from full board pull and lookup fails"
-    },
-    {
-      "url": "https://citi.wd5.myworkdayjobs.com/2/job/Irving-Texas-United-States/Python-Engineer_26997965-1",
-      "reason": "gone: absent from full board pull"
-    }
-  ],
+  "dropped": [],
   "last_cycle_opened": "2025-11-30",
   "last_cycle_basis": "tracker history: Technology - Application Development Full Time Analyst postings first seen 2025-11-30 (Jacksonville/Tampa)",
   "excluded_reason": null,
   "no_sponsorship": false,
   "jobs_page": "https://citi.wd5.myworkdayjobs.com/2",
   "jobs_spec": "wd:citi/wd5/2",
-  "evidence": "Workday full board (1920) read 2026-10-26: four 2027 Technology Application Development Full-Time Analyst postings (NY/NJ, Jacksonville, Irving, Tampa; grad Dec 2026-Jun 2027) re-read via detail. Posting says no sponsorship now or future. Mississauga copies not Toronto, skipped. Production Support and Cyber Security analyst tracks left out.",
+  "evidence": "Workday board (240 listed, full) 2026-11-02 does not list the four 2027 Technology Application Development Full-Time Analyst postings (NY/NJ, Jacksonville, Irving, Tampa) but detail API returns each live (not closed), grad Dec 2026-Jun 2027. Other US dev roles are AVP/VP or senior; Warsaw/Belfast 2027 not US.",
   "confidence": "high",
-  "checked": "2026-10-26"
+  "checked": "2026-11-02",
+  "jobs_spec_basis": "saved board confirmed; wd:citi lists 240, full coverage, careers links go there"
 }

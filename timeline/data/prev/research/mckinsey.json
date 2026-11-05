@@ -1,17 +1,30 @@
 {
  "company": "McKinsey",
  "tier": 5,
- "checked": "2026-10-26",
- "status": "unknown",
- "postings": [],
+ "checked": "2026-11-02",
+ "status": "open",
+ "postings": [
+  {
+   "title": "Software Delivery Analyst - Social, Healthcare and Public Entities",
+   "url": "https://www.mckinsey.com/careers/search-jobs/jobs/softwaredeliveryanalyst-socialhealthcareandpublicentities-108435",
+   "location": "Atlanta, GA; Boston, MA; Chicago, IL; Dallas, TX; Houston, TX; New Jersey; New York, NY; San Francisco, CA; Southern California; Washington, DC",
+   "opened": "on or before 2026-10-28",
+   "date_source": "page text (no date shown; seen in full job list 2026-10-28)",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "browser",
+   "level": "unlabeled",
+   "level_basis": "\"1+ years of professional experience (including internships)\"; builds data pipelines and models in a delivery team; Analyst title",
+   "no_sponsorship": false
+  }
+ ],
  "dropped": [],
  "last_cycle_opened": null,
- "last_cycle_basis": "no tracker coverage of McKinsey (jobs.py history empty); no dated source found",
+ "last_cycle_basis": "none found",
  "excluded_reason": null,
  "no_sponsorship": false,
  "jobs_page": "https://www.mckinsey.com/careers/search-jobs?q=software%20engineer&country=United%20States",
  "jobs_spec": null,
- "jobs_spec_basis": "careers page calls gateway.mckinsey.com/apigw-x0cceuow60/v1/api/jobs/search (pageSize=20, start=page index); no jobs.py spec",
- "evidence": "Could not read McKinsey's job search on 2026-10-26: gateway API returned a bot-check page, WebFetch timed out, browser pane unavailable (tab cap). Earlier run 2026-10-23 found no entry SWE (roles need 2+ to 5+ yrs or US citizenship/TS-SCI).",
- "confidence": "low"
+ "evidence": "Software Delivery Analyst (SHaPE, data pipelines) opened in browser 2026-11-02: page loads with Apply Now, 1+ yrs incl. internships, counted as unlabeled and borderline. Earlier full-list read found no other US entry SWE.",
+ "confidence": "medium"
 }

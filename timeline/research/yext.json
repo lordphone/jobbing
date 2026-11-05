@@ -1,21 +1,30 @@
 {
- "company": "Yext",
- "tier": 5,
- "status": "closed",
- "postings": [],
- "last_cycle_opened": "2025-12-02",
- "last_cycle_basis": "tracker first seen; Software Engineer, Washington DC: https://job-boards.greenhouse.io/yext/jobs/7011931",
- "jobs_page": "https://job-boards.greenhouse.io/yext",
- "jobs_spec": "gh:yext",
- "evidence": "Greenhouse full board (24) 2026-10-27: NYC Software Engineer 8296161 (first published 2026-10-22) is still absent from the board. Budapest SWE (2+) is non-US; DC Senior SWE and managers senior. Status closed.",
- "confidence": "medium",
- "checked": "2026-10-27",
- "dropped": [
-  {
-   "url": "https://job-boards.greenhouse.io/yext/jobs/8296161",
-   "reason": "gone: not on gh:yext board (23, full), Greenhouse API 404, and the posting page redirects to the board with error=true"
-  }
- ],
- "excluded_reason": null,
- "no_sponsorship": false
+  "company": "Yext",
+  "tier": 5,
+  "checked": "2026-11-03",
+  "status": "open",
+  "postings": [
+    {
+      "title": "Software Engineer",
+      "url": "https://job-boards.greenhouse.io/yext/jobs/8334973",
+      "location": "New York, NY",
+      "opened": "2026-11-02",
+      "date_source": "greenhouse first_published",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "Required: 'BS or above in Computer Science' with no years; '2-5 years' is listed under Bonus Points; $111.6K-$229K",
+      "no_sponsorship": false
+    }
+  ],
+  "dropped": [],
+  "last_cycle_opened": "2025-12-02",
+  "last_cycle_basis": "tracker first seen; Software Engineer, Washington DC: https://job-boards.greenhouse.io/yext/jobs/7011931",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://job-boards.greenhouse.io/yext",
+  "jobs_spec": "gh:yext",
+  "evidence": "Greenhouse full board (29) 2026-11-03: NYC Software Engineer 8334973 (first published 2026-11-02) still live; required quals are a BS only, 2-5 yrs a bonus point, so counted. Likely repost of gone 8296161 (2026-10-22). Budapest SWE non-US; AI Transformation Engineer 5-8 yrs; others senior.",
+  "confidence": "medium"
 }

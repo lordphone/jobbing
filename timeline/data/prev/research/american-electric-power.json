@@ -1,30 +1,21 @@
 {
-  "company": "American Electric Power",
-  "tier": 5,
-  "checked": "2026-10-26",
-  "status": "open",
-  "postings": [
-    {
-      "title": "TSOE Tools & Analytics Engineer",
-      "url": "https://aep.wd1.myworkdayjobs.com/AEPCareerSite/job/New-Albany-OH/TSOE-Tools---Analytics-Engineer_R19939",
-      "location": "New Albany, OH; Corpus Christi, TX",
-      "opened": "2026-10-13",
-      "date_source": "tracker first seen (Workday startDate 2026-10-14)",
-      "deadline": "2026-10-31",
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "unlabeled",
-      "level_basis": "\"This is an entry level position for new graduates with a Bachelor's degree in engineering\" (Engineer Associate SG6); duties include developing software applications, scripts, APIs, SQL and Power BI tools",
-      "no_sponsorship": false
-    }
-  ],
-  "dropped": [],
-  "last_cycle_opened": null,
-  "last_cycle_basis": "Tracker shows associate-level data scientist/GIS/analyst roles (e.g. Data Scientist Associate-Senior 2026-04-02), no entry software engineer",
-  "excluded_reason": null,
-  "no_sponsorship": false,
-  "jobs_page": "https://aep.wd1.myworkdayjobs.com/AEPCareerSite",
-  "jobs_spec": "wd:aep/wd1/AEPCareerSite",
-  "evidence": "Workday full board (259) read 2026-10-26. TSOE Tools & Analytics Engineer still live via API (endDate 2026-10-31); entry-level Engineer Associate for new grads with software/API/SQL duties, borderline SWE, kept. Kafka (7 yrs), GIS (5 yrs) not entry SWE.",
-  "confidence": "medium"
+ "company": "American Electric Power",
+ "tier": 5,
+ "checked": "2026-11-02",
+ "status": "closed",
+ "postings": [],
+ "dropped": [
+  {
+   "url": "https://aep.wd1.myworkdayjobs.com/AEPCareerSite/job/New-Albany-OH/TSOE-Tools---Analytics-Engineer_R19939",
+   "reason": "gone: not on full board; API detail returns 403 permission denied while live postings return 200; deadline 2026-10-31 passed"
+  }
+ ],
+ "last_cycle_opened": null,
+ "last_cycle_basis": "no tracker or company source found",
+ "excluded_reason": null,
+ "no_sponsorship": false,
+ "jobs_page": "https://aep.wd1.myworkdayjobs.com/AEPCareerSite",
+ "jobs_spec": "wd:aep/wd1/AEPCareerSite",
+ "evidence": "Workday board (261, full) read 2026-11-02: no software roles at entry level (power, civil, plant engineers or senior). TSOE Tools & Analytics Engineer R19939 (end 2026-10-31) is off the board and its API returns permission denied (live postings return 200), so closed.",
+ "confidence": "medium"
 }

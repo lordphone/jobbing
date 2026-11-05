@@ -1,7 +1,7 @@
 {
   "company": "Juniper Networks",
   "tier": 4,
-  "checked": "2026-10-26",
+  "checked": "2026-11-02",
   "status": "open",
   "postings": [
     {
@@ -107,6 +107,19 @@
       "level": "unlabeled",
       "level_basis": "Posting level line: 'Typically 0-2 years experience'",
       "no_sponsorship": false
+    },
+    {
+      "title": "Site Reliability Engineer I - Sales Operations",
+      "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Dallas-Texas-United-States-of-America/Site-Reliability-Engineer-I---Sales-Operations_1203341-1",
+      "location": "Dallas, TX; Herndon, VA",
+      "opened": "2026-10-07",
+      "date_source": "workday postedOn",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "new-grad title",
+      "level_basis": "Engineer I title; requires 0-3 years of relevant experience",
+      "no_sponsorship": false
     }
   ],
   "dropped": [],
@@ -116,6 +129,7 @@
   "no_sponsorship": false,
   "jobs_page": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe",
   "jobs_spec": "wd:hpe/wd5/Jobsathpe",
-  "evidence": "Juniper hires under HPE. Workday board (1669, full) re-read 2026-10-26; all 8 counted postings still live via API. Left out Roseville grad (VLSI), OEM Systems SWE I (2-4 yrs), test/firmware/hardware grads, sales-engineer grads, Ft Collins AI/ML SWE (no level stated).",
-  "confidence": "medium"
+  "evidence": "Juniper hires under HPE. Workday full board (1724) read 2026-11-02; all 9 earlier postings live via API detail (Storage and SRE I are unlabeled, kept from earlier run). Left out OEM SWE I (2-4 yrs), Cloud Developer, firmware/test/hardware/sales grads, Data Science Graduate, Technology Consultant Graduate.",
+  "confidence": "medium",
+  "jobs_spec_basis": "Juniper hires under HPE Workday (wd:hpe/wd5/Jobsathpe); board read in full via API."
 }

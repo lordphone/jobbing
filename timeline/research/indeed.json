@@ -1,31 +1,30 @@
 {
-  "company": "Indeed",
-  "tier": 4,
-  "status": "open",
-  "postings": [
-    {
-      "title": "Software Engineer I",
-      "url": "https://www.indeed.com/cmp/Indeed/jobs?jk=17c2d37519bd8374",
-      "location": "Austin, TX (posting says not considering candidates based in Austin, Texas)",
-      "opened": "on or before 2026-10-06",
-      "date_source": "tracker first seen",
-      "deadline": "2026-10-04",
-      "grad_window": null,
-      "live_verified": "browser",
-      "level": "unlabeled",
-      "level_basis": "Software Engineer I; bachelor's only, no years; 'Develop, test, and maintain features'; $94K-$142K",
-      "no_sponsorship": false
-    }
-  ],
-  "last_cycle_opened": null,
-  "last_cycle_basis": "No tracker or first-party record found for a 2025-26 new-grad SWE posting.",
-  "jobs_page": "https://www.indeed.com/cmp/Indeed/jobs",
-  "jobs_spec": null,
-  "jobs_spec_basis": "Indeed's own company jobs page is its job list; no API board",
-  "evidence": "Browser 2026-10-27: Indeed company jobs page (79 jobs) lists Software Engineer I (Austin) as the only entry SWE; posting page still shows Apply, bachelor's required, deadline text 10/04/2026 (passed, listing not removed; may be extended). Other SWE roles are II and up; interns.",
-  "confidence": "medium",
-  "checked": "2026-10-27",
-  "dropped": [],
-  "no_sponsorship": false,
-  "excluded_reason": null
+ "company": "Indeed",
+ "tier": 4,
+ "status": "open",
+ "postings": [
+  {
+   "title": "Software Engineer I",
+   "url": "https://www.indeed.com/cmp/Indeed/jobs?jk=17c2d37519bd8374",
+   "location": "Austin, TX",
+   "opened": "on or before 2026-10-06",
+   "date_source": "tracker first seen",
+   "deadline": "2026-10-04",
+   "grad_window": null,
+   "live_verified": "browser",
+   "level": "unlabeled",
+   "level_basis": "Software Engineer I; bachelor's only, no years; 'Develop, test, and maintain features'; $94K-$142K",
+   "no_sponsorship": false
+  }
+ ],
+ "dropped": [],
+ "last_cycle_opened": null,
+ "last_cycle_basis": "no tracker history found",
+ "excluded_reason": null,
+ "no_sponsorship": false,
+ "jobs_page": "https://www.indeed.com/cmp/Indeed/jobs",
+ "jobs_spec": null,
+ "evidence": "Browser 2026-11-03: indeed.com/cmp/Indeed/jobs search 'software engineer' still lists Software Engineer I (Austin, $94-142K, bachelor's only), detail loads; no deadline shown now, old 10/04/2026 deadline kept. Other SWE/ML roles are II and up.",
+ "confidence": "medium",
+ "checked": "2026-11-03"
 }

@@ -1,16 +1,30 @@
 {
-  "company": "Activision Blizzard",
-  "tier": 4,
-  "checked": "2026-10-26",
-  "status": "not_yet",
-  "postings": [],
-  "dropped": [],
-  "last_cycle_opened": "2025-12-18",
-  "last_cycle_basis": "jobs.py history: Rotational Engineer - Central Technology (Sherman Oaks) first seen 2025-12-18 (activision.wd1.myworkdayjobs.com)",
-  "excluded_reason": null,
-  "no_sponsorship": false,
-  "jobs_page": "https://careers.activisionblizzard.com/early-careers-jobs",
-  "jobs_spec": "wd:xboxgaming/wd1/External",
-  "evidence": "Workday xboxgaming (79, full) read 2026-10-26: engineering roles are Expert/Senior/Principal; Gameplay AI Engineer (Toronto) asks 5+ yrs; only 2027 summer internships and co-ops live. Central Tech rotational program opened 2025-12-18 last cycle, not live now.",
-  "confidence": "high"
+ "company": "Activision Blizzard",
+ "tier": 4,
+ "status": "open",
+ "postings": [
+  {
+   "title": "Rotational Engineer, Central Technology",
+   "url": "https://xboxgaming.wd1.myworkdayjobs.com/External/job/Sherman-Oaks/Rotational-Engineer--Central-Technology_R028336-1",
+   "location": "Sherman Oaks, CA",
+   "opened": "2026-10-30",
+   "date_source": "workday postedOn (Posted Today)",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "api",
+   "level": "unlabeled",
+   "level_basis": "18-month Central Tech Rotational Program for 'programmers starting their careers'; asks C++ basics; text still says March 2026 start",
+   "no_sponsorship": false
+  }
+ ],
+ "dropped": [],
+ "last_cycle_opened": "2025-12-18",
+ "last_cycle_basis": "tracker first seen 2025-12-18",
+ "excluded_reason": null,
+ "no_sponsorship": false,
+ "jobs_page": "https://careers.activisionblizzard.com/early-careers-jobs",
+ "jobs_spec": "wd:xboxgaming/wd1/External",
+ "evidence": "Workday xboxgaming full board (79) read 2026-11-02. Rotational Engineer, Central Technology (Sherman Oaks) still live via detail API, for programmers starting their careers; copy says 2026 start (stale). Other engineers Expert/Senior; Gameplay AI Toronto 5+ yrs; 2027 internships otherwise.",
+ "confidence": "medium",
+ "checked": "2026-11-02"
 }

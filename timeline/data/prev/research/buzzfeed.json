@@ -1,17 +1,16 @@
 {
- "company": "BuzzFeed",
- "tier": 5,
- "checked": "2026-10-26",
- "status": "no_program_found",
+ "checked": "2026-11-02",
  "postings": [],
  "dropped": [],
- "last_cycle_opened": "2024-07",
- "last_cycle_basis": "tracker history: iOS Software Engineer first seen 2024-07-02 (Greenhouse), two years ago",
  "excluded_reason": null,
  "no_sponsorship": false,
+ "company": "BuzzFeed",
+ "tier": 5,
+ "status": "no_program_found",
+ "last_cycle_opened": "2024-07",
+ "last_cycle_basis": "2024-07 tracker history: iOS Software Engineer first seen 2024-07-02 (Greenhouse)",
  "jobs_page": "https://www.buzzfeed.com/about/jobs",
  "jobs_spec": null,
- "evidence": "Browser 2026-10-26: buzzfeed.com/about/jobs Openings widget requests boards-api.greenhouse.io/v1/boards/buzzfeed, which returns 404 (no board, no openings listed). No postings at all, so no entry SWE role. Last tracker iOS SWE was 2024-07.",
- "confidence": "medium",
- "jobs_spec_basis": "page widget calls greenhouse board buzzfeed, API 404, nothing listed"
+ "evidence": "2026-11-02: careers page rendered in browser shows an empty Our Openings section; its Greenhouse board (buzzfeed) returns 404. No entry SWE roles listed; last tracker SWE was 2024-07.",
+ "confidence": "medium"
 }

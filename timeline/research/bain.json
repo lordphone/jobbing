@@ -1,6 +1,7 @@
 {
  "company": "Bain",
  "tier": 5,
+ "checked": "2026-11-03",
  "status": "open",
  "postings": [
   {
@@ -8,7 +9,7 @@
    "url": "https://careers.bain.com/jobs/FolderDetail/Engineer-PEG-AI-and-Machine-Learning-Engineering/108806",
    "location": "Atlanta, GA; Austin, TX; Chicago, IL; Dallas, TX; Houston, TX",
    "opened": "2026-08-06",
-   "date_source": "page text (JSON-LD datePosted)",
+   "date_source": "page text (JSON-LD datePosted, earlier run)",
    "deadline": null,
    "grad_window": null,
    "live_verified": "browser",
@@ -21,23 +22,23 @@
    "url": "https://careers.bain.com/jobs/FolderDetail/Engineer-PEG-Platform-Engineering/109001",
    "location": "Atlanta, GA; Austin, TX; Chicago, IL; Dallas, TX; Houston, TX",
    "opened": "2026-08-13",
-   "date_source": "page text (JSON-LD datePosted)",
+   "date_source": "page text (JSON-LD datePosted, earlier run)",
    "deadline": null,
    "grad_window": null,
    "live_verified": "browser",
    "level": "unlabeled",
-   "level_basis": "Requires 2+ years building backend services, APIs, or platform components; bachelor's in CS",
+   "level_basis": "Requires '2+ years of experience building backend services, APIs, or platform components'; bachelor's in CS",
    "no_sponsorship": false
   }
  ],
+ "dropped": [],
  "last_cycle_opened": null,
  "last_cycle_basis": "no tracker history and no dated first-party source found",
  "excluded_reason": null,
  "no_sponsorship": false,
  "jobs_page": "https://careers.bain.com/jobs/SearchJobs",
  "jobs_spec": null,
- "evidence": "careers.bain.com search and both posting pages fetched 2026-10-27: AI/ML Engineer 108806 and Platform Engineer 109001 show Apply, require 2+ yrs, counted as unlabeled entry. Other engineering roles are Senior/Lead/Staff, 3+ yrs, or India/Warsaw.",
- "confidence": "medium",
- "dropped": [],
- "checked": "2026-10-27"
+ "jobs_spec_basis": "no API; careers.bain.com is Bain's own site",
+ "evidence": "careers.bain.com pages read 2026-11-03: AI/ML Engineer 108806 and Platform Engineer 109001 load with job text and Apply button, no closed notice, require 2+ yrs, counted as unlabeled entry. Full Stack 109000 (2-5 yrs), DataEdge Full Stack 106304 (3+) not counted; other engineering roles senior or non-US.",
+ "confidence": "medium"
 }

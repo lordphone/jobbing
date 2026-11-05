@@ -1,30 +1,16 @@
 {
- "checked": "2026-10-27",
- "postings": [
-  {
-   "title": "Research Associate, Agentic Workflows",
-   "url": "https://jobs.ornl.gov/job/Oak-Ridge-Research-Associate%2C-Agentic-Workflows-TN-37830/1438081700/",
-   "location": "Oak Ridge, TN",
-   "opened": "2026-10-07",
-   "date_source": "page text",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "browser",
-   "level": "unlabeled",
-   "level_basis": "requires 'At least 1 year of programming experience in Python'; MS or BS accepted; 'working under the guidance of senior technical staff'",
-   "no_sponsorship": false
-  }
- ],
- "dropped": [],
- "excluded_reason": null,
- "no_sponsorship": false,
- "company": "Oak Ridge National Laboratory (ORNL)",
- "tier": 4,
- "status": "open",
- "last_cycle_opened": null,
- "last_cycle_basis": "no tracker history found",
- "jobs_page": "https://jobs.ornl.gov/search/?searchby=location&q=&locationsearch=&geolocation=",
- "jobs_spec": null,
- "evidence": "jobs.ornl.gov full list and posting page fetched 2026-10-27: Research Associate, Agentic Workflows (req 17245) still shows Apply now, requires 1 yr Python, MS or BS accepted. HPC Software Engineer needs 5+ yrs, Advanced Computing Engineer 8+; AI Cyber Engineer needs DOE clearance, not counted. Foreign nationals need extra site access, no citizenship line quoted.",
- "confidence": "medium"
+  "company": "Oak Ridge National Laboratory (ORNL)",
+  "tier": 4,
+  "status": "excluded",
+  "last_cycle_opened": null,
+  "last_cycle_basis": "no tracker history found",
+  "excluded_reason": "clearance",
+  "no_sponsorship": true,
+  "jobs_page": "https://jobs.ornl.gov/search/?searchby=location&q=&locationsearch=&geolocation=",
+  "jobs_spec": null,
+  "dropped": [],
+  "evidence": "jobs.ornl.gov search 'software' read 2026-11-03: only entry-level software/ML role is AI Cyber Engineer (req 17230, MS + 1 yr): 'requires the ability to obtain and maintain a clearance from the Department of Energy', no visa sponsorship. Data Systems Software Engineer needs 2 yrs Linux systems experience; Agentic Workflows scientist needs 3 yrs; Full Stack Developer and HPC SWE 5+ yrs.",
+  "confidence": "medium",
+  "postings": [],
+  "checked": "2026-11-03"
 }

@@ -1,7 +1,6 @@
 {
   "company": "Kohl's",
   "tier": 5,
-  "checked": "2026-10-26",
   "status": "open",
   "postings": [
     {
@@ -14,20 +13,20 @@
       "grad_window": null,
       "live_verified": "api",
       "level": "new-grad title",
-      "level_basis": "Associate title; bachelor's degree required, no years line found",
+      "level_basis": "Associate title; requires bachelor's degree, programming skills, no years line",
       "no_sponsorship": false
     },
     {
       "title": "Associate Reliability Engineer (Remote)",
-      "url": "https://kohls.wd504.myworkdayjobs.com/kohlscareers/job/Kohls-Corporate-Offices-0900/Reliability-Engineer--Remote-_R488940",
+      "url": "https://kohls.wd504.myworkdayjobs.com/kohlscareers/job/Kohls-Corporate-Offices-0900/Associate-Reliability-Engineer--Remote-_R508397",
       "location": "Remote (US)",
-      "opened": "2026-10-22",
+      "opened": "2026-10-29",
       "date_source": "workday startDate",
       "deadline": null,
       "grad_window": null,
       "live_verified": "api",
       "level": "new-grad title",
-      "level_basis": "Associate title; requires bachelor's and 2+ years of software development",
+      "level_basis": "Associate title, same role as R500170 (second req)",
       "no_sponsorship": false
     }
   ],
@@ -38,7 +37,8 @@
   "no_sponsorship": false,
   "jobs_page": "https://kohls.wd504.myworkdayjobs.com/kohlscareers",
   "jobs_spec": "wd:kohls/wd504/kohlscareers",
-  "evidence": "Workday board read 2026-10-26: both Associate Reliability Engineer (SRE) remote postings still live via API (bachelor's, one asks 2+ yrs software dev, Associate title). Other tech roles Senior/Staff/Manager. Borderline, kept from earlier run.",
+  "jobs_spec_basis": "careers page Apply links go to kohls.wd504; board works on retry",
+  "evidence": "Workday full board (2000) read 2026-11-02: two Associate Reliability Engineer reqs (R500170 posted 10-12, R508397 posted 10-29) both live via detail API. Other tech roles senior or non-engineering.",
   "confidence": "medium",
-  "jobs_spec_basis": "board lookup flaky; retried, works; careers page Apply links go to kohls.wd504"
+  "checked": "2026-11-02"
 }

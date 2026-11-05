@@ -1,31 +1,31 @@
 {
  "company": "Millennium",
  "tier": 3,
- "status": "unknown",
+ "status": "open",
  "postings": [
   {
    "title": "Software Engineer - Learning Engineering and Data (LEaD) Program",
    "url": "https://mlp.eightfold.ai/careers/job/755953879362",
    "location": "Miami, FL",
-   "opened": "2026-01-15",
+   "opened": "2026-01-14",
    "date_source": "eightfold t_create",
    "deadline": null,
    "grad_window": null,
-   "live_verified": "no",
+   "live_verified": "api",
    "level": "unlabeled",
-   "level_basis": "training program ('comprehensive training ... alongside technology mentors'); requires '2-5 years of experience working with C++, Python, or Java'; no lead duties",
+   "level_basis": "training program ('comprehensive training ... alongside technology mentors'); requires '2-5 years of experience working with C++, Python, or Java'; no lead duties. Borderline on years.",
    "no_sponsorship": false
   }
  ],
  "last_cycle_opened": null,
  "last_cycle_basis": "none found; tracker history has no Millennium new-grad SWE posting",
- "excluded_reason": null,
- "no_sponsorship": false,
  "jobs_page": "https://career.mlp.com/careers?domain=mlp.com",
  "jobs_spec": null,
- "jobs_spec_basis": "Eightfold API career.mlp.com/api/apply/v2 (domain mlp.com) lists 223 roles, not supported by jobs.py spec",
- "evidence": "2026-10-27 Eightfold API and posting pages return CloudFront 403 (blocked; browser pane tab cap). 2026-10-26 read had Miami LEaD SWE (2-5 yrs, borderline) live and other US SWE roles too senior; not re-verified today. Retry.",
- "confidence": "low",
- "checked": "2026-10-27",
- "dropped": []
+ "jobs_spec_basis": "Eightfold API mlp.eightfold.ai/api/apply/v2/jobs?domain=mlp.com (browser User-Agent, 10 per page) lists the board; not a jobs.py spec",
+ "evidence": "Eightfold API listing read in full 2026-11-03 (228 roles). LEaD SWE (Miami, listed since 2026-01-14) still live, kept as borderline training-program role (2-5 yrs). Other US SWE roles ask 3-6+ yrs, are senior, or are priced $175-250K with no level (WorldQuant Aligned SWE).",
+ "confidence": "medium",
+ "checked": "2026-11-03",
+ "dropped": [],
+ "excluded_reason": null,
+ "no_sponsorship": false
 }

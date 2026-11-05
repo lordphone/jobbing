@@ -1,16 +1,16 @@
 {
   "company": "Akima",
   "tier": 5,
-  "status": "no_program_found",
+  "checked": "2026-11-02",
+  "status": "excluded",
   "postings": [],
-  "last_cycle_opened": null,
-  "last_cycle_basis": "no new-grad SWE track found; tracker history shows only clearance-based contract roles",
-  "excluded_reason": null,
+  "dropped": [],
+  "last_cycle_opened": "2025-11-20",
+  "last_cycle_basis": "tracker first seen 2025-11-20 (not confirmed on company site)",
+  "excluded_reason": "citizenship",
   "no_sponsorship": false,
   "jobs_page": "https://careers.akima.com/jobs",
   "jobs_spec": null,
-  "evidence": "careers.akima.com/api/jobs read in full 2026-10-26 (744 jobs): no entry SWE. Associate Software Programmer needs TS clearance and SCI eligibility, Web Developer 3+ yrs, DevSecOps I, Unity Game Developer and Junior Data Scientist need US citizenship or Secret clearance (per 2026-10-23 read of postings).",
-  "confidence": "high",
-  "dropped": [],
-  "checked": "2026-10-26"
+  "evidence": "careers.akima.com/api/jobs read in full 2026-11-02 (759 jobs). Entry-ish software roles all need citizenship/clearance: DevOps Engineer I (Herndon, req 26420) says \"US Citizenship required with an ability to obtain and maintain Secret Clearance\"; Associate Software Programmer (Fort Detrick) needs TS/SCI; Unity Game Developer needs US citizen. Others senior or 3+ yrs.",
+  "confidence": "medium"
 }

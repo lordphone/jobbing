@@ -1,30 +1,35 @@
 {
- "company": "Red Hat",
- "tier": 4,
- "status": "open",
- "postings": [
-  {
-   "title": "Associate Software Engineer",
-   "url": "https://redhat.wd5.myworkdayjobs.com/jobs/job/Raleigh/Associate-Software-Engineer_R-059573",
-   "location": "Raleigh, NC; Boston, MA; Lowell, MA",
-   "opened": "2026-10-05",
-   "date_source": "workday startDate",
-   "deadline": "2026-10-30",
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "new-grad title",
-   "level_basis": null,
-   "no_sponsorship": true
-  }
- ],
- "last_cycle_opened": "2025-09-15",
- "last_cycle_basis": "Tracker history: 'Associate Software Engineer' (Durham/Raleigh/Boston), first seen 2025-09-15.",
- "jobs_page": "https://redhat.wd5.myworkdayjobs.com/jobs",
- "jobs_spec": "wd:redhat/wd5/jobs",
- "evidence": "Workday API 2026-10-27 (151, full): Associate SWE R-059573 (Raleigh; Boston; Lowell) startDate 2026-10-05, endDate 2026-10-30, live; text says no visa sponsorship. Raleigh Software Engineer R-059799 requires 3 yrs, left out; rest are non-US, intern, senior or clearance.",
- "confidence": "high",
- "checked": "2026-10-27",
- "dropped": [],
- "excluded_reason": null,
- "no_sponsorship": false
+  "company": "Red Hat",
+  "tier": 4,
+  "status": "open",
+  "postings": [
+    {
+      "title": "Site Reliability Engineer",
+      "url": "https://redhat.wd5.myworkdayjobs.com/jobs/job/Raleigh/Site-Reliability-Engineer_R-060248",
+      "location": "Raleigh, NC; Remote (US)",
+      "opened": "2026-10-29",
+      "date_source": "workday startDate",
+      "deadline": "2026-12-26",
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "requires 'Bachelor's ... and two (2) years of experience ... OR Master's degree' in CS; duties 'routine' and 'within established parameters'; $112,902-$169,640",
+      "no_sponsorship": false
+    }
+  ],
+  "dropped": [
+    {
+      "url": "https://redhat.wd5.myworkdayjobs.com/jobs/job/Raleigh/Associate-Software-Engineer_R-059573",
+      "reason": "gone: not on the full Workday board (135) and the posting API returns 403 while live postings return 200"
+    }
+  ],
+  "last_cycle_opened": "2025-09-15",
+  "last_cycle_basis": "Tracker history: 'Associate Software Software Engineer' (Durham/Raleigh/Boston), first seen 2025-09-15.",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://redhat.wd5.myworkdayjobs.com/jobs",
+  "jobs_spec": "wd:redhat/wd5/jobs",
+  "evidence": "Workday full board (135) 2026-11-03: Associate SWE R-059573 gone (not on board, posting API returns 403 while SRE returns 200). Software Engineer R-059799 mentors juniors, so mid-level. SRE R-060248 (opened 2026-10-29, remote US) takes a master's with no experience, borderline entry-level infra role, so open but weak; other SWE roles Senior or Principal.",
+  "confidence": "low",
+  "checked": "2026-11-03"
 }

@@ -5,12 +5,13 @@
   "postings": [],
   "dropped": [],
   "last_cycle_opened": null,
-  "last_cycle_basis": "No tracker history and no early-careers page found.",
+  "last_cycle_basis": "no tracker or page evidence found",
+  "excluded_reason": null,
+  "no_sponsorship": false,
   "jobs_page": "https://jobs.jobvite.com/varonis",
   "jobs_spec": null,
-  "evidence": "Jobvite list read by HTTP 2026-10-26 (about 59 jobs): US/Vancouver R&D titles are Software Escalation Engineer (Python, 3+ yrs per earlier read), DevOps Engineer, Senior Software Engineer, Cloud Security Researcher and Data Scientist; rest sales, marketing, support. No entry SWE or new-grad program.",
+  "jobs_spec_basis": "careers list is Jobvite with no API spec; read in full via fetch",
+  "evidence": "Jobvite list read in full 2026-11-02 (58 jobs): US/Canada R&D is Applied Data Scientist, Cloud Security Researcher, DevOps Vancouver, Senior SWE Vancouver, Software Escalation Engineer (Python, 3+ yrs). No entry-level SWE or new-grad track.",
   "confidence": "medium",
-  "checked": "2026-10-26",
-  "no_sponsorship": false,
-  "excluded_reason": null
+  "checked": "2026-11-02"
 }

@@ -18,14 +18,14 @@
   }
  ],
  "dropped": [],
- "last_cycle_basis": "no dated first-party source found; campus boards list TCS Software Engineer (Entry-Level), undated",
+ "last_cycle_opened": null,
+ "last_cycle_basis": "none found",
  "jobs_page": "https://ibegin.tcsapps.com/candidate/next/en-US/jobs/search",
  "jobs_spec": null,
- "jobs_spec_basis": "iBegin US search works in browser; POST /candidate/next/api/en-US/search/jobs with NEXT-XSRF-TOKEN (captured from page) and experienceLevelFilters ['entry_level'] lists the 0-3 yr band (141 jobs)",
- "evidence": "iBegin entry-level band listed in full 2026-10-26 (141 US jobs): Junior FDE 431331J (Milford OH, 0-2 yrs, apply by 2026-11-05) opened live with Apply in browser. Other software roles (Junior SRE, Java, Android, iOS, SWE AI Native, DevOps) ask 2-4+ yrs, not counted.",
- "confidence": "high",
- "checked": "2026-10-26",
- "last_cycle_opened": null,
+ "jobs_spec_basis": "iBegin is TCS's own board; JS app, no public API without browser session",
+ "evidence": "2026-11-02 in browser pane: iBegin job/desc API (page session) still serves Junior FDE 431331 (Milford OH, Python/SQL/REST/GenAI, 0-2 yrs, applyby 2026-11-05). Full search list not enumerated, so other entry roles may exist.",
+ "confidence": "medium",
+ "checked": "2026-11-02",
  "excluded_reason": null,
  "no_sponsorship": false
 }

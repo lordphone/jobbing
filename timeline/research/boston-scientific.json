@@ -1,16 +1,30 @@
 {
- "checked": "2026-10-27",
- "postings": [],
- "dropped": [],
- "last_cycle_opened": "2025-08-07",
- "last_cycle_basis": "jobs.py history: Software Engineer I - Engineering - Development (Roseville MN) first seen 2025-08-07",
- "excluded_reason": null,
- "no_sponsorship": false,
  "company": "Boston Scientific",
  "tier": 5,
- "status": "closed",
+ "status": "open",
+ "last_cycle_opened": "2025-08-07",
+ "last_cycle_basis": "jobs.py history: Software Engineer I - Engineering - Development (Roseville MN) first seen 2025-08-07",
  "jobs_page": "https://bostonscientific.eightfold.ai",
  "jobs_spec": "eightfold:bostonscientific.eightfold.ai/bostonscientific.com",
- "evidence": "Eightfold API returned 403 on 2026-10-27; jobs.bostonscientific.com software search (285 results, page 1) showed only Senior/Principal/Test III/Manager software roles and an intern in the US. Software Engineer I (Arden Hills, first seen 2026-09-02) showed no longer accepting on 2026-10-23, so closed.",
- "confidence": "medium"
+ "evidence": "Eightfold API 2026-11-03 (309 US postings, full): Software Engineer I (Maple Grove MN, req 635346) is now listed with full description, no years required, says it will not sponsor a visa. Earlier Software Engineer 1 (Arden Hills, 2026-09-02) is gone; this is a new posting. Other software roles are Senior, Principal, III or interns.",
+ "confidence": "high",
+ "postings": [
+  {
+   "title": "Software Engineer I",
+   "url": "https://bostonscientific.eightfold.ai/careers/job/563602813660387",
+   "location": "Maple Grove, MN",
+   "opened": "2026-11-03",
+   "date_source": "eightfold board posting date (api t_create 2026-09-25 is internal)",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "api",
+   "level": "new-grad title",
+   "level_basis": "Title 'Software Engineer I'; required: bachelor's degree, no years of experience listed; $59,900-$113,800",
+   "no_sponsorship": true
+  }
+ ],
+ "dropped": [],
+ "checked": "2026-11-03",
+ "no_sponsorship": false,
+ "excluded_reason": null
 }

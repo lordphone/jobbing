@@ -1,20 +1,9 @@
 {
- "checked": "2026-10-27",
- "dropped": [],
+ "company": "Redfin (Rocket Companies)",
+ "slug": "redfin",
+ "tier": 4,
+ "status": "open",
  "postings": [
-  {
-   "title": "Software Engineer I",
-   "url": "https://quickenloans.wd5.myworkdayjobs.com/rocket_careers/job/Detroit-MI/Software-Engineer-I_R-083975",
-   "location": "Detroit, MI; Cypress Waters, TX",
-   "opened": "2026-07-26",
-   "date_source": "workday postedOn (30+ days)",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "new-grad title",
-   "level_basis": "entry-level 'I' title; '1-3 years of professional experience in software development'",
-   "no_sponsorship": false
-  },
   {
    "title": "Software Developer I",
    "url": "https://quickenloans.wd5.myworkdayjobs.com/rocket_careers/job/Seattle-WA/Software-Developer-I_R-083083",
@@ -25,19 +14,32 @@
    "grad_window": null,
    "live_verified": "api",
    "level": "new-grad title",
-   "level_basis": "entry-level 'I' title; '1-3 years of professional experience in software development'",
+   "level_basis": "entry-level 'I' title; requires '1-3 years of professional experience in software development'",
+   "no_sponsorship": false
+  },
+  {
+   "title": "Software Engineer I",
+   "url": "https://quickenloans.wd5.myworkdayjobs.com/rocket_careers/job/Detroit-MI/Software-Engineer-I_R-083895",
+   "location": "Detroit, MI; Dallas, TX",
+   "opened": "2026-11-03",
+   "date_source": "workday startDate",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "api",
+   "level": "new-grad title",
+   "level_basis": "entry-level 'I' title; requires '2+ years of professional software development experience post-graduation' (at the 2-year limit)",
    "no_sponsorship": false
   }
  ],
+ "dropped": [],
  "last_cycle_opened": "2026-01-21",
  "last_cycle_basis": "tracker first-seen: Software Developer 1, Seattle (Redfin Workday), https://redfin.wd1.myworkdayjobs.com/redfin_careers/job/WA---Seattle/Software-Developer-I_59686",
  "excluded_reason": null,
  "no_sponsorship": false,
- "company": "Redfin (Rocket Companies)",
- "tier": 4,
- "status": "open",
  "jobs_page": "https://quickenloans.wd5.myworkdayjobs.com/rocket_careers",
  "jobs_spec": "wd:quickenloans/wd5/rocket_careers",
- "evidence": "Rocket Workday full board (356) re-read 2026-10-27: Software Engineer I (Detroit/Cypress Waters) and Software Developer I (Seattle, start 2026-10-08) live via API, 1-3 yrs. Software Engineer II, Full Stack 3+ yrs, others senior. Dates kept from earlier run.",
- "confidence": "medium"
+ "jobs_spec_basis": "Redfin postings are on Rocket Companies Workday quickenloans/rocket_careers; board loads",
+ "evidence": "Rocket Workday full board (386) read 2026-11-03: Software Developer I Seattle (1-3 yrs) live; new Software Engineer I Detroit/Dallas (2+ yrs, posted 2026-11-03). Full Stack Software Developer needs 3+ yrs; Team Leader and II/Senior roles excluded. Earlier opened date kept.",
+ "confidence": "high",
+ "checked": "2026-11-03"
 }

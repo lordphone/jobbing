@@ -1,16 +1,17 @@
 {
   "company": "REI",
   "tier": 5,
-  "checked": "2026-10-26",
   "status": "no_program_found",
-  "postings": [],
-  "dropped": [],
   "last_cycle_opened": null,
-  "last_cycle_basis": "No tracker history for REI Co-op; the tracker lead is REI Systems (federal contractor), a different company",
-  "excluded_reason": null,
-  "no_sponsorship": false,
+  "last_cycle_basis": "no this-cycle or last-cycle new-grad posting found",
   "jobs_page": "https://www.rei.jobs/jobs/categories/Information%20Technology",
   "jobs_spec": null,
-  "evidence": "rei.jobs API 2026-10-26 (72 jobs across keyword searches): only Staff Software Engineer Search and Enterprise Architect in tech; no entry software role. Tracker lead is REI Systems, a different company.",
-  "confidence": "high"
+  "jobs_spec_basis": "rei.jobs Jibe API at www.rei.jobs/api/jobs; no jobs.py spec supported",
+  "evidence": "rei.jobs API read 2026-11-02 (200 postings, 2 pages): tech roles are only Manager Logistics Data & Analytics, ITAM Operations Lead, Enterprise Architect Data & AI, analysts and an Apparel Test Engineer. No entry software role.",
+  "confidence": "medium",
+  "checked": "2026-11-02",
+  "dropped": [],
+  "postings": [],
+  "excluded_reason": null,
+  "no_sponsorship": false
 }

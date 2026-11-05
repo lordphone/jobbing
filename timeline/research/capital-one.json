@@ -1,22 +1,30 @@
 {
-  "company": "Capital One",
-  "tier": 4,
-  "checked": "2026-10-27",
-  "status": "not_yet",
-  "postings": [],
-  "dropped": [
-    {
-      "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Associate--Software-Engineer--New-Grad-Card-Expansion_R247320",
-      "reason": "gone: not on the full Workday board list (2020) and the Workday search API for 'New Grad Card Expansion' returns 0 on 2026-10-27; it was a 2026-cycle leftover (degree Sep 2025 - Sep 2026)"
-    }
-  ],
-  "last_cycle_opened": "2025-08-17",
-  "last_cycle_basis": "Tracker first seen 2025-08-17 (Capital One new-grad SWE)",
-  "excluded_reason": null,
-  "no_sponsorship": false,
-  "jobs_page": "https://capitalone.wd12.myworkdayjobs.com/Capital_One",
-  "jobs_spec": "wd:capitalone/wd12/Capital_One",
-  "evidence": "Workday full board (2020) read 2026-10-27: no US entry SWE or TDP 2027 live; US/Toronto SWE roles are Staff/Principal/Senior. The Toronto 2026-cycle New Grad Card Expansion posting is gone. Mexico TDP 2027 is out of region. Company runs a new-grad track (opened Aug 2025). Status moved from leftover_2026 because the leftover posting is gone.",
-  "confidence": "medium",
-  "jobs_spec_basis": "saved board wd:capitalone/wd12/Capital_One confirmed; lists Capital One roles"
+ "company": "Capital One",
+ "tier": 4,
+ "status": "leftover_2026",
+ "postings": [
+  {
+   "title": "Associate, Software Engineer, New Grad Card Expansion",
+   "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Toronto-ON/Associate--Software-Engineer--New-Grad-Card-Expansion_R247320",
+   "location": "Toronto, ON",
+   "opened": "2026-10-30",
+   "date_source": "workday startDate (relisted; tracker first seen 2026-07-19)",
+   "deadline": null,
+   "grad_window": "Bachelor's or higher obtained Sep 2025 to Sep 2026",
+   "live_verified": "api",
+   "level": "new-grad title",
+   "level_basis": "New Grad title; basic qualification 'Have obtained a Bachelor's degree or higher between September 2025 to September 2026' (2026 class, last-cycle)",
+   "no_sponsorship": false
+  }
+ ],
+ "dropped": [],
+ "last_cycle_opened": "2025-08-17",
+ "last_cycle_basis": "Tracker first seen 2025-08-17 (Capital One new-grad SWE)",
+ "jobs_page": "https://capitalone.wd12.myworkdayjobs.com/Capital_One",
+ "jobs_spec": "wd:capitalone/wd12/Capital_One",
+ "evidence": "Workday full board (1980) read and Toronto posting text via Workday API 2026-11-03: New Grad Card Expansion R247320 is live but needs degree Sep 2025 to Sep 2026, a 2026-class leftover. US SWE R1004484 needs 4+ yrs; Mexico TDP 2027 is out of region.",
+ "confidence": "high",
+ "checked": "2026-11-03",
+ "excluded_reason": null,
+ "no_sponsorship": false
 }

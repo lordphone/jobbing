@@ -11,7 +11,7 @@
       "date_source": "page text: job id creation timestamp (board shows no posted date)",
       "deadline": null,
       "grad_window": null,
-      "live_verified": "api",
+      "live_verified": "browser",
       "level": "new-grad title",
       "level_basis": "Title Graduate; page data suitableForStudentsAndNewGraduates true, status active; AI & Engineering track",
       "no_sponsorship": false
@@ -24,8 +24,8 @@
   "jobs_page": "https://jobs.bendingspoons.com",
   "jobs_spec": null,
   "jobs_spec_basis": "vimeo.com/careers embeds Pinpoint bendingspoons (division Vimeo, no SWE); group graduate role is on jobs.bendingspoons.com",
-  "evidence": "jobs.bendingspoons.com page data (52 jobs) read 2026-10-26: Graduate software engineer, US (Atlanta, Boston, Miami, New York) still listed, status active, suitableForStudentsAndNewGraduates true. Group-wide Bending Spoons role, not Vimeo-specific; Vimeo board has only sales roles.",
+  "evidence": "Vimeo group board (pinpoint:bendingspoons, 7) has no SWE. jobs.bendingspoons.com Graduate software engineer, US page loaded 2026-11-02 with Apply link and active data. Group-wide Bending Spoons role, not Vimeo-specific, so low confidence.",
   "confidence": "low",
   "dropped": [],
-  "checked": "2026-10-26"
+  "checked": "2026-11-02"
 }

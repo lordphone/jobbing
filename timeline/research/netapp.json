@@ -1,7 +1,6 @@
 {
   "company": "NetApp",
   "tier": 4,
-  "checked": "2026-10-27",
   "status": "open",
   "postings": [
     {
@@ -40,14 +39,14 @@
       "grad_window": null,
       "live_verified": "browser",
       "level": "unlabeled",
-      "level_basis": "Bachelor's with 2+ years or Master's with 0+ years related experience; $113,050-168,300",
+      "level_basis": "Bachelor's with 2+ years or Master's with 0+ years related experience; $113,050-168,300; careers page job category 'University'",
       "no_sponsorship": false
     }
   ],
   "dropped": [
     {
       "url": "https://careers.netapp.com/job/san-jose/software-engineer-systems-c-c/27600/100727361824",
-      "reason": "gone: posting page returns 404 Custom Job Error and the job is absent from the US search list"
+      "reason": "gone: posting page returns 404 Custom Job Error and the job is absent from the US software search list"
     }
   ],
   "last_cycle_opened": null,
@@ -56,6 +55,7 @@
   "no_sponsorship": false,
   "jobs_page": "https://careers.netapp.com/engineering-careers",
   "jobs_spec": null,
-  "evidence": "2026-10-27: re-opened all three San Jose postings (live, JSON-LD dates unchanged) and read the US software listing; other US SWE postings need 4-12+ yrs. Entry Level ANF says Master's holders should not apply. Systems C/C++ posting stays gone.",
-  "confidence": "medium"
+  "evidence": "2026-11-03: refetched the three San Jose postings (ANF entry level, ANF SWE, Cloud Volumes); each returns 200 with Apply now, datePosted 2026-09-03 / 2026-10-23, Masters 0+ yrs on the SWE ones. No API board; search JS-rendered so no other entry roles seen.",
+  "confidence": "medium",
+  "checked": "2026-11-03"
 }

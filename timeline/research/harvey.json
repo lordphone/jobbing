@@ -1,43 +1,25 @@
 {
   "company": "Harvey",
   "tier": 2,
-  "status": "open",
-  "postings": [
+  "checked": "2026-11-03",
+  "status": "closed",
+  "postings": [],
+  "dropped": [
     {
-      "title": "Software Engineer, New Grad (2027)",
       "url": "https://jobs.ashbyhq.com/harvey/b0996df6-6b6e-42be-a4f9-0084536068f5",
-      "location": "San Francisco, CA",
-      "opened": "2026-10-02",
-      "date_source": "ashby publishedAt",
-      "deadline": null,
-      "grad_window": "graduated Winter 2026 - Spring 2027",
-      "live_verified": "api",
-      "level": "new-grad title",
-      "level_basis": null,
-      "no_sponsorship": false
+      "reason": "gone: browser page returns 404, not on Ashby board"
     },
     {
-      "title": "Software Engineer, New Grad (2027)",
       "url": "https://jobs.ashbyhq.com/harvey/4d8dc9ba-eb86-4d88-af7d-65d2fdaf3fdc",
-      "location": "New York, NY",
-      "opened": "2026-10-02",
-      "date_source": "ashby publishedAt",
-      "deadline": null,
-      "grad_window": "graduated Winter 2026 - Spring 2027",
-      "live_verified": "api",
-      "level": "new-grad title",
-      "level_basis": null,
-      "no_sponsorship": false
+      "reason": "gone: browser page returns 404, not on Ashby board"
     }
   ],
-  "dropped": [],
   "last_cycle_opened": "2025-08-22",
   "last_cycle_basis": "jobs.py history: Software Engineer - New Grad, SF, Harvey Ashby posting first seen 2025-08-22",
   "excluded_reason": null,
   "no_sponsorship": false,
   "jobs_page": "https://jobs.ashbyhq.com/harvey",
   "jobs_spec": "ashby:harvey",
-  "evidence": "Ashby full board (365) 2026-10-27: two SWE New Grad (2027) postings, SF and NYC, published 2026-10-02, live via detail. Other engineering roles are legal engineers, forward deployed finance engineers, database infra (senior), or senior.",
-  "confidence": "high",
-  "checked": "2026-10-27"
+  "evidence": "Ashby full board (376) read 2026-11-03: the two Software Engineer, New Grad (2027) postings (SF, NYC; published 2026-10-02) are gone, both pages return 404. Remaining SWE roles are Senior or Staff; Legal Engineer roles are not SWE.",
+  "confidence": "high"
 }

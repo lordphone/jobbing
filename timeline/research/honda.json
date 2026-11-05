@@ -1,16 +1,19 @@
 {
+  "company": "Honda",
+  "tier": 5,
+  "status": "open",
   "postings": [
     {
       "title": "Software & System Dev. Engineer (102178)",
       "url": "https://careers.honda.com/us/en/job/12764",
       "location": "Raymond, OH",
       "opened": "2026-10-02",
-      "date_source": "page text (dateCreated)",
+      "date_source": "page text",
       "deadline": null,
       "grad_window": null,
       "live_verified": "browser",
       "level": "new-grad title",
-      "level_basis": "careers page data yearsExpReqd '0-1 years (college entry level)'",
+      "level_basis": "page lists yearsExpReqd '0-1 years (college entry level)'",
       "no_sponsorship": false
     },
     {
@@ -18,12 +21,12 @@
       "url": "https://careers.honda.com/us/en/job/12837",
       "location": "Raymond, OH",
       "opened": "2026-10-02",
-      "date_source": "page text (dateCreated)",
+      "date_source": "page text",
       "deadline": null,
       "grad_window": null,
       "live_verified": "browser",
       "level": "new-grad title",
-      "level_basis": "careers page data yearsExpReqd '0-1 years (college entry level)'",
+      "level_basis": "page lists yearsExpReqd '0-1 years (college entry level)'",
       "no_sponsorship": false
     },
     {
@@ -31,26 +34,36 @@
       "url": "https://careers.honda.com/us/en/job/12379",
       "location": "Raymond, OH",
       "opened": "2026-08-21",
-      "date_source": "page text (dateCreated)",
+      "date_source": "page text",
       "deadline": null,
       "grad_window": null,
       "live_verified": "browser",
       "level": "new-grad title",
-      "level_basis": "careers page data yearsExpReqd '0-1 years (college entry level)'",
+      "level_basis": "page lists yearsExpReqd '0-1 years (college entry level)'",
+      "no_sponsorship": false
+    },
+    {
+      "title": "CAE Software & System Design Engineer",
+      "url": "https://careers.honda.com/us/en/job/13042/CAE-Software-System-Design-Engineer",
+      "location": "Raymond, OH",
+      "opened": "on or before 2026-11-03",
+      "date_source": "page text (no date shown; first seen in this run)",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "browser",
+      "level": "unlabeled",
+      "level_basis": "page requires '0 - 1 years of relevant experience'",
       "no_sponsorship": false
     }
   ],
-  "dropped": [],
-  "excluded_reason": null,
-  "no_sponsorship": false,
-  "checked": "2026-10-27",
-  "company": "Honda",
-  "tier": 5,
-  "status": "open",
   "last_cycle_opened": null,
   "last_cycle_basis": "tracker only shows Engineering Development Program (manufacturing, not SWE) 2025-01; no earlier SWE new-grad posting found",
+  "excluded_reason": null,
+  "no_sponsorship": false,
   "jobs_page": "https://careers.honda.com/us/en/search-results?keywords=software%20engineer",
   "jobs_spec": null,
-  "evidence": "Phenom widgets feed (304 jobs, full) and job pages re-read 2026-10-27: three Raymond OH SWE roles live with Apply, yearsExpReqd '0-1 years (college entry level)', no citizenship/sponsorship text. Not counted: Senior/Principal SWE, CAE design, software test, Cloud Apps, IT co-ops.",
-  "confidence": "medium"
+  "evidence": "Browser 2026-11-03: 12764 (0-2 yrs), 12379 (0-3 yrs), 12837 (0-2 yrs) and 13042 (0-1 yrs) each show Apply Now on the careers site. Software & System Test Engineer 11874 (0-2 yrs) is test/manufacturing, left out. Cloud Applications Engineer (5 yrs) and senior roles not counted.",
+  "confidence": "medium",
+  "checked": "2026-11-03",
+  "dropped": []
 }

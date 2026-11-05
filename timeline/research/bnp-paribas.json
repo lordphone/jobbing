@@ -1,21 +1,16 @@
 {
- "company": "BNP Paribas",
- "tier": 5,
- "status": "closed",
- "postings": [],
- "last_cycle_opened": null,
- "last_cycle_basis": "unknown; not found in tracker history. Earlier note: Montreal 'IT Analyst - Graduate' (Dec 2025-Jun 2026 window), not US.",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://group.bnpparibas/en/careers/all-job-offers",
- "jobs_spec": null,
- "evidence": "No API. Browser 2026-10-27: the 2027 Analytics Lab ML Engineer (Jersey City, Graduate Programme) page says position already filled. US filter on the offers list did not apply today; the 2026-10-26 US read (34 offers) had only VP/AVP/Director roles plus 2027 summer internships.",
- "confidence": "medium",
- "checked": "2026-10-27",
- "dropped": [
-  {
-   "url": "https://group.bnpparibas/en/careers/job-offer/2027-full-time-assistant-vice-president-corporate-functions-analytics-lab-machine-learning-engineer",
-   "reason": "gone: page shows 'SORRY, THIS POSITION IS ALREADY FILLED' (last update 16.10.2026)"
-  }
- ]
+  "company": "BNP Paribas",
+  "tier": 5,
+  "status": "closed",
+  "last_cycle_opened": null,
+  "last_cycle_basis": "2026 full-time AVP Analytics Lab ML Engineer graduate programme existed last cycle (group.bnpparibas job-offer 2026-full-time-...); opening date not found. Montreal 'IT Analyst - Graduate' (Dec 2025-Jun 2026), not US",
+  "jobs_page": "https://group.bnpparibas/en/careers/all-job-offers",
+  "jobs_spec": null,
+  "evidence": "No API. Browser 2026-11-03: paged job-offers list (~1150 cards) has US roles as VP/AVP/Associate and 2028 summer internships; Montreal roles are outside scope. 2027 Full Time AVP Analytics Lab ML Engineer (Jersey City, grad Dec 2026-Jun 2027) page shows 'SORRY, THIS POSITION IS ALREADY FILLED' (last update 16.10.2026), so closed.",
+  "confidence": "medium",
+  "postings": [],
+  "dropped": [],
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "checked": "2026-11-03"
 }

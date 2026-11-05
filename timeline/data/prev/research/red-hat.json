@@ -4,27 +4,32 @@
  "status": "open",
  "postings": [
   {
-   "title": "Associate Software Engineer",
-   "url": "https://redhat.wd5.myworkdayjobs.com/jobs/job/Raleigh/Associate-Software-Engineer_R-059573",
-   "location": "Raleigh, NC; Boston, MA; Lowell, MA",
-   "opened": "2026-10-05",
+   "title": "Site Reliability Engineer",
+   "url": "https://redhat.wd5.myworkdayjobs.com/jobs/job/Raleigh/Site-Reliability-Engineer_R-060248",
+   "location": "Raleigh, NC; Remote (US)",
+   "opened": "2026-10-29",
    "date_source": "workday startDate",
-   "deadline": "2026-10-30",
+   "deadline": "2026-12-26",
    "grad_window": null,
    "live_verified": "api",
-   "level": "new-grad title",
-   "level_basis": null,
-   "no_sponsorship": true
+   "level": "unlabeled",
+   "level_basis": "requires 'Bachelor's ... and two (2) years of experience ... OR Master's degree' in CS; duties 'routine' and 'within established parameters'; $112,902-$169,640",
+   "no_sponsorship": false
+  }
+ ],
+ "dropped": [
+  {
+   "url": "https://redhat.wd5.myworkdayjobs.com/jobs/job/Raleigh/Associate-Software-Engineer_R-059573",
+   "reason": "gone: not on the full Workday board (135) and the page shows nothing of the job"
   }
  ],
  "last_cycle_opened": "2025-09-15",
- "last_cycle_basis": "Tracker history: 'Associate Software Engineer' (Durham/Raleigh/Boston), first seen 2025-09-15.",
+ "last_cycle_basis": "Tracker history: 'Associate Software Software Engineer' (Durham/Raleigh/Boston), first seen 2025-09-15.",
+ "excluded_reason": null,
+ "no_sponsorship": false,
  "jobs_page": "https://redhat.wd5.myworkdayjobs.com/jobs",
  "jobs_spec": "wd:redhat/wd5/jobs",
- "evidence": "Workday API 2026-10-26 (153, full): Associate SWE R-059573 (Raleigh; Boston; Lowell) startDate 2026-10-05, endDate 2026-10-30, live; text says no visa sponsorship. Raleigh Software Engineer R-059799 has mentoring duties, left out; rest are support, non-US, intern or senior.",
- "confidence": "high",
- "checked": "2026-10-26",
- "dropped": [],
- "excluded_reason": null,
- "no_sponsorship": false
+ "evidence": "Workday full board (135) 2026-11-02: Associate SWE R-059573 is gone (prior run: page not found). Software Engineer R-059799 mentors juniors, so mid-level. SRE R-060248 (opened 2026-10-29, remote US) takes a master's with no experience, borderline entry-level infra role, so open but weak; other SWE roles Senior or Principal. Status changed from closed.",
+ "confidence": "low",
+ "checked": "2026-11-02"
 }

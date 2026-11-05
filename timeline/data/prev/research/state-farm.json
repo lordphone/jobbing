@@ -1,6 +1,7 @@
 {
   "company": "State Farm",
   "tier": 5,
+  "checked": "2026-11-02",
   "status": "open",
   "postings": [
     {
@@ -15,29 +16,15 @@
       "level": "unlabeled",
       "level_basis": "Titled Entry/Mid Level; seeks 1-4 years working experience with Java",
       "no_sponsorship": true
-    },
-    {
-      "title": "Full Stack Software Engineer - Bloomington, IL",
-      "url": "https://jobs.statefarm.com/main/jobs/46400",
-      "location": "Bloomington, IL",
-      "opened": "2026-09-30",
-      "date_source": "jibe posted_date",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "unlabeled",
-      "level_basis": "No years of experience required; plain 'Software Engineer' title, no lead or mentor duties; pay $85,500 - $125,000 (same $85,500 floor as the Entry/Mid Java role)",
-      "no_sponsorship": true
     }
   ],
   "dropped": [],
   "last_cycle_opened": null,
-  "last_cycle_basis": "unknown; tracker shows only 2026-08/09 Software Engineer postings (iOS, SRE), no clear entry-level one",
+  "last_cycle_basis": "none found",
   "excluded_reason": null,
-  "no_sponsorship": true,
+  "no_sponsorship": false,
   "jobs_page": "https://jobs.statefarm.com/main/jobs",
   "jobs_spec": null,
-  "evidence": "Jibe API (jobs.statefarm.com/api/jobs, 241 jobs, all read) 2026-10-26: Java Entry/Mid 43198 (1-4 yrs Java) and Full Stack SWE 46400 (no years, $85.5K-$125K) live and counted, both no sponsorship. Availability Engineering SWE 45998 (no years, infra/ops heavy) borderline, left out. Frontend/Fullstack AWS need 3 yrs; Lead/Senior, Pega, GenAI, ServiceNow left out.",
-  "confidence": "medium",
-  "checked": "2026-10-26"
+  "evidence": "Jibe API keyword search (software engineer, 16 results) 2026-11-02: Java SWE (Entry/Mid, 1-4 yrs) 43198 live, states no sponsorship. Others (Fullstack AWS 3 yrs, Lead, GenAI/LLM lead, Staff) are mid/lead and left out.",
+  "confidence": "medium"
 }

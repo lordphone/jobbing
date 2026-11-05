@@ -1,21 +1,30 @@
 {
-  "company": "NCR Voyix",
-  "tier": 5,
-  "checked": "2026-10-27",
-  "status": "closed",
-  "postings": [],
-  "dropped": [
-    {
-      "url": "https://ncr.wd1.myworkdayjobs.com/ext_us/job/ATLANTA-GA-USA/Software-Engineer---NCR-Voyix-for-Department-and-Specialty-Retail_R0159033",
-      "reason": "gone: absent from full Workday board (176), search for its title finds nothing, job page returns permission denied"
-    }
-  ],
-  "last_cycle_opened": "2025-11-04",
-  "last_cycle_basis": "Tracker history: Software Engineer I, Atlanta GA, first seen 2025-11-04.",
-  "excluded_reason": null,
-  "no_sponsorship": false,
-  "jobs_page": "https://ncr.wd1.myworkdayjobs.com/ext_us",
-  "jobs_spec": "wd:ncr/wd1/ext_us",
-  "evidence": "Workday full board (176) read 2026-10-27: entry-level Software Engineer (0-2 yrs, Atlanta, posted 2026-10-21) is gone. Remaining SWE roles ask 1-6, 3-5, 4+ yrs or are SWE II; Associate Applied Engineer is sales engineering. Closed.",
-  "confidence": "high"
+ "company": "NCR Voyix",
+ "tier": 5,
+ "status": "open",
+ "postings": [
+  {
+   "title": "Software Engineer – NCR Voyix for Department and Specialty Retail",
+   "url": "https://ncr.wd1.myworkdayjobs.com/ext_us/job/ATLANTA-GA-USA/Software-Engineer---NCR-Voyix-for-Department-and-Specialty-Retail_R0159033",
+   "location": "Atlanta, GA",
+   "opened": "2026-10-21",
+   "date_source": "tracker first seen",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "api",
+   "level": "unlabeled",
+   "level_basis": "requires '0-2 years of experience in the role or a related field'",
+   "no_sponsorship": false
+  }
+ ],
+ "dropped": [],
+ "last_cycle_opened": "2025-11-04",
+ "last_cycle_basis": "Tracker history: Software Engineer I, Atlanta GA, first seen 2025-11-04.",
+ "excluded_reason": null,
+ "no_sponsorship": false,
+ "jobs_page": "https://ncr.wd1.myworkdayjobs.com/ext_us",
+ "jobs_spec": "wd:ncr/wd1/ext_us",
+ "evidence": "Workday full board (175) read 2026-11-03: the entry-level Software Engineer (0-2 yrs, Atlanta, R0159033) is listed again, postedOn Today (same URL, earlier run saw it vanish 2026-11-02, repost/refresh). Kept opened 2026-10-21. SRE asks 1-3 yrs, SWE II/others 3+, not counted.",
+ "confidence": "medium",
+ "checked": "2026-11-03"
 }

@@ -1,21 +1,16 @@
 {
   "company": "Pennymac",
   "tier": 5,
-  "checked": "2026-10-27",
+  "checked": "2026-11-03",
+  "status": "closed",
   "postings": [],
-  "dropped": [
-    {
-      "url": "https://careers.pennymac.com/jobs/40358",
-      "reason": "gone: careers.pennymac.com/jobs/40358 returns HTTP 404 and is not in the 37-job careers API list; students page says Jan/Jun 2027 cohort applications closed"
-    }
-  ],
+  "dropped": [],
   "last_cycle_opened": null,
-  "last_cycle_basis": "No dated last-cycle record; this cycle DTO Rotational Engineer (posting 40358) opened 2026-08-31 per earlier run and is gone; students page says Tech Rotational Engineering reopens Spring 2027.",
+  "last_cycle_basis": "no tracker history; students page only",
   "excluded_reason": null,
   "no_sponsorship": false,
   "jobs_page": "https://careers.pennymac.com/students-graduates",
   "jobs_spec": null,
-  "status": "closed",
-  "evidence": "Careers API (37 jobs, full) 2026-10-27: no software engineering roles (only Sr Platform Engineer, product owners). Students page: Tech Rotational Engineering applications closed, reopen Spring 2027; DTO Jan/Jun 2027 cohorts closed. Posting 40358 returns 404, so closed.",
-  "confidence": "high"
+  "evidence": "Jibe careers API (33 jobs, full) 2026-11-03: no entry-level SWE (only Sr Platform Engineer, product owners). Students page: DTO Rotational Program (Rotational Engineer, software) and Tech Rotational Engineering Program say applications closed, TRE reopens Spring 2027. No dated posting seen, so closed rests on the page.",
+  "confidence": "medium"
 }

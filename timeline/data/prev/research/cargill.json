@@ -1,43 +1,30 @@
 {
-  "company": "Cargill",
-  "tier": 5,
-  "status": "open",
-  "postings": [
-    {
-      "title": "Software Engineer Associate - Technology Development Program 2027, Atlanta, GA",
-      "url": "https://careers.cargill.com/en/job/atlanta/software-engineer-associate-technology-development-program-2027-atlanta-ga/23251/99050313792",
-      "location": "Atlanta, GA",
-      "opened": "2026-09-17",
-      "date_source": "page text",
-      "deadline": null,
-      "grad_window": "page text still says Dec 2025 – Summer 2026 (stale); title says 2027",
-      "live_verified": "browser",
-      "level": "new-grad title",
-      "level_basis": "Title 'Technology Development Program 2027'; 2-year rotational program for new graduates",
-      "no_sponsorship": false
-    },
-    {
-      "title": "Cloud Platform Engineer",
-      "url": "https://careers.cargill.com/en/job/atlanta/cloud-platform-engineer/23251/100730641632",
-      "location": "Atlanta, GA; Dalton, GA; Gainesville, GA; Newnan, GA; Valdosta, GA; Albany, GA; Flowery Branch, GA",
-      "opened": "2026-09-16",
-      "date_source": "page text",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "browser",
-      "level": "unlabeled",
-      "level_basis": "'Minimum requirement of 2 years of relevant work experience'",
-      "no_sponsorship": true
-    }
-  ],
-  "dropped": [],
-  "last_cycle_opened": "2024-08-10",
-  "last_cycle_basis": "tracker: 'New Grad 2025: Associate Software Engineer', Atlanta GA, first seen 2024-08-10 (https://careers.cargill.com/en/job/-/-/23251/68562401376)",
-  "excluded_reason": null,
-  "no_sponsorship": false,
-  "jobs_page": "https://careers.cargill.com/en/search-jobs/software%20engineer",
-  "jobs_spec": null,
-  "evidence": "careers.cargill.com 'software engineer' search and both posting pages fetched 2026-10-26, each shows Apply Now. TDP Software Engineer Associate (2027 in title, posted 2026-09-17, text still lists 2025-26 grads) and Cloud Platform Engineer (2 yrs, no visa sponsorship) are the US entry roles; other software roles senior or non-US.",
-  "confidence": "high",
-  "checked": "2026-10-26"
+ "company": "Cargill",
+ "tier": 5,
+ "status": "open",
+ "postings": [
+  {
+   "title": "Software Engineer Associate - Technology Development Program 2027, Atlanta, GA",
+   "url": "https://careers.cargill.com/en/job/atlanta/software-engineer-associate-technology-development-program-2027-atlanta-ga/23251/99050313792",
+   "location": "Atlanta, GA",
+   "opened": "2026-09-17",
+   "date_source": "page text",
+   "deadline": null,
+   "grad_window": "page text may still cite an older window; title says 2027",
+   "live_verified": "browser",
+   "level": "new-grad title",
+   "level_basis": "Title 'Technology Development Program 2027'; 2-year rotational program for new graduates",
+   "no_sponsorship": false
+  }
+ ],
+ "last_cycle_opened": "2024-08-10",
+ "last_cycle_basis": "tracker 2024-08-10: 'New Grad 2025: Associate Software Engineer', Atlanta GA, https://careers.cargill.com/en/job/-/-/23251/68562401376",
+ "jobs_page": "https://careers.cargill.com/en/search-jobs/software%20engineer",
+ "jobs_spec": null,
+ "evidence": "Posting page fetched 2026-11-02: Apply Now shown, Date posted 09/17/2026, 2027 in title, Atlanta, Technology Development Program. Page text cites graduation Dec 2025-Summer 2026 (stale) and requires US right to work not based solely on a student visa. Other US SWE roles are senior; entry roles are India.",
+ "confidence": "medium",
+ "dropped": [],
+ "excluded_reason": null,
+ "no_sponsorship": false,
+ "checked": "2026-11-02"
 }

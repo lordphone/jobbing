@@ -1,6 +1,7 @@
 {
   "company": "Roblox",
   "tier": 2,
+  "checked": "2026-11-03",
   "status": "open",
   "postings": [
     {
@@ -104,7 +105,7 @@
       "grad_window": null,
       "live_verified": "api",
       "level": "unlabeled",
-      "level_basis": "requires 1–3 years of industry experience; $153K-$196K",
+      "level_basis": "requires 1\u20133 years of industry experience; $153K-$196K",
       "no_sponsorship": true
     },
     {
@@ -145,21 +146,41 @@
       "level": "unlabeled",
       "level_basis": "requires 2+ years of professional software engineering experience; IC, no lead duties; $153K-$196K",
       "no_sponsorship": true
-    }
-  ],
-  "dropped": [
+    },
     {
-      "url": "https://careers.roblox.com/jobs/8115917?gh_jid=8115917",
-      "reason": "gone: Software Engineer, Creator is no longer on the Greenhouse board and the job API returns 404"
+      "title": "Software Engineer, Discovery UX",
+      "url": "https://careers.roblox.com/jobs/8304210?gh_jid=8304210",
+      "location": "San Mateo, CA",
+      "opened": "2026-10-30",
+      "date_source": "greenhouse first_published",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "requires 1\u20133 years of industry experience building web or mobile apps; $153K-$196K; IC feature work",
+      "no_sponsorship": true
+    },
+    {
+      "title": "Software Engineer, Engine Productivity",
+      "url": "https://careers.roblox.com/jobs/8325759?gh_jid=8325759",
+      "location": "San Mateo, CA",
+      "opened": "2026-11-03",
+      "date_source": "greenhouse first_published",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "requires 1\u20133 years building software systems (internships included); $153K-$196K",
+      "no_sponsorship": true
     }
   ],
+  "dropped": [],
   "last_cycle_opened": "2025-08-06",
   "last_cycle_basis": "Tracker: 'Software Engineer - Early Career' (San Mateo) first seen 2025-08-06.",
   "excluded_reason": null,
   "no_sponsorship": true,
   "jobs_page": "https://job-boards.greenhouse.io/roblox",
   "jobs_spec": "gh:roblox",
-  "evidence": "gh:roblox (269, full) read 2026-10-27 via Greenhouse API: [2027] SWE Early Career live plus unlabeled SWEs asking 1-3 / 1+ / 2+ yrs at early-career pay, incl. new Creator Services Communication. Data Access, Engine Infrastructure, Account Security, Engine Scalability (3+ yrs) left out. No H-1B sponsorship.",
-  "confidence": "high",
-  "checked": "2026-10-27"
+  "evidence": "gh:roblox (270, full) read 2026-11-03; all 12 earlier postings still live, new Engine Productivity (1-3 yrs) added. [2027] Early Career plus unlabeled SWEs at 1-3/1+/2+ yrs. Account Security (3+), Data Access, Engine Infrastructure, Scalability left out. No H-1B sponsorship.",
+  "confidence": "high"
 }

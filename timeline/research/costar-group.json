@@ -4,19 +4,6 @@
   "status": "open",
   "postings": [
     {
-      "title": "Associate Software Engineer - Irvine, CA",
-      "url": "https://costar.wd1.myworkdayjobs.com/Costar_Campus/job/Irvine-US/Associate-Software-Engineer---Irvine--CA_R39736",
-      "location": "Irvine, CA",
-      "opened": "2026-09-15",
-      "date_source": "tracker first seen",
-      "deadline": "2026-10-30",
-      "grad_window": "Dec 2026 - Jun 2027",
-      "live_verified": "api",
-      "level": "new-grad title",
-      "level_basis": "Associate Software Engineer campus-board title; grad Dec 2026 - Jun 2027",
-      "no_sponsorship": true
-    },
-    {
       "title": "Associate Software Engineer - Sunnyvale, CA",
       "url": "https://costar.wd1.myworkdayjobs.com/Costar_Campus/job/Sunnyvale-US/Associate-Software-Engineer---Sunnyvale--CA_R39942",
       "location": "Sunnyvale, CA",
@@ -26,18 +13,49 @@
       "grad_window": "Dec 2026 - Jun 2027",
       "live_verified": "api",
       "level": "new-grad title",
-      "level_basis": "Associate Software Engineer campus-board title; grad Dec 2026 - Jun 2027",
+      "level_basis": null,
+      "no_sponsorship": true
+    },
+    {
+      "title": "Associate Embedded Software Engineer",
+      "url": "https://costar.wd1.myworkdayjobs.com/Costar_Campus/job/Sunnyvale-US/Associate-Embedded-Software-Engineer_R39949",
+      "location": "Sunnyvale, CA",
+      "opened": "2026-10-01",
+      "date_source": "workday startDate",
+      "deadline": null,
+      "grad_window": "Dec 2026 - Jun 2027",
+      "live_verified": "api",
+      "level": "new-grad title",
+      "level_basis": null,
+      "no_sponsorship": true
+    },
+    {
+      "title": "Software Engineer I (C#/.NET)",
+      "url": "https://costar.wd1.myworkdayjobs.com/CoStarCareers/job/US-VA-Arlington/Software-Engineer-I--C--NET-_R40234",
+      "location": "Arlington, VA",
+      "opened": "2026-11-03",
+      "date_source": "workday startDate",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "new-grad title",
+      "level_basis": "Software Engineer I title (posting lists 3+ yrs .NET, which doesn't rule out an I-level title)",
       "no_sponsorship": true
     }
   ],
-  "dropped": [],
+  "dropped": [
+    {
+      "url": "https://costar.wd1.myworkdayjobs.com/Costar_Campus/job/Irvine-US/Associate-Software-Engineer---Irvine--CA_R39736",
+      "reason": "gone: not on the Campus board and Workday detail says not on the board (deadline was 2026-10-30)"
+    }
+  ],
   "last_cycle_opened": "2025-09-10",
   "last_cycle_basis": "tracker first seen, Associate Software Engineer, Sunnyvale CA",
+  "excluded_reason": null,
+  "no_sponsorship": false,
   "jobs_page": "https://costar.wd1.myworkdayjobs.com/Costar_Campus",
   "jobs_spec": "wd:costar/wd1/CoStarCareers",
-  "evidence": "Campus (10) and main (419) Workday boards read via API 2026-10-27: Associate SWE Irvine (ends 2026-10-30) and Sunnyvale both live, grad Dec 2026-Jun 2027, no visa sponsorship. Embedded SWE and mechanical associates left out as not software.",
+  "evidence": "Campus (8) and main (377) Workday boards read via API 2026-11-03: Sunnyvale Associate SWE and Associate Embedded SWE live (grad Dec 2026-Jun 2027, no sponsorship). Arlington Software Engineer I R40234 is back on the board (reposted today, asks 3+ yrs, level I). Irvine Associate SWE gone.",
   "confidence": "high",
-  "no_sponsorship": false,
-  "excluded_reason": null,
-  "checked": "2026-10-27"
+  "checked": "2026-11-03"
 }

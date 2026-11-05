@@ -1,69 +1,39 @@
 {
-  "company": "CGI",
-  "tier": 5,
-  "checked": "2026-10-26",
-  "status": "open",
-  "postings": [
-    {
-      "title": "Software Developer - Entry Level",
-      "url": "https://cgi.njoyn.com/corp/xweb/xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J0826-1390&BRID=1326978&lang=1",
-      "location": "Mobile, AL",
-      "opened": "2026-08-24",
-      "date_source": "page text datePosted",
-      "deadline": "2026-11-01",
-      "grad_window": null,
-      "live_verified": "browser",
-      "level": "new-grad title",
-      "level_basis": null,
-      "no_sponsorship": true
-    },
-    {
-      "title": "Software Developer - Entry Level",
-      "url": "https://cgi.njoyn.com/corp/xweb/xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J0926-2371&BRID=1336707&lang=1",
-      "location": "Reno, NV",
-      "opened": "2026-09-28",
-      "date_source": "page text datePosted",
-      "deadline": "2026-10-30",
-      "grad_window": null,
-      "live_verified": "browser",
-      "level": "new-grad title",
-      "level_basis": null,
-      "no_sponsorship": true
-    },
-    {
-      "title": "Software Developer - Entry Level",
-      "url": "https://cgi.njoyn.com/corp/xweb/xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J0826-1487&BRID=1327517&lang=1",
-      "location": "Knoxville, TN",
-      "opened": "2026-08-24",
-      "date_source": "page text datePosted",
-      "deadline": "2026-11-01",
-      "grad_window": null,
-      "live_verified": "browser",
-      "level": "new-grad title",
-      "level_basis": null,
-      "no_sponsorship": true
-    },
-    {
-      "title": "Software Developer - Entry Level",
-      "url": "https://cgi.njoyn.com/corp/xweb/xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J0726-2202&BRID=1320638&lang=1",
-      "location": "New Brunswick, NJ",
-      "opened": "2026-07-29",
-      "date_source": "page text datePosted",
-      "deadline": "2026-10-31",
-      "grad_window": null,
-      "live_verified": "browser",
-      "level": "new-grad title",
-      "level_basis": null,
-      "no_sponsorship": true
-    }
-  ],
-  "dropped": [],
-  "last_cycle_opened": "2025-03",
-  "last_cycle_basis": "tracker first seen 2025-03-31: 'New Grad: Software Developer' Atlanta GA and Lebanon VA; earlier 2024-09-25 Entry Level Software Developer (Knoxville). Spring window Jan 15-Apr 4, 2025.",
-  "excluded_reason": null,
-  "no_sponsorship": true,
-  "jobs_page": "https://cgi.njoyn.com/corp/xweb/xweb.asp?page=joblisting&CLID=21001&categoryID=1319&kwr=CGIEarlyCareers",
-  "jobs_spec": null,
-  "evidence": "CGI early-careers list (12 roles) re-read 2026-10-26: four entry Software Developer roles live and their pages load with descriptions (Mobile, Reno, Knoxville, New Brunswick); fall window Aug 24 - Nov 1, 2026 (Reno ends Oct 30). TS-clearance Fairfax, Technical Analyst and Intern roles not counted.",
-  "confidence": "high"
+ "company": "CGI",
+ "tier": 5,
+ "checked": "2026-11-02",
+ "status": "open",
+ "postings": [
+  {
+   "title": "Software Developer - Entry Level",
+   "url": "https://cgi.njoyn.com/corp/xweb/xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J0926-2371&BRID=1336707&lang=1",
+   "location": "Reno, NV",
+   "opened": "2026-09-28",
+   "date_source": "page text datePosted",
+   "deadline": "2026-11-13",
+   "grad_window": null,
+   "live_verified": "api",
+   "level": "new-grad title",
+   "level_basis": null,
+   "no_sponsorship": true
+  }
+ ],
+ "dropped": [
+  {
+   "url": "https://cgi.njoyn.com/corp/xweb/xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J0826-1390&BRID=1326978&lang=1",
+   "reason": "gone: posting page is empty (no Apply Now, no posted date) and the role is not in the early-careers list of 4 roles on 2026-11-02"
+  },
+  {
+   "url": "https://cgi.njoyn.com/corp/xweb/xweb.asp?NTKN=c&clid=21001&Page=JobDetails&Jobid=J0826-1487&BRID=1327517&lang=1",
+   "reason": "gone: posting page is empty (no Apply Now, no posted date) and the role is not in the early-careers list of 4 roles on 2026-11-02"
+  }
+ ],
+ "last_cycle_opened": "2025-03",
+ "last_cycle_basis": "tracker first seen 2025-03-31: 'New Grad: Software Developer' Atlanta GA and Lebanon VA; earlier 2024-09-25 Entry Level Software Developer (Knoxville). Spring window Jan 15-Apr 4, 2025.",
+ "excluded_reason": null,
+ "no_sponsorship": true,
+ "jobs_page": "https://cgi.njoyn.com/corp/xweb/xweb.asp?page=joblisting&CLID=21001&categoryID=1319&kwr=CGIEarlyCareers",
+ "jobs_spec": null,
+ "evidence": "CGI early-careers list (4 roles) fetched 2026-11-02: one entry Software Developer role live (Reno NV, Apply Now, validThrough 2026-11-13). Mobile AL and Knoxville TN postings (deadline 2026-11-01) are gone, as is New Brunswick. Fairfax roles need TS clearance. Postings require work authorization permanently without restriction.",
+ "confidence": "high"
 }

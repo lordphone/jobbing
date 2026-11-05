@@ -1,17 +1,16 @@
 {
  "company": "Netflix",
  "tier": 1,
+ "checked": "2026-11-03",
  "status": "not_yet",
- "last_cycle_opened": "2025-12-05",
- "last_cycle_basis": "tracker history: 'New Grad Software Engineer - 2026', Los Gatos, CA, first seen 2025-12-05, https://explore.jobs.netflix.net/careers/job/790313102199",
- "jobs_page": "https://explore.jobs.netflix.net/careers",
- "jobs_spec": null,
- "evidence": "Eightfold apply API (explore.jobs.netflix.net, domain netflix.com) 2026-10-27, queries new grad, university, entry level, software engineer, engineer, ML, data engineer (151 unique jobs): only SWE Intern Summer 2027 and L4+/seasoned roles; Software Engineer 3 Ink asks 3-5 yrs. New Grad SWE posted Dec 2025 last cycle.",
- "confidence": "medium",
  "postings": [],
  "dropped": [],
- "checked": "2026-10-27",
+ "last_cycle_opened": "2025-12-05",
+ "last_cycle_basis": "tracker first seen 2025-12-05 (earlier New Grad 2025 SWE seen 2024-09-12)",
  "excluded_reason": null,
  "no_sponsorship": false,
- "jobs_spec_basis": "no jobs.py spec; Eightfold apply API works directly at explore.jobs.netflix.net/api/apply/v2/jobs?domain=netflix.com"
+ "jobs_page": "https://explore.jobs.netflix.net/careers",
+ "jobs_spec": null,
+ "evidence": "Eightfold apply API (explore.jobs.netflix.net) queried 2026-11-03 for new grad, university, entry level, early career, software engineer, L3: only Software Engineer Intern Summer 2027; full-time SWE roles are L4+ / 5+.",
+ "confidence": "medium"
 }

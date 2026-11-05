@@ -5,17 +5,18 @@
  "dropped": [
   {
    "url": "https://chewy.wd5.myworkdayjobs.com/External/job/Plantation-FL/Software-Engineer-I_R31182-1",
-   "reason": "gone: posting API 403, not on the Workday board (full, 241 postings); earlier browser page showed it does not exist"
+   "reason": "gone: not on the Workday board (full, 227) and posting lookup returns 403/fails"
   }
  ],
  "last_cycle_opened": "2025-07-07",
  "last_cycle_basis": "tracker history: Software Engineer I posted 2025-07-07 (Boston, MA; Fort Lauderdale, FL); reqs repost rolling",
+ "excluded_reason": null,
+ "no_sponsorship": false,
  "jobs_page": "https://chewy.wd5.myworkdayjobs.com/External",
  "jobs_spec": "wd:chewy/wd5/External",
- "evidence": "Workday full board (232) 2026-10-27: Software Engineer I R31182-1 (live 2026-10-21) not listed, posting API still 403 (live reqs return 200). Remaining SWE roles are II (2+ to 4+ yrs), III, Principal, Director. Chewy reposts SWE I on a rolling basis, so it may return.",
+ "jobs_spec_basis": "saved board confirmed; wd:chewy full coverage",
+ "evidence": "Workday full board (227) 2026-11-03: Software Engineer I (R31182-1, first seen 2026-10-20 by tracker, also R30695-1 seen 2026-08-31) is not on the board. Remaining SWE roles are II (Boston, Minneapolis), III, Principal, Assoc Director. Direct page lookup failed (403), browser pane unavailable, so closed rests on board absence.",
  "confidence": "medium",
- "postings": [],
- "checked": "2026-10-27",
- "excluded_reason": null,
- "no_sponsorship": false
+ "checked": "2026-11-03",
+ "postings": []
 }

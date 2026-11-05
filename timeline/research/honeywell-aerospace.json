@@ -1,6 +1,7 @@
 {
   "company": "Honeywell Aerospace",
   "tier": 5,
+  "checked": "2026-11-03",
   "status": "open",
   "postings": [
     {
@@ -11,25 +12,20 @@
       "date_source": "oracle posted",
       "deadline": null,
       "grad_window": "Aug 2026 - May 2027",
-      "live_verified": "api",
+      "live_verified": "browser",
       "level": "new-grad title",
-      "level_basis": "Recent Grad 2027 program",
+      "level_basis": null,
       "no_sponsorship": true
     }
   ],
-  "dropped": [
-    {
-      "url": "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/120511",
-      "reason": "ruled out: requires degree 'in Data Science, Information Systems, IT or similar field', not software engineering"
-    }
-  ],
+  "dropped": [],
   "last_cycle_opened": "2025-09-26",
   "last_cycle_basis": "tracker first seen: Software Engineer I, Clearwater FL / Fort Mill SC",
+  "excluded_reason": null,
+  "no_sponsorship": false,
   "jobs_page": "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/jobs",
   "jobs_spec": "oracle:icfcjb.fa.ocs.oraclecloud.com/Aerospace",
-  "no_sponsorship": true,
-  "evidence": "Oracle board (749, full) lacks req 120524, but jobs.py detail loads it with full description, no end date; kept. Posting says unable to consider applicants needing sponsorship. SWE I Clearwater 99125642 requires US citizen (excluded role). Advanced SWEs need more years.",
-  "confidence": "medium",
-  "checked": "2026-10-27",
-  "excluded_reason": null
+  "jobs_spec_basis": "saved board confirmed: full read returned the company's own postings",
+  "evidence": "Oracle board (699) read 2026-11-03. Req 120524 Software Engineering Recent Grad 2027 not in the list output but its page shows Apply Now (browser) and the API returns it; grad Aug 2026-May 2027, no sponsorship, no US-person text. 120265 and Clearwater SWE I 127431/99125642 require US citizenship/clearance (excluded); IS/Cyber/Data Science recent grad is not SWE.",
+  "confidence": "high"
 }

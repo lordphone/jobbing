@@ -1,16 +1,16 @@
 {
   "company": "Moody's",
   "tier": 5,
+  "checked": "2026-11-03",
   "status": "not_yet",
-  "last_cycle_basis": "none found; jobs.py history empty",
-  "jobs_page": "https://careers.moodys.com/en/search-jobs",
-  "jobs_spec": null,
-  "evidence": "2026-10-27: careers.moodys.com sitemap and postings opened in browser: only SWE interns are early career. Left out, all labeled Experienced Hire: Machine Learning Engineer Golden CO/Chicago (posted 10/26, 2 yrs min, advanced degree), Charlotte Associate Fabric Platform Engineer, Toronto SWE C#/.NET (2+ yrs), Associate Financial Engineer. No new-grad SWE live.",
-  "confidence": "medium",
-  "checked": "2026-10-27",
   "postings": [],
   "dropped": [],
   "last_cycle_opened": null,
+  "last_cycle_basis": "no tracker or company source found",
   "excluded_reason": null,
-  "no_sponsorship": false
+  "no_sponsorship": false,
+  "jobs_page": "https://careers.moodys.com/en/search-jobs",
+  "jobs_spec": null,
+  "evidence": "careers.moodys.com results endpoint (336 jobs, all 23 pages) read 2026-11-03. US early-career items are 2027 summer interns only. Toronto SWE C#/.NET is Experienced Hire (2+ yrs), Associate Fabric Platform Engineer (Charlotte) is BI admin, Associate Financial Engineer is quant modeling. No new-grad SWE.",
+  "confidence": "medium"
 }

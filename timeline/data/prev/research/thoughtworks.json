@@ -1,16 +1,25 @@
 {
   "company": "Thoughtworks",
   "tier": 5,
-  "checked": "2026-10-26",
+  "checked": "2026-11-02",
   "status": "closed",
   "postings": [],
-  "dropped": [],
+  "dropped": [
+    {
+      "url": "https://www.thoughtworks.com/careers/jobs/8333235?gh_jid=8333235",
+      "reason": "gone: page returns HTTP 404, not on the board"
+    },
+    {
+      "url": "https://www.thoughtworks.com/careers/jobs/8333236?gh_jid=8333236",
+      "reason": "gone: thoughtworks.com page 404, not on main board; only on referral-only board"
+    }
+  ],
   "last_cycle_opened": "2025-11-14",
   "last_cycle_basis": "tracker first seen: Consultant Graduate Developer, Chicago IL (also Graduate Developer, Toronto); repeats Feb, Mar, Apr, Jul 2026",
   "excluded_reason": null,
   "no_sponsorship": false,
   "jobs_page": "https://www.thoughtworks.com/en-us/careers/jobs",
   "jobs_spec": "gh:thoughtworks",
-  "evidence": "Greenhouse full list (40) 2026-10-26: no US or Toronto graduate developer; only graduate posts are Bucharest and Singapore support. Chicago Graduate Developer 8037730 (first seen 2026-07-08, this cycle) shows 'Job not found' in the browser and is not on the board.",
-  "confidence": "high"
+  "evidence": "Greenhouse full board (46) 2026-11-02: graduate developer roles are Chile, Ecuador, Singapore, Saudi Arabia, Brazil. Chicago/Toronto Associate Developer pages on thoughtworks.com 404 (previous run); Toronto copy (8333236, 2026-10-29) shows only on the thoughtworksreferral referral board, not counted.",
+  "confidence": "medium"
 }

@@ -1,16 +1,43 @@
 {
   "company": "Alarm.com",
   "tier": 4,
-  "status": "not_yet",
-  "postings": [],
-  "last_cycle_opened": null,
-  "last_cycle_basis": "no new-grad program found; only individual Software Engineer postings in tracker history (e.g. Software Engineer 1, Lawrence KS, 2026-04-22)",
+  "status": "open",
+  "postings": [
+    {
+      "title": "Software Rotation Program Associate",
+      "url": "https://job-boards.greenhouse.io/alarmcom/jobs/8923631002",
+      "location": "Tysons, VA",
+      "opened": "2026-11-03",
+      "date_source": "greenhouse first_published",
+      "deadline": null,
+      "grad_window": "Start June 14, 2027",
+      "live_verified": "api",
+      "level": "new-grad title",
+      "level_basis": "Rotation program for early-career engineers; 0+ years, internship counts; start June 14 2027",
+      "no_sponsorship": true
+    },
+    {
+      "title": "Software Engineer",
+      "url": "https://job-boards.greenhouse.io/alarmcom/jobs/8900284002",
+      "location": "Needham, MA",
+      "opened": "2026-10-29",
+      "date_source": "greenhouse first_published",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "Requirements list only a B.A./B.S. in CS with strong academic performance, no years of experience; full-stack feature work, no lead or mentor duties",
+      "no_sponsorship": true
+    }
+  ],
+  "last_cycle_opened": "2026-01-13",
+  "last_cycle_basis": "tracker first seen 2026-01-13",
+  "excluded_reason": null,
   "jobs_page": "https://job-boards.greenhouse.io/alarmcom",
   "jobs_spec": "gh:alarmcom",
-  "evidence": "Greenhouse full board (81) 2026-10-27: no US entry general software posting. Embedded Software Engineer I (Tysons, 0-2 yrs, first 2026-08-25) is firmware for video pipelines, left out as firmware. Junior SWE and SWE I are Krakow only. Cloud Systems and DevOps need 3-5 yrs.",
+  "evidence": "Greenhouse full board (87) read 2026-11-03. New: Software Rotation Program Associate (Tysons VA, first published 2026-11-03, start June 14 2027, 0+ yrs, no sponsorship). Software Engineer (Needham MA, 2026-10-29, CS degree only, no years) still counted. Software Engineer I is Krakow only; Quality/Test Engineer I are not SWE.",
   "confidence": "medium",
-  "checked": "2026-10-27",
+  "checked": "2026-11-03",
   "dropped": [],
-  "excluded_reason": null,
   "no_sponsorship": false
 }

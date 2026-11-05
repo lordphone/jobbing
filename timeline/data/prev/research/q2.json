@@ -1,43 +1,35 @@
 {
-  "dropped": [],
-  "excluded_reason": null,
-  "no_sponsorship": false,
-  "postings": [
-    {
-      "title": "Machine Learning Engineer",
-      "url": "https://q2ebanking.wd5.myworkdayjobs.com/Q2/job/Cary-North-Carolina/Machine-Learning-Engineer_REQ-12736",
-      "location": "Cary, NC; Austin, TX; Charlotte, NC",
-      "opened": "2026-09-03",
-      "date_source": "workday startDate (API)",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "unlabeled",
-      "level_basis": "'Bachelor's degree in related field and 2+ years of relevant experience'",
-      "no_sponsorship": true
-    },
-    {
-      "title": "Data Engineer",
-      "url": "https://q2ebanking.wd5.myworkdayjobs.com/Q2/job/Austin-TX/Data-Engineer_REQ-12855-1",
-      "location": "Austin, TX",
-      "opened": "2026-10-22",
-      "date_source": "workday startDate (API)",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "unlabeled",
-      "level_basis": "'minimum of 2 years of related work experience; or an advanced degree'; 'work closely with experienced engineers... gradually take on more responsibility'",
-      "no_sponsorship": true
-    }
-  ],
-  "checked": "2026-10-26",
-  "last_cycle_opened": "2025-09-19",
-  "last_cycle_basis": "tracker history: Software Engineer (Morrisville, NC) first seen 2025-09-19",
-  "company": "Q2",
-  "tier": 5,
-  "status": "open",
-  "jobs_page": "https://q2ebanking.wd5.myworkdayjobs.com/Q2",
-  "jobs_spec": "wd:q2ebanking/wd5/Q2",
-  "evidence": "Workday board (62, full) re-read 2026-10-26: ML Engineer REQ-12736 (2+ yrs) and Data Engineer REQ-12855 (2 yrs or advanced degree, works with experienced engineers) live via API; both 'unable to sponsor'. Not counted: Austin ML Engineers REQ-12877 (2-5 yrs), 12438 (5-8 yrs), Implementation Engineer (5-7), Senior/Staff/Manager, Bangalore, 2027 internships.",
-  "confidence": "medium"
+ "company": "Q2",
+ "tier": 5,
+ "status": "open",
+ "postings": [
+  {
+   "title": "Data Engineer",
+   "url": "https://q2ebanking.wd5.myworkdayjobs.com/Q2/job/Austin-TX/Data-Engineer_REQ-12855-1",
+   "location": "Austin, TX",
+   "opened": "2026-10-22",
+   "date_source": "workday postedOn (5 days ago, as read 2026-10-28)",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "api",
+   "level": "unlabeled",
+   "level_basis": "'minimum of 2 years of related work experience; or an advanced degree'; 'work closely with experienced engineers... gradually take on more responsibility'",
+   "no_sponsorship": true
+  }
+ ],
+ "dropped": [
+  {
+   "url": "https://q2ebanking.wd5.myworkdayjobs.com/Q2/job/Cary-North-Carolina/Machine-Learning-Engineer_REQ-12736",
+   "reason": "gone: not on the full Workday board (59) and its job API now returns 403 permission denied, while live reqs return 200"
+  }
+ ],
+ "last_cycle_opened": "2025-09-19",
+ "last_cycle_basis": "tracker history: Software Engineer (Morrisville, NC) first seen 2025-09-19",
+ "excluded_reason": null,
+ "no_sponsorship": false,
+ "jobs_page": "https://q2ebanking.wd5.myworkdayjobs.com/Q2",
+ "jobs_spec": "wd:q2ebanking/wd5/Q2",
+ "evidence": "Workday board (59, full) read 2026-11-02: Data Engineer REQ-12855 (2 yrs, Austin, posted 2026-10-22) live and unable to sponsor. ML Engineer REQ-12736 no longer listed. Not counted: ML Eng 12877 (2-5), 12438 (5-8), Implementation (5-7), senior/staff/manager, Bangalore, 2027 internships.",
+ "confidence": "medium",
+ "checked": "2026-11-02"
 }

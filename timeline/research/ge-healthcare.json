@@ -1,7 +1,7 @@
 {
  "company": "GE HealthCare",
  "tier": 5,
- "checked": "2026-10-27",
+ "checked": "2026-11-03",
  "status": "open",
  "postings": [
   {
@@ -12,7 +12,7 @@
    "date_source": "tracker first seen (earlier file)",
    "deadline": null,
    "grad_window": "Bachelor degree completed by July 2027",
-   "live_verified": "browser",
+   "live_verified": "api",
    "level": "new-grad title",
    "level_basis": "Recent college graduate program; hardware or software focus, CS a preferred major",
    "no_sponsorship": true
@@ -31,22 +31,13 @@
    "no_sponsorship": true
   }
  ],
- "dropped": [
-  {
-   "url": "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/WA07-01-Bellevue-1100-112th-Avenue-NE/Software-Engineer_R4045428-1",
-   "reason": "gone: browser page shows the page does not exist; not on board list"
-  },
-  {
-   "url": "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Waukesha/Software-Engineer_R4048153-1",
-   "reason": "gone: browser page shows the page does not exist; not on board list"
-  }
- ],
+ "dropped": [],
  "last_cycle_opened": "2025-11-25",
  "last_cycle_basis": "tracker: Software Engineer 1 - MIM Platform (Orange, OH) first seen 2025-11-25",
  "excluded_reason": null,
  "no_sponsorship": true,
  "jobs_page": "https://careers.gehealthcare.com/global/en/search-results",
  "jobs_spec": "wd:gehc/wd5/GEHC_ExternalSite",
- "evidence": "Workday board 2026-10-27 (1067): Edison EDP Waukesha (browser page live with Apply) and Madison embedded SWE live; Bellevue and Waukesha SWE pages now say page does not exist. Other US software roles senior/staff. No sponsorship.",
+ "evidence": "Workday board (1038, full) 2026-11-03 plus screen: Edison EDP (bachelor's by Jul 2027, no sponsorship) listed live. Madison embedded SWE (2+ yrs) not in the list this run but CXS page live with Apply enabled, kept. Staff, Senior, Verification (test) not counted.",
  "confidence": "high"
 }
