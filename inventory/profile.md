@@ -24,7 +24,7 @@
 - disability: no
 - pronouns: He/Him
 - work authorization: authorized to work in the US and in Canada
-- sponsorship (now or future): No by default, because OPT and TN are not strictly sponsorship. Yes if the JD or form explicitly counts TN (or OPT) as sponsorship
+- sponsorship (now or future): No by default, because OPT and TN are not strictly sponsorship. Yes only if the JD or form explicitly counts TN as sponsorship; a form that counts only OPT as sponsorship is still No
 - earliest start date: May 15, 2027
 - relocation: willing to relocate anywhere
 - salary expectation: a number high in the JD's posted range (around the 85th–90th percentile, not the very top; e.g. $140,000 for $65–150K); if no range is posted, ask
