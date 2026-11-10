@@ -1,0 +1,58 @@
+% Coinbase — Software Engineer, Wallets, Liquidity and Bridging Team
+\documentclass[11pt, letterpaper]{article}
+\input{../../shared/preamble}
+
+\begin{document}
+
+\header{Mountain View, CA}
+
+\section{Education}
+\edu{Carnegie Mellon University}{M.S.\ in Software Engineering \ $|$ \ GPA: 4.0 / 4.0}{Expected May 2027}{}
+Selected Coursework: Distributed Systems, Software Refactoring, Foundations of Software Engineering\\[1pt]
+\edu{University of Wisconsin--Madison}{B.S.\ in Computer Science \& B.S.\ in Computer Engineering \ $|$ \ GPA: 3.72 / 4.0}{May 2024}{}
+Selected Coursework: Operating Systems, Algorithms, Software Engineering
+
+\section{Work Experience}
+\role{NewsBreak}{Backend Engineer Intern}{May -- August 2026}{Mountain View, CA}
+\begin{itemize}
+  \item Built the FastAPI and MongoDB backend from its first commit to 89 REST endpoints and 7 Kubernetes CronJobs on AWS EKS, with $\sim$1{,}450 offline tests gating every merge in CI (ruff, pyright, pytest).
+  \item Took a personalized news-alert service from design to live sends: ran it in shadow mode on production traffic for 11 days (4{,}100+ logged decisions) before launch, cutting filler alerts from 34\% to 4\% under a 2-per-day user cap.
+  \item Stood up production EKS (Helm, Jenkins) on day 3 with Prometheus and Grafana monitoring, and traced a DNS, TLS, and admission-policy chain blocking iOS clients on public networks to a public-domain fix.
+  \item Diagnosed a 5-day silent CronJob outage (non-terminal ImagePullBackOff plus Forbid concurrency) and fixed it with paired job and scheduler deadlines; found push-started Live Activities never worked because iOS drops pushes that APNs still accepts.
+  \item Cut the World feed from 25--30 client requests to one backend call, and fixed a cache that never hit because it was keyed per user (13.2 MB each) by sharing one 10.9 MB copy as the pod neared its memory limit.
+  \item Shipped Stripe web checkout with a signature-verified webhook as the only trusted fulfillment path, idempotent with stale-pending reclaim, and moved nine third-party integrations server-side so the app ships no API keys.
+\end{itemize}
+
+\role{Haddee Education}{Engineering Lead}{June -- September 2025}{San Diego, CA}
+\begin{itemize}
+  \item Led an 8-intern team through Agile sprints to ship a React, Next.js, FastAPI, and Supabase web app on GCP App Engine; broke down user stories, led PR reviews, and mentored interns on Git workflows and testing.
+  \item Designed the database schemas and REST APIs for LangChain resume parsing, improvement suggestions, and AI job matching, and built and reviewed the team's API structure.
+\end{itemize}
+
+\role{ZenAI --- MiraclePlus (Formerly YC China) F23}{Full Stack Developer}{September -- December 2023}{Beijing, China}
+\begin{itemize}
+  \item Built a VC-backed startup's LLM mock-interview web app from 0$\to$1 as the sole engineer in React, Next.js, Supabase, and PostgreSQL; owned authentication, session state, and database interactions.
+  \item Iterated AI scoring and UI from user testing and with recruiters, so scoring matched real hiring, and demoed to clients until three 200--500-person companies signed contracts.
+\end{itemize}
+
+\section{Research Experience}
+\role{Control \& Learning Group --- Carnegie Mellon University}{Graduate Researcher $|$ Advisor: Prof.\ Yorie Nakahira}{February -- June 2026}{}
+\begin{itemize}
+  \item Developed an Online Adaptive Probabilistic Safety Certificate (PSC) with PhD researchers; outperformed Adaptive MPC in 3-DOF vehicle simulations under environmental uncertainty.
+\end{itemize}
+
+\section{Skills}
+\begin{tabularx}{\textwidth}{@{}l @{\hspace{7pt}} >{\raggedright\arraybackslash}X@{}}
+  \textbf{Languages} & Go, Python, SQL, Java, TypeScript, JavaScript, C, Swift \\[1pt]
+  \textbf{Backend} & FastAPI, Pydantic, asyncio, REST APIs, MongoDB, PostgreSQL, Redis Streams, Stripe \\[1pt]
+  \textbf{Cloud \& Infra} & AWS, Kubernetes (EKS), Docker, Helm, Prometheus, Grafana, Jenkins, GitHub Actions, Linux \\[1pt]
+  \textbf{Practices} & pytest, Unit Testing, TDD, CI/CD, ruff, pyright, Git, Jira, Agile/Scrum \\[1pt]
+  \textbf{Certifications} & AWS Certified Solutions Architect -- Associate, AWS Certified Cloud Practitioner \\
+\end{tabularx}
+
+\section{Projects}
+\begin{itemize}
+  \item \textbf{\href{https://github.com/lordphone/jobbing}{jobbing}:} Orchestrated Claude Code skills, Sonnet sub-agents (20 companies each), and Python validators that track new-grad hiring at $\sim$1{,}900 companies, rerunning any agent whose research fails validation.
+\end{itemize}
+
+\end{document}
