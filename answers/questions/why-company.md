@@ -81,3 +81,16 @@ This summer I built an LLM search feature, and the part I cared about most was m
 ```text
 On the side, I've been buying LLM coding plans out of pocket from Z.AI, MiniMax, and Kimi and testing them on KV caching, long context, and needle-in-a-haystack to see which providers quietly nerfed caching or heavily quantized their models to save money. That taught me how much of a model's real quality comes down to how it's served, not just the weights. Fireworks' whole job is serving open models fast and well at scale, and that's the problem I want to work on. This summer I also shipped production LLM features on DeepSeek through an inference API, so I've felt the latency and reliability side as a customer too.
 ```
+
+---
+
+## Pika
+
+- question: What excites you about Pika?
+- company: Pika (Applied AI Engineer, Creative Experiences)
+- date: 2026-11-10
+- story: `nb-ownership`, `nb-morning-digest`, `nb-retired-detector` (inventory/newsbreak.md)
+
+```text
+What excites me about Pika is that the job is turning brand-new models into something people actually want to try and share. This summer at NewsBreak I was on a small venture team building SportsBreak from 0 to 1, and the part I loved most was the loop of shipping something quickly, seeing how real users reacted, and deciding what to keep. Our LLM morning digest ended up being viewed by about 81% of our users, while a news detector I wrote got deleted two days later once production data showed it was 15 hours too slow. I'd love to run that same loop with image, video and audio models at Pika, where people can see the result right away and pass it along.
+```
