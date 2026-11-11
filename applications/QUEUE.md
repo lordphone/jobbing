@@ -2,11 +2,10 @@
 
 Rewritten by `.agents/skills/apply-batch/scripts/queue.py`. Edit queue.json through the script, not by hand.
 
-Submitted 9 · Running 0 · Needs you 39 · Ready 0 · To build 1 · Skipped 3
+Submitted 10 · Running 0 · Needs you 38 · Ready 0 · To build 1 · Skipped 3
 
-## Needs you (3)
+## Needs you (2)
 
-- **FlexAI** — Software Engineer, New Grad: waiting on his answer to: What interests you about working at FlexAI? (form needs refilling) · rippling · [posting](https://ats.rippling.com/flexai/jobs/93ada67c-8527-427c-b2f6-4a5557b00674)
 - **Composio** — Fullstack Engineer, Product Team (New Grad): 1–2.5 hr take-home at apply.litmushiring.com/composio/ashby-newgrad (do it, or apply saying not yet) · ashby · [posting](https://jobs.ashbyhq.com/composio/01e0e7ad-44a2-44e8-9340-64ca70eff491)
 - **Composio** — Forward Deployed Engineer (New Grad): same Composio take-home as the Fullstack role · ashby · [posting](https://jobs.ashbyhq.com/composio/f83a19a0-8188-4100-9dd5-b259efb342e6)
 
@@ -14,10 +13,10 @@ Submitted 9 · Running 0 · Needs you 39 · Ready 0 · To build 1 · Skipped 3
 
 Open the posting in Chrome, sign in or create the account, leave the tab open, and tell Claude.
 
-- **Mercury Insurance** — Software Engineer I (closes 2026-11-13) · icims · [posting](https://careers-mercuryinsurance.icims.com/jobs/6943/software-engineer-i/job)
-- **CIBC** — Associate AI Scientist, Technology Leadership Advancement Program (TLAP) (closes 2026-11-16) · workday · [posting](https://cibc.wd3.myworkdayjobs.com/search/job/Toronto-ON/Associate-AI-Scientist---Technology-Leadership-Advancement-Program-TLAP-_2623088)
+- **Mercury Insurance** — Software Engineer I (closes 2026-11-13) · Chrome tab "Login (Mercury iCIMS)" · icims · [posting](https://careers-mercuryinsurance.icims.com/jobs/6943/software-engineer-i/job)
+- **CIBC** — Associate AI Scientist, Technology Leadership Advancement Program (TLAP) (closes 2026-11-16) · Chrome tab "CIBC Workday" · workday · [posting](https://cibc.wd3.myworkdayjobs.com/search/job/Toronto-ON/Associate-AI-Scientist---Technology-Leadership-Advancement-Program-TLAP-_2623088)
 - **Charles Schwab** — Full stack Developer (closes 2026-11-16) · icims · [posting](https://career-schwab.icims.com/jobs/127038/job)
-- **SailPoint** — UI Engineer (closes 2026-11-17) · workday · [posting](https://sailpoint.wd1.myworkdayjobs.com/SailPoint/job/Headquarters-Austin-Texas-USA/UI-Engineer_R014604-2)
+- **SailPoint** — UI Engineer (closes 2026-11-17) · Chrome tab "SailPoint Workday" · workday · [posting](https://sailpoint.wd1.myworkdayjobs.com/SailPoint/job/Headquarters-Austin-Texas-USA/UI-Engineer_R014604-2)
 - **BMO (Bank of Montreal)** — Software Developer (New or Recent Graduate) (closes 2026-11-21) · workday · [posting](https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Software-Developer_R260028581)
 - **TD Bank (TD Bank Group)** — Mobile Software Engineer I (iOS) (closes 2026-11-30) · workday · [posting](https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Mobile-Software-Engineer-I_R_1520654-1)
 - **AMD** — Software Engineer – AI Inference and Performance Optimization · icims · [posting](https://careers.amd.com/careers-home/jobs/96190)
@@ -42,7 +41,7 @@ Open the posting in Chrome, sign in or create the account, leave the tab open, a
 - **RoviSys** — Entry Level Engineer/Developer - 2027 · icims · [posting](https://careers-rovisys.icims.com/jobs/2100/entry-level-engineer-developer---2027/job)
 - **Exelixis** — Engineer I - DevSecOps (Ai Security) · workday · [posting](https://exelixis.wd1.myworkdayjobs.com/Exel/job/Alameda-CA/Engineer-I---DevSecOps--Ai-Security-_JR7119)
 - **Synchrony Financial** — API Software Development Engineer - I · workday · [posting](https://synchronyfinancial.wd5.myworkdayjobs.com/careers/job/Atlanta-Hub/API-Software-Development-Engineer---I_2602752)
-- **Scotiabank (Bank of Nova Scotia)** — Full Stack Developer - Entry Level: SAP SuccessFactors account needed (career17.sapsf.com, Scotiabank); tab open on sign-in page · other · [posting](https://jobs.scotiabank.com/job/Toronto-Full-Stack-Developer-Entry-Level-ON-M5H-1A1/607787817/)
+- **Scotiabank (Bank of Nova Scotia)** — Full Stack Developer - Entry Level: SAP SuccessFactors account needed (career17.sapsf.com, Scotiabank); tab open on sign-in page · Chrome tab "Career Opportunities: Sign In (Scotiabank)" · other · [posting](https://jobs.scotiabank.com/job/Toronto-Full-Stack-Developer-Entry-Level-ON-M5H-1A1/607787817/)
 - **Planview** — Software Engineer I · icims · [posting](https://careers.planview.com/careers-home/jobs/5149)
 - **Nordstrom** — Engineer 1: iOS (Hybrid - Seattle, WA) · workday · [posting](https://nordstrom.wd501.myworkdayjobs.com/nordstrom_careers/job/Seattle-WA/Engineer-1--iOS--Hybrid---Seattle--WA-_R-895887)
 - **CACI International** — Junior Software Developer · workday · [posting](https://caci.wd1.myworkdayjobs.com/external/job/Remote-Any-State/Junior-Software-Developer_334685)
@@ -55,12 +54,13 @@ Open the posting in Chrome, sign in or create the account, leave the tab open, a
 
 - **HCA Healthcare** — Associate Application Developer ServiceNow: page behind a Cloudflare bot check; build the resume from a JD read in Chrome
 
-## Submitted (9)
+## Submitted (10)
 
 - **Charles Schwab** — Jr. Software Developer (closes 2026-11-11)
 - **Verkada** — Software Engineer - Computer Vision
 - **Verkada** — Full Stack Engineer, Business Systems
 - **Verkada** — Backend Engineer
+- **FlexAI** — Software Engineer, New Grad
 - **Wise** — Graduate Data Scientist
 - **Nutanix** — Software Engineer 2 – AHV / Linux Kernel
 - **NewRocket** — AI Engineer/Anthropic-Campus Hire - US West

@@ -115,6 +115,7 @@ What excites me about Pika is that the job is turning brand-new models into some
 - question: Tell us why you're a good fit for this position.
 - company: Base Power (Software Engineer, Backend - Factory Software)
 - date: 2026-11-11
+- author: Claude (written by a form agent during the 2026-11-10 batch; he has not reviewed it)
 - story: `nb-fastapi-backend`, `nb-eks-standup`, `nb-cronjob-outage`, `nb-manual-broadcast` (inventory/newsbreak.md); `za-demos-contracts` (inventory/zenai.md); profile.md personal (directs and reviews AI coding agents)
 
 ```text
@@ -132,6 +133,7 @@ I also build fast with AI. At NewsBreak I mostly directed and reviewed coding ag
 - question: Message to the Hiring Team (Let the company know about your interest working there)
 - company: Mirantis (Software Development Engineer)
 - date: 2026-11-11
+- author: Claude (written by a form agent during the 2026-11-10 batch; he has not reviewed it)
 - story: `nb-agentic-search`, `nb-llm-pipeline`, `nb-observability`, `nb-eks-standup` (inventory/newsbreak.md)
 
 ```text
@@ -152,6 +154,7 @@ Lordphone
 - question: Why Ande?
 - company: Ande (Software Engineer, AI, Early Career)
 - date: 2026-11-11
+- author: Claude (written by a form agent during the 2026-11-10 batch; he has not reviewed it)
 - story: `nb-llm-pipeline`, `nb-agentic-search` (inventory/newsbreak.md)
 
 ```text
@@ -165,10 +168,25 @@ Ande's agent books real things with real money, so a confident wrong move costs 
 - question: What excites you about Deepgram?
 - company: Deepgram (Software Engineer - Applied AI)
 - date: 2026-11-11
+- author: Claude (written by a form agent during the 2026-11-10 batch; he has not reviewed it)
 - story: `pj-jobbing`, `nb-llm-pipeline`
 
 ```text
 What excites me most is how Deepgram talks about working with AI: build your own workflows and agents, and own everything they produce. That's already how I work. My job search runs on a system I built with Claude Code, where sub-agents track new-grad hiring at about 1,900 companies and a validator script checks every agent's output and sends failures back for a rerun. I trust the agents more because I built the checks around them.
 
 The Applied AI team's work also looks a lot like the part of my internship I enjoyed most. At NewsBreak I built an LLM breaking-news alert pipeline and ran it silently on production traffic for 11 days before it sent a single push. Hand-grading those alerts, I found the model scored fluff about the same as real news, so I added a step that just asks whether something actually happened, and filler dropped from 34% to 4%. Scoring agents, running experiments that show whether a change actually helps customers, and getting fixes into production on voice agents real people talk to is exactly what I want to do next.
+```
+
+---
+
+## FlexAI
+
+- question: What interests you about working at FlexAI?
+- company: FlexAI (Software Engineer, New Grad)
+- date: 2026-11-11
+- author: him
+- story: `pj-codingplans` (inventory/projects.md)
+
+```text
+Ever since becoming a heavy LLM user alongside multiple AI-powered tools, I've been battling with the tradeoff between cost, speed, and reliability. I've also been fascinated by how providers are able to provide these services at a low cost, which is something I always imagined I would work on, and it's exactly what FlexAI is building. Back when I was on the lookout for a token plan for my coding tasks, I even bought coding plans from Z.AI, MiniMax, and Kimi out of pocket and tested their caching and long context to see which providers were cutting corners.
 ```

@@ -48,6 +48,7 @@ Before letting it reach real phones, I ran it silently for 11 days and logged wh
 - question: Please write a short note on a project you're proud of:
 - company: Cursor (Software Engineer, New Grad 2027)
 - date: 2026-11-11
+- author: Claude (written by a form agent during the 2026-11-10 batch; he has not reviewed it)
 - story: [agent-cache](../stories.md#agent-cache); inventory `nb-ownership`, `nb-server-driven-ui`, `nb-catalog-cache`
 
 ```text
@@ -65,6 +66,7 @@ I wrote most of it with coding agents, and that's also where I learned to review
 - question: Formula SAE, Formula Electric, Baja, robotics or similar build-team experience: name your team, subsystem and one result you personally delivered. If none, describe a comparable hands-on project. (Optional.) (JD also asks for a short description of something you built: what you owned, what failed and how you tested the fix.)
 - company: Relling Systems (Robotics Software Engineer - New Grad)
 - date: 2026-11-11
+- author: Claude (written by a form agent during the 2026-11-10 batch; he has not reviewed it)
 - story: not in stories.md yet; inventory `pj-wisconsin-autonomous`, `nb-ownership`, `nb-fastapi-backend` (`regression`)
 
 ```text
@@ -82,6 +84,7 @@ To test the fix and keep it fixed, I made my hand-written MongoDB fake reproduce
 - question: What your favorite thing you've built or had a chance to work on
 - company: Julius AI (Software Engineer - Product, New Grad)
 - date: 2026-11-11
+- author: Claude (written by a form agent during the 2026-11-10 batch; he has not reviewed it)
 - story: `nb-agentic-search` (inventory/newsbreak.md)
 
 ```text
@@ -100,6 +103,7 @@ The hardest part was the search itself. The raw question pulled in WNBA and Godz
 - question: What is the most beautiful technical idea you've ever encountered?
 - company: Cohere (Web Developer)
 - date: 2026-11-11
+- author: Claude (written by a form agent during the 2026-11-10 batch; he has not reviewed it)
 - story: inventory `nb-server-driven-ui`
 
 ```text

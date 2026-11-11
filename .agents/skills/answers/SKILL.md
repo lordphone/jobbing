@@ -31,7 +31,12 @@ Written application questions are different: the exact wording matters, and they
 
 - `answers/stories.md` — the story bank. One section per story: STAR bullets, which question types it answers, likely follow-ups, gaps, and where it has been used.
 - `answers/coverage.md` — question type → best stories. Shows which types are strong and which have no story yet.
-- `answers/questions/<type>.md` — written answers, one file per question type. Each answer keeps the exact question wording, the company, and the date.
+- `answers/questions/<type>.md` — written answers, one file per question type. Each answer keeps the exact question wording, the company, the date, and who wrote it (his rule, 2026-11-11):
+  - `author: him`: his text, unchanged.
+  - `author: him, edited by Claude (<what changed>)`: his draft with Claude's fixes.
+  - `author: Claude`: written by Claude.
+
+  When you model his voice, use only `author: him` answers. Edited ones are acceptable if the edits were small.
 
 ## Workflow
 

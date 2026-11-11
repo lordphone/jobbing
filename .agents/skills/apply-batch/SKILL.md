@@ -64,6 +64,13 @@ Run `python3 $AB/queue.py targets --exclude "<companies he ruled out>" -- <recen
   Point him to `applications/QUEUE.md` for the full state.
 - Then start the next batch.
 
+## Messages to him (his rule, 2026-11-11)
+
+He reads chat as it arrives and won't scroll back. Every message that needs something from him must stand on its own:
+- **Repeat everything pending.** List every pending item in full, every time. Never write "see above" or "the question from earlier". A written question appears word for word in a `text` block, with its limit and guidance, in every message that mentions it. A sign-in names the portal and the tab title.
+- **Have the tab ready first.** Before asking him to act, make sure a tab is open and ready: the filled form waiting for his answer or code, or the sign-in page. If the tab was lost, refill the form or reopen the page before you ask.
+- **Lead with the action.** Put what he needs to do first, and status after it.
+
 ## Tabs (his rule, 2026-11-11)
 
 He should never have to hunt for a tab.
@@ -74,6 +81,7 @@ He should never have to hunt for a tab.
   1. Create a new group (`tabs_context_mcp` with `createIfEmpty: true`).
   2. Tell him straight away which forms were left in unreachable tabs. He should close those without submitting.
   3. Refill any form that still needs him in a new tab. Don't send him looking for the old tab.
+- Never close the last tab in the group. Its window closes with it, and that can disconnect Claude in Chrome (2026-11-11). Leave one tab open.
 - Never close or touch a tab you didn't open.
 
 ## Rules carried over from the first run (2026-11-10)

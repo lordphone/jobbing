@@ -58,7 +58,10 @@ Answer every question yourself with your best judgment. Never stop to ask him (h
      - pitfalls: restating the JD, jargon, unsupported numbers
   4. He writes the answer, and you discuss it with him. Point out claims inventory doesn't back, weak openings, missing results and length problems. Rewrite nothing unless he asks.
   5. When he approves his final text, paste it exactly as he wrote it, verify it by script, and submit. Fix a typo only after telling him. Copy-paste rules still apply, so point out any semicolons for him to change.
-  6. Save it under `answers/questions/<type>.md` with `author: him`, and add the company to the story's `used with`.
+  6. Save it under `answers/questions/<type>.md`, and add the company to the story's `used with`. Every saved answer records who wrote it (his rule, 2026-11-11):
+     - `author: him`: his text, unchanged.
+     - `author: him, edited by Claude (<what changed>)`: his draft with your fixes. Name the changes: typos, added sentences, reordering.
+     - `author: Claude`: written by you.
 - **Optional fields** no rule covers: leave them blank.
 
 ## Things only he can do
@@ -71,7 +74,7 @@ Stop and tell him only for:
 - a required file that doesn't exist yet
 - a submit or consent click the permission system blocks
 
-Notify him as soon as a blocker appears; don't wait until the end of a batch (his rule, 2026-11-11). Leave the tab open with everything else filled, and name the company, the tab and the exact action.
+Notify him as soon as a blocker appears; don't wait until the end of a batch (his rule, 2026-11-11). Each message has to stand on its own, because he won't scroll back. Restate every pending question and action in full, and have its tab open and ready before asking. Leave the tab open with everything else filled, and name the company, the tab and the exact action.
 
 ## Submit
 
