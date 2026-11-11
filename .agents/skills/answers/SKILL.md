@@ -11,6 +11,8 @@ description: >-
 
 If an answer needs a fact that is not in `inventory/`, add it there first.
 
+Every written answer follows `writing-rules.md` (in this skill's folder). Read it before drafting, and run its final pass (swap test, banned words, banned structures) on every answer before giving it to him.
+
 ## How interviews use this
 
 Behavioral interviews ask many questions but reuse the same handful of stories. The interviewer picks a question type (a hard bug, a failure, a conflict), hears one story, then spends most of the time on follow-ups: what exactly *you* did, the numbers, what you tried first, what you would do differently.
@@ -33,5 +35,5 @@ Written application questions are different: the exact wording matters, and they
 
 ## Workflow
 
-1. **Written question comes in:** find its type in `coverage.md`, check `questions/<type>.md` for an answer to adapt, write it from the story in `stories.md`, save it under that type, and add the company to the story's `used with`.
+1. **Written question comes in:** find its type in `coverage.md`, check `questions/<type>.md` for an answer to adapt, write it from the story in `stories.md` following `writing-rules.md`, save it under that type, and add the company to the story's `used with`.
 2. **Interview coming up:** check `coverage.md` against the role, pick stories per type, rehearse from the STAR bullets, and drill the follow-ups and gaps.
