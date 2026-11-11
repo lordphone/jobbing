@@ -2,13 +2,13 @@
 
 Rewritten by `.agents/skills/apply-batch/scripts/queue.py`. Edit queue.json through the script, not by hand.
 
-Submitted 0 · Running 0 · Needs you 38 · Ready 10 · To build 1 · Skipped 3
+Submitted 4 · Running 0 · Needs you 38 · Ready 6 · To build 1 · Skipped 3
 
 ## Needs you (3)
 
-- **Charles Schwab** — Jr. Software Developer (closes 2026-11-11): signed in; finish the remaining iCIMS steps in the open Schwab tab (closes today) · icims · [posting](https://career-schwab.icims.com/jobs/129410/jr.-software-developer/job)
 - **Composio** — Fullstack Engineer, Product Team (New Grad): 1–2.5 hr take-home at apply.litmushiring.com/composio/ashby-newgrad (do it, or apply saying not yet) · ashby · [posting](https://jobs.ashbyhq.com/composio/01e0e7ad-44a2-44e8-9340-64ca70eff491)
 - **Composio** — Forward Deployed Engineer (New Grad): same Composio take-home as the Fullstack role · ashby · [posting](https://jobs.ashbyhq.com/composio/f83a19a0-8188-4100-9dd5-b259efb342e6)
+- **NewRocket** — AI Engineer/Anthropic-Campus Hire - US West: enter the 8-character security code Greenhouse emailed you, then click Submit application (tab open) · greenhouse · [posting](https://www.newrocket.com/careers/job?gh_jid=6163518004)
 
 ## Sign in first (35)
 
@@ -50,22 +50,25 @@ Open the posting in Chrome, sign in or create the account, leave the tab open, a
 - **HP** — Software Systems Engineer - HP IQ · workday · [posting](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/San-Francisco-California-United-States-of-America/Software-Systems-Engineer---HP-IQ_UNI4815-1)
 - **Sun Life** — ServiceNow Associate Software Engineer · workday · [posting](https://sunlife.wd3.myworkdayjobs.com/Experienced-Jobs/job/Waterloo-Ontario/ServiceNow-Associate-Software-Engineer_JR00129490)
 
-## Ready to apply (10)
+## Ready to apply (6)
 
 - **Verkada** — Software Engineer - Computer Vision
-- **Verkada** — Full Stack Engineer, Business Systems
 - **Verkada** — Backend Engineer
 - **FlexAI** — Software Engineer, New Grad
-- **Wise** — Graduate Data Scientist
 - **Nutanix** — Software Engineer 2 – AHV / Linux Kernel
-- **NewRocket** — AI Engineer/Anthropic-Campus Hire - US West
 - **Scotiabank (Bank of Nova Scotia)** — Full Stack Developer - Entry Level
-- **FanDuel** — Quantitative Software Engineer
 - **Intuitive Surgical** — Software Engineer – Emulation and Automated Test
 
 ## Resume not built yet (1)
 
 - **HCA Healthcare** — Associate Application Developer ServiceNow: page behind a Cloudflare bot check; build the resume from a JD read in Chrome
+
+## Submitted (4)
+
+- **Charles Schwab** — Jr. Software Developer (closes 2026-11-11)
+- **Verkada** — Full Stack Engineer, Business Systems
+- **Wise** — Graduate Data Scientist
+- **FanDuel** — Quantitative Software Engineer
 
 ## Skipped (3)
 
