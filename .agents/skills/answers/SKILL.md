@@ -11,7 +11,7 @@ description: >-
 
 If an answer needs a fact that is not in `inventory/`, add it there first.
 
-Every written answer follows `writing-rules.md` (in this skill's folder). Read it before drafting, and run its final pass (swap test, banned words, banned structures) on every answer before giving it to him.
+Every written answer follows `writing-rules.md` (in this skill's folder). Read it before drafting, and run its self-check on every answer before giving it to him. `references/ai-tells.md` is for that check only, not for drafting.
 
 ## How interviews use this
 

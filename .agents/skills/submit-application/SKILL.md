@@ -37,7 +37,7 @@ The resume is built first. This skill fills the form and submits it. His request
 
 ## Answering questions
 
-Answer every question yourself with your best judgment. Never stop to ask him (his rule, 2026-11-11). This covers every question, including ones no rule below mentions.
+Answer every question yourself with your best judgment. Never stop to ask him (his rule, 2026-11-11). This covers every question, including ones no rule below mentions. The one exception is written answers, which he writes himself (see **Written questions**).
 
 - **Facts:** take them from `profile.md`, `education.md` and inventory. Work authorization and citizenship are always answered truthfully, never as a US citizen or permanent resident.
 - **Screening questions:** answer so he is not disqualified (his rule, 2026-10-29). Can perform essential functions, able to work overtime, legal working age, legally authorized to work without restrictions (TN lets him work any SWE job): Yes.
@@ -47,27 +47,39 @@ Answer every question yourself with your best judgment. Never stop to ask him (h
   - Hourly range: the 75th percentile rounded to the nearest $1/hr. Annualize at 2,080 hours if the form wants a yearly figure.
   - Total compensation with only a base range posted: the base figure, and say he is open on bonus and equity if the field is free text.
   - No range posted: leave it blank if optional. If free text, write "Open to discussion based on the full compensation package". If numeric-only, use your best market estimate for a new-grad role at that company and location.
-- **Written questions:** follow `.agents/skills/answers/SKILL.md`, but always write a fresh answer for the exact question. Never paste a saved answer unchanged (his rule, 2026-11-05). Write in his voice, modeled on answers marked `author: him` in `answers/questions/`. Facts come from `answers/stories.md` and inventory. Copy-paste rules from AGENTS.md apply: no semicolons, no jargon a recruiter can't parse. Never invent a fact. If no story covers what the question asks, write the best answer the inventory supports. Opinion questions ("most beautiful technical idea", "why us") are his to own, so pick from his real work and say why.
+- **Written questions: he writes them himself, for practice (his rule, 2026-11-11).** Every behavioral or free-text answer is a blocker, whether the question is required or optional. That covers "why us", "tell us about a project", "describe a time", opinion questions and short essays. Fields that only take a link, and generic "anything else?" or cover-letter boxes left optional, are not blockers: leave those blank.
+  1. Fill every other field. Leave the tab open and do not submit.
+  2. Notify him right away in chat. Give the company, role and tab, then the question verbatim in a `text` block. Note whether it is required, its length limit, and the answer format (single line or paragraph).
+  3. Give him guidance, not a draft:
+     - what the question is really testing
+     - the 1–2 stories or inventory items that fit best, by id (`answers/stories.md`, inventory), with the facts each one brings
+     - a structure (for example situation → what he did → result, or "why them" → "why me")
+     - a target length that fits the limit
+     - pitfalls: restating the JD, jargon, unsupported numbers
+  4. He writes the answer, and you discuss it with him. Point out claims inventory doesn't back, weak openings, missing results and length problems. Rewrite nothing unless he asks.
+  5. When he approves his final text, paste it exactly as he wrote it, verify it by script, and submit. Fix a typo only after telling him. Copy-paste rules still apply, so point out any semicolons for him to change.
+  6. Save it under `answers/questions/<type>.md` with `author: him`, and add the company to the story's `used with`.
 - **Optional fields** no rule covers: leave them blank.
 
 ## Things only he can do
 
-Stop and tell him only for actions he must take himself:
+Stop and tell him only for:
+- a written or behavioral answer (handled as in **Written questions**)
 - sign-in or account creation, including any form step that creates an account. Never type a password.
 - a CAPTCHA challenge
 - a take-home or assessment he must complete
 - a required file that doesn't exist yet
+- a submit or consent click the permission system blocks
 
-Leave the tab open with everything else filled, and name the tab, company and exact action.
+Notify him as soon as a blocker appears; don't wait until the end of a batch (his rule, 2026-11-11). Leave the tab open with everything else filled, and name the company, the tab and the exact action.
 
 ## Submit
 
 1. Once every field is filled and verified, click submit. Always submit (his rule, 2026-11-11). Do not ask first.
-2. If the permission system blocks the submit or a consent click, do not try another route. Leave the form filled and the tab open, and report the tab and the action. The coordinator, or he, clicks it.
+2. If the permission system blocks the submit or a consent click, do not try another route. Leave the form filled and the tab open, and notify him right away with the tab and the action. The coordinator, or he, clicks it.
 3. Read the page and confirm the "application submitted" message. If a field errors, fix it and submit again.
 4. Then send him one summary of what was submitted: every filled field and every written answer (written answers in `text` blocks).
-5. Save any new written answer under `answers/questions/<type>.md` and add the company to the story's `used with`.
-6. Update the tracker row to `applied` with today's date, as in `update-application`. When several applications run in parallel, write the row to the folder's `tracker_row.md` instead and let the coordinator sync `TRACKER.md`.
+5. Update the tracker row to `applied` with today's date, as in `update-application`. When several applications run in parallel, write the row to the folder's `tracker_row.md` instead and let the coordinator sync `TRACKER.md`.
 
 ## Site notes
 
