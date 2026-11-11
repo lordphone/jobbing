@@ -93,4 +93,4 @@ Notify him as soon as a blocker appears; don't wait until the end of a batch (hi
   4. remove the temporary input and confirm the form shows the file
 
   Never start a local web server for this.
-- **Sign-in portals** need his account first: Workday, iCIMS (including AMD, Planview and Schwab), Oracle Cloud (Fortinet) and Avature (Intuit, Synopsys). Each company is a separate account.
+- **Sign-in portals** need his account first: Workday, iCIMS (including AMD, Planview and Schwab), Oracle Cloud (Fortinet), Avature (Intuit, Synopsys) and SAP SuccessFactors (Scotiabank). Each company is a separate account.

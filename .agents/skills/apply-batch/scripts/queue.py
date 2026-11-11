@@ -26,9 +26,9 @@ STATES = ['new', 'building', 'built', 'signin', 'running', 'blocked', 'submitted
 ATS = [('greenhouse', r'greenhouse|gh_jid|careerpuck'), ('ashby', r'ashbyhq'), ('lever', r'lever\.co'),
        ('smartrecruiters', r'smartrecruiters'), ('rippling', r'rippling'), ('dover', r'dover\.com'),
        ('workday', r'myworkdayjobs'), ('icims', r'icims|careers\.amd\.com|careers\.planview\.com'),
-       ('oracle', r'oraclecloud'), ('avature', r'avature|jobs\.intuit\.com|careers\.synopsys\.com'),
+       ('oracle', r'oraclecloud'), ('successfactors', r'sapsf\.com|successfactors'), ('avature', r'avature|jobs\.intuit\.com|careers\.synopsys\.com'),
        ('other', r'.')]
-SIGNIN = {'workday', 'icims', 'oracle', 'avature'}
+SIGNIN = {'workday', 'icims', 'oracle', 'avature', 'successfactors'}
 
 
 def ats(url):

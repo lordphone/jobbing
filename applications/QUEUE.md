@@ -2,15 +2,16 @@
 
 Rewritten by `.agents/skills/apply-batch/scripts/queue.py`. Edit queue.json through the script, not by hand.
 
-Submitted 4 · Running 0 · Needs you 38 · Ready 6 · To build 1 · Skipped 3
+Submitted 7 · Running 0 · Needs you 40 · Ready 1 · To build 1 · Skipped 3
 
-## Needs you (3)
+## Needs you (4)
 
+- **FlexAI** — Software Engineer, New Grad: write: What interests you about working at FlexAI? (tab open) · rippling · [posting](https://ats.rippling.com/flexai/jobs/93ada67c-8527-427c-b2f6-4a5557b00674)
 - **Composio** — Fullstack Engineer, Product Team (New Grad): 1–2.5 hr take-home at apply.litmushiring.com/composio/ashby-newgrad (do it, or apply saying not yet) · ashby · [posting](https://jobs.ashbyhq.com/composio/01e0e7ad-44a2-44e8-9340-64ca70eff491)
 - **Composio** — Forward Deployed Engineer (New Grad): same Composio take-home as the Fullstack role · ashby · [posting](https://jobs.ashbyhq.com/composio/f83a19a0-8188-4100-9dd5-b259efb342e6)
 - **NewRocket** — AI Engineer/Anthropic-Campus Hire - US West: enter the 8-character security code Greenhouse emailed you, then click Submit application (tab open) · greenhouse · [posting](https://www.newrocket.com/careers/job?gh_jid=6163518004)
 
-## Sign in first (35)
+## Sign in first (36)
 
 Open the posting in Chrome, sign in or create the account, leave the tab open, and tell Claude.
 
@@ -42,6 +43,7 @@ Open the posting in Chrome, sign in or create the account, leave the tab open, a
 - **RoviSys** — Entry Level Engineer/Developer - 2027 · icims · [posting](https://careers-rovisys.icims.com/jobs/2100/entry-level-engineer-developer---2027/job)
 - **Exelixis** — Engineer I - DevSecOps (Ai Security) · workday · [posting](https://exelixis.wd1.myworkdayjobs.com/Exel/job/Alameda-CA/Engineer-I---DevSecOps--Ai-Security-_JR7119)
 - **Synchrony Financial** — API Software Development Engineer - I · workday · [posting](https://synchronyfinancial.wd5.myworkdayjobs.com/careers/job/Atlanta-Hub/API-Software-Development-Engineer---I_2602752)
+- **Scotiabank (Bank of Nova Scotia)** — Full Stack Developer - Entry Level: SAP SuccessFactors account needed (career17.sapsf.com, Scotiabank); tab open on sign-in page · other · [posting](https://jobs.scotiabank.com/job/Toronto-Full-Stack-Developer-Entry-Level-ON-M5H-1A1/607787817/)
 - **Planview** — Software Engineer I · icims · [posting](https://careers.planview.com/careers-home/jobs/5149)
 - **Nordstrom** — Engineer 1: iOS (Hybrid - Seattle, WA) · workday · [posting](https://nordstrom.wd501.myworkdayjobs.com/nordstrom_careers/job/Seattle-WA/Engineer-1--iOS--Hybrid---Seattle--WA-_R-895887)
 - **CACI International** — Junior Software Developer · workday · [posting](https://caci.wd1.myworkdayjobs.com/external/job/Remote-Any-State/Junior-Software-Developer_334685)
@@ -50,24 +52,22 @@ Open the posting in Chrome, sign in or create the account, leave the tab open, a
 - **HP** — Software Systems Engineer - HP IQ · workday · [posting](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/San-Francisco-California-United-States-of-America/Software-Systems-Engineer---HP-IQ_UNI4815-1)
 - **Sun Life** — ServiceNow Associate Software Engineer · workday · [posting](https://sunlife.wd3.myworkdayjobs.com/Experienced-Jobs/job/Waterloo-Ontario/ServiceNow-Associate-Software-Engineer_JR00129490)
 
-## Ready to apply (6)
+## Ready to apply (1)
 
-- **Verkada** — Software Engineer - Computer Vision
-- **Verkada** — Backend Engineer
-- **FlexAI** — Software Engineer, New Grad
-- **Nutanix** — Software Engineer 2 – AHV / Linux Kernel
-- **Scotiabank (Bank of Nova Scotia)** — Full Stack Developer - Entry Level
 - **Intuitive Surgical** — Software Engineer – Emulation and Automated Test
 
 ## Resume not built yet (1)
 
 - **HCA Healthcare** — Associate Application Developer ServiceNow: page behind a Cloudflare bot check; build the resume from a JD read in Chrome
 
-## Submitted (4)
+## Submitted (7)
 
 - **Charles Schwab** — Jr. Software Developer (closes 2026-11-11)
+- **Verkada** — Software Engineer - Computer Vision
 - **Verkada** — Full Stack Engineer, Business Systems
+- **Verkada** — Backend Engineer
 - **Wise** — Graduate Data Scientist
+- **Nutanix** — Software Engineer 2 – AHV / Linux Kernel
 - **FanDuel** — Quantitative Software Engineer
 
 ## Skipped (3)
