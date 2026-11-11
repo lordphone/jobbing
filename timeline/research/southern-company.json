@@ -1,11 +1,11 @@
 {
   "company": "Southern Company",
   "tier": 5,
-  "checked": "2026-11-03",
+  "status": "open",
   "postings": [
     {
       "title": "Documentum Developer, Jr",
-      "url": "https://emje.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/22524",
+      "url": "https://emje.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/22659",
       "location": "Birmingham, AL",
       "opened": "2026-11-02",
       "date_source": "oracle posted date",
@@ -30,14 +30,20 @@
       "no_sponsorship": false
     }
   ],
-  "dropped": [],
   "last_cycle_opened": "2025-11-13",
   "last_cycle_basis": "tracker first seen 2025-11-13 (Application Developer 1)",
-  "excluded_reason": null,
-  "no_sponsorship": false,
   "jobs_page": "https://emje.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001",
   "jobs_spec": "oracle:emje.fa.us6.oraclecloud.com/CX_1001",
-  "status": "open",
-  "evidence": "Oracle CX_1001 full board (89) read 2026-11-03. Documentum Developer, Jr (Birmingham, entry-level, ends 11-17) and Application Developer II (Atlanta, ends 11-12) still live. New multi-level Application Developer L4-L6 and AI Engineer L5-7 not counted. Data Engineer needs 9+ yrs.",
-  "confidence": "medium"
+  "evidence": "Oracle CX_1001 full board (104) read 2026-11-10. Documentum Developer, Jr (entry-level, ends 11-17; reposted from job/22524, kept opened 11-02) and Application Developer II (Atlanta, ends 11-12, kept from earlier run) live. Application Developer L4-L6, Data Engineer 9+ yrs not entry; Engineer I-III is gas engineering.",
+  "confidence": "medium",
+  "checked": "2026-11-10",
+  "dropped": [
+    {
+      "url": "https://emje.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/22524",
+      "reason": "reposted: https://emje.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/22659"
+    }
+  ],
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_spec_basis": "careers page is the Oracle CX_1001 site; board lists 108 postings"
 }

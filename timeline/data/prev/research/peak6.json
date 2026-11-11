@@ -1,17 +1,30 @@
 {
- "company": "PEAK6",
- "tier": 4,
- "checked": "2026-11-02",
- "status": "not_yet",
- "postings": [],
- "dropped": [],
- "last_cycle_opened": "2025-08-14",
- "last_cycle_basis": "tracker first-seen 2025-08-14",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://careers.peak6.com/jobs",
- "jobs_spec": "wd:peak6group/wd1/apexfintechsolutions",
- "evidence": "Apex Workday board (37, full) and careers.peak6.com sitemap read 2026-11-02: no SWE entry or new-grad role. Engineer roles are IT/infra needing 2-5+ yrs or senior; 2027 items are Trading Associate and trading internships only.",
- "confidence": "medium",
- "jobs_spec_basis": "careers.peak6.com sitemap lists same JR reqs as Apex Workday board; board is a subset of PEAK6 jobs"
+  "company": "PEAK6",
+  "tier": 4,
+  "status": "open",
+  "postings": [
+    {
+      "title": "Data Engineer",
+      "url": "https://peak6group.wd1.myworkdayjobs.com/apexfintechsolutions/job/Austin/Data-engineer_JR105266",
+      "location": "Austin, TX",
+      "opened": "2026-11-03",
+      "date_source": "workday startDate",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "requires 'At least 2 years of experience in data engineering' and 'minimum of 2+ years' cloud data; IC pipeline duties, no lead or mentoring",
+      "no_sponsorship": false
+    }
+  ],
+  "dropped": [],
+  "last_cycle_opened": "2025-08-14",
+  "last_cycle_basis": "2025-08-14 tracker first-seen: Software Engineer I (ALDP), Austin, Apex Fintech Workday board",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://careers.peak6.com/jobs",
+  "jobs_spec": "wd:peak6group/wd1/apexfintechsolutions",
+  "evidence": "Apex Workday board (42, full) and PEAK6 board (16) read 2026-11-09. Data Engineer Austin (2 yrs required, IC) still live via detail, kept as unlabeled though data-engineering scope is borderline. Platform Engineer 3-5 yrs; no SWE new-grad title live.",
+  "confidence": "low",
+  "checked": "2026-11-09"
 }

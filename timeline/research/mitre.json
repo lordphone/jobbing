@@ -1,31 +1,36 @@
 {
  "company": "MITRE",
+ "tier": 4,
+ "status": "open",
  "postings": [
   {
    "title": "Software Engineer",
-   "url": "https://mitre.wd5.myworkdayjobs.com/MITRE/job/McLean-VA/Software-Engineer_R117614-1",
+   "url": "https://careers.mitre.org/us/en/job/R117614/Software-Engineer",
    "location": "McLean, VA; Bedford, MA",
    "opened": "2026-09-24",
-   "date_source": "workday startDate / careers page Posted Date",
+   "date_source": "workday startDate / careers page postedDate",
    "deadline": null,
    "grad_window": null,
-   "live_verified": "api",
+   "live_verified": "browser",
    "level": "unlabeled",
-   "level_basis": "early-career Software Engineer; requires 0-2 years of relevant experience; $86,000-$129,000; clearance required: None",
+   "level_basis": "posting says 'seeking an early-career Software Engineer'; '0-2 years of relevant experience'; clearance None; $86,000-$129,000",
    "no_sponsorship": false
   }
  ],
- "dropped": [],
+ "dropped": [
+  {
+   "url": "https://mitre.wd5.myworkdayjobs.com/MITRE/job/McLean-VA/Software-Engineer_R117614-1",
+   "reason": "reposted: https://careers.mitre.org/us/en/job/R117614/Software-Engineer"
+  }
+ ],
  "last_cycle_opened": null,
  "last_cycle_basis": null,
  "excluded_reason": null,
  "no_sponsorship": false,
- "checked": "2026-11-03",
- "tier": 4,
- "status": "open",
  "jobs_page": "https://careers.mitre.org/us/en",
  "jobs_spec": null,
- "jobs_spec_basis": "Workday MITRE list API returns 0 postings but job detail works; careers.mitre.org search renders in browser",
- "evidence": "2026-11-03: R117614 Software Engineer (early-career, 0-2 yrs, clearance None) still live via Workday detail and shown first on careers.mitre.org 'software engineer' search (302 jobs). Other software titles on page 1 are Lead, Senior, Principal.",
- "confidence": "medium"
+ "jobs_spec_basis": "Workday list API returns 0 but detail works; careers.mitre.org Phenom search embeds all 386 jobs, which I paged through",
+ "evidence": "Phenom search API (390 jobs) 2026-11-09 and posting page re-read 2026-11-10: R117614 Software Engineer (early-career, 0-2 yrs, clearance None, McLean VA / Bedford MA) live with Apply Now. Associate AI/GenAI roles require US citizen and Secret/TS; IC Full Stack, Digital Investigations need TS/SCI.",
+ "confidence": "medium",
+ "checked": "2026-11-10"
 }

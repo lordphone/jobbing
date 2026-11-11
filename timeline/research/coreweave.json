@@ -1,69 +1,48 @@
 {
- "company": "CoreWeave",
- "tier": 3,
- "checked": "2026-11-03",
- "status": "open",
- "postings": [
-  {
-   "title": "Software Engineer",
-   "url": "https://coreweave.com/careers/job?4712428006&board=coreweave&gh_jid=4712428006",
-   "location": "Bellevue, WA; Sunnyvale, CA; San Francisco, CA; Livingston, NJ; New York, NY; Philadelphia, PA; Dallas, TX",
-   "opened": "2026-09-11",
-   "date_source": "greenhouse first_published",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "unlabeled",
-   "level_basis": "requires '2+ years building production software, or equivalent depth from internships and substantial projects'; works next to a senior engineer; $101,000 to $134,000",
-   "no_sponsorship": false
-  },
-  {
-   "title": "Software Engineer, Inference AI/ML",
-   "url": "https://coreweave.com/careers/job?4609928006&board=coreweave&gh_jid=4609928006",
-   "location": "Sunnyvale, CA; Bellevue, WA",
-   "opened": "2025-10-24",
-   "date_source": "greenhouse first_published",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "unlabeled",
-   "level_basis": "posting says 'As an IC1, you'll implement well-scoped changes'; BS/MS, no years asked, coursework or projects welcome; $92,000 to $135,000",
-   "no_sponsorship": false
-  },
-  {
-   "title": "Software and AI Engineer",
-   "url": "https://coreweave.com/careers/job?4720302006&board=coreweave&gh_jid=4720302006",
-   "location": "Sunnyvale, CA; Bellevue, WA; Dallas, TX",
-   "opened": "2026-10-12",
-   "date_source": "greenhouse first_published",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "unlabeled",
-   "level_basis": "'ideal for an early-career engineer'; 2+ years incl. internships, co-ops or substantial projects; $120,000 to $160,000",
-   "no_sponsorship": false
-  },
-  {
-   "title": "Software Engineer, Inference",
-   "url": "https://coreweave.com/careers/job?4703438006&board=coreweave&gh_jid=4703438006",
-   "location": "Sunnyvale, CA; Bellevue, WA",
-   "opened": "2026-09-25",
-   "date_source": "greenhouse first_published",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "unlabeled",
-   "level_basis": "'As a Junior Software Engineer (IC1/IC2)'; requires 0-3 years of software engineering experience",
-   "no_sponsorship": false
-  }
- ],
- "dropped": [],
- "last_cycle_opened": "2025-10-24",
- "last_cycle_basis": "greenhouse first_published of unlabeled IC1 'Software Engineer, Inference AI/ML' (no new-grad-titled SWE posting 2025-07..2026-01)",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://job-boards.greenhouse.io/coreweave",
- "jobs_spec": "gh:coreweave",
- "evidence": "gh:coreweave full board (306) 2026-11-03, postings via Greenhouse API: same four unlabeled early-career SWE (2+ yrs incl. internships, IC1 no years, early-career, 0-3 yrs) still live. New Software and AI Engineer (11-02) needs 3+ yrs, AI Engineer/Kubernetes/Gateway senior. No new-grad titles.",
- "confidence": "medium"
+  "company": "CoreWeave",
+  "tier": 3,
+  "checked": "2026-11-10",
+  "status": "open",
+  "postings": [
+    {
+      "title": "Software Engineer, Inference AI/ML",
+      "url": "https://coreweave.com/careers/job?4609928006&board=coreweave&gh_jid=4609928006",
+      "location": "Sunnyvale, CA; Bellevue, WA",
+      "opened": "2025-10-24",
+      "date_source": "greenhouse first_published",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "posting says 'As an IC1, you'll implement well-scoped changes'; BS/MS, no years asked, coursework or projects welcome; $92,000 to $135,000",
+      "no_sponsorship": false
+    },
+    {
+      "title": "Software Engineer, Inference",
+      "url": "https://coreweave.com/careers/job?4703438006&board=coreweave&gh_jid=4703438006",
+      "location": "Sunnyvale, CA; Bellevue, WA",
+      "opened": "2026-09-25",
+      "date_source": "greenhouse first_published",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "'As a Junior Software Engineer (IC1/IC2)'; requires 0-3 years of software engineering experience",
+      "no_sponsorship": false
+    }
+  ],
+  "dropped": [
+    {
+      "url": "https://coreweave.com/careers/job?4712428006&board=coreweave&gh_jid=4712428006",
+      "reason": "gone: Greenhouse API returns 404 and it is absent from the 303-job board list"
+    }
+  ],
+  "last_cycle_opened": "2025-10-24",
+  "last_cycle_basis": "greenhouse first_published of unlabeled IC1 'Software Engineer, Inference AI/ML' (no new-grad-titled SWE posting 2025-07..2026-01)",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://job-boards.greenhouse.io/coreweave",
+  "jobs_spec": "gh:coreweave",
+  "evidence": "gh:coreweave full board (303) 2026-11-10, text via Greenhouse API: two unlabeled early-career SWE live (Inference 0-3 yrs junior IC1/IC2, Inference AI/ML IC1). Software Engineer 4712428006 now 404. AI Engineer, Software and AI Engineer, Kubernetes need 3+ yrs. Export-control line is not a citizenship bar.",
+  "confidence": "medium"
 }

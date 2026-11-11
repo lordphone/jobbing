@@ -1,31 +1,36 @@
 {
- "company": "GE Vernova",
- "tier": 5,
- "status": "open",
- "postings": [
-  {
-   "title": "GE Vernova AI Engineer",
-   "url": "https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/Greenville/GE-Vernova-AI-Engineer_R5057133-2",
-   "location": "Greenville, SC",
-   "opened": "2026-09-09",
-   "date_source": "tracker first seen 2026-09-09 (earlier req R5051916-2 first posted 2026-09-10); new req workday startDate 2026-10-27",
-   "deadline": "2026-11-30",
-   "grad_window": "Bachelor's or Master's completed by the start date",
-   "live_verified": "api",
-   "level": "unlabeled",
-   "level_basis": "'designed for a recent graduate'; required: recent graduate, 0-1 year of related experience",
-   "no_sponsorship": true
-  }
- ],
- "last_cycle_opened": "2025-12-10",
- "last_cycle_basis": "tracker: Software Engineering Specialist (Bellevue, WA) first seen 2025-12-10; level unclear",
- "jobs_page": "https://careers.gevernova.com/jobs",
- "jobs_spec": "wd:gevernova/wd5/vernova_externalsite",
- "evidence": "Workday full board (2173, paged with retries) read 2026-11-02: AI Engineer Greenville SC (R5057133-2, plus original R5051916-2 endDate 2026-11-30) live via API, recent graduate, 0-1 yr, will not sponsor. Data Scientist not SWE. Roanoke SWE is U.S. Persons only, level unclear. Other software titles senior, intern or non-US.",
- "confidence": "high",
- "no_sponsorship": false,
- "checked": "2026-11-02",
- "dropped": [],
- "excluded_reason": null,
- "jobs_spec_basis": "Workday board confirmed live; careers.gevernova.com job links go to it"
+  "company": "GE Vernova",
+  "tier": 5,
+  "status": "open",
+  "postings": [
+    {
+      "title": "AI Engineer",
+      "url": "https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/Greenville/AI-Engineer_R5051916-2",
+      "location": "Greenville, SC",
+      "opened": "2026-09-09",
+      "date_source": "tracker first seen 2026-09-09; workday startDate 2026-09-10 (req R5051916-2)",
+      "deadline": "2026-11-30",
+      "grad_window": "Bachelor's or Master's completed by the start date",
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "'entry-level AI Engineer'; 'designed for a recent graduate'; recent graduate, 0-1 year of related experience",
+      "no_sponsorship": true
+    }
+  ],
+  "last_cycle_opened": "2025-12-10",
+  "last_cycle_basis": "tracker: Software Engineering Specialist (Bellevue, WA) first seen 2025-12-10; level unclear",
+  "jobs_page": "https://careers.gevernova.com/jobs",
+  "jobs_spec": "wd:gevernova/wd5/vernova_externalsite",
+  "jobs_spec_basis": "Workday board confirmed live; careers.gevernova.com job links go to it",
+  "evidence": "Workday board (2179, full) read 2026-11-09: AI Engineer Greenville (R5051916-2, endDate 2026-11-30) live via API; R5057133-2 is gone, same job. Roanoke SWE is U.S. Persons only, left out. Entry Data Scientist Greenville not a SWE/ML role. Other software titles India/Europe or senior.",
+  "confidence": "high",
+  "checked": "2026-11-09",
+  "dropped": [
+    {
+      "url": "https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/Greenville/GE-Vernova-AI-Engineer_R5057133-2",
+      "reason": "gone: jobs.py detail says NOT ON THE BOARD and it is not in the full board list; same job as R5051916-2, which is live"
+    }
+  ],
+  "excluded_reason": null,
+  "no_sponsorship": false
 }

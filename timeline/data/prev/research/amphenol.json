@@ -1,16 +1,16 @@
 {
  "company": "Amphenol",
  "tier": 5,
- "checked": "2026-11-02",
- "status": "no_program_found",
- "postings": [],
- "dropped": [],
+ "status": "unknown",
  "last_cycle_opened": null,
- "last_cycle_basis": "No history found.",
+ "last_cycle_basis": "none found",
  "excluded_reason": null,
  "no_sponsorship": false,
  "jobs_page": "https://www.amphenol.com/careers",
  "jobs_spec": null,
- "evidence": "amphenol.com/careers read in the browser pane 2026-11-02: decentralized (~150 business-unit sites), the only central program is the Finance Leadership Development Program. One web search found no 2027 new-grad SWE; software postings seen elsewhere ask 3+ yrs. Individual division boards not scanned.",
- "confidence": "medium"
+ "evidence": "2026-11-09: amphenol.com/careers returns 403 and Amphenol is decentralized (about 150 division boards), so no company-wide list exists. Amphenol TCS acquiretm board (374 jobs, page 1 of 4 read): hardware, SI, sales roles, no entry SWE. Search found only hardware new-grad roles. Retry other division boards.",
+ "confidence": "low",
+ "dropped": [],
+ "postings": [],
+ "checked": "2026-11-09"
 }

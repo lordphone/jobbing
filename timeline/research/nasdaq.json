@@ -1,21 +1,21 @@
 {
   "company": "Nasdaq",
   "tier": 4,
-  "checked": "2026-11-03",
   "status": "closed",
-  "postings": [],
   "dropped": [
     {
       "url": "https://nasdaq.wd1.myworkdayjobs.com/Global_External_Site/job/USA---Atlanta---Georgia/Analyst---Software-Developer_R0025662",
-      "reason": "gone: browser page says the page does not exist, and absent from full board"
+      "reason": "gone: absent from the full Workday board (153) 2026-11-09"
     }
   ],
   "last_cycle_opened": "2026-02-05",
-  "last_cycle_basis": "tracker history: 'Graduate Software Engineer' (Toronto, ON) first seen 2026-02-05; no US new-grad SWE posting found in 2025-07..2026-01",
+  "last_cycle_basis": "tracker history: Graduate Software Engineer (Toronto, ON) first seen 2026-02-05; no US new-grad SWE in 2025-07..2026-01",
   "excluded_reason": null,
-  "no_sponsorship": true,
+  "no_sponsorship": false,
   "jobs_page": "https://nasdaq.wd1.myworkdayjobs.com/Global_External_Site",
   "jobs_spec": "wd:nasdaq/wd1/Global_External_Site",
-  "evidence": "2026-11-03 Workday board (154, full): Atlanta Analyst - Software Developer page now shows does-not-exist. Boston SWE (2-4 yrs), Philadelphia Data SWE (senior), Toronto DevOps (3+) not entry-level.",
-  "confidence": "medium"
+  "evidence": "Workday board (158, full) read 2026-11-10. Vilnius Junior SWE out of region; Toronto roles need 5-8 yrs; Philadelphia Data Software Engineer needs 2+ yrs Scala/Java and is senior-described, left out. Atlanta Analyst - Software Developer remains gone. No entry-level SWE live in US/Toronto.",
+  "confidence": "medium",
+  "postings": [],
+  "checked": "2026-11-10"
 }

@@ -1,22 +1,16 @@
 {
   "company": "Cargill",
   "tier": 5,
-  "checked": "2026-11-03",
-  "status": "closed",
+  "status": "not_yet",
   "postings": [],
-  "dropped": [
-    {
-      "url": "https://careers.cargill.com/en/job/atlanta/software-engineer-associate-technology-development-program-2027-atlanta-ga/23251/99050313792",
-      "reason": "gone: page redirects (302) to careers home, not in Atlanta search results"
-    }
-  ],
+  "dropped": [],
   "last_cycle_opened": "2024-08-10",
   "last_cycle_basis": "tracker 2024-08-10: New Grad 2025: Associate Software Engineer, Atlanta GA, https://careers.cargill.com/en/job/-/-/23251/68562401376",
   "excluded_reason": null,
   "no_sponsorship": false,
   "jobs_page": "https://careers.cargill.com/en/search-jobs/software%20engineer",
   "jobs_spec": null,
-  "jobs_spec_basis": "no API spec; Radancy careers site searched and job pages fetched directly",
-  "evidence": "Posted 2026-09-17 (Software Engineer Associate - Technology Development Program 2027, Atlanta). On 2026-11-03 its page returns 302 to the careers home page while another live Atlanta job page returns 200, and it is absent from the 35 Atlanta search results. Only US SWE roles left are senior/principal and a Summer 2027 intern; entry roles are India.",
-  "confidence": "medium"
+  "evidence": "careers.cargill.com keyword searches (software engineer, technology development program, graduate software, developer, entry level, early career; 118 distinct results) read 2026-11-10: 2027 grad roles exist (EHS, commodity trading, business management) but none SWE; US software roles are Sr/Principal/ERP/ServiceNow, Software Engineer Intern Summer 2027 (intern), entry SWE is India only.",
+  "confidence": "medium",
+  "checked": "2026-11-10"
 }

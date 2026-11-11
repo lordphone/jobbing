@@ -1,16 +1,17 @@
 {
  "company": "Aon plc",
  "tier": 5,
+ "checked": "2026-11-10",
  "status": "no_program_found",
+ "postings": [],
+ "dropped": [],
  "last_cycle_opened": null,
  "last_cycle_basis": "none found",
  "excluded_reason": null,
  "no_sponsorship": false,
  "jobs_page": "https://jobs.aon.com/jobs",
  "jobs_spec": null,
- "evidence": "jobs.aon.com API 2026-11-03 (12 keyword queries, 466 postings): US/Canada tech early-career roles are only 2027 IT/AI Engineer interns and analysts. Rest senior or non-technical. No entry SWE.",
- "confidence": "high",
- "checked": "2026-11-03",
- "postings": [],
- "dropped": []
+ "evidence": "jobs.aon.com API (1100 jobs, all regions) read 2026-11-10: US tech early-career roles are only 2027 IT / AI Engineer Intern and IT / Cybersecurity Engineer Intern (Chicago); other tech roles are senior, manager, lead or non-US. No entry SWE.",
+ "confidence": "medium",
+ "jobs_spec_basis": "no ATS API of its own; jobs.aon.com Jibe /api/jobs listing read, apply links go to icims"
 }

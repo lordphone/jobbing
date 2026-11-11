@@ -1,30 +1,65 @@
 {
  "company": "Charles Schwab",
  "tier": 5,
- "checked": "2026-11-02",
  "status": "open",
  "postings": [
   {
+   "title": "Jr. Software Developer",
+   "url": "https://career-schwab.icims.com/jobs/129410/jr.-software-developer/job",
+   "location": "Omaha, NE; Austin, TX",
+   "opened": "2026-11-05",
+   "date_source": "tracker first seen",
+   "deadline": "2026-11-11",
+   "grad_window": null,
+   "live_verified": "browser",
+   "level": "new-grad title",
+   "level_basis": "Jr. title; entry-level Java role, no required years (coursework or internships accepted), 1+ yr preferred only",
+   "no_sponsorship": false
+  },
+  {
+   "grad_window": null,
+   "live_verified": "browser",
+   "level": "unlabeled",
+   "no_sponsorship": false,
+   "date_source": "page text",
+   "location": "Austin, TX",
    "title": "Software Development Engineer (React/.NET)",
    "url": "https://career-schwab.icims.com/jobs/124933/software-development-engineer-%28react-.net%29/job",
-   "location": "Austin, TX",
    "opened": "2026-11-02",
-   "date_source": "page text",
    "deadline": "2026-11-17",
+   "level_basis": "requires 2+ years each for React/TypeScript, C#/.NET, CI/CD; BA/BS in CS; no lead or mentor duties; $135K-$148K"
+  },
+  {
    "grad_window": null,
-   "live_verified": "api",
+   "live_verified": "browser",
    "level": "unlabeled",
-   "level_basis": "requires 'BA/BS degree in Computer Science or equivalent work experience. 2+ years of professional experience building web applications'; no lead or mentor duties; $135K-$148K",
-   "no_sponsorship": false
+   "no_sponsorship": false,
+   "date_source": "page text",
+   "location": "Austin, TX",
+   "title": "Full stack Developer",
+   "url": "https://career-schwab.icims.com/jobs/127038/job",
+   "opened": "2026-11-05",
+   "deadline": "2026-11-16",
+   "level_basis": "requires 2+ years of application development, software engineering, or application support experience; no lead duties"
   }
  ],
- "dropped": [],
  "last_cycle_opened": "2025-11-21",
- "last_cycle_basis": "tracker first seen 2025-11-21",
+ "last_cycle_basis": "tracker first seen 2025-11-21 (Junior Software Development Engineer, Chicago)",
  "excluded_reason": null,
  "no_sponsorship": false,
  "jobs_page": "https://career-schwab.icims.com",
  "jobs_spec": null,
- "evidence": "iCIMS search of software/engineer/developer/associate/data read over HTTP 2026-11-02. SDE (React/.NET) 124933 Austin is live again (datePosted 2026-11-02, deadline 11/17), requires 2+ yrs, no lead/mentor duties, counted unlabeled; earlier run saw it 410 Gone. Specialist SD&E 128852 (24 months, mentors junior staff) left out. Other roles need 3+ to 8+ yrs.",
- "confidence": "medium"
+ "evidence": "iCIMS pages fetched over HTTP 2026-11-09. New: Jr. Software Developer (Omaha/Austin, apply by 2026-11-11). N.E.R.D. Associate SDE and .NET/Angular now 410 Gone. React/.NET (2+ yrs, to 11-17) and Full stack Developer (2+ yrs, to 11-16) still open. Others Senior/Lead/Manager.",
+ "confidence": "medium",
+ "dropped": [
+  {
+   "url": "https://career-schwab.icims.com/jobs/129593/job?mobile=true&needsRedirect=false",
+   "reason": "gone: iCIMS page returns HTTP 410 Gone on 2026-11-09 (stated deadline 2026-11-09 passed or reached)"
+  },
+  {
+   "url": "https://career-schwab.icims.com/jobs/127245/job",
+   "reason": "gone: iCIMS page returns HTTP 410 Gone on 2026-11-09 (stated deadline 2026-11-08 passed or reached)"
+  }
+ ],
+ "checked": "2026-11-09"
 }

@@ -1,62 +1,48 @@
 {
-  "tier": 5,
-  "checked": "2026-11-03",
-  "postings": [
-    {
-      "title": "Associate Device Software Engineer",
-      "url": "https://jobs.smartrecruiters.com/AbbVie/3743990016568546",
-      "location": "Irvine, CA",
-      "opened": "2026-11-02",
-      "date_source": "smartrecruiters releasedDate",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "unlabeled",
-      "level_basis": "Required: Bachelor's and '0\u20132 years of relevant experience, including internships, co-ops, research, capstone work'; API level Entry Level",
-      "no_sponsorship": false
-    },
-    {
-      "title": "AI Engineer",
-      "url": "https://jobs.smartrecruiters.com/AbbVie/3743990016565806",
-      "location": "North Chicago, IL",
-      "opened": "2026-11-02",
-      "date_source": "smartrecruiters releasedDate",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "unlabeled",
-      "level_basis": "'This entry-level AI Engineer will work under close supervision'; Bachelor's, no years; API level Entry Level",
-      "no_sponsorship": false
-    },
-    {
-      "title": "Associate Engineer, Technology II",
-      "url": "https://jobs.smartrecruiters.com/AbbVie/3743990015744723",
-      "location": "North Chicago, IL",
-      "opened": "2026-09-28",
-      "date_source": "smartrecruiters releasedDate",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "unlabeled",
-      "level_basis": "Bachelor's with 2 yrs OR Master's with no additional experience; Associate title; API level Entry Level",
-      "no_sponsorship": false
-    }
-  ],
-  "dropped": [
-    {
-      "url": "https://jobs.smartrecruiters.com/AbbVie/3743990015401386",
-      "reason": "gone: jobs.py detail says CLOSED (active=false) and it is not on the board"
-    }
-  ],
-  "excluded_reason": null,
-  "no_sponsorship": false,
-  "last_cycle_opened": null,
-  "last_cycle_basis": "tracker: 2024-08 New Grad 2025 Technical Early Talent Program (two cycles ago); nothing SWE-entry between Jul 2025-Jan 2026 (only a 2026 BTS Extern, 2025-11)",
-  "jobs_spec": "sr:AbbVie",
-  "slug": "abbvie",
-  "company": "AbbVie",
-  "status": "open",
-  "jobs_page": "https://jobs.smartrecruiters.com/AbbVie",
-  "evidence": "SmartRecruiters full board (1981) screened 2026-11-03. Open: Associate Device Software Engineer (0-2 yrs), AI Engineer (entry-level), Associate Engineer Technology II (Master's no experience), all live via API. Linux Engineer posting still closed. DevSecOps, AI Platform SWE need 4-5 yrs.",
-  "confidence": "medium"
+ "company": "AbbVie",
+ "tier": 5,
+ "status": "open",
+ "postings": [
+  {
+   "title": "Associate Software Engineer I",
+   "url": "https://jobs.smartrecruiters.com/AbbVie/3743990016715126",
+   "location": "North Chicago, IL",
+   "opened": "2026-11-07",
+   "date_source": "smartrecruiters releasedDate",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "api",
+   "level": "unlabeled",
+   "level_basis": "Associate Software Engineer I, API level Entry Level; required: Bachelor's in CS, no years of experience asked",
+   "no_sponsorship": false
+  },
+  {
+   "title": "Associate Engineer, Technology II",
+   "url": "https://jobs.smartrecruiters.com/AbbVie/3743990015744723",
+   "location": "North Chicago, IL",
+   "opened": "2026-09-28",
+   "date_source": "smartrecruiters releasedDate",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "api",
+   "level": "unlabeled",
+   "level_basis": "Bachelor's with 2 yrs OR Master's with no additional experience; Associate title; API level Entry Level",
+   "no_sponsorship": false
+  }
+ ],
+ "dropped": [
+  {
+   "url": "https://jobs.smartrecruiters.com/AbbVie/3743990016568546",
+   "reason": "gone: jobs.py detail says CLOSED, SmartRecruiters active=false (Associate Device Software Engineer, Irvine)"
+  }
+ ],
+ "last_cycle_opened": null,
+ "last_cycle_basis": "tracker: 2024-08 New Grad 2025 Technical Early Talent Program (two cycles ago); nothing SWE-entry between Jul 2025-Jan 2026 (only a 2026 BTS Extern, 2025-11)",
+ "jobs_page": "https://jobs.smartrecruiters.com/AbbVie",
+ "jobs_spec": "sr:AbbVie",
+ "evidence": "Re-read 2026-11-10 first-party board in full. SmartRecruiters full board (2010) screened 2026-11-09. New Associate Software Engineer I (Entry Level, Bachelor's, no years) added; Device SWE now closed. Associate Engineer, Technology I (entry, software/data/infra track unspecified) left out as not clearly SWE. AI Platform, Semantic AI, InfoSec SWE need 4-6 yrs.",
+ "confidence": "medium",
+ "checked": "2026-11-10",
+ "excluded_reason": null,
+ "no_sponsorship": false
 }

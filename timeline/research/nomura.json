@@ -1,16 +1,17 @@
 {
  "company": "Nomura",
  "tier": 5,
- "status": "unknown",
+ "status": "no_program_found",
  "last_cycle_opened": null,
- "last_cycle_basis": "none found; nomura.com early-careers FAQ says Americas full-time analyst vacancies are published only if extra hiring is needed, with applications opening in September",
+ "last_cycle_basis": "no new-grad SWE posting found",
  "jobs_page": "https://nomuracampus.tal.net/vx/lang-en-GB/mobile-0/appcentre-ext/brand-4/xf-3348347fc789/candidate/jobboard/vacancy/1/adv/",
  "jobs_spec": null,
- "evidence": "Campus board nomuracampus.tal.net shows a 'confirm you're a real person' check in the browser pane on 2026-11-03, not bypassed, so the vacancy list could not be read. nomura.com early-careers FAQ has no Americas technology full-time analyst entry.",
- "confidence": "low",
- "checked": "2026-11-03",
+ "jobs_spec_basis": "Oleeo (tal.net) campus board, no jobs.py spec; listing page read over plain HTTP",
+ "evidence": "Campus board (nomuracampus.tal.net) read 2026-11-10, 23 vacancies: all internships, placements and insight programs (mostly EMEA, one IB summer associate in San Francisco). No full-time software role.",
+ "confidence": "medium",
+ "checked": "2026-11-10",
  "postings": [],
  "dropped": [],
- "no_sponsorship": false,
- "excluded_reason": null
+ "excluded_reason": null,
+ "no_sponsorship": false
 }

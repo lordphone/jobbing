@@ -1,43 +1,43 @@
 {
-  "company": "Databricks",
-  "tier": 1,
-  "checked": "2026-11-03",
-  "status": "open",
-  "postings": [
-    {
-      "title": "Software Engineer - New Grad (2027 Start)",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=6865698002",
-      "location": "Bellevue, WA; Mountain View, CA; San Francisco, CA; Vancouver, Canada",
-      "opened": "on or before 2026-10-26",
-      "date_source": "tracker first seen 2026-10-26 (greenhouse first_published 2023-08-04 is a reused req)",
-      "deadline": null,
-      "grad_window": "Fall 2026 - Spring 2027",
-      "live_verified": "api",
-      "level": "new-grad title",
-      "level_basis": null,
-      "no_sponsorship": false
-    },
-    {
-      "title": "Software Engineer - New Grad, Distributed Data Systems (2027 Start)",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=6865704002",
-      "location": "Bellevue, WA; Mountain View, CA",
-      "opened": "on or before 2026-10-26",
-      "date_source": "tracker first seen 2026-10-26 (greenhouse first_published 2023-08-04 is a reused req)",
-      "deadline": null,
-      "grad_window": "Fall 2026 - Spring 2027",
-      "live_verified": "api",
-      "level": "new-grad title",
-      "level_basis": null,
-      "no_sponsorship": false
-    }
-  ],
-  "dropped": [],
-  "last_cycle_opened": "2025-08-08",
-  "last_cycle_basis": "jobs.py history: New Grad 2026: Software Engineer first seen 2025-08-08 (Bellevue, Mountain View, San Francisco)",
-  "excluded_reason": null,
-  "no_sponsorship": false,
-  "jobs_page": "https://job-boards.greenhouse.io/databricks",
-  "jobs_spec": "gh:databricks",
-  "evidence": "gh:databricks full board (917) read 2026-11-03: two Software Engineer New Grad (2027 Start) US/Vancouver postings live in Greenhouse API and job text read (graduate fall 2026 or spring 2027). Req ids reused from 2023 so first_published is old; tracker first seen 2026-10-26. London/EU new-grad roles are non-US.",
-  "confidence": "high"
+ "company": "Databricks",
+ "tier": 1,
+ "status": "open",
+ "postings": [
+  {
+   "title": "Software Engineer - New Grad (2027 Start)",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=6865698002",
+   "location": "Bellevue, WA; Mountain View, CA; San Francisco, CA; Vancouver, Canada",
+   "opened": "on or before 2026-10-26",
+   "date_source": "tracker first seen 2026-10-26 (greenhouse first_published 2023-08-04 is a reused req)",
+   "deadline": null,
+   "grad_window": "Fall 2026 - Spring 2027",
+   "live_verified": "api",
+   "level": "new-grad title",
+   "level_basis": "New Grad title; 'You will graduate in fall 2026 or spring 2027'",
+   "no_sponsorship": false
+  },
+  {
+   "title": "Software Engineer - New Grad, Distributed Data Systems (2027 Start)",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=6865704002",
+   "location": "Bellevue, WA; Mountain View, CA",
+   "opened": "on or before 2026-10-26",
+   "date_source": "tracker first seen 2026-10-26 (greenhouse first_published 2023-08-04 is a reused req)",
+   "deadline": null,
+   "grad_window": "Fall 2026 - Spring 2027",
+   "live_verified": "api",
+   "level": "new-grad title",
+   "level_basis": "New Grad title; 'You will graduate in Fall 2026 or Spring 2027'",
+   "no_sponsorship": false
+  }
+ ],
+ "dropped": [],
+ "last_cycle_opened": "2025-08-08",
+ "last_cycle_basis": "jobs.py history: New Grad 2026: Software Engineer first seen 2025-08-08 (Bellevue, Mountain View, San Francisco)",
+ "excluded_reason": null,
+ "no_sponsorship": false,
+ "jobs_page": "https://job-boards.greenhouse.io/databricks",
+ "jobs_spec": "gh:databricks",
+ "evidence": "gh:databricks full board (920) re-read 2026-11-10; both US Software Engineer New Grad (2027 Start) postings live via Greenhouse API (updated 2026-10-27). Req ids reused from 2023 so first_published is old; tracker first seen 2026-10-26. Infrastructure SWE needs 3+ yrs; London/EU new-grad roles non-US.",
+ "confidence": "high",
+ "checked": "2026-11-10"
 }

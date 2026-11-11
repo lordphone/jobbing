@@ -1,30 +1,21 @@
 {
- "company": "Meijer",
- "tier": 5,
- "checked": "2026-11-03",
- "status": "open",
- "postings": [
-  {
-   "title": "Software Engineer (AI)",
-   "url": "https://meijer.wd5.myworkdayjobs.com/Meijer/job/Grand-Rapids-MI/Software-Engineer_R000692154",
-   "location": "Grand Rapids, MI",
-   "opened": "2026-10-22",
-   "date_source": "tracker first seen (board shows Posted Today after repost)",
-   "deadline": "2026-11-05",
-   "grad_window": null,
-   "live_verified": "browser",
-   "level": "unlabeled",
-   "level_basis": "no years required; bachelor's in CS; 'Delivers assigned features and components, taking on broader ownership over time'",
-   "no_sponsorship": false
-  }
- ],
- "dropped": [],
- "last_cycle_opened": "2026-10-23",
- "last_cycle_basis": "Software Engineer I, AI first seen 2026-10-23 (Workday); earlier Entry Level Data Engineer 2024-11-15",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://meijer.wd5.myworkdayjobs.com/Meijer",
- "jobs_spec": "wd:meijer/wd5/Meijer",
- "evidence": "2026-11-03: R000692154 is back on the full Workday board (186) and loads with Apply, end date 2026-11-05; the 11-02 gone call was wrong or a repost. Entry-level AI SWE, no years asked. Changed from closed.",
- "confidence": "medium"
+  "company": "Meijer",
+  "tier": 5,
+  "checked": "2026-11-10",
+  "status": "closed",
+  "postings": [],
+  "dropped": [
+    {
+      "url": "https://meijer.wd5.myworkdayjobs.com/Meijer/job/Grand-Rapids-MI/Software-Engineer_R000692154",
+      "reason": "gone: browser page says the page you are looking for doesn't exist 2026-11-09; not on full Workday board (183)"
+    }
+  ],
+  "last_cycle_opened": "2026-10-23",
+  "last_cycle_basis": "Software Engineer I, AI first seen 2026-10-23 (Workday); earlier Entry Level Data Engineer 2024-11-15",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://meijer.wd5.myworkdayjobs.com/Meijer",
+  "jobs_spec": "wd:meijer/wd5/Meijer",
+  "evidence": "2026-11-10: Software Engineer I, AI R000692154 (first seen 2026-10-22) is not on the full Workday board (186) and detail says CLOSED (took down). Remaining tech roles: Principal Engineer, Senior security engineer, IT Intern 2027. Closed.",
+  "confidence": "medium"
 }

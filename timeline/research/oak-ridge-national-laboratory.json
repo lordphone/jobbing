@@ -1,16 +1,43 @@
 {
-  "company": "Oak Ridge National Laboratory (ORNL)",
-  "tier": 4,
-  "status": "excluded",
-  "last_cycle_opened": null,
-  "last_cycle_basis": "no tracker history found",
-  "excluded_reason": "clearance",
-  "no_sponsorship": true,
-  "jobs_page": "https://jobs.ornl.gov/search/?searchby=location&q=&locationsearch=&geolocation=",
-  "jobs_spec": null,
-  "dropped": [],
-  "evidence": "jobs.ornl.gov search 'software' read 2026-11-03: only entry-level software/ML role is AI Cyber Engineer (req 17230, MS + 1 yr): 'requires the ability to obtain and maintain a clearance from the Department of Energy', no visa sponsorship. Data Systems Software Engineer needs 2 yrs Linux systems experience; Agentic Workflows scientist needs 3 yrs; Full Stack Developer and HPC SWE 5+ yrs.",
-  "confidence": "medium",
-  "postings": [],
-  "checked": "2026-11-03"
+ "company": "Oak Ridge National Laboratory (ORNL)",
+ "tier": 4,
+ "status": "open",
+ "postings": [
+  {
+   "title": "Data Systems AI / ML Engineer",
+   "url": "https://jobs.ornl.gov/job/Oak-Ridge-Data-Systems-AI-ML-Engineer-TN-37830/1448818900/",
+   "location": "Oak Ridge, TN",
+   "opened": "2026-11-08",
+   "date_source": "page text (Date: Nov 8, 2026)",
+   "deadline": "2026-11-23",
+   "grad_window": null,
+   "live_verified": "browser",
+   "level": "unlabeled",
+   "level_basis": "'A BS degree with at least 2 years of relevant experience, or an MS degree with at least 1 year' ; 'Academic, research, and internship experience counts'; no clearance named, mentions 'Grow into a leadership role'",
+   "no_sponsorship": true
+  },
+  {
+   "title": "Data Systems Software Engineer",
+   "url": "https://jobs.ornl.gov/job/Oak-Ridge-Data-Systems-Software-Engineer-TN-37830/1413663100/",
+   "location": "Oak Ridge, TN",
+   "opened": "2026-11-03",
+   "date_source": "page text (Date: Nov 3, 2026)",
+   "deadline": "2026-11-17",
+   "grad_window": null,
+   "live_verified": "browser",
+   "level": "unlabeled",
+   "level_basis": "Level TP02; 'BS degree in computer science' and 'Two years of progressive systems engineering experience in a Linux environment'; duties are develop and operate data workflows, no lead or architect duties",
+   "no_sponsorship": true
+  }
+ ],
+ "last_cycle_opened": null,
+ "last_cycle_basis": "no tracker history found",
+ "excluded_reason": null,
+ "no_sponsorship": true,
+ "jobs_page": "https://jobs.ornl.gov/search/?searchby=location&q=&locationsearch=&geolocation=",
+ "jobs_spec": null,
+ "evidence": "2026-11-10 jobs.ornl.gov software search (3 pages) read and both postings reopened (Apply now present, validThrough 2026-11-23 and 2026-11-17). Two entry-level software roles, no clearance named (Tier 1 background only): Data Systems AI/ML Engineer (BS+2 or MS+1) and Data Systems Software Engineer (BS + 2 yrs); both say no visa sponsorship. AI Cyber Engineer needs DOE clearance, HPC SWE and Full Stack Developer need 5 yrs, left out.",
+ "confidence": "medium",
+ "dropped": [],
+ "checked": "2026-11-10"
 }

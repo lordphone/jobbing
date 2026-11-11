@@ -1,34 +1,33 @@
 {
- "company": "HelloFresh",
- "tier": 5,
- "status": "closed",
- "postings": [],
- "last_cycle_opened": null,
- "last_cycle_basis": "not found",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://job-boards.greenhouse.io/hellofresh",
- "jobs_spec": "gh:hellofresh",
- "evidence": "gh:hellofresh full board (380) read 2026-11-02. The four WMS Software Engineer/Developer postings counted 2026-11-01 (first published 2026-10-29) are gone: API 404 and greenhouse redirects to the board. Status changed open to closed. No new-grad program; other US tech roles are facilities or senior.",
- "confidence": "medium",
- "dropped": [
-  {
-   "url": "https://careers.hellofresh.com/global/en/job/8313385?gh_jid=8313385",
-   "reason": "gone: Greenhouse API 404, not in board list, job-boards redirect to /hellofresh?error=true"
-  },
-  {
-   "url": "https://careers.hellofresh.com/global/en/job/8334962?gh_jid=8334962",
-   "reason": "gone: Greenhouse API 404, not in board list, job-boards redirect to /hellofresh?error=true"
-  },
-  {
-   "url": "https://careers.hellofresh.com/global/en/job/8334705?gh_jid=8334705",
-   "reason": "gone: Greenhouse API 404, not in board list, job-boards redirect to /hellofresh?error=true"
-  },
-  {
-   "url": "https://careers.hellofresh.com/global/en/job/8313383?gh_jid=8313383",
-   "reason": "gone: Greenhouse API 404, not in board list, job-boards redirect to /hellofresh?error=true"
-  }
- ],
- "checked": "2026-11-02",
- "jobs_spec_basis": "saved board confirmed; board read 2026-11-02"
+  "company": "HelloFresh",
+  "tier": 5,
+  "status": "closed",
+  "postings": [],
+  "dropped": [
+    {
+      "url": "https://careers.hellofresh.com/global/en/job/8313385?gh_jid=8313385",
+      "reason": "gone: Greenhouse API 404, not in board list 2026-11-09"
+    },
+    {
+      "url": "https://careers.hellofresh.com/global/en/job/8334962?gh_jid=8334962",
+      "reason": "gone: Greenhouse API 404, not in board list 2026-11-09"
+    },
+    {
+      "url": "https://careers.hellofresh.com/global/en/job/8334705?gh_jid=8334705",
+      "reason": "gone: Greenhouse API 404, not in board list 2026-11-09"
+    },
+    {
+      "url": "https://careers.hellofresh.com/global/en/job/8313383?gh_jid=8313383",
+      "reason": "gone: Greenhouse API 404, not in board list 2026-11-09"
+    }
+  ],
+  "last_cycle_opened": null,
+  "last_cycle_basis": "none found",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://job-boards.greenhouse.io/hellofresh",
+  "jobs_spec": "gh:hellofresh",
+  "evidence": "gh:hellofresh full board (378) read 2026-11-09. The four WMS Software Engineer/Developer postings counted earlier (first published 2026-10-29) are still gone (API 404, not listed). Toronto software roles are Senior/Staff; IT Engineer Toronto is IT support; no entry-level US/Canada SWE.",
+  "confidence": "medium",
+  "checked": "2026-11-09"
 }

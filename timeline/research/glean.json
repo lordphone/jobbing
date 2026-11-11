@@ -1,70 +1,57 @@
 {
-  "company": "Glean",
-  "tier": 2,
-  "checked": "2026-11-03",
-  "postings": [
-    {
-      "title": "Machine Learning Engineer, Assistant Quality",
-      "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4711484005",
-      "location": "San Francisco, CA",
-      "opened": "2026-08-03",
-      "date_source": "greenhouse first_published",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "unlabeled",
-      "level_basis": "requires '2+ years of industry experience'; $180K-$205K; no lead duties",
-      "no_sponsorship": false
-    },
-    {
-      "title": "Software Engineer",
-      "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4746918005",
-      "location": "Mountain View, CA",
-      "opened": "2026-10-22",
-      "date_source": "greenhouse first_published",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "unlabeled",
-      "level_basis": "Minimum Requirements: Master's degree in CS or related field, no years of experience listed; $187K-$234K",
-      "no_sponsorship": false
-    },
-    {
-      "title": "Software Engineer",
-      "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4746919005",
-      "location": "Mountain View, CA",
-      "opened": "2026-10-22",
-      "date_source": "greenhouse first_published",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "unlabeled",
-      "level_basis": "Minimum Requirements: Master's degree in CS or related field, no years of experience listed; $187K-$234K",
-      "no_sponsorship": false
-    },
-    {
-      "title": "Software Engineer",
-      "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4746910005",
-      "location": "Mountain View, CA",
-      "opened": "2026-10-22",
-      "date_source": "greenhouse first_published",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "unlabeled",
-      "level_basis": "Master's degree and two (2) years of experience; $215K-$278.9K; no lead duties",
-      "no_sponsorship": false
-    }
-  ],
-  "dropped": [],
-  "excluded_reason": null,
-  "no_sponsorship": false,
-  "status": "open",
-  "last_cycle_opened": "2025-09-03",
-  "last_cycle_basis": "jobs.py history: Software Engineer (new grad, retitled) Palo Alto first seen 2025-09-07; tracker 2025-09-03",
-  "jobs_page": "https://job-boards.greenhouse.io/gleanwork",
-  "jobs_spec": "gh:gleanwork",
-  "jobs_spec_basis": "saved board confirmed; careers page uses Greenhouse gleanwork",
-  "evidence": "gh:gleanwork full board (128) read 2026-11-03: counted MLE Assistant Quality (2+ yrs) and three Mountain View Software Engineer reqs (Master's, 0-2 yrs), all live via API. Others ask 3-8+ yrs or mentoring; Developer Productivity (2+ yrs, 2025 req) not counted.",
-  "confidence": "medium"
+ "company": "Glean",
+ "tier": 2,
+ "status": "open",
+ "postings": [
+  {
+   "title": "Machine Learning Engineer, Assistant Quality",
+   "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4711484005",
+   "location": "San Francisco, CA",
+   "opened": "2026-08-03",
+   "date_source": "greenhouse first_published",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "api",
+   "level": "unlabeled",
+   "level_basis": "requires '2+ years of industry experience'; $180K-$205K; no lead duties",
+   "no_sponsorship": false
+  },
+  {
+   "title": "Software Engineer, Developer Productivity",
+   "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4614706005",
+   "location": "Mountain View, CA",
+   "opened": "2025-10-02",
+   "date_source": "greenhouse first_published",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "api",
+   "level": "unlabeled",
+   "level_basis": "requires '2+ years of relevant full time work experience'; $140K-$220K",
+   "no_sponsorship": false
+  }
+ ],
+ "dropped": [
+  {
+   "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4746918005",
+   "reason": "gone: Greenhouse API returns 404 and the page redirects to the board list"
+  },
+  {
+   "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4746919005",
+   "reason": "gone: Greenhouse API returns 404 and the board no longer lists it"
+  },
+  {
+   "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4746910005",
+   "reason": "gone: Greenhouse API returns 404 and the board no longer lists it"
+  }
+ ],
+ "last_cycle_opened": "2025-09-03",
+ "last_cycle_basis": "jobs.py history: Software Engineer (new grad, retitled) Palo Alto first seen 2025-09-07; tracker 2025-09-03",
+ "jobs_page": "https://job-boards.greenhouse.io/gleanwork",
+ "jobs_spec": "gh:gleanwork",
+ "jobs_spec_basis": "saved board confirmed; careers page uses Greenhouse gleanwork",
+ "evidence": "gh:gleanwork full board (125) read and screened 2026-11-10. Counted MLE Assistant Quality and Developer Productivity (both 2+ yrs, live via API). Others ask 3 to 8+ yrs; MLE Search Quality (2+ yrs, evergreen, mentoring duty) left out.",
+ "confidence": "medium",
+ "checked": "2026-11-10",
+ "excluded_reason": null,
+ "no_sponsorship": false
 }

@@ -1,56 +1,74 @@
 {
- "company": "PNC Financial Services",
- "tier": 5,
- "status": "open",
- "postings": [
-  {
-   "title": "Technology Development Program Analyst/Associate",
-   "url": "https://pnc.wd5.myworkdayjobs.com/External/job/PA---Pittsburgh-15222/Technology-Development-Program-Analyst-Associate_R231442-1",
-   "location": "Pittsburgh, PA; Phoenix, AZ; Denver, CO; Birmingham, AL; Dallas, TX; Cleveland, OH",
-   "opened": "2026-08-05",
-   "date_source": "workday startDate",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "new-grad title",
-   "level_basis": null,
-   "no_sponsorship": true
-  },
-  {
-   "title": "Software Engineer - Data & Automation",
-   "url": "https://pnc.wd5.myworkdayjobs.com/External/job/PA---Pittsburgh/Software-Engineer---Data---Automation_R235661-1",
-   "location": "Pittsburgh, PA; Strongsville, OH; Dallas, TX",
-   "opened": "2026-10-26",
-   "date_source": "workday startDate",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "unlabeled",
-   "level_basis": "Roles at this level typically require a university / college degree, with 2+ years of relevant professional experience; $75,000.00 – $137,500.00",
-   "no_sponsorship": true
-  },
-  {
-   "title": "Software Engineer- AI Agents / Generative AI",
-   "url": "https://pnc.wd5.myworkdayjobs.com/External/job/OH---Strongsville/Software-Engineer--AI-Agents---Generative-AI_R239971-1",
-   "location": "Strongsville, OH; Pittsburgh, PA",
-   "opened": "2026-11-02",
-   "date_source": "workday startDate",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "unlabeled",
-   "level_basis": "Roles at this level typically require a university / college degree, with 2+ years of relevant professional experience",
-   "no_sponsorship": true
-  }
- ],
- "last_cycle_opened": "2025-11-04",
- "last_cycle_basis": "tracker first seen: 'Technology Development Program' 2025-11-04 (R196707)",
- "excluded_reason": null,
- "no_sponsorship": true,
- "jobs_page": "https://pnc.wd5.myworkdayjobs.com/External",
- "jobs_spec": "wd:pnc/wd5/External",
- "evidence": "Workday board (300 listed) 2026-11-02; detail shows TDP Analyst/Associate (recent grads) and Software Engineer - Data & Automation (2+ yrs) both live, plus new AI Agents SWE (2+ yrs). All say no visa sponsorship. Other software titles Sr/Lead/Principal.",
- "confidence": "medium",
- "checked": "2026-11-02",
- "dropped": []
+  "company": "PNC Financial Services",
+  "tier": 5,
+  "status": "open",
+  "postings": [
+    {
+      "title": "Software Engineer (Python, APIs, OCP/Kubernetes, Nvidia GPUs)",
+      "url": "https://pnc.wd5.myworkdayjobs.com/External/job/PA---Pittsburgh-15219/Software-Engineer--Python--APIs--OCP-Kubernetes--Nvidia-GPUs-_R240018-1",
+      "location": "Pittsburgh, PA; Birmingham, AL; Strongsville, OH; Dallas, TX",
+      "opened": "2026-11-04",
+      "date_source": "workday startDate",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "Roles at this level typically require a degree with 2+ years of relevant professional experience",
+      "no_sponsorship": true
+    },
+    {
+      "title": "Artificial Intelligence Software Engineer",
+      "url": "https://pnc.wd5.myworkdayjobs.com/External/job/PA---Pittsburgh-15222/Artificial-Intelligence-Software-Engineer_R240296-1",
+      "location": "Pittsburgh, PA; Denver, CO; Strongsville, OH; Birmingham, AL; Dallas, TX",
+      "opened": "2026-11-06",
+      "date_source": "workday startDate",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "Roles at this level typically require a degree with 2+ years of relevant professional experience",
+      "no_sponsorship": true
+    },
+    {
+      "title": "Software Engineer - AI",
+      "url": "https://pnc.wd5.myworkdayjobs.com/External/job/PA---Pittsburgh-15222/Software-Engineer---AI_R240299-1",
+      "location": "Pittsburgh, PA; Denver, CO; Strongsville, OH; Birmingham, AL; Dallas, TX",
+      "opened": "2026-11-06",
+      "date_source": "workday startDate",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "Roles at this level typically require a degree with 2+ years of relevant professional experience",
+      "no_sponsorship": true
+    },
+    {
+      "title": "Software Engineer - AI Agents / Generative AI",
+      "url": "https://pnc.wd5.myworkdayjobs.com/External/job/PA---Pittsburgh-15222/Software-Engineer---AI-Agents---Generative-AI_R240298-1",
+      "location": "Pittsburgh, PA; Denver, CO; Strongsville, OH; Birmingham, AL; Dallas, TX",
+      "opened": "2026-11-06",
+      "date_source": "workday startDate",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "Roles at this level typically require a degree with 2+ years of relevant professional experience",
+      "no_sponsorship": true
+    }
+  ],
+  "dropped": [
+    {
+      "url": "https://pnc.wd5.myworkdayjobs.com/External/job/PA---Pittsburgh-15222/Technology-Development-Program-Analyst-Associate_R231442-1",
+      "reason": "gone: not in the 1360-row Workday board or search API for R231442 on 2026-11-09, posting API returns 403 while live postings return 200"
+    }
+  ],
+  "last_cycle_opened": "2025-11-04",
+  "last_cycle_basis": "tracker first seen: 'Technology Development Program' 2025-11-04 (R196707)",
+  "excluded_reason": null,
+  "no_sponsorship": true,
+  "jobs_page": "https://pnc.wd5.myworkdayjobs.com/External",
+  "jobs_spec": "wd:pnc/wd5/External",
+  "evidence": "Workday board and search API read 2026-11-09: four SWE/AI postings (2+ yrs, degree) live via API, each says no visa sponsorship. TDP Analyst/Associate R231442 not in board or search, detail lookup failed.",
+  "confidence": "medium",
+  "checked": "2026-11-09"
 }

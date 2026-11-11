@@ -1,17 +1,21 @@
 {
  "company": "Howmet Aerospace",
  "tier": 5,
- "status": "excluded",
- "postings": [],
- "dropped": [],
+ "status": "no_program_found",
  "last_cycle_opened": null,
- "last_cycle_basis": "none found",
- "excluded_reason": "us person / itar",
- "no_sponsorship": false,
+ "last_cycle_basis": "none found; tracker history shows only Product Engineer, ML Engineer, Data Scientist and a 2027 Manufacturing Data Analyst program, no new-grad SWE",
  "jobs_page": "https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs",
  "jobs_spec": "oracle:fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/CX_1",
- "evidence": "Oracle board (783) re-read 2026-11-02: only entry-priced US software posting, Software Developer Big Lake MN (posted 2026-11-02), says it is subject to ITAR requiring a U.S. person and that visa sponsorship is not available. Cloud & AI Engineer needs 3+ yrs and US person; AI Engineer Pittsburgh needs 5 yrs.",
+ "dropped": [
+  {
+   "url": "https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs",
+   "reason": "gone: Software Developer (Big Lake MN) cited for ITAR on 2026-11-06 is no longer on the board, so no current quote supports excluded"
+  }
+ ],
+ "evidence": "Oracle full board (792) read 2026-11-09: no software developer posting remains. Data Engineer asks 3+ yrs, Cloud & AI Engineer 3+; 2027 Engineer Training Program and Manufacturing Engineer are mechanical/manufacturing. Earlier Software Developer ITAR posting is gone, so excluded no longer supported.",
  "confidence": "medium",
- "jobs_spec_basis": "saved board confirmed; Howmet careers Apply links go to the Oracle CX_1 site",
- "checked": "2026-11-02"
+ "checked": "2026-11-09",
+ "postings": [],
+ "excluded_reason": null,
+ "no_sponsorship": false
 }

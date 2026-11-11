@@ -1,16 +1,30 @@
 {
   "company": "Deloitte",
   "tier": 5,
-  "checked": "2026-11-03",
-  "status": "closed",
-  "postings": [],
-  "dropped": [],
+  "status": "open",
   "last_cycle_opened": "2025-08",
-  "last_cycle_basis": "tracker_last_cycle 2025-08 (Consultative Offerings / Software Engineering Analyst postings, apply.deloitte.com)",
-  "excluded_reason": "clearance",
-  "no_sponsorship": true,
+  "last_cycle_basis": "tracker_last_cycle 2025-08 (Software Engineering Analyst postings, apply.deloitte.com)",
+  "excluded_reason": null,
+  "no_sponsorship": false,
   "jobs_page": "https://apply.deloitte.com/en_US/careers/SearchJobs",
   "jobs_spec": null,
-  "evidence": "apply.deloitte.com searches run in browser 2026-11-03 (software, AI, data, analyst queries). Earlier GPS Analyst software/AI postings are gone. Remaining SWE roles are II/III; Palantir Associate FDE needs 2+ yrs, Palantir experience and clearance ability.",
-  "confidence": "medium"
+  "evidence": "apply.deloitte.com software engineer search (358 jobs) read in browser 2026-11-10 (300+ listed titles screened). Junior Full Stack Java Developer 372647 still listed and live (datePosted 2026-10-22, validThrough 2027-01-15), counted as borderline (3+ yrs, Junior title). Software Engineer II/III, Lead and Associate FDEs left out (2+ yrs, clearance or mentor duties).",
+  "confidence": "medium",
+  "checked": "2026-11-10",
+  "postings": [
+    {
+      "title": "Junior Full Stack Java Developer",
+      "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Junior-Full-Stack-Java-Developer/372647",
+      "location": "Las Vegas, NV; Carson City, NV",
+      "opened": "2026-10-22",
+      "date_source": "page text (JSON-LD datePosted)",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "browser",
+      "level": "new-grad title",
+      "level_basis": "'Junior' in the title; posting asks 3+ yrs Java and names internal level Project Software Engineer II, so borderline; years do not disqualify a Junior title",
+      "no_sponsorship": false
+    }
+  ],
+  "dropped": []
 }

@@ -1,5 +1,5 @@
 {
- "checked": "2026-11-03",
+ "checked": "2026-11-10",
  "postings": [],
  "dropped": [],
  "last_cycle_opened": null,
@@ -11,6 +11,7 @@
  "tier": 5,
  "status": "no_program_found",
  "jobs_page": "https://jobs.ajg.com/ajg-programs",
- "evidence": "2026-11-03: jobs.ajg.com Jibe API re-read (771 jobs, software/engineer/developer/graduate searches): no entry US software roles; software roles are Senior/Lead/Director or AI analyst; programs page (REACH, Achieve, INVEST, GCAP) has none for SWE. No entry SWE.",
- "confidence": "high"
+ "evidence": "Re-read 2026-11-10, unchanged from 2026-11-09. jobs.ajg.com Jibe API (583 US jobs) read 2026-11-09: tech roles are Senior/Lead/Director/Architect or contract; REACH 2027 is reinsurance broking/cat risk analysis; internships only otherwise. No entry SWE.",
+ "confidence": "high",
+ "jobs_spec_basis": "jobs.ajg.com is a Jibe board with a public /api/jobs endpoint; no jobs.py spec"
 }

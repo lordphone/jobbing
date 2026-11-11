@@ -1,36 +1,31 @@
 {
-  "company": "X",
-  "tier": 4,
-  "status": "open",
-  "postings": [
-    {
-      "title": "Software Engineer, Ads Product",
-      "url": "https://job-boards.greenhouse.io/xai/jobs/5152408007",
-      "location": "Palo Alto, CA",
-      "opened": "2026-06-01",
-      "date_source": "greenhouse first_published",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "unlabeled",
-      "level_basis": "'early-career engineers can take on real ownership'; no years required; $150,000-$350,000",
-      "no_sponsorship": false
-    }
-  ],
-  "last_cycle_basis": "none found; no new-grad-labeled SWE posting on the xAI/X Greenhouse board in tracker history",
-  "jobs_page": "https://job-boards.greenhouse.io/xai",
-  "jobs_spec": "gh:xai",
-  "evidence": "gh:xai full board (300) screened 2026-11-03. Ads Product SWE live and says early-career engineers, no years ask. Evals SWE now requires 3+ yrs and dropped its new-grad wording. Other SWE roles ask 2-7 yrs, senior pay, or non-US; some state no years but $180K+.",
-  "confidence": "medium",
-  "checked": "2026-11-03",
-  "dropped": [
-    {
-      "url": "https://job-boards.greenhouse.io/xai/jobs/5188230007",
-      "reason": "ruled out: posting now requires '3+ years of experience actively writing code' and no longer says 'open to all levels from new grads'"
-    }
-  ],
-  "excluded_reason": null,
-  "no_sponsorship": false,
-  "last_cycle_opened": null,
-  "jobs_spec_basis": "board_flag none; gh:xai careers Apply links, confirmed saved board"
+ "company": "X",
+ "tier": 4,
+ "status": "open",
+ "postings": [
+  {
+   "title": "Software Engineer, Ads Product",
+   "url": "https://job-boards.greenhouse.io/xai/jobs/5152408007",
+   "location": "Palo Alto, CA",
+   "opened": "2026-06-01",
+   "date_source": "greenhouse first_published",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "api",
+   "level": "unlabeled",
+   "level_basis": "'early-career engineers can take on real ownership'; requires 1+ years incl. internships/projects; $140,000-$225,000",
+   "no_sponsorship": false
+  }
+ ],
+ "last_cycle_opened": null,
+ "last_cycle_basis": "none found; no new-grad-labeled SWE posting on the xAI/X Greenhouse board in tracker history",
+ "jobs_page": "https://job-boards.greenhouse.io/xai",
+ "jobs_spec": "gh:xai",
+ "evidence": "gh:xai full board (297) screened 2026-11-10. Ads Product SWE (Palo Alto) live, early-career wording, 1+ yrs incl. projects. Not counted: Kernels/Linux Kernel/Training-Inference C++ (specialist), Grok/Imagine/Voice Product, Network C++ (2+ yrs professional), Data Eng/Data Center 3+.",
+ "confidence": "medium",
+ "checked": "2026-11-10",
+ "dropped": [],
+ "excluded_reason": null,
+ "no_sponsorship": false,
+ "jobs_spec_basis": "saved gh:xai board is the careers page board; read in full"
 }

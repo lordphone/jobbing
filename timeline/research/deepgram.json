@@ -1,6 +1,7 @@
 {
  "company": "Deepgram",
  "tier": 4,
+ "checked": "2026-11-10",
  "status": "open",
  "postings": [
   {
@@ -13,32 +14,35 @@
    "grad_window": null,
    "live_verified": "api",
    "level": "unlabeled",
-   "level_basis": "no years minimum; backend experience via 'internships, co-ops, your first years in industry'; senior FDE reviews your work",
+   "level_basis": "no years minimum; backend experience via 'internships, co-ops, your first years in industry'; a senior FDE reviews your work",
    "no_sponsorship": false
   },
   {
-   "title": "People AI & Automation Engineer",
-   "url": "https://jobs.ashbyhq.com/deepgram/bf8ea79f-f380-467e-8349-ea1ea8281316",
-   "location": "Remote (US)",
-   "opened": "2026-09-11",
+   "title": "Software Engineer - Applied AI",
+   "url": "https://jobs.ashbyhq.com/deepgram/3c9a9729-7ff1-49e3-a388-f108745e4b41",
+   "location": "San Francisco, CA",
+   "opened": "2026-11-04",
    "date_source": "ashby publishedAt",
    "deadline": null,
    "grad_window": null,
    "live_verified": "api",
    "level": "unlabeled",
-   "level_basis": "'looking for an early-career engineer' to build AI agents, automation and internal tools; People Ops focus",
+   "level_basis": "'Typically 2+ years of engineering experience, or equivalent demonstrated experience'; no leadership duties; $173.8K-$212.4K",
    "no_sponsorship": false
   }
  ],
+ "dropped": [
+  {
+   "url": "https://jobs.ashbyhq.com/deepgram/bf8ea79f-f380-467e-8349-ea1ea8281316",
+   "reason": "gone: not on ashby board and page returns HTTP 404"
+  }
+ ],
+ "last_cycle_opened": null,
  "last_cycle_basis": "jobs.py history 'deepgram': only 2026-08/09 postings, none in the 2025-07 to 2026-01 window",
- "jobs_page": "https://jobs.ashbyhq.com/deepgram",
- "jobs_spec": "ashby:deepgram",
- "jobs_spec_basis": "unflagged; reread full Ashby board",
- "evidence": "ashby:deepgram full board (74) read 2026-11-03: FDE Strategic Accounts (no years ask, internships count) and early-career People AI engineer both still listed via API, kept as unlabeled. Backend 3+, MLOps 4+, billing 5+ yrs; others senior/staff or non-SWE.",
- "confidence": "medium",
- "checked": "2026-11-03",
- "dropped": [],
  "excluded_reason": null,
  "no_sponsorship": false,
- "last_cycle_opened": null
+ "jobs_page": "https://jobs.ashbyhq.com/deepgram",
+ "jobs_spec": "ashby:deepgram",
+ "evidence": "ashby:deepgram full board (66) read 2026-11-10. FDE (SF/NYC) and Software Engineer - Applied AI (SF, 2026-11-04, typically 2+ yrs) counted unlabeled. Backend 3+, MLOps 4+, others specialized or customer success.",
+ "confidence": "medium"
 }

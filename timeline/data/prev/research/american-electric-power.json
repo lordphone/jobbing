@@ -1,21 +1,16 @@
 {
- "company": "American Electric Power",
- "tier": 5,
- "checked": "2026-11-02",
- "status": "closed",
- "postings": [],
- "dropped": [
-  {
-   "url": "https://aep.wd1.myworkdayjobs.com/AEPCareerSite/job/New-Albany-OH/TSOE-Tools---Analytics-Engineer_R19939",
-   "reason": "gone: not on full board; API detail returns 403 permission denied while live postings return 200; deadline 2026-10-31 passed"
-  }
- ],
- "last_cycle_opened": null,
- "last_cycle_basis": "no tracker or company source found",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://aep.wd1.myworkdayjobs.com/AEPCareerSite",
- "jobs_spec": "wd:aep/wd1/AEPCareerSite",
- "evidence": "Workday board (261, full) read 2026-11-02: no software roles at entry level (power, civil, plant engineers or senior). TSOE Tools & Analytics Engineer R19939 (end 2026-10-31) is off the board and its API returns permission denied (live postings return 200), so closed.",
- "confidence": "medium"
+  "checked": "2026-11-09",
+  "dropped": [],
+  "postings": [],
+  "no_sponsorship": false,
+  "excluded_reason": null,
+  "company": "American Electric Power",
+  "tier": 5,
+  "status": "no_program_found",
+  "last_cycle_opened": null,
+  "last_cycle_basis": "no tracker or company source found",
+  "jobs_page": "https://aep.wd1.myworkdayjobs.com/AEPCareerSite",
+  "jobs_spec": "wd:aep/wd1/AEPCareerSite",
+  "evidence": "Workday full board (240) read 2026-11-09: no entry-level software roles. TSOE Tools & Analytics Engineer (New Albany, entry-level, ABET engineering degree, transmission ratings tooling, closes 2026-11-20) is a power-engineering role, not counted. Others are senior/manager tech roles and interns.",
+  "confidence": "high"
 }

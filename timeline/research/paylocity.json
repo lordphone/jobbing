@@ -1,21 +1,25 @@
 {
- "company": "Paylocity",
- "tier": 5,
- "status": "closed",
- "dropped": [
-  {
-   "url": "https://www.paylocity.com/company/careers/all-listings.job.49063/",
-   "reason": "gone: Paylocity's recruiting system (2000recruiting.paylocity.com/Recruiting/Jobs/Details/49063) says 'job does not exist or is not currently active' and it is absent from the 235-job company list; the marketing page is bot-blocked over HTTP"
-  }
- ],
- "last_cycle_opened": null,
- "last_cycle_basis": "No dated new-grad posting found; a Handshake listing for an Associate Software Engineer New College Grad Program is undated.",
- "jobs_page": "https://www.paylocity.com/company/careers/all-listings/",
- "jobs_spec": null,
- "evidence": "Read Paylocity's recruiting-system list (2000recruiting.paylocity.com, 235 jobs) 2026-11-03 because the marketing page is bot-blocked and the browser pane had no free tab. Associate Machine Learning Engineer (49063, seen live 2026-11-02) is now gone. Other US engineering roles are Manager/Staff/Principal, interns or Programmer I - Custom Client Reports (Operations SQL/Crystal report writing, not SWE, left out); entry SWE roles are Guadalajara only.",
- "confidence": "low",
- "checked": "2026-11-03",
- "postings": [],
- "excluded_reason": null,
- "no_sponsorship": false
+  "company": "Paylocity",
+  "tier": 5,
+  "checked": "2026-11-10",
+  "status": "closed",
+  "postings": [],
+  "dropped": [
+    {
+      "url": "https://www.paylocity.com/company/careers/all-listings.job.49063/",
+      "reason": "gone: 2000recruiting.paylocity.com Details/49063 says job does not exist or is not currently active"
+    },
+    {
+      "url": "https://2000recruiting.paylocity.com/Recruiting/Jobs/Details/47607",
+      "reason": "gone: Details/47607 says job does not exist or is not currently active"
+    }
+  ],
+  "last_cycle_opened": null,
+  "last_cycle_basis": "No dated new-grad posting found; a Handshake listing for an Associate Software Engineer New College Grad Program is undated.",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://www.paylocity.com/company/careers/all-listings/",
+  "jobs_spec": null,
+  "evidence": "Browser 2026-11-10: paged all-listings (221 of 233 rows read). US engineering: Programmer I custom client reports (operations), ML manager/staff, interns (Rochester). SWE rows are Guadalajara, Bengaluru or Czech Republic. No entry-level US SWE; no new-grad track.",
+  "confidence": "medium"
 }

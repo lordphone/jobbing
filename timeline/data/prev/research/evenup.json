@@ -1,6 +1,7 @@
 {
   "company": "EvenUp",
   "tier": 4,
+  "checked": "2026-11-09",
   "status": "open",
   "postings": [
     {
@@ -24,8 +25,6 @@
   "no_sponsorship": false,
   "jobs_page": "https://jobs.ashbyhq.com/evenup",
   "jobs_spec": null,
-  "jobs_spec_basis": "ashby:evenup REST API returns not found; board read via Ashby graphql (non-user-graphql) instead",
-  "evidence": "Ashby board (53) read via graphql 2026-11-02; MLE (Oct 21) listed, no years asked, BS/MS/PhD, counted unlabeled. SWE New Products 5-10+ yrs, Backend/Frontend 3-5+ yrs, DocGen mentors teammates, rest Senior/Staff.",
-  "confidence": "medium",
-  "checked": "2026-11-02"
+  "evidence": "Ashby board (50) read via graphql 2026-11-09 (jobs.py ashby:evenup returns not found). MLE (opened Oct 21) live, no years asked. Frontend Growth & Agents 5+ yrs; other backend/SWE roles 3-10+ yrs, Senior/Staff or non-SWE.",
+  "confidence": "high"
 }

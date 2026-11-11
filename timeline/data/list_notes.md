@@ -1,18 +1,9 @@
-- Added Nexthop.ai (tier 4, chips, hardware & infrastructure): posts Software Engineer New Grad in Santa Clara and Burnaby, BC.
-- Added Chalk (tier 4, enterprise software & security): posted Software Engineer New Grad in San Francisco and New York.
-- Added Gumloop (tier 4, AI labs & AI-first): posts Software Engineer roles in San Francisco and Vancouver.
-- Added Aviatrix (tier 4, enterprise software & security): posted MTS – Software Development and Software Engineer in Urbana / Champaign, IL.
-- Added Endeavor AI (tier 4, AI labs & AI-first): posts Forward Deployed Engineer (new grad 2027) in Chicago.
-- Added BRM (tier 4, enterprise software & security): posted Entry Level Software Engineer in San Francisco.
-- Added Da Vinci (Da Vinci Derivatives) (tier 4, quant / trading): posted Graduate C++ Software Engineer in Miami.
-- Added Demiurge Studios (tier 4, consumer, media, gaming & retail tech): posts Associate Software Engineer each cycle (2027 remote US).
-- Added Versaterm (tier 5, enterprise software & security): posted Software Engineer I in Vancouver and Mesa, AZ.
-- Added Bombora (tier 5, enterprise software & security): posted Software Engineer I and Data Engineer I in Reno and New York.
-- Added Hyve Solutions (tier 5, chips, hardware & infrastructure): posted Software Engineer New Grad in Fremont, CA on its own Workday site.
-- Added Pentair (tier 5, traditional companies): posts a 2027 Engineering Leadership Development Program – Computer Science track.
-- Added Bio-Techne (tier 5, traditional companies): posted Software Engineer and Associate Web Developer.
-- Added Alliant Energy (tier 5, traditional companies): posted Enterprise Application Developer 1 in Madison, WI.
-- Added Frost Bank (tier 5, banks, payments & financial data): posted Engineer 1 - AI in San Antonio.
-- Added overrides mapping tracker names to existing entries: TD Securities → TD Bank, Mitsubishi UFG → MUFG, Banco Bilbao Vizcaya Argentaria → BBVA, Conde Nast → Condé Nast, QTS → QTS Data Centers, Varian → Siemens Healthineers (posts on its Workday); plus endeavorai com, da vinci, nexthop ai, frost for the new entries.
-- Added 4 names to skip_tracker_names.json: University of Maine System, SDSU Research Foundation (universities), Lilt (AI-training contractor roles only), Osmo (sensory panelist and senior roles only).
-- Left Dyna Robotics, Deluxe, Axtria, Via, Metron, Black Cape, Frontier Technology, Anima, Harbor and the rest for a later run: operator, analyst, data-only, UK-only or likely cleared roles so far.
+- Added 7 AI startups (tier 4, AI labs & AI-first), each with a live new-grad software posting per the trackers: Natoma (New Grad SWE, Boston), Julius AI (New Grad SWE, SF), FlexAI (New Grad SWE, San Jose), Nuance Labs (New Grad MTS, Seattle), Relling (New Grad Robotics SWE, SF), Ande (Early Career SWE, NYC), Composio (Fullstack Engineer, SF).
+- Added 3 to tier 5, consulting & IT services: RoviSys (Entry Level Engineer/Developer 2027, incl. remote, iCIMS), NewRocket (AI Engineer Graduate Level, US remote, Greenhouse), Atomic Object (Software Developer Accelerator, Greenhouse).
+- Added 3 to tier 5, enterprise software: Constant Contact (Software Engineering Development Program, Waltham), Mirantis (Software Development Engineer, US remote, SmartRecruiters), iPipeline (Associate SDE, Emerging Professionals, iCIMS).
+- Added 3 to tier 5, banks, payments & financial data: CSI (Computer Services, Inc.) (Software Engineer I, Workday), Old Republic Title (Associate Developer, Workday), Brown & Brown Insurance (Software Engineer / Junior Developer, Workday).
+- Override SambaNova -> SambaNova Systems, Anysphere -> Cursor (same companies under another name), CSI -> CSI (Computer Services, Inc.).
+- Override the tracker's UUID-named company -> Shield AI: its go.vansh.nyc links resolve to jobs.ashbyhq.com/shield.
+- Added 5 names to skip_tracker_names.json: Raytheon Technologies (same as the skipped RTX / Raytheon), the cleared Fort Meade / Annapolis Junction shops GliaCell Technologies, Peterson Technologies and Intelliforce-IT Solutions Group, and Auburn University.
+- Rebuilt the tracker cache in $TMPDIR: the macOS temp cleaner had removed the clones' HEAD and config files, so git no longer saw them as repositories.
+- Still unjudged for later runs: EAi Technologies, Dark Wolf Solutions, Abacus Insights, Pure, Vigil Labs, Frontier Technology, Aerotech, Collinear AI, Eagle Wireless, Marlabs, Prime Controls, Techstra Solutions, Hardin Design, Innovative Defense Technologies, Built Technologies, Interdigital, Comscore, Realm, Cylake, Corgi, Rothera and others. No renames, merges, removals or tier moves.

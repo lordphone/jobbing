@@ -1,17 +1,17 @@
 {
   "company": "UBS",
   "tier": 5,
-  "checked": "2026-11-02",
-  "status": "closed",
+  "status": "not_yet",
   "postings": [],
   "dropped": [],
   "last_cycle_opened": null,
-  "last_cycle_basis": "UBS says US and Canada Graduate Talent Program applications typically open in September (graduate-talent-program page); no tracker history hit for UBS.",
+  "last_cycle_basis": "UBS says US and Canada Graduate Talent Program applications typically open in September (graduate-talent-program page); no tracker history hit for a UBS new-grad SWE.",
   "excluded_reason": null,
   "no_sponsorship": false,
   "jobs_page": "https://jobs.ubs.com",
   "jobs_spec": null,
-  "evidence": "Browser pane 2026-11-02, jobs.ubs.com graduate board (84) keyword 'technology': 2027 GTP tech/SWE roles are Zurich only; US shows Weehawken Group Data Management GTP (not SWE) and Nashville intern. Prior run saw Raleigh 2027 GTP Technology (349412) expired, so closed.",
+  "jobs_spec_basis": "early-careers page Search and apply goes to jobs.ubs.com graduate board siteid=5131 (BrassRing, no API); needs a browser",
+  "evidence": "Browser read of the full graduate board (84 results) 2026-11-09: tech graduate roles (Software Engineer, AI Engineer, IT BA) are Zurich only; only US item is a Nashville wealth internship; Toronto has banking roles only. No US/Canada SWE, no this-cycle posting seen to close. Changed from closed.",
   "confidence": "medium",
-  "jobs_spec_basis": "jobs.ubs.com graduate board siteid=5176 is a BrassRing site with no API; read in browser pane"
+  "checked": "2026-11-09"
 }

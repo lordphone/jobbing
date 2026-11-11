@@ -1,21 +1,21 @@
 {
  "company": "Nasdaq",
  "tier": 4,
- "checked": "2026-11-02",
  "status": "closed",
- "postings": [],
  "dropped": [
   {
    "url": "https://nasdaq.wd1.myworkdayjobs.com/Global_External_Site/job/USA---Atlanta---Georgia/Analyst---Software-Developer_R0025662",
-   "reason": "gone: absent from full Workday board (161) 2026-11-02"
+   "reason": "gone: absent from the full Workday board (153) 2026-11-09"
   }
  ],
  "last_cycle_opened": "2026-02-05",
- "last_cycle_basis": "tracker history: 'Graduate Software Engineer' (Toronto, ON) first seen 2026-02-05; no US new-grad SWE posting found in 2025-07..2026-01",
+ "last_cycle_basis": "tracker history: Graduate Software Engineer (Toronto, ON) first seen 2026-02-05; no US new-grad SWE in 2025-07..2026-01",
  "excluded_reason": null,
- "no_sponsorship": true,
+ "no_sponsorship": false,
  "jobs_page": "https://nasdaq.wd1.myworkdayjobs.com/Global_External_Site",
  "jobs_spec": "wd:nasdaq/wd1/Global_External_Site",
- "evidence": "Workday full board (161) read 2026-11-02. Atlanta Analyst - Software Developer (R0025662, this-cycle) still absent from board (detail lookup failed, not confirmed by page). Philadelphia Data SWE (2+ yrs but body says Senior Software Developer, no sponsorship), Boston SWE (2-4 yrs), Toronto (3-10 yrs), NYC AI/DevOps not counted.",
- "confidence": "medium"
+ "evidence": "Workday board 2026-11-09 (153, full): Vilnius Junior SWE and Toronto Software Developer Specialist (6+ yrs Java) are not qualifying. Philadelphia Data Software Engineer is described as Senior Software Developer, 2+ yrs, no sponsorship, so left out. Atlanta Analyst - Software Developer remains gone. No entry-level SWE live in US/Toronto.",
+ "confidence": "medium",
+ "postings": [],
+ "checked": "2026-11-09"
 }

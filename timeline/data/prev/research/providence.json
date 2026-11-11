@@ -1,31 +1,22 @@
 {
-  "company": "Providence",
-  "tier": 5,
-  "status": "open",
-  "postings": [
-    {
-      "title": "Data Engineer I IS - Remote",
-      "url": "https://evac.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/456122",
-      "location": "Napa, CA; Seattle, WA; Redmond, WA; Portland, OR; Irvine, CA; Lubbock, TX",
-      "opened": "2026-09-24",
-      "date_source": "oracle cloud posted date",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "unlabeled",
-      "level_basis": "Data Engineer I title; required: bachelor's in CS/Engineering and 1 or more year of related experience. Borderline: text also mentions mentoring junior engineers",
-      "no_sponsorship": false
-    }
-  ],
-  "dropped": [],
-  "last_cycle_opened": "2025-09-23",
-  "last_cycle_basis": "tracker first seen 2025-09-23: Data Software Engineer 1 - Enterprise Information Services (evac.fa.us2.oraclecloud.com CX_2 job 388647)",
-  "excluded_reason": null,
-  "no_sponsorship": false,
-  "jobs_page": "https://providence.jobs/jobs/?q=software+engineer",
-  "jobs_spec": "oracle:evac.fa.us2.oraclecloud.com/CX_1001",
-  "evidence": "Oracle board (2141, full) and detail read 2026-11-02: Data Engineer I IS - Remote still live, posted 2026-09-24, 1+ yr required, mentoring-juniors line noted (borderline, kept). No other entry-level software roles; rest is Senior or facilities.",
-  "confidence": "medium",
-  "checked": "2026-11-02",
-  "jobs_spec_basis": "saved board confirmed; Oracle CX_1001 lists Providence postings"
+ "company": "Providence",
+ "tier": 5,
+ "status": "closed",
+ "postings": [],
+ "dropped": [
+  {
+   "url": "https://evac.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/456122",
+   "reason": "gone: Data Engineer I IS (posted 2026-09-24) NOT ON THE BOARD per detail, absent from list, and the Oracle REST requisition-details and keyword search return nothing; the posting page is JS-only and showed no job"
+  }
+ ],
+ "last_cycle_opened": "2025-09-23",
+ "last_cycle_basis": "tracker first seen 2025-09-23: Data Software Engineer 1 - Enterprise Information Services (evac.fa.us2.oraclecloud.com CX_2 job 388647)",
+ "jobs_page": "https://providence.jobs/jobs/?q=software+engineer",
+ "jobs_spec": "oracle:evac.fa.us2.oraclecloud.com/CX_1001",
+ "jobs_spec_basis": "saved board confirmed; Oracle CX_1001 lists Providence postings",
+ "evidence": "Oracle full board (2140) read 2026-11-09. Data Engineer I IS (456122, posted 2026-09-24) not on board, REST detail empty, so closed. Other IS roles are Applications Engineer II, senior, facilities or clinical; no entry software role.",
+ "confidence": "medium",
+ "checked": "2026-11-09",
+ "excluded_reason": null,
+ "no_sponsorship": false
 }

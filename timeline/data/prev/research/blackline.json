@@ -1,30 +1,30 @@
 {
-  "company": "BlackLine",
-  "tier": 5,
-  "status": "open",
-  "last_cycle_opened": null,
-  "last_cycle_basis": "no tracker history for BlackLine software new-grad postings",
-  "jobs_page": "https://blackline.wd108.myworkdayjobs.com/blacklinecareers",
-  "jobs_spec": "wd:blackline/wd108/blacklinecareers",
-  "evidence": "wd:blackline/wd108/blacklinecareers full board (95) re-read 2026-11-02: Toronto Associate Software Engineer (backend) still live via API detail, counted by title. Other US engineering roles are Staff/Senior/Director; Krakow/Mexico City SWE are outside scope.",
-  "confidence": "medium",
-  "checked": "2026-11-02",
-  "postings": [
-    {
-      "title": "Associate Software Engineer",
-      "url": "https://blackline.wd108.myworkdayjobs.com/blacklinecareers/job/Toronto/Associate-Software-Engineer_002014",
-      "location": "Toronto, ON, Canada",
-      "opened": "2026-10-29",
-      "date_source": "tracker first seen",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "new-grad title",
-      "level_basis": "Associate Software Engineer title; Workday API canApply true, postedOn Posted Today (2026-10-30)",
-      "no_sponsorship": false
-    }
-  ],
-  "dropped": [],
-  "excluded_reason": null,
-  "no_sponsorship": false
+ "company": "BlackLine",
+ "tier": 5,
+ "status": "open",
+ "postings": [
+  {
+   "title": "Associate Software Engineer",
+   "url": "https://blackline.wd108.myworkdayjobs.com/blacklinecareers/job/Toronto/Associate-Software-Engineer_002014",
+   "location": "Toronto, ON, Canada",
+   "opened": "2026-10-29",
+   "date_source": "tracker first seen",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "api",
+   "level": "new-grad title",
+   "level_basis": "Associate Software Engineer title; Workday API startDate 2026-10-30, canApply true",
+   "no_sponsorship": false
+  }
+ ],
+ "last_cycle_opened": null,
+ "last_cycle_basis": "no tracker history for BlackLine software new-grad postings",
+ "jobs_page": "https://blackline.wd108.myworkdayjobs.com/blacklinecareers",
+ "jobs_spec": "wd:blackline/wd108/blacklinecareers",
+ "evidence": "Workday board (104, full) 2026-11-09: Toronto Associate Software Engineer (_002014) live via API detail (canApply true), counted by title. US engineering roles are Staff/Senior/Director; Krakow, Bengaluru and Mexico City SWE are outside scope.",
+ "confidence": "medium",
+ "checked": "2026-11-09",
+ "dropped": [],
+ "no_sponsorship": false,
+ "excluded_reason": null
 }

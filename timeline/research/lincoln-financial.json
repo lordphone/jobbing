@@ -1,43 +1,35 @@
 {
- "company": "Lincoln Financial",
- "tier": 5,
- "checked": "2026-11-03",
- "status": "open",
- "postings": [
-  {
-   "title": "Sr Assoc Software Engineer",
-   "url": "https://jobs.lincolnfinancial.com/job/Greensboro-Sr-Assoc-Software-Engineer-NC-27395/1435146900/",
-   "location": "Greensboro, NC; Charlotte, NC; Fort Wayne, IN; Radnor, PA",
-   "opened": "2026-09-29",
-   "date_source": "page text",
-   "deadline": "2027-02-01",
-   "grad_window": null,
-   "live_verified": "browser",
-   "level": "unlabeled",
-   "level_basis": "Requires '1-3+ years of direct experience with developing, enhancing, testing, or supporting software applications'; production support and development, no lead or mentoring duties; $75,000 - $120,000",
-   "no_sponsorship": false
-  },
-  {
-   "title": "Associate Data Engineer, AI Data Products",
-   "url": "https://jobs.lincolnfinancial.com/job/Radnor-Associate-Data-Engineer%2C-AI-Data-Products-PA/1433876400/",
-   "location": "Radnor, PA; Charlotte, NC; Fort Wayne, IN; Greensboro, NC",
-   "opened": "2026-10-24",
-   "date_source": "page text",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "browser",
-   "level": "unlabeled",
-   "level_basis": "Associate title; requires 'typically 1 to 3 years of relevant experience'; builds Python/SQL data pipelines and FastAPI services, 'learn from senior engineers'",
-   "no_sponsorship": false
-  }
- ],
- "dropped": [],
- "last_cycle_opened": null,
- "last_cycle_basis": "tracker shows Associate Application Development postings 2026-03-12 and 2026-05-12 (closed), outside the Jul-Jan window; no fall 2025 date found",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://jobs.lincolnfinancial.com/go/Entry-Level-Positions/7746100/",
- "jobs_spec": null,
- "evidence": "2026-11-03: engineer searches on the careers site list both; posting pages show Apply now: Sr Assoc Software Engineer (1-3+ yrs, accepted through 2/1/27, page date Oct 28) and Associate Data Engineer, AI Data Products (1-3 yrs, Oct 24). Sr Associate Agentic Platform (5+ yrs) and Sr Associate Data Engineer (3-5 yrs) excluded.",
- "confidence": "medium"
+  "company": "Lincoln Financial",
+  "tier": 5,
+  "status": "open",
+  "postings": [
+    {
+      "title": "Sr Assoc Software Engineer",
+      "url": "https://jobs.lincolnfinancial.com/job/Greensboro-Sr-Assoc-Software-Engineer-NC-27395/1435146900/",
+      "location": "Greensboro, NC; Charlotte, NC; Fort Wayne, IN; Radnor, PA",
+      "opened": "2026-09-29",
+      "date_source": "page text",
+      "deadline": "2027-02-01",
+      "grad_window": null,
+      "live_verified": "browser",
+      "level": "unlabeled",
+      "level_basis": "Requires '1-3+ years of direct experience with developing, enhancing, testing, or supporting software applications'; no lead or mentoring duties; $75,000 - $120,000",
+      "no_sponsorship": false
+    }
+  ],
+  "dropped": [
+    {
+      "url": "https://jobs.lincolnfinancial.com/job/Radnor-Associate-Data-Engineer%2C-AI-Data-Products-PA/1433876400/",
+      "reason": "gone: page says this position is no longer posted; replacement Sr. Associate Data Engineer asks 3 to 5 years"
+    }
+  ],
+  "last_cycle_opened": null,
+  "last_cycle_basis": "nothing dated found",
+  "jobs_page": "https://jobs.lincolnfinancial.com/go/Entry-Level-Positions/7746100/",
+  "jobs_spec": null,
+  "evidence": "Posting page re-fetched 2026-11-10 shows Apply now (accepted through 2/1/27, 1-3+ yrs, no senior duties); earlier first-seen 2026-09-29 kept. Other tech roles in search are AVP, Lead or Director level.",
+  "confidence": "medium",
+  "checked": "2026-11-10",
+  "excluded_reason": null,
+  "no_sponsorship": false
 }

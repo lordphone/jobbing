@@ -1,21 +1,16 @@
 {
   "company": "Foot Locker (part of Dick's Sporting Goods)",
   "tier": 5,
-  "checked": "2026-11-03",
+  "checked": "2026-11-10",
   "status": "closed",
   "postings": [],
-  "dropped": [
-    {
-      "url": "https://careers.footlocker.com/jobs/71916",
-      "reason": "gone: page returns 404 and the Jibe API search no longer lists it"
-    }
-  ],
+  "dropped": [],
   "last_cycle_opened": "2025-12-05",
   "last_cycle_basis": "tracker: Technology Development Program posting first seen 2025-12-05",
   "excluded_reason": null,
   "no_sponsorship": false,
   "jobs_page": "https://careers.footlocker.com",
   "jobs_spec": null,
-  "evidence": "Jibe API searches (software, associate software, graduate, developer, technology development) 2026-11-03: tech roles are Sr/Lead/Director, or Data & Analytics, Integration and Boomi engineers (earlier read 3+ yrs); only interns otherwise. Earlier Associate Software Engineer 71916 is 404 and absent from the API, so closed.",
+  "evidence": "careers.footlocker.com Jibe API re-queried 2026-11-10 (software, engineer, developer, technology, development program, graduate): tech roles are Sr/Lead/Director or Boomi/finance integration engineers asking 3+ yrs, no entry SWE. Associate Software Engineer 71916 and the Technology Development Program are no longer listed, so closed.",
   "confidence": "medium"
 }

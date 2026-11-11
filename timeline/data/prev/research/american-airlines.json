@@ -1,30 +1,36 @@
 {
- "company": "American Airlines",
- "tier": 5,
- "checked": "2026-11-02",
- "status": "unknown",
- "postings": [
-  {
-   "title": "Sr Associate Engineer/Engineer, IT Data",
-   "url": "https://jobs.aa.com/job/Sr-Associate-Engineer-Engineer%2C-IT-Data/88635-en_US",
-   "location": "Fort Worth, TX",
-   "opened": "2026-10-29",
-   "date_source": "page text (Posting Start Date)",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "no",
-   "level": "unlabeled",
-   "level_basis": "Minimum qualifications: bachelor's and '1+ years software solution development ... or data engineering solutions'; Sr Associate Engineer/Engineer title; no lead duties",
-   "no_sponsorship": false
-  }
- ],
- "dropped": [],
- "last_cycle_opened": null,
- "last_cycle_basis": "no evidence found",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://jobs.aa.com",
- "jobs_spec": null,
- "evidence": "jobs.aa.com blocks plain requests (403) and the shared browser pane had no free tab on 2026-11-02, so req 88635 (Sr Associate Engineer IT Data, 1+ yrs min, seen live 2026-11-01) could not be re-opened. Kept, retry.",
- "confidence": "low"
+  "company": "American Airlines",
+  "tier": 5,
+  "checked": "2026-11-09",
+  "status": "open",
+  "postings": [
+    {
+      "title": "Sr Associate Engineer/Engineer, IT Software",
+      "url": "https://jobs.aa.com/job/Sr-Associate-EngineerEngineer%2C-IT-Software/89117-en_US",
+      "location": "Fort Worth, TX",
+      "opened": "2026-11-02",
+      "date_source": "page text (Posting Start Date)",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "browser",
+      "level": "unlabeled",
+      "level_basis": "Minimum qualifications: bachelor's and '1+ years of experience designing, developing, and implementing large-scale solutions'; Associate Engineer/Engineer title; no lead or mentoring duties",
+      "no_sponsorship": false
+    }
+  ],
+  "dropped": [
+    {
+      "url": "https://jobs.aa.com/job/Sr-Associate-EngineerEngineer%2C-IT-Software/89114-en_US",
+      "reason": "gone: page shows \"You can't view this job because it's not available at this time\""
+    }
+  ],
+  "last_cycle_opened": null,
+  "last_cycle_basis": "no evidence found",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://jobs.aa.com",
+  "jobs_spec": null,
+  "evidence": "2026-11-09: jobs.aa.com 'engineer' search (95 results, all paged) in browser. 89117 Sr Associate Engineer/Engineer, IT Software live with Apply now (1+ yrs min, start 11/2/26). 89114 now unavailable. Other engineer roles ask 4+ yrs or are senior.",
+  "confidence": "medium",
+  "jobs_spec_basis": "No API board; jobs.aa.com is American's own site, paged in browser."
 }

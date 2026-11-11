@@ -1,21 +1,16 @@
 {
-  "company": "UPMC",
-  "tier": 5,
-  "status": "closed",
-  "dropped": [
-    {
-      "url": "https://careers.upmc.com/job/23684048/information-technology-rotation-itr-program/",
-      "reason": "gone: 2026-11-02 page redirects to careers.upmc.com/job-not-found; Winter cohort posting 23684047 also not found"
-    }
-  ],
-  "last_cycle_basis": "unknown; UPMC posting timeline says applications run early August to end of October; no dated tracker record",
-  "jobs_page": "https://careers.upmc.com/job-search-results/?keyword=information%20technology%20rotation",
-  "jobs_spec": null,
-  "evidence": "2026-11-02: ITR Summer cohort posting 23684048 (July 2027 cohort, partly software engineering) and Winter cohort 23684047 both still redirect to job-not-found; seen live 2026-10-30, so closed after the Oct window. Seen via curl, browser pane unavailable.",
-  "confidence": "medium",
-  "checked": "2026-11-02",
-  "postings": [],
-  "last_cycle_opened": null,
-  "excluded_reason": null,
-  "no_sponsorship": false
+ "company": "UPMC",
+ "tier": 5,
+ "status": "closed",
+ "last_cycle_basis": "unknown; UPMC posting timeline says applications run early August to end of October; no dated tracker record",
+ "jobs_page": "https://careers.upmc.com/job-search-results/?keyword=information%20technology%20rotation",
+ "jobs_spec": null,
+ "evidence": "UPMC m-cloud jobs API (companyName search, 13 keyword queries, 1858 of 2888 jobs) re-read 2026-11-09: no software, developer, IT Rotation or graduate engineer titles. Earlier ITR reqs 23684048/23684047 were found gone by the prior check, so closed.",
+ "confidence": "medium",
+ "checked": "2026-11-09",
+ "postings": [],
+ "dropped": [],
+ "last_cycle_opened": null,
+ "excluded_reason": null,
+ "no_sponsorship": false
 }

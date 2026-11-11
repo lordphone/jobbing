@@ -1,17 +1,21 @@
 {
-  "postings": [],
-  "dropped": [],
-  "last_cycle_opened": "2025-11-13",
-  "last_cycle_basis": "tracker first seen: Technology Rotational Program - Associate Engineer (Boston) 2025-11-13",
-  "excluded_reason": null,
-  "no_sponsorship": false,
-  "checked": "2026-11-02",
   "company": "Man Group",
   "tier": 3,
   "status": "closed",
+  "postings": [],
+  "dropped": [
+    {
+      "url": "https://job-boards.eu.greenhouse.io/mangroup/jobs/4978937101",
+      "reason": "gone: page redirects to the board with error=true, API says NOT ON THE BOARD (2027 Technology Rotational Program Associate Engineer, Boston)"
+    }
+  ],
+  "last_cycle_opened": "2025-11-13",
+  "last_cycle_basis": "tracker: Technology Rotational Program - Associate Engineer, Boston, first seen 2025-11-13",
   "jobs_page": "https://job-boards.eu.greenhouse.io/mangroup",
   "jobs_spec": "gh:mangroup",
-  "jobs_spec_basis": "careers page is on EU Greenhouse; gh:mangroup API works",
-  "evidence": "gh:mangroup full board (66) 2026-11-02: the 2027 Technology Rotational Program Associate Engineer (Boston, 4978937101, opened 2026-09-24 per earlier run) is gone: API 404 and the page now shows the general openings list. Remaining engineers are London/Sofia/China or Senior; Junior Quants are quant roles.",
-  "confidence": "high"
+  "evidence": "gh:mangroup full board (71) 2026-11-09: the 2027 Technology Rotational Program Associate Engineer (Boston, opened 2026-09-24 per earlier run) is gone, page redirects to board error. New Technology Graduate Programme SWE roles are Sofia only. US roles are quant or senior.",
+  "confidence": "high",
+  "checked": "2026-11-09",
+  "excluded_reason": null,
+  "no_sponsorship": false
 }

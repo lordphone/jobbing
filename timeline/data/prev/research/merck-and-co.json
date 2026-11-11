@@ -1,22 +1,16 @@
 {
-  "checked": "2026-11-02",
-  "postings": [],
-  "dropped": [
-    {
-      "url": "https://msd.wd5.myworkdayjobs.com/searchjobs/job/USA---New-Jersey---Rahway/XMLNAME-2026-Super-Week---IT-Emerging-Talent-Rotational--ETR--Program--Hybrid-_R404472-1",
-      "reason": "gone: absent from full Workday board 2026-11-01; prior run saw page not exist"
-    }
-  ],
-  "last_cycle_opened": null,
-  "last_cycle_basis": "none found for Jul 2025-Jan 2026; tracker shows Junior Data Engineer (San Jose CA) first seen 2024-10-25, two cycles ago",
-  "excluded_reason": null,
-  "no_sponsorship": false,
   "company": "Merck & Co. (MSD)",
   "tier": 5,
-  "status": "closed",
+  "status": "no_program_found",
+  "postings": [],
+  "last_cycle_opened": "2024-10-25",
+  "last_cycle_basis": "tracker first seen (history)",
+  "excluded_reason": null,
+  "no_sponsorship": false,
   "jobs_page": "https://jobs.merck.com/us/en/search-results",
   "jobs_spec": "wd:msd/wd5/searchjobs",
-  "evidence": "Workday searched 2026-11-02 (board list truncated, so keyword searches for software, data, AI, new grad, 2027 Future Talent). US roles are Associate Director/Senior or 2027 Future Talent co-ops/interns; Specialist software/data engineering roles are India. 2026 IT Emerging Talent Rotational (opened 2026-09-21) is absent, so closed.",
-  "confidence": "medium",
-  "jobs_spec_basis": "wd:msd/wd5/searchjobs works; board listing returned only 40 of ~800, keyword searches used"
+  "evidence": "2026-11-09 Workday full board (819) read: US software/data/AI roles are Director, Senior or Team Lead; 2027 Future Talent Program postings are co-ops; entry Associate Specialist roles are manufacturing/chemical engineering; entry software roles are India only.",
+  "confidence": "high",
+  "dropped": [],
+  "checked": "2026-11-09"
 }

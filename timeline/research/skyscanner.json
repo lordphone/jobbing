@@ -1,16 +1,16 @@
 {
   "company": "Skyscanner",
   "tier": 4,
+  "checked": "2026-11-10",
   "status": "no_program_found",
-  "jobs_page": "https://www.skyscanner.net/jobs/current-jobs",
-  "jobs_spec": "ashby:eb485598-6bf3-40a5-8560-d70150131305",
-  "evidence": "Ashby board (2 jobs, full) 2026-11-03: only Principal Engineer and Global PR Operations Lead, both London. current-jobs page is JS-rendered; earlier run read it in browser with the same result. No US/Canada or graduate roles.",
-  "confidence": "medium",
-  "checked": "2026-11-03",
   "postings": [],
   "dropped": [],
   "last_cycle_opened": null,
-  "last_cycle_basis": "none found",
+  "last_cycle_basis": "no tracker history",
   "excluded_reason": null,
-  "no_sponsorship": false
+  "no_sponsorship": false,
+  "jobs_page": "https://www.skyscanner.net/jobs/current-jobs",
+  "jobs_spec": "ashby:eb485598-6bf3-40a5-8560-d70150131305",
+  "evidence": "2026-11-10 ashby board (3 jobs, full): new Software Engineering Graduate Programme 2027 is Shenzhen, China only (not US/Toronto/Vancouver, not counted); others are London Principal Engineer and PR role. Nothing eligible.",
+  "confidence": "high"
 }

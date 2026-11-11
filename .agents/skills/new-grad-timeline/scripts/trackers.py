@@ -3,7 +3,8 @@
 Clones SimplifyJobs/New-Grad-Positions, vanshb03/New-Grad-2027 and speedyapply/2027-SWE-College-Jobs into
 $TMPDIR/newgrad-trackers (re-downloadable), extracts SimplifyJobs snapshots from past cycles out of git history,
 and writes timeline/data/trackers.json. Tracker data is a lead and last-cycle history only, never proof of "open".
-Unmatched tracker company names go to timeline/data/unmatched_tracker_names.txt; add real matches to overrides.json.
+Unmatched tracker company names go to timeline/data/unmatched_tracker_names.txt, the ones with the most live US
+software roles this cycle first, each with its newest roles (title, place, link); add real matches to overrides.json.
 Names in skip_tracker_names.json (normalized name -> why it isn't on the list) were reviewed already and are left out,
 so each company-list review only sees names nobody has judged yet.
 """
@@ -89,13 +90,13 @@ ATS = [(r'(?:boards|job-boards)(?:\.eu)?\.greenhouse\.io/(?:embed/job_board\?for
 
 SKIP = json.load(open(os.path.join(S, 'skip_tracker_names.json')))
 by_c = collections.defaultdict(list)
-unmatched = collections.Counter()
+unmatched = collections.defaultdict(list)
 ats = collections.defaultdict(collections.Counter)
 for r in recs.values():
     cid = match(idx, r['company'])
     if cid is None:
         if norm(r['company']) not in SKIP:
-            unmatched[r['company']] += 1
+            unmatched[r['company']].append(r)
         continue
     r['cid'] = cid
     by_c[cid].append(r)
@@ -142,11 +143,27 @@ for c in companies:
 
 os.makedirs(DATA, exist_ok=True)
 json.dump(out, open(f'{DATA}/trackers.json', 'w'), default=str, indent=1)
+# Rank by what the list review needs: live US software roles this cycle, then any such role, then all listings.
+# Ranking by all listings buried 178 companies with a live role under names that only post analysts or interns.
+def unmatched_row(name, L):
+    roles = sorted([r for r in L if r['date'] >= CYCLE_START and is_us(r['locs']) and is_role(r['title'])],
+                   key=lambda r: r['date'], reverse=True)
+    return sum(1 for r in roles if r['active']), len(roles), len(L), name, roles
+
+
+ranked = sorted((unmatched_row(n, L) for n, L in unmatched.items()), key=lambda x: (-x[0], -x[1], -x[2], x[3]))
 with open(f'{DATA}/unmatched_tracker_names.txt', 'w') as f:
-    f.writelines(f'{n}\t{name}\n' for name, n in unmatched.most_common())
+    f.write('# live roles / roles this cycle / all listings, then the name; its newest roles follow, indented\n'
+            '# (* = live, ! = the tracker marks it citizenship-only or the title names a clearance)\n')
+    for live, n, total, name, roles in ranked:
+        f.write(f'{live}/{n}/{total}\t{name}\n')
+        for r in roles[:3]:
+            mark = ('*' if r['active'] else '-') + ('!' if 'Citizenship' in r['spons'] or CLEAR.search(r['title']) else '')
+            f.write(f"\t{mark} {r['date']} | {r['title'][:70]} | {'; '.join(r['locs'])[:50]} | {r['url']}\n")
 print('listings', len(recs))
 print('companies with any tracker data', sum(1 for o in out if o['tracker_listings_total']))
 print('open now', sum(1 for o in out if o['open_count']))
 print('last-year date', sum(1 for o in out if o['last_first_any']))
 print('ats known', sum(1 for o in out if o['ats']))
-print('top unmatched (full list in timeline/data/unmatched_tracker_names.txt):', unmatched.most_common(20))
+print(f'unmatched names: {len(ranked)}, {sum(1 for x in ranked if x[0])} with a live US software role; top:',
+      [(x[3], x[0]) for x in ranked[:20]], '(full list in timeline/data/unmatched_tracker_names.txt)')

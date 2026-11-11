@@ -1,31 +1,43 @@
 {
- "company": "ASM International",
- "tier": 5,
- "status": "open",
- "postings": [
-  {
-   "title": "Systems Engineer I - Software, Robotics & Semiconductor Automation",
-   "url": "https://www.asm.com/open-vacancies/?gh_jid=4948195101",
-   "location": "Phoenix, AZ",
-   "opened": "2026-08-12",
-   "date_source": "greenhouse first_published",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "unlabeled",
-   "level_basis": "'early-career engineer with strong software fundamentals'; Level I title; no years required; Python/C++ application development",
-   "no_sponsorship": false
-  }
- ],
- "dropped": [],
- "last_cycle_opened": null,
- "last_cycle_basis": "no evidence found",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://www.asm.com/open-vacancies",
- "jobs_spec": "gh:asm",
- "jobs_spec_basis": "asm.com/open-vacancies job links use gh_jid and ids match the gh:asm Greenhouse board",
- "evidence": "gh:asm full board (512) read 2026-11-03. Systems Engineer I (Phoenix, software automation, early career) live on the API. Software Engineer - Early Career (Phoenix) targets Fall 2026 grads or past 2 years, so last-cycle leftover, not counted. Field Software Engineer asks 3 yrs, Software QA 5+.",
- "confidence": "medium",
- "checked": "2026-11-03"
+  "company": "ASM International",
+  "tier": 5,
+  "status": "open",
+  "postings": [
+    {
+      "title": "Systems Engineer I - Software, Robotics & Semiconductor Automation",
+      "url": "https://www.asm.com/open-vacancies/?gh_jid=4948195101",
+      "location": "Phoenix, AZ",
+      "opened": "2026-08-12",
+      "date_source": "greenhouse first_published",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "'early-career engineer with strong software fundamentals'; Level I title; no years required; Python/C++ application development",
+      "no_sponsorship": false
+    },
+    {
+      "title": "Software Engineer - Early Career",
+      "url": "https://www.asm.com/open-vacancies/?gh_jid=5019821101",
+      "location": "Phoenix, AZ",
+      "opened": "2026-11-06",
+      "date_source": "greenhouse first_published",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "new-grad title",
+      "level_basis": "title 'Early Career'; 'We don't expect New College Graduates to know everything'; Bachelor's or Master's, no years required",
+      "no_sponsorship": false
+    }
+  ],
+  "dropped": [],
+  "last_cycle_opened": "2025-10-30",
+  "last_cycle_basis": "tracker last-cycle first-seen 2025-10-30 (worklist); no first-party date confirmed",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://www.asm.com/open-vacancies",
+  "jobs_spec": "gh:asm",
+  "evidence": "gh:asm full board (531) re-read 2026-11-10; Systems Engineer I (Phoenix) and Software Engineer - Early Career (Phoenix, published 2026-11-06) live on board, counted. Fall 2026 early-career req stays a leftover; Software Engineer asks 5+ yrs, Field Software 3 yrs, not counted.",
+  "confidence": "medium",
+  "checked": "2026-11-10"
 }

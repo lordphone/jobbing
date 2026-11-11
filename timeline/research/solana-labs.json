@@ -1,7 +1,7 @@
 {
   "company": "Solana Labs",
   "tier": 4,
-  "checked": "2026-11-03",
+  "checked": "2026-11-10",
   "status": "no_program_found",
   "postings": [],
   "dropped": [],
@@ -10,8 +10,8 @@
   "excluded_reason": null,
   "no_sponsorship": false,
   "jobs_page": "https://jobs.ashbyhq.com/solanalabs",
-  "jobs_spec": null,
-  "jobs_spec_basis": "ashby:solanalabs API returns empty; old gh:solana board 404",
-  "evidence": "Ashby posting API for solanalabs returned jobs: [] on 2026-11-03 (no open roles of any kind). Old Greenhouse board (job-boards.greenhouse.io/solana) now 404. solana.com/careers returned HTTP 429. No new-grad program found, no tracker history.",
-  "confidence": "medium"
+  "jobs_spec": "ashby:solanalabs",
+  "evidence": "Ashby board (page and posting API, jobs: []) shows no roles on 2026-11-10; board still the one the careers page uses. Greenhouse 'solana' board does not exist. No entry-level roles found; none known last cycle.",
+  "confidence": "medium",
+  "jobs_spec_basis": "ashby:solanalabs API answers with 0 jobs; careers page still uses it"
 }

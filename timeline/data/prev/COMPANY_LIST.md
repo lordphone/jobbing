@@ -1,6 +1,6 @@
 # Company List
 
-1942 companies.
+1989 companies.
 
 A company owned by another company gets its own entry if it hires under its own name, like Tinder, Slack, Twitch, X, or Hulu. Only merge entries that are the same company listed twice.
 
@@ -368,7 +368,7 @@ Tiers rank how much a new-grad offer is worth having: how hard it is to get, how
 - Rockstar Games
 - Pixar Animation Studios
 
-## 4. Solid (617)
+## 4. Solid (646)
 
 ### FAANG+ / Big Tech
 
@@ -444,6 +444,17 @@ Tiers rank how much a new-grad offer is worth having: how hard it is to get, how
 - Ivo
 - Sim
 - Genesis Therapeutics
+- Gumloop
+- Endeavor AI
+- Nooks
+- Boson AI
+- Faros AI
+- Preference Model
+- Ambral
+- Hyphenate
+- NextToken
+- Rhoda AI
+- Strada
 
 ### Late-stage / unicorns
 
@@ -552,6 +563,16 @@ Tiers rank how much a new-grad offer is worth having: how hard it is to get, how
 - Promise
 - Loop
 - Aptos Labs
+- Arch (arch.co)
+- Remi
+- Human Interest
+- Atoms
+- Meow
+- Authentic
+- Agave
+- SuperApp
+- D3
+- Sola
 
 ### Quant / trading
 
@@ -587,6 +608,7 @@ Tiers rank how much a new-grad offer is worth having: how hard it is to get, how
 - Boerboel
 - Connor, Clark & Lunn
 - Tanius Technology
+- Da Vinci (Da Vinci Derivatives)
 
 ### Banks, payments & financial data
 
@@ -763,6 +785,11 @@ Tiers rank how much a new-grad offer is worth having: how hard it is to get, how
 - Astronomer
 - Pulley
 - Plusgrade
+- Chalk
+- Aviatrix
+- BRM
+- Alation
+- Qumulo
 
 ### Chips, hardware & infrastructure
 
@@ -810,6 +837,7 @@ Tiers rank how much a new-grad offer is worth having: how hard it is to get, how
 - Freeform
 - Diligent Robotics
 - Lumafield
+- Nexthop.ai
 
 ### Auto, aerospace & defense
 
@@ -995,6 +1023,7 @@ Tiers rank how much a new-grad offer is worth having: how hard it is to get, how
 - Cape
 - Fetch
 - Slice
+- Demiurge Studios
 
 ### Traditional companies with large tech orgs
 
@@ -1017,7 +1046,7 @@ Tiers rank how much a new-grad offer is worth having: how hard it is to get, how
 - Brookhaven National Laboratory
 - National Laboratory of the Rockies (formerly NREL)
 
-## 5. Fallback (1035)
+## 5. Fallback (1053)
 
 ### AI labs & AI-first
 
@@ -1195,6 +1224,7 @@ Tiers rank how much a new-grad offer is worth having: how hard it is to get, how
 - Yodlee
 - Cetera Financial Group
 - Jackson Financial
+- Frost Bank
 
 ### Enterprise software & security
 
@@ -1347,6 +1377,12 @@ Tiers rank how much a new-grad offer is worth having: how hard it is to get, how
 - Confluence Technologies
 - Exiger
 - R1 RCM
+- Versaterm
+- Bombora
+- Ensora Health
+- Planview
+- CDK Global
+- Applied Systems
 
 ### Chips, hardware & infrastructure
 
@@ -1447,6 +1483,8 @@ Tiers rank how much a new-grad offer is worth having: how hard it is to get, how
 - AutoStore
 - Thorlabs
 - ASM International
+- Hyve Solutions
+- Adtran
 
 ### Auto, aerospace & defense
 
@@ -2083,3 +2121,12 @@ Tiers rank how much a new-grad offer is worth having: how hard it is to get, how
 - Sonepar
 - Terex
 - Exelixis
+- Pentair
+- Bio-Techne
+- Alliant Energy
+- Extra Space Storage
+- MedImpact
+- D.R. Horton
+- GuideWell Mutual
+- Globus Medical
+- Allegion

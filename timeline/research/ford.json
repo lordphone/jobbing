@@ -1,6 +1,7 @@
 {
  "company": "Ford",
  "tier": 5,
+ "checked": "2026-11-10",
  "status": "open",
  "postings": [
   {
@@ -8,7 +9,7 @@
    "url": "https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/66418",
    "location": "Dearborn, MI; Palo Alto, CA",
    "opened": "2026-07-01",
-   "date_source": "oracle ExternalPostedStartDate",
+   "date_source": "oracle posted",
    "deadline": null,
    "grad_window": null,
    "live_verified": "api",
@@ -21,7 +22,7 @@
    "url": "https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/67240",
    "location": "Palo Alto, CA",
    "opened": "2026-07-17",
-   "date_source": "oracle ExternalPostedStartDate",
+   "date_source": "oracle posted",
    "deadline": null,
    "grad_window": null,
    "live_verified": "api",
@@ -33,11 +34,10 @@
  "dropped": [],
  "last_cycle_opened": "2025-11-26",
  "last_cycle_basis": "tracker first seen 2025-11-26 (2026 Ford Undergraduate Program - Tech & Data Automation)",
+ "excluded_reason": null,
+ "no_sponsorship": false,
  "jobs_page": "https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs",
  "jobs_spec": "oracle:efds.fa.em5.oraclecloud.com/CX_1",
- "evidence": "Oracle full board (900) read and screened 2026-11-03. Two Full Stack SWE AI Applications (2+ yrs, pay from $85.4K) live, borderline. Other SWE ask 3+ yrs. Early Career 72607 is a 6-month program without sponsorship, not counted.",
- "confidence": "medium",
- "checked": "2026-11-03",
- "excluded_reason": null,
- "no_sponsorship": false
+ "evidence": "Oracle full board (897) read and screened 2026-11-10. The two Full Stack SWE AI Applications (66418, 67240; 2+ yrs, pay from $85.4K) are no longer in the list but their API pages still return full text, kept as before. Full Stack SWE 72609 asks 1-4 yrs, Platform SWE 2+ yrs GCP, left out as unclear. Early Career Program roles are 6-month, non-software or no sponsorship.",
+ "confidence": "medium"
 }

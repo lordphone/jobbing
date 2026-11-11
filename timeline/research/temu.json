@@ -1,16 +1,16 @@
 {
  "company": "Temu (PDD Holdings)",
  "tier": 4,
- "checked": "2026-11-03",
- "postings": [],
- "dropped": [],
- "last_cycle_opened": null,
- "last_cycle_basis": null,
- "excluded_reason": null,
- "no_sponsorship": false,
  "status": "unknown",
  "jobs_page": "https://careers.temu.com",
  "jobs_spec": null,
- "evidence": "careers.temu.com returns 403 error JSON (40003) in the browser pane 2026-11-03, so the first-party board could not be read. One web search found no Temu new-grad posting.",
- "confidence": "low"
+ "evidence": "careers.temu.com returns HTTP 403 in curl and the browser pane 2026-11-10, so the first-party board could not be read. One web search found only third-party listings (2+ to 3+ yrs), no new-grad posting. Retry later.",
+ "confidence": "low",
+ "checked": "2026-11-10",
+ "postings": [],
+ "dropped": [],
+ "last_cycle_opened": null,
+ "last_cycle_basis": "none found",
+ "excluded_reason": null,
+ "no_sponsorship": false
 }

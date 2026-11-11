@@ -2,15 +2,15 @@
  "company": "Enphase Energy",
  "tier": 5,
  "status": "no_program_found",
- "last_cycle_basis": "none found; no tracker history",
+ "last_cycle_opened": null,
+ "last_cycle_basis": "no tracker history",
+ "excluded_reason": null,
+ "no_sponsorship": false,
  "jobs_page": "https://enphase.com/careers",
  "jobs_spec": null,
- "evidence": "enphase.com/api/v2/jobs read in full (6 pages) 2026-11-03: US roles are staff/senior/principal firmware, hardware and security, field service techs, and a processor verification/compiler validation engineer (hardware). No entry-level SWE.",
- "confidence": "medium",
- "checked": "2026-11-03",
+ "evidence": "enphase.com/api/v2/jobs read 2026-11-10 (32 jobs): engineering roles are Senior, Staff, Principal, Manager; others field service, sales. No software or entry-level engineering.",
+ "confidence": "high",
  "dropped": [],
  "postings": [],
- "no_sponsorship": false,
- "excluded_reason": null,
- "last_cycle_opened": null
+ "checked": "2026-11-10"
 }

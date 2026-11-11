@@ -1,30 +1,21 @@
 {
- "postings": [
+ "postings": [],
+ "dropped": [
   {
-   "title": "Software Engineer 1 - IT (IT Development Program, AI-Native Software Engineer)",
    "url": "https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/298784",
-   "location": "Round Rock, TX",
-   "opened": "2026-09-09",
-   "date_source": "tracker first seen",
-   "deadline": null,
-   "grad_window": "Graduating Dec 2026 or May 2027",
-   "live_verified": "api",
-   "level": "new-grad title",
-   "level_basis": "Campus requisition: 'Software Engineer 1', ITDP, recent graduates, grad Dec 2026 or May 2027",
-   "no_sponsorship": false
+   "reason": "gone: page shows 'This job is no longer available'; detail API returns nothing and the 533-job board omits it"
   }
  ],
- "dropped": [],
  "no_sponsorship": false,
  "excluded_reason": null,
  "last_cycle_opened": "2025-11-03",
  "last_cycle_basis": "jobs.py history: Software Engineer 1, Round Rock TX, first seen 2025-11-03 (also SWE Rotation Programs 2025-11-05)",
- "checked": "2026-11-03",
+ "checked": "2026-11-10",
  "company": "Dell",
  "tier": 5,
- "status": "open",
+ "status": "closed",
  "jobs_page": "https://iawmqy.fa.ocs.oraclecloud.com",
  "jobs_spec": "oracle:iawmqy.fa.ocs.oraclecloud.com/298784",
- "evidence": "Oracle list (480, full) 2026-11-03 omits req 298784, but the detail API still returns the full ITDP Software Engineer 1 description (grad Dec 2026/May 2027), kept. Other US software/AI roles are senior, hardware, test, or interns; Taiwan 2027 campus roles are non-US.",
- "confidence": "medium"
+ "evidence": "Oracle full board (533) read 2026-11-10: no US new-grad SWE (Campus Hire SWE is Taiwan, other US eng roles hardware, federal or experienced). ITDP Software Engineer 1 (req 298784) page now says 'This job is no longer available' in browser, so closed.",
+ "confidence": "high"
 }

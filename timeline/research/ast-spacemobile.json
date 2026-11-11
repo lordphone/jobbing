@@ -1,30 +1,21 @@
 {
- "company": "AST SpaceMobile",
- "tier": 4,
- "checked": "2026-11-03",
- "status": "open",
- "postings": [
-  {
-   "title": "ATE Associate Software Engineer",
-   "url": "https://ast-science.com/company/careers/?gh_jid=4708549005",
-   "location": "Midland, TX",
-   "opened": "2026-06-24",
-   "date_source": "greenhouse first_published",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "new-grad title",
-   "level_basis": "Associate Software Engineer; minimum 1 year of software development or test experience",
-   "no_sponsorship": false
-  }
- ],
- "dropped": [],
- "last_cycle_opened": null,
- "last_cycle_basis": "no tracker history; no earlier new-grad SWE posting found",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://ast-science.com/company/careers/",
- "jobs_spec": "gh:astspacemobile",
- "evidence": "Greenhouse full board (280) read 2026-11-03: ATE Associate SWE (Midland, first published 2026-06-24, rolling, no class year, 1 yr min) live via API; accepts valid U.S. work authorization. Tulip/Integration roles require citizen/PR; Lanham SW needs 5 yrs; others hardware.",
- "confidence": "high"
+  "checked": "2026-11-10",
+  "postings": [],
+  "dropped": [
+    {
+      "url": "https://ast-science.com/company/careers/?gh_jid=4708549005",
+      "reason": "gone: Greenhouse API returns 404 Job not found and it is absent from the 275-job board"
+    }
+  ],
+  "last_cycle_opened": null,
+  "last_cycle_basis": "no tracker history; no earlier new-grad SWE posting found",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "company": "AST SpaceMobile",
+  "tier": 4,
+  "status": "closed",
+  "jobs_page": "https://ast-science.com/company/careers/",
+  "jobs_spec": "gh:astspacemobile",
+  "evidence": "Greenhouse full board (275) read 2026-11-10: ATE Associate SWE (4708549005, published 2026-06-24) is gone (API 404). Junior Tulip Platform Engineer (0-2 yrs) says Citizen or Permanent Resident; Lanham MOPS SW needs 2-5+ yrs; others hardware or test.",
+  "confidence": "high"
 }

@@ -1,21 +1,21 @@
 {
-  "checked": "2026-11-02",
+  "company": "Microchip Technology",
+  "tier": 5,
+  "checked": "2026-11-09",
+  "status": "closed",
   "postings": [],
   "dropped": [
     {
-      "url": "https://microchiphr.wd5.myworkdayjobs.com/external/job/TX---Houston---Compaq-Center-Dr/Engineer-I-Software-Development_R3961-26",
-      "reason": "gone: absent from the full board list and the posting API returns 403 while live postings return 200"
+      "url": "https://microchiphr.wd5.myworkdayjobs.com/external/job/CA---San-Jose---3850-N-First-St/Engineer-I---Software_R4657-26",
+      "reason": "gone: not on the 501-posting board or search, CXS API returns 403 permission denied on 2026-11-09 (live 2026-11-06)"
     }
   ],
   "last_cycle_opened": "2025-10-17",
   "last_cycle_basis": "tracker first seen: Engineer I - Software (FPGA Place and Route), San Jose CA 2025-10-17",
   "excluded_reason": null,
   "no_sponsorship": false,
-  "jobs_spec": "wd:microchiphr/wd5/external",
-  "company": "Microchip Technology",
-  "tier": 5,
-  "status": "closed",
   "jobs_page": "https://microchiphr.wd5.myworkdayjobs.com/external",
-  "evidence": "Workday full board (508) read 2026-11-02: Houston Engineer I-Software Development (R3961, opened 2026-10-01) still absent, so closed. Santa Rosa Web GUI SWE needs 5+ yrs, Toronto SWE 7+ yrs; Engineer I roles are test, quality, product (hardware).",
+  "jobs_spec": "wd:microchiphr/wd5/external",
+  "evidence": "Workday full board (501) read 2026-11-09: Engineer I - Software San Jose R4657-26 (opened 11-04) is gone. Remaining Engineer I roles are test/process/equipment/hardware. Toronto Software Engineer R4603-26 asks 5+ yrs. Web GUI SWE 5+ yrs. This-cycle posting existed and is gone.",
   "confidence": "medium"
 }

@@ -1,21 +1,16 @@
 {
- "company": "PTC",
- "tier": 5,
- "checked": "2026-11-03",
- "status": "closed",
- "postings": [],
- "dropped": [
-  {
-   "url": "https://ptc.wd1.myworkdayjobs.com/ptc/job/Boston-MA-USA/Associate-Enterprise-Integration-Engineer_JR112677",
-   "reason": "gone: absent from Workday board (177 full) and API detail returns 403 while live reqs return 200"
-  }
- ],
- "last_cycle_opened": "2025-11-04",
- "last_cycle_basis": "Tracker history: Associate Software Engineer, Portland ME, first seen 2025-11-04.",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://ptc.wd1.myworkdayjobs.com/ptc",
- "jobs_spec": "wd:ptc/wd1/ptc",
- "evidence": "Workday full board (177) 2026-11-03: Associate Enterprise Integration Engineer (Boston, first seen 2026-09-01) no longer listed and API 403; nothing else entry-level US SWE (only Summer 2027 interns, senior/principal roles). Closed; changed from open.",
- "confidence": "medium"
+  "company": "PTC",
+  "tier": 5,
+  "status": "closed",
+  "dropped": [],
+  "last_cycle_opened": "2025-11-04",
+  "last_cycle_basis": "Tracker history: Associate Software Engineer, Portland ME, first seen 2025-11-04.",
+  "jobs_page": "https://ptc.wd1.myworkdayjobs.com/ptc",
+  "jobs_spec": "wd:ptc/wd1/ptc",
+  "evidence": "Workday ptc board read 2026-11-10 (API count varies per pull, unioned 4 pulls): no entry SWE in US. Associate Enterprise Integration Engineer (Boston) still CLOSED. Cloud Service Engineer (remote US) is ops/support at $65-75K; QA, interns, senior roles excluded. Last cycle Associate SWE opened 2025-11-04.",
+  "confidence": "medium",
+  "checked": "2026-11-10",
+  "postings": [],
+  "excluded_reason": null,
+  "no_sponsorship": false
 }

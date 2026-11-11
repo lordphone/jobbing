@@ -1,21 +1,16 @@
 {
-  "company": "MGM Resorts International",
-  "tier": 5,
-  "status": "closed",
-  "dropped": [
-    {
-      "url": "https://mgmresorts.wd5.myworkdayjobs.com/MGMCareers/job/Home-Office---US-NV/Digital-Software-Engineer-Associate_280074-1",
-      "reason": "gone: absent from full Workday board 2026-11-02; browser page on 2026-11-01 said 'The page you are looking for doesn't exist'"
-    }
-  ],
-  "last_cycle_opened": null,
-  "last_cycle_basis": "no MGM new-grad SWE found in last cycle window",
-  "jobs_page": "https://mgmresorts.wd5.myworkdayjobs.com/MGMCareers",
-  "jobs_spec": "wd:mgmresorts/wd5/MGMCareers",
-  "evidence": "Workday full board (464) 2026-11-02: only Sr/Lead engineers and analytics managers, no entry software roles. Digital Software Engineer Associate (opened 2026-10-05) absent from board; earlier browser read showed page not found, so closed. Today's page recheck got 403.",
-  "confidence": "medium",
-  "postings": [],
-  "excluded_reason": null,
-  "no_sponsorship": false,
-  "checked": "2026-11-02"
+ "company": "MGM Resorts International",
+ "tier": 5,
+ "status": "closed",
+ "last_cycle_opened": null,
+ "last_cycle_basis": "jobs.py history: no new-grad SWE in the 2025-07 to 2026-01 window",
+ "jobs_page": "https://mgmresorts.wd5.myworkdayjobs.com/MGMCareers",
+ "jobs_spec": "wd:mgmresorts/wd5/MGMCareers",
+ "evidence": "Workday full board (482) read 2026-11-09: only Sr/Lead engineers, directors, analysts, facilities engineers. Digital Software Engineer Associate (Home Office NV, first seen 2026-10-05) not on board and browser page says page does not exist, so closed.",
+ "confidence": "medium",
+ "checked": "2026-11-09",
+ "postings": [],
+ "dropped": [],
+ "excluded_reason": null,
+ "no_sponsorship": false
 }

@@ -1,22 +1,31 @@
 {
- "company": "AstraZeneca",
- "tier": 5,
- "status": "closed",
- "postings": [],
- "dropped": [
-  {
-   "url": "https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US--Tarzana--CA/Digital-Automation-Engineer--Cell-Therapy_R-262614",
-   "reason": "gone: not on the full Workday board (1186) and the page shows 'The page you are looking for doesn't exist'"
-  }
- ],
- "last_cycle_opened": "2025-11-10",
- "last_cycle_basis": "tracker first seen: 'R&D Data Sciences & AI Graduate Program - Boston - MA' 2025-11-10",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://astrazeneca.wd3.myworkdayjobs.com/Careers",
- "jobs_spec": "wd:astrazeneca/wd3/Careers",
- "jobs_spec_basis": "saved board confirmed: full read returned the company's own postings",
- "evidence": "Workday full board (1186) 2026-11-02: no US entry-level software role; other US software roles are Senior/Principal/Director. The Tarzana Digital Automation Engineer posting from the prior run is gone from the board and its page shows page not found, so closed.",
- "confidence": "medium",
- "checked": "2026-11-02"
+  "company": "AstraZeneca",
+  "tier": 5,
+  "checked": "2026-11-09",
+  "status": "open",
+  "postings": [
+    {
+      "title": "Digital Automation Engineer, Cell Therapy",
+      "url": "https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US--Tarzana--CA/Digital-Automation-Engineer--Cell-Therapy_R-262614",
+      "location": "Tarzana, CA",
+      "opened": "2026-11-03",
+      "date_source": "page text (Date Posted 03-Nov-2026)",
+      "deadline": "2026-11-10",
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "'early-career engineer'; requires 1+ years software development through internships, co-ops, academic projects; $103K-$155K",
+      "no_sponsorship": true
+    }
+  ],
+  "dropped": [],
+  "last_cycle_opened": "2025-11-10",
+  "last_cycle_basis": "tracker first seen: 'R&D Data Sciences & AI Graduate Program - Boston - MA' 2025-11-10",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://astrazeneca.wd3.myworkdayjobs.com/Careers",
+  "jobs_spec": "wd:astrazeneca/wd3/Careers",
+  "jobs_spec_basis": "saved board confirmed: full read (1359) returned the company's own postings",
+  "evidence": "Workday full board (1399) read 2026-11-09: Digital Automation Engineer Tarzana still live via API (posted 2026-11-03, closes 2026-11-10, 1+ yrs incl. internships, no visa sponsorship). Other US software/data roles are senior, director or internships.",
+  "confidence": "medium"
 }

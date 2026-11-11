@@ -1,7 +1,7 @@
 {
   "company": "Calm",
   "tier": 4,
-  "checked": "2026-11-03",
+  "checked": "2026-11-10",
   "status": "no_program_found",
   "postings": [],
   "dropped": [],
@@ -12,6 +12,6 @@
   "jobs_page": "https://job-boards.greenhouse.io/calm",
   "jobs_spec": "gh:calm",
   "jobs_spec_basis": "saved board kept; calm.com/careers redirect showed no other job list",
-  "evidence": "gh:calm full board read 2026-11-03: 1 posting (Senior Product Designer). No engineering roles and no new-grad track. calm.com/careers redirects and did not show a different job board, so saved board kept.",
-  "confidence": "high"
+  "evidence": "gh:calm full board (2 postings) re-read 2026-11-10: Senior Product Designer and SDET (requires 3+ years, not entry-level). No entry-level engineering role or new-grad track. calm.com/careers blocks automated fetches.",
+  "confidence": "low"
 }

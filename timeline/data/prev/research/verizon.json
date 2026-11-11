@@ -1,30 +1,35 @@
 {
-  "company": "Verizon",
-  "tier": 5,
-  "status": "open",
-  "postings": [
-    {
-      "title": "Engineer I-Systems Engineering (Generative AI & Agentic Systems)",
-      "url": "https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Temple-Terrace-Florida/Engineer-I-Systems-Engineering_R-1103177-1",
-      "location": "Temple Terrace, FL",
-      "opened": "2026-10-29",
-      "date_source": "tracker first seen (workday startDate 2026-10-30)",
-      "deadline": "2026-11-09",
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "new-grad title",
-      "level_basis": "Title 'Engineer I'; requires 'Bachelor's degree or one or more years of relevant experience'; builds agentic AI services in Python/Node.js",
-      "no_sponsorship": false
-    }
-  ],
-  "dropped": [],
-  "last_cycle_opened": null,
-  "last_cycle_basis": "unknown; tracker history shows only Engineer 1 - Systems Engineering (Tampa, 2026-07-22), not SWE",
-  "excluded_reason": null,
-  "no_sponsorship": false,
-  "jobs_page": "https://verizon.wd12.myworkdayjobs.com/verizon-careers",
-  "jobs_spec": "wd:verizon/wd12/verizon-careers",
-  "evidence": "Workday full board (1182) 2026-11-02: Engineer I Systems Engineering (GenAI and Agentic, Python/Node.js, bachelor's or 1 yr) live via API, endDate 2026-11-09. Engineer I Network Performance is network. Unleveled AI Platform/Workflow/GTM/Agentic AI Engineer ask bachelor's or 4 yrs, left out as unclear.",
-  "confidence": "medium",
-  "checked": "2026-11-02"
+ "company": "Verizon",
+ "tier": 5,
+ "checked": "2026-11-09",
+ "status": "open",
+ "postings": [
+  {
+   "title": "Engineer - Full Stack",
+   "url": "https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Basking-Ridge-New-Jersey/Engineer---Full-Stack_R-1103369-1",
+   "location": "Basking Ridge, NJ; Irving, TX; Temple Terrace, FL",
+   "opened": "2026-11-03",
+   "date_source": "workday startDate (Posted Today)",
+   "deadline": "2026-11-22",
+   "grad_window": null,
+   "live_verified": "api",
+   "level": "unlabeled",
+   "level_basis": "requires 'Bachelor's degree or one or more years of relevant work experience'; $72,000 pay floor; hands-on Node.js/Vue builder role, no lead duties",
+   "no_sponsorship": false
+  }
+ ],
+ "dropped": [
+  {
+   "url": "https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Temple-Terrace-Florida/Engineer-I-Systems-Engineering_R-1103177-1",
+   "reason": "gone: not in the full Workday board (1255) or its search on 2026-11-09, job endpoint returns 403 while the live Full Stack posting returns 200; stated deadline was 2026-11-09"
+  }
+ ],
+ "last_cycle_opened": null,
+ "last_cycle_basis": "unknown; tracker history shows only Engineer 1 - Systems Engineering (Tampa, 2026-07-22), not SWE",
+ "excluded_reason": null,
+ "no_sponsorship": false,
+ "jobs_page": "https://verizon.wd12.myworkdayjobs.com/verizon-careers",
+ "jobs_spec": "wd:verizon/wd12/verizon-careers",
+ "evidence": "Workday full board (1255) read 2026-11-09: Engineer - Full Stack (bachelor or 1 yr, ends 2026-11-22) live via API. Engineer I Systems Engineering (ended 2026-11-09) is off the board. AI Workflow and FDE ask 4+ yrs, AI Engineer GTM 6+; others senior or network.",
+ "confidence": "medium"
 }

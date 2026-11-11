@@ -1,69 +1,87 @@
 {
- "company": "Nvidia",
- "tier": 1,
- "status": "open",
- "postings": [
-  {
-   "title": "System Software Engineer – Data Center GPU Compute Diagnostics",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-NC-Durham/System-Software-Engineer---Data-Center-GPU-Compute-Diagnostics_JR2028394",
-   "location": "Durham, NC",
-   "opened": "2026-10-30",
-   "date_source": "workday startDate",
-   "deadline": "at least 2026-11-03",
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "unlabeled",
-   "level_basis": "requires '2+ years of experience in embedded software, firmware, Linux device drivers, systems software, hardware validation, diagnostics, or silicon bring-up'",
-   "no_sponsorship": false
-  },
-  {
-   "title": "System Software Engineer - Robotics Simulation",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/System-Software-Engineer---Robotics-Simulation_JR2026819",
-   "location": "Santa Clara, CA",
-   "opened": "2026-10-30",
-   "date_source": "workday startDate",
-   "deadline": "at least 2026-11-03",
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "unlabeled",
-   "level_basis": "requires '2+ years of relevant experience in systems software engineering'; no lead or mentor duties",
-   "no_sponsorship": false
-  },
-  {
-   "title": "Deep Learning Compiler Verification Engineer",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Deep-Learning-Compiler-Verification-Engineer_JR2028930",
-   "location": "Santa Clara, CA; Austin, TX; Hillsboro, OR; Seattle, WA",
-   "opened": "2026-10-31",
-   "date_source": "workday startDate",
-   "deadline": "at least 2026-11-04",
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "unlabeled",
-   "level_basis": "requires '2+ years of hands-on software engineering experience'; no lead or mentor duties",
-   "no_sponsorship": false
-  },
-  {
-   "title": "Compiler Verification Engineer, Compute Performance – GPU",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-TX-Austin/Compiler-Verification-Engineer--Compute-Performance---GPU_JR2029190",
-   "location": "Austin, TX; Santa Clara, CA",
-   "opened": "2026-11-02",
-   "date_source": "workday startDate",
-   "deadline": "at least 2026-11-06",
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "unlabeled",
-   "level_basis": "requires '2+ years' work experience in a software development or test organization'; Bachelor's or Master's; no lead duties",
-   "no_sponsorship": false
-  }
- ],
- "dropped": [],
- "last_cycle_opened": "2025-10-16",
- "last_cycle_basis": "tracker first-seen date for 'New Grad 2026: AI and ML Infra Software Engineer, GPU Clusters'",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite",
- "jobs_spec": "wd:nvidia/wd5/NVIDIAExternalCareerSite",
- "evidence": "Workday board (2000 postings, full) read 2026-11-02; descriptions read via the Workday API. 2027 NCG titles are ASIC/verification/marketing; SWE NCG titles are 2026. Four SWE reqs ask only 2+ yrs without senior duties, kept as unlabeled. CUDA Driver (mentor duties), Calibration AV (MS needs 3+) excluded.",
- "confidence": "medium",
- "checked": "2026-11-02"
+  "company": "Nvidia",
+  "tier": 1,
+  "status": "open",
+  "postings": [
+    {
+      "title": "System Software Engineer – Data Center GPU Compute Diagnostics",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-NC-Durham/System-Software-Engineer---Data-Center-GPU-Compute-Diagnostics_JR2028394",
+      "location": "Durham, NC",
+      "opened": "2026-10-30",
+      "date_source": "workday startDate",
+      "deadline": "at least 2026-11-05",
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "requires '2+ years of experience in embedded software, firmware, Linux device drivers, systems software...'",
+      "no_sponsorship": false
+    },
+    {
+      "title": "System Software Engineer - Robotics Simulation",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/System-Software-Engineer---Robotics-Simulation_JR2026819",
+      "location": "Santa Clara, CA",
+      "opened": "2026-10-30",
+      "date_source": "workday startDate",
+      "deadline": "at least 2026-11-05",
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "requires '2+ years of relevant experience in systems software engineering'; no lead or mentor duties",
+      "no_sponsorship": false
+    },
+    {
+      "title": "Deep Learning Compiler Verification Engineer",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Deep-Learning-Compiler-Verification-Engineer_JR2028930",
+      "location": "Santa Clara, CA; Austin, TX; Hillsboro, OR; Seattle, WA",
+      "opened": "2026-10-31",
+      "date_source": "workday startDate",
+      "deadline": "at least 2026-11-05",
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "requires '2+ years of hands-on software engineering experience'; no lead or mentor duties",
+      "no_sponsorship": false
+    },
+    {
+      "title": "Performance Engineer - Deep Learning",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Performance-Engineer---Deep-Learning_JR2026547",
+      "location": "Santa Clara, CA",
+      "opened": "2026-11-03",
+      "date_source": "workday startDate",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "requires '2+ years of experience in C++ and Python programming'",
+      "no_sponsorship": false
+    },
+    {
+      "title": "Performance Engineer, Deep Learning and HPC",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Performance-Engineer--Deep-Learning-and-HPC_JR2027095",
+      "location": "Santa Clara, CA",
+      "opened": "2026-11-04",
+      "date_source": "workday startDate",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "requires '2+ years of experience'",
+      "no_sponsorship": false
+    }
+  ],
+  "dropped": [
+    {
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-TX-Austin/Compiler-Verification-Engineer--Compute-Performance---GPU_JR2029190",
+      "reason": "gone: not on the board listing and detail returns nothing"
+    }
+  ],
+  "last_cycle_opened": "2025-10-16",
+  "last_cycle_basis": "tracker first-seen date for 'New Grad 2026: AI and ML Infra Software Engineer, GPU Clusters'",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite",
+  "jobs_spec": "wd:nvidia/wd5/NVIDIAExternalCareerSite",
+  "evidence": "Workday board (320, full) 2026-11-09: 2027 NCG titles are ASIC/verification/hardware or non-US; SWE NCG says 2026 (leftover). Five US unlabeled SWE reqs ask 2+ yrs, API-live.",
+  "confidence": "medium",
+  "checked": "2026-11-09"
 }

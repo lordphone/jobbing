@@ -1,21 +1,21 @@
 {
- "company": "Mutual of Omaha",
- "tier": 5,
- "checked": "2026-11-02",
- "status": "closed",
- "postings": [],
- "dropped": [
-  {
-   "url": "https://www.mutualofomaha.com/careers/jobs/detail/505274",
-   "reason": "gone: detail page loads with no job text or Apply button and the job search no longer lists it (deadline was 2026-10-30)"
-  }
- ],
- "last_cycle_opened": null,
- "last_cycle_basis": "no tracker record; not found",
- "excluded_reason": null,
- "no_sponsorship": true,
- "jobs_page": "https://www.mutualofomaha.com/careers/jobs/search",
- "jobs_spec": null,
- "evidence": "Search pages 1-6 and postings fetched over HTTP 2026-11-02. 505274 Engineer I/II (opened 2026-10-02, closed 2026-10-30) is an empty page and absent from the list. Remaining engineering roles are senior, Data Engineer I/II asks 6+ yrs, BI developer is 'experienced'. No sponsorship offered.",
- "confidence": "medium"
+  "company": "Mutual of Omaha",
+  "tier": 5,
+  "checked": "2026-11-09",
+  "status": "closed",
+  "postings": [],
+  "dropped": [
+    {
+      "url": "https://www.mutualofomaha.com/careers/jobs/detail/505274",
+      "reason": "gone: browser 2026-11-09 page says \"That job doesn't exist\" and it is absent from the search list"
+    }
+  ],
+  "last_cycle_opened": null,
+  "last_cycle_basis": "",
+  "excluded_reason": null,
+  "no_sponsorship": true,
+  "jobs_page": "https://www.mutualofomaha.com/careers/jobs/search",
+  "jobs_spec": null,
+  "evidence": "Browser and HTTP 2026-11-09, all 6 search pages (77 results): 505274 Engineer I/II (opened 2026-10-02) now \"That job doesn't exist\". Remaining engineering roles ask 5+ to 8+ yrs; Financial Data Products Developer is data analytics. No entry SWE open.",
+  "confidence": "medium"
 }

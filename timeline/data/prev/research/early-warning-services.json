@@ -1,16 +1,21 @@
 {
  "company": "Early Warning Services (Zelle)",
  "tier": 5,
- "checked": "2026-11-02",
- "status": "no_program_found",
+ "checked": "2026-11-09",
+ "status": "closed",
  "postings": [],
- "dropped": [],
- "last_cycle_opened": null,
- "last_cycle_basis": "Tracker: Software Engineer - Java - Contract first seen 2025-11-21 (contract), SDE 1 - RPA 2026-03-30; no confirmed Jul 2025-Jan 2026 new-grad SWE",
+ "dropped": [
+  {
+   "url": "https://earlywarning.wd5.myworkdayjobs.com/earlywarningcareers/job/Scottsdale/Software-Engineer---Java--Paze_REQ2026933",
+   "reason": "gone: not on Workday board or search (searchText REQ2026933 returns 0), cxs detail 403; it also said 'Must US Citizen or US National'"
+  }
+ ],
+ "last_cycle_opened": "2025-11-21",
+ "last_cycle_basis": "tracker first seen 2025-11-21 (no longer on board)",
  "excluded_reason": null,
- "no_sponsorship": false,
+ "no_sponsorship": true,
  "jobs_page": "https://earlywarning.wd5.myworkdayjobs.com/earlywarningcareers",
  "jobs_spec": "wd:earlywarning/wd5/earlywarningcareers",
- "evidence": "Workday full board (59) read 2026-11-02: all engineering roles are Sr/Staff/Principal/Director/Distinguished; no entry-level SWE or new-grad program.",
+ "evidence": "Workday full board (52) read 2026-11-09: entry-level Software Engineer - Java, Paze (posted 2026-11-05) is gone; it had said 'Must US Citizen or US National' with no sponsorship. Only Sr/Staff/Principal engineering remain. Status changed from excluded because the posting closed.",
  "confidence": "high"
 }

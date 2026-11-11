@@ -3,14 +3,15 @@
   "tier": 4,
   "status": "no_program_found",
   "last_cycle_opened": null,
-  "last_cycle_basis": "no tracker history for Orca",
+  "last_cycle_basis": "none found; tracker 'orca' hits are other companies (Orca Solana, Tailor Care)",
   "jobs_page": "https://orca.security/about/careers/",
   "jobs_spec": "gh:orcasecurity",
-  "evidence": "Greenhouse full board (10) re-read 2026-11-03; job links on orca.security careers use it. Engineering: Tel Aviv senior SWE and manager, Senior FedRAMP DevOps, sales engineers, CS, SDR. No entry-level SWE this cycle or last in US/Toronto/Vancouver.",
-  "confidence": "medium",
-  "checked": "2026-11-03",
-  "dropped": [],
+  "jobs_spec_basis": "orca.security careers job links use gh_jid Greenhouse ids; gh:orcasecurity confirmed",
+  "evidence": "Greenhouse full board (13) read 2026-11-10: engineering is Tel Aviv senior/staff SWE and manager, Senior FedRAMP DevOps, sales engineers; US roles are sales or CS. No entry-level SWE this cycle or last.",
+  "confidence": "high",
+  "checked": "2026-11-10",
   "postings": [],
-  "no_sponsorship": false,
-  "excluded_reason": null
+  "dropped": [],
+  "excluded_reason": null,
+  "no_sponsorship": false
 }

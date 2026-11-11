@@ -1,5 +1,8 @@
 {
-  "checked": "2026-11-03",
+  "company": "Capgemini",
+  "tier": 5,
+  "checked": "2026-11-10",
+  "status": "open",
   "postings": [
     {
       "title": "C&CA Campus - Associate Application Consultant",
@@ -80,19 +83,6 @@
       "no_sponsorship": false
     },
     {
-      "title": "Junior Salesforce Developer",
-      "url": "https://careers.capgemini.com/job/New-York%2C-NY-Junior-Salesforce-Developer-NY-10001/1424989033/",
-      "location": "New York, NY; Dallas, TX; Atlanta, GA; Chicago, IL; Nashville, TN",
-      "opened": "2026-10-07",
-      "date_source": "page text (datePosted)",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "browser",
-      "level": "unlabeled",
-      "level_basis": "Junior title; asks 1-3 years of Salesforce development and configuration",
-      "no_sponsorship": false
-    },
-    {
       "title": "C&CA: Associate Application Consultant",
       "url": "https://careers.capgemini.com/job/Bridgewater,-NJ-C&CA-Associate-Application-Consultant-NJ/1439746933/",
       "location": "Bridgewater, NJ; Nashville, TN; New York, NY; Atlanta, GA; Chicago, IL",
@@ -106,29 +96,44 @@
       "no_sponsorship": false
     },
     {
-      "title": "C&CA Associate Application Consultant",
-      "url": "https://careers.capgemini.com/job/Bridgewater,-NJ-C&CA-Associate-Application-Consultant-NJ/1439746933/",
-      "location": "Bridgewater, NJ",
-      "opened": "2026-10-20",
+      "title": "C&CA Campus - Associate Application Consultant",
+      "url": "https://careers.capgemini.com/job/Berwyn%2C-PA-C&CA-Campus-Associate-Application-Consultant-PA/1454933833/",
+      "location": "Berwyn, PA",
+      "opened": "2026-11-05",
       "date_source": "page text (datePosted)",
       "deadline": null,
       "grad_window": null,
       "live_verified": "browser",
       "level": "new-grad title",
-      "level_basis": "Capgemini listing shows 'Experience Level: Students/Graduates'; recent-graduate role with application development and coding duties",
+      "level_basis": "Listing shows 'Experience Level: Students/Graduates'; 'designed for recent graduates'; application development duties",
+      "no_sponsorship": false
+    },
+    {
+      "title": "Campus C&CA - Associate Application Consultant",
+      "url": "https://careers.capgemini.com/job/Berwyn%2C-PA-Campus-C&CA-Associate-Application-Consultant-PA/1455309233/",
+      "location": "Berwyn, PA",
+      "opened": "2026-11-06",
+      "date_source": "page text (datePosted)",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "browser",
+      "level": "new-grad title",
+      "level_basis": "Listing shows 'Experience Level: Students/Graduates'; 'designed for recent graduates'; application development duties",
       "no_sponsorship": false
     }
   ],
-  "dropped": [],
+  "dropped": [
+    {
+      "url": "https://careers.capgemini.com/job/New-York%2C-NY-Junior-Salesforce-Developer-NY-10001/1424989033/",
+      "reason": "shell: no description, not in the job list"
+    }
+  ],
   "last_cycle_opened": "2025-12-12",
   "last_cycle_basis": "tracker first seen 2025-12-12 (Capgemini US entry-level developer roles)",
   "excluded_reason": null,
   "no_sponsorship": false,
-  "company": "Capgemini",
-  "tier": 5,
-  "status": "open",
   "jobs_page": "https://careers.capgemini.com",
   "jobs_spec": null,
-  "evidence": "Careers site search and all postings re-fetched 2026-11-03, each with Apply now: eight Associate Application Consultant (Students/Graduates) roles incl. new Bridgewater NJ, plus Junior Salesforce Developer (1-3 yrs). Junior SDET, Java full stack (3-5 yrs) and Oracle AI consultant (Experienced) not counted. No API.",
+  "evidence": "careers.capgemini.com US searches and each posting page fetched 2026-11-10: all 9 Associate Application Consultant (Students/Graduates) pages show Apply now and are in search. Junior Salesforce Developer page has no description or Apply and is not in search (shell). Other SWE reqs are Experienced Professionals; Associate Data Scientist also Experienced.",
   "confidence": "medium"
 }

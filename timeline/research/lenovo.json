@@ -1,7 +1,7 @@
 {
  "company": "Lenovo",
  "tier": 5,
- "checked": "2026-11-03",
+ "checked": "2026-11-10",
  "status": "open",
  "postings": [
   {
@@ -14,7 +14,7 @@
    "grad_window": null,
    "live_verified": "browser",
    "level": "unlabeled",
-   "level_basis": "\"Entry-level position; 0-2 years of relevant experience. Recent graduates are encouraged to apply.\"",
+   "level_basis": "Entry-level position; 0–2 years of relevant experience",
    "no_sponsorship": false
   },
   {
@@ -27,7 +27,7 @@
    "grad_window": null,
    "live_verified": "browser",
    "level": "unlabeled",
-   "level_basis": "\"Entry-level position; 0-2 years of relevant experience. Recent graduates are encouraged to apply.\"",
+   "level_basis": "Entry-level position; 0–2 years of relevant experience",
    "no_sponsorship": false
   },
   {
@@ -44,19 +44,14 @@
    "no_sponsorship": false
   }
  ],
- "dropped": [
-  {
-   "url": "https://jobs.lenovo.com/en_US/careers/JobDetail/AI-Enterprise-Engineer/80609",
-   "reason": "gone: page returns HTTP 404 on 2026-11-03"
-  }
- ],
+ "dropped": [],
  "last_cycle_opened": "2025-10-31",
  "last_cycle_basis": "tracker first-seen: Model Development Engineer - Global Future Leaders Program 2026 (Morrisville, NC) 2025-10-31; Software Engineer - AI Productization (Chicago) 2025-10-30",
  "excluded_reason": null,
  "no_sponsorship": false,
  "jobs_page": "https://jobs.lenovo.com/en_US/careers/SearchJobs",
  "jobs_spec": null,
- "evidence": "jobs.lenovo.com detail pages read via WebFetch 2026-11-03: AI Engineer 82509, AI Application Engineer 82510, On-Device AI Developer 83271 (Morrisville) live with Apply. 80609 now 404. AI Wearables needs 3+ yrs, AI Experiences 5+ yrs.",
- "confidence": "medium",
- "jobs_spec_basis": "Lenovo Avature site has no API; read search and detail pages via WebFetch"
+ "jobs_spec_basis": "Lenovo Avature site has no API; read search and detail pages via WebFetch",
+ "evidence": "jobs.lenovo.com detail pages re-read via WebFetch 2026-11-10: AI Engineer 82509 and AI Application Engineer 82510 say entry-level, 0-2 yrs, recent grads encouraged; On-Device AI Developer 83271 says recent college graduate or early-career; all Morrisville NC with Apply. Search not fully paged (587 jobs).",
+ "confidence": "medium"
 }

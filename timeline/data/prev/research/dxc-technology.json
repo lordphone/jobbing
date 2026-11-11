@@ -1,30 +1,21 @@
 {
-  "company": "DXC Technology",
-  "tier": 5,
-  "status": "excluded",
-  "postings": [
-    {
-      "title": "Analyst I Software Engineering",
-      "url": "https://dxctechnology.wd1.myworkdayjobs.com/dxcjobs/job/USA---CT---ANY-CITY/Analyst-I-Software-Engineering_51586935",
-      "location": "Connecticut, US (no city listed)",
-      "opened": "2026-10-14",
-      "date_source": "workday startDate",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "unlabeled",
-      "level_basis": "Typically 0-2 years of relevant experience in software development; $50,500 - $93,800",
-      "no_sponsorship": false
-    }
-  ],
-  "dropped": [],
-  "last_cycle_opened": "2026-01-20",
-  "last_cycle_basis": "tracker last cycle 2026-01-20",
-  "excluded_reason": "us person / itar",
-  "no_sponsorship": false,
-  "jobs_page": "https://dxctechnology.wd1.myworkdayjobs.com/dxcjobs",
-  "jobs_spec": "wd:dxctechnology/wd1/dxcjobs",
-  "evidence": "Workday full board (1236) read 2026-11-02, US postings read: only entry SWE is Analyst I Software Engineering (CT), live, 'supports an ITAR-compliant client account' and 'proof of US citizenship'. Other US dev roles ask 3-10+ yrs and several need clearance.",
-  "confidence": "high",
-  "checked": "2026-11-02"
+ "company": "DXC Technology",
+ "tier": 5,
+ "status": "closed",
+ "postings": [],
+ "last_cycle_opened": "2026-01-20",
+ "last_cycle_basis": "tracker last cycle 2026-01-20",
+ "excluded_reason": "us person / itar",
+ "jobs_page": "https://dxctechnology.wd1.myworkdayjobs.com/dxcjobs",
+ "jobs_spec": "wd:dxctechnology/wd1/dxcjobs",
+ "evidence": "2026-11-09: Workday searched (software engineer 417, developer 788 hits; plain board listing is flaky). Only US entry-level SWE, Analyst I Software Engineering (CT, ITAR / US citizen), is gone. Remaining US dev roles are 5+ yrs, mainframe 6+ yrs, or Sr Analyst I needing US citizen and 5+ yrs. 2027 grad programs are Australia.",
+ "confidence": "medium",
+ "checked": "2026-11-09",
+ "dropped": [
+  {
+   "url": "https://dxctechnology.wd1.myworkdayjobs.com/dxcjobs/job/USA---CT---ANY-CITY/Analyst-I-Software-Engineering_51586935",
+   "reason": "gone: browser page shows 'The page you are looking for doesn't exist' and it is not on the Workday board on 2026-11-06 (earlier today it required ITAR compliance and US citizenship)"
+  }
+ ],
+ "no_sponsorship": false
 }

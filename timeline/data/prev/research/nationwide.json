@@ -1,16 +1,48 @@
 {
   "company": "Nationwide",
   "tier": 5,
-  "status": "not_yet",
-  "postings": [],
+  "checked": "2026-11-09",
+  "status": "open",
+  "postings": [
+    {
+      "title": "Engineer, Software Engineer",
+      "url": "https://nationwide.wd1.myworkdayjobs.com/Nationwide_Career/job/Iowa---Des-Moines-1100-Locust-Street/Engineer--Software-Engineer_101075",
+      "location": "Des Moines, IA",
+      "opened": "2026-11-06",
+      "date_source": "workday startDate",
+      "deadline": "2026-11-14",
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "'This entry level position... Early career opportunity with one or more years of technology experience'; Java/Spring Boot/Angular",
+      "no_sponsorship": false
+    },
+    {
+      "title": "Specialist, Software Engineer",
+      "url": "https://nationwide.wd1.myworkdayjobs.com/Nationwide_Career/job/Ohio---Columbus-Three-Nationwide-Plaza/Specialist--Software-Engineer_101189",
+      "location": "Columbus, OH",
+      "opened": "2026-11-05",
+      "date_source": "workday startDate",
+      "deadline": "2026-11-21",
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "requires 'Master's degree in Computer Science or Computer Engineering and 2 years of experience'; no mentoring or lead duties",
+      "no_sponsorship": false
+    }
+  ],
+  "dropped": [
+    {
+      "url": "https://nationwide.wd1.myworkdayjobs.com/Nationwide_Career/job/Ohio---Columbus-Three-Nationwide-Plaza/Engineer--Software-Engineer--Post-Issue-Optimization----Java--Angular--and-AWS---Entry-Level_100567",
+      "reason": "gone: not on the full Workday board (151 postings) on 2026-11-09 and its end date 2026-11-07 passed"
+    }
+  ],
   "last_cycle_opened": "2025-11-20",
   "last_cycle_basis": "tracker first seen: Software Engineer, Columbus OH, 2025-11-20 (also Entry Level Software Engineer - Java 2026-05-07, closed)",
   "excluded_reason": null,
   "no_sponsorship": false,
   "jobs_page": "https://nationwide.wd1.myworkdayjobs.com/Nationwide_Career",
   "jobs_spec": "wd:nationwide/wd1/Nationwide_Career",
-  "evidence": "Workday full board (138) 2026-11-02: SWE roles are Consultant (masters + 3 yrs or 5 yrs), Specialist (Salesforce 4+ yrs, IBM ACE) and Senior. Specialist SWE 101189 (masters + 2 yrs, part time, Java/AWS microservices) is mid-level, not counted. No entry SWE live; entry SWE posted Nov 2025 and May 2026 last cycle.",
-  "confidence": "medium",
-  "dropped": [],
-  "checked": "2026-11-02"
+  "evidence": "2026-11-09 Workday full board (151) read and screened. Entry-level Engineer SWE 101075 (Des Moines, ends 11-14) and Specialist SWE 101189 (masters + 2 yrs, ends 11-21) live via API. Post Issue Optimization entry-level req gone (ended 11-07). Consultant roles ask 3-5 yrs.",
+  "confidence": "medium"
 }

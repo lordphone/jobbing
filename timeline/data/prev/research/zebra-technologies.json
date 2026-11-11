@@ -1,30 +1,21 @@
 {
-  "company": "Zebra Technologies",
-  "tier": 5,
-  "checked": "2026-11-02",
-  "status": "open",
-  "postings": [
-    {
-      "title": "Software Engineer, Professional I",
-      "url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Holtsville-New-York/Software-Engineer--Professional-I_JR103835",
-      "location": "Holtsville, NY",
-      "opened": "2026-10-30",
-      "date_source": "workday startDate",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "unlabeled",
-      "level_basis": "Professional I is the entry grade; duties 'less complex Android networking software components'; requires bachelor's, no years stated",
-      "no_sponsorship": false
-    }
-  ],
-  "dropped": [],
-  "last_cycle_opened": "2026-02-02",
-  "last_cycle_basis": "tracker first seen 2026-02-02",
-  "excluded_reason": null,
-  "no_sponsorship": false,
-  "jobs_page": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers",
-  "jobs_spec": "wd:zebra/wd501/Zebra_careers",
-  "evidence": "Workday full board (~250) read 2026-11-02: Software Engineer, Professional I (Holtsville NY) live via API, entry grade with Android networking focus, counted as borderline. 2027 Summer Internships are interns. Other US SWE roles II/Senior/Lead.",
-  "confidence": "medium"
+ "company": "Zebra Technologies",
+ "tier": 5,
+ "status": "closed",
+ "dropped": [
+  {
+   "url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Holtsville-New-York/Software-Engineer--Professional-I_JR103835",
+   "reason": "gone: Workday job API returns 403 permission denied (live reqs return 200) and it is not on the board"
+  }
+ ],
+ "last_cycle_opened": "2026-02-02",
+ "last_cycle_basis": "tracker first seen 2026-02-02; Zebra also posted Software Engineer 1 roles in Jun-Sep 2026 (tracker history)",
+ "jobs_page": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers",
+ "jobs_spec": "wd:zebra/wd501/Zebra_careers",
+ "evidence": "Workday board (231, full) re-read 2026-11-09. Holtsville Software Engineer, Professional I is gone (API 403, not on board). US software roles left are Advanced/Senior (Cloud Eng, Platform SW/FW), SW Engineer/AI Enterprise Systems Analyst, plus Montreal SWE II. No entry SWE.",
+ "confidence": "high",
+ "checked": "2026-11-09",
+ "postings": [],
+ "excluded_reason": null,
+ "no_sponsorship": false
 }

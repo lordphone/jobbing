@@ -1,16 +1,17 @@
 {
- "checked": "2026-11-02",
- "postings": [],
- "dropped": [],
- "last_cycle_opened": null,
- "last_cycle_basis": "jobs.py history found nothing",
- "excluded_reason": null,
- "no_sponsorship": false,
  "company": "Shutterstock (merging with Getty Images)",
  "tier": 5,
  "status": "no_program_found",
+ "last_cycle_opened": null,
+ "last_cycle_basis": "no tracker history found",
  "jobs_page": "https://shutterstock.wd1.myworkdayjobs.com/shutterstockcareers",
  "jobs_spec": "wd:shutterstock/wd1/shutterstockcareers",
- "evidence": "Workday full board (3) read 2026-11-02: only sales and client partner roles outside the US, no engineering at all. No entry engineering role during the Getty merger.",
- "confidence": "high"
+ "jobs_spec_basis": "Shutterstock-named Workday tenant; shutterstock.com/careers returns 403 to fetch so the Apply link target is unconfirmed",
+ "evidence": "Workday board (4 postings, full) read 2026-11-09: Dublin Director of Engineering and 3 non-US sales roles, no US/Toronto/Vancouver engineering. Web search shows only mid/senior NYC SWE roles (5+ yrs, Software Engineer IV) on third-party boards. No entry SWE or new-grad track found.",
+ "confidence": "medium",
+ "checked": "2026-11-09",
+ "postings": [],
+ "dropped": [],
+ "excluded_reason": null,
+ "no_sponsorship": false
 }

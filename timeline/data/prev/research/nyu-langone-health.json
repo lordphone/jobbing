@@ -1,36 +1,17 @@
 {
- "company": "NYU Langone Health",
- "tier": 5,
- "status": "open",
- "postings": [
-  {
-   "title": "Research Engineer (Machine Learning, NYU Grossman School of Medicine)",
-   "url": "https://jobs.nyulangone.org/job/23595549/research-engineer-new-york-ny/",
-   "location": "New York, NY",
-   "opened": "2026-10-08",
-   "date_source": "cws jobs API open_date",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "unlabeled",
-   "level_basis": "Minimum: 'Masters degree in computer science... or a bachelors degree with at least one year of relevant work experience'; $84,578-$110,000",
-   "no_sponsorship": false
-  }
- ],
- "last_cycle_opened": null,
- "last_cycle_basis": "no tracker history; not found",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://jobs.nyulangone.org/job-search-results/",
- "jobs_spec": null,
- "evidence": "CWS jobs API (1529 jobs) read 2026-11-02: Research Engineer (ML) 23595549 open, masters or BS plus 1 yr. CSTAR req 404 and gone. Applied AI Engineer (1-3/3-5 yrs, mixed levels) and senior roles left out. No new-grad program.",
- "confidence": "medium",
- "dropped": [
-  {
-   "url": "https://jobs.nyulangone.org/job/23417563/research-engineer-new-york-ny/",
-   "reason": "gone: page returns 404 'no longer available' and the CWS jobs API (1529 jobs) no longer lists it"
-  }
- ],
- "checked": "2026-11-02",
- "jobs_spec_basis": "site uses m-cloud CWS API (org 1637, jobsapi-internal.m-cloud.io/api/job); full list of 1529 jobs paged"
+  "company": "NYU Langone Health",
+  "tier": 5,
+  "status": "closed",
+  "last_cycle_opened": null,
+  "last_cycle_basis": "no tracker history; not found",
+  "jobs_page": "https://jobs.nyulangone.org/job-search-results/",
+  "jobs_spec": null,
+  "jobs_spec_basis": "site uses m-cloud CWS API (org 1637, jobsapi-internal.m-cloud.io/api/job); full list of 1548 jobs paged",
+  "dropped": [],
+  "evidence": "Re-paged CWS jobs API (1575 jobs) 2026-11-09. Research Engineer (ML) 23595549 counted earlier (opened 2026-10-08) is still absent, so closed. Remaining: Applied AI Engineer (posted 2026-06-18) needs 1-3 yrs AI dev, Data Scientist & Engineer needs 3 yrs and leads, HPC AI Engineer 5 yrs, other Research Engineer is hardware.",
+  "confidence": "medium",
+  "checked": "2026-11-09",
+  "postings": [],
+  "excluded_reason": null,
+  "no_sponsorship": false
 }

@@ -1,16 +1,21 @@
 {
- "company": "CarMax",
- "tier": 5,
- "status": "no_program_found",
- "last_cycle_opened": null,
- "last_cycle_basis": "no tracker history; no entry-level SWE posting found",
- "jobs_page": "https://carmax.wd1.myworkdayjobs.com/External",
- "jobs_spec": "wd:carmax/wd1/External",
- "evidence": "Workday full board (1189) read 2026-11-03: tech titles are Director Data Engineering, Sr. Engineer AI & ML, Engineer II Cybersecurity, Group Delivery Manager Technology, intern roles and an Analyst Rotation Program (analyst track, not SWE). No entry-level SWE.",
- "confidence": "medium",
- "dropped": [],
- "postings": [],
- "no_sponsorship": false,
- "excluded_reason": null,
- "checked": "2026-11-03"
+  "company": "CarMax",
+  "tier": 5,
+  "status": "closed",
+  "postings": [],
+  "last_cycle_opened": null,
+  "last_cycle_basis": "tracker history shows only Analyst Rotation Program and strategy analyst roles, no SWE",
+  "jobs_page": "https://carmax.wd1.myworkdayjobs.com/External",
+  "jobs_spec": "wd:carmax/wd1/External",
+  "evidence": "Workday board (140, full) and searches for rotation, technology, software read 2026-11-10: Technology Rotation Program JR-189585 (posted 2026-11-09, July 2027 start) is gone: API CLOSED and browser shows page not found. No other entry software roles; Principal Engineer Cloud is senior. It may be relisted, so recheck.",
+  "confidence": "medium",
+  "checked": "2026-11-10",
+  "dropped": [
+    {
+      "url": "https://carmax.wd1.myworkdayjobs.com/External/job/Corporate---Richmond/Technology-Rotation-Program_JR-189585",
+      "reason": "gone: posted 2026-11-09, on 2026-11-10 detail API says CLOSED, page shows \"The page you are looking for doesn't exist\", and the board and search no longer list it"
+    }
+  ],
+  "excluded_reason": null,
+  "no_sponsorship": false
 }

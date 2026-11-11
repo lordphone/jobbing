@@ -1,16 +1,25 @@
 {
   "company": "Evolent",
   "tier": 5,
-  "status": "no_program_found",
+  "checked": "2026-11-09",
+  "status": "closed",
   "postings": [],
-  "dropped": [],
-  "last_cycle_opened": null,
-  "last_cycle_basis": "tracker last cycle 2025-10-21 but no first-party confirmation found",
+  "dropped": [
+    {
+      "url": "https://evolent.wd1.myworkdayjobs.com/External/job/Work-at-Home/Software-Engineer_JR-917048",
+      "reason": "gone: browser page says 'The page you are looking for doesn't exist' and absent from full Workday board 2026-11-09"
+    },
+    {
+      "url": "https://evolent.wd1.myworkdayjobs.com/External/job/Work-at-Home/Associate-Software-Engineer_JR-916896",
+      "reason": "gone: absent from full Workday board 2026-11-09 (tracker first seen 2026-10-25)"
+    }
+  ],
+  "last_cycle_opened": "2025-10-21",
+  "last_cycle_basis": "tracker first seen Associate Software Engineer JR-914584 (Remote)",
   "excluded_reason": null,
   "no_sponsorship": false,
   "jobs_page": "https://evolent.wd1.myworkdayjobs.com/External",
   "jobs_spec": "wd:evolent/wd1/External",
-  "evidence": "Workday full board (39) read 2026-11-02. US software roles ask 3+ to 5+ yrs (Software Engineer JR-915625-1, Platform Engineer, Full-Stack AI); rest senior/lead or Pune. No entry-level software roles.",
-  "confidence": "medium",
-  "checked": "2026-11-02"
+  "evidence": "Workday full board (39) 2026-11-09: Software Engineer JR-917048 (opened 2026-11-06, 2+ yrs) page shows 'page doesn't exist' in browser and is off the board; Associate Software Engineer JR-916896 (seen 2026-10-25) also gone. JR-915625-1 asks 3+ yrs, unlabeled; others senior or Pune.",
+  "confidence": "high"
 }

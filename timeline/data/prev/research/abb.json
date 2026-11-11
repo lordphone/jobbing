@@ -1,7 +1,6 @@
 {
   "company": "ABB",
   "tier": 5,
-  "checked": "2026-11-02",
   "status": "open",
   "postings": [
     {
@@ -11,21 +10,22 @@
       "opened": "2026-10-25",
       "date_source": "workday startDate",
       "deadline": "2026-11-23",
-      "grad_window": "Dec 2026 – Jun 2027",
+      "grad_window": "Dec 2026 \u2013 Jun 2027",
       "live_verified": "api",
       "level": "new-grad title",
-      "level_basis": "2027 Discovery two-year rotational program; 'expected graduation date between December 2026 and June 2027'; duties include designing and building solutions using Python, APIs, SQL (borderline: IS rotation with SAP/CRM focus)",
+      "level_basis": "2027 Discovery two-year rotational program; 'expected graduation date between December 2026 and June 2027'; duties include building solutions with Python, APIs, SQL (borderline: IS rotation)",
       "no_sponsorship": true
     }
   ],
-  "dropped": [],
   "last_cycle_opened": "2025-10-18",
   "last_cycle_basis": "jobs.py history: R&D Early Career Program (Bloomfield CT et al.) first seen 2025-10-18 (engineering rotation, not SWE)",
-  "excluded_reason": null,
-  "no_sponsorship": false,
   "jobs_page": "https://abb.wd3.myworkdayjobs.com/external_career_page",
   "jobs_spec": "wd:abb/wd3/external_career_page",
-  "jobs_spec_basis": "saved board confirmed; wd:abb listed 800 postings, full coverage",
-  "evidence": "Workday board (800 listed, full) 2026-11-02: Discovery Information Systems Track 2027 (Cary NC, ends 2026-11-23, no visa sponsorship) still live via api; IS track, borderline software. R&D Early Career Program 2027 is engineering; other early roles are project/mechanical or non-US. Kept.",
-  "confidence": "medium"
+  "jobs_spec_basis": "saved board confirmed; wd:abb listed 2000 postings, full coverage",
+  "evidence": "Board re-read 2026-11-09 (2000, full): Discovery Information Systems Track 2027 (Cary NC) live via detail API, deadline 2026-11-23; other US entry roles are mechanical/electrical/project, no entry SWE.",
+  "confidence": "medium",
+  "checked": "2026-11-09",
+  "dropped": [],
+  "excluded_reason": null,
+  "no_sponsorship": false
 }

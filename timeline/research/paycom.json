@@ -1,13 +1,13 @@
 {
   "company": "Paycom",
   "tier": 5,
-  "checked": "2026-11-03",
+  "checked": "2026-11-10",
   "status": "closed",
   "postings": [],
   "dropped": [
     {
-      "url": "https://www.paycomjobs.com/jobs/websitejobs/software-developer/570247/grapevine-tx",
-      "reason": "gone: absent from get_all_jobs (116 postings) read in browser 2026-11-03"
+      "url": "https://www.paycomjobs.com/jobs/websitejobs/software-developer/572784/oklahoma-city-ok",
+      "reason": "gone: browser opens a redirect to the Paycom home page (utm_source=404) and the available-jobs list no longer shows it"
     }
   ],
   "last_cycle_opened": null,
@@ -16,6 +16,6 @@
   "no_sponsorship": false,
   "jobs_page": "https://www.paycomjobs.com/job-search/",
   "jobs_spec": null,
-  "evidence": "paycomjobs.com get_all_jobs endpoint read in browser 2026-11-03 (116 postings): no software developer role; IT is Datacenter Administrator and Network Security Engineer only. Software Developer (Grapevine, created 2026-10-24) seen by earlier run is absent. Rest sales, client success, HR, marketing.",
-  "confidence": "high"
+  "evidence": "available-paycom-jobs page re-read 2026-11-10: no developer or software roles listed (static HTML has none). Software Developer Oklahoma City 572784, seen 2026-11-06, redirected to a 404 on 2026-11-09, so closed.",
+  "confidence": "medium"
 }

@@ -1,7 +1,7 @@
 {
   "company": "Caterpillar",
   "tier": 5,
-  "checked": "2026-11-02",
+  "checked": "2026-11-09",
   "status": "open",
   "postings": [
     {
@@ -16,29 +16,21 @@
       "level": "unlabeled",
       "level_basis": "\"generally within the first 24 months of their career\"; \"0-2 years of relevant experience\"; internships or academic projects a plus; $89,210 start",
       "no_sponsorship": true
-    },
-    {
-      "title": "2027 IT Analyst - Entry Level",
-      "url": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Irving-Texas/XMLNAME-2027-IT-Analyst---Entry-Level_R0000385332",
-      "location": "Irving, TX; East Peoria, IL",
-      "opened": "2026-10-28",
-      "date_source": "workday startDate",
-      "deadline": "2026-11-09",
-      "grad_window": "degree complete by start date",
-      "live_verified": "api",
-      "level": "new-grad title",
-      "level_basis": "2027 Entry Level title; 0-2 years of relevant experience; application design, integration and testing duties",
-      "no_sponsorship": true
     }
   ],
-  "dropped": [],
+  "dropped": [
+    {
+      "url": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Irving-Texas/XMLNAME-2027-IT-Analyst---Entry-Level_R0000385332",
+      "reason": "gone: deadline 2026-11-09 passed; not in the 560-posting board or search, CXS API returns 403 permission denied (same as other removed reqs)"
+    }
+  ],
   "last_cycle_opened": "2026-01-26",
   "last_cycle_basis": "tracker history: Software Engineer (Peoria/Chicago/Irving) first seen 2026-01-26; Early Career Software Engineer 2025-02-18 (spring)",
   "excluded_reason": null,
   "no_sponsorship": false,
   "jobs_page": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers",
   "jobs_spec": "wd:cat/wd5/CaterpillarCareers",
-  "evidence": "Workday board (910, full) 2026-11-02: Software Engineer R0000392873 (0-2 yrs, ends 11-14) and 2027 IT Analyst Entry Level (ends 11-09) live, no sponsorship. Left out: Autonomy Services and Chicago PIM Software Engineer (no years, no sponsorship), Embedded Platform (no level), Positioning (third career level).",
+  "evidence": "Workday full board (560) read 2026-11-09. Software Engineer R0000392873 (0-2 yrs, ends 11-14, no sponsorship) live via API. 2027 IT Analyst Entry Level gone from board. Left out: Autonomy Services SWE (no years stated, Java backend, $97K-158K), Digital Twin, embedded, 2+ yr roles.",
   "confidence": "medium",
   "jobs_spec_basis": "saved wd board confirmed, lists Caterpillar jobs"
 }

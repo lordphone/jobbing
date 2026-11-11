@@ -6,7 +6,7 @@
   "dropped": [
     {
       "url": "https://job-boards.greenhouse.io/3redpartners/jobs/8631086002",
-      "reason": "gone: URL redirects to the board with error=true, API says Job not found, not on the 7-posting board (2026-11-02)"
+      "reason": "gone: API 404, not on full board, page redirects to board with error=true (2026-11-09 browser)"
     }
   ],
   "last_cycle_opened": null,
@@ -15,7 +15,7 @@
   "no_sponsorship": false,
   "jobs_page": "https://job-boards.greenhouse.io/3redpartners",
   "jobs_spec": "gh:3redpartners",
-  "evidence": "Greenhouse full board (7) read 2026-11-02: Graduate C++ Developer 8631086002 (2027, Chicago, opened 2026-07-17) is gone (URL redirects to board with error=true, API 404 Job not found). Only Graduate Trader remains, not SWE. 2019 evergreen C++/Quant Developer reqs ask more than 2 years.",
+  "evidence": "Greenhouse full board (5) read 2026-11-09: Graduate C++ Developer 8631086002 (2027, Chicago, opened 2026-07-17) not on board (API 404); its page redirects to the board with error=true. Board says postings are for experienced professionals. 2019 evergreen reqs not entry-level.",
   "confidence": "high",
-  "checked": "2026-11-02"
+  "checked": "2026-11-09"
 }

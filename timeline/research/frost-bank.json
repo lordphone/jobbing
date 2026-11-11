@@ -1,30 +1,21 @@
 {
- "checked": "2026-11-03",
- "status": "open",
- "evidence": "Careers page links to Frost Workday (189, full) read 2026-11-03. Trust Programmer Analyst I (0-2 yrs programming) counted. Left out: Software Engineer II (typically 2+ yrs, II level), Quality Automation Engineer I (test automation). No new-grad program.",
- "confidence": "medium",
  "company": "Frost Bank",
  "tier": 5,
- "postings": [
+ "status": "closed",
+ "postings": [],
+ "dropped": [
   {
-   "title": "Trust Programmer Analyst I",
    "url": "https://frostbank.wd5.myworkdayjobs.com/External/job/San-Antonio-TX---Downtown/Trust-Programmer-Analyst-I_R262045",
-   "location": "San Antonio, TX",
-   "opened": "2026-10-21",
-   "date_source": "workday startDate",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "unlabeled",
-   "level_basis": "requires bachelor's in CS and \"0-2 years of programming experience\"; codes and debugs Trust programs; I level",
-   "no_sponsorship": false
+   "reason": "gone: not on the Workday board; detail API returns permission denied, page does not exist"
   }
  ],
- "last_cycle_opened": null,
- "last_cycle_basis": "none found",
+ "last_cycle_opened": "2025-10-26",
+ "last_cycle_basis": "tracker first seen 2025-10-26: Engineer 1 - AI, San Antonio (frostbank Workday R251733)",
  "excluded_reason": null,
  "no_sponsorship": false,
  "jobs_page": "https://careers.frostbank.com/us/en",
  "jobs_spec": "wd:frostbank/wd5/External",
- "dropped": []
+ "evidence": "Workday full board (182) re-read 2026-11-10. Trust Programmer Analyst I (opened 2026-10-21) detail API says CLOSED (gone). Remaining: Software Engineer II/III, Quality Automation Engineer I (test automation role, left out).",
+ "confidence": "medium",
+ "checked": "2026-11-10"
 }

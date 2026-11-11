@@ -1,11 +1,8 @@
 {
- "checked": "2026-11-03",
- "dropped": [
-  {
-   "url": "https://travelers.wd5.myworkdayjobs.com/External/job/CT---Hartford/Software-Engineer-I---Elixir--Python--AWS_R-52134",
-   "reason": "gone: browser page says 'The page you are looking for doesn't exist', not on full board list"
-  }
- ],
+ "company": "Travelers",
+ "tier": 5,
+ "checked": "2026-11-10",
+ "status": "open",
  "postings": [
   {
    "title": "Engineering Development Program (EDP) - Data Engineering",
@@ -60,15 +57,13 @@
    "no_sponsorship": true
   }
  ],
- "excluded_reason": null,
- "no_sponsorship": true,
+ "dropped": [],
  "last_cycle_opened": "2025-08-01",
  "last_cycle_basis": "jobs.py history: Software Engineer I - .Net/MERN/AWS (St Paul) first seen 2025-08-01",
- "company": "Travelers",
- "tier": 5,
- "status": "open",
+ "excluded_reason": null,
+ "no_sponsorship": true,
  "jobs_page": "https://travelers.wd5.myworkdayjobs.com/External",
  "jobs_spec": "wd:travelers/wd5/External",
- "evidence": "Workday full board (397) read 2026-11-03: four counted postings (2 Software Engineer I, 2 EDP) live via API, reposted by Workday, earlier opened dates kept. Elixir SWE I gone. Data Engineer I and risk-engineering roles not counted. No deadline; each says no H-1B sponsorship.",
+ "evidence": "Workday full board (422) read 2026-11-10. Four counted postings (2 Software Engineer I, 2 EDP) still listed via API; Data Engineer I and risk-engineering roles not counted; Workday Integration Engineer lists no level so left out. No deadline; postings say no H-1B/TN/OPT sponsorship.",
  "confidence": "high"
 }

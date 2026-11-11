@@ -1,16 +1,43 @@
 {
-  "checked": "2026-11-03",
-  "postings": [],
-  "dropped": [],
+  "company": "Guidewire Software",
+  "tier": 5,
+  "status": "open",
+  "postings": [
+    {
+      "title": "Software Engineer (Cloud Data Platform, Python/AWS)",
+      "url": "https://guidewire.wd5.myworkdayjobs.com/external/job/United-States---Exton-PA/Software-Engineer_JR_15376-1",
+      "location": "Exton, PA",
+      "opened": "2026-11-04",
+      "date_source": "workday startDate",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "Required: degree 'and one year of software engineering experience'; pay $86,000 - $164,000",
+      "no_sponsorship": false
+    },
+    {
+      "title": "Software Engineer (Java/AWS distributed systems)",
+      "url": "https://guidewire.wd5.myworkdayjobs.com/external/job/United-States---Exton-PA/Software-Engineer_JR_15373-1",
+      "location": "Exton, PA",
+      "opened": "2026-11-04",
+      "date_source": "workday startDate",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "Required: '0-2+ years' experience in a Software Engineer or similar role'; pay $86,000 - $164,000",
+      "no_sponsorship": false
+    }
+  ],
   "last_cycle_opened": "2025-12-04",
   "last_cycle_basis": "Tracker first seen: AI Engineer, San Mateo CA, 2025-12-04; also Machine Learning Engineer I - Generative AI 2025-06-24 and Software Engineer 1 San Mateo 2026-06-08 (gone).",
   "excluded_reason": null,
   "no_sponsorship": false,
-  "company": "Guidewire Software",
-  "tier": 5,
-  "status": "closed",
   "jobs_page": "https://guidewire.wd5.myworkdayjobs.com/external",
   "jobs_spec": "wd:guidewire/wd5/external",
-  "evidence": "Workday full board (113) read 2026-11-03: no entry-level US/Toronto SWE. Junior AI Engineer - Applied AI (opened 2026-10-21, JR_15319) is not on the board and the prior run saw its page gone, so closed. ML Platform needs 3+ yrs; Consultant Developer 2-4 yrs consulting.",
-  "confidence": "medium"
+  "evidence": "Workday full board (118) re-read 2026-11-10: two Exton PA Software Engineer reqs (JR_15373 0-2+ yrs, JR_15376 one year) posted 2026-11-04, still listed and live via API. Other US/Toronto roles (ML Platform, Consultant Developer) need 2-3+ yrs or are senior; support/QA roles are outside US.",
+  "confidence": "medium",
+  "checked": "2026-11-10",
+  "dropped": []
 }

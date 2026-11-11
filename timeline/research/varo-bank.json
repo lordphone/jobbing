@@ -8,9 +8,11 @@
   "no_sponsorship": false,
   "jobs_page": "https://careers.kula.ai/varo-money",
   "jobs_spec": null,
-  "evidence": "careers.kula.ai/varo-money server-rendered list read 2026-11-03 (8 roles): tech roles are SRE (Contractor), Security Engineer, Business Systems Analyst; rest finance, ops, marketing, product. No entry-level SWE.",
+  "evidence": "careers.kula.ai/varo-money list read via WebFetch 2026-11-10 (10 roles): tech roles are SRE (Contractor), Security Engineer, Business Systems Analyst; rest finance, ops, marketing, product. No entry-level SWE.",
   "confidence": "medium",
   "postings": [],
   "dropped": [],
-  "checked": "2026-11-03"
+  "checked": "2026-11-10",
+  "jobs_spec_basis": "Varo careers list hosted on kula.ai, no API spec; read as server-rendered HTML",
+  "slug": "varo-bank"
 }

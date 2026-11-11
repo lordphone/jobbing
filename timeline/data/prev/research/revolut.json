@@ -1,16 +1,16 @@
 {
   "company": "Revolut",
   "tier": 4,
-  "status": "no_program_found",
-  "postings": [],
+  "status": "unknown",
   "last_cycle_opened": null,
-  "last_cycle_basis": null,
+  "last_cycle_basis": "none found",
   "excluded_reason": null,
   "jobs_page": "https://www.revolut.com/careers/team/engineering/",
   "jobs_spec": null,
-  "evidence": "Browser 2026-11-02: Revolut careers (295 positions) and Engineering team page (19): Graduate Programme 2027 SWE roles (Android, Frontend, Appsec) list only Barcelona, Dubai, Krakow, Lisbon, London, Madrid hubs. Filter for New York returned 0 positions. No US, Toronto or Vancouver entry-level SWE.",
-  "confidence": "medium",
-  "checked": "2026-11-02",
+  "evidence": "revolut.com blocks fetch (403) for the careers list and position pages, so no first-party posting was opened. Search snippets of Revolut's Graduate Programme 2027 SWE pages say hubs in Poland, Portugal, Spain, UAE, UK; an aggregator tags New York, unconfirmed. Earlier run said no_program_found; changed to unknown because the board could not be read.",
+  "confidence": "low",
+  "postings": [],
   "dropped": [],
-  "no_sponsorship": false
+  "no_sponsorship": false,
+  "checked": "2026-11-09"
 }

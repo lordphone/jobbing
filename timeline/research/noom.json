@@ -1,16 +1,21 @@
 {
  "company": "Noom",
  "tier": 4,
- "checked": "2026-11-03",
  "status": "closed",
- "postings": [],
- "dropped": [],
+ "dropped": [
+  {
+   "url": "https://www.noom.com/careers/job-listings/?gh_jid=8114573",
+   "reason": "gone: page shows no job and Greenhouse API has no such posting (same for 8140376 and 8092909)"
+  }
+ ],
  "last_cycle_opened": "2025-06-30",
  "last_cycle_basis": "jobs.py history: tracker first seen 2025-06-30 (Agentic Engineer New Grad)",
- "excluded_reason": null,
- "no_sponsorship": false,
  "jobs_page": "https://www.noom.com/careers/job-listings/",
  "jobs_spec": "gh:noomgrowth",
- "evidence": "Greenhouse noomgrowth (4, full) read 2026-11-03 has no engineering roles. Agentic Engineer New Grad postings 8114573, 8140376, 8092909 (first seen Aug-Sep 2026) are not on the board and the Greenhouse job API returns 404 for them, so closed.",
- "confidence": "medium"
+ "evidence": "2026-11-10 Greenhouse noomgrowth (4, full) has no engineering roles. Agentic Engineer New Grad postings 8114573, 8140376, 8092909 (first seen Aug-Sep 2026) are not on the board and detail does not find them, so closed.",
+ "confidence": "medium",
+ "checked": "2026-11-10",
+ "postings": [],
+ "excluded_reason": null,
+ "no_sponsorship": false
 }

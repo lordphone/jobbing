@@ -1,17 +1,16 @@
 {
-  "status": "not_yet",
-  "evidence": "ADP career site API (91 requisitions) listed 2026-11-03: engineering-like titles are only Information Security Engineer and Business System Developer (experienced). Newegg Early Career Talent Program (temp to hire) is a generic cross-BU program with no software-engineering duties, not counted. No entry SWE posting.",
-  "confidence": "medium",
   "company": "Newegg",
   "tier": 5,
-  "checked": "2026-11-03",
+  "checked": "2026-11-10",
+  "status": "no_program_found",
   "postings": [],
   "dropped": [],
   "last_cycle_opened": null,
-  "last_cycle_basis": null,
+  "last_cycle_basis": "none found; no tracker history",
   "excluded_reason": null,
   "no_sponsorship": false,
   "jobs_page": "https://myjobs.adp.com/newegg/?c=2176407&d=ExternalCareerSite",
   "jobs_spec": null,
-  "jobs_spec_basis": "no API board; ADP career site read in browser"
+  "evidence": "ADP MyJobs board opened in browser 2026-11-10: search for software returned 22 jobs in total, first page and 2026-11-09 engineer/software searches show only QC, legal, HR, sales, merchandising, finance and fulfillment roles. No software roles.",
+  "confidence": "medium"
 }

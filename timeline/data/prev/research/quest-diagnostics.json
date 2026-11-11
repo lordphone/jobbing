@@ -15,29 +15,25 @@
       "level": "unlabeled",
       "level_basis": "Required Work Experience: 1+ Years of Relevant Experience; bachelor's required; implement and maintain features, no lead or mentor duties",
       "no_sponsorship": false
-    },
-    {
-      "title": "LIMS/LIS Software Engineer",
-      "url": "https://careers.questdiagnostics.com/job/marlborough/lims-lis-software-engineer/38852/100775615440",
-      "location": "Marlborough, MA; Baltimore, MD; Secaucus, NJ (hybrid; posting says other locations nationwide are available)",
-      "opened": "2026-09-17",
-      "date_source": "page text (datePosted)",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "browser",
-      "level": "unlabeled",
-      "level_basis": "Required Work Experience: 1+ Years of Relevant Experience; bachelor's required; implement and maintain features, no lead or mentor duties",
-      "no_sponsorship": false
     }
   ],
-  "dropped": [],
+  "dropped": [
+    {
+      "url": "https://careers.questdiagnostics.com/job/secaucus/technology-associate/38852/102899746352",
+      "reason": "gone: posting page returns 404 \"Job Not Found\" on 2026-11-09 and is absent from the sitemap"
+    },
+    {
+      "url": "https://careers.questdiagnostics.com/job/marlborough/lims-lis-software-engineer/38852/100775615440",
+      "reason": "gone: posting page returns 404 \"Job Not Found\" and is absent from the sitemap"
+    }
+  ],
   "last_cycle_opened": null,
   "last_cycle_basis": "no tracker history; no new-grad SWE found.",
   "excluded_reason": null,
   "no_sponsorship": false,
   "jobs_page": "https://careers.questdiagnostics.com/search-jobs/software%20engineer",
   "jobs_spec": null,
-  "evidence": "Sitemap of careers.questdiagnostics.com scanned 2026-11-02 for software/data/engineer titles; both posting pages re-read over HTTP: LIMS/LIS Software Engineer and Full Stack Software Workflow Engineer (PHP) still live with Apply, datePosted 2026-09-17, require 1+ yrs, no lead duties. Site search is not keyword-filterable; no other entry software roles found.",
+  "evidence": "2026-11-09 sitemap scan (2146 jobs) plus page fetches. Full Stack PHP engineer (1+ yrs, posted 2026-09-17, Marlborough) still returns 200 with Apply. Technology Associate rotational program (posted 11-05) now 404. Engineer Software II needs 2-3 yrs; others senior or India.",
   "confidence": "medium",
-  "checked": "2026-11-02"
+  "checked": "2026-11-09"
 }

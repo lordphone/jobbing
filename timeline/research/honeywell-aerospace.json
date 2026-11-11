@@ -1,31 +1,30 @@
 {
-  "company": "Honeywell Aerospace",
-  "tier": 5,
-  "checked": "2026-11-03",
-  "status": "open",
-  "postings": [
-    {
-      "title": "Software Engineering Full Time Employee - Recent Grad 2027",
-      "url": "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/120524",
-      "location": "United States (no city listed)",
-      "opened": "2026-08-31",
-      "date_source": "oracle posted",
-      "deadline": null,
-      "grad_window": "Aug 2026 - May 2027",
-      "live_verified": "browser",
-      "level": "new-grad title",
-      "level_basis": null,
-      "no_sponsorship": true
-    }
-  ],
-  "dropped": [],
-  "last_cycle_opened": "2025-09-26",
-  "last_cycle_basis": "tracker first seen: Software Engineer I, Clearwater FL / Fort Mill SC",
-  "excluded_reason": null,
-  "no_sponsorship": false,
-  "jobs_page": "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/jobs",
-  "jobs_spec": "oracle:icfcjb.fa.ocs.oraclecloud.com/Aerospace",
-  "jobs_spec_basis": "saved board confirmed: full read returned the company's own postings",
-  "evidence": "Oracle board (699) read 2026-11-03. Req 120524 Software Engineering Recent Grad 2027 not in the list output but its page shows Apply Now (browser) and the API returns it; grad Aug 2026-May 2027, no sponsorship, no US-person text. 120265 and Clearwater SWE I 127431/99125642 require US citizenship/clearance (excluded); IS/Cyber/Data Science recent grad is not SWE.",
-  "confidence": "high"
+ "company": "Honeywell Aerospace",
+ "tier": 5,
+ "checked": "2026-11-10",
+ "status": "open",
+ "postings": [
+  {
+   "title": "Software Engineering Full Time Employee - Recent Grad 2027",
+   "url": "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/120524",
+   "location": "United States (no city listed)",
+   "opened": "2026-08-31",
+   "date_source": "oracle posted date",
+   "deadline": null,
+   "grad_window": "Aug 2026 - May 2027",
+   "live_verified": "api",
+   "level": "new-grad title",
+   "level_basis": null,
+   "no_sponsorship": true
+  }
+ ],
+ "dropped": [],
+ "last_cycle_opened": "2025-09-26",
+ "last_cycle_basis": "tracker first seen: Software Engineer I, Clearwater FL / Fort Mill SC",
+ "excluded_reason": null,
+ "no_sponsorship": false,
+ "jobs_page": "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/jobs",
+ "jobs_spec": "oracle:icfcjb.fa.ocs.oraclecloud.com/Aerospace",
+ "evidence": "Oracle board (749, full) read 2026-11-10; req 120524 Recent Grad 2027 live via detail API (grad Aug 2026-May 2027, no sponsorship). New SWE I-Web Applications (Phoenix, 128040) requires U.S. person, Clearwater SWE I 127431/99125642 require citizenship and clearance, all left out.",
+ "confidence": "medium"
 }

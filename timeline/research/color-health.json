@@ -1,30 +1,21 @@
 {
   "company": "Color Health",
   "tier": 4,
-  "checked": "2026-11-03",
-  "status": "leftover_2026",
-  "postings": [
-    {
-      "title": "Software Engineer, New Grad 2026",
-      "url": "https://jobs.ashbyhq.com/color-health/41fa6f16-b2f2-46c6-bdb4-9aae3b9b5b96",
-      "location": "South San Francisco, CA",
-      "opened": "2026-07-28",
-      "date_source": "ashby publishedAt",
-      "deadline": null,
-      "grad_window": "Graduated 2025 or 2026",
-      "live_verified": "api",
-      "level": "new-grad title",
-      "level_basis": "Title 'New Grad 2026'; 'Graduated in 2025 or 2026 with a four year degree in Computer Science'",
-      "no_sponsorship": false
-    }
-  ],
-  "dropped": [],
+  "status": "not_yet",
+  "postings": [],
   "last_cycle_opened": "2026-07-28",
-  "last_cycle_basis": "Only new-grad SWE posting found is this one (graduated 2025/2026), https://jobs.ashbyhq.com/color-health/41fa6f16-b2f2-46c6-bdb4-9aae3b9b5b96; counts as last-cycle leftover.",
-  "excluded_reason": null,
-  "no_sponsorship": false,
+  "last_cycle_basis": "tracker first seen of New Grad 2026 posting",
   "jobs_page": "https://jobs.ashbyhq.com/color-health",
   "jobs_spec": "ashby:color-health",
+  "evidence": "Ashby full board (17) read 2026-11-10: no entry-level SWE listed (only Senior SWE AI Platform). The 2026 New Grad posting (Jul 2026, 2026 cohort) now 404s. Last cycle opened 2026-07-28; nothing this cycle yet.",
   "confidence": "high",
-  "evidence": "Ashby full board (21) re-read 2026-11-03: only entry SWE is New Grad 2026 (graduated 2025 or 2026), published 2026-07-28, still listed; last-cycle leftover, no 2027 role."
+  "checked": "2026-11-10",
+  "dropped": [
+    {
+      "url": "https://jobs.ashbyhq.com/color-health/41fa6f16-b2f2-46c6-bdb4-9aae3b9b5b96",
+      "reason": "gone: Ashby page returns 404 and the posting is not on the Ashby board (full, 17); it was the 2026 new-grad leftover"
+    }
+  ],
+  "excluded_reason": null,
+  "no_sponsorship": false
 }

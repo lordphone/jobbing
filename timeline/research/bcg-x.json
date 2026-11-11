@@ -1,21 +1,16 @@
 {
- "company": "BCG X",
- "tier": 5,
- "checked": "2026-11-03",
- "status": "closed",
- "postings": [],
- "dropped": [
-  {
-   "url": "https://careers.bcg.com/global/en/job/59461",
-   "reason": "gone: page loads with no description or Apply; experienced-level FDE AI Engineer, no entry label"
-  }
- ],
- "last_cycle_opened": "2025-11-24",
- "last_cycle_basis": "tracker 2025-11-24: BCG X AI Engineer, https://careers.bcg.com/global/en/job/55995 (not first-party)",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://careers.bcg.com/global/en/search-results",
- "jobs_spec": null,
- "evidence": "Phenom widgets API (8 keyword searches, US/Canada) 2026-11-03: only campus BCG X roles are FDE AI Engineer/Scientist internships. FDE AI Engineer 59461 still in search but page has no description or Apply. No live entry SWE.",
- "confidence": "medium"
+  "company": "BCG X",
+  "tier": 5,
+  "checked": "2026-11-10",
+  "status": "not_yet",
+  "postings": [],
+  "dropped": [],
+  "last_cycle_opened": "2025-11-24",
+  "last_cycle_basis": "tracker 2025-11-24: BCG X AI Engineer, https://careers.bcg.com/global/en/job/55995 (not first-party)",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://careers.bcg.com/global/en/search-results",
+  "jobs_spec": null,
+  "evidence": "Phenom widgets API paged over all 934 listings 2026-11-10: campus BCG X roles are FDE AI Engineer/Scientist internships (Boston). US FDE AI Engineer 59461 (posted 2026-09-22) and Toronto/Montreal FDE AI Engineer 63149 (posted 2026-11-10) are I/II/III/Senior ladders with no years or entry label, left out as unclear. Nothing counted live.",
+  "confidence": "medium"
 }

@@ -1,16 +1,30 @@
 {
-  "status": "not_yet",
-  "last_cycle_opened": "2025-11-05",
-  "last_cycle_basis": "tracker first seen 2025-11-05 (new-grad posting, Mercury Insurance)",
-  "evidence": "iCIMS search (software, engineer, graduate, entry level, associate, developer) read via curl 2026-11-03: engineering roles are Senior, Staff, Principal, Director and Manager only. No entry-level or new-grad SWE open; last cycle's new-grad posting is gone.",
-  "confidence": "medium",
-  "company": "Mercury Insurance",
-  "tier": 5,
-  "checked": "2026-11-03",
-  "postings": [],
+  "checked": "2026-11-10",
   "dropped": [],
   "excluded_reason": null,
   "no_sponsorship": false,
+  "postings": [
+    {
+      "title": "Software Engineer I",
+      "url": "https://careers-mercuryinsurance.icims.com/jobs/6943/software-engineer-i/job",
+      "location": "Remote (US) (no city listed)",
+      "opened": "2026-11-08",
+      "date_source": "tracker first seen (page datePosted 2026-11-09)",
+      "deadline": "2026-11-13",
+      "grad_window": null,
+      "live_verified": "browser",
+      "level": "new-grad title",
+      "level_basis": "Title Software Engineer I: works under guidance of senior engineers, simple scenarios; bachelor degree, no years required",
+      "no_sponsorship": false
+    }
+  ],
+  "company": "Mercury Insurance",
+  "tier": 5,
+  "status": "open",
+  "last_cycle_opened": "2025-11-05",
+  "last_cycle_basis": "tracker first seen 2025-11-05 (new-grad posting, Mercury Insurance)",
   "jobs_page": "https://careers-mercuryinsurance.icims.com",
-  "jobs_spec": null
+  "jobs_spec": null,
+  "evidence": "iCIMS list and posting page read via curl 2026-11-10: only entry role is Software Engineer I (ID 2026-6943, US-Remote), live with Apply, bachelor required, no years; page validThrough 2026-11-13. Everything else is Senior, Staff, Lead, Manager or non-engineering.",
+  "confidence": "medium"
 }

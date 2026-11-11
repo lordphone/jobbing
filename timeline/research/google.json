@@ -1,44 +1,36 @@
 {
-  "postings": [
-    {
-      "title": "Software Engineer II, Early Career",
-      "url": "https://www.google.com/about/careers/applications/jobs/results/109116638069957318-software-engineer-ii-early-career",
-      "location": "Mountain View, CA; Kirkland, WA; Los Angeles, CA; Madison, WI; New York, NY; Palo Alto, CA; Pittsburgh, PA; Raleigh, NC; Durham, NC; San Bruno, CA; Seattle, WA; Sunnyvale, CA",
-      "opened": "on or before 2026-11-03",
-      "date_source": "page text (no posted date shown)",
-      "deadline": "at least 2026-11-27",
-      "grad_window": null,
-      "live_verified": "browser",
-      "level": "new-grad title",
-      "level_basis": "Title says Early Career, listed under target_level=EARLY; min quals Bachelor's + 1 year software development; $123,000-$174,000",
-      "no_sponsorship": false
-    },
-    {
-      "title": "UX Engineer, HUE Futures",
-      "url": "https://www.google.com/about/careers/applications/jobs/results/131685895836181190-ux-engineer-hue-futures",
-      "location": "San Francisco, CA",
-      "opened": "on or before 2026-10-26",
-      "date_source": "page text",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "browser",
-      "level": "unlabeled",
-      "level_basis": "Listed under Google's own target_level=EARLY filter; requires Bachelor's and '1 year of experience in front-end development, technical UX design, or prototyping'",
-      "no_sponsorship": false
-    }
-  ],
-  "dropped": [],
-  "last_cycle_opened": "2025-09-30",
-  "last_cycle_basis": "tracker first-seen 2025-09-30, New Grad 2026: Software Engineer",
-  "excluded_reason": null,
-  "no_sponsorship": false,
-  "checked": "2026-11-03",
-  "company": "Google",
-  "tier": 1,
-  "status": "open",
-  "jobs_page": "https://www.google.com/about/careers/applications/jobs/results/?target_level=EARLY&location=United%20States",
-  "jobs_spec": null,
-  "jobs_spec_basis": "no API; google.com/about/careers is Google's own site",
-  "evidence": "Google careers HTML fetched 2026-11-03: EARLY-level US list (6 pages) plus 2027 searches. SWE II Early Career (1 yr, Apply, open until at least 2026-11-27) and UX Engineer HUE Futures live. 2027 Start SWE (Infrastructure, AI/ML) PhD-only.",
-  "confidence": "medium"
+ "company": "Google",
+ "tier": 1,
+ "status": "open",
+ "postings": [
+  {
+   "title": "Software Engineer II, Early Career",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/109116638069957318-software-engineer-ii-early-career",
+   "location": "Mountain View, CA; Kirkland, WA; Los Angeles, CA; Madison, WI; New York, NY; Palo Alto, CA; Pittsburgh, PA; Raleigh, NC; Durham, NC; San Bruno, CA; Seattle, WA; Sunnyvale, CA",
+   "opened": "on or before 2026-11-03",
+   "date_source": "page text (no posted date shown); tracker first seen 2026-11-01",
+   "deadline": "at least 2026-11-27",
+   "grad_window": null,
+   "live_verified": "browser",
+   "level": "new-grad title",
+   "level_basis": "Title says Early Career, Google target_level=EARLY; min quals Bachelors + 1 year software development",
+   "no_sponsorship": false
+  }
+ ],
+ "dropped": [
+  {
+   "url": "https://www.google.com/about/careers/applications/jobs/results/131685895836181190-ux-engineer-hue-futures",
+   "reason": "gone: page returns generic Jobs search page, not in EARLY US list"
+  }
+ ],
+ "last_cycle_opened": "2025-09-30",
+ "last_cycle_basis": "tracker first-seen 2025-09-30, New Grad 2026: Software Engineer",
+ "excluded_reason": null,
+ "no_sponsorship": false,
+ "jobs_page": "https://www.google.com/about/careers/applications/jobs/results/?target_level=EARLY&location=United%20States",
+ "jobs_spec": null,
+ "jobs_spec_basis": "no API; google.com/about/careers is Google's own site",
+ "evidence": "Google careers HTML (EARLY level, US, 72 results) and posting pages re-read 2026-11-10. SWE II Early Career (1 yr, Apply shown, window open until at least 2026-11-27) live. UX Engineer HUE Futures page now returns the generic search page and is not listed, so dropped. PhD roles excluded; Security Engineer II and Network Automation not SWE.",
+ "confidence": "medium",
+ "checked": "2026-11-10"
 }

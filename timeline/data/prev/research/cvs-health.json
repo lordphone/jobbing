@@ -1,30 +1,22 @@
 {
-  "company": "CVS Health",
-  "tier": 5,
-  "checked": "2026-11-02",
-  "status": "open",
-  "postings": [
-    {
-      "title": "Software Engineer (.NET/Python)",
-      "url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/RI---Work-from-home/Software-Engineer--NET-Python-_R1084915",
-      "location": "Remote (RI - Work from home)",
-      "opened": "2026-10-30",
-      "date_source": "workday startDate",
-      "deadline": "2026-11-20",
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "unlabeled",
-      "level_basis": "requires 2+ years; works alongside senior engineers under guidance; separate Senior title exists; pay $79,310-$158,620",
-      "no_sponsorship": false
-    }
-  ],
-  "dropped": [],
-  "last_cycle_opened": "2025-06-29",
-  "last_cycle_basis": "jobs.py history: Associate Software Engineer (Irving TX) first seen 2025-06-29; Associate Software Development Engineer (Hartford) 2025-08-29",
-  "excluded_reason": null,
-  "no_sponsorship": false,
-  "jobs_page": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers",
-  "jobs_spec": "wd:cvshealth/wd1/CVS_Health_Careers",
-  "evidence": "Workday searched (19.3k, not full). Software Engineer (.NET/Python) 2+ yrs live via API, kept as borderline. SDE R1087826/R1081535 need 3+ yrs; AI Engineer GenAI (Dallas) asks 2+ yrs ML, level unclear, left out; 2027 roles are internships only.",
-  "confidence": "medium"
+ "company": "CVS Health",
+ "tier": 5,
+ "checked": "2026-11-09",
+ "status": "closed",
+ "postings": [],
+ "dropped": [
+  {
+   "url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/RI---Work-from-home/Software-Engineer--NET-Python-_R1084915",
+   "reason": "gone: Workday API returns HTTP 404 for the job, jobs.py detail says NOT ON THE BOARD, and a text search for R1084915 and '.NET' finds only the Senior sibling R1084923"
+  }
+ ],
+ "last_cycle_opened": "2025-06-29",
+ "last_cycle_basis": "jobs.py history: Associate Software Engineer (Irving TX) first seen 2025-06-29; Associate Software Development Engineer (Hartford) 2025-08-29",
+ "excluded_reason": null,
+ "no_sponsorship": false,
+ "jobs_page": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers",
+ "jobs_spec": "wd:cvshealth/wd1/CVS_Health_Careers",
+ "evidence": "Workday searched 2026-11-09 (keyword searches, not the full 19k board). Software Engineer (.NET/Python) R1084915 (opened 2026-10-30, counted open 2026-11-06) is now gone (API 404). Remaining engineering roles are Senior/Staff/Principal, II-level, or Summer 2027 internships.",
+ "confidence": "medium",
+ "jobs_spec_basis": "saved Workday board works; careers page Apply links go to cvshealth.wd1 CVS_Health_Careers"
 }

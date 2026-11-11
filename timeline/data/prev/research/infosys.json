@@ -1,36 +1,17 @@
 {
- "company": "Infosys",
- "tier": 5,
- "checked": "2026-11-02",
- "status": "leftover_2026",
- "postings": [
-  {
-   "title": "Specialist Programmer",
-   "url": "https://digitalcareers.infosys.com/global-careers/company-job/description/reqid/145643BR",
-   "location": "Austin, TX; Charlotte, NC; Phoenix, AZ; Raleigh, NC; Richardson, TX; Somerset, NJ",
-   "opened": "on or before 2026-09-27",
-   "date_source": "page text (no date shown); on board 2026-10-18",
-   "deadline": null,
-   "grad_window": "Dec 2024 - Aug 2026",
-   "live_verified": "browser",
-   "level": "new-grad title",
-   "level_basis": null,
-   "no_sponsorship": true
-  }
- ],
- "dropped": [
-  {
-   "url": "https://digitalcareers.infosys.com/global-careers/company-job/description/reqid/152904BR",
-   "reason": "gone: not in the full 1209-job board read 2026-11-02; page was a Dec 2024-Aug 2026 window leftover"
-  }
- ],
- "last_cycle_opened": null,
- "last_cycle_basis": "no tracker history; rolling program with no dated source",
- "excluded_reason": null,
- "no_sponsorship": true,
- "jobs_page": "https://digitalcareers.infosys.com/infosys/global-careers",
- "jobs_spec": null,
- "jobs_spec_basis": "Board is JS-rendered with no usable API",
- "evidence": "2026-11-02: browser pane read all 1209 jobs on the Infosys board; no entry-level US SWE listed (Technology Analyst US asks 4-7 yrs; rest are consultant/experienced Java roles). Specialist Programmer 145643BR page (not in the list) still shows Apply now, grad window Dec 2024-Aug 2026 (leftover), no sponsorship.",
- "confidence": "medium"
+  "company": "Infosys",
+  "tier": 5,
+  "status": "not_yet",
+  "postings": [],
+  "dropped": [],
+  "last_cycle_opened": null,
+  "last_cycle_basis": "no tracker history; rolling program with no dated source",
+  "excluded_reason": null,
+  "no_sponsorship": true,
+  "jobs_page": "https://digitalcareers.infosys.com/infosys/global-careers",
+  "jobs_spec": null,
+  "jobs_spec_basis": "Board is JS-rendered Algolia-style search with no usable API; searched in browser",
+  "evidence": "2026-11-09 browser: board pages (100 per page, ~1150 of ~1217 jobs loaded, 608 US) scanned. US roles are experienced Java/AWS/.NET developers, analysts and consultants (Technology Analyst asks 4-7 yrs); no graduate, trainee or entry program. Leftover Specialist Programmer 145643BR still 404. Rolling program may reappear.",
+  "confidence": "medium",
+  "checked": "2026-11-09"
 }

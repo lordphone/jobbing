@@ -1,6 +1,6 @@
 # Company List
 
-1957 companies.
+2005 companies.
 
 A company owned by another company gets its own entry if it hires under its own name, like Tinder, Slack, Twitch, X, or Hulu. Only merge entries that are the same company listed twice.
 
@@ -368,7 +368,7 @@ Tiers rank how much a new-grad offer is worth having: how hard it is to get, how
 - Rockstar Games
 - Pixar Animation Studios
 
-## 4. Solid (625)
+## 4. Solid (653)
 
 ### FAANG+ / Big Tech
 
@@ -446,6 +446,22 @@ Tiers rank how much a new-grad offer is worth having: how hard it is to get, how
 - Genesis Therapeutics
 - Gumloop
 - Endeavor AI
+- Nooks
+- Boson AI
+- Faros AI
+- Preference Model
+- Ambral
+- Hyphenate
+- NextToken
+- Rhoda AI
+- Strada
+- Natoma
+- Julius AI
+- FlexAI
+- Nuance Labs
+- Relling
+- Ande
+- Composio
 
 ### Late-stage / unicorns
 
@@ -554,6 +570,16 @@ Tiers rank how much a new-grad offer is worth having: how hard it is to get, how
 - Promise
 - Loop
 - Aptos Labs
+- Arch (arch.co)
+- Remi
+- Human Interest
+- Atoms
+- Meow
+- Authentic
+- Agave
+- SuperApp
+- D3
+- Sola
 
 ### Quant / trading
 
@@ -769,6 +795,8 @@ Tiers rank how much a new-grad offer is worth having: how hard it is to get, how
 - Chalk
 - Aviatrix
 - BRM
+- Alation
+- Qumulo
 
 ### Chips, hardware & infrastructure
 
@@ -1025,7 +1053,7 @@ Tiers rank how much a new-grad offer is worth having: how hard it is to get, how
 - Brookhaven National Laboratory
 - National Laboratory of the Rockies (formerly NREL)
 
-## 5. Fallback (1042)
+## 5. Fallback (1062)
 
 ### AI labs & AI-first
 
@@ -1204,6 +1232,9 @@ Tiers rank how much a new-grad offer is worth having: how hard it is to get, how
 - Cetera Financial Group
 - Jackson Financial
 - Frost Bank
+- CSI (Computer Services, Inc.)
+- Old Republic Title
+- Brown & Brown Insurance
 
 ### Enterprise software & security
 
@@ -1358,6 +1389,13 @@ Tiers rank how much a new-grad offer is worth having: how hard it is to get, how
 - R1 RCM
 - Versaterm
 - Bombora
+- Ensora Health
+- Planview
+- CDK Global
+- Applied Systems
+- Constant Contact
+- Mirantis
+- iPipeline
 
 ### Chips, hardware & infrastructure
 
@@ -1459,6 +1497,7 @@ Tiers rank how much a new-grad offer is worth having: how hard it is to get, how
 - Thorlabs
 - ASM International
 - Hyve Solutions
+- Adtran
 
 ### Auto, aerospace & defense
 
@@ -1799,6 +1838,9 @@ Tiers rank how much a new-grad offer is worth having: how hard it is to get, how
 - IMEG
 - CliftonLarsonAllen
 - Fujitsu
+- RoviSys
+- NewRocket
+- Atomic Object
 
 ### Traditional companies with large tech orgs
 
@@ -2098,3 +2140,9 @@ Tiers rank how much a new-grad offer is worth having: how hard it is to get, how
 - Pentair
 - Bio-Techne
 - Alliant Energy
+- Extra Space Storage
+- MedImpact
+- D.R. Horton
+- GuideWell Mutual
+- Globus Medical
+- Allegion

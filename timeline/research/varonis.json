@@ -3,15 +3,14 @@
   "tier": 5,
   "status": "no_program_found",
   "last_cycle_opened": null,
-  "last_cycle_basis": "no tracker or page evidence found",
-  "excluded_reason": null,
-  "no_sponsorship": false,
+  "last_cycle_basis": "no tracker history found",
   "jobs_page": "https://jobs.jobvite.com/varonis",
   "jobs_spec": null,
-  "jobs_spec_basis": "careers list is Jobvite with no API spec; read in full via fetch",
-  "evidence": "Jobvite list fetched 2026-11-03 (56 jobs shown): US/Canada R&D is Applied Data Scientist, Cloud Security Researcher, DevOps Vancouver, Senior SWE Vancouver, Software Escalation Engineer (Python). No entry-level SWE or new-grad track.",
-  "confidence": "medium",
-  "checked": "2026-11-03",
+  "evidence": "Jobvite list read over HTTP 2026-11-10 (R&D section full): Senior SWE (Vancouver), Software Escalation Engineer (Python, Vancouver, 3+ yrs per earlier read), Data Scientists, DevOps, Cloud Security Researcher. No entry-level SWE and no new-grad program.",
+  "confidence": "high",
+  "checked": "2026-11-10",
   "postings": [],
-  "dropped": []
+  "dropped": [],
+  "excluded_reason": null,
+  "no_sponsorship": false
 }

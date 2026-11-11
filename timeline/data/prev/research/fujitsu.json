@@ -1,1 +1,17 @@
-{"company":"Fujitsu","tier":5,"checked":"2026-11-02","status":"unknown","postings":[],"dropped":[],"last_cycle_opened":null,"last_cycle_basis":"no evidence found","excluded_reason":null,"no_sponsorship":false,"jobs_page":"https://jobs.fnc.fujitsu.com/viewalljobs/","jobs_spec":null,"jobs_spec_basis":"Fujitsu US careers page says click Search jobs for North American companies; board is SuccessFactors at jobs.fnc.fujitsu.com, no API spec","evidence":"Fujitsu North America job list jobs.fnc.fujitsu.com could not be read: curl returned empty, WebFetch hit an expired certificate, browser pane tab cap reached. Search snippets show only experienced SWE III-V titles; a Students and New Graduates category exists. Retry later.","confidence":"low"}
+{
+  "checked": "2026-11-09",
+  "postings": [],
+  "dropped": [],
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "company": "Fujitsu",
+  "tier": 5,
+  "status": "no_program_found",
+  "last_cycle_opened": null,
+  "last_cycle_basis": "none found",
+  "jobs_page": "https://www.jobs.global.fujitsu.com/search/",
+  "jobs_spec": null,
+  "jobs_spec_basis": "no API; careers site jobs.global.fujitsu.com read via its sitemap (704 job URLs, titles only)",
+  "evidence": "Sitemap of jobs.global.fujitsu.com (704 jobs) read 2026-11-09, titles only: US/Toronto items are Oracle consultants, Software Developer Engineer IV (Richardson TX), senior AI researchers (Santa Clara, Pittsburgh), research interns. Montreal Jr Software Developer is Quebec, outside scope. No entry-level SWE in scope.",
+  "confidence": "low"
+}

@@ -1,30 +1,16 @@
 {
-  "company": "Domino's Pizza",
-  "tier": 5,
-  "checked": "2026-11-02",
-  "status": "open",
-  "postings": [
-    {
-      "title": "Technology Rotation Program",
-      "url": "https://jobs.smartrecruiters.com/Dominos/744000146020360",
-      "location": "Ann Arbor, MI",
-      "opened": "2026-08-27",
-      "date_source": "smartrecruiters releasedDate",
-      "deadline": null,
-      "grad_window": "Winter 2027 and Spring 2027 graduates",
-      "live_verified": "api",
-      "level": "new-grad title",
-      "level_basis": "Winter/Spring 2027 graduates, two-year program to become IT Developers",
-      "no_sponsorship": false
-    }
-  ],
-  "dropped": [],
-  "last_cycle_opened": null,
-  "last_cycle_basis": "not in tracker history 2025-07 to 2026-01; unknown",
-  "excluded_reason": null,
-  "no_sponsorship": false,
-  "jobs_page": "https://jobs.smartrecruiters.com/Dominos",
-  "jobs_spec": "sr:Dominos",
-  "evidence": "SmartRecruiters detail API 2026-11-02: Technology Rotation Program (Ann Arbor) active, Winter/Spring 2027 grads, path to IT Developer. Board listing is capped at 10000 so it was fetched by id. Other tech roles are SWE II, Engineer III, Director.",
-  "confidence": "high"
+ "company": "Domino's Pizza",
+ "tier": 5,
+ "status": "closed",
+ "last_cycle_opened": null,
+ "last_cycle_basis": "not in tracker history 2025-07 to 2026-01; unknown",
+ "jobs_page": "https://jobs.smartrecruiters.com/Dominos",
+ "jobs_spec": "sr:Dominos",
+ "evidence": "SmartRecruiters API 2026-11-09: Technology Rotation Program (Ann Arbor, released 2026-08-27, id 744000145997269) detail says CLOSED (active=false); a second TRP posting from 2026-08-26 also closed. Open tech roles are Software Engineer II and Director Data Platform Engineering; no entry SWE.",
+ "confidence": "high",
+ "checked": "2026-11-09",
+ "dropped": [],
+ "postings": [],
+ "excluded_reason": null,
+ "no_sponsorship": false
 }

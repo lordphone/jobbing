@@ -1,17 +1,16 @@
 {
+  "checked": "2026-11-10",
+  "postings": [],
+  "dropped": [],
+  "last_cycle_opened": "2024-11-12",
+  "last_cycle_basis": "tracker first seen 2024-11-12, Software Engineer I, Remote USA (gh eventbriteinc); no 2025 posting found",
+  "excluded_reason": null,
+  "no_sponsorship": false,
   "company": "Eventbrite",
   "tier": 4,
   "status": "no_program_found",
-  "last_cycle_opened": "2024-11-12",
-  "last_cycle_basis": "Earlier cycle only: Software Engineer I first seen 2024-11-12 (tracker); none in 2025-07 to 2026-01",
   "jobs_page": "https://www.eventbrite.com/careers/",
   "jobs_spec": null,
-  "evidence": "gh:eventbriteinc has 0 jobs; eventbrite.com/careers redirects to jobs.bendingspoons.com (parent), whose page on 2026-11-03 shows no open jobs and no Eventbrite-branded jobs. Earlier Bending Spoons graduate SWE US roles are not Eventbrite roles, so not counted.",
-  "confidence": "medium",
-  "checked": "2026-11-03",
-  "postings": [],
-  "dropped": [],
-  "excluded_reason": null,
-  "no_sponsorship": false,
-  "jobs_spec_basis": "eventbrite.com/careers redirects to jobs.bendingspoons.com (parent); gh:eventbriteinc now lists 0 jobs"
+  "evidence": "2026-11-10: gh:eventbriteinc lists 0 jobs; eventbrite.com/careers redirects to jobs.bendingspoons.com (parent), whose server-rendered HTML says No open jobs (fetched, not JS-dependent). No entry-level SWE found. Last opened Nov 2024.",
+  "confidence": "medium"
 }

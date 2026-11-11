@@ -1,21 +1,16 @@
 {
- "company": "WEX",
- "tier": 5,
- "checked": "2026-11-03",
- "status": "unknown",
- "postings": [],
- "dropped": [
-  {
-   "url": "https://wexinc.wd5.myworkdayjobs.com/WEXInc/job/Portland-ME/Software-Development-Engineer-1_R23233",
-   "reason": "gone: not on the full Workday board or in a search for R23233 on 2026-11-03; detail lookup failed and browser pane unavailable"
-  }
- ],
- "last_cycle_opened": "2024-09-08",
- "last_cycle_basis": "tracker: New Grad Software Development Engineer 2024-09-08 (two cycles ago); SDE 1 2025-04-22 outside window",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://wexinc.wd5.myworkdayjobs.com/WEXInc",
- "jobs_spec": "wd:wexinc/wd5/WEXInc",
- "evidence": "Workday full board (92) read 2026-11-03. SDE 1 R23233 Portland ME (open on 2026-11-02, flapped before) no longer listed; posting page could not be opened (browser pane at tab cap), so not confirmed closed. Other US roles SDE 2+, intern. SDE 1 openings are Bangalore only.",
- "confidence": "low"
+  "company": "WEX",
+  "tier": 5,
+  "status": "not_yet",
+  "last_cycle_opened": "2024-09-08",
+  "last_cycle_basis": "tracker: New Grad Software Development Engineer 2024-09-08 (two cycles ago); SDE 1 2025-04-22 outside window",
+  "jobs_page": "https://wexinc.wd5.myworkdayjobs.com/WEXInc",
+  "jobs_spec": "wd:wexinc/wd5/WEXInc",
+  "evidence": "Workday board (101, full) re-read 2026-11-10: SDE 1 / IAM Engineer 1 reqs are Bangalore or Brazil only; US SWE roles are Software Engineer 2 or above (Portland ME and Remote US). No entry US SWE live.",
+  "confidence": "medium",
+  "checked": "2026-11-10",
+  "dropped": [],
+  "postings": [],
+  "excluded_reason": null,
+  "no_sponsorship": false
 }

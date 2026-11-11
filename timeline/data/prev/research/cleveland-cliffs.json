@@ -1,7 +1,7 @@
 {
   "company": "Cleveland-Cliffs",
   "tier": 5,
-  "checked": "2026-11-02",
+  "checked": "2026-11-09",
   "status": "no_program_found",
   "postings": [],
   "dropped": [],
@@ -11,6 +11,7 @@
   "no_sponsorship": false,
   "jobs_page": "https://careers.clevelandcliffs.com/job-search-results/",
   "jobs_spec": null,
-  "evidence": "Careers site m-cloud jobs API (org 2205) read 2026-11-02, 277 jobs: engineering is mining, process, electrical, quality, mechanical; IT roles are Senior IT Applications, Senior SAP, Senior Cybersecurity, IT internal auditor. No software entry roles, only interns.",
-  "confidence": "high"
+  "evidence": "Careers site m-cloud jobs API (org 2205) read 2026-11-09: engineering is mining, process, electrical, quality, maintenance; IT roles are Senior/Lead or support. No entry-level SWE.",
+  "confidence": "high",
+  "jobs_spec_basis": "careers page loads jobs from the m-cloud jobs API (org 2205); no jobs.py spec for it"
 }

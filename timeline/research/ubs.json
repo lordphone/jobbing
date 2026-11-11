@@ -1,17 +1,17 @@
 {
-  "checked": "2026-11-03",
-  "postings": [],
-  "dropped": [],
-  "last_cycle_opened": null,
-  "last_cycle_basis": "UBS says US and Canada Graduate Talent Program applications typically open in September (graduate-talent-program page); no tracker history hit for UBS.",
-  "excluded_reason": null,
-  "no_sponsorship": false,
   "company": "UBS",
   "tier": 5,
-  "status": "closed",
+  "status": "not_yet",
+  "last_cycle_basis": "UBS says US and Canada Graduate Talent Program applications typically open in September (graduate-talent-program page); no tracker history hit for a UBS new-grad SWE.",
   "jobs_page": "https://jobs.ubs.com",
   "jobs_spec": null,
-  "jobs_spec_basis": "jobs.ubs.com graduate board siteid=5176 is a BrassRing site with no API; needs a browser",
-  "evidence": "Could not open the BrassRing board this run (browser pane tab cap; WebFetch gets only a cookie shell). Carried from the 2026-11-02 browser read: 2027 GTP tech/SWE roles Zurich only, Raleigh 2027 GTP Technology expired. 2026-11-03 web search found no US 2027 GTP SWE, only NY/NJ intern.",
-  "confidence": "low"
+  "jobs_spec_basis": "early-careers page Search and apply goes to jobs.ubs.com graduate board siteid=5131 (BrassRing, no API); needs a browser",
+  "evidence": "Browser read of the graduate board (85 results) 2026-11-10: keyword 'engineer' returns 11 results, all Zurich. Tech graduate roles are Zurich only; US item is a Nashville wealth internship; Toronto has banking roles only. No US/Canada SWE, no this-cycle posting seen to close.",
+  "confidence": "medium",
+  "checked": "2026-11-10",
+  "dropped": [],
+  "postings": [],
+  "no_sponsorship": false,
+  "excluded_reason": null,
+  "last_cycle_opened": null
 }

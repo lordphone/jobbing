@@ -10,7 +10,8 @@
   "no_sponsorship": false,
   "jobs_page": "https://aholddelhaizeusa.careerswithus.com/",
   "jobs_spec": null,
-  "evidence": "Careers-site job API (/api/mcp/jobs, search_jobs) read 2026-11-02: software roles are Software Engineer III (MDM), AI/ML Engineer III, Enterprise AI, Data Engineer II, Staff/Principal/Senior roles, all mid or senior; students only get co-ops. No new-grad SWE.",
+  "evidence": "Careers site job API (/api/mcp/jobs, 162 jobs) re-read 2026-11-09: tech roles are Platform Engineer II, Data Engineer II/III, AI/ML Engineer III, Software Engineer III, Staff/Principal, plus co-ops only. No entry-level SWE or new-grad program; Platform Engineer II description truncated in API, treated as mid level.",
   "confidence": "high",
-  "checked": "2026-11-02"
+  "checked": "2026-11-09",
+  "jobs_spec_basis": "Careers site (aholddelhaizeusa.careerswithus.com) own job search endpoint /api/mcp/jobs lists all 153 jobs; no jobs.py spec"
 }

@@ -1,30 +1,22 @@
 {
  "company": "PitchBook (Morningstar)",
+ "slug": "pitchbook",
  "tier": 5,
- "checked": "2026-11-02",
- "status": "leftover_2026",
- "postings": [
+ "status": "not_yet",
+ "postings": [],
+ "dropped": [
   {
-   "title": "Morningstar Development Program (MDP): Associate Software Engineer (Central Tech AI)",
    "url": "https://morningstar.wd5.myworkdayjobs.com/morningstar/job/Chicago/Associate-Software-Engineer--Central-Tech-AI-_REQ-059108",
-   "location": "Chicago, IL",
-   "opened": "2026-10-30",
-   "date_source": "workday startDate",
-   "deadline": "2026-11-09",
-   "grad_window": "graduating by June 2026 or completed degree; start 2027-01-11",
-   "live_verified": "api",
-   "level": "new-grad title",
-   "level_basis": "MDP Associate Software Engineer; accepting applicants graduating in 2026",
-   "no_sponsorship": false
+   "reason": "gone: last-cycle (grad by June 2026) MDP posting no longer on the Workday board (179 postings, full) or in its search; its apply-by was 2026-11-09"
   }
  ],
- "dropped": [],
  "last_cycle_opened": "2025-12-19",
  "last_cycle_basis": "Tracker history: Associate Machine Learning Engineer (NYC, Seattle) first seen 2025-12-19; Morningstar Associate Software Engineer Chicago 2025-12-01",
  "excluded_reason": null,
  "no_sponsorship": false,
  "jobs_page": "https://morningstar.wd5.myworkdayjobs.com/morningstar",
  "jobs_spec": "wd:morningstar/wd5/morningstar",
- "evidence": "Only 2026-cycle leftover live: Morningstar Workday (167, full) MDP Associate SWE Chicago (apply by 2026-11-09) is for applicants graduating by June 2026. gh:pitchbookdata (22) ML Engineer Seattle asks 2+ yrs and guiding juniors, left out. Checked 2026-11-02.",
- "confidence": "medium"
+ "evidence": "2026-11-09: Morningstar Workday (179 listed, full) has no entry-level US/Toronto SWE. The 2026-cycle MDP Associate Software Engineer (Chicago, grad by June 2026) is gone from the board and search. Tracker shows Dec 2025 openings, so a 2027 MDP is expected. PitchBook has no board of its own.",
+ "confidence": "medium",
+ "checked": "2026-11-09"
 }

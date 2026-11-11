@@ -1,38 +1,12 @@
 {
   "company": "Exelixis",
   "tier": 5,
-  "checked": "2026-11-02",
+  "checked": "2026-11-09",
   "status": "open",
   "postings": [
     {
       "title": "Associate Engineer- AI and Agentics",
       "url": "https://exelixis.wd1.myworkdayjobs.com/Exel/job/Alameda-CA/Associate-Engineer--AI-and-Agentics_JR7183",
-      "location": "Alameda, CA",
-      "opened": "2026-10-29",
-      "date_source": "workday startDate",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "new-grad title",
-      "level_basis": "Associate title; requires bachelor's degree, no years, early experience via internships or projects; $115K-$145K",
-      "no_sponsorship": false
-    },
-    {
-      "title": "Associate AI and Agentic Engineer",
-      "url": "https://exelixis.wd1.myworkdayjobs.com/Exel/job/Alameda-CA/Associate-AI-and-Agentic-Engineer_JR7185",
-      "location": "Alameda, CA",
-      "opened": "2026-10-29",
-      "date_source": "workday startDate",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "new-grad title",
-      "level_basis": "Associate title; requires bachelor's degree, no years, early experience via internships or projects; $115K-$145K",
-      "no_sponsorship": false
-    },
-    {
-      "title": "Associate AI and Agentic Engineer",
-      "url": "https://exelixis.wd1.myworkdayjobs.com/Exel/job/Alameda-CA/Associate-AI-and-Agentic-Engineer_JR7184",
       "location": "Alameda, CA",
       "opened": "2026-10-29",
       "date_source": "workday startDate",
@@ -57,7 +31,12 @@
       "no_sponsorship": false
     }
   ],
-  "dropped": [],
+  "dropped": [
+    {
+      "url": "https://exelixis.wd1.myworkdayjobs.com/Exel/job/Alameda-CA/Associate-AI-and-Agentic-Engineer_JR7184",
+      "reason": "gone: browser 2026-11-09 shows \"The page you are looking for doesn't exist\"; not on full board"
+    }
+  ],
   "last_cycle_opened": null,
   "last_cycle_basis": "no tracker history or last-cycle posting found",
   "excluded_reason": null,
@@ -65,6 +44,6 @@
   "jobs_page": "https://www.exelixis.com/careers/job-openings/",
   "jobs_spec": "wd:exelixis/wd1/Exel",
   "jobs_spec_basis": "exelixis.com/careers job-openings Apply links go to exelixis.wd1.myworkdayjobs.com/Exel; board read in full (70)",
-  "evidence": "Workday Exel board (70, full) and API detail 2026-11-02: three Associate (AI and Agentic) Engineer reqs posted 2026-10-29 need a bachelor's, no years; AI and Agentic Engineer I (2026-09-22) allows master's plus 1 yr, up to 2 yrs, kept. Engineer I DevSecOps AI Security needs 3 yrs, left out.",
+  "evidence": "2026-11-09 Workday board (64, full) read: Associate Engineer AI and Agentics JR7183 and AI and Agentic Engineer I JR7022-1 still listed, live via API. Engineer I DevSecOps needs 3 yrs. JR7184 page no longer exists.",
   "confidence": "high"
 }

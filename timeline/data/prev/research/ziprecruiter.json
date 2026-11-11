@@ -1,30 +1,69 @@
 {
- "company": "ZipRecruiter",
- "tier": 4,
- "status": "open",
- "postings": [
-  {
-   "title": "Software Engineer - New Grad",
-   "url": "https://job-boards.greenhouse.io/ziprecruiter/jobs/8127108",
-   "location": "Santa Monica, CA",
-   "opened": "2026-09-24",
-   "date_source": "greenhouse first_published",
-   "deadline": null,
-   "grad_window": "Expected graduation 2027, or graduated Spring 2025 to Fall 2026",
-   "live_verified": "api",
-   "level": "new-grad title",
-   "level_basis": null,
-   "no_sponsorship": false
-  }
- ],
- "last_cycle_opened": "2025-10-02",
- "last_cycle_basis": "tracker first seen 'Software Engineer New Grad - Multiple Teams' https://job-boards.greenhouse.io/ziprecruiter/jobs/7203130",
- "jobs_page": "https://job-boards.greenhouse.io/ziprecruiter",
- "jobs_spec": "gh:ziprecruiter",
- "evidence": "gh:ziprecruiter board (50, full) read 2026-11-02: Software Engineer - New Grad (Santa Monica) live via API, 2027 grad or recent grad, no sponsorship line or deadline. Big Data SWE roles need 2+ yrs with 4+ preferred and pay above new-grad, left out; rest Senior/Staff/Manager.",
- "confidence": "high",
- "checked": "2026-11-02",
- "dropped": [],
- "excluded_reason": null,
- "no_sponsorship": false
+  "company": "ZipRecruiter",
+  "tier": 4,
+  "status": "open",
+  "postings": [
+    {
+      "title": "Software Engineer - New Grad",
+      "url": "https://job-boards.greenhouse.io/ziprecruiter/jobs/8127108",
+      "location": "Santa Monica, CA",
+      "opened": "2026-09-24",
+      "date_source": "greenhouse first_published",
+      "deadline": null,
+      "grad_window": "Expected graduation 2027, or graduated Spring 2025 to Fall 2026",
+      "live_verified": "api",
+      "level": "new-grad title",
+      "level_basis": "Title 'New Grad'; expected graduation 2027 or recent graduate; $130,000-$150,000",
+      "no_sponsorship": false
+    },
+    {
+      "title": "Software Engineer, Big Data",
+      "url": "https://job-boards.greenhouse.io/ziprecruiter/jobs/8209764",
+      "location": "Remote (US); Santa Monica, CA",
+      "opened": "2026-09-18",
+      "date_source": "greenhouse first_published",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "Minimum qualifications '2+ years of professional software development experience'; no senior duties; $130,000-$175,000",
+      "no_sponsorship": false
+    },
+    {
+      "title": "Software Engineer, Big Data, Tech Enablement",
+      "url": "https://job-boards.greenhouse.io/ziprecruiter/jobs/8338246",
+      "location": "Santa Monica, CA; Remote (US)",
+      "opened": "2026-11-02",
+      "date_source": "greenhouse first_published",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "Minimum qualifications '2+ years of professional software development experience'; no senior duties; $135,000 - $185,000",
+      "no_sponsorship": false
+    },
+    {
+      "title": "Software Engineer, Big Data, Tech Enablement",
+      "url": "https://job-boards.greenhouse.io/ziprecruiter/jobs/8338245",
+      "location": "Remote (US); Santa Monica, CA",
+      "opened": "2026-11-02",
+      "date_source": "greenhouse first_published",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "Minimum qualifications '2+ years of professional software development experience'; no senior duties; $135,000 - $185,000",
+      "no_sponsorship": false
+    }
+  ],
+  "last_cycle_opened": "2025-10-02",
+  "last_cycle_basis": "tracker first seen 'Software Engineer New Grad - Multiple Teams' https://job-boards.greenhouse.io/ziprecruiter/jobs/7203130",
+  "jobs_page": "https://job-boards.greenhouse.io/ziprecruiter",
+  "jobs_spec": "gh:ziprecruiter",
+  "evidence": "2026-11-09: gh:ziprecruiter board (68, full) re-read; all four postings still live via API. New Grad SWE (Santa Monica) is 2027 grad. Three Big Data SWE roles list 2+ yrs minimum, no senior duties, kept as unlabeled. Rest Senior/Staff/Manager/Intern.",
+  "confidence": "high",
+  "checked": "2026-11-09",
+  "dropped": [],
+  "excluded_reason": null,
+  "no_sponsorship": false
 }

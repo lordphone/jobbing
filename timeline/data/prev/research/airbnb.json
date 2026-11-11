@@ -1,35 +1,21 @@
 {
- "company": "Airbnb",
- "tier": 2,
- "checked": "2026-11-02",
- "status": "open",
- "postings": [
-  {
-   "title": "Software Engineer, Payments",
-   "url": "https://careers.airbnb.com/positions/8332157?gh_jid=8332157",
-   "location": "Remote (US)",
-   "opened": "2026-10-28",
-   "date_source": "greenhouse first_published",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "unlabeled",
-   "level_basis": "requires '2+ years of experience in a hands-on software engineering role in backend/full-stack development'; $160,000-$180,000; no lead/mentor duties",
-   "no_sponsorship": false
-  }
- ],
- "dropped": [
-  {
-   "url": "https://careers.airbnb.com/positions/8274152?gh_jid=8274152",
-   "reason": "ruled out: '3+ years of professional software engineering experience, with a focus on backend services'"
-  }
- ],
- "last_cycle_opened": "2026-04-28",
- "last_cycle_basis": "jobs.py history on Airbnb Greenhouse: iOS Software Engineer New Grad Seattle/SF first seen 2026-04-28 (earlier 2025-04-08)",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://job-boards.greenhouse.io/airbnb",
- "jobs_spec": "gh:airbnb",
- "evidence": "gh:airbnb full board (211) 2026-11-02. No new-grad titled role. One unlabeled Payments SWE (US remote, 8332157, 2+ yrs, no senior duties) still live, counted as borderline entry-level; the other Payments SWE asks 3+ yrs, ML Engineer needs Master plus 3 YOE. Airbnb posts new grads in spring.",
- "confidence": "medium"
+  "company": "Airbnb",
+  "tier": 2,
+  "status": "closed",
+  "dropped": [
+    {
+      "url": "https://careers.airbnb.com/positions/8332157?gh_jid=8332157",
+      "reason": "gone: Greenhouse API returns 404 Job not found and it is absent from the 205-job board list"
+    }
+  ],
+  "last_cycle_opened": "2026-04-28",
+  "last_cycle_basis": "tracker first seen: iOS Software Engineer New Grad and Software Engineer New Grad (Seattle/SF), 2026-04-28/30; Airbnb posts new grads in spring",
+  "jobs_page": "https://job-boards.greenhouse.io/airbnb",
+  "jobs_spec": "gh:airbnb",
+  "evidence": "gh:airbnb full board (205) with posting text via API, 2026-11-09. The unlabeled Payments SWE (2+ yrs, opened 2026-10-28) is gone (404). No new-grad titles; ML Engineer Assistance (US remote) needs 3+ YOE; other SWE roles senior or non-US. Spring cycle expected.",
+  "confidence": "high",
+  "checked": "2026-11-09",
+  "postings": [],
+  "excluded_reason": null,
+  "no_sponsorship": false
 }

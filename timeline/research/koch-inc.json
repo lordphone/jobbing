@@ -1,5 +1,7 @@
 {
-  "checked": "2026-11-03",
+  "company": "Koch Inc. (Koch Industries)",
+  "tier": 5,
+  "status": "open",
   "postings": [
     {
       "title": "Software Engineer (Flint Hills Resources, HIPE team)",
@@ -28,16 +30,14 @@
       "no_sponsorship": false
     }
   ],
-  "dropped": [],
-  "last_cycle_opened": null,
   "last_cycle_basis": "not found; tracker shows only data analyst roles (Aug 2026) and AI Solutions Engineer (2026-10-02)",
-  "excluded_reason": null,
-  "no_sponsorship": false,
-  "company": "Koch Inc. (Koch Industries)",
-  "tier": 5,
-  "status": "open",
   "jobs_page": "https://koch.avature.net/en_US/careers/SearchJobs",
   "jobs_spec": null,
-  "evidence": "Avature search (441 'software engineer' hits) and pages fetched 2026-11-03: 195062 and 193720 show Apply now, 2+ yrs required, no lead duties. Left out 194348 (no years), 195825 (3+ yrs), 187731 (5+ yrs). Dates are tracker bounds, pages show none.",
-  "confidence": "medium"
+  "evidence": "Avature search 'software engineer' and job pages read 2026-11-10: 195062 (Wichita, 2+ yrs, no sponsorship) and 193720 (Lisle, 2+ yrs) both show Apply now. Conway Software Engineer 195825 needs 3+ yrs Python desktop, left out. Earlier run left out Cloud Engineer, Forward Deployed Engineers, Data Solutions Developer. Dates are tracker bounds.",
+  "confidence": "medium",
+  "dropped": [],
+  "checked": "2026-11-10",
+  "last_cycle_opened": null,
+  "excluded_reason": null,
+  "no_sponsorship": false
 }

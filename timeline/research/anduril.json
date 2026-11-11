@@ -1,44 +1,44 @@
 {
-  "company": "Anduril",
-  "tier": 2,
-  "status": "excluded",
-  "postings": [
-    {
-      "title": "2027 Early Career Software Engineer",
-      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5162263007",
-      "location": "Atlanta, GA; Boston, MA; Broomfield, CO; Colorado Springs, CO; Costa Mesa, CA; Fort Collins, CO; Irvine, CA; Reston, VA; Seattle, WA",
-      "opened": "2026-06-11",
-      "date_source": "greenhouse first_published",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "new-grad title",
-      "level_basis": null,
-      "no_sponsorship": false
-    },
-    {
-      "title": "2027 Early Career Flight Software Engineer",
-      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5228868007",
-      "location": "Costa Mesa, CA",
-      "opened": "2026-09-02",
-      "date_source": "greenhouse first_published",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "new-grad title",
-      "level_basis": null,
-      "no_sponsorship": false
-    }
-  ],
-  "last_cycle_opened": "2025-08-11",
-  "last_cycle_basis": "greenhouse first_published of 2026 Early Career Software Engineer 4802146007",
-  "excluded_reason": "us person / itar",
-  "jobs_page": "https://job-boards.greenhouse.io/andurilindustries",
-  "jobs_spec": "gh:andurilindustries",
-  "jobs_spec_basis": "unflagged; reread full Greenhouse board",
-  "evidence": "Greenhouse board (2564, full) and detail 2026-11-03: US 2027 Early Career SWE (5162263007) and Flight SWE (5228868007) still live; both say 'Must be a U.S. Person due to required access to U' (export-controlled), clearance eligibility may be required. Dublin and London roles non-US.",
-  "confidence": "high",
-  "checked": "2026-11-03",
-  "dropped": [],
-  "no_sponsorship": false
+ "company": "Anduril",
+ "tier": 2,
+ "checked": "2026-11-10",
+ "status": "excluded",
+ "postings": [
+  {
+   "title": "2027 Early Career Software Engineer",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5162263007",
+   "location": "Atlanta, GA; Boston, MA; Broomfield, CO; Colorado Springs, CO; Costa Mesa, CA; Fort Collins, CO; Irvine, CA; Reston, VA; Seattle, WA",
+   "opened": "2026-06-11",
+   "date_source": "greenhouse first_published",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "api",
+   "level": "new-grad title",
+   "level_basis": null,
+   "no_sponsorship": false
+  },
+  {
+   "title": "2027 Early Career Flight Software Engineer",
+   "url": "https://boards.greenhouse.io/andurilindustries/jobs/5228868007",
+   "location": "Costa Mesa, CA",
+   "opened": "2026-09-02",
+   "date_source": "greenhouse first_published",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "api",
+   "level": "new-grad title",
+   "level_basis": null,
+   "no_sponsorship": false
+  }
+ ],
+ "dropped": [],
+ "last_cycle_opened": "2025-08-11",
+ "last_cycle_basis": "greenhouse first_published of 2026 Early Career Software Engineer 4802146007",
+ "excluded_reason": "us person / itar",
+ "no_sponsorship": false,
+ "jobs_page": "https://job-boards.greenhouse.io/andurilindustries",
+ "jobs_spec": "gh:andurilindustries",
+ "evidence": "Greenhouse board (2583, full) and detail 2026-11-10: US 2027 Early Career SWE (5162263007) and Flight SWE (5228868007) live; both say 'Must be a U.S. Person due to required access to U...' (export-controlled). Dublin SWE and SDET roles are non-US. Status excluded.",
+ "confidence": "high",
+ "jobs_spec_basis": "saved gh:andurilindustries board is Anduril's own board; read in full"
 }

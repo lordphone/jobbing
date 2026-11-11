@@ -1,21 +1,31 @@
 {
   "company": "TP-Link",
   "tier": 5,
-  "checked": "2026-11-02",
-  "status": "closed",
-  "postings": [],
-  "dropped": [
+  "checked": "2026-11-09",
+  "status": "leftover_2026",
+  "postings": [
     {
-      "url": "https://apply.workable.com/tp-link-usa-corp/j/12B1F27B49/",
-      "reason": "gone: board shows 0 jobs on 2026-11-02 (Workable v3 search total 0)"
+      "title": "2026 Early Career Embedded Software Engineer",
+      "url": "https://tplink.wd503.myworkdayjobs.com/External/job/US-10-Mauchly/XMLNAME-2026-Early-Career-Embedded-Software-Engineer_R26_0000000032",
+      "location": "US 10 Mauchly, Irvine, CA (no city listed on posting)",
+      "opened": "2026-10-14",
+      "date_source": "workday startDate",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "new-grad title",
+      "level_basis": "Early Career title; Bachelor or Master with internship/project experience, no years; $100,000 - $120,000",
+      "no_sponsorship": true
     }
   ],
+  "dropped": [],
   "last_cycle_opened": "2026-05",
   "last_cycle_basis": "2026 Early Career Embedded Software Engineer posted 2026-05-12 on Workable (apply.workable.com/tp-link-usa-corp/j/F943A617EC/)",
   "excluded_reason": null,
   "no_sponsorship": false,
-  "jobs_page": "https://apply.workable.com/tp-link-usa-corp/",
-  "jobs_spec": null,
-  "evidence": "2026-11-02 Workable widget API and v3 jobs search for tp-link-usa-corp (TP-Link Systems Inc.) show 0 jobs. Earlier-counted Cloud Software Engineer Backend posting still gone; earlier closed status kept.",
+  "jobs_page": "https://tplink.wd503.myworkdayjobs.com/External",
+  "jobs_spec": "wd:tplink/wd503/External",
+  "jobs_spec_basis": "tp-link.com/us careers page redirects to tplink.wd503.myworkdayjobs.com/External; replaces empty Workable board",
+  "evidence": "Workday full board (52) read 2026-11-09: 2026 Early Career Embedded Software Engineer (startDate 2026-10-14, no class year, no visa sponsorship) is live but titled 2026, so counted as leftover. Other US software roles ask 1-5 yrs (SRE 1-3, QA, Big Data 2-4, Shopify 2) or are Senior; not counted.",
   "confidence": "medium"
 }

@@ -1,30 +1,21 @@
 {
- "company": "Zebra Technologies",
- "tier": 5,
- "checked": "2026-11-03",
- "status": "open",
- "postings": [
-  {
-   "title": "Software Engineer, Professional I",
-   "url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Holtsville-New-York/Software-Engineer--Professional-I_JR103835",
-   "location": "Holtsville, NY",
-   "opened": "2026-10-30",
-   "date_source": "workday startDate",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "unlabeled",
-   "level_basis": "Professional I is the entry grade; duties 'less complex Android networking software components'; requires bachelor's, no years stated",
-   "no_sponsorship": false
-  }
- ],
- "dropped": [],
- "last_cycle_opened": "2026-02-02",
- "last_cycle_basis": "tracker first seen 2026-02-02",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers",
- "jobs_spec": "wd:zebra/wd501/Zebra_careers",
- "evidence": "Workday full board (249) read 2026-11-03: Software Engineer, Professional I (Holtsville NY) live via API, entry grade, bachelor's only, WLAN testing and Android networking focus; counted as borderline. SW Engineer/AI Systems Analyst needs 5+ yrs; 2027 Summer Internship is intern.",
- "confidence": "low"
+  "company": "Zebra Technologies",
+  "tier": 5,
+  "status": "closed",
+  "dropped": [
+    {
+      "url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Holtsville-New-York/Software-Engineer--Professional-I_JR103835",
+      "reason": "gone: Workday job API returns 403 permission denied (live reqs return 200) and it is not on the board"
+    }
+  ],
+  "last_cycle_opened": "2026-02-02",
+  "last_cycle_basis": "tracker first seen 2026-02-02; Zebra also posted Software Engineer 1 roles in Jun-Sep 2026 (tracker history)",
+  "jobs_page": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers",
+  "jobs_spec": "wd:zebra/wd501/Zebra_careers",
+  "evidence": "Workday board (238, full) re-read 2026-11-10. Holtsville Software Engineer, Professional I JR103835 is still gone (detail says CLOSED, not on board). US software roles left are Advanced/Senior, SW Engineer/AI Enterprise Systems Analyst (3-5+ yrs). No entry SWE.",
+  "confidence": "high",
+  "checked": "2026-11-10",
+  "postings": [],
+  "excluded_reason": null,
+  "no_sponsorship": false
 }

@@ -1,5 +1,8 @@
 {
-  "checked": "2026-11-02",
+  "company": "ServiceNow",
+  "tier": 3,
+  "checked": "2026-11-09",
+  "status": "open",
   "postings": [
     {
       "title": "Associate Software Engineer, Core Infrastructure - Moveworks",
@@ -11,20 +14,7 @@
       "grad_window": null,
       "live_verified": "api",
       "level": "new-grad title",
-      "level_basis": "Associate Software Engineer title",
-      "no_sponsorship": false
-    },
-    {
-      "title": "Software Engineer",
-      "url": "https://jobs.smartrecruiters.com/ServiceNow/744000149338366",
-      "location": "West Palm Beach, FL",
-      "opened": "2026-09-14",
-      "date_source": "smartrecruiters releasedDate",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "unlabeled",
-      "level_basis": "requires '0-2+ years of experience with Java or a similar OO language'",
+      "level_basis": "Associate Software Engineer title; BS+ in computer science, no years line",
       "no_sponsorship": false
     },
     {
@@ -37,7 +27,20 @@
       "grad_window": null,
       "live_verified": "api",
       "level": "unlabeled",
-      "level_basis": "Typically requires a bachelor's degree and a minimum of 2 years of related experience",
+      "level_basis": "Typically requires a bachelor's degree and a minimum of 2 years of related experience; or an advanced degree without experience",
+      "no_sponsorship": false
+    },
+    {
+      "title": "Software Engineer, Agent Eval Platform",
+      "url": "https://jobs.smartrecruiters.com/ServiceNow/744000159509479",
+      "location": "Mountain View, CA",
+      "opened": "2026-11-03",
+      "date_source": "smartrecruiters releasedDate",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "Required: 0-2 years building production backend or infrastructure systems; $113,500-175,900",
       "no_sponsorship": false
     }
   ],
@@ -45,18 +48,19 @@
     {
       "url": "https://jobs.smartrecruiters.com/ServiceNow/744000157571919",
       "reason": "ruled out: 'only US citizens, US naturalized citizens or US Permanent Residents, holding a green card, will be considered'"
+    },
+    {
+      "url": "https://jobs.smartrecruiters.com/ServiceNow/744000149338366",
+      "reason": "gone: detail says CLOSED, SmartRecruiters active=false, not on board"
     }
   ],
   "last_cycle_opened": "2025-11-07",
   "last_cycle_basis": "tracker first seen 2025-11-07 (Associate Software Engineer)",
   "excluded_reason": null,
   "no_sponsorship": false,
-  "company": "ServiceNow",
-  "tier": 3,
-  "status": "open",
   "jobs_page": "https://jobs.smartrecruiters.com/ServiceNow",
   "jobs_spec": "sr:ServiceNow",
   "jobs_spec_basis": "careers page links go to SmartRecruiters ServiceNow; board full",
-  "evidence": "SR API full board (728) read 2026-11-02. Three postings live via API (Moveworks Associate SWE, WPB SWE 0-2+ yrs, Data Platform SWE 2 yrs). Santa Clara Associate SWE requires US citizen/green card, left out. Other SWE roles ask 2-5+ yrs; Moveworks Agentic Search Infra (1+ yrs) unclear, not counted.",
+  "evidence": "SR API full board (756) read and screened 2026-11-09: Moveworks Associate SWE, Data Platform SWE and Agent Eval Platform SWE (0-2 or 2 yrs) live. West Palm Beach SWE now CLOSED. Santa Clara Associate SWE is citizen/GC only. Agentic Search Infra (1+ yrs, own index lifecycle) left out as senior-leaning.",
   "confidence": "medium"
 }

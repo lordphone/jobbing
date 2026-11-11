@@ -1,16 +1,17 @@
 {
  "company": "Deel",
  "tier": 4,
- "checked": "2026-11-02",
+ "status": "no_program_found",
  "postings": [],
  "dropped": [],
  "last_cycle_opened": null,
- "last_cycle_basis": "none found",
+ "last_cycle_basis": "no tracker history or university program found",
  "excluded_reason": null,
  "no_sponsorship": false,
  "jobs_page": "https://www.deel.com/careers/",
  "jobs_spec": null,
- "status": "no_program_found",
- "evidence": "Careers page embedded Ashby job data read over HTTP 2026-11-02 (252 roles): US/Canada engineering is Forward Deployed Engineer Akai (experienced), Backend Engineer NodeJS (Canada, 4 yrs), Backend Engineer AI Growth and Devsecops (remote LATAM/Canada, not entry-labeled, description not readable). No new-grad program or entry-labeled SWE.",
- "confidence": "medium"
+ "evidence": "2026-11-09 careers page embedded job data (jobs.deel.com, Ashby-backed, public Ashby API empty; 243 roles, 12 Engineering). Engineering roles are Europe, LATAM, India or Mexico/Canada and senior or mid; US Forward Deployed Engineer Akai not a graduate role. No entry SWE.",
+ "confidence": "medium",
+ "checked": "2026-11-09",
+ "jobs_spec_basis": "careers page jobs.deel.com embeds jobs; ashby:deel public API returns 0 jobs, so no spec"
 }

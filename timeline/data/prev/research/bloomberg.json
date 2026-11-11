@@ -1,21 +1,21 @@
 {
- "company": "Bloomberg",
- "tier": 3,
- "status": "unknown",
- "dropped": [
-  {
-   "url": "https://bloomberg.avature.net/careers/JobDetail/21414",
-   "reason": "shell: no description, not in the job list"
-  }
- ],
- "last_cycle_opened": "2025-09-25",
- "last_cycle_basis": "tracker history: Bloomberg Industry Group 'Software Engineering Associate' (Arlington, VA) first seen 2025-09-25; Bloomberg LP posted 2025 New Grad SWE on 2024-09-17",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://bloomberg.avature.net/careers",
- "jobs_spec": null,
- "evidence": "Avature searches (2027, software, engineer, new grad) read over HTTP 2026-11-02: 2027 programmes are Asia/UK/Brazil analytics and support; software roles are Senior/Lead. JobDetail/21414 '2027 Software Engineer - New York' is still a shell (title and Apply only, no description, not listed), not counted.",
- "confidence": "medium",
- "checked": "2026-11-02",
- "postings": []
+  "company": "Bloomberg",
+  "tier": 3,
+  "status": "unknown",
+  "dropped": [
+    {
+      "url": "https://bloomberg.avature.net/careers/JobDetail/21414",
+      "reason": "shell: no description, not in the job list"
+    }
+  ],
+  "last_cycle_opened": "2025-09-25",
+  "last_cycle_basis": "tracker first seen 2025-09-25 (Software Engineer new grad); previous cycle 2024-09-17",
+  "jobs_page": "https://bloomberg.avature.net/careers",
+  "jobs_spec": null,
+  "evidence": "Avature searches read 2026-11-09 via fetch: '2027' gives 25 roles, all Asia/UK/Europe/Brazil analytics, support or news. 'software engineer' US roles are Senior. JobDetail/21414 '2027 Software Engineer - New York' has Apply but no description and is not listed: shell, not counted. Likely opens soon.",
+  "confidence": "medium",
+  "checked": "2026-11-09",
+  "postings": [],
+  "excluded_reason": null,
+  "no_sponsorship": false
 }

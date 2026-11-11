@@ -1,21 +1,22 @@
 {
- "company": "Traba",
- "tier": 4,
- "status": "closed",
- "postings": [],
- "dropped": [
-  {
-   "url": "https://jobs.ashbyhq.com/traba/90d6307c-1bb1-4abf-8e73-7afa6a7e0a70",
-   "reason": "gone: not on the Ashby board and the posting page returns HTTP 404"
-  }
- ],
- "last_cycle_opened": null,
- "last_cycle_basis": "none found; tracker only shows this cycle's posting 2026-07-22",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://jobs.ashbyhq.com/traba",
- "jobs_spec": "ashby:traba",
- "evidence": "ashby:traba board (22, full) 2026-11-03 lists only Senior/Staff SWE and non-eng roles (plus an SDR Summer 2027 grads role). New Grad SWE NYC (first seen 2026-07-22, id 90d6307c) is absent from the board and its page returns HTTP 404, so closed.",
- "confidence": "medium",
- "checked": "2026-11-03"
+  "company": "Traba",
+  "tier": 4,
+  "status": "closed",
+  "last_cycle_opened": null,
+  "last_cycle_basis": "none found; tracker only shows this cycle's New Grad SWE NYC first seen 2026-07-22",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://jobs.ashbyhq.com/traba",
+  "jobs_spec": "ashby:traba",
+  "evidence": "ashby:traba board (17, full) 2026-11-10 lists only Senior/Staff SWE and non-eng roles (plus SDR and Strategy Summer 2027 grads roles, not SWE). New Grad SWE NYC (id 90d6307c) is not on the board and its page returns HTTP 404, so closed.",
+  "confidence": "high",
+  "dropped": [
+    {
+      "url": "https://jobs.ashbyhq.com/traba/90d6307c-1bb1-4abf-8e73-7afa6a7e0a70",
+      "reason": "gone: not on the Ashby board and the posting page returns HTTP 404"
+    }
+  ],
+  "checked": "2026-11-10",
+  "postings": [],
+  "jobs_spec_basis": "saved board confirmed; ashby:traba lists 18 postings, full coverage"
 }

@@ -1,22 +1,30 @@
 {
- "checked": "2026-11-03",
- "postings": [],
- "dropped": [
-  {
-   "url": "https://jobs.ashbyhq.com/rivianvw.tech/45773489-7107-4942-92d0-3f9c48ef79e0",
-   "reason": "gone: not in the rivianvw.tech Ashby board (159) and Ashby's posting page API returns no posting; browser pane unavailable"
-  }
- ],
- "last_cycle_opened": "2025-12-03",
- "last_cycle_basis": "tracker first seen: Software Engineer - Engineering Productivity - Infotainment Platform, Palo Alto (careers.rivian.com/jobs/27934)",
- "excluded_reason": null,
- "no_sponsorship": false,
- "company": "Rivian",
- "tier": 3,
- "status": "closed",
- "jobs_page": "https://careers.rivian.com/careers-home/jobs",
- "jobs_spec": null,
- "jobs_spec_basis": "careers.rivian.com has a JSON jobs API (936 jobs, full); no jobs.py spec. VW JV roles post on ashby:rivianvw.tech",
- "evidence": "2026-11-03: careers API (950, full): Early Career roles are mechanical/electrical, AppSec Vancouver (security), Cloud Ops Atlanta (ops infra, left out); SWE II Vancouver and Embedded SWE II are II-level. Rivian-VW Tech Ashby (159, full): Edge AI SWE seen 2026-11-02 is now gone, so status is closed. Systems Architecture SWE asks 1-3 yrs systems engineering, not counted.",
- "confidence": "medium"
+  "company": "Rivian",
+  "tier": 3,
+  "status": "open",
+  "dropped": [],
+  "last_cycle_opened": "2025-12-03",
+  "last_cycle_basis": "tracker first seen: Software Engineer - Engineering Productivity - Infotainment Platform, Palo Alto (careers.rivian.com/jobs/27934)",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://careers.rivian.com/careers-home/jobs",
+  "jobs_spec": null,
+  "evidence": "2026-11-10 careers.rivian.com API (up to 600 jobs scanned): no entry SWE; Early Career roles are mech/AppSec(Vancouver)/ops, SWE II Vancouver is level II. Rivian VW Ashby JV SWE ES&D Low Voltage (2+ yrs, no senior duties, published 2026-10-26) still live, kept as unlabeled; Systems Architecture SWE (1-3 yrs, cross-domain architecture) left out. JV board so medium.",
+  "confidence": "medium",
+  "postings": [
+    {
+      "title": "Software Engineer, ES&D Low Voltage",
+      "url": "https://jobs.ashbyhq.com/rivianvw.tech/7dc83f47-86a1-46df-9530-6b4b349884c5",
+      "location": "Irvine, CA",
+      "opened": "2026-10-26",
+      "date_source": "ashby publishedAt",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "requires '2+ years' experience in embedded programming in C or C++' and '1+ years' low/high voltage code'; Bachelors; $107,000-$147,050; no senior duties",
+      "no_sponsorship": false
+    }
+  ],
+  "checked": "2026-11-10"
 }

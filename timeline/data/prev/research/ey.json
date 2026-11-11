@@ -1,7 +1,7 @@
 {
   "company": "EY",
   "tier": 5,
-  "checked": "2026-11-02",
+  "checked": "2026-11-09",
   "status": "open",
   "postings": [
     {
@@ -83,19 +83,6 @@
       "no_sponsorship": false
     },
     {
-      "title": "Service Delivery Center - Full Stack Developer: Financial Services - Analyst",
-      "url": "https://careers.ey.com/ey/job/Dallas-Service-Delivery-Center-Full-Stack-Developer-Financial-Services-Analyst-Raleigh,Dallas,-San-Antonio-TX-75270/1414451433/",
-      "location": "Raleigh, NC; Dallas, TX; San Antonio, TX; Salt Lake City, UT; Chicago, IL; Iselin, NJ",
-      "opened": "2026-09-09",
-      "date_source": "earlier run 2026-10-08 (page now shows Oct 8)",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "browser",
-      "level": "unlabeled",
-      "level_basis": "Analyst; requires 'A minimum of 1 year of experience in technology software development'; Bachelor's in CS",
-      "no_sponsorship": false
-    },
-    {
       "title": "Back-end .NET Developer",
       "url": "https://careers.ey.com/ey/job/Toronto-Back-end-_net-Developer-ON-M5H-0B3/1418865833/",
       "location": "Toronto, ON",
@@ -148,13 +135,18 @@
       "no_sponsorship": false
     }
   ],
-  "dropped": [],
+  "dropped": [
+    {
+      "url": "https://careers.ey.com/ey/job/Dallas-Service-Delivery-Center-Full-Stack-Developer-Financial-Services-Analyst-Raleigh,Dallas,-San-Antonio-TX-75270/1414451433/",
+      "reason": "gone: page says \"The Job is no longer available.\""
+    }
+  ],
   "last_cycle_opened": "2026-01-16",
   "last_cycle_basis": "tracker first-seen 2026-01-16 (snapshot date, likely earlier): 'USA - Service Delivery Center - Business Technology - Associate Analyst' and 'Indirect Tax - Technology Staff' (eyglobal.yello.co)",
   "excluded_reason": null,
   "no_sponsorship": false,
   "jobs_page": "https://careers.ey.com/ey/search/",
   "jobs_spec": null,
-  "evidence": "2026-11-02: refetched 11 recorded pages (careers.ey.com and Yello), all 200 with Apply and no closed text; careers.ey.com US search shows no new unclassified entry developer roles (McLean gov roles need clearance, QA and senior roles skipped). SDC analyst developer roles ask 1-3 yrs. No deadlines stated.",
+  "evidence": "No API board. 2026-11-09: careers.ey.com search scan found the SDC Analyst developer reqs listed; reopened all 11 earlier postings: 10 load with Apply (SDC Analyst roles ask 1-2 yrs; Toronto .NET; two Yello TTT pages), Full Stack Developer FS req says no longer available. Earlier opened dates kept. No deadlines.",
   "confidence": "medium"
 }

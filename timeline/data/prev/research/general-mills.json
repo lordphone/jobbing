@@ -1,31 +1,22 @@
 {
   "company": "General Mills",
   "tier": 5,
-  "checked": "2026-11-02",
-  "status": "open",
-  "postings": [
+  "status": "closed",
+  "postings": [],
+  "dropped": [
     {
-      "title": "Digital & Technology Associate - Campus Recruiting",
       "url": "https://genmills.wd1.myworkdayjobs.com/GMI_External_Careers/job/Minneapolis-MN/Digital---Technology-Associate---Campus-Recruiting_10128732",
-      "location": "Minneapolis, MN",
-      "opened": "2026-09-10",
-      "date_source": "workday startDate (API)",
-      "deadline": null,
-      "grad_window": "Dec 2026 or Spring 2027 grad; start Jan 2027 or Summer 2027",
-      "live_verified": "api",
-      "level": "new-grad title",
-      "level_basis": "Campus Recruiting rotational program; full-time roles include Technical Analyst, Data Engineer, Platform Engineer, Machine Learning Engineer; base $90,000",
-      "no_sponsorship": true
+      "reason": "gone: browser 2026-11-09 shows \"The page you are looking for doesn't exist\"; absent from full board"
     }
   ],
-  "dropped": [],
-  "last_cycle_opened": null,
-  "last_cycle_basis": "no tracker history; no last-cycle date found",
-  "excluded_reason": null,
   "no_sponsorship": true,
   "jobs_page": "https://genmills.wd1.myworkdayjobs.com/GMI_External_Careers",
   "jobs_spec": "wd:genmills/wd1/GMI_External_Careers",
   "jobs_spec_basis": "General Mills careers links go to genmills.wd1 GMI_External_Careers",
-  "evidence": "Workday board (382, full) 2026-11-02: D&T Associate Campus Recruiting (Minneapolis) still live via API, grad Dec 2026/Spring 2027, no work-visa sponsorship. Other tech roles are Mumbai-based or manufacturing engineering.",
-  "confidence": "medium"
+  "evidence": "2026-11-09: full Workday board (387) read. US campus roles are R&D, manufacturing, finance; tech entry roles (Engineer I, Data Engineer I) are Mumbai only. D&T Associate Campus Recruiting (seen live 2026-11-02) page no longer exists, so closed.",
+  "confidence": "medium",
+  "checked": "2026-11-09",
+  "excluded_reason": null,
+  "last_cycle_opened": null,
+  "last_cycle_basis": null
 }

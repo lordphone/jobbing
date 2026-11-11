@@ -1,16 +1,30 @@
 {
- "company": "Sun Life",
- "tier": 5,
- "checked": "2026-11-02",
- "status": "closed",
- "postings": [],
- "dropped": [],
- "last_cycle_opened": "2025-09-12",
- "last_cycle_basis": "tracker first seen: Student - Junior Software Engineer, Toronto/Kitchener, Campus board",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://sunlife.wd3.myworkdayjobs.com/Experienced-Jobs",
- "jobs_spec": "wd:sunlife/wd3/Experienced-Jobs",
- "evidence": "Workday Experienced-Jobs (269) and Campus (9), both full, read 2026-11-02: no entry-level SWE live. Only Security Platform Engineer (3-4 yrs) and seniors; Campus has only 2027 student co-ops/interns. Tracker shows Associate Software Engineer postings (Aug 2026) now gone.",
- "confidence": "medium"
+  "company": "Sun Life",
+  "tier": 5,
+  "status": "open",
+  "postings": [
+    {
+      "title": "ServiceNow Associate Software Engineer",
+      "url": "https://sunlife.wd3.myworkdayjobs.com/Experienced-Jobs/job/Waterloo-Ontario/ServiceNow-Associate-Software-Engineer_JR00129490",
+      "location": "Waterloo, Ontario; Toronto, Ontario",
+      "opened": "2026-11-04",
+      "date_source": "workday startDate",
+      "deadline": "2026-11-18",
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "new-grad title",
+      "level_basis": "Associate title; 'Recent graduates with 0–2 years of internship/co-op experience'",
+      "no_sponsorship": false
+    }
+  ],
+  "dropped": [],
+  "last_cycle_opened": "2025-09-12",
+  "last_cycle_basis": "tracker first seen: Student - Junior Software Engineer, Toronto/Kitchener, Campus board",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://sunlife.wd3.myworkdayjobs.com/Experienced-Jobs",
+  "jobs_spec": "wd:sunlife/wd3/Experienced-Jobs",
+  "evidence": "Workday Experienced-Jobs (281) and Campus (10), both full, read 2026-11-09. ServiceNow Associate Software Engineer still live via API, deadline 2026-11-18, recent grads with 0-2 yrs. Campus board only has Winter 2027 co-ops. Unchanged open.",
+  "confidence": "high",
+  "checked": "2026-11-09"
 }

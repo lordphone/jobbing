@@ -1,16 +1,30 @@
 {
   "company": "HCA Healthcare",
   "tier": 5,
-  "checked": "2026-11-03",
-  "status": "no_program_found",
-  "postings": [],
+  "checked": "2026-11-10",
+  "status": "open",
+  "postings": [
+    {
+      "title": "Associate Application Developer ServiceNow",
+      "url": "https://careers.hcahealthcare.com/jobs/18307670-associate-application-developer-servicenow",
+      "location": "Nashville, TN; Remote (US) (work from home)",
+      "opened": "on or before 2026-11-10",
+      "date_source": "page text",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "browser",
+      "level": "unlabeled",
+      "level_basis": "Associate title; qualifications: Less than one year's experience; ServiceNow System Administrator required; works under direction of Senior Developer",
+      "no_sponsorship": false
+    }
+  ],
   "dropped": [],
   "last_cycle_opened": null,
-  "last_cycle_basis": "none found; no tracker history",
+  "last_cycle_basis": "no HCA new-grad SWE program found",
   "excluded_reason": null,
   "no_sponsorship": false,
   "jobs_page": "https://careers.hcahealthcare.com/search/jobs?q=software%20engineer",
   "jobs_spec": null,
-  "evidence": "Careers site is behind a Cloudflare challenge and the browser pane was unavailable 2026-11-03; web search found only II/IV/Staff software roles. Prior 2026-11-02 browser search found no entry SWE (new-grad programs are nursing). Carried over.",
-  "confidence": "low"
+  "evidence": "2026-11-10: careers.hcahealthcare.com (no API) searches in browser (software engineer 254 results, developer, application developer, associate, graduate). New: Associate Application Developer ServiceNow (CereCore, Nashville WFH, datePosted 2026-11-10, requires less than 1 yr experience, Apply button live), counted as borderline entry-level developer. Rest Senior/Staff/Consulting IT, facilities engineers, nursing new-grad.",
+  "confidence": "medium"
 }

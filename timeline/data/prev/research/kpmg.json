@@ -1,7 +1,7 @@
 {
   "company": "KPMG",
   "tier": 5,
-  "checked": "2026-11-02",
+  "checked": "2026-11-09",
   "status": "open",
   "postings": [
     {
@@ -31,13 +31,18 @@
       "no_sponsorship": true
     }
   ],
-  "dropped": [],
+  "dropped": [
+    {
+      "url": "https://www.kpmguscareers.com/jobdetail/?jobId=139768",
+      "reason": "gone: page shows Job Not Found, this job has been filled or is no longer available"
+    }
+  ],
   "last_cycle_opened": null,
-  "last_cycle_basis": "No KPMG entries in trackers; no dated prior-cycle posting found",
+  "last_cycle_basis": "",
   "excluded_reason": null,
   "no_sponsorship": false,
   "jobs_page": "https://www.kpmguscareers.com/job-search",
   "jobs_spec": null,
-  "evidence": "No API. Browser pane 2026-11-02: 134317 (Engineer, Development, Associate level, 1 yr) and 139560 (Associate FDE, 1 yr) show Apply Now, no deadline. Both are tagged Experienced career level, 134317 mentions mentoring juniors; kept from earlier run as borderline. Dropped 139235 and 139480 stay gone.",
-  "confidence": "low"
+  "evidence": "Re-checked 2026-11-09 on kpmguscareers.com. Montvale Winter 2027 Engineer Development Tax Technology (139768) now Job Not Found. Early Career filter (34 results) has no SWE. Engineer, Development Tax (Atlanta/Denver) and Associate FDE (Chicago, no sponsorship) still live with Apply, 1 yr minimum; kept as unlabeled. Page validThrough Nov 30 not a deadline.",
+  "confidence": "medium"
 }

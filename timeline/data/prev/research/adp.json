@@ -1,16 +1,30 @@
 {
-  "company": "ADP",
-  "tier": 5,
-  "checked": "2026-11-02",
-  "status": "not_yet",
-  "postings": [],
-  "dropped": [],
-  "last_cycle_opened": null,
-  "last_cycle_basis": "no tracker data; GPT Development Program Associate Software Engineer postings seen via search, Europe only, Feb-Jun 2026",
-  "excluded_reason": null,
-  "no_sponsorship": false,
-  "jobs_page": "https://jobs.adp.com/en/early-careers/",
-  "jobs_spec": null,
-  "evidence": "jobs.adp.com sitemap (907 en jobs) and early-careers page read 2026-11-02: US software/engineer titles are Sr, Lead or manager level; early-careers lists the GPT Development Program (no open posting or dates) and Spring 2027 interns only. No open US new-grad software posting.",
-  "confidence": "medium"
+ "checked": "2026-11-09",
+ "postings": [
+  {
+   "title": "Machine Learning Engineer",
+   "url": "https://jobs.adp.com/en/jobs/281892/machine-learning-engineer/",
+   "location": "Alpharetta, GA",
+   "opened": "2026-11-05",
+   "date_source": "page text (Date: 11/05/2026)",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "browser",
+   "level": "unlabeled",
+   "level_basis": "Required: bachelor's in CS plus \"two years of related experience\"; builds GenAI/ML models for ADP Assist, no team lead or architecture ownership stated",
+   "no_sponsorship": false
+  }
+ ],
+ "dropped": [],
+ "last_cycle_opened": null,
+ "last_cycle_basis": "no tracker data; GPT Development Program Associate Software Engineer postings seen via search, Europe only (Warsaw, Milan, Bremen, UK, NL), Feb-Jun 2026",
+ "excluded_reason": null,
+ "no_sponsorship": false,
+ "company": "ADP",
+ "tier": 5,
+ "status": "open",
+ "jobs_page": "https://jobs.adp.com/en/early-careers/",
+ "jobs_spec": null,
+ "evidence": "Sitemap re-read 2026-11-09 has no new-grad SWE; software titles are Sr/Lead/Principal or SRE/full-stack experienced. Machine Learning Engineer 281892 (Alpharetta GA, Date 11/05/2026, Apply Now live on fetched page) requires 2 yrs; boilerplate mentions leadership, so borderline, kept.",
+ "confidence": "medium"
 }

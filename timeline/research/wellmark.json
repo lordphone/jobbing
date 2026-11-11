@@ -1,30 +1,21 @@
 {
   "company": "Wellmark",
   "tier": 5,
-  "status": "open",
-  "postings": [
+  "status": "closed",
+  "postings": [],
+  "dropped": [
     {
-      "title": "Software Engineer - Member Experience Delivery",
       "url": "https://jobs.smartrecruiters.com/wellmarkinc/744000153843930",
-      "location": "Des Moines, IA",
-      "opened": "2026-10-06",
-      "date_source": "smartrecruiters releasedDate",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "unlabeled",
-      "level_basis": "requires 'Bachelor's degree in Computer Science, MIS, or related field of study and at least 1 year of software development experience'",
-      "no_sponsorship": true
+      "reason": "gone: SmartRecruiters API shows active=false, no longer taking applications, not on board"
     }
   ],
-  "last_cycle_opened": null,
-  "last_cycle_basis": null,
+  "last_cycle_opened": "2026-04-29",
+  "last_cycle_basis": "tracker: Software Engineer first seen 2026-04-29 (outside window); Data Science Associate 2025-11-05 not SWE",
+  "excluded_reason": null,
+  "no_sponsorship": false,
   "jobs_page": "https://jobs.smartrecruiters.com/WellmarkInc",
   "jobs_spec": "sr:wellmarkinc",
-  "evidence": "sr:wellmarkinc full board (46) read 2026-11-03; Software Engineer Member Experience Delivery live via API, bachelor plus 1 yr, not considering applicants needing sponsorship. Platform Engineers ask 7+ yrs; other engineers are Sr/Lead or interns.",
-  "confidence": "medium",
-  "dropped": [],
-  "checked": "2026-11-03",
-  "no_sponsorship": false,
-  "excluded_reason": null
+  "evidence": "2026-11-10: sr:wellmarkinc full board (42) re-read. Software Engineer - Member Experience Delivery (opened 2026-10-06) still off the board. Remaining: Platform Engineer (7+ yrs), Sr/Lead roles, internships.",
+  "confidence": "high",
+  "checked": "2026-11-10"
 }

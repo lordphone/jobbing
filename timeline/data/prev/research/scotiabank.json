@@ -1,39 +1,30 @@
 {
-  "company": "Scotiabank (Bank of Nova Scotia)",
-  "tier": 5,
-  "checked": "2026-11-02",
-  "status": "open",
-  "postings": [
-    {
-      "title": "Associate Platform Engineer (req 261791)",
-      "url": "https://jobs.scotiabank.com/job/Toronto-Associate-Platform-Engineer-ON-M5H-1H1/603281017/",
-      "location": "Toronto, ON",
-      "opened": "2026-10-03",
-      "date_source": "page datePosted",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "browser",
-      "level": "unlabeled",
-      "level_basis": "'Associate' in title; no years asked; React, Node JS, Java app development, no senior duties",
-      "no_sponsorship": false
-    }
-  ],
-  "dropped": [
-    {
-      "url": "https://jobs.scotiabank.com/job/Toronto-Junior-Software-Engineer-Global-Payments-Engineering-ON-M1L4S2/604174217/",
-      "reason": "gone: browser pane page shows 'We are currently not accepting any further applicants for this role.'"
-    },
-    {
-      "url": "https://jobs.scotiabank.com/job/Toronto-Junior-Full-stack-Developer-%28Front-End-Focus%29-ON-M1L4S2/603523017/",
-      "reason": "gone: browser pane page shows 'We are currently not accepting any further applicants for this role.'"
-    }
-  ],
-  "last_cycle_opened": null,
-  "last_cycle_basis": "no tracker history found",
-  "excluded_reason": null,
-  "no_sponsorship": false,
-  "jobs_page": "https://jobs.scotiabank.com/go/Student-&-New-Grad-Jobs/2298417/",
-  "jobs_spec": null,
-  "evidence": "2026-11-02: Associate Platform Engineer 603281017 shows Apply now (browser). Junior SWE Global Payments 604174217 and Junior Full stack 603523017 now show not accepting applicants (browser). Other Toronto SWE roles ask 3+ to 8+ yrs or are senior.",
-  "confidence": "medium"
+ "company": "Scotiabank (Bank of Nova Scotia)",
+ "tier": 5,
+ "status": "open",
+ "last_cycle_opened": null,
+ "last_cycle_basis": "no tracker history found",
+ "jobs_page": "https://jobs.scotiabank.com/go/Student-&-New-Grad-Jobs/2298417/",
+ "jobs_spec": null,
+ "evidence": "Scotiabank SuccessFactors search (software, developer, engineer, entry level, junior) and posting page fetched 2026-11-09. Full Stack Developer - Entry Level (Toronto, req 278593, posted 2026-11-05) is live with Apply link, Scotia Wealth onboarding team. Other Toronto devs ask 3-5+ yrs. Changed from closed: new entry-level posting; earlier Associate Platform Engineer still not found.",
+ "confidence": "medium",
+ "checked": "2026-11-09",
+ "postings": [
+  {
+   "title": "Full Stack Developer - Entry Level",
+   "url": "https://jobs.scotiabank.com/job/Toronto-Full-Stack-Developer-Entry-Level-ON-M5H-1A1/607787817/",
+   "location": "Toronto, ON",
+   "opened": "2026-11-05",
+   "date_source": "page text (datePosted meta)",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "browser",
+   "level": "new-grad title",
+   "level_basis": "Title 'Entry Level'; asks 2-4 yrs full-stack incl. internship",
+   "no_sponsorship": false
+  }
+ ],
+ "dropped": [],
+ "excluded_reason": null,
+ "no_sponsorship": false
 }

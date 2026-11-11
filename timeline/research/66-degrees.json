@@ -1,43 +1,29 @@
 {
  "company": "66 Degrees",
  "tier": 5,
- "checked": "2026-11-03",
- "status": "open",
- "postings": [
+ "checked": "2026-11-10",
+ "status": "closed",
+ "postings": [],
+ "dropped": [
   {
-   "title": "Associate Software Engineer, Gradient Specialist",
    "url": "https://job-boards.greenhouse.io/66degrees/jobs/6220274004",
-   "location": "Chicago, IL",
-   "opened": "2026-10-08",
-   "date_source": "greenhouse first_published",
-   "deadline": null,
-   "grad_window": "graduating Spring 2027",
-   "live_verified": "api",
-   "level": "new-grad title",
-   "level_basis": "Gradient Specialist recent-graduate program; 'graduating in Spring 2027'",
-   "no_sponsorship": true
+   "reason": "gone: API 404, page redirects to board with error=true"
   },
   {
-   "title": "Associate AI/ML Engineer, Gradient Specialist",
    "url": "https://job-boards.greenhouse.io/66degrees/jobs/6220259004",
-   "location": "Chicago, IL",
-   "opened": "2026-10-08",
-   "date_source": "greenhouse first_published",
-   "deadline": null,
-   "grad_window": "graduating Spring 2027",
-   "live_verified": "api",
-   "level": "new-grad title",
-   "level_basis": "Gradient Specialist recent-graduate program; 'graduating in Spring 2027'",
-   "no_sponsorship": true
+   "reason": "gone: API 404, not on board"
+  },
+  {
+   "url": "https://job-boards.greenhouse.io/66degrees/jobs/6220280004",
+   "reason": "gone: API 404, not on board"
   }
  ],
- "dropped": [],
  "last_cycle_opened": null,
- "last_cycle_basis": "no last-cycle posting found in tracker history",
+ "last_cycle_basis": "no last-cycle posting found in tracker history or board",
  "excluded_reason": null,
  "no_sponsorship": true,
  "jobs_page": "https://job-boards.greenhouse.io/66degrees",
  "jobs_spec": "gh:66degrees",
- "evidence": "Greenhouse full board (16) and postings read 2026-11-03: Gradient Specialist recent-grad program (Spring 2027 grads), Chicago, posted 2026-10-08, says cannot sponsor visas. SWE and AI/ML counted; Associate Data Engineer left out (not SWE title).",
+ "evidence": "Re-read 2026-11-10, no change from 2026-11-09 result. Greenhouse full board (15) read 2026-11-09: the three Gradient Specialist roles (Associate SWE, AI/ML, Data Engineer; Spring 2027 grads, first published 2026-10-08) still return 404 from the API. Only the non-SWE Delivery Consultant Gradient role remains.",
  "confidence": "high"
 }

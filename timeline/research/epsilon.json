@@ -30,19 +30,6 @@
    "no_sponsorship": false
   },
   {
-   "title": "Full Stack Developer",
-   "url": "https://careers.publicisgroupe.com/jobs/176815",
-   "location": "Chicago, IL",
-   "opened": "2026-10-20",
-   "date_source": "publicis jibe api posted_date",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "unlabeled",
-   "level_basis": "Requires 2+ years; no lead duties; $73,500-$136,500",
-   "no_sponsorship": false
-  },
-  {
    "title": "Software Engineer",
    "url": "https://careers.publicisgroupe.com/jobs/174433",
    "location": "Irving, TX",
@@ -54,6 +41,19 @@
    "level": "unlabeled",
    "level_basis": "Requires two or three years Java; no lead duties; $73,500-$136,500; borderline, kept from earlier run",
    "no_sponsorship": false
+  },
+  {
+   "title": "Software Engineer",
+   "url": "https://careers.publicisgroupe.com/jobs/180183",
+   "location": "Westminster, CO; Chicago, IL",
+   "opened": "2026-11-06",
+   "date_source": "publicis jibe api posted_date",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "api",
+   "level": "unlabeled",
+   "level_basis": "Requires 'at least one year of professional software development experience'; B.S.; no lead duties; $73,500-$136,500",
+   "no_sponsorship": false
   }
  ],
  "last_cycle_opened": "2025-08-22",
@@ -62,8 +62,13 @@
  "no_sponsorship": false,
  "jobs_page": "https://careers.publicisgroupe.com/jobs?brand=Epsilon",
  "jobs_spec": null,
- "evidence": "Publicis Jibe API (3210 jobs, Epsilon iCIMS apply links) read 2026-11-03: four entry-level US SWE postings live with Apply enabled. Big Data Engineer retitled and reposted under same req. Business Systems Analyst new-grad role is not SWE.",
+ "evidence": "Publicis Jibe API (3244 jobs read) 2026-11-10: four entry-level US SWE postings still live (174428, 166907 reposted 2026-11-03, 174433, 180183). Full Stack Developer 176815 is gone (404, not in API). Interns and BSA new-grad roles are not SWE.",
  "confidence": "medium",
- "checked": "2026-11-03",
- "dropped": []
+ "checked": "2026-11-10",
+ "dropped": [
+  {
+   "url": "https://careers.publicisgroupe.com/jobs/176815",
+   "reason": "gone: not in the Publicis Jibe API (3244 jobs) on 2026-11-10 and the posting page returns 404"
+  }
+ ]
 }

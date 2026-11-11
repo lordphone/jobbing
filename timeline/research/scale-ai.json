@@ -1,44 +1,43 @@
 {
-  "company": "Scale AI",
-  "tier": 3,
-  "checked": "2026-11-03",
-  "status": "open",
-  "postings": [
-    {
-      "title": "Software Engineer - New Grad",
-      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4730836005",
-      "location": "San Francisco, CA",
-      "opened": "2026-09-04",
-      "date_source": "greenhouse first_published",
-      "deadline": null,
-      "grad_window": "Fall 2026 or Spring 2027",
-      "live_verified": "api",
-      "level": "new-grad title",
-      "level_basis": null,
-      "no_sponsorship": false
-    },
-    {
-      "title": "Software Engineer, Public Sector - New Grad",
-      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4736426005",
-      "location": "San Francisco, CA",
-      "opened": "2026-09-23",
-      "date_source": "greenhouse first_published",
-      "deadline": null,
-      "grad_window": "Fall 2026 or Spring 2027",
-      "live_verified": "api",
-      "level": "new-grad title",
-      "level_basis": null,
-      "no_sponsorship": false
-    }
-  ],
-  "dropped": [],
-  "last_cycle_opened": "2025-09-08",
-  "last_cycle_basis": "jobs.py history: Software Engineer - New Grad SF first seen 2025-09-08; earlier 2024-08-29",
-  "excluded_reason": null,
-  "no_sponsorship": false,
-  "jobs_page": "https://job-boards.greenhouse.io/scaleai",
-  "jobs_spec": "gh:scaleai",
-  "jobs_spec_basis": "saved board kept: gh:scaleai lists this company's own jobs",
-  "evidence": "gh:scaleai (166, full) re-read 2026-11-03: two US New Grad SWE postings (SF, incl. Public Sector) still live via API, grad Fall 2026 or Spring 2027, no clearance/citizenship text, no deadline. London and Doha variants not US. Other SWE roles need 3+ yrs.",
-  "confidence": "high"
+ "company": "Scale AI",
+ "tier": 3,
+ "status": "open",
+ "postings": [
+  {
+   "title": "Software Engineer - New Grad",
+   "url": "https://job-boards.greenhouse.io/scaleai/jobs/4730836005",
+   "location": "San Francisco, CA",
+   "opened": "2026-09-04",
+   "date_source": "greenhouse first_published",
+   "deadline": null,
+   "grad_window": "Fall 2026 or Spring 2027",
+   "live_verified": "api",
+   "level": "new-grad title",
+   "level_basis": null,
+   "no_sponsorship": false
+  },
+  {
+   "title": "Software Engineer, Public Sector - New Grad",
+   "url": "https://job-boards.greenhouse.io/scaleai/jobs/4736426005",
+   "location": "San Francisco, CA",
+   "opened": "2026-09-23",
+   "date_source": "greenhouse first_published",
+   "deadline": null,
+   "grad_window": "Fall 2026 or Spring 2027",
+   "live_verified": "api",
+   "level": "new-grad title",
+   "level_basis": null,
+   "no_sponsorship": false
+  }
+ ],
+ "last_cycle_opened": "2025-09-08",
+ "last_cycle_basis": "tracker first seen 2025-09-08; board history shows a New Grad SWE about 2024-09-07",
+ "jobs_page": "https://job-boards.greenhouse.io/scaleai",
+ "jobs_spec": "gh:scaleai",
+ "evidence": "gh:scaleai full board (171) re-read 2026-11-10. Two US New Grad SWE postings (SF, one Public Sector) live via API, grad Fall 2026 or Spring 2027; no clearance or citizenship line found. London and Doha New Grad postings, AI Safety Residency and SWE Fellow not counted.",
+ "confidence": "high",
+ "checked": "2026-11-10",
+ "dropped": [],
+ "excluded_reason": null,
+ "no_sponsorship": false
 }

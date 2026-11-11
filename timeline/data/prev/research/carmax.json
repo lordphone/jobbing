@@ -1,17 +1,30 @@
 {
- "company": "CarMax",
- "tier": 5,
- "checked": "2026-11-02",
- "status": "no_program_found",
- "postings": [],
- "dropped": [],
- "last_cycle_opened": null,
- "last_cycle_basis": "no entry-level SWE postings found on board or trackers",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://carmax.wd1.myworkdayjobs.com/External",
- "jobs_spec": "wd:carmax/wd1/External",
- "evidence": "Workday full board (1178) read 2026-11-02: tech titles are Director Data Engineering, Principal/Sr engineers, Engineer II Cybersecurity, Group Delivery Manager Technology, intern roles. No entry-level SWE this or last cycle.",
- "confidence": "high",
- "jobs_spec_basis": "careers page links to carmax Workday External site"
+  "company": "CarMax",
+  "tier": 5,
+  "status": "open",
+  "postings": [
+    {
+      "title": "Technology Rotation Program",
+      "url": "https://carmax.wd1.myworkdayjobs.com/External/job/Corporate---Richmond/Technology-Rotation-Program_JR-189585",
+      "location": "Richmond, VA",
+      "opened": "2026-11-09",
+      "date_source": "workday postedOn (Posted Today; startDate 2026-11-09)",
+      "deadline": null,
+      "grad_window": "July 2027 start",
+      "live_verified": "api",
+      "level": "new-grad title",
+      "level_basis": "14-month rotational program starting July 2027, two 6-month rotations in engineering teams, 0-2 years required",
+      "no_sponsorship": true
+    }
+  ],
+  "last_cycle_opened": null,
+  "last_cycle_basis": "tracker history shows only Analyst Rotation Program and strategy analyst roles, no SWE",
+  "jobs_page": "https://carmax.wd1.myworkdayjobs.com/External",
+  "jobs_spec": "wd:carmax/wd1/External",
+  "evidence": "Workday board (160, full) read 2026-11-09; new Technology Rotation Program (software/API/data engineering rotations, July 2027) posted today with full description. Sponsorship will not be considered. Previous run missed it (posted since).",
+  "confidence": "high",
+  "checked": "2026-11-09",
+  "dropped": [],
+  "excluded_reason": null,
+  "no_sponsorship": false
 }

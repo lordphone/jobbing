@@ -1,16 +1,21 @@
 {
   "company": "Entegris",
   "tier": 5,
+  "checked": "2026-11-09",
   "status": "closed",
-  "jobs_page": "https://entegris.wd1.myworkdayjobs.com/entegriscareers",
-  "jobs_spec": "wd:entegris/wd1/entegriscareers",
-  "evidence": "Workday board (200, full) read 2026-11-02: no software postings. Only new-grad titles are the Leadership Development Program - Engineering (manufacturing/process) and Manufacturing Engineer New Graduate. Tracker 'Specialist, AI Engineer' REQ-13744 absent from board.",
-  "confidence": "medium",
   "postings": [],
-  "dropped": [],
+  "dropped": [
+    {
+      "url": "https://entegris.wd1.myworkdayjobs.com/entegriscareers/job/Bedford-MA/Specialist--AI-Engineer_REQ-13744",
+      "reason": "gone: browser page shows 'The page you are looking for doesn't exist' and it is absent from the full board"
+    }
+  ],
   "last_cycle_opened": null,
   "last_cycle_basis": null,
   "excluded_reason": null,
   "no_sponsorship": false,
-  "checked": "2026-11-02"
+  "jobs_page": "https://entegris.wd1.myworkdayjobs.com/entegriscareers",
+  "jobs_spec": "wd:entegris/wd1/entegriscareers",
+  "evidence": "Workday full board (571) read 2026-11-09: no US software postings; US new-grad titles are Leadership Development Program (engineering) and Manufacturing Engineer. Junior AI Engineer REQ-13744 (opened 2026-08-05) is off the board and its page shows page-not-found in browser, so closed.",
+  "confidence": "high"
 }

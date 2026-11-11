@@ -3,14 +3,19 @@
  "tier": 5,
  "status": "closed",
  "postings": [],
+ "dropped": [
+  {
+   "url": "https://careers.principal.com/jobs/53906?lang=en-us",
+   "reason": "gone: Software Engineer I req 53906 absent from the full jobs API list and its job endpoint returns 404"
+  }
+ ],
  "last_cycle_opened": null,
  "last_cycle_basis": "tracker shows ad hoc Software Engineer 1 / Software Engineer 2 - Salesforce focused first seen 2026-08-20 (Des Moines); no dated new-grad track found",
+ "excluded_reason": null,
+ "no_sponsorship": true,
  "jobs_page": "https://careers.principal.com/careers-home/jobs",
  "jobs_spec": null,
- "evidence": "careers.principal.com jobs API read in full 2026-11-03 (168 jobs): Software Engineer I req 53906 (Des Moines, posted 2026-10-29) still 404 and unlisted, so closed. Other SWE roles are Sr/II/Lead or non-US; Quantitative Developer (ML & AI) 52604 needs master's plus 2+ yrs or bachelor's plus 8+, no entry label, left out. No immigration sponsorship.",
+ "evidence": "careers.principal.com jobs API read in full 2026-11-10 (152 jobs): Software Engineer I req 53906 (Des Moines, posted 2026-10-29) still absent from the list, so closed. Other US SWE roles are Sr/Lead; Quantitative Developer (ML & AI) 52604 needs master+2 yrs or bachelor+8 yrs with production ML ownership, left out. No immigration sponsorship.",
  "confidence": "high",
- "no_sponsorship": true,
- "checked": "2026-11-03",
- "dropped": [],
- "excluded_reason": null
+ "checked": "2026-11-10"
 }

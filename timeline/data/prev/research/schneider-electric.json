@@ -1,16 +1,16 @@
 {
   "company": "Schneider Electric",
   "tier": 5,
-  "checked": "2026-11-02",
   "status": "no_program_found",
-  "postings": [],
-  "dropped": [],
   "last_cycle_opened": null,
-  "last_cycle_basis": "no dated new-grad SWE posting found; 2027 postings are interns, co-ops and supply chain / electrician programs",
-  "excluded_reason": null,
-  "no_sponsorship": false,
+  "last_cycle_basis": "none found",
   "jobs_page": "https://careers.se.com/united-states",
   "jobs_spec": null,
-  "evidence": "Jibe API se.jibeapply.com searched 2026-11-02 (software, developer, graduate, 2027, engineer, AI, new grad, entry level): US software roles are Engineer II Software Dallas, Senior, Principal, test. Energy Tech Accelerator Graduate Program (Boston, start Mar 2027) is a strategy/AI-office rotation, not SWE. 2027 programs are sales, supply chain, technician.",
-  "confidence": "medium"
+  "evidence": "careers.se.com blocks scripts (403) but its Jibe backend se.jibeapply.com/api/jobs returned all 809 US listings on 2026-11-09. Software titles are Senior, Principal, Test Engineer (3+ yrs), Building Automation SWE (3+ preferred), Engineer II Software Dallas. Energy Tech Accelerator Boston is not SWE. No entry SWE.",
+  "confidence": "medium",
+  "checked": "2026-11-09",
+  "postings": [],
+  "dropped": [],
+  "excluded_reason": null,
+  "no_sponsorship": false
 }

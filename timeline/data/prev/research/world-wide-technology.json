@@ -1,17 +1,17 @@
 {
  "company": "World Wide Technology (WWT)",
  "tier": 5,
+ "checked": "2026-11-09",
  "status": "no_program_found",
- "last_cycle_opened": null,
- "last_cycle_basis": "none found",
- "jobs_page": "https://myjobs.adp.com/wwtexternalcareersite/?c=2166501&d=WWTExternalCareerSite",
- "jobs_spec": null,
- "jobs_spec_basis": "ADP MyJobs site is the company's own careers board; no public API without orgoid header",
- "evidence": "ADP board read in browser 2026-11-02 (371 jobs): keyword searches graduate (2 hits, advisor/VP), entry level, software, associate developer show Developer/Full Stack roles that earlier read showed need 3-5+ yrs; no entry-level SWE or 2027 grad program. Not every req opened.",
- "confidence": "medium",
- "checked": "2026-11-02",
  "postings": [],
  "dropped": [],
+ "last_cycle_opened": null,
+ "last_cycle_basis": "none found",
  "excluded_reason": null,
- "no_sponsorship": false
+ "no_sponsorship": false,
+ "jobs_page": "https://myjobs.adp.com/wwtexternalcareersite/?c=2166501&d=WWTExternalCareerSite",
+ "jobs_spec": null,
+ "evidence": "ADP requisitions API read in full 2026-11-09 (679 reqs): Developer, Full Stack, Data Engineer, App Development reqs need 3-5 yrs; Integrations Developer wants 2+ yrs Oracle SOA specialist (not entry); Associate Engineer is infrastructure support. Only 2027 interns, no entry SWE.",
+ "confidence": "high",
+ "jobs_spec_basis": "ADP WorkForce public API (orgoid from career-site endpoint) read in full, 679 reqs"
 }

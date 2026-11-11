@@ -1,16 +1,30 @@
 {
-  "company": "Eaton Corporation",
-  "tier": 5,
-  "status": "no_program_found",
-  "last_cycle_opened": null,
-  "last_cycle_basis": "jobs.py history: 2025-10-30 entries are Product Engineer / D-IT Technical Support Engineer, not SWE; no dated Jul 2025-Jan 2026 SWE new-grad posting",
-  "excluded_reason": null,
-  "no_sponsorship": false,
-  "jobs_page": "https://eaton.eightfold.ai",
-  "jobs_spec": "eightfold:eaton.eightfold.ai/eaton.com",
-  "evidence": "Eightfold US board (1218 returned 2026-11-02) read: software titles are Specialist/Senior or internships. Development Programs are field/power/SCADA tracks. IT Early Career Leadership Development Program (req 74013) is a rotational IT program at manufacturing sites, not SWE, left out. Digital Factory Engineer is a site technical lead.",
-  "confidence": "medium",
-  "postings": [],
-  "dropped": [],
-  "checked": "2026-11-02"
+ "company": "Eaton Corporation",
+ "tier": 5,
+ "status": "open",
+ "last_cycle_opened": null,
+ "last_cycle_basis": "jobs.py history: 2025-10-30 entries are Product Engineer / D-IT Technical Support Engineer, not SWE; no dated Jul 2025-Jan 2026 SWE new-grad posting",
+ "excluded_reason": null,
+ "no_sponsorship": false,
+ "jobs_page": "https://eaton.eightfold.ai",
+ "jobs_spec": "eightfold:eaton.eightfold.ai/eaton.com",
+ "evidence": "Eightfold US board (1191, full) read 2026-11-09. Raleigh Software Engineer (posted 2026-11-05, 1 yr programming, embedded integration/validation) still listed, kept as unlabeled. Development Programs are field/power/applications tracks; IT Early Career program is rotational IT; other software roles are Senior/Lead.",
+ "confidence": "medium",
+ "postings": [
+  {
+   "title": "Software Engineer",
+   "url": "https://eaton.eightfold.ai/careers/job/687239574071",
+   "location": "Raleigh, NC",
+   "opened": "2026-11-05",
+   "date_source": "eightfold postedTs",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "api",
+   "level": "unlabeled",
+   "level_basis": "Requires bachelor's in EE/CE/CS, 'At least 1 year of programming experience', coursework or internships count; $80000 - $118000; embedded software integration and validation for power monitoring products",
+   "no_sponsorship": false
+  }
+ ],
+ "dropped": [],
+ "checked": "2026-11-09"
 }

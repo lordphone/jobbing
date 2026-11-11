@@ -1,48 +1,69 @@
 {
-  "company": "Optum (UnitedHealth Group)",
-  "tier": 5,
-  "status": "open",
-  "postings": [
-    {
-      "title": "Associate Full Stack Software Engineer",
-      "url": "https://careers.unitedhealthgroup.com/job/eden-prairie/associate-full-stack-software-engineer/34088/102642021360",
-      "location": "Eden Prairie, MN; Remote (US)",
-      "opened": "2026-10-30",
-      "date_source": "page text",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "browser",
-      "level": "unlabeled",
-      "level_basis": "Associate title; required quals 'Bachelor's degree... 1+ years of overall software engineering experience'; no lead duties",
-      "no_sponsorship": false
-    },
-    {
-      "title": "Software Engineer (req 2390176)",
-      "url": "https://careers.unitedhealthgroup.com/job/eden-prairie/software-engineer/34088/102787386720",
-      "location": "Eden Prairie, MN; Remote (US)",
-      "opened": "2026-10-29",
-      "date_source": "page text (reposted 2026-11-02; earlier req 2381778 posted 2026-10-29)",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "browser",
-      "level": "unlabeled",
-      "level_basis": "requires '2+ years of professional software engineering experience'; no lead or mentoring duties; reposted from req 2381778",
-      "no_sponsorship": false
-    }
-  ],
-  "dropped": [
-    {
-      "url": "https://careers.unitedhealthgroup.com/job/eden-prairie/software-engineer/34088/100399421456",
-      "reason": "gone: page shows 'Custom Job Error' and req 2381778 is not in the search list; reposted as req 2390176"
-    }
-  ],
-  "last_cycle_opened": "2025-08-17",
-  "last_cycle_basis": "SimplifyJobs tracker first seen 2025-08-17",
-  "excluded_reason": null,
-  "no_sponsorship": false,
-  "jobs_page": "https://careers.unitedhealthgroup.com/search-jobs",
-  "jobs_spec": null,
-  "evidence": "UHG search and job pages fetched by HTTP 2026-11-03: Associate Full Stack SWE 2390462 (1+ yrs, 2026-10-30) live; Eden Prairie SWE 2381778 gone, reposted as 2390176 (2+ yrs). Associate SWE Minneapolis 2390959 needs 4+ yrs; other SWEs need 3+ yrs; Cloud Platform and La Crosse need US citizenship.",
-  "confidence": "medium",
-  "checked": "2026-11-03"
+ "company": "Optum (UnitedHealth Group)",
+ "tier": 5,
+ "status": "open",
+ "postings": [
+  {
+   "title": "Associate Full Stack Software Engineer",
+   "url": "https://careers.unitedhealthgroup.com/job/eden-prairie/associate-full-stack-software-engineer/34088/102642021360",
+   "location": "Eden Prairie, MN; Remote (US)",
+   "opened": "2026-10-30",
+   "date_source": "page text",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "browser",
+   "level": "unlabeled",
+   "level_basis": "Associate title; required quals 'Bachelor's degree... 1+ years of overall software engineering experience'; no lead duties",
+   "no_sponsorship": false
+  },
+  {
+   "title": "AI/ML Engineer (req 2394708)",
+   "url": "https://careers.unitedhealthgroup.com/job/eden-prairie/ai-ml-engineer/34088/102826150800",
+   "location": "Eden Prairie, MN",
+   "opened": "2026-11-03",
+   "date_source": "page text (Date posted)",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "browser",
+   "level": "unlabeled",
+   "level_basis": "requires '2+ years of experience in software engineering, machine learning, or AI engineering'; no lead or mentoring duties",
+   "no_sponsorship": false
+  },
+  {
+   "title": "Software Engineer (req 2385380)",
+   "url": "https://careers.unitedhealthgroup.com/job/bridgeton/software-engineer/34088/102178652256",
+   "location": "Bridgeton, MO; Remote (US)",
+   "opened": "2026-11-04",
+   "date_source": "page JSON-LD datePosted",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "browser",
+   "level": "unlabeled",
+   "level_basis": "requires '2+ years of professional experience in software engineering'; no lead or mentoring duties",
+   "no_sponsorship": false
+  },
+  {
+   "title": "Associate Software Engineer (AI/LLM)",
+   "url": "https://careers.unitedhealthgroup.com/job/minneapolis/associate-software-engineer/34088/102958121536",
+   "location": "Minneapolis, MN",
+   "opened": "2026-11-06",
+   "date_source": "page text (Date posted)",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "browser",
+   "level": "unlabeled",
+   "level_basis": "Associate title; requires 'Bachelor's degree or 4+ years' and '2 + years of experience with AI/ML development'; no lead duties",
+   "no_sponsorship": false
+  }
+ ],
+ "dropped": [],
+ "last_cycle_opened": "2025-08-17",
+ "last_cycle_basis": "SimplifyJobs tracker first seen 2025-08-17",
+ "excluded_reason": null,
+ "no_sponsorship": false,
+ "jobs_page": "https://careers.unitedhealthgroup.com/search-jobs",
+ "jobs_spec": null,
+ "evidence": "UHG job pages opened 2026-11-10 (all four load with descriptions): Associate Full Stack SWE (1+ yrs), AI/ML Engineer (2+), Bridgeton SWE (Bachelor's or 4+ yrs, 2+ yrs required) and Minneapolis Associate SWE AI (2+) live. Other US SWEs need 3-5+ yrs per earlier search; Minneapolis 102507844816 needs 4+ yrs.",
+ "confidence": "medium",
+ "checked": "2026-11-10"
 }

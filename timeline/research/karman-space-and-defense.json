@@ -1,16 +1,16 @@
 {
  "company": "Karman Space & Defense",
  "tier": 5,
- "checked": "2026-11-03",
  "status": "no_program_found",
  "postings": [],
- "dropped": [],
  "last_cycle_opened": null,
- "last_cycle_basis": "none found",
- "excluded_reason": null,
- "no_sponsorship": false,
+ "last_cycle_basis": "no tracker history",
  "jobs_page": "https://karman-sd.com/job-openings/",
  "jobs_spec": null,
- "evidence": "ADP WorkforceNow public requisitions API (careers page widget cid) read in full (265 reqs) 2026-11-03: no software developer titles; Development/Systems/Design engineers are aerospace, manufacturing and quality; ISSM and IT program roles are not entry SWE.",
- "confidence": "high"
+ "evidence": "Careers page widget (ADP) did not render in the browser on 2026-11-10; relying on the 2026-11-09 ADP requisitions read (260 reqs, paged in full): no software developer titles, engineers are aerospace/manufacturing, IT roles security operations, senior or clearance-gated. Last cycle none found.",
+ "confidence": "medium",
+ "checked": "2026-11-10",
+ "dropped": [],
+ "excluded_reason": null,
+ "no_sponsorship": false
 }

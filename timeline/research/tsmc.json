@@ -43,19 +43,6 @@
    "no_sponsorship": false
   },
   {
-   "title": "Fab Automation and Software Engineer (TSMC Arizona)",
-   "url": "https://ro.careers.tsmc.com/job/Phoenix-Fab-Automation-and-Software-Engineer-AZ-85083/1360430166/",
-   "location": "Phoenix, AZ",
-   "opened": "2026-09-22",
-   "date_source": "page text (Posted Sep 22, 2026)",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "browser",
-   "level": "unlabeled",
-   "level_basis": "Minimum: bachelor's degree or higher in CS/engineering; no years listed; programming, APIs, data pipelines",
-   "no_sponsorship": false
-  },
-  {
    "title": "HR Systems Forward Deployed Engineer",
    "url": "https://ro.careers.tsmc.com/job/Phoenix-HR-Systems-Forward-Deployed-Engineer-AZ-85083/1369803566/",
    "location": "Phoenix, AZ",
@@ -67,16 +54,34 @@
    "level": "unlabeled",
    "level_basis": "Minimum: master's degree in CS or related field, or 2 years professional experience with a bachelor's; builds AI prototypes, no lead duties",
    "no_sponsorship": false
+  },
+  {
+   "title": "MES IT Engineer",
+   "url": "https://ro.careers.tsmc.com/job/Camas-MES-IT-Engineer-WA-98607/1370133366/",
+   "location": "Camas, WA",
+   "opened": "2026-11-09",
+   "date_source": "page text (listed Nov 10, 2026)",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "browser",
+   "level": "unlabeled",
+   "level_basis": "BS in CS; '2+ years of software development experience using C and SQL'; develops fab MES applications, no lead duties",
+   "no_sponsorship": false
   }
  ],
- "dropped": [],
+ "dropped": [
+  {
+   "url": "https://ro.careers.tsmc.com/job/Phoenix-Fab-Automation-and-Software-Engineer-AZ-85083/1360430166/",
+   "reason": "shell: page has no description, no Apply button, not in the job search"
+  }
+ ],
  "last_cycle_opened": null,
  "last_cycle_basis": "no tracker history; none found",
  "excluded_reason": null,
  "no_sponsorship": false,
  "jobs_page": "https://careers.tsmc.com",
  "jobs_spec": null,
- "evidence": "2026-11-03: ro.careers.tsmc.com searches re-read over HTTP; all five postings still show Apply (NASC new-grad SWE says no visa sponsorship; HR Systems FDE needs master's or 2 yrs). Fall-2026 Arizona and PhD/Principal roles left out. TSMC re-dates postings, so earlier opened dates kept.",
+ "evidence": "ro.careers.tsmc.com browser 2026-11-10: NASC new-grad SWE (no visa sponsorship), Fullstack SWE listed in search; AI FDE, HR Systems FDE, MES IT Engineer pages load with description and Apply. Fab Automation SWE page empty, unlisted (shell). Senior, Principal, technician roles left out.",
  "confidence": "medium",
- "checked": "2026-11-03"
+ "checked": "2026-11-10"
 }

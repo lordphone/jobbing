@@ -3,14 +3,14 @@
   "tier": 4,
   "status": "unknown",
   "postings": [],
-  "dropped": [],
   "last_cycle_opened": null,
-  "last_cycle_basis": "none found",
-  "excluded_reason": null,
-  "no_sponsorship": false,
+  "last_cycle_basis": "no dated source found",
   "jobs_page": "https://resources.magicleap.cloud/careers",
   "jobs_spec": null,
-  "evidence": "2026-11-02: magicleap.com/careers and resources.magicleap.cloud/careers return an application error (HTTP 500, also in the browser pane); Greenhouse API boards for magicleap are 404. Web search shows only senior Austin, Boulder and Plantation roles. Could not read the first-party board; retry later.",
+  "evidence": "2026-11-09: resources.magicleap.cloud/careers (magicleap.com/careers redirects) shows a server error HTTP 500 in curl and browser. Greenhouse job-boards.greenhouse.io/magicleap is 404. Search shows only senior/staff roles. Retry when site is up.",
   "confidence": "low",
-  "checked": "2026-11-02"
+  "checked": "2026-11-09",
+  "dropped": [],
+  "excluded_reason": null,
+  "no_sponsorship": false
 }

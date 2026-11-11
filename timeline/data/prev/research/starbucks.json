@@ -4,27 +4,33 @@
  "status": "open",
  "postings": [
   {
-   "title": "software engineer- ST",
-   "url": "https://starbucks.eightfold.ai/careers/job/481078371803",
-   "location": "Seattle, WA; Nashville, TN",
-   "opened": "2026-08-05",
-   "date_source": "tracker first seen",
-   "deadline": "2026-11-12",
+   "title": "engineer I - ST - Partner Technology (Front-End iOS)",
+   "url": "https://starbucks.eightfold.ai/careers/job/481081685995",
+   "location": "Nashville, TN",
+   "opened": "2026-11-03",
+   "date_source": "page text",
+   "deadline": "2026-12-03",
    "grad_window": null,
-   "live_verified": "api",
+   "live_verified": "browser",
    "level": "unlabeled",
-   "level_basis": "\"0\u20134 years of professional industry experience with software development\"; Bachelor's in CS; pay $111K-$185K; Individual Contributor",
+   "level_basis": "Engineer I title; \"0-2+ years of professional software-development experience\"; Individual Contributor",
    "no_sponsorship": false
+  }
+ ],
+ "dropped": [
+  {
+   "url": "https://starbucks.eightfold.ai/careers/job/481078371803",
+   "reason": "gone: page shows 'No longer accepting applications.'"
   }
  ],
  "last_cycle_opened": null,
  "last_cycle_basis": "no tracker history found in Jul 2025-Jan 2026 window",
  "jobs_page": "https://starbucks.eightfold.ai",
  "jobs_spec": "eightfold:starbucks.eightfold.ai/starbucks.com",
- "evidence": "Eightfold board (full US, 1000 listed) 2026-11-02: software engineer- ST (Seattle/Nashville, dated 2026-10-13) still listed; page/API blocked to fetch, so 0-4 yrs and deadline 2026-11-12 kept from earlier page read. Other SWE roles senior. Not a new-grad program; borderline.",
+ "jobs_spec_basis": "eightfold board returns inconsistent counts (1260, 240, none) and omits engineer roles; pcsx search API read in browser instead",
+ "evidence": "pcsx search (engineer, software, developer, ML, graduate) in browser 2026-11-09. Open: engineer I iOS (Nashville, 0-2+ yrs, posted 11-03, expires 12-03). Software engineer-ST now says no longer accepting. Engineer II, senior and lead roles left out. Not a new-grad program.",
  "confidence": "medium",
- "checked": "2026-11-02",
- "dropped": [],
+ "checked": "2026-11-09",
  "excluded_reason": null,
  "no_sponsorship": false
 }

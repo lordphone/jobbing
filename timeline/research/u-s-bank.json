@@ -1,56 +1,43 @@
 {
-  "company": "U.S. Bank",
-  "tier": 5,
-  "checked": "2026-11-03",
-  "status": "open",
-  "postings": [
-    {
-      "title": "Software Engineer 1 (Java, Linux, SQL)",
-      "url": "https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers/job/Saint-Paul-MN/Software-Engineer-1--Java--Linux--SQL-_2026-0026539",
-      "location": "Saint Paul, MN; Hopkins, MN; Brookfield, WI; Irving, TX",
-      "opened": "2026-10-28",
-      "date_source": "workday startDate",
-      "deadline": "2026-11-15",
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "new-grad title",
-      "level_basis": "'Software Engineer 1'; basic quals 'Two to four' years",
-      "no_sponsorship": false
-    },
-    {
-      "title": "Software Engineer 1 - ServiceNow - Financial Service Operations",
-      "url": "https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers/job/Minneapolis-MN/Software-Engineer-1---ServiceNow---Financial-Service-Operations_2026-0030980-1",
-      "location": "Minneapolis, MN; Cincinnati, OH; Charlotte, NC; Irving, TX",
-      "opened": "2026-10-15",
-      "date_source": "workday startDate",
-      "deadline": "2026-11-07",
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "new-grad title",
-      "level_basis": "'Software Engineer 1'; two to three years relevant experience",
-      "no_sponsorship": true
-    },
-    {
-      "title": "Software Engineer 1 - Mainframe (Cobol)",
-      "url": "https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers/job/Brookfield-WI/Software-Engineer-1---Mainframe--Cobol-_2026-0030686",
-      "location": "Brookfield, WI; Atlanta, GA; Hopkins, MN; Edison, NJ; Chicago, IL; Gresham, OR; Denver, CO; Charlotte, NC; Irving, TX; Earth City, MO",
-      "opened": "2026-10-21",
-      "date_source": "workday startDate",
-      "deadline": "2026-11-20",
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "new-grad title",
-      "level_basis": "'Software Engineer 1'; 'Two to three years of relevant experience'",
-      "no_sponsorship": false
-    }
-  ],
-  "last_cycle_opened": "2025-12-02",
-  "last_cycle_basis": "tracker history: 'C# / .NET Software Application Support / Engineer' first seen 2025-12-02; 'Full-Stack Java / Spring Boot Developer' 2025-12-18; 2025 Engineering Rotational Program first seen 2024-08-13",
-  "excluded_reason": null,
-  "no_sponsorship": false,
-  "jobs_page": "https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers",
-  "jobs_spec": "wd:usbank/wd1/US_Bank_Careers",
-  "evidence": "Workday full board (1183) read 2026-11-03: three Software Engineer 1 postings (Java/Linux/SQL, ServiceNow, Mainframe Cobol) live via API, end dates 11-15, 11-07, 11-20. SE1 is entry level though asks 2-3 yrs; ServiceNow says no visa sponsorship.",
-  "confidence": "high",
-  "dropped": []
+ "company": "U.S. Bank",
+ "tier": 5,
+ "checked": "2026-11-10",
+ "status": "open",
+ "postings": [
+  {
+   "title": "Software Engineer 1 (Java, Linux, SQL)",
+   "url": "https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers/job/Saint-Paul-MN/Software-Engineer-1--Java--Linux--SQL-_2026-0026539",
+   "location": "Saint Paul, MN; Hopkins, MN; Brookfield, WI; Irving, TX",
+   "opened": "2026-10-28",
+   "date_source": "workday startDate",
+   "deadline": "2026-11-15",
+   "grad_window": null,
+   "live_verified": "api",
+   "level": "new-grad title",
+   "level_basis": "'Software Engineer 1'; basic quals 'Two to four' years",
+   "no_sponsorship": false
+  },
+  {
+   "title": "Software Engineer 1 - Mainframe (Cobol)",
+   "url": "https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers/job/Brookfield-WI/Software-Engineer-1---Mainframe--Cobol-_2026-0030686",
+   "location": "Brookfield, WI; Atlanta, GA; Hopkins, MN; Edison, NJ; Chicago, IL; Gresham, OR; Denver, CO; Charlotte, NC; Irving, TX; Earth City, MO",
+   "opened": "2026-10-21",
+   "date_source": "workday startDate",
+   "deadline": "2026-11-20",
+   "grad_window": null,
+   "live_verified": "api",
+   "level": "new-grad title",
+   "level_basis": "'Software Engineer 1'; 'Two to three years of relevant experience'",
+   "no_sponsorship": false
+  }
+ ],
+ "dropped": [],
+ "last_cycle_opened": "2025-12-02",
+ "last_cycle_basis": "tracker history: 'C# / .NET Software Application Support / Engineer' first seen 2025-12-02; 'Full-Stack Java / Spring Boot Developer' 2025-12-18; 2025 Engineering Rotational Program first seen 2024-08-13",
+ "excluded_reason": null,
+ "no_sponsorship": false,
+ "jobs_page": "https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers",
+ "jobs_spec": "wd:usbank/wd1/US_Bank_Careers",
+ "evidence": "Workday full board (1264) read 2026-11-10: SE1 Java/Linux/SQL (ends 11-15) and SE1 Mainframe Cobol (ends 11-20) still on board and detail loads via API. SE1 is entry level though asks 2-4 yrs. Other SE roles are SE2 or senior.",
+ "confidence": "high"
 }

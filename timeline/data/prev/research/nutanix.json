@@ -1,78 +1,56 @@
 {
-  "company": "Nutanix",
-  "tier": 4,
-  "checked": "2026-11-02",
-  "status": "open",
-  "postings": [
-    {
-      "title": "Software Engineer – Master's New Grad / Bachelor's + 2–3 Years Experience",
-      "url": "https://jobs.jobvite.com/nutanix/job/oZPOAfwW",
-      "location": "Vancouver, BC, Canada",
-      "opened": "2026-09-25",
-      "date_source": "tracker first seen / page",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "browser",
-      "level": "new-grad title",
-      "level_basis": null,
-      "no_sponsorship": false
-    },
-    {
-      "title": "Software Engineer 1 - OS Internals",
-      "url": "https://jobs.jobvite.com/nutanix/job/oUpOAfwr",
-      "location": "San Jose, CA",
-      "opened": "on or before 2026-09-28",
-      "date_source": "tracker first seen",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "browser",
-      "level": "unlabeled",
-      "level_basis": "What You Will Bring: 1+ years of experience with a BS/MS",
-      "no_sponsorship": true
-    },
-    {
-      "title": "Member of Technical Staff 2- DataHub",
-      "url": "https://jobs.jobvite.com/nutanix/job/o4POAfw1",
-      "location": "Vancouver, BC, Canada",
-      "opened": "on or before 2026-10-08",
-      "date_source": "tracker first seen",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "browser",
-      "level": "unlabeled",
-      "level_basis": "recently completed a Bachelor's with 1.5-3 years of relevant experience or a Master's degree",
-      "no_sponsorship": false
-    },
-    {
-      "title": "Software Engineer 2 (Kernel Development)",
-      "url": "https://jobs.jobvite.com/nutanix/job/oSpOAfwp",
-      "location": "San Jose, CA",
-      "opened": "on or before 2026-10-08",
-      "date_source": "tracker first seen",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "browser",
-      "level": "unlabeled",
-      "level_basis": "What You Will Bring: 1+ years of experience with a BS/MS",
-      "no_sponsorship": true
-    }
-  ],
-  "dropped": [
-    {
-      "url": "https://jobs.jobvite.com/nutanix/job/oLmVAfwm",
-      "reason": "ruled out: 'Education: Ph.D. in Computer Science, Computer Engineering, Artificial Intelligence, or a related quantitative field' (PhD-only)"
-    },
-    {
-      "url": "https://jobs.jobvite.com/nutanix/job/oQ6MAfw2",
-      "reason": "gone: Jobvite page says \"The job listing no longer exists\""
-    }
-  ],
-  "last_cycle_opened": "2025-09-01",
-  "last_cycle_basis": "tracker last-cycle first seen 2025-09-01",
-  "excluded_reason": null,
-  "no_sponsorship": false,
-  "jobs_page": "https://jobs.jobvite.com/nutanix/search",
-  "jobs_spec": null,
-  "evidence": "Jobvite has no API. 2026-11-02 fetched the search list (software, engineer, MTS, new grad queries) and reopened the four kept postings: live with Apply. No other entry-level US/Vancouver roles; FDE AI Inference is PhD-only; other SWE roles ask 2-5 yrs, 3+ yrs or lead/extensive scope.",
-  "confidence": "medium"
+ "company": "Nutanix",
+ "tier": 4,
+ "status": "open",
+ "postings": [
+  {
+   "title": "Software Engineer – Master's New Grad / Bachelor's + 2–3 Years Experience",
+   "url": "https://jobs.jobvite.com/nutanix/job/oZPOAfwW",
+   "location": "Vancouver, BC, Canada",
+   "opened": "2026-09-25",
+   "date_source": "tracker first seen / page",
+   "deadline": null,
+   "grad_window": "Master's students graduating by December 2026",
+   "live_verified": "browser",
+   "level": "new-grad title",
+   "level_basis": null,
+   "no_sponsorship": false
+  },
+  {
+   "title": "Member of Technical Staff 1- Core Data Path",
+   "url": "https://jobs.jobvite.com/nutanix/job/okvTAfw2",
+   "location": "San Jose, CA",
+   "opened": "on or before 2026-11-03",
+   "date_source": "page text (no date shown)",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "browser",
+   "level": "unlabeled",
+   "level_basis": "MTS 1 level; requires only 'Bachelor's degree in Computer Science or related field', no years of experience",
+   "no_sponsorship": true
+  },
+  {
+   "title": "Software Engineer 2 – AHV / Linux Kernel",
+   "url": "https://jobs.jobvite.com/nutanix/job/oKQ3AfwX",
+   "location": "San Jose, CA",
+   "opened": "on or before 2026-11-05",
+   "date_source": "page text (no date shown)",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "browser",
+   "level": "unlabeled",
+   "level_basis": "What You Will Bring: 1+ years of experience with a BS/MS in Computer Science",
+   "no_sponsorship": false
+  }
+ ],
+ "dropped": [],
+ "last_cycle_opened": "2025-09-01",
+ "last_cycle_basis": "tracker last-cycle first seen 2025-09-01",
+ "jobs_page": "https://jobs.jobvite.com/nutanix/search",
+ "jobs_spec": null,
+ "evidence": "Jobvite has no API. 2026-11-09 read all list pages (~200 postings) via HTTP and reopened the 3 counted: Vancouver Master's New Grad SE, MTS1 Core Data Path (BS only), SE2 AHV 1+ yrs all show Apply. Other software roles ask 2+/3+ yrs or are intern/senior. Same 3 postings as before.",
+ "confidence": "medium",
+ "checked": "2026-11-09",
+ "excluded_reason": null,
+ "no_sponsorship": false
 }

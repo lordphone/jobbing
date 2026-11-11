@@ -1,7 +1,6 @@
 {
  "company": "Citadel Securities",
  "tier": 1,
- "checked": "2026-11-02",
  "status": "open",
  "postings": [
   {
@@ -14,7 +13,20 @@
    "grad_window": null,
    "live_verified": "browser",
    "level": "new-grad title",
-   "level_basis": "University Graduate title; listed on open-opportunities page",
+   "level_basis": "University Graduate title; listed on open-opportunities page; bachelor's, master's or PhD",
+   "no_sponsorship": false
+  },
+  {
+   "title": "Quantitative AI Technical Staff",
+   "url": "https://www.citadelsecurities.com/careers/details/quantitative-ai-technical-staff/",
+   "location": "Miami, FL",
+   "opened": "2026-07-22",
+   "date_source": "tracker first seen",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "browser",
+   "level": "unlabeled",
+   "level_basis": "page says 'Experience: Entry-level; graduates across all degree levels are encouraged to apply'; ML and software engineering duties",
    "no_sponsorship": false
   }
  ],
@@ -25,6 +37,7 @@
  "no_sponsorship": false,
  "jobs_page": "https://www.citadelsecurities.com/careers/open-opportunities/",
  "jobs_spec": null,
- "evidence": "Browser 2026-11-02: open-opportunities list shows Software Engineer University Graduate (US), NY and Miami; posting page opened with Start Application, $235K-$300K. Evergreen grad role, no class year or deadline. Other engineers are Senior, Intern, SDET, UI Engineer, Research Engineer.",
- "confidence": "high"
+ "evidence": "Browser 2026-11-09: both posting pages loaded with Start Application; SWE University Graduate (US) listed in the New Graduates filter (other grad roles are quant/PhD/Europe/Asia). Quantitative AI Technical Staff page says entry-level, all degree levels.",
+ "confidence": "high",
+ "checked": "2026-11-09"
 }

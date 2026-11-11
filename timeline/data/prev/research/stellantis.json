@@ -1,9 +1,36 @@
 {
  "company": "Stellantis",
  "tier": 5,
- "checked": "2026-11-02",
- "status": "no_program_found",
- "postings": [],
+ "checked": "2026-11-09",
+ "status": "open",
+ "postings": [
+  {
+   "title": "Software Developer",
+   "url": "https://careers.stellantis.com/job/24102455/software-developer-auburn-hills-mi/",
+   "location": "Auburn Hills, MI",
+   "opened": "2026-11-03",
+   "date_source": "page text",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "browser",
+   "level": "unlabeled",
+   "level_basis": "posting: 'seeking an Entry Level Software Developer'; requires 'minimum of 2 years of professional software development experience'; structured mentorship",
+   "no_sponsorship": false
+  },
+  {
+   "title": "Onboard Junior Software Engineer",
+   "url": "https://careers.stellantis.com/job/24110365/onboard-junior-software-enginner/",
+   "location": "Auburn Hills, MI",
+   "opened": "2026-11-04",
+   "date_source": "page text",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "browser",
+   "level": "unlabeled",
+   "level_basis": "'Junior' title; requires 'A minimum of 2 years of experience as a cloud or embedded engineer'; Bachelor's in CS/CE/EE; no citizenship text",
+   "no_sponsorship": false
+  }
+ ],
  "dropped": [],
  "last_cycle_opened": null,
  "last_cycle_basis": "none found",
@@ -11,6 +38,7 @@
  "no_sponsorship": false,
  "jobs_page": "https://careers.stellantis.com/job-search-results/",
  "jobs_spec": null,
- "evidence": "Careers search (JS, backed by jobsapi-google.m-cloud.io) read 2026-11-02, 294 'software' hits: US roles are 2027 design/planning interns and co-ops, plus senior/embedded roles (Full Stack Engineer needs 5 yrs; Motor Controls Application SW is embedded AUTOSAR, no level stated, left out). No US entry-level SWE or new-grad program.",
- "confidence": "medium"
+ "evidence": "Re-fetched both posting pages 2026-11-09 (HTTP 200, Apply present): Software Developer (Date Posted Nov 3) and Onboard Junior Software Engineer (Nov 4), Auburn Hills, 2 yrs min, no citizenship text. Search page is JS only and not re-paged; earlier run found other SW roles need 5-10 yrs.",
+ "confidence": "medium",
+ "jobs_spec_basis": "no board API in jobs.py; careers search backed by jobsapi-google.m-cloud.io; posting pages read directly"
 }

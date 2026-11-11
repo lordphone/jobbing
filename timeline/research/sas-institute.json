@@ -1,56 +1,44 @@
 {
- "checked": "2026-11-03",
- "dropped": [],
- "postings": [
-  {
-   "title": "C Software Developer (Emerging Careers)",
-   "url": "https://globalcareers-sas.icims.com/jobs/42286/c-software-developer-%28emerging-careers%29/job",
-   "location": "Cary, NC",
-   "opened": "2026-08-03",
-   "date_source": "page text (iCIMS datePosted)",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "new-grad title",
-   "level_basis": "Emerging Careers title; requires bachelor's and 2 yrs min",
-   "no_sponsorship": true
-  },
-  {
-   "title": "Software Development Engineer in Test (Emerging Careers)",
-   "url": "https://globalcareers-sas.icims.com/jobs/43066/software-development-engineer-in-test-%28emerging-careers%29/job",
-   "location": "Cary, NC",
-   "opened": "2026-11-02",
-   "date_source": "page text (iCIMS datePosted)",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "new-grad title",
-   "level_basis": "Emerging Careers title; requires bachelor's and 2 years experience",
-   "no_sponsorship": true
-  },
-  {
-   "title": "Software Developer - Back-End (3-5 years of experience)",
-   "url": "https://careers-sas.icims.com/jobs/44619/software-developer---back-end-%283-5-years-of-experience%29/job",
-   "location": "Cary, NC",
-   "opened": "2026-10-16",
-   "date_source": "page text (iCIMS datePosted)",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "new-grad title",
-   "level_basis": "iCIMS category 'Entry Level Program'; title asks 3-5 years, posting 2-5 years",
-   "no_sponsorship": true
-  }
- ],
- "excluded_reason": null,
- "no_sponsorship": false,
- "last_cycle_opened": "2025-11-07",
- "last_cycle_basis": "tracker last-cycle first seen 2025-11-07",
- "company": "SAS Institute",
- "tier": 5,
- "status": "open",
- "jobs_page": "https://globalcareers-sas.icims.com/jobs/search?ss=1&searchCategory=95184",
- "jobs_spec": null,
- "evidence": "iCIMS sitemap (176 jobs) and posting pages fetched over HTTP 2026-11-03: C Software Developer (Emerging Careers) 42286 live (2 yrs), new SDET (Emerging Careers) 43066 posted 2026-11-02, Back-End Developer 44619 (category Entry Level Program) live. Other US software roles ask 5 yrs. None sponsor visas.",
- "confidence": "medium"
+  "company": "SAS Institute",
+  "tier": 5,
+  "checked": "2026-11-10",
+  "status": "open",
+  "postings": [
+    {
+      "title": "Software Development Engineer in Test (Emerging Careers)",
+      "url": "https://globalcareers-sas.icims.com/jobs/43066/software-development-engineer-in-test-%28emerging-careers%29/job",
+      "location": "Cary, NC",
+      "opened": "2026-11-02",
+      "date_source": "page text (iCIMS datePosted)",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "browser",
+      "level": "new-grad title",
+      "level_basis": "Emerging Careers title; requires 2 years experience",
+      "no_sponsorship": true
+    },
+    {
+      "title": "Software Developer - Back-End (3-5 years of experience)",
+      "url": "https://globalcareers-sas.icims.com/jobs/44619/software-developer---back-end-%283-5-years-of-experience%29/job",
+      "location": "Cary, NC",
+      "opened": "2026-10-16",
+      "date_source": "page text (iCIMS datePosted)",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "browser",
+      "level": "new-grad title",
+      "level_basis": "iCIMS Job Category 'Entry Level Program'; posting asks 2-5 years",
+      "no_sponsorship": true
+    }
+  ],
+  "dropped": [],
+  "last_cycle_opened": "2025-11-07",
+  "last_cycle_basis": "tracker last-cycle first seen 2025-11-07",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://globalcareers-sas.icims.com/jobs/search?ss=1&searchCategory=95184",
+  "jobs_spec": null,
+  "evidence": "iCIMS sitemap (181 URLs) and posting pages fetched over HTTP 2026-11-10: SDET (Emerging Careers) 43066 and Back-End Developer 44619 (Entry Level Program category) still load; other US software roles need 3-5+ yrs. Postings say no visa sponsorship. Emerging Careers C Developer 42286 not found.",
+  "confidence": "medium",
+  "jobs_spec_basis": "No API; iCIMS sitemap.xml lists jobs and posting pages load by fetch with ?in_iframe=1"
 }

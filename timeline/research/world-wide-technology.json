@@ -1,17 +1,17 @@
 {
   "company": "World Wide Technology (WWT)",
   "tier": 5,
+  "checked": "2026-11-10",
   "status": "no_program_found",
+  "postings": [],
+  "dropped": [],
   "last_cycle_opened": null,
   "last_cycle_basis": "none found",
   "excluded_reason": null,
   "no_sponsorship": false,
   "jobs_page": "https://myjobs.adp.com/wwtexternalcareersite/?c=2166501&d=WWTExternalCareerSite",
   "jobs_spec": null,
-  "jobs_spec_basis": "ADP MyJobs site is the company's own careers board; no documented public spec, read via its page API in browser",
-  "evidence": "ADP board read in browser 2026-11-03 (348 reqs, listed by page API): developer roles (Developer 3-5 yrs and 3+ yrs, Full Stack Developer 3+ yrs, Oracle Developer 5+ yrs, SME and Senior roles) all need experience; no entry-level SWE or 2027 grad program.",
-  "confidence": "medium",
-  "checked": "2026-11-03",
-  "postings": [],
-  "dropped": []
+  "evidence": "ADP requisitions API read in full 2026-11-10 (677 reqs), 14 developer/data reqs opened: Developer, Full Stack, Data Engineer, App Dev ask 3-5 yrs; Integrations Developer 2+ yrs Oracle SOA; MLOps needs production K8s/AI experience. Only 2027 interns, no entry SWE.",
+  "confidence": "high",
+  "jobs_spec_basis": "ADP WorkForce public API (orgoid from career-site endpoint) read in full, 679 reqs"
 }

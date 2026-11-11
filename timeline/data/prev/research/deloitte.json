@@ -1,37 +1,30 @@
 {
   "company": "Deloitte",
   "tier": 5,
-  "status": "closed",
-  "postings": [],
-  "dropped": [
-    {
-      "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Consultative-Offerings-Government-Public-Services-Analyst-Software-Engineering/350277",
-      "reason": "gone: page returns HTTP 404 on 2026-11-02 while other apply.deloitte.com postings load; recruiting end was 2026-11-01"
-    },
-    {
-      "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Consultative-Offerings-US-Delivery-Center-Government-Public-Services-Delivery-Analyst-Software-Engineering-Solutions/362516",
-      "reason": "gone: page returns HTTP 404 on 2026-11-02 while other apply.deloitte.com postings load; recruiting end was 2026-10-25"
-    },
-    {
-      "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Consultative-Offerings-US-Delivery-Center-Government-Public-Services-Delivery-Analyst-AI-Data-Engineering-Solutions/357022",
-      "reason": "gone: page returns HTTP 404 on 2026-11-02 while other apply.deloitte.com postings load; recruiting end was 2026-10-25"
-    },
-    {
-      "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Consultative-Offerings-US-Delivery-Center-Government-Public-Services-Delivery-Analyst-Cyber-Software-Engineering-Solutions/362503",
-      "reason": "gone: page returns HTTP 404 on 2026-11-02 while other apply.deloitte.com postings load; recruiting end was 2026-10-25"
-    },
-    {
-      "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Consultative-Offerings-Government-Public-Services-Analyst-AI-Data-Engineering-Winter-2027/365230",
-      "reason": "gone: page returns HTTP 404"
-    }
-  ],
+  "status": "open",
   "last_cycle_opened": "2025-08",
-  "last_cycle_basis": "tracker_last_cycle 2025-08 (Consultative Offerings / Software Engineering Analyst postings, apply.deloitte.com)",
-  "excluded_reason": "clearance",
-  "no_sponsorship": true,
+  "last_cycle_basis": "tracker_last_cycle 2025-08 (Software Engineering Analyst postings, apply.deloitte.com)",
+  "excluded_reason": null,
+  "no_sponsorship": false,
   "jobs_page": "https://apply.deloitte.com/en_US/careers/SearchJobs",
   "jobs_spec": null,
-  "evidence": "apply.deloitte.com searches fetched 2026-11-02. The four GPS Analyst software/AI engineering postings (earlier run: 'Ability to obtain and maintain a U.S. Security Clearance', no sponsorship) now return 404. Other SWE roles are II/III; Junior GIS Analyst is GIS data work.",
+  "evidence": "apply.deloitte.com software engineer search (335 jobs, all pages) read in browser 2026-11-09. Only Junior Full Stack Java Developer (372647, onsite Carson City NV, 3+ yrs, internal level II, JSON-LD validThrough 2027-01-15) counted as borderline. Software Engineer II/III, Associate FDEs (2+ yrs, mentor duties, some clearance) left out.",
   "confidence": "medium",
-  "checked": "2026-11-02"
+  "checked": "2026-11-09",
+  "postings": [
+    {
+      "title": "Junior Full Stack Java Developer",
+      "url": "https://apply.deloitte.com/en_US/careers/JobDetail/Junior-Full-Stack-Java-Developer/372647",
+      "location": "Las Vegas, NV; Carson City, NV",
+      "opened": "2026-10-22",
+      "date_source": "page text (JSON-LD datePosted)",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "browser",
+      "level": "new-grad title",
+      "level_basis": "'Junior' in the title; posting asks 3+ yrs Java and names internal level Project Software Engineer II, so borderline; years do not disqualify a Junior title",
+      "no_sponsorship": false
+    }
+  ],
+  "dropped": []
 }

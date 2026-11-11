@@ -1,7 +1,6 @@
 {
  "company": "State Farm",
  "tier": 5,
- "checked": "2026-11-03",
  "status": "open",
  "postings": [
   {
@@ -14,17 +13,19 @@
    "grad_window": null,
    "live_verified": "api",
    "level": "unlabeled",
-   "level_basis": "Titled Entry/Mid Level; seeks 1-4 years working experience with Java",
+   "level_basis": "Titled Entry/Mid Level; 'seeking SOFTWARE ENGINEERS who have 1-4 years working experience with Java'",
    "no_sponsorship": true
   }
  ],
- "dropped": [],
  "last_cycle_opened": null,
  "last_cycle_basis": "none found",
- "excluded_reason": null,
- "no_sponsorship": false,
  "jobs_page": "https://jobs.statefarm.com/main/jobs",
  "jobs_spec": null,
- "evidence": "State Farm careers opened in browser 2026-11-03: Java SWE (Entry/Mid Level, 1-4 yrs) req 43198 live with Apply, states no sponsorship. Other SWE listings (Lead, Mid-Level, Fullstack AWS, ServiceNow) are mid or lead.",
- "confidence": "medium"
+ "evidence": "State Farm Jibe API (jobs.statefarm.com/api/jobs) keyword queries re-read 2026-11-10. Java SWE (Entry/Mid Level, 1-4 yrs) req 43198 live, no sponsorship. ServiceNow SWE, OpenText Exstream SWE, GenAI Engineer state no years and need prior platform experience, left out as unclear; Fullstack AWS, Lead and Mid-Level roles are not entry. MAGNet roles are internships.",
+ "confidence": "medium",
+ "checked": "2026-11-10",
+ "dropped": [],
+ "excluded_reason": null,
+ "no_sponsorship": false,
+ "jobs_spec_basis": "Jibe careers site, no listed spec; read via jobs.statefarm.com/api/jobs"
 }

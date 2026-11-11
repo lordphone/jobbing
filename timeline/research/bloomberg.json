@@ -1,9 +1,7 @@
 {
   "company": "Bloomberg",
   "tier": 3,
-  "checked": "2026-11-03",
   "status": "unknown",
-  "postings": [],
   "dropped": [
     {
       "url": "https://bloomberg.avature.net/careers/JobDetail/21414",
@@ -11,11 +9,13 @@
     }
   ],
   "last_cycle_opened": "2025-09-25",
-  "last_cycle_basis": "tracker first seen 2025-09-25: Software Engineering Associate, Arlington VA (Bloomberg Industry Group Workday); prior year 2024-09-17 New Grad Software Engineer, New York (avature JobDetail/6961)",
-  "excluded_reason": null,
-  "no_sponsorship": false,
+  "last_cycle_basis": "tracker first seen 2025-09-25 (Software Engineer new grad); previous cycle 2024-09-17",
   "jobs_page": "https://bloomberg.avature.net/careers",
   "jobs_spec": null,
-  "evidence": "Avature searches 2026-11-03 (2027: 22 results all Asia/UK/Brazil analytics and support; software engineer: 87 results, first 36 all Senior/Lead). JobDetail/21414 '2027 Software Engineer' (New York) has an Apply button but no description and is not in the job list: shell posting.",
-  "confidence": "medium"
+  "evidence": "Avature searches via fetch 2026-11-10: 2027 gives 28 roles, all Asia/UK/Europe/Brazil analytics, support or news; software engineer US roles are Senior; search for 2027 Software Engineer returns none. JobDetail/21414 2027 Software Engineer - New York has Apply but no description and is unlisted: shell, not counted.",
+  "confidence": "medium",
+  "checked": "2026-11-10",
+  "postings": [],
+  "excluded_reason": null,
+  "no_sponsorship": false
 }

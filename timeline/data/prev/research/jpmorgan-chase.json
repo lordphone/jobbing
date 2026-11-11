@@ -1,44 +1,39 @@
 {
  "company": "JPMorgan Chase",
  "tier": 5,
+ "checked": "2026-11-09",
  "status": "open",
  "postings": [
   {
-   "title": "2027 Software Engineer Program - Full-Time - United States - July Start",
-   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210774111",
-   "location": "Chicago, IL; Columbus, OH; Houston, TX; Jersey City, NJ; New York, NY; Palo Alto, CA; Plano, TX; Tampa, FL; Wilmington, DE",
-   "opened": "2026-08-02",
-   "date_source": "tracker first seen (API posted 2026-08-03)",
-   "deadline": "2026-11-06",
-   "grad_window": "Jul 2026 - Jun 2027 (start Jul 2027)",
+   "title": "2027 Data & AI Program - Full Time - Analyst - United States",
+   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210773954",
+   "location": "New York, NY; Chicago, IL; Columbus, OH; Wilmington, DE; Plano, TX; Jersey City, NJ; Palo Alto, CA; Newark, DE",
+   "opened": "2026-08-27",
+   "date_source": "oracle posted",
+   "deadline": "2026-11-20",
+   "grad_window": "Graduating Dec 2026 - Aug 2027",
    "live_verified": "api",
    "level": "new-grad title",
-   "level_basis": null,
+   "level_basis": "2027 Data & AI Program full-time analyst, no prior experience required; duties build ML models, GenAI and agent-based systems",
    "no_sponsorship": true
+  }
+ ],
+ "dropped": [
+  {
+   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210774111",
+   "reason": "gone: Oracle API says NOT ON THE BOARD and not in board list (page showed 'no longer available' 2026-11-06)"
   },
   {
-   "title": "2027 Software Engineer Program - Full-Time - United States - February Start",
    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210774102",
-   "location": "Chicago, IL; Columbus, OH; Houston, TX; Jersey City, NJ; New York, NY; Palo Alto, CA; Plano, TX; Tampa, FL; Wilmington, DE",
-   "opened": "2026-08-02",
-   "date_source": "tracker first seen (API posted 2026-08-03)",
-   "deadline": "2026-11-06",
-   "grad_window": "Jul 2026 - Dec 2026 (start Feb 2027)",
-   "live_verified": "api",
-   "level": "new-grad title",
-   "level_basis": null,
-   "no_sponsorship": true
+   "reason": "gone: Oracle API says NOT ON THE BOARD and not in board list (page showed 'no longer available' 2026-11-06)"
   }
  ],
  "last_cycle_opened": "2025-08-04",
  "last_cycle_basis": "tracker history: 'Software Engineer' postings first seen 2025-08-04; 2025 Software Engineer Program first seen 2024-07-05",
+ "excluded_reason": null,
  "no_sponsorship": true,
  "jobs_page": "https://jpmc.fa.oraclecloud.com",
  "jobs_spec": "oracle:jpmc.fa.oraclecloud.com/CX_1001",
- "evidence": "Oracle board searched 2026-11-02 (SEARCHED, not full) and API detail: both 2027 Software Engineer Program US postings (Jul and Feb start) live, end 2026-11-06, no sponsorship. Data & AI analyst program, summer ML associates, non-US and experienced SWE roles not counted.",
- "confidence": "high",
- "dropped": [],
- "excluded_reason": null,
- "checked": "2026-11-02",
- "jobs_spec_basis": "board has jpmc.fa.oraclecloud.com careers links; board lists the 2027 SEP postings"
+ "evidence": "Oracle board searched 2026-11-09 (7073 total, keyword searches). Both 2027 Software Engineer Program US postings still NOT ON THE BOARD (page showed no longer available 2026-11-06). Live: 2027 Data & AI Program Analyst (ML/AI builder duties, borderline SWE), ends 2026-11-20, no sponsorship. Software Engineer II/Associate roles are experienced.",
+ "confidence": "medium"
 }

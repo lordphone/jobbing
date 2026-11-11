@@ -1,22 +1,9 @@
 {
   "company": "Tata Consultancy Services (TCS)",
   "tier": 5,
-  "checked": "2026-11-03",
-  "status": "open",
+  "checked": "2026-11-10",
+  "status": "unknown",
   "postings": [
-    {
-      "title": "Junior FDE",
-      "url": "https://ibegin.tcsapps.com/candidate/next/en-US/jobs/431331J",
-      "location": "Milford, OH",
-      "opened": "on or before 2026-10-07",
-      "date_source": "page text (no posted date shown; first seen 2026-10-07)",
-      "deadline": "2026-11-05",
-      "grad_window": null,
-      "live_verified": "browser",
-      "level": "unlabeled",
-      "level_basis": "Experience 0 - 2 Years; Bachelor of Computer Information Systems; $70,000-$90,000; 'Junior' title",
-      "no_sponsorship": false
-    },
     {
       "title": "Junior FDE",
       "url": "https://ibegin.tcsapps.com/candidate/next/en-US/jobs/437613J",
@@ -78,6 +65,6 @@
   "jobs_page": "https://ibegin.tcsapps.com/candidate/next/en-US/jobs/search",
   "jobs_spec": null,
   "jobs_spec_basis": "iBegin is TCS's own board; JS app, search API works only with a browser session token",
-  "evidence": "2026-11-03 in browser: iBegin search API (entry_level filter, 107 of 2232) lists Junior FDE in Edison NJ, McLean VA, Santa Clara CA, Cincinnati OH (apply by 2026-12-25); job/desc API still serves Milford OH 431331 (apply by 2026-11-05). Roles with 2-5 yrs (Java Developer, Software Engineer AI Native) not counted.",
-  "confidence": "medium"
+  "evidence": "2026-11-10: iBegin (search and posting pages) shows 'temporarily under maintenance', so postings could not be re-read. Four Junior FDE postings (0-2 yrs, apply-by 2026-12-25) verified live in browser 2026-11-09 are kept; not closed, just unread today.",
+  "confidence": "low"
 }

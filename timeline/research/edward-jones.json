@@ -1,16 +1,22 @@
 {
  "company": "Edward Jones",
  "tier": 5,
- "checked": "2026-11-03",
- "status": "no_program_found",
+ "checked": "2026-11-10",
+ "status": "closed",
  "postings": [],
- "dropped": [],
+ "dropped": [
+  {
+   "url": "https://careers.edwardjones.com/job/24110393/engineer-i-technology-saint-louis-mo/",
+   "reason": "gone: careers page 301-redirects to /job-not-found/?jobid=24110393 and the m-cloud job API (2279 jobs) no longer lists it"
+  }
+ ],
  "last_cycle_opened": null,
  "last_cycle_basis": "none found",
  "excluded_reason": null,
  "no_sponsorship": false,
  "jobs_page": "https://careers.edwardjones.com/job-search-results/",
  "jobs_spec": null,
- "evidence": "Company job feed (jobsapi m-cloud org 2144, 2171 postings, full) read 2026-11-03: tech titles are Engineer III/IV, Senior AI, Architect, Director. Graduate Summer Internship only. No entry-level SWE or new-grad program.",
- "confidence": "high"
+ "evidence": "Read the full m-cloud jobs API (2279 jobs) 2026-11-10. Engineer I, Technology (Saint Louis, posted 2026-11-05) now redirects to job-not-found, so closed. Remaining engineer roles are Engineer III/IV, senior, security or AI manager. No entry-level SWE open.",
+ "confidence": "medium",
+ "jobs_spec_basis": "careers.edwardjones.com search is powered by the m-cloud jobs API (organization 2144); no jobs.py spec"
 }

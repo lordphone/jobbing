@@ -1,43 +1,35 @@
 {
- "company": "Depository Trust & Clearing Corporation (DTCC)",
- "tier": 5,
- "status": "open",
- "dropped": [],
- "last_cycle_opened": "2025-10-31",
- "last_cycle_basis": "Tracker history: Cybersecurity Analyst - EDGE Program first seen 2025-10-31 (Software Engineer 2025-12-17).",
- "no_sponsorship": true,
- "jobs_page": "https://ebxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs",
- "jobs_spec": "oracle:ebxr.fa.us2.oraclecloud.com/CX_1",
- "evidence": "Oracle full board (416) 2026-11-03 does not list the two 2027 EDGE reqs, but both open via API/browser with description and Apply Now (stated deadline 2026-10-30 passed). Kept open, medium. Other US associate/SWE roles ask 4 yrs. No sponsorship.",
- "confidence": "medium",
- "postings": [
-  {
-   "title": "Application Developer Analyst [2027 EDGE Program]",
-   "url": "https://ebxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/214463",
-   "location": "Jersey City, NJ; Tampa, FL; Dallas, TX",
-   "opened": "2026-08-25",
-   "date_source": "oracle posted date (earlier run)",
-   "deadline": "2026-10-30",
-   "grad_window": "Expected graduation May 2027",
-   "live_verified": "browser",
-   "level": "new-grad title",
-   "level_basis": null,
-   "no_sponsorship": true
-  },
-  {
-   "title": "Infrastructure Engineer [2027 EDGE Program]",
-   "url": "https://ebxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/214457",
-   "location": "Jersey City, NJ; Tampa, FL; Dallas, TX",
-   "opened": "2026-08-25",
-   "date_source": "oracle posted date (earlier run)",
-   "deadline": "2026-10-30",
-   "grad_window": "Expected graduation May 2027",
-   "live_verified": "browser",
-   "level": "new-grad title",
-   "level_basis": null,
-   "no_sponsorship": true
-  }
- ],
- "checked": "2026-11-03",
- "excluded_reason": null
+  "company": "Depository Trust & Clearing Corporation (DTCC)",
+  "tier": 5,
+  "status": "open",
+  "dropped": [
+    {
+      "url": "https://ebxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/214457",
+      "reason": "shell: Infrastructure Engineer EDGE req has no posted or end dates in the API and is not in the job list; its 2026-10-30 deadline has passed"
+    }
+  ],
+  "last_cycle_opened": "2025-10-31",
+  "last_cycle_basis": "Tracker history: Cybersecurity Analyst - EDGE Program first seen 2025-10-31 (Software Engineer 2025-12-17).",
+  "no_sponsorship": true,
+  "jobs_page": "https://ebxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs",
+  "jobs_spec": "oracle:ebxr.fa.us2.oraclecloud.com/CX_1",
+  "evidence": "2026-11-10: Oracle board (413) lists Application Developer Analyst [2027 EDGE] 214463 (reposted 2026-11-09, ends 2026-12-31, May 2027 grads, no sponsorship). Infrastructure Engineer EDGE 214457 not listed, no dates, dropped. Other US SWE roles need 4+ yrs.",
+  "confidence": "medium",
+  "postings": [
+    {
+      "title": "Application Developer Analyst [2027 EDGE Program]",
+      "url": "https://ebxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/214463",
+      "location": "Jersey City, NJ; Tampa, FL; Dallas, TX",
+      "opened": "2026-08-25",
+      "date_source": "oracle posted date (earlier run)",
+      "deadline": "2026-12-31",
+      "grad_window": "Expected graduation May 2027",
+      "live_verified": "api",
+      "level": "new-grad title",
+      "level_basis": null,
+      "no_sponsorship": true
+    }
+  ],
+  "checked": "2026-11-10",
+  "excluded_reason": null
 }

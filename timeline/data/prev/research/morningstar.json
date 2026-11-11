@@ -1,27 +1,13 @@
 {
   "company": "Morningstar",
   "tier": 5,
-  "checked": "2026-11-02",
-  "status": "leftover_2026",
-  "postings": [
-    {
-      "title": "Morningstar Development Program (MDP): Associate Software Engineer (Central Tech AI)",
-      "url": "https://morningstar.wd5.myworkdayjobs.com/Morningstar/job/Chicago/Associate-Software-Engineer--Central-Tech-AI-_REQ-059108",
-      "location": "Chicago, IL",
-      "opened": "2026-10-30",
-      "date_source": "workday startDate (Posted Today)",
-      "deadline": "2026-11-09",
-      "grad_window": "graduating by June 2026 or completed degree",
-      "live_verified": "api",
-      "level": "new-grad title",
-      "level_basis": "Early-career development program; \"accepting applicants graduating in 2026\"",
-      "no_sponsorship": false
-    }
-  ],
+  "checked": "2026-11-09",
+  "status": "not_yet",
+  "postings": [],
   "dropped": [
     {
-      "url": "https://morningstar.wd5.myworkdayjobs.com/Morningstar/job/Toronto/Software-Engineer--Data-Processing-Backend_REQ-059027",
-      "reason": "gone: not on the full Workday board or cxs search 2026-10-30, cxs returns 403 (unlisted); needed 2+ yrs C#/.NET anyway"
+      "url": "https://morningstar.wd5.myworkdayjobs.com/Morningstar/job/Chicago/Associate-Software-Engineer--Central-Tech-AI-_REQ-059108",
+      "reason": "gone: absent from the full Workday board 2026-11-09 (stated deadline 2026-11-09, 2026-graduate leftover); page lookup returned 403"
     }
   ],
   "last_cycle_opened": "2025-12-01",
@@ -30,6 +16,7 @@
   "no_sponsorship": false,
   "jobs_page": "https://morningstar.wd5.myworkdayjobs.com/Morningstar",
   "jobs_spec": "wd:morningstar/wd5/Morningstar",
-  "evidence": "Workday full board (167) 2026-11-02: MDP Associate SWE Central Tech AI Chicago (ends 2026-11-09) live but states 'accepting applicants graduating in 2026 / by June 2026 or completed degree', so counted as 2026 leftover. Other Chicago/Toronto SWE are Senior/Lead. Earlier Toronto SWE still not on board.",
-  "confidence": "medium"
+  "confidence": "medium",
+  "jobs_spec_basis": "saved board confirmed; wd:morningstar full coverage",
+  "evidence": "Workday full board (179) 2026-11-09: the MDP Associate SWE Central Tech AI (Chicago, for 2026 grads, deadline 2026-11-09) is no longer listed. Other Chicago/Toronto SWE are Senior/Lead; India roles non-US. Posts MDP each Dec, so next cycle likely soon."
 }

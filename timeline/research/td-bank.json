@@ -1,22 +1,8 @@
 {
  "company": "TD Bank (TD Bank Group)",
  "tier": 5,
- "checked": "2026-11-03",
  "status": "open",
  "postings": [
-  {
-   "title": "Software Engineer I - Full Stack",
-   "url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Mississauga-Ontario/Software-Engineer-I---Full-Stack_R_1516937",
-   "location": "Mississauga, ON, Canada; Toronto, ON, Canada",
-   "opened": "2026-10-21",
-   "date_source": "workday startDate",
-   "deadline": "2026-11-13",
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "new-grad title",
-   "level_basis": "Level I title; posting asks 2-3 years; $69.7K-$98.4K",
-   "no_sponsorship": false
-  },
   {
    "title": "Global Transaction Banking (GTB), Engineer I",
    "url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Global-Transaction-Banking--GTB---Engineer-I_R_1500942",
@@ -29,15 +15,34 @@
    "level": "new-grad title",
    "level_basis": "Level I title; posting asks 4+ years (years not disqualifying for a Level I title)",
    "no_sponsorship": false
+  },
+  {
+   "title": "Mobile Software Engineer I (iOS)",
+   "url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Mobile-Software-Engineer-I_R_1520654-1",
+   "location": "Toronto, ON, Canada",
+   "opened": "2026-11-05",
+   "date_source": "workday startDate",
+   "deadline": "2026-11-30",
+   "grad_window": null,
+   "live_verified": "api",
+   "level": "new-grad title",
+   "level_basis": "Level I title; 'Junior/Intermediate iOS developer', asks 1-3 years; $69.7K-$98.2K",
+   "no_sponsorship": false
   }
  ],
- "dropped": [],
+ "dropped": [
+  {
+   "url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/London-Ontario/Associate-Software-Engineer_R_1520502",
+   "reason": "gone: absent from the full 1783-posting board and from search; job API returns permission denied; its stated end date 2026-11-07 has passed (detail lookups failed, page not opened in a browser)"
+  }
+ ],
  "last_cycle_opened": "2025-08-25",
  "last_cycle_basis": "tracker first-seen 2025-08-25 Machine Learning Engineer I Toronto (SWE I Toronto 2025-11-04); NY New Grad 2025 on 2024-10-08 two cycles back",
- "excluded_reason": null,
- "no_sponsorship": false,
  "jobs_page": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers",
  "jobs_spec": "wd:td/wd3/TD_Bank_Careers",
- "evidence": "Workday full board (1636) read 2026-11-03: SWE I Full Stack (Mississauga/Toronto) and GTB Engineer I (Toronto) live via API, end dates 2026-11-13/12. Java and .NET TD Securities roles ask 3-5+ yrs, left out. 2027 Technology Graduate Programme is UK/Ireland only.",
- "confidence": "medium"
+ "evidence": "Workday full board (1836) read 2026-11-10. GTB Engineer I (ends 11-12) and Mobile SWE I iOS (ends 11-30) live via API, both Toronto only. Associate SWE gone. NY Compliance Technology SWE needs 3-5 yrs; US roles II/III or 3+ yrs; Tech Graduate Programme is UK/Ireland only.",
+ "confidence": "medium",
+ "checked": "2026-11-10",
+ "excluded_reason": null,
+ "no_sponsorship": false
 }

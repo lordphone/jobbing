@@ -1,16 +1,30 @@
 {
-  "status": "not_yet",
-  "last_cycle_opened": null,
-  "last_cycle_basis": "no tracker data; GPT Development Program Associate Software Engineer postings seen via search, Europe only, Feb-Jun 2026",
-  "evidence": "jobs.adp.com sitemap (904 en jobs) read 2026-11-03: US software/engineer titles are Sr, Lead, Principal or manager level; entry-level postings are sales or client service (Dec 26/May 27 grads). Early-careers page is JS-rendered and showed nothing static. No open US new-grad software posting found.",
-  "confidence": "medium",
-  "company": "ADP",
-  "tier": 5,
-  "checked": "2026-11-03",
-  "postings": [],
-  "dropped": [],
-  "excluded_reason": null,
-  "no_sponsorship": false,
-  "jobs_page": "https://jobs.adp.com/en/early-careers/",
-  "jobs_spec": null
+ "checked": "2026-11-10",
+ "postings": [
+  {
+   "title": "Machine Learning Engineer",
+   "url": "https://jobs.adp.com/en/jobs/281892/machine-learning-engineer/",
+   "location": "Alpharetta, GA",
+   "opened": "2026-11-05",
+   "date_source": "page text (Date: 11/05/2026)",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "browser",
+   "level": "unlabeled",
+   "level_basis": "Required: bachelor's in CS plus \"two years of related experience\"; builds GenAI/ML models for ADP Assist, no team lead or architecture ownership stated",
+   "no_sponsorship": false
+  }
+ ],
+ "dropped": [],
+ "last_cycle_opened": null,
+ "last_cycle_basis": "no tracker data; GPT Development Program Associate Software Engineer postings seen via search, Europe only (Warsaw, Milan, Bremen, UK, NL), Feb-Jun 2026",
+ "excluded_reason": null,
+ "no_sponsorship": false,
+ "company": "ADP",
+ "tier": 5,
+ "status": "open",
+ "jobs_page": "https://jobs.adp.com/en/early-careers/",
+ "jobs_spec": null,
+ "evidence": "Sitemap re-read 2026-11-10 has no new-grad SWE; software titles are Sr/Lead/Principal or SRE/experienced. Machine Learning Engineer 281892 (Alpharetta GA, Date 11/05/2026, Apply Now live on fetched page) requires 2 yrs; boilerplate mentions leadership, so borderline, kept.",
+ "confidence": "medium"
 }

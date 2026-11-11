@@ -2,24 +2,15 @@
   "company": "BlueCross BlueShield of South Carolina",
   "tier": 5,
   "status": "closed",
-  "postings": [],
-  "dropped": [
-    {
-      "url": "https://ourhrconnect.wd501.myworkdayjobs.com/SCBlues/job/Columbia-South-Carolina/IT-Training-Program-Analyst--ELTP----Mainframe_R1052854",
-      "reason": "gone: not on the 68-posting board, search for ELTP returns 0, posting API returns permission denied (live postings return 200); stated deadline 2026-11-02 passed"
-    },
-    {
-      "url": "https://ourhrconnect.wd501.myworkdayjobs.com/SCBlues/job/Columbia-South-Carolina/IT-Training-Program-Analyst--ELTP----IT-Services-and-Support---Palmetto-GBA_R1052857-1",
-      "reason": "gone: not on the board, ELTP search returns 0, posting API returns permission denied; stated deadline 2026-11-02 passed"
-    }
-  ],
   "last_cycle_opened": null,
   "last_cycle_basis": "none found; only Statistical Programming / Business Systems Analyst 1 roles in spring 2026, not SWE (tracker history)",
-  "excluded_reason": null,
-  "no_sponsorship": false,
   "jobs_page": "https://ourhrconnect.wd501.myworkdayjobs.com/SCBlues",
   "jobs_spec": "wd:ourhrconnect/wd501/SCBlues",
-  "evidence": "Workday full board (68) read 2026-11-02: both ELTP postings (deadline 2026-11-02) no longer listed or searchable, posting API denies them while live postings return 200. Status changed from open to closed. No other software roles.",
+  "evidence": "Workday full board (62) read 2026-11-09 plus search 'ELTP' (0 results): the two IT Training Program Analyst (ELTP) postings an earlier run saw (R1052854, R1052857-1, deadline 2026-11-02) are still gone. No IT or software roles listed this run; only interns, analysts, actuarial, one architect.",
   "confidence": "medium",
-  "checked": "2026-11-02"
+  "checked": "2026-11-09",
+  "postings": [],
+  "dropped": [],
+  "excluded_reason": null,
+  "no_sponsorship": false
 }

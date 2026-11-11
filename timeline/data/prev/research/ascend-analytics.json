@@ -1,31 +1,32 @@
 {
- "company": "Ascend Analytics",
- "tier": 5,
- "status": "open",
- "postings": [
-  {
-   "title": "Junior Software Engineer",
-   "url": "https://ascendanalytics.bamboohr.com/careers/42",
-   "location": "Boulder, CO; Raleigh, NC",
-   "opened": "2026-10-15",
-   "date_source": "page text (BambooHR datePosted)",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "new-grad title",
-   "level_basis": "BambooHR minimumExperience 'Entry-level'; requires BS and demonstrated coding experience, no years; pipeline role reviewed on a rolling basis",
-   "no_sponsorship": false
-  }
- ],
- "last_cycle_opened": null,
- "last_cycle_basis": null,
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://ascendanalytics.bamboohr.com/careers",
- "jobs_spec": null,
- "jobs_spec_basis": "careers page embeds ascendanalytics.bamboohr.com; no API spec supported, read via BambooHR JSON",
- "evidence": "BambooHR list JSON re-read 2026-11-02: 7 jobs, one engineering role, Junior Software Engineer (Entry-level, BS, no years, rolling, posted 2026-10-15) still listed. Others are energy analyst/ops.",
- "confidence": "medium",
- "checked": "2026-11-02",
- "dropped": []
+  "company": "Ascend Analytics",
+  "slug": "ascend-analytics",
+  "tier": 5,
+  "checked": "2026-11-09",
+  "status": "open",
+  "postings": [
+    {
+      "title": "Junior Software Engineer",
+      "url": "https://ascendanalytics.bamboohr.com/careers/42",
+      "location": "Boulder, CO; Raleigh, NC",
+      "opened": "2026-10-15",
+      "date_source": "page text (BambooHR datePosted)",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "new-grad title",
+      "level_basis": "BambooHR minimumExperience 'Entry-level'; Junior title; mentored by senior engineers; rolling pipeline role",
+      "no_sponsorship": true
+    }
+  ],
+  "dropped": [],
+  "last_cycle_opened": null,
+  "last_cycle_basis": "no last-cycle posting found in 2025-07 to 2026-01; earlier Python Software Engineer 2024-07-03 (tracker)",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://ascendanalytics.bamboohr.com/careers",
+  "jobs_spec": null,
+  "jobs_spec_basis": "careers page embeds ascendanalytics.bamboohr.com; no API spec supported, read via BambooHR JSON",
+  "evidence": "BambooHR list and detail JSON read 2026-11-09: 8 listings, one engineering role at entry level, Junior Software Engineer (Entry-level, posted 2026-10-15, Open, hybrid Boulder or Raleigh, rolling pipeline). Posting says it cannot offer visa sponsorship. Others are energy analyst, platform and ops roles.",
+  "confidence": "medium"
 }

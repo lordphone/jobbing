@@ -1,56 +1,48 @@
 {
- "checked": "2026-11-03",
- "postings": [
-  {
-   "title": "Software Engineer (2027 New College Graduate)",
-   "url": "https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Austin/Software-Engineer--2027-New-College-Graduate-_JR-2604100",
-   "location": "Austin, TX; Santa Clara, CA",
-   "opened": "2026-10-08",
-   "date_source": "workday startDate",
-   "deadline": null,
-   "grad_window": "Graduating 2027 (New College Graduate program)",
-   "live_verified": "api",
-   "level": "new-grad title",
-   "level_basis": "Title '(2027 New College Graduate)'; graduating Bachelor's/Master's in CS or related",
-   "no_sponsorship": false
-  },
-  {
-   "title": "AI Software Engineer (2027 New College Graduate)",
-   "url": "https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---California---Santa-Clara/AI-Software-Engineer--2027-New-College-Graduate-_JR-2604055",
-   "location": "Santa Clara, CA; Richardson, TX",
-   "opened": "2026-10-21",
-   "date_source": "workday startDate",
-   "deadline": null,
-   "grad_window": "Graduating 2027 (New College Graduate program)",
-   "live_verified": "api",
-   "level": "new-grad title",
-   "level_basis": "Title '(2027 New College Graduate)'; graduating Bachelor's/Master's in CS or related",
-   "no_sponsorship": false
-  },
-  {
-   "title": "AI/ML Systems Engineer (2027 New College Graduate)",
-   "url": "https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Richardson/AI-ML-Systems-Engineer--2027-New-College-Graduate-_JR-2604163",
-   "location": "Richardson, TX",
-   "opened": "2026-10-19",
-   "date_source": "workday startDate",
-   "deadline": null,
-   "grad_window": "Graduating 2027 (New College Graduate program)",
-   "live_verified": "api",
-   "level": "new-grad title",
-   "level_basis": "Title '(2027 New College Graduate)'; graduating Bachelor's/Master's in CS or related",
-   "no_sponsorship": false
-  }
- ],
- "dropped": [],
- "last_cycle_opened": "2025-08-17",
- "last_cycle_basis": "tracker first seen: Manufacturing Software Engineer, Essex Junction VT 2025-08-17; AI/ML Software Engineer New Grad (2026 NCG) seen 2026-08-18 is a 2026-class leftover",
- "excluded_reason": null,
- "no_sponsorship": false,
- "confidence": "high",
- "company": "GlobalFoundries",
- "tier": 5,
- "status": "open",
- "jobs_page": "https://globalfoundries.wd1.myworkdayjobs.com/External",
- "jobs_spec": "wd:globalfoundries/wd1/External",
- "evidence": "Workday full board (540) read 2026-11-03. Software Engineer, AI Software Engineer and AI/ML Systems Engineer 2027 NCG all live via API detail, no citizenship or sponsorship limit. Fab/process/hardware/test NCG and Fab Automation (mech/EE focus) left out."
+  "checked": "2026-11-10",
+  "postings": [
+    {
+      "title": "Software Engineer (2027 New College Graduate)",
+      "url": "https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Austin/Software-Engineer--2027-New-College-Graduate-_JR-2604100",
+      "location": "Austin, TX; Santa Clara, CA",
+      "opened": "2026-10-09",
+      "date_source": "workday startDate",
+      "deadline": null,
+      "grad_window": "Graduating 2027 (New College Graduate program)",
+      "live_verified": "api",
+      "level": "new-grad title",
+      "level_basis": "Title '(2027 New College Graduate)'; graduating Bachelor's/Master's in CS or related",
+      "no_sponsorship": false
+    },
+    {
+      "title": "AI Software Engineer (2027 New College Graduate)",
+      "url": "https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---California---Santa-Clara/AI-Software-Engineer--2027-New-College-Graduate-_JR-2604055",
+      "location": "Santa Clara, CA; Richardson, TX",
+      "opened": "2026-10-21",
+      "date_source": "workday startDate",
+      "deadline": null,
+      "grad_window": "Graduating 2027 (New College Graduate program)",
+      "live_verified": "api",
+      "level": "new-grad title",
+      "level_basis": "Title '(2027 New College Graduate)'; graduating Bachelor's/Master's in CS or related",
+      "no_sponsorship": false
+    }
+  ],
+  "dropped": [
+    {
+      "url": "https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Richardson/AI-ML-Systems-Engineer--2027-New-College-Graduate-_JR-2604163",
+      "reason": "gone: Workday job API returns 403 permission denied (live reqs return 200), not on the full board (560)"
+    }
+  ],
+  "last_cycle_opened": "2025-08-17",
+  "last_cycle_basis": "tracker first seen: Manufacturing Software Engineer, Essex Junction VT 2025-08-17; AI/ML Software Engineer New Grad (2026 NCG) seen 2026-08-18 is a 2026-class leftover",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "confidence": "high",
+  "company": "GlobalFoundries",
+  "tier": 5,
+  "status": "open",
+  "jobs_page": "https://globalfoundries.wd1.myworkdayjobs.com/External",
+  "jobs_spec": "wd:globalfoundries/wd1/External",
+  "evidence": "Workday full board (560) read 2026-11-10. Software Engineer and AI Software Engineer 2027 New College Graduate live (job API 200, canApply true), no citizenship or sponsorship limit. AI/ML Systems Engineer Richardson now gone. Fab Automation and CPU verification NCG roles are hardware, left out."
 }

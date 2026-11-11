@@ -1,17 +1,17 @@
 {
+ "checked": "2026-11-10",
+ "postings": [],
+ "dropped": [],
+ "excluded_reason": null,
+ "no_sponsorship": false,
  "company": "Fujitsu",
  "tier": 5,
  "status": "no_program_found",
- "postings": [],
- "dropped": [],
  "last_cycle_opened": null,
- "last_cycle_basis": "no evidence found; tracker history shows only a Gatineau QC Developer (2025-11-06) on a different Oracle board",
- "excluded_reason": null,
- "no_sponsorship": false,
+ "last_cycle_basis": "none found",
  "jobs_page": "https://www.jobs.global.fujitsu.com/search/",
  "jobs_spec": null,
- "jobs_spec_basis": "jobs.fnc.fujitsu.com now redirects to an SAP page; Fujitsu SuccessFactors board www.jobs.global.fujitsu.com is live, read via its RSS search feed (20 per query)",
- "evidence": "Searched www.jobs.global.fujitsu.com RSS with ~25 keywords 2026-11-03 (software, developer, graduate, new grad, junior, US, Canada, Texas). US/Toronto/Vancouver hits were all Researcher, Principal, Technical Specialist III, Software Dev Eng IV/V, consultants. No entry-level SWE. Feed is capped so not full board.",
- "confidence": "low",
- "checked": "2026-11-03"
+ "jobs_spec_basis": "no API; careers site jobs.global.fujitsu.com read via its sitemap (704 job URLs, titles only)",
+ "evidence": "2026-11-10 Sitemap of jobs.global.fujitsu.com (714 jobs) re-read, titles only: US/Toronto items are Oracle/SAP consultants, Software Developer Engineer IV (Richardson TX), senior AI researchers (Santa Clara, Pittsburgh), research interns. Montreal Jr Software Developer is Quebec, outside scope. No entry-level SWE in scope.",
+ "confidence": "low"
 }

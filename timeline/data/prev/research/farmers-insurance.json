@@ -1,16 +1,17 @@
 {
   "company": "Farmers Insurance (Farmers Group, Zurich Insurance Group)",
   "tier": 5,
-  "checked": "2026-11-02",
   "status": "no_program_found",
   "postings": [],
   "dropped": [],
   "last_cycle_opened": null,
-  "last_cycle_basis": "none found",
+  "last_cycle_basis": "none found; tracker listing 2025-11-20 not confirmed first-party",
   "excluded_reason": null,
   "no_sponsorship": false,
   "jobs_page": "https://jobs.farmersinsurance.com",
   "jobs_spec": null,
-  "evidence": "jobs.farmersinsurance.com listing paged in full 2026-11-02 (174 jobs): tech roles are Mexico-based FBS roles, US Solution Engineers (7+ yrs), AI Forward Deployed Engineer/Lead, Data/Decision Scientists. Tracker lead (Zurich ML Engineer, Waterloo ON) is outside scope. No entry-level SWE.",
-  "confidence": "medium"
+  "jobs_spec_basis": "SuccessFactors career site, no API spec; list paged over HTTP",
+  "evidence": "jobs.farmersinsurance.com sitemap (172 jobs) and postings read 2026-11-09: US tech roles are Solution Engineers (7 yrs), AI Forward Deployed Engineer (5+ yrs), Lead AI FDE, Principal Architect, senior data scientists; FBS roles are Mexico. Tracker lead ML Engineer is Zurich Waterloo ON, not Farmers. No entry SWE.",
+  "confidence": "medium",
+  "checked": "2026-11-09"
 }

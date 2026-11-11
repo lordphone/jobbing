@@ -1,21 +1,16 @@
 {
   "company": "BCG X",
   "tier": 5,
-  "checked": "2026-11-02",
-  "status": "closed",
+  "checked": "2026-11-09",
+  "status": "not_yet",
   "postings": [],
-  "dropped": [
-    {
-      "url": "https://careers.bcg.com/global/en/job/59461",
-      "reason": "gone: careers.bcg.com page said the job has been filled (earlier run 2026-11-01); also no entry-level label"
-    }
-  ],
+  "dropped": [],
   "last_cycle_opened": "2025-11-24",
   "last_cycle_basis": "tracker 2025-11-24: BCG X AI Engineer, https://careers.bcg.com/global/en/job/55995 (not first-party)",
   "excluded_reason": null,
   "no_sponsorship": false,
   "jobs_page": "https://careers.bcg.com/global/en/search-results",
   "jobs_spec": null,
-  "evidence": "Phenom widgets API (4 keyword searches, US/Canada rows) 2026-11-02: only campus BCG X roles are Forward Deployed AI Engineer/Scientist internships (Boston). Earlier FDE AI Engineer 59461 (experienced portal, no entry label) filled per earlier run; no live entry-level SWE.",
+  "evidence": "Phenom widgets API keyword searches 2026-11-09: campus BCG X roles are FDE AI Engineer/Scientist internships (Boston). US FDE AI Engineer 59461 (posted 2026-09-22) is an I/II/III/Senior ladder with no years or entry label, left out. Nothing counted live.",
   "confidence": "medium"
 }

@@ -343,6 +343,20 @@ def workday(tenant, sites):
     print('not found — get the exact URL from the careers page ("Search jobs" link) or a search result')
 
 
+def wd_unposted(api):
+    """True when Workday answers 403 "permission denied" (errorCode S22) for a posting. That is its answer for a req
+    that exists but was taken down; an unknown req gets 404 and a live one 200. Without this, 56 of 172 postings
+    dropped as gone read as LOOKUP FAILED and could not be confirmed."""
+    try:
+        urllib.request.urlopen(urllib.request.Request(api, headers={'User-Agent': 'Mozilla/5.0',
+                                                                    'Accept': 'application/json'}), timeout=25)
+    except urllib.error.HTTPError as e:
+        return e.code == 403 and b'S22' in e.read(400)
+    except Exception:
+        pass
+    return False
+
+
 def posting(url):
     """One posting via its job-board API: dict(title, text, dates, locations); 'closed' if the board returned it
     marked as no longer taking applications (SmartRecruiters active=false, Workday canApply/posted false); 'missing'
@@ -364,7 +378,10 @@ def posting(url):
         if re.match(r'[a-z]{2}-[A-Z]{2}$', parts[0]):
             parts = parts[1:]
         site, path = parts[0], '/'.join(parts[1:])
-        resp = get(f'https://{u.netloc}/wday/cxs/{tenant}/{site}/{path}')
+        api = f'https://{u.netloc}/wday/cxs/{tenant}/{site}/{path}'
+        resp = get(api)
+        if resp is None and wd_unposted(api):
+            return 'closed'
         j = (resp or {}).get('jobPostingInfo', {})
         title, t = j.get('title', ''), text(j.get('jobDescription'))
         closed = j.get('canApply') is False or j.get('posted') is False
@@ -403,8 +420,10 @@ def posting(url):
         if lo.get('remote'):
             locs.append('Remote')
     elif '/hcmUI/CandidateExperience' in url:
-        site = re.search(r'/sites/([^/]+)/', url).group(1)
-        jid = re.search(r'/job/(\d+)', url).group(1)
+        m = re.search(r'/sites/([^/]+)/job/(\d+)', url)
+        if not m:  # a job-list link (.../sites/CX_1/jobs), not a posting
+            return 'noapi'
+        site, jid = m.groups()
         d = resp = get(f'https://{u.netloc}/hcmRestApi/resources/latest/recruitingCEJobRequisitionDetails?expand=all'
                        f'&onlyData=true&finder=ById;Id=%22{jid}%22,siteNumber={site}')
         j = ((d or {}).get('items') or [{}])[0]
@@ -433,7 +452,8 @@ def detail(url):
         return
     if p == 'closed':
         print('CLOSED: the job board returned this posting marked as no longer taking applications '
-              '(SmartRecruiters active=false or Workday canApply=false). That is gone, per Closed means.')
+              '(SmartRecruiters active=false, Workday canApply=false, or Workday "permission denied" for a req it took '
+              'down). That is gone, per Closed means.')
         return
     if p == 'missing':
         print('NOT ON THE BOARD: the job board answered but did not return this posting. It may be closed or just '

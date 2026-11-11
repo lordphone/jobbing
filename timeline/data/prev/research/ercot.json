@@ -1,21 +1,16 @@
 {
- "company": "ERCOT",
- "tier": 5,
- "checked": "2026-11-02",
- "status": "closed",
- "postings": [],
- "dropped": [
-  {
-   "url": "https://ercot.wd1.myworkdayjobs.com/ercot_careers/job/Austin-TX/GMS-Development-Program---Entry-Level-Power---Computer-Engineer_R2513-1",
-   "reason": "gone: browser page shows 'The page you are looking for doesn't exist', not in Workday board or search API"
-  }
- ],
- "last_cycle_opened": null,
- "last_cycle_basis": "tracker history shows only 2026 postings of the GMS program (Mar and May 2026, closed), none between 2025-07 and 2026-01",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://ercot.wd1.myworkdayjobs.com/ercot_careers/jobs",
- "jobs_spec": "wd:ercot/wd1/ercot_careers",
- "evidence": "Workday full board (69) read 2026-11-02: GMS Development Program R2513 (borderline SWE, counted 2026-11-01) is now gone (browser page not found), so closed. Remaining: Engineer Development Program is power engineering, not SWE; Applied AI Engineer 5 yrs, GMS Applications Developer 5+ yrs, interns excluded.",
- "confidence": "medium"
+  "company": "ERCOT",
+  "tier": 5,
+  "status": "closed",
+  "last_cycle_opened": null,
+  "last_cycle_basis": "jobs.py history: GMS Development Program (Entry Level Power & Computer Engineer) first seen 2026-03-14, outside the last-cycle window",
+  "jobs_page": "https://ercot.wd1.myworkdayjobs.com/ercot_careers/jobs",
+  "jobs_spec": "wd:ercot/wd1/ercot_careers",
+  "evidence": "2026-11-09 Workday full board (75) re-read: GMS Development Program still not on board. Software roles (GMS/MMS Applications, Applied AI, Release Train) need 1-5+ yrs across Level 2-Lead; Engineer Development Program is power engineering. No entry SWE.",
+  "confidence": "medium",
+  "checked": "2026-11-09",
+  "postings": [],
+  "dropped": [],
+  "excluded_reason": null,
+  "no_sponsorship": false
 }

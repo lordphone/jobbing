@@ -1,16 +1,21 @@
 {
   "company": "Fermi National Accelerator Laboratory (Fermilab)",
   "tier": 4,
-  "checked": "2026-11-02",
   "status": "closed",
-  "postings": [],
-  "dropped": [],
-  "last_cycle_opened": null,
-  "last_cycle_basis": "none found (AI Associates listed 2026-10-26 this cycle)",
+  "dropped": [
+    {
+      "url": "https://fermilab.wd5.myworkdayjobs.com/FermilabCareers/job/Batavia/AI-Associates_R_009094",
+      "reason": "gone: not on the full Workday board (63) and absent from the job list"
+    }
+  ],
+  "last_cycle_opened": "2025-11-01",
+  "last_cycle_basis": "jobs.py history: 'AI Associate' (Batavia, R_009094) first seen 2025-11-01",
   "excluded_reason": null,
-  "no_sponsorship": false,
   "jobs_page": "https://fermilab.wd5.myworkdayjobs.com/FermilabCareers",
   "jobs_spec": "wd:fermilab/wd5/FermilabCareers",
-  "evidence": "Workday full board (71) read 2026-11-02: AI Associates (Batavia, up to 2 yrs, listed 2026-10-26, end 2026-10-28) is not on the board (seen gone by CXS 404 on 2026-10-30). Kubernetes Engineer needs 5+ yrs; rest non-software. Closed after a short window.",
-  "confidence": "medium"
+  "evidence": "Workday full board (63) read 2026-11-09: AI Associates (Batavia, up to 2 yrs, seen 2025-11 and 2026-10) still gone. Remaining roles are non-software engineering, senior, or Summer 2027 internships.",
+  "confidence": "medium",
+  "postings": [],
+  "no_sponsorship": false,
+  "checked": "2026-11-09"
 }

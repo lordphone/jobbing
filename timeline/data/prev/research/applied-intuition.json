@@ -1,7 +1,7 @@
 {
   "company": "Applied Intuition",
   "tier": 2,
-  "checked": "2026-11-02",
+  "checked": "2026-11-09",
   "status": "open",
   "postings": [
     {
@@ -148,19 +148,6 @@
       "no_sponsorship": false
     },
     {
-      "title": "Android Software Engineer - Applications",
-      "url": "https://jobs.ashbyhq.com/applied/ffd8635d-43d5-4298-a29c-67eaa45c5a4a",
-      "location": "Sunnyvale, CA",
-      "opened": "2026-08-05",
-      "date_source": "ashby publishedAt",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "unlabeled",
-      "level_basis": "requires 1+ years Android or iOS development; $147K-$265K",
-      "no_sponsorship": false
-    },
-    {
       "title": "Robot Learning Engineer - Manipulation",
       "url": "https://jobs.ashbyhq.com/applied/ef7fb9ed-e254-4b90-aef2-efa9c30e7cd8",
       "location": "Sunnyvale, CA",
@@ -265,13 +252,18 @@
       "no_sponsorship": false
     }
   ],
-  "dropped": [],
+  "dropped": [
+    {
+      "url": "https://jobs.ashbyhq.com/applied/ffd8635d-43d5-4298-a29c-67eaa45c5a4a",
+      "reason": "gone: job page shows 'Job not found' (404), not on board (Android Software Engineer - Applications)"
+    }
+  ],
   "last_cycle_opened": "2025-08-12",
   "last_cycle_basis": "jobs.py history: 'Software Engineer - New Grad' active 2025-08-12, https://job-boards.greenhouse.io/appliedintuition/jobs/4592025005",
   "excluded_reason": null,
   "no_sponsorship": false,
   "jobs_page": "https://jobs.ashbyhq.com/applied",
   "jobs_spec": "ashby:applied",
-  "evidence": "ashby:applied full board (319) read and screened 2026-11-02: six SWE-type New Grad (2027) roles and the earlier unlabeled SWEs still listed, plus two 1-year Sunnyvale SWEs added. Left out test/hardware/mechanical/embedded, Tokyo/Seoul, 3+ yrs, citizenship-required and automotive-experience roles.",
+  "evidence": "ashby:applied full board (323) re-read 2026-11-09; 19 previously counted postings still live (six SWE-type New Grad 2027 roles plus unlabeled 1-2 yr SWEs). Android SWE page now 404. Embedded/test/hardware new grads left out. Newer SWE roles ask 2-5+ yrs.",
   "confidence": "high"
 }

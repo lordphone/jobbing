@@ -1,17 +1,17 @@
 {
   "company": "CyberArk",
   "tier": 4,
+  "checked": "2026-11-10",
   "status": "no_program_found",
-  "jobs_page": "https://jobs.paloaltonetworks.com/en/search-jobs/cyberark/47263/1",
-  "jobs_spec": "wd:paloaltonetworks/wd5/panwexternalcareers",
-  "jobs_spec_basis": "cyberark.com/careers redirects to Palo Alto Networks; CyberArk roles are on the PANW Workday board",
-  "last_cycle_opened": null,
-  "last_cycle_basis": "no new-grad SWE posting found",
-  "evidence": "PANW Workday full board (1373) read 2026-11-03. Only 7 CyberArk-site roles: Principal and Architect engineers, product marketing, deal desk. PANW US new-grad titles are Associate Systems Engineer (pre-sales) and Technical Marketing Engineer, not software.",
-  "confidence": "high",
-  "checked": "2026-11-03",
   "postings": [],
   "dropped": [],
+  "last_cycle_opened": null,
+  "last_cycle_basis": "none found",
   "excluded_reason": null,
-  "no_sponsorship": false
+  "no_sponsorship": false,
+  "jobs_page": "https://jobs.paloaltonetworks.com/en/search-jobs/cyberark/47263/1",
+  "jobs_spec": "wd:paloaltonetworks/wd5/panwexternalcareers",
+  "evidence": "2026-11-10 PANW Workday full board (1347) checked: US CyberArk-site roles are Principal software, Architect SQA, marketing and deal desk; others Israel-based or sales/solutions. No US/Canada entry SWE. PANW's own SWE reqs are a separate company.",
+  "confidence": "medium",
+  "jobs_spec_basis": "CyberArk careers page at jobs.paloaltonetworks.com shows CyberArk filter; board is the PANW Workday"
 }

@@ -1,7 +1,7 @@
 {
  "company": "Essential AI",
+ "slug": "essential-ai",
  "tier": 3,
- "checked": "2026-11-02",
  "status": "no_program_found",
  "postings": [],
  "dropped": [],
@@ -11,7 +11,8 @@
  "no_sponsorship": false,
  "jobs_page": "https://jobs.ashbyhq.com/essentialai",
  "jobs_spec": "ashby:essentialai",
- "evidence": "Ashby posting API (api.ashbyhq.com/posting-api/job-board/essentialai) returns 0 jobs 2026-11-02; essential.ai/careers links to jobs.ashbyhq.com/essentialai. No open postings, no new-grad track found.",
+ "jobs_spec_basis": "careers page Open positions link goes to jobs.ashbyhq.com/essentialai; API returns empty board",
+ "evidence": "2026-11-09: Ashby posting API returns 0 jobs (jobs.py reports 'not found' for an empty board); careers page links to jobs.ashbyhq.com/essentialai. No open postings, no new-grad track found.",
  "confidence": "medium",
- "jobs_spec_basis": "careers page link goes to jobs.ashbyhq.com/essentialai; API returns 0 jobs, board kept"
+ "checked": "2026-11-09"
 }

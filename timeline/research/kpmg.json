@@ -1,22 +1,8 @@
 {
   "company": "KPMG",
   "tier": 5,
-  "checked": "2026-11-03",
   "status": "open",
   "postings": [
-    {
-      "title": "Engineer, Development (Tax)",
-      "url": "https://www.kpmguscareers.com/jobdetail/?jobId=134317",
-      "location": "Atlanta, GA; Denver, CO",
-      "opened": "2026-10-01",
-      "date_source": "page text (JSON-LD datePosted)",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "browser",
-      "level": "unlabeled",
-      "level_basis": "Associate-level Tax Technology role; requires 'Minimum one year of recent experience in software development'",
-      "no_sponsorship": false
-    },
     {
       "title": "Associate, Forward Deployed Engineer",
       "url": "https://www.kpmguscareers.com/jobdetail/?jobId=139560",
@@ -31,13 +17,23 @@
       "no_sponsorship": true
     }
   ],
-  "dropped": [],
+  "dropped": [
+    {
+      "url": "https://www.kpmguscareers.com/jobdetail/?jobId=139768",
+      "reason": "gone: page shows Job Not Found, this job has been filled or is no longer available"
+    },
+    {
+      "url": "https://www.kpmguscareers.com/jobdetail/?jobId=134317",
+      "reason": "ruled out: duties say 'Mentor junior engineers on AI principles, code reviews, and system design' and the career level is Experienced"
+    }
+  ],
   "last_cycle_opened": null,
-  "last_cycle_basis": "No KPMG entries in trackers; no dated prior-cycle posting found",
-  "excluded_reason": null,
-  "no_sponsorship": false,
+  "last_cycle_basis": "none found",
   "jobs_page": "https://www.kpmguscareers.com/job-search",
   "jobs_spec": null,
-  "evidence": "No API; browser pane unavailable (tab cap), so job pages fetched over HTTP 2026-11-03: 134317 (Engineer, Development, 1 yr) and 139560 (Associate FDE) still show Apply Now. Full job list not enumerated; both tagged Experienced, kept as borderline from earlier run.",
-  "confidence": "medium"
+  "evidence": "Browser 2026-11-10 on kpmguscareers.com. Associate FDE (Chicago, 1 yr min, no sponsorship) live with Apply and kept as unlabeled. Engineer, Development (Atlanta/Denver) live but asks to mentor junior engineers, so dropped. Montvale 139768 was Job Not Found on 2026-11-09. Page validThrough Nov 30 not a deadline.",
+  "confidence": "medium",
+  "checked": "2026-11-10",
+  "no_sponsorship": false,
+  "excluded_reason": null
 }

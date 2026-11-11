@@ -1,16 +1,16 @@
 {
   "company": "HCLTech",
   "tier": 5,
-  "status": "unknown",
+  "status": "no_program_found",
+  "last_cycle_opened": null,
   "last_cycle_basis": "no US SWE new-grad history found (jobs.py history empty)",
   "jobs_page": "https://careers.hcltech.com/search/?locationsearch=United+States",
   "jobs_spec": null,
-  "evidence": "careers.hcltech.com (SuccessFactors) renders results with JavaScript: HTTP search and job pages carry no job data or location, sitemap lists ~15k jobs (Campus-* reqs have no location), hcltech.com/en-us/career-opportunities is 404, and the browser pane was unavailable (tab cap) on 2026-11-03. US list could not be read. Retry in browser.",
-  "confidence": "low",
-  "checked": "2026-11-03",
+  "evidence": "2026-11-10: SuccessFactors RSS search (about 28 keyword sweeps, about 295 distinct postings) found US/Canada roles only as senior/specialist (Senior Technical Lead, Technical Specialist DevOps, SME Kubernetes, MuleSoft lead), network admin, process associate and delivery trainee. No entry-level SWE.",
+  "confidence": "medium",
   "postings": [],
   "dropped": [],
-  "last_cycle_opened": null,
+  "no_sponsorship": false,
   "excluded_reason": null,
-  "no_sponsorship": false
+  "checked": "2026-11-10"
 }

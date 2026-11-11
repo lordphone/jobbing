@@ -1,16 +1,30 @@
 {
-  "company": "CIBC",
-  "tier": 5,
-  "checked": "2026-11-03",
-  "status": "closed",
-  "postings": [],
-  "dropped": [],
-  "last_cycle_opened": "2026-03-25",
-  "last_cycle_basis": "tracker 'Associate Technology Graduate Rotational Program' Toronto 2026-03-25 (TGRP is for former CIBC co-ops); Chicago Software Engineer I 2026-04-07 and SWE Apprentice 2026-03-23 (no sponsorship)",
-  "excluded_reason": null,
-  "no_sponsorship": false,
-  "jobs_page": "https://cibc.wd3.myworkdayjobs.com/search",
-  "jobs_spec": "wd:cibc/wd3/search",
-  "evidence": "Workday search board (588, full) read 2026-11-03: no new-grad titled role. Technology Graduate Rotational Program (Toronto) not listed, so closed. Consultant developers want 3-4+ yrs; Full Stack Developer 4+ yrs; otherwise Winter 2027 co-ops only.",
-  "confidence": "high"
+ "company": "CIBC",
+ "tier": 5,
+ "status": "open",
+ "postings": [
+  {
+   "title": "Associate AI Scientist, Technology Leadership Advancement Program (TLAP)",
+   "url": "https://cibc.wd3.myworkdayjobs.com/search/job/Toronto-ON/Associate-AI-Scientist---Technology-Leadership-Advancement-Program-TLAP-_2623088",
+   "location": "Toronto, ON",
+   "opened": "2026-11-09",
+   "date_source": "workday postedOn",
+   "deadline": "2026-11-16",
+   "grad_window": "Master's completed or in last semester; start Aug 2027",
+   "live_verified": "api",
+   "level": "new-grad title",
+   "level_basis": "2-year rotational Career Program for Master's grads, start Aug 2027 (asks 2 yrs AI developer experience)",
+   "no_sponsorship": false
+  }
+ ],
+ "last_cycle_opened": "2026-03-25",
+ "last_cycle_basis": "tracker 'Associate Technology Graduate Rotational Program' Toronto 2026-03-25 (TGRP is for former CIBC co-ops); TGRP Toronto reposted 2026-08-05 and 2026-08-24 on the campus board; Chicago Software Engineer I 2026-04-07 and SWE Apprentice 2026-03-23 (no sponsorship)",
+ "jobs_page": "https://cibc.wd3.myworkdayjobs.com/search",
+ "jobs_spec": "wd:cibc/wd3/search",
+ "evidence": "Workday board (658, full) re-read 2026-11-10; TLAP Associate AI Scientist (Toronto, rotational, start Aug 2027, ends 2026-11-16) live via API, counted as borderline scientist role. TLAP Summer 2027 is a master's program wanting 3 yrs. SDET wants 4+ yrs; developer roles senior or co-op.",
+ "confidence": "medium",
+ "checked": "2026-11-10",
+ "dropped": [],
+ "excluded_reason": null,
+ "no_sponsorship": false
 }

@@ -1,7 +1,7 @@
 {
   "company": "United Airlines",
   "tier": 5,
-  "checked": "2026-11-02",
+  "checked": "2026-11-09",
   "status": "open",
   "postings": [
     {
@@ -9,7 +9,7 @@
       "url": "https://careers.united.com/us/en/job/WHQ00026870",
       "location": "Chicago, IL",
       "opened": "2026-09-30",
-      "date_source": "page text (earlier run)",
+      "date_source": "page JSON postedDate",
       "deadline": "2026-11-23",
       "grad_window": null,
       "live_verified": "browser",
@@ -18,24 +18,11 @@
       "no_sponsorship": true
     },
     {
-      "title": "Java Developer - Information Technology",
-      "url": "https://careers.united.com/us/en/job/WHQ00026828/Developer-Information-Technology",
-      "location": "Arlington Heights, IL",
-      "opened": "2026-10-28",
-      "date_source": "page text (earlier run)",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "browser",
-      "level": "unlabeled",
-      "level_basis": "requires 2+ years or completion of United DT Early Career Digital Leadership Program",
-      "no_sponsorship": true
-    },
-    {
       "title": "Developer - Information Technology",
       "url": "https://careers.united.com/us/en/job/WHQ00026982/Developer-Information-Technology",
       "location": "Chicago, IL",
-      "opened": "on or before 2026-11-02",
-      "date_source": "jsonld datePosted",
+      "opened": "2026-10-23",
+      "date_source": "page JSON postedDate",
       "deadline": null,
       "grad_window": null,
       "live_verified": "browser",
@@ -47,9 +34,9 @@
       "title": ".NET Developer",
       "url": "https://careers.united.com/us/en/job/HSC00001096/-NET-Developer",
       "location": "Houston, TX",
-      "opened": "on or before 2026-11-03",
-      "date_source": "jsonld datePosted",
-      "deadline": null,
+      "opened": "2026-11-02",
+      "date_source": "page JSON postedDate",
+      "deadline": "2026-12-02",
       "grad_window": null,
       "live_verified": "browser",
       "level": "unlabeled",
@@ -64,6 +51,6 @@
   "no_sponsorship": false,
   "jobs_page": "https://careers.united.com/us/en/search-results",
   "jobs_spec": null,
-  "evidence": "2026-11-02 browser: United search lists 4 US developer roles in the search list; each requires 2+ yrs (two accept the Early Career Digital Leadership Program), states no sponsorship, pay $90-117K; borderline unlabeled, kept. Site offline Dec 4-12 2026. Opened dates for first two kept from earlier run.",
+  "evidence": "2026-11-09: Phenom search API (software, developer, engineer queries) still lists the 3 saved US developer postings (2+ yrs, .NET accepts Early Career Digital Leadership Program), no sponsorship. Borderline unlabeled, kept. Data Engineer and Application Cybersecurity Engineer not counted as SWE. Others Senior/Principal.",
   "confidence": "medium"
 }

@@ -6,16 +6,11 @@
   "last_cycle_basis": "tracker last cycle 2025-08; not confirmed on first-party board",
   "jobs_page": "https://ally.wd1.myworkdayjobs.com/Ally",
   "jobs_spec": "wd:ally/wd1/Ally",
-  "evidence": "Workday full board (81) read 2026-11-02: Software Engineer R2600942 (Charlotte, 1+ yrs, posted 2026-10-30) still absent from board, job API 403 while live reqs give 200. Other software roles Senior/Principal/Manager.",
+  "evidence": "Workday full board (73) and CXS software search read 2026-11-09: all software roles Senior/Principal/Manager. Software Engineer R2600942 (Charlotte, 1+ yrs, posted 2026-10-30, seen by earlier run) is absent from the board and the careers search for its req ID shows 0 jobs, so closed.",
   "confidence": "medium",
-  "checked": "2026-11-02",
+  "checked": "2026-11-09",
   "postings": [],
-  "dropped": [
-    {
-      "url": "https://ally.wd1.myworkdayjobs.com/Ally/job/Charlotte-NC/Software-Engineer_R2600942",
-      "reason": "gone: absent from Workday board (81); raw job API returns 403 while live postings return 200"
-    }
-  ],
+  "dropped": [],
   "excluded_reason": null,
   "no_sponsorship": false
 }

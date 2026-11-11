@@ -1,29 +1,30 @@
 {
  "company": "WHOOP",
  "tier": 4,
- "status": "closed",
- "postings": [],
- "dropped": [
+ "status": "open",
+ "postings": [
   {
-   "url": "https://jobs.ashbyhq.com/whoop/2910a5f6-fb5e-4fe6-bb9a-24d6995d8173",
-   "reason": "gone: Ashby API says NOT ON THE BOARD and the board list omits it; earlier run saw 'Job not found'"
-  },
-  {
-   "url": "https://jobs.ashbyhq.com/whoop/ae351985-e5cf-4bd8-b8a1-6f8c2d5b5de3",
-   "reason": "gone: Ashby API says NOT ON THE BOARD and the board list omits it; earlier run saw 'Job not found'"
-  },
-  {
-   "url": "https://jobs.ashbyhq.com/whoop/f9985943-da11-4cbd-9c44-d2f7e421f65e",
-   "reason": "gone: Ashby API says NOT ON THE BOARD and the board list omits it; earlier run saw 'Job not found'"
+   "title": "Software Engineer I (Backend, Growth)",
+   "url": "https://jobs.ashbyhq.com/whoop/d31312c2-236a-45f1-8da7-61a7ca8d1622",
+   "location": "Boston, MA",
+   "opened": "2026-11-09",
+   "date_source": "ashby publishedAt",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "api",
+   "level": "new-grad title",
+   "level_basis": "Software Engineer I; internship, co-op or academic project experience acceptable; works with experienced engineers",
+   "no_sponsorship": false
   }
  ],
+ "dropped": [],
  "last_cycle_opened": "2025-10-30",
  "last_cycle_basis": "tracker first-seen: Android Engineer 1 - Growth, Boston (jobs.lever.co/whoop/c1ee90e7-697b-49c2-b805-fa2c1ee20e4f); 2024 cycle had 'New Grad: Software Engineer' 2024-08-22",
  "jobs_page": "https://jobs.ashbyhq.com/whoop",
  "jobs_spec": "ashby:whoop",
- "evidence": "Ashby full board (129) read 2026-11-02: earlier entry roles (Android Engineer I, SWE I, iOS Engineer) still NOT ON THE BOARD via API. Remaining software roles are II, Senior, Staff or Manager; Mechanical Engineer I is not software.",
+ "evidence": "Ashby full board (124) read 2026-11-09: new SWE I (Backend, Growth) published today, entry-level but says it is an immediate hire and points Winter 2026/Spring 2027 grads to a New Grad Opportunities posting that is 404, so a dedicated new-grad req is still to come. Oct SWE 1 roles are gone.",
  "confidence": "medium",
- "checked": "2026-11-02",
+ "checked": "2026-11-09",
  "excluded_reason": null,
  "no_sponsorship": false
 }

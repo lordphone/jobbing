@@ -1,31 +1,31 @@
 {
- "company": "Millennium",
- "tier": 3,
- "status": "open",
- "postings": [
-  {
-   "title": "Software Engineer - Learning Engineering and Data (LEaD) Program",
-   "url": "https://mlp.eightfold.ai/careers/job/755953879362",
-   "location": "Miami, FL",
-   "opened": "2026-01-14",
-   "date_source": "eightfold t_create",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "unlabeled",
-   "level_basis": "training program ('comprehensive training ... alongside technology mentors'); requires '2-5 years of experience working with C++, Python, or Java'; no lead duties. Borderline on years.",
-   "no_sponsorship": false
-  }
- ],
- "last_cycle_opened": null,
- "last_cycle_basis": "none found; tracker history has no Millennium new-grad SWE posting",
- "jobs_page": "https://career.mlp.com/careers?domain=mlp.com",
- "jobs_spec": null,
- "jobs_spec_basis": "Eightfold API mlp.eightfold.ai/api/apply/v2/jobs?domain=mlp.com (browser User-Agent, 10 per page) lists the board; not a jobs.py spec",
- "evidence": "Eightfold API read in full 2026-11-02 (222 roles). LEaD SWE (Miami, 2026-01) still listed, kept as borderline training-program role (2-5 yrs). Other US SWE/quant dev roles ask 3-6+ yrs, are senior, or give no level.",
- "confidence": "medium",
- "checked": "2026-11-02",
- "dropped": [],
- "excluded_reason": null,
- "no_sponsorship": false
+  "company": "Millennium",
+  "tier": 3,
+  "checked": "2026-11-09",
+  "status": "open",
+  "postings": [
+    {
+      "title": "Software Engineer - Learning Engineering and Data (LEaD) Program",
+      "url": "https://mlp.eightfold.ai/careers/job/755953879362",
+      "location": "Miami, FL",
+      "opened": "2026-01-14",
+      "date_source": "eightfold t_create",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "browser",
+      "level": "unlabeled",
+      "level_basis": "training program ('comprehensive training ... alongside technology mentors'); requires '2-5 years of experience working with C++, Python, or Java'; no lead duties. Borderline on years.",
+      "no_sponsorship": false
+    }
+  ],
+  "dropped": [],
+  "last_cycle_opened": null,
+  "last_cycle_basis": "none found; tracker history has no Millennium new-grad SWE posting",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://career.mlp.com/careers?domain=mlp.com",
+  "jobs_spec": null,
+  "evidence": "2026-11-09 Eightfold career.mlp.com in-page API read in browser (201 roles via software/engineer/developer/quant searches). Kept LEaD Program SWE (Miami, listed since 2026-01-15): training program, '2-5 years' C++/Python/Java, borderline on years. Left out: Software Engineer Miami 755959397090 (6+ yrs), Full Stack Autocallables (5+), EQST UI (3+), Quant Dev C++ I (3+), Feature Framework (5+), WorldQuant Aligned SWE (no years or level stated, $175-250K).",
+  "confidence": "medium",
+  "jobs_spec_basis": "Eightfold has no jobs.py spec that responds; read via career.mlp.com in-page API in browser"
 }

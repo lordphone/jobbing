@@ -1,13 +1,13 @@
 {
  "company": "ConocoPhillips",
  "tier": 5,
- "checked": "2026-11-03",
+ "checked": "2026-11-10",
  "status": "closed",
  "postings": [],
  "dropped": [
   {
    "url": "https://conocophillips.wd1.myworkdayjobs.com/External/job/Bartlesville-OK/Graduate--Information-Technology-2027_REQ-006230",
-   "reason": "gone: absent from the full Workday board (24) 2026-11-01, its posting API now returns 403 permission denied while live reqs return 200, and its endDate 2026-11-01 has passed"
+   "reason": "gone: page does not exist (seen 2026-11-05), absent from full Workday board 2026-11-06"
   }
  ],
  "last_cycle_opened": null,
@@ -16,6 +16,6 @@
  "no_sponsorship": true,
  "jobs_page": "https://conocophillips.wd1.myworkdayjobs.com/External",
  "jobs_spec": "wd:conocophillips/wd1/External",
- "evidence": "Workday full board (28) 2026-11-03: Graduate, IT 2027 (REQ-006230, Digital Rotation Program) still absent and API 403 vs 200 for live reqs. Graduate, Engineering 2027 is petroleum field engineering rotations (not software); Intern, IT 2027 is an internship. Previously open, so closed.",
+ "evidence": "2026-11-10 Workday full board (21) read: Graduate, IT 2027 (REQ-006230) still absent and detail does not find it. Only IT item is Intern, Information Technology 2027. Previously open, now closed.",
  "confidence": "medium"
 }

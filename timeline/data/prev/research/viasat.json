@@ -1,35 +1,30 @@
 {
- "company": "Viasat",
- "tier": 5,
- "status": "open",
- "postings": [
-  {
-   "title": "Software Engineer (ViaControl, Python)",
-   "url": "https://careers.viasat.com/jobs/6907",
-   "location": "Duluth, GA",
-   "opened": "2026-09-24",
-   "date_source": "viasat jibe api posted_date",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "unlabeled",
-   "level_basis": "requires 2+ yrs Python, degree 'or currently pursuing'; no senior duties, no clearance line; $117,000 base start",
-   "no_sponsorship": false
-  }
- ],
- "dropped": [
-  {
-   "url": "https://careers.viasat.com/jobs/6330",
-   "reason": "gone: careers.viasat.com/jobs/6330 shows 404 'no longer available', absent from Jibe API (285 jobs) 2026-11-02"
-  }
- ],
- "last_cycle_opened": "2025-06-07",
- "last_cycle_basis": "tracker first seen 2025-06-07",
- "jobs_page": "https://careers.viasat.com/jobs",
- "jobs_spec": null,
- "evidence": "Jibe API full list (285) read 2026-11-02. Early Career Embedded 6722/6723 require active Secret clearance (excluded). 6330 Automation Early Career is gone (404). 6907 qualifies as unlabeled entry (2+ yrs, borderline, pay $117K). Others need 3-8+ yrs or clearance.",
- "confidence": "medium",
- "checked": "2026-11-02",
- "excluded_reason": null,
- "no_sponsorship": false
+  "company": "Viasat",
+  "tier": 5,
+  "checked": "2026-11-09",
+  "status": "open",
+  "postings": [
+    {
+      "title": "Software Engineer (ViaControl, Python)",
+      "url": "https://careers.viasat.com/jobs/6907",
+      "location": "Duluth, GA",
+      "opened": "2026-09-24",
+      "date_source": "viasat jibe api posted_date",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "requires 2+ yrs Python, degree 'or currently pursuing'; no senior duties, no clearance line; $117,000 base start",
+      "no_sponsorship": false
+    }
+  ],
+  "dropped": [],
+  "last_cycle_opened": "2025-06-07",
+  "last_cycle_basis": "tracker first seen 2025-06-07",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://careers.viasat.com/jobs",
+  "jobs_spec": null,
+  "evidence": "Jibe API full list (273) re-read 2026-11-09. Early Career Embedded 6722/6723 require US citizenship and active Secret/Top Secret clearance (excluded); 7591 no longer listed. 6907 Duluth still listed: 2+ yrs Python, degree or currently pursuing, no senior duties, no clearance line. Others need 3-8+ yrs, clearance, or are senior.",
+  "confidence": "medium"
 }

@@ -1,31 +1,31 @@
 {
- "company": "GE Vernova",
- "tier": 5,
- "status": "open",
- "postings": [
-  {
-   "title": "GE Vernova AI Engineer",
-   "url": "https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/Greenville/GE-Vernova-AI-Engineer_R5057133-2",
-   "location": "Greenville, SC",
-   "opened": "2026-09-09",
-   "date_source": "tracker first seen 2026-09-09 (earlier req R5051916-2 first posted 2026-09-10); new req workday startDate 2026-10-27",
-   "deadline": "2026-11-30",
-   "grad_window": "Bachelor's or Master's completed by the start date",
-   "live_verified": "api",
-   "level": "unlabeled",
-   "level_basis": "'designed for a recent graduate'; required: recent graduate, 0-1 year of related experience",
-   "no_sponsorship": true
-  }
- ],
- "last_cycle_opened": "2025-12-10",
- "last_cycle_basis": "tracker: Software Engineering Specialist (Bellevue, WA) first seen 2025-12-10; level unclear",
- "jobs_page": "https://careers.gevernova.com/jobs",
- "jobs_spec": "wd:gevernova/wd5/vernova_externalsite",
- "evidence": "2026-11-03 Workday board (460 listed) read: AI Engineer Greenville SC (R5057133-2) live via API, recent graduate, 0-1 yr, will not sponsor; original req R5051916-2 now gone (repost). Other software titles senior, intern or non-US.",
- "confidence": "high",
- "no_sponsorship": false,
- "checked": "2026-11-03",
- "dropped": [],
- "excluded_reason": null,
- "jobs_spec_basis": "Workday board confirmed live; careers.gevernova.com job links go to it"
+  "company": "GE Vernova",
+  "tier": 5,
+  "status": "open",
+  "postings": [
+    {
+      "title": "AI Engineer",
+      "url": "https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/Greenville/AI-Engineer_R5051916-2",
+      "location": "Greenville, SC",
+      "opened": "2026-09-09",
+      "date_source": "tracker first seen 2026-09-09; workday startDate 2026-09-10 (req R5051916-2)",
+      "deadline": "2026-11-30",
+      "grad_window": "Bachelor's or Master's completed by the start date",
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "'entry-level AI Engineer'; 'designed for a recent graduate'; recent graduate, 0-1 year of related experience",
+      "no_sponsorship": true
+    }
+  ],
+  "last_cycle_opened": "2025-12-10",
+  "last_cycle_basis": "tracker: Software Engineering Specialist (Bellevue, WA) first seen 2025-12-10; level unclear",
+  "jobs_page": "https://careers.gevernova.com/jobs",
+  "jobs_spec": "wd:gevernova/wd5/vernova_externalsite",
+  "jobs_spec_basis": "Workday board confirmed live; careers.gevernova.com job links go to it",
+  "evidence": "Workday board (1760, full) read 2026-11-10: AI Engineer Greenville R5051916-2 no longer in the list but detail API still returns it (endDate 2026-11-30), kept as earlier counted. Power Systems AI/ML Software Engineer (Bellevue) asks power-system AI/ML experience, level unclear, left out. Other software titles India/Europe or senior.",
+  "confidence": "high",
+  "checked": "2026-11-10",
+  "dropped": [],
+  "excluded_reason": null,
+  "no_sponsorship": false
 }

@@ -1,11 +1,13 @@
 {
   "company": "Credo Technology Group",
   "tier": 4,
+  "checked": "2026-11-09",
   "status": "closed",
+  "postings": [],
   "dropped": [
     {
-      "url": "https://credo.careers.hibob.com/jobs/216f785c-669d-49de-a525-59625ef475ea",
-      "reason": "gone: no longer in the HiBob job-ad list (32 jobs) on 2026-11-02; job-ad API lookup by id errors"
+      "url": "https://credo.careers.hibob.com/jobs/216f785c",
+      "reason": "gone: not in the HiBob job-ad list of all open ads"
     }
   ],
   "last_cycle_opened": null,
@@ -14,9 +16,7 @@
   "no_sponsorship": false,
   "jobs_page": "https://credosemi.com/about-credo/careers/",
   "jobs_spec": null,
-  "jobs_spec_basis": "Careers page is HiBob; public JSON at credo.careers.hibob.com/api/job-ad (header companyidentifier: credo) lists all jobs",
-  "evidence": "HiBob job-ad API (32 jobs) 2026-11-02: the Software Engineer (internal AI automation, 2+ yrs, borderline) counted earlier is still absent. Only software role is Senior Staff; others are hardware, design, application, test, IT or business. No entry SWE.",
-  "confidence": "low",
-  "checked": "2026-11-02",
-  "postings": []
+  "confidence": "medium",
+  "jobs_spec_basis": "credosemi.com careers Apply links go to credo.careers.hibob.com; HiBob job-ad API read directly",
+  "evidence": "HiBob job-ad API (28 ads) read 2026-11-09: earlier-counted Software Engineer (internal AI automation, 2+ yrs) still absent. Only software role is Senior Staff Software Engineer; others are hardware, design, application, IT, finance or business."
 }

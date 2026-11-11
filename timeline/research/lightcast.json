@@ -1,21 +1,43 @@
 {
- "company": "Lightcast",
- "tier": 5,
- "checked": "2026-11-03",
- "status": "closed",
- "postings": [],
- "dropped": [
+ "checked": "2026-11-10",
+ "postings": [
   {
+   "title": "Software Engineer - 1092",
+   "url": "https://jobs.lever.co/economicmodeling/bbd08018-de36-4c25-b259-8e4cc6c91ecc",
+   "location": "Moscow, ID",
+   "opened": "2026-10-07",
+   "date_source": "page text (JSON-LD datePosted)",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "browser",
+   "level": "unlabeled",
+   "level_basis": "'We encourage candidates ranging from recent graduates to those with 2+ years of professional experience to apply'; no senior duties",
+   "no_sponsorship": true
+  },
+  {
+   "title": "Associate Applied ML Scientist - 1087",
    "url": "https://jobs.lever.co/economicmodeling/ac72eba1-48f4-46e5-b0c6-93b6780b2618",
-   "reason": "gone: not on lever board (20 postings), api.lever.co 404; hosted page still serves cached text with Apply link"
+   "location": "Moscow, ID",
+   "opened": "2026-10-07",
+   "date_source": "page text (JSON-LD datePosted)",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "browser",
+   "level": "new-grad title",
+   "level_basis": "Associate title; bachelor's or master's; no years required; works with senior scientists",
+   "no_sponsorship": true
   }
  ],
- "last_cycle_opened": null,
- "last_cycle_basis": "",
+ "dropped": [],
  "excluded_reason": null,
  "no_sponsorship": false,
+ "last_cycle_opened": null,
+ "last_cycle_basis": "none found 2025-07 to 2026-01; tracker history shows Associate Software Engineer first seen 2026-08-26",
+ "company": "Lightcast",
+ "tier": 5,
+ "status": "open",
  "jobs_page": "https://jobs.lever.co/economicmodeling",
  "jobs_spec": "lever:economicmodeling",
- "evidence": "Lever full board (20) read 2026-11-03: Associate Applied ML Scientist (Moscow ID, no sponsorship, opened 2026-10-07, counted earlier) no longer listed and Lever API returns 404, though the hosted page still renders; treated as closed. Rest are sales, marketing, economists, senior roles.",
- "confidence": "low"
+ "evidence": "Lever board (19, full) 2026-11-10 lists neither role, but both posting pages load with descriptions and Apply (datePosted 2026-10-07), so unlisted not closed. Both bar visa sponsorship, onsite Moscow ID. Kept from earlier run.",
+ "confidence": "medium"
 }

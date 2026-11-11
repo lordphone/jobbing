@@ -1,43 +1,43 @@
 {
   "company": "Zip",
   "tier": 4,
-  "checked": "2026-11-03",
   "status": "open",
   "postings": [
     {
       "title": "Software Engineer, New Grad (2027 Start)",
+      "url": "https://jobs.ashbyhq.com/zip/b5242472-5679-4084-af77-238b6335b792",
+      "location": "Toronto, ON, Canada",
       "opened": "2026-08-25",
-      "date_source": "tracker first seen",
+      "date_source": "page text (JSON-LD datePosted)",
       "deadline": null,
-      "grad_window": "Dec 2026 \u2013 Jun 2027",
+      "grad_window": "Dec 2026 - Jun 2027",
       "live_verified": "api",
       "level": "new-grad title",
       "level_basis": null,
-      "no_sponsorship": false,
-      "url": "https://jobs.ashbyhq.com/zip/b5242472-5679-4084-af77-238b6335b792",
-      "location": "Toronto, ON, Canada"
+      "no_sponsorship": false
     },
     {
       "title": "Software Engineer, New Grad (2027 Start)",
+      "url": "https://jobs.ashbyhq.com/zip/df6eb1ee-b360-46fe-b23f-658626ec59ea",
+      "location": "San Francisco, CA",
       "opened": "2026-08-25",
       "date_source": "tracker first seen",
       "deadline": null,
-      "grad_window": "Dec 2026 \u2013 Jun 2027",
+      "grad_window": "Dec 2026 - Jun 2027",
       "live_verified": "api",
       "level": "new-grad title",
       "level_basis": null,
-      "no_sponsorship": false,
-      "url": "https://jobs.ashbyhq.com/zip/df6eb1ee-b360-46fe-b23f-658626ec59ea",
-      "location": "San Francisco, CA"
+      "no_sponsorship": false
     }
   ],
-  "dropped": [],
   "last_cycle_opened": "2025-08-22",
-  "last_cycle_basis": "tracker first seen 2025-08-22",
-  "excluded_reason": null,
-  "no_sponsorship": false,
+  "last_cycle_basis": "tracker first seen",
   "jobs_page": "https://jobs.ashbyhq.com/zip",
   "jobs_spec": "ashby:zip",
-  "evidence": "Ashby board (100, full) lists only mid/all-level SWE (3+ yrs). Two New Grad 2027 postings (Toronto, SF) are unlisted (isListed false) but Ashby posting API 2026-11-03 still returns full descriptions (grad Dec 2026-Jun 2027). Kept from earlier run; no deadline stated.",
-  "confidence": "medium"
+  "evidence": "2026-11-10 Ashby board (97, full) lists only all-level/mid/senior SWE. Two New Grad 2027 postings (Toronto, SF) are unlisted (isListed false) but load via Ashby posting API with full description, published 2026-08-25 (Toronto) and 2026-10-02 (SF; earlier first-seen kept). Not shells.",
+  "confidence": "medium",
+  "checked": "2026-11-10",
+  "dropped": [],
+  "excluded_reason": null,
+  "no_sponsorship": false
 }

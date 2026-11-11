@@ -1,21 +1,21 @@
 {
- "company": "Guidehouse",
- "tier": 5,
- "status": "closed",
- "last_cycle_opened": "2025-10-08",
- "last_cycle_basis": "tracker first seen: Junior AI Specialist (Springfield, VA), U.S. citizenship required",
- "jobs_page": "https://guidehouse.wd1.myworkdayjobs.com/External",
- "jobs_spec": "wd:guidehouse/wd1/External",
- "evidence": "Workday full board (600) read 2026-11-02: Campus 2027 Technical Associate Application Developer (Chicago, 45783) still not on the board, so closed. Junior Developer (Scott AFB) needs TS clearance; Jr. OneStream is a finance-system role; remaining Campus 2027 are consulting.",
- "confidence": "high",
- "dropped": [
-  {
-   "url": "https://guidehouse.wd1.myworkdayjobs.com/External/job/US---IL-Chicago/Technical-Associate-Application-Developer---Campus-2027_45783",
-   "reason": "gone: not on Workday board"
-  }
- ],
- "postings": [],
- "excluded_reason": null,
- "no_sponsorship": false,
- "checked": "2026-11-02"
+  "company": "Guidehouse",
+  "tier": 5,
+  "status": "closed",
+  "dropped": [
+    {
+      "url": "https://guidehouse.wd1.myworkdayjobs.com/External/job/US---IL-Chicago/Technical-Associate-Application-Developer---Campus-2027_45783",
+      "reason": "gone: not in Workday search for 'Campus 2027' (only consulting analyst/intern roles remain), detail returns 403"
+    }
+  ],
+  "last_cycle_opened": "2025-10-08",
+  "last_cycle_basis": "tracker first seen: Junior AI Specialist (Springfield, VA), U.S. citizenship required",
+  "jobs_page": "https://guidehouse.wd1.myworkdayjobs.com/External",
+  "jobs_spec": "wd:guidehouse/wd1/External",
+  "evidence": "Workday full board (828) read 2026-11-09. Campus 2027 Technical Associate Application Developer (Chicago) gone; remaining Campus 2027 roles are consulting analyst/intern. Junior Developer Scott AFB and Software Engineer roles need TS clearance or 8 yrs; rest senior or non-SWE.",
+  "confidence": "medium",
+  "checked": "2026-11-09",
+  "postings": [],
+  "no_sponsorship": false,
+  "excluded_reason": null
 }

@@ -1,31 +1,22 @@
 {
- "company": "Instructure (Canvas)",
- "tier": 5,
- "checked": "2026-11-02",
- "status": "open",
- "postings": [
-  {
-   "title": "AI Engineer, Marketing",
-   "url": "https://jobs.ashbyhq.com/instructure/09dbdc35-5e01-4131-b95f-1d8298f0e8e9",
-   "location": "Remote (US)",
-   "opened": "2026-10-22",
-   "date_source": "ashby publishedAt",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "unlabeled",
-   "level_basis": "requires '2+ years in marketing technology, automation, software, or a comparable technical role or equivalent hands-on project experience'; builds production LLM tools and API integrations, no lead duties; $85-90K",
-   "no_sponsorship": false
-  }
- ],
- "dropped": [],
- "last_cycle_opened": null,
- "last_cycle_basis": "none found; no SWE new-grad postings in tracker history",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://jobs.ashbyhq.com/instructure",
- "jobs_spec": "ashby:instructure",
- "evidence": "Ashby board (62, full) re-read 2026-11-02: only US engineering role is AI Engineer, Marketing (US-remote, posted 2026-10-22, 2+ yrs or equivalent projects, LLM tools). Borderline, kept from earlier run. Other engineering is Budapest or L1 support.",
- "confidence": "low",
- "jobs_spec_basis": "Instructure careers links go to ashby instructure board"
+  "checked": "2026-11-09",
+  "postings": [],
+  "dropped": [
+    {
+      "url": "https://jobs.ashbyhq.com/instructure/09dbdc35-5e01-4131-b95f-1d8298f0e8e9",
+      "reason": "gone: not on Ashby board (63, full) and posting page returns 404"
+    }
+  ],
+  "last_cycle_opened": null,
+  "last_cycle_basis": "none found; no SWE new-grad postings in tracker history",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_spec": "ashby:instructure",
+  "company": "Instructure (Canvas)",
+  "tier": 5,
+  "status": "closed",
+  "jobs_page": "https://jobs.ashbyhq.com/instructure",
+  "jobs_spec_basis": "Instructure careers links go to ashby instructure board",
+  "evidence": "Ashby board (63, full) read 2026-11-09: AI Engineer, Marketing (US-remote, 2+ yrs, posted 2026-10-22) is gone from the board and its page 404s, so closed. Other engineering is Budapest, senior, or L1 support.",
+  "confidence": "medium"
 }

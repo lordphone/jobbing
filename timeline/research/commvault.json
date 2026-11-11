@@ -1,25 +1,16 @@
 {
   "company": "Commvault",
   "tier": 5,
-  "checked": "2026-11-03",
+  "checked": "2026-11-10",
   "status": "closed",
   "postings": [],
-  "dropped": [
-    {
-      "url": "https://job-boards.greenhouse.io/commvault/jobs/5233620008",
-      "reason": "gone: not on board, page redirects to board with error=true"
-    },
-    {
-      "url": "https://job-boards.greenhouse.io/commvault/jobs/5233623008",
-      "reason": "gone: not on board, API returns not found"
-    }
-  ],
+  "dropped": [],
   "last_cycle_opened": "2026-07-16",
   "last_cycle_basis": "tracker history: Entry-Level Software Engineer - AI/ML (Shrewsbury, NJ) first seen 2026-07-16; this cycle posting now gone",
   "excluded_reason": null,
   "no_sponsorship": false,
   "jobs_page": "https://job-boards.greenhouse.io/commvault",
   "jobs_spec": "gh:commvault",
-  "evidence": "Greenhouse full board (57) read 2026-11-03: no US entry SWE (US roles are sales engineers and a technical content engineer). Entry-Level Software Engineer AI/ML (Shrewsbury NJ, first seen 2026-07-16) and Tinton Falls posting are absent from the board and their pages redirect to the board with error=true.",
+  "evidence": "Greenhouse full board (55) read 2026-11-10: US roles are sales engineers, a strategic client engineer and a technical content engineer; entry SWE roles are Seoul only. Entry-Level SWE AI/ML (Shrewsbury NJ, first seen 2026-07-16) is not on the board (earlier run opened it: redirects to board error page), so closed.",
   "confidence": "high"
 }

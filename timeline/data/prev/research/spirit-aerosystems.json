@@ -1,16 +1,22 @@
 {
- "company": "Spirit AeroSystems",
- "tier": 5,
- "status": "closed",
- "last_cycle_opened": null,
- "last_cycle_basis": "none found",
- "jobs_page": "https://careers.spiritaero.com",
- "jobs_spec": null,
- "evidence": "Jibe careers API re-read 2026-11-02: only software role is Mid-Level Software Engineer 17434 (not entry). Entry-Level Software Engineer 17433 (tracker first seen 2026-09-04) is absent and careers.spiritaero.com/jobs/17433 still returns 404, so closed. Belfast graduate roles are non-US.",
- "confidence": "medium",
- "checked": "2026-11-02",
- "postings": [],
- "dropped": [],
- "excluded_reason": null,
- "no_sponsorship": false
+  "company": "Spirit AeroSystems",
+  "tier": 5,
+  "status": "closed",
+  "postings": [],
+  "dropped": [
+    {
+      "url": "https://careers-spiritaero.icims.com/jobs/17433/job",
+      "reason": "gone: not in the 207-job careers API; careers page 404"
+    }
+  ],
+  "last_cycle_opened": "2026-09-04",
+  "last_cycle_basis": "tracker first seen 2026-09-04: Entry-Level Software Engineer 17433 (this cycle)",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://careers.spiritaero.com",
+  "jobs_spec": null,
+  "jobs_spec_basis": "Jibe careers API (careers.spiritaero.com/api/jobs) works over HTTP, no jobs.py spec",
+  "evidence": "Jibe careers API (207 jobs) read 2026-11-09: only software role is Mid-Level Software Engineer 17434 (3+ yrs, mid-level); IT roles are Experienced Data Scientist and Senior Endpoint Analyst. Entry-Level Software Engineer 17433 (tracker first seen 2026-09-04) is not listed and its careers page returns 404.",
+  "confidence": "medium",
+  "checked": "2026-11-09"
 }

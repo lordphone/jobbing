@@ -1,7 +1,6 @@
 {
   "company": "SpaceXAI (xAI)",
   "tier": 1,
-  "checked": "2026-11-03",
   "status": "open",
   "postings": [
     {
@@ -18,19 +17,15 @@
       "no_sponsorship": false
     }
   ],
-  "dropped": [
-    {
-      "url": "https://job-boards.greenhouse.io/xai/jobs/5188230007",
-      "reason": "ruled out: BASIC QUALIFICATIONS: 3+ years of experience actively writing code"
-    }
-  ],
+  "dropped": [],
   "last_cycle_opened": "2025-07-20",
   "last_cycle_basis": "tracker first seen 2025-07-20",
-  "excluded_reason": null,
-  "no_sponsorship": false,
   "jobs_page": "https://x.ai/careers/open-roles",
   "jobs_spec": "gh:xai",
-  "evidence": "gh:xai full board (300) 2026-11-03. Ads Product SWE explicitly early-career, no years, live via API (kept). Evals SWE 3+ yrs dropped. Web Engineer 2+ yrs and X Money lead architecture, Network C++ leads design reviews: left out as mid-level.",
+  "jobs_spec_basis": "Greenhouse board name is SpaceXSI (renamed xAI); postings describe Grok and X teams and x.ai careers is the same company.",
+  "evidence": "gh:xai full board (297) read and screened 2026-11-10. Ads Product SWE explicitly early-career, 1+ yr incl. projects, live via API (kept). Evals/Data Eng/Observability/Data Center SWE ask 3+ yrs; Evaluation Infrastructure pay 180-440K. 1+ yr C/C++ kernel/Linux roles and 2+ yr product SWEs own and architect systems, left out as mid-level.",
   "confidence": "medium",
-  "jobs_spec_basis": "Greenhouse board name is SpaceXSI (renamed xAI); postings describe Grok and X teams and x.ai careers is the same company. Browser unavailable."
+  "checked": "2026-11-10",
+  "excluded_reason": null,
+  "no_sponsorship": false
 }

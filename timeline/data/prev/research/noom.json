@@ -1,16 +1,21 @@
 {
- "company": "Noom",
- "tier": 4,
- "checked": "2026-11-02",
- "status": "closed",
- "postings": [],
- "dropped": [],
- "last_cycle_opened": "2025-06-30",
- "last_cycle_basis": "jobs.py history: tracker first seen 2025-06-30 (Agentic Engineer New Grad)",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://www.noom.com/careers/job-listings/",
- "jobs_spec": "gh:noomgrowth",
- "evidence": "Greenhouse noomgrowth (3, full) read 2026-11-02 has no engineering roles. Agentic Engineer New Grad postings 8114573, 8140376, 8092909 are NOT ON THE BOARD and the Greenhouse job API returns 404 for them, so closed.",
- "confidence": "medium"
+  "company": "Noom",
+  "tier": 4,
+  "status": "closed",
+  "dropped": [
+    {
+      "url": "https://www.noom.com/careers/job-listings/?gh_jid=8114573",
+      "reason": "gone: page shows no job and Greenhouse API has no such posting (same for 8140376 and 8092909)"
+    }
+  ],
+  "last_cycle_opened": "2025-06-30",
+  "last_cycle_basis": "jobs.py history: tracker first seen 2025-06-30 (Agentic Engineer New Grad)",
+  "jobs_page": "https://www.noom.com/careers/job-listings/",
+  "jobs_spec": "gh:noomgrowth",
+  "evidence": "Greenhouse noomgrowth (4, full) read 2026-11-09 has no engineering roles. Agentic Engineer New Grad postings 8114573, 8140376, 8092909 (first seen Aug-Sep 2026) are not on the board; the 8114573 page in the browser shows no job, so closed.",
+  "confidence": "medium",
+  "checked": "2026-11-09",
+  "postings": [],
+  "excluded_reason": null,
+  "no_sponsorship": false
 }

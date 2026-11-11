@@ -1,30 +1,17 @@
 {
- "company": "Kitware",
- "tier": 4,
- "status": "excluded",
- "postings": [
-  {
-   "title": "OSTP Software Developer",
-   "url": "https://jobs.lever.co/kitware/dbaac56b-26b2-43b9-8ae3-354b6662ea89",
-   "location": "Clifton Park, NY",
-   "opened": "2026-09-12",
-   "date_source": "lever createdAt",
-   "deadline": null,
-   "grad_window": "December 2026 graduates also considered",
-   "live_verified": "api",
-   "level": "new-grad title",
-   "level_basis": "position for new Computer Science and Computer Engineering graduates (Open Source Software Technology Program)",
-   "no_sponsorship": false
-  }
- ],
- "last_cycle_opened": "2025-09-04",
- "last_cycle_basis": "tracker first seen: OSTP Software Developer (Clifton Park, NY) 2025-09-04",
- "excluded_reason": "citizenship",
- "no_sponsorship": false,
- "jobs_page": "https://jobs.lever.co/kitware",
- "jobs_spec": "lever:kitware",
- "evidence": "Lever full board (20) and posting detail 2026-11-02: OSTP Software Developer (new grads, created 2026-09-12) still live and says \"this position requires U.S. citizenship and a willingness and ability to obtain and maintain a security clearance\". Other software/ML roles are non-entry.",
- "confidence": "high",
- "dropped": [],
- "checked": "2026-11-02"
+  "company": "Kitware",
+  "tier": 4,
+  "status": "excluded",
+  "last_cycle_opened": "2025-09-04",
+  "last_cycle_basis": "jobs.py history: OSTP Software Developer, Clifton Park NY first seen 2025-09-04 (Lever)",
+  "excluded_reason": "citizenship",
+  "no_sponsorship": false,
+  "jobs_page": "https://jobs.lever.co/kitware",
+  "jobs_spec": "lever:kitware",
+  "evidence": "lever:kitware full board (20) read 2026-11-09: OSTP Software Developer (new grads, 2026-09-12) says \"requires U.S. citizenship and a willingness and ability to obtain and maintain a security clearance\". Software Engineer and ML Engineers also require US citizenship.",
+  "confidence": "high",
+  "checked": "2026-11-09",
+  "postings": [],
+  "dropped": [],
+  "jobs_spec_basis": "saved board confirmed; lever:kitware lists 20 postings, full coverage"
 }

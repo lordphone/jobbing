@@ -1,17 +1,31 @@
 {
  "company": "Magnite",
  "tier": 4,
- "status": "not_yet",
- "postings": [],
+ "status": "open",
+ "postings": [
+  {
+   "title": "Engineer I (Automation and Custom Applications)",
+   "url": "https://osv-rubicon.wd5.myworkdayjobs.com/MagniteCareers/job/New-York---New-York/Engineer-I_R-01440",
+   "location": "New York, NY",
+   "opened": "2026-11-05",
+   "date_source": "workday startDate",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "api",
+   "level": "unlabeled",
+   "level_basis": "Title 'Engineer I'; requires '0-2 years of professional or internship experience in software development'; works under guidance of senior engineers",
+   "no_sponsorship": false
+  }
+ ],
+ "dropped": [],
  "last_cycle_opened": "2025-11-03",
  "last_cycle_basis": "tracker first seen 2025-11-03",
+ "excluded_reason": null,
+ "no_sponsorship": false,
  "jobs_page": "https://osv-rubicon.wd5.myworkdayjobs.com/MagniteCareers",
  "jobs_spec": "wd:osv_rubicon/wd5/MagniteCareers",
- "jobs_spec_basis": "Workday CXS tenant is osv_rubicon (underscore); jobs.py spec with hyphen fails, API works with underscore",
- "evidence": "Workday CXS read in full (27) 2026-11-02: US engineering roles are Engineer II (Broomfield/LA/NY 3+ yrs; Boston/NY 2+ yrs, level II in title) left out, rest management/sales; Belfast and India engineers are non-US. No new-grad track posted yet.",
+ "jobs_spec_basis": "jobs.py board returned no response; Workday CXS API works with tenant osv_rubicon (29 postings read directly)",
+ "evidence": "Workday CXS read directly 2026-11-09 (25 postings; jobs.py board gets no response). Engineer I New York (0-2 yrs, started 2026-11-05) live and counted. Engineer II roles carry a higher level in the title (3+ yrs) and are left out; rest sales, marketing or management.",
  "confidence": "medium",
- "checked": "2026-11-02",
- "dropped": [],
- "excluded_reason": null,
- "no_sponsorship": false
+ "checked": "2026-11-09"
 }

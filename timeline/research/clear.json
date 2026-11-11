@@ -15,19 +15,6 @@
    "level": "unlabeled",
    "level_basis": "\"early career Software Engineer\"; \"0-2 years of professional full-stack software engineering experience\"; $105,000-$125,000",
    "no_sponsorship": false
-  },
-  {
-   "title": "Forward Deployed AI Engineer I",
-   "url": "https://job-boards.greenhouse.io/clear/jobs/8259786",
-   "location": "New York, NY",
-   "opened": "2026-10-07",
-   "date_source": "greenhouse first_published",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "unlabeled",
-   "level_basis": "Level I title; \"0-2 years of experience in software engineering, AI engineering, machine learning engineering\"; $129,500-$150,500",
-   "no_sponsorship": false
   }
  ],
  "last_cycle_opened": "2025-11-27",
@@ -35,9 +22,14 @@
  "excluded_reason": null,
  "jobs_page": "https://job-boards.greenhouse.io/clear",
  "jobs_spec": "gh:clear",
- "evidence": "gh:clear full board (62) and screen 2026-11-03: SDE I Austin (0-2 yrs, early career) and Forward Deployed AI Engineer I NY (0-2 yrs) live via API, counted. ML Engineer (1-2 yrs but 'experienced', owns architecture, mentors) left out; other SWE roles 3+ yrs.",
+ "evidence": "gh:clear full board (60) re-read and screened 2026-11-10: SDE I Austin (0-2 yrs, early career, live via API) counted. Forward Deployed AI Engineer I NY is now gone (404, redirect to board). Other SWE roles need 3+ yrs; SDE II/III and Staff are senior.",
  "confidence": "high",
- "checked": "2026-11-03",
- "dropped": [],
+ "checked": "2026-11-10",
+ "dropped": [
+  {
+   "url": "https://job-boards.greenhouse.io/clear/jobs/8259786",
+   "reason": "gone: not on the gh:clear board (60), Greenhouse API says Job not found, page redirects to the board with error=true"
+  }
+ ],
  "no_sponsorship": false
 }

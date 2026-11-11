@@ -1,35 +1,31 @@
 {
-  "company": "SpaceXAI (xAI)",
-  "tier": 1,
-  "checked": "2026-11-02",
-  "status": "open",
-  "postings": [
-    {
-      "title": "Software Engineer, Ads Product",
-      "url": "https://job-boards.greenhouse.io/xai/jobs/5152408007",
-      "location": "Palo Alto, CA",
-      "opened": "2026-06-01",
-      "date_source": "greenhouse first_published",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "unlabeled",
-      "level_basis": "'early-career engineers can take on real ownership'; basic qualifications list only experience through internships, projects, research or open-source; no years",
-      "no_sponsorship": false
-    }
-  ],
-  "dropped": [
-    {
-      "url": "https://job-boards.greenhouse.io/xai/jobs/5188230007",
-      "reason": "ruled out: BASIC QUALIFICATIONS: 3+ years of experience actively writing code"
-    }
-  ],
-  "last_cycle_opened": "2025-07-20",
-  "last_cycle_basis": "tracker first seen 2025-07-20",
-  "excluded_reason": null,
-  "no_sponsorship": false,
-  "jobs_page": "https://x.ai/careers/open-roles",
-  "jobs_spec": "gh:xai",
-  "evidence": "gh:xai full board (~310) screened 2026-11-02. Ads Product SWE is explicitly early-career with no years, live via API. Evals SWE needs 3+ yrs, dropped. Other SWE roles list no years but read mid/senior (pay to $440K), left out.",
-  "confidence": "medium"
+ "company": "SpaceXAI (xAI)",
+ "tier": 1,
+ "status": "open",
+ "postings": [
+  {
+   "title": "Software Engineer, Ads Product",
+   "url": "https://job-boards.greenhouse.io/xai/jobs/5152408007",
+   "location": "Palo Alto, CA",
+   "opened": "2026-06-01",
+   "date_source": "greenhouse first_published",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "api",
+   "level": "unlabeled",
+   "level_basis": "'early-career engineers can take on real ownership'; basic qualifications list only experience through internships, projects, research or open-source; no years",
+   "no_sponsorship": false
+  }
+ ],
+ "dropped": [],
+ "last_cycle_opened": "2025-07-20",
+ "last_cycle_basis": "tracker first seen 2025-07-20",
+ "jobs_page": "https://x.ai/careers/open-roles",
+ "jobs_spec": "gh:xai",
+ "jobs_spec_basis": "Greenhouse board name is SpaceXSI (renamed xAI); postings describe Grok and X teams and x.ai careers is the same company.",
+ "evidence": "gh:xai full board (301) read and screened 2026-11-09. Ads Product SWE explicitly early-career, 1+ yr incl. projects, live via API (kept). Evals/Data Eng SWE 3+ yrs. 1+ yr C/C++ kernel/Linux roles and 2+ yr product SWEs own and architect systems, left out as mid-level.",
+ "confidence": "medium",
+ "checked": "2026-11-09",
+ "excluded_reason": null,
+ "no_sponsorship": false
 }

@@ -1,6 +1,7 @@
 {
  "company": "Q2",
  "tier": 5,
+ "checked": "2026-11-09",
  "status": "open",
  "postings": [
   {
@@ -17,19 +18,13 @@
    "no_sponsorship": true
   }
  ],
- "dropped": [
-  {
-   "url": "https://q2ebanking.wd5.myworkdayjobs.com/Q2/job/Cary-North-Carolina/Machine-Learning-Engineer_REQ-12736",
-   "reason": "gone: not on the full Workday board (59) and its job API now returns 403 permission denied, while live reqs return 200"
-  }
- ],
+ "dropped": [],
  "last_cycle_opened": "2025-09-19",
  "last_cycle_basis": "tracker history: Software Engineer (Morrisville, NC) first seen 2025-09-19",
  "excluded_reason": null,
  "no_sponsorship": false,
  "jobs_page": "https://q2ebanking.wd5.myworkdayjobs.com/Q2",
  "jobs_spec": "wd:q2ebanking/wd5/Q2",
- "evidence": "Workday board (59, full) read 2026-11-02: Data Engineer REQ-12855 (2 yrs, Austin, posted 2026-10-22) live and unable to sponsor. ML Engineer REQ-12736 no longer listed. Not counted: ML Eng 12877 (2-5), 12438 (5-8), Implementation (5-7), senior/staff/manager, Bangalore, 2027 internships.",
- "confidence": "medium",
- "checked": "2026-11-02"
+ "evidence": "2026-11-09: Workday board (64, full) read; Data Engineer REQ-12855 live (listed, apply enabled), 2 yrs or advanced degree, works with experienced engineers; unable to sponsor. Left out Intermediate SWE REQ-12925 (mid-level title, duty to mentor teammates), ML Eng 12877 (2-5), 12438 (5-8), Implementation Eng (5-7).",
+ "confidence": "medium"
 }

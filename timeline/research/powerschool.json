@@ -1,25 +1,16 @@
 {
  "company": "PowerSchool",
  "tier": 5,
+ "checked": "2026-11-10",
  "status": "closed",
  "postings": [],
- "dropped": [
-  {
-   "url": "https://careers-powerschool.icims.com/jobs/53084/associate-software-engineer/job",
-   "reason": "gone: page returns HTTP 410 Gone; not in the 19-job listing"
-  },
-  {
-   "url": "https://careers-powerschool.icims.com/jobs/52965/software-engineer/job",
-   "reason": "gone: page no longer available; not in the job listing"
-  }
- ],
+ "dropped": [],
  "last_cycle_opened": null,
- "last_cycle_basis": "No last-cycle posting found in tracker history or board.",
+ "last_cycle_basis": "no last-cycle posting found in tracker history or board",
  "excluded_reason": null,
  "no_sponsorship": false,
  "jobs_page": "https://careers-powerschool.icims.com",
  "jobs_spec": null,
- "evidence": "iCIMS listing (22 jobs, 2 pages, full) fetched 2026-11-03 has no software engineer roles (network engineer, IAM engineer, architect, sales, PM). Associate Software Engineer IC1 (53084, Dallas) and Software Engineer 52965 both return HTTP 410 Gone. Closed.",
- "confidence": "medium",
- "checked": "2026-11-03"
+ "evidence": "iCIMS listing (13 titles) fetched 2026-11-10 has no software engineer roles (sales, PM, IAM, network, VP, architect). Earlier Associate Software Engineer IC1 and Software Engineer reqs are gone (HTTP 410 earlier run).",
+ "confidence": "medium"
 }

@@ -1,30 +1,35 @@
 {
   "company": "Western Digital",
   "tier": 5,
-  "checked": "2026-11-03",
+  "checked": "2026-11-10",
   "status": "open",
   "postings": [
     {
       "title": "Software Engineer",
-      "url": "https://jobs.smartrecruiters.com/WesternDigital/744000138717897",
-      "location": "San Jose, CA",
+      "url": "https://jobs.smartrecruiters.com/WesternDigital/744000160973301",
+      "location": "San Jose, CA; Fremont, CA; Irvine, CA; Colorado Springs, CO; Longmont, CO; Rochester, MN",
       "opened": "2026-07-20",
       "date_source": "smartrecruiters releasedDate",
-      "deadline": "2026-10-20",
+      "deadline": "2027-01-20",
       "grad_window": null,
       "live_verified": "api",
       "level": "new-grad title",
-      "level_basis": "SmartRecruiters experienceLevel label: Entry Level; early-career posting for recent graduates",
+      "level_basis": "SmartRecruiters experienceLevel label: Entry Level; early-career posting for recent graduates (Bachelor or Master, currently pursuing or recently completed)",
       "no_sponsorship": false
     }
   ],
-  "dropped": [],
+  "dropped": [
+    {
+      "url": "https://jobs.smartrecruiters.com/WesternDigital/744000138717897",
+      "reason": "reposted: https://jobs.smartrecruiters.com/WesternDigital/744000160973301 (same ref REF33900Q, old id now resolves to the new one)"
+    }
+  ],
   "last_cycle_opened": "2025-08-15",
   "last_cycle_basis": "tracker last-cycle first seen 2025-08-15; history also shows New Grad 2025 postings from 2024-09 to 2024-11",
   "excluded_reason": null,
   "no_sponsorship": false,
   "jobs_page": "https://jobs.smartrecruiters.com/WesternDigital",
   "jobs_spec": "sr:WesternDigital",
-  "evidence": "SmartRecruiters full board (347) read 2026-11-03: San Jose Software Engineer (released 2026-07-20) still listed and live via API, board label Entry Level. Anticipated deadline 10/20/26 has passed but posting is not closed. Other US software roles are Staff/Principal or interns.",
+  "evidence": "SmartRecruiters full board (338) read 2026-11-10: San Jose Software Engineer (Entry Level, early-career, REF33900Q) reposted under new id 744000160973301 (released 2026-11-10), reposted from old id 744000138717897; kept earlier opened 2026-07-20. Posting states anticipated deadline 1/20/27. Other US software roles senior, staff or fab.",
   "confidence": "high"
 }

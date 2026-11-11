@@ -1,30 +1,21 @@
 {
  "company": "Yext",
  "tier": 5,
- "checked": "2026-11-02",
- "status": "open",
- "postings": [
+ "checked": "2026-11-09",
+ "status": "closed",
+ "postings": [],
+ "dropped": [
   {
-   "title": "Software Engineer",
    "url": "https://job-boards.greenhouse.io/yext/jobs/8334973",
-   "location": "New York, NY",
-   "opened": "2026-11-02",
-   "date_source": "greenhouse first_published",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "unlabeled",
-   "level_basis": "Required: 'BS or above in Computer Science' with no years; '2-5 years' is listed under Bonus Points; $111.6K-$229K",
-   "no_sponsorship": false
+   "reason": "gone: not on gh:yext board, boards-api 404, page redirects to board list"
   }
  ],
- "dropped": [],
  "last_cycle_opened": "2025-12-02",
  "last_cycle_basis": "tracker first seen; Software Engineer, Washington DC: https://job-boards.greenhouse.io/yext/jobs/7011931",
  "excluded_reason": null,
  "no_sponsorship": false,
  "jobs_page": "https://job-boards.greenhouse.io/yext",
  "jobs_spec": "gh:yext",
- "evidence": "Greenhouse full board (26) 2026-11-02: new NYC Software Engineer 8334973 (first published 2026-11-02), required quals are a BS only, 2-5 yrs only a bonus point, so counted. Likely repost of gone 8296161 (2026-10-22). Budapest SWE non-US; others senior or 5-8 yrs.",
+ "evidence": "Greenhouse full board (31) 2026-11-09: NYC Software Engineer 8334973 (first published 2026-11-02) still gone: not on board, API 404, posting page redirects to the board list. Budapest SWE non-US, AI Transformation Engineer needs 3-8 yrs, rest senior or non-SWE. Closed.",
  "confidence": "medium"
 }

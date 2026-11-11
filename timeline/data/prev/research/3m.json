@@ -1,7 +1,6 @@
 {
  "company": "3M",
  "tier": 5,
- "checked": "2026-11-02",
  "status": "open",
  "postings": [
   {
@@ -14,7 +13,7 @@
    "grad_window": null,
    "live_verified": "api",
    "level": "unlabeled",
-   "level_basis": "'As an AI Software Developer, Early Career... You will receive clearly scoped assignments'; also lists 3 yrs core SWE practices and a 5-yr no-degree alternative, kept as earlier run counted it",
+   "level_basis": "'As an AI Software Developer, Early Career... You will receive clearly scoped assignments'; Bachelor's degree path, though it also lists 5 yrs Python/C++ programming ability and 3 yrs core SWE practices. Kept because an earlier run counted it and nothing rules it out",
    "no_sponsorship": true
   }
  ],
@@ -25,6 +24,7 @@
  "no_sponsorship": false,
  "jobs_page": "https://3m.wd1.myworkdayjobs.com/Search",
  "jobs_spec": "wd:3m/wd1/Search",
- "evidence": "Workday full board (740) read 2026-11-02: AI/ML Engineer R01170506 (Maplewood, Early Career, scoped assignments) is listed and live; kept as earlier run counted it. Austin Full Stack/IOT (3+ yrs), IT Data Engineer (5 yrs), Test Automation (7 yrs) not counted. Postings state no sponsorship.",
- "confidence": "low"
+ "evidence": "Workday board (320, full) read 2026-11-09. AI/ML Engineer R01170506 (Early Career wording) is not in the list but the detail API returns it live with apply allowed, so kept. Data Engineer (5 yrs) and Network Full-Stack Product Engineer (5-10 yrs) not counted; the rest is manufacturing, process or application engineering.",
+ "confidence": "medium",
+ "checked": "2026-11-09"
 }

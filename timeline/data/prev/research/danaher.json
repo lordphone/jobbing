@@ -1,30 +1,31 @@
 {
- "company": "Danaher",
- "tier": 5,
- "checked": "2026-11-02",
- "status": "open",
- "postings": [
-  {
-   "title": "Engineer, Desktop Software",
-   "url": "https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Irvine-California-United-States/Engineer--Desktop-Software_R1320349",
-   "location": "Irvine, CA",
-   "opened": "2026-09-29",
-   "date_source": "tracker first seen (workday startDate 2026-10-02)",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "unlabeled",
-   "level_basis": "B.S. in CS, no years required; implements software from defined requirements and designs, with guidance from experienced engineers; $70,000 - $100,000",
-   "no_sponsorship": false
-  }
- ],
- "dropped": [],
- "last_cycle_opened": null,
- "last_cycle_basis": "",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://danaher.wd1.myworkdayjobs.com/DanaherJobs",
- "jobs_spec": "wd:danaher/wd1/DanaherJobs",
- "evidence": "Workday board (920 listed) read 2026-11-02; Engineer, Desktop Software (Irvine) not in the list but jobs.py detail still returns it live (startDate 2026-10-02), kept per earlier run (BS CS, no years, $70K-$100K). Other US software roles senior or interns; Associate/I roles are field service.",
- "confidence": "medium"
+  "company": "Danaher",
+  "tier": 5,
+  "checked": "2026-11-09",
+  "status": "open",
+  "postings": [
+    {
+      "title": "Engineer, Desktop Software",
+      "url": "https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Irvine-California-United-States/Engineer--Desktop-Software_R1320349",
+      "location": "Irvine, CA",
+      "opened": "2026-09-29",
+      "date_source": "tracker first seen (workday startDate 2026-10-02)",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "B.S. in CS, no years required; implements software from defined requirements and designs, with guidance from experienced engineers; $70,000 - $100,000",
+      "no_sponsorship": false
+    }
+  ],
+  "dropped": [],
+  "last_cycle_opened": null,
+  "last_cycle_basis": "",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://danaher.wd1.myworkdayjobs.com/DanaherJobs",
+  "jobs_spec": "wd:danaher/wd1/DanaherJobs",
+  "evidence": "Workday board lists 680 now (1120 before), Desktop Software Irvine not in list but jobs.py detail still returns it live (BS CS, $70K-$100K, no years); kept as earlier counted. Other US software roles are Senior; Field Service Engineer I not software.",
+  "confidence": "medium",
+  "jobs_spec_basis": "Saved Workday board matches careers page; listing size varies between reads (680 vs 1120)"
 }

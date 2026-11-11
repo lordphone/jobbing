@@ -1,16 +1,30 @@
 {
-  "company": "LendingTree",
-  "tier": 5,
-  "status": "no_program_found",
-  "jobs_page": "https://job-boards.greenhouse.io/lendingtree",
-  "jobs_spec": "gh:lendingtree",
-  "last_cycle_basis": "jobs.py history: none found",
-  "evidence": "Greenhouse full board (23) 2026-11-03: Software Engineer (Denver/Seattle) requires 3+ yrs and no entry label, Platform Engineer 4+ yrs; rest senior, manager or non-engineering. No new-grad track.",
-  "confidence": "high",
-  "checked": "2026-11-03",
-  "postings": [],
-  "dropped": [],
-  "last_cycle_opened": null,
-  "excluded_reason": null,
-  "no_sponsorship": false
+ "company": "LendingTree",
+ "tier": 5,
+ "status": "open",
+ "last_cycle_opened": null,
+ "last_cycle_basis": "none found; no tracker history",
+ "postings": [
+  {
+   "title": "Software Engineer",
+   "url": "https://job-boards.greenhouse.io/lendingtree/jobs/8353498",
+   "location": "Denver, CO",
+   "opened": "2026-11-04",
+   "date_source": "greenhouse first_published",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "api",
+   "level": "unlabeled",
+   "level_basis": "requires 'At least two years of experience in full stack development'; duties are build and maintain full stack apps, no lead or mentoring",
+   "no_sponsorship": true
+  }
+ ],
+ "jobs_page": "https://job-boards.greenhouse.io/lendingtree",
+ "jobs_spec": "gh:lendingtree",
+ "evidence": "Greenhouse full board (24) re-read 2026-11-10. Denver Software Engineer 8353498 (first published 2026-11-04) still listed, needs 2 yrs full stack, no senior duties, no sponsorship, so counted. The other Software Engineer needs 3+ yrs, Platform Engineer 4+, rest senior or manager.",
+ "confidence": "medium",
+ "checked": "2026-11-10",
+ "dropped": [],
+ "excluded_reason": null,
+ "no_sponsorship": false
 }

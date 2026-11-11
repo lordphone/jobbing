@@ -1,17 +1,31 @@
 {
  "company": "Ring",
  "tier": 4,
- "checked": "2026-11-03",
- "status": "no_program_found",
- "postings": [],
- "dropped": [],
+ "status": "open",
+ "postings": [
+  {
+   "title": "Application Builder, Blink Subs + ai",
+   "url": "https://www.amazon.jobs/en/jobs/10514428/application-builder-blink-subs-ai",
+   "location": "North Reading, MA",
+   "opened": "2026-08-25",
+   "date_source": "amazon.jobs search API posted_date",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "api",
+   "level": "unlabeled",
+   "level_basis": "basic qualifications: \"1+ years of non-internship professional software development experience\"; full stack engineer, no lead duties",
+   "no_sponsorship": false
+  }
+ ],
  "last_cycle_opened": null,
- "last_cycle_basis": "Ring posts under Amazon; Amazon-wide early-career SDE roles are not Ring-specific. No Ring entry-level posting found.",
- "excluded_reason": null,
- "no_sponsorship": false,
+ "last_cycle_basis": "none found",
  "jobs_page": "https://www.amazon.jobs",
  "jobs_spec": "amazon:",
- "evidence": "amazon.jobs search for Ring SDE roles 2026-11-03: Sunnyvale embedded SDE and Toronto Cloud Connectivity SDE need 3+ yrs; others senior or outside US/Canada. Ring posts under Amazon; no entry-level Ring posting.",
+ "jobs_spec_basis": "Amazon careers is the Ring parent board; saved amazon: spec confirmed",
+ "evidence": "Amazon search API 2026-11-10 for Ring/Blink software roles: Blink (Ring brand) Application Builder, Subs + ai asks 1+ yrs, full stack, still listed, counted unlabeled. US Ring Application Builder (Neighbors, Software Product Builders) and Embedded SDE roles need 3+ yrs; others senior or non-US. Blink is Ring family, so inclusion is a judgment.",
  "confidence": "medium",
- "jobs_spec_basis": "Ring roles post on amazon.jobs; amazon: spec searched"
+ "checked": "2026-11-10",
+ "dropped": [],
+ "no_sponsorship": false,
+ "excluded_reason": null
 }

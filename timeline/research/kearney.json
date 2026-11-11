@@ -1,31 +1,30 @@
 {
- "company": "Kearney",
- "tier": 5,
- "status": "excluded",
- "postings": [
-  {
-   "title": "Kearney Activate - Full Stack Developer",
-   "url": "https://kearney.recsolu.com/jobs/pFWlCf7NgPtjotUYjjuWHQ?job_board_id=EPd41qlA4_03IncZMnWyRQ",
-   "location": "Washington, DC",
-   "opened": "2026-07-28",
-   "date_source": "page text",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "browser",
-   "level": "unlabeled",
-   "level_basis": "roughly 1-3 years of experience, or equivalent aptitude demonstrated through coursework",
-   "no_sponsorship": false
-  }
- ],
- "excluded_reason": "clearance",
- "jobs_page": "https://kearney.recsolu.com/job_boards/1",
- "jobs_spec": null,
- "last_cycle_basis": "no dated source; tracker has no Kearney SWE entry",
- "evidence": "Recsolu posting page fetched 2026-11-03 (Apply present): Activate Full Stack Developer (DC, roughly 1-3 yrs) says 'Ability to obtain, or current possession of, a U.S. Secret security clearance is required'. Board list: Warsaw Forward Deployed Engineer is non-US; others consulting, senior or non-US.",
- "confidence": "high",
- "dropped": [],
- "no_sponsorship": false,
- "last_cycle_opened": null,
- "checked": "2026-11-03",
- "jobs_spec_basis": "no API; Recsolu board is Kearney's own careers board; posting page fetched 2026-11-02"
+  "checked": "2026-11-10",
+  "postings": [
+    {
+      "title": "Kearney Activate - Full Stack Developer",
+      "url": "https://kearney.recsolu.com/jobs/pFWlCf7NgPtjotUYjjuWHQ?job_board_id=EPd41qlA4_03IncZMnWyRQ",
+      "location": "Washington, DC",
+      "opened": "2026-07-28",
+      "date_source": "page text",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "browser",
+      "level": "unlabeled",
+      "level_basis": "roughly 1-3 years of experience, or equivalent aptitude demonstrated through coursework",
+      "no_sponsorship": false
+    }
+  ],
+  "dropped": [],
+  "last_cycle_opened": null,
+  "last_cycle_basis": "none found; tracker has no dated Kearney SWE entry",
+  "excluded_reason": "clearance",
+  "no_sponsorship": false,
+  "jobs_spec": null,
+  "company": "Kearney",
+  "tier": 5,
+  "status": "excluded",
+  "jobs_page": "https://kearney.recsolu.com/job_boards/1",
+  "evidence": "2026-11-10: Activate Full Stack Developer (DC) page loads and states 'Ability to obtain, or current possession of, a U.S. Secret security clearance is required'. Recsolu board has no other US software roles (page 1 read 2026-11-09).",
+  "confidence": "medium"
 }

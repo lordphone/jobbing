@@ -1,6 +1,7 @@
 {
  "company": "Cognizant",
  "tier": 5,
+ "checked": "2026-11-09",
  "status": "open",
  "postings": [
   {
@@ -11,7 +12,7 @@
    "date_source": "page text (published date)",
    "deadline": null,
    "grad_window": "recent graduates or early-career (no class year)",
-   "live_verified": "browser",
+   "live_verified": "api",
    "level": "new-grad title",
    "level_basis": "Entry-Level Engineer title; recent graduates and early-career, no years stated",
    "no_sponsorship": true
@@ -24,7 +25,7 @@
    "date_source": "page text",
    "deadline": null,
    "grad_window": "start Oct/Nov 2026 or Jan/Feb 2027",
-   "live_verified": "browser",
+   "live_verified": "api",
    "level": "unlabeled",
    "level_basis": "no years of experience stated; $65,000 salary; bachelor's or master's degree in CS/data science/AI",
    "no_sponsorship": true
@@ -37,7 +38,7 @@
    "date_source": "page text (published date)",
    "deadline": null,
    "grad_window": null,
-   "live_verified": "browser",
+   "live_verified": "api",
    "level": "unlabeled",
    "level_basis": "no years required; $65,000; bachelor's and/or master's degree; willingness to learn",
    "no_sponsorship": true
@@ -50,20 +51,19 @@
    "date_source": "page text (published date)",
    "deadline": null,
    "grad_window": "join January 2027 or June 2027 by anticipated graduation date",
-   "live_verified": "browser",
+   "live_verified": "api",
    "level": "new-grad title",
    "level_basis": "Frontier Engineer program; bachelor's, academic/internship projects, no years required; $100,000",
    "no_sponsorship": true
   }
  ],
+ "dropped": [],
  "last_cycle_opened": null,
  "last_cycle_basis": "no dated first-party record of last cycle's US entry SWE posting",
+ "excluded_reason": null,
+ "no_sponsorship": false,
  "jobs_page": "https://careers.cognizant.com/us-en/jobs/",
  "jobs_spec": null,
- "evidence": "All four postings (47523, 47777, 46857, 47924) re-fetched 2026-11-02 with Apply now and no closed notice; published Oct 15, Sep 10, Oct 15, Oct 28 2026; each says no sponsorship. Full Stack posting has boilerplate 'not currently available'. Kept as counted.",
- "confidence": "medium",
- "no_sponsorship": false,
- "checked": "2026-11-02",
- "dropped": [],
- "excluded_reason": null
+ "evidence": "2026-11-09: the careers site keyword search does not filter, so the board can't be listed in full. All four known postings (47523, 47777, 46857, 47924) refetched via WebFetch: Apply now shown, no closed notice (47523 and 46857 carry boilerplate 'not currently available'). Published Oct 15, Sep 10, Oct 15, Oct 28 2026; each says no sponsorship.",
+ "confidence": "medium"
 }

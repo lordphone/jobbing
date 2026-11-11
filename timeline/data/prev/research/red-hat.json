@@ -4,6 +4,19 @@
  "status": "open",
  "postings": [
   {
+   "title": "Software Engineer",
+   "url": "https://redhat.wd5.myworkdayjobs.com/jobs/job/Lowell/Software-Engineer_R-057957-1",
+   "location": "Lowell, MA; Raleigh, NC",
+   "opened": "2026-11-09",
+   "date_source": "workday startDate",
+   "deadline": "2027-02-01",
+   "grad_window": null,
+   "live_verified": "api",
+   "level": "unlabeled",
+   "level_basis": "requires 'Java and/or Rust programming experience; professional or academic experience'; no years asked, no senior duties; $110,940-$177,280",
+   "no_sponsorship": false
+  },
+  {
    "title": "Site Reliability Engineer",
    "url": "https://redhat.wd5.myworkdayjobs.com/jobs/job/Raleigh/Site-Reliability-Engineer_R-060248",
    "location": "Raleigh, NC; Remote (US)",
@@ -20,16 +33,16 @@
  "dropped": [
   {
    "url": "https://redhat.wd5.myworkdayjobs.com/jobs/job/Raleigh/Associate-Software-Engineer_R-059573",
-   "reason": "gone: not on the full Workday board (135) and the page shows nothing of the job"
+   "reason": "gone: Workday job API 403 permission denied, not on full board (151)"
   }
  ],
  "last_cycle_opened": "2025-09-15",
  "last_cycle_basis": "Tracker history: 'Associate Software Software Engineer' (Durham/Raleigh/Boston), first seen 2025-09-15.",
- "excluded_reason": null,
- "no_sponsorship": false,
  "jobs_page": "https://redhat.wd5.myworkdayjobs.com/jobs",
  "jobs_spec": "wd:redhat/wd5/jobs",
- "evidence": "Workday full board (135) 2026-11-02: Associate SWE R-059573 is gone (prior run: page not found). Software Engineer R-059799 mentors juniors, so mid-level. SRE R-060248 (opened 2026-10-29, remote US) takes a master's with no experience, borderline entry-level infra role, so open but weak; other SWE roles Senior or Principal. Status changed from closed.",
- "confidence": "low",
- "checked": "2026-11-02"
+ "evidence": "Workday full board (151) 2026-11-09: new Software Engineer R-057957 (IdM PKI, Lowell/Raleigh, opened today, ends 2027-02-01) asks only academic or professional Java/Rust experience, no years. SRE R-060248 live. Associate SWE R-059573 withdrawn. R-059799 needs 3 yrs.",
+ "confidence": "medium",
+ "checked": "2026-11-09",
+ "excluded_reason": null,
+ "no_sponsorship": false
 }

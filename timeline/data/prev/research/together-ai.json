@@ -1,35 +1,31 @@
 {
- "company": "Together AI",
- "tier": 2,
- "checked": "2026-11-02",
- "status": "open",
- "postings": [
-  {
-   "location": "San Francisco, CA",
-   "date_source": "greenhouse first_published",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "unlabeled",
-   "no_sponsorship": false,
-   "title": "[Junior / Senior / Staff] Software Engineer, Inference / Compute Infrastructure Engineering",
-   "url": "https://job-boards.greenhouse.io/togetherai/jobs/5186628007",
-   "opened": "2026-07-16",
-   "level_basis": "title includes Junior; core requirements for all levels list no years; $160K-$280K"
-  }
- ],
- "dropped": [
-  {
-   "url": "https://job-boards.greenhouse.io/togetherai/jobs/5179372007",
-   "reason": "gone: not on the board, API returns 404 and the page redirects to the board with error=true"
-  }
- ],
- "last_cycle_opened": "2025-08-21",
- "last_cycle_basis": "tracker first seen 2025-08-21: Software Engineer - New Grad",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://job-boards.greenhouse.io/togetherai",
- "jobs_spec": "gh:togetherai",
- "confidence": "medium",
- "evidence": "gh:togetherai full board (88) read 2026-11-02: Junior/Senior/Staff Inference SWE (no years in core reqs) live, kept as borderline. Post-Training Inference RE now gone. Hardware Security Engineer New Grad (2027) is hardware, not counted. FDE Post-Training (5+) and AI Infra Systems Eng (3+) left out."
+  "company": "Together AI",
+  "tier": 2,
+  "checked": "2026-11-09",
+  "status": "open",
+  "postings": [
+    {
+      "title": "[Junior / Senior / Staff] Software Engineer, Inference / Compute Infrastructure Engineering",
+      "url": "https://job-boards.greenhouse.io/togetherai/jobs/5186628007",
+      "location": "San Francisco, CA",
+      "opened": "2026-07-16",
+      "date_source": "greenhouse first_published",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "title includes Junior; no years line in the posting; $160K-$280K",
+      "no_sponsorship": false
+    }
+  ],
+  "dropped": [],
+  "last_cycle_opened": "2025-08-21",
+  "last_cycle_basis": "tracker first seen 2025-08-21: Software Engineer - New Grad",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://job-boards.greenhouse.io/togetherai",
+  "jobs_spec": "gh:togetherai",
+  "jobs_spec_basis": "saved board confirmed; full board read 2026-11-06",
+  "evidence": "2026-11-09 gh:togetherai full board (77) re-read: Junior/Senior/Staff Inference SWE (SF, first published 2026-07-16, no years stated) still live, kept as borderline. Reliability Engineer owns SLOs and leads incident response, not counted. FDE, MLE need 3+ yrs; rest senior or 2027 interns.",
+  "confidence": "medium"
 }

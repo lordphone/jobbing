@@ -1,25 +1,30 @@
 {
   "company": "Citizens (Citizens Financial Group)",
   "tier": 5,
-  "checked": "2026-11-03",
-  "status": "closed",
-  "postings": [],
-  "dropped": [
+  "checked": "2026-11-10",
+  "status": "open",
+  "postings": [
     {
+      "title": "Software Engineer | Enterprise Technology & Security Development Program",
       "url": "https://hcgn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/49291",
-      "reason": "gone: not on Oracle board, requisition API returns no item"
-    },
-    {
-      "url": "https://hcgn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/49290",
-      "reason": "gone: not on Oracle board, requisition API returns no item"
+      "location": "Johnston, RI; Phoenix, AZ; Plano, TX",
+      "opened": "2026-09-11",
+      "date_source": "tracker first seen",
+      "deadline": null,
+      "grad_window": "Expected graduation Spring 2027; program start June 28, 2027",
+      "live_verified": "api",
+      "level": "new-grad title",
+      "level_basis": "Enterprise Technology & Security Development Program (early career rotation); 'Expected graduation date of Spring 2027'",
+      "no_sponsorship": true
     }
   ],
+  "dropped": [],
   "last_cycle_opened": "2025-10-30",
   "last_cycle_basis": "tracker first-seen 2025-10-30 (Data Engineer, Citizens Oracle board job 41913)",
   "excluded_reason": null,
   "no_sponsorship": true,
   "jobs_page": "https://hcgn.fa.us2.oraclecloud.com",
   "jobs_spec": "oracle:hcgn.fa.us2.oraclecloud.com/CX_1",
-  "evidence": "Oracle board (99, full) read 2026-11-03: no entry software role listed. ETS Development Program Software Engineer (49291) and Data Engineer (49290), opened 2026-09-11, are absent from the board and the requisition detail API returns nothing, as does 49903 SWE 1 and 48633 AI SWE 1. Earlier note: permanent work authorization required.",
+  "evidence": "Oracle board (483, full) 2026-11-10 lists no entry software role, but ETS Development Program Software Engineer req 49291 still returns its full description via the Oracle API (Spring 2027 grad, no sponsorship), so live though unlisted (browser-confirmed 2026-11-09 with Apply). Data Engineer 49290 not counted.",
   "confidence": "medium"
 }

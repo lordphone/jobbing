@@ -1,22 +1,17 @@
 {
-  "company": "Liberty Mutual",
-  "tier": 5,
-  "status": "closed",
-  "postings": [],
-  "last_cycle_opened": null,
-  "last_cycle_basis": "unknown; no TechStart or entry SWE posting in tracker history for Jul 2025 - Jan 2026 (tracker has Analyst 1 - Data Science 2025-12-09, not SWE)",
-  "excluded_reason": null,
-  "jobs_page": "https://searchjobs.libertymutualgroup.com/careers",
-  "jobs_spec": null,
-  "evidence": "Eightfold API 2026-11-02 (queries software engineer, developer, engineer, entry level, TechStart, associate software, graduate, technology, AI, data science): 2027 TechStart Full-Time Program (created 2026-08-11) not listed, so closed. Other tech roles are Principal/Senior/Manager; remaining entry roles are claims, co-ops, internships.",
-  "confidence": "medium",
-  "dropped": [
-    {
-      "url": "https://searchjobs.libertymutualgroup.com/careers/job/618519062757",
-      "reason": "gone: 2027 TechStart Full-Time Program (created 2026-08-11) is absent from the Eightfold listing API (query TechStart returns 0) and its iCIMS apply page campus-libertymutual.icims.com/jobs/77144 no longer works"
-    }
-  ],
-  "jobs_spec_basis": "Eightfold site: /api/apply/v2/jobs?domain=libertymutual.com lists jobs over plain HTTP",
-  "checked": "2026-11-02",
-  "no_sponsorship": false
+ "checked": "2026-11-09",
+ "postings": [],
+ "dropped": [],
+ "last_cycle_opened": null,
+ "last_cycle_basis": "unknown; no TechStart or entry SWE posting in tracker history Jul 2025 - Jan 2026 (tracker has Analyst 1 - Data Science 2025-12-09, not SWE)",
+ "excluded_reason": null,
+ "no_sponsorship": false,
+ "company": "Liberty Mutual",
+ "tier": 5,
+ "status": "closed",
+ "jobs_page": "https://searchjobs.libertymutualgroup.com/careers",
+ "jobs_spec": null,
+ "jobs_spec_basis": "Eightfold site: /api/apply/v2/jobs?domain=libertymutual.com lists jobs over plain HTTP",
+ "evidence": "Eightfold apply API 2026-11-09 (queries software engineer, techstart, early career, 2027, developer): new Plano Software Engineer asks 3+ yrs and no sponsorship; others are Principal/Senior. 2027 programs are claims, underwriting, analyst, co-ops. Earlier Associate Software Developer and TechStart still gone.",
+ "confidence": "medium"
 }

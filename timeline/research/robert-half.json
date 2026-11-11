@@ -1,21 +1,30 @@
 {
  "company": "Robert Half",
- "postings": [],
- "dropped": [
+ "tier": 5,
+ "status": "open",
+ "postings": [
   {
+   "title": "Software Engineer I",
    "url": "https://roberthalf.wd1.myworkdayjobs.com/roberthalfcareers/job/SAN-RAMON/Software-Engineer-I_JR-259943",
-   "reason": "gone: browser page shows 'The page you are looking for doesn't exist.' and it is not on the full Workday board (35)"
+   "location": "San Ramon, CA",
+   "opened": "2026-11-09",
+   "date_source": "workday startDate (Posted Today)",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "api",
+   "level": "new-grad title",
+   "level_basis": null,
+   "no_sponsorship": false
   }
  ],
+ "dropped": [],
  "last_cycle_opened": "2025-10-31",
- "last_cycle_basis": "tracker first seen 2025-10-31: Software Engineer I San Ramon CA (JR-258714); rolling reposts since 2025-04",
+ "last_cycle_basis": "Tracker: Software Engineer I, San Ramon, first seen 2025-10-31 (JR-258714, now gone); earlier I postings 2025-04 and 2025-06",
  "excluded_reason": null,
  "no_sponsorship": false,
- "checked": "2026-11-03",
- "tier": 5,
- "status": "closed",
  "jobs_page": "https://roberthalf.wd1.myworkdayjobs.com/roberthalfcareers",
  "jobs_spec": "wd:roberthalf/wd1/roberthalfcareers",
- "evidence": "Workday full board (35) read 2026-11-03: Software Engineer I JR-259943 is gone (page not found, not listed), no replacement repost under that title. Remaining: Systems Engineer I (cloud ops, not SWE), Software Engineer II/IV and contract roles. The role reposts on a rolling basis, so recheck.",
- "confidence": "medium"
+ "evidence": "Workday full board (34) 2026-11-10: Software Engineer I (San Ramon, JR-259943) still live via API, posted 2026-11-09; no previous professional experience required. Reposts on a rolling basis. Systems Engineer I is cloud ops; SWE III/IV senior.",
+ "confidence": "high",
+ "checked": "2026-11-10"
 }

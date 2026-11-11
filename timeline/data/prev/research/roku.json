@@ -1,7 +1,6 @@
 {
  "company": "Roku",
  "tier": 4,
- "checked": "2026-11-02",
  "status": "open",
  "postings": [
   {
@@ -14,7 +13,7 @@
    "grad_window": null,
    "live_verified": "api",
    "level": "new-grad title",
-   "level_basis": "Early Careers program (Project Ahsoka for early career engineers); 'Up to 3/4 years of professional engineering experience since you finished studying'",
+   "level_basis": "Early Careers title; 'We are not able to sponsor visas for this role'",
    "no_sponsorship": true
   },
   {
@@ -27,7 +26,7 @@
    "grad_window": null,
    "live_verified": "api",
    "level": "unlabeled",
-   "level_basis": "requires Master's, or Bachelor's + 2 years; no lead duties (pay high, $232K+)",
+   "level_basis": "Requires Master's, or Bachelor's plus 2 years",
    "no_sponsorship": false
   },
   {
@@ -40,22 +39,18 @@
    "grad_window": null,
    "live_verified": "api",
    "level": "unlabeled",
-   "level_basis": "requires Bachelor's and '1 year of experience in the position or in a related occupation'; builds features, no lead duties",
+   "level_basis": "Bachelor's and 1 year of experience",
    "no_sponsorship": false
   }
  ],
- "dropped": [
-  {
-   "url": "https://www.weareroku.com/jobs/8221686?gh_jid=8221686",
-   "reason": "gone: Greenhouse API says not on the board and the board no longer lists it"
-  }
- ],
+ "dropped": [],
  "last_cycle_opened": null,
  "last_cycle_basis": "no new-grad SWE posting found for 2025-07 to 2026-01 (tracker only shows UK Frontend 2025-11-20, Cambridge UK)",
  "excluded_reason": null,
  "no_sponsorship": false,
  "jobs_page": "https://job-boards.greenhouse.io/roku",
  "jobs_spec": "gh:roku",
- "evidence": "Greenhouse full board (83) re-read 2026-11-02 and posting text via API: Early Careers AI/UI (no visa sponsorship, early-career program) plus two San Jose SWE reqs (BS+1yr, Master's or BS+2yrs, no lead duties) all live. Other US engineering is Senior/Staff.",
- "confidence": "high"
+ "evidence": "Greenhouse full board (93) read 2026-11-09 with API detail: Early Careers AI/UI (no visa sponsorship) plus two San Jose SWE reqs (Master's, or BS+2 yrs; BS and 1 yr), no lead duties. Other US engineering is Senior/Staff or intern. Tracker lead confirmed on board.",
+ "confidence": "high",
+ "checked": "2026-11-09"
 }

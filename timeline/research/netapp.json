@@ -28,34 +28,16 @@
       "level": "unlabeled",
       "level_basis": "Bachelor's with 2+ years related experience; Master's degree with 0+ years related experience",
       "no_sponsorship": false
-    },
-    {
-      "title": "Software Engineer - Cloud Volumes",
-      "url": "https://careers.netapp.com/job/san-jose/software-engineer-cloud-volumes/27600/102319759728",
-      "location": "San Jose, CA",
-      "opened": "2026-10-23",
-      "date_source": "page text (JSON-LD datePosted)",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "browser",
-      "level": "unlabeled",
-      "level_basis": "Bachelor's with 2+ years or Master's with 0+ years related experience; $113,050-168,300; careers page job category 'University'",
-      "no_sponsorship": false
     }
   ],
-  "dropped": [
-    {
-      "url": "https://careers.netapp.com/job/san-jose/software-engineer-systems-c-c/27600/100727361824",
-      "reason": "gone: posting page returns 404 Custom Job Error and the job is absent from the US software search list"
-    }
-  ],
+  "dropped": [],
   "last_cycle_opened": null,
   "last_cycle_basis": "jobs.py history shows only 2024 postings (2024-08-25 New Grad: Software Engineer; Nov-Dec 2024 Entry Level SWE and SWE - Masters); none 2025-07..2026-01.",
   "excluded_reason": null,
   "no_sponsorship": false,
   "jobs_page": "https://careers.netapp.com/engineering-careers",
   "jobs_spec": null,
-  "evidence": "2026-11-03: refetched the three San Jose postings (ANF entry level, ANF SWE, Cloud Volumes); each returns 200 with Apply now, datePosted 2026-09-03 / 2026-10-23, Masters 0+ yrs on the SWE ones. No API board; search JS-rendered so no other entry roles seen.",
+  "evidence": "careers.netapp.com ANF Entry Level SWE and ANF SWE (Master's 0+) San Jose pages fetched 2026-11-10, both live with Apply. Entry Level page says Master's holders should not apply; SWE ANF page accepts Master's with 0+ yrs. Dates kept from earlier JSON-LD datePosted 2026-09-03. Cloud Volumes (Master's) req not found.",
   "confidence": "medium",
-  "checked": "2026-11-03"
+  "checked": "2026-11-10"
 }

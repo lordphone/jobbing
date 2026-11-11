@@ -1,36 +1,31 @@
 {
- "company": "Varsity Brands",
- "tier": 5,
- "checked": "2026-11-03",
- "status": "open",
- "postings": [
-  {
-   "title": "Software Engineer 1",
-   "url": "https://varsitybrands.wd503.myworkdayjobs.com/ExternalCareerSite/job/TX---Farmers-Branch/Software-Engineer---Early-Career_JR113366-1",
-   "location": "Farmers Branch, TX",
-   "opened": "2026-06-12",
-   "date_source": "tracker first seen",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "new-grad title",
-   "level_basis": "'entry-level engineering position'; 0-2 years of relevant experience",
-   "no_sponsorship": true
-  }
- ],
- "dropped": [
-  {
-   "url": "https://varsitybrands.wd503.myworkdayjobs.com/ExternalCareerSite/job/TX---Farmers-Branch/Data-Engineer-I_JR114562",
-   "reason": "gone: not on the full Workday board (203) and the job API returns 403 permission denied while live reqs on the same board return 200"
-  }
- ],
- "last_cycle_opened": null,
- "last_cycle_basis": "No tracker history for Varsity before 2026-06; last cycle unknown",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://careers.varsitybrands.com/us/en",
- "jobs_spec": "wd:varsitybrands/wd503/ExternalCareerSite",
- "confidence": "high",
- "jobs_spec_basis": "careers.varsitybrands.com Apply links go to varsitybrands.wd503 Workday ExternalCareerSite; board tested",
- "evidence": "Workday full board (203) read 2026-11-03: Software Engineer 1 (entry-level, 0-2 yrs, no sponsorship) still live via detail API. Data Engineer I is no longer on the board. Software Engineer II and Senior roles not entry-level."
+  "company": "Varsity Brands",
+  "tier": 5,
+  "checked": "2026-11-10",
+  "status": "open",
+  "postings": [
+    {
+      "title": "Software Engineer 1",
+      "url": "https://varsitybrands.wd503.myworkdayjobs.com/ExternalCareerSite/job/TX---Farmers-Branch/Software-Engineer---Early-Career_JR113366-1",
+      "location": "Farmers Branch, TX",
+      "opened": "2026-06-12",
+      "date_source": "tracker first seen",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "new-grad title",
+      "level_basis": "'entry-level engineering position'; 0-2 years of relevant experience",
+      "no_sponsorship": true
+    }
+  ],
+  "dropped": [],
+  "last_cycle_opened": null,
+  "last_cycle_basis": "No tracker history for Varsity before 2026-06; last cycle unknown",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://careers.varsitybrands.com/us/en",
+  "jobs_spec": "wd:varsitybrands/wd503/ExternalCareerSite",
+  "confidence": "high",
+  "jobs_spec_basis": "careers.varsitybrands.com Apply links go to varsitybrands.wd503 Workday ExternalCareerSite; board tested",
+  "evidence": "Workday full board (186) read 2026-11-10: Software Engineer 1 (Farmers Branch, entry-level, 0-2 yrs) live via detail API, says no immigration sponsorship; Workday startDate 2026-10-05 is a repost, kept earlier 2026-06-12 opened date. Software Engineer II and Senior roles are not entry-level."
 }

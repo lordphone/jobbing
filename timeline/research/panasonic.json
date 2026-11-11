@@ -1,7 +1,7 @@
 {
  "company": "Panasonic",
  "tier": 5,
- "checked": "2026-11-03",
+ "checked": "2026-11-10",
  "status": "open",
  "postings": [
   {
@@ -9,12 +9,12 @@
    "url": "https://careers.na.panasonic.com/jobs/49874",
    "location": "Irvine, CA",
    "opened": "2026-07-30",
-   "date_source": "jibe api posted_date",
+   "date_source": "page text (JSON-LD datePosted)",
    "deadline": null,
    "grad_window": null,
-   "live_verified": "api",
+   "live_verified": "browser",
    "level": "unlabeled",
-   "level_basis": "requires '0-3 years of proven experience in software engineering'; Bachelor's CS/SE/EE; no senior duties",
+   "level_basis": "requires '0-3 years of proven experience in software engineering'; Bachelor's CS/SE/EE",
    "no_sponsorship": false
   },
   {
@@ -22,10 +22,10 @@
    "url": "https://careers.na.panasonic.com/jobs/50895",
    "location": "Irvine, CA",
    "opened": "2026-09-29",
-   "date_source": "jibe api posted_date",
+   "date_source": "page text (JSON-LD datePosted)",
    "deadline": null,
    "grad_window": null,
-   "live_verified": "api",
+   "live_verified": "browser",
    "level": "unlabeled",
    "level_basis": "requires '0-3 years of proven experience in software engineering'; Bachelor's CS/SE/EE",
    "no_sponsorship": false
@@ -35,12 +35,12 @@
    "url": "https://careers.na.panasonic.com/jobs/50269",
    "location": "Irvine, CA",
    "opened": "2026-10-08",
-   "date_source": "jibe api posted_date",
+   "date_source": "page text (JSON-LD datePosted)",
    "deadline": null,
    "grad_window": null,
-   "live_verified": "api",
+   "live_verified": "browser",
    "level": "new-grad title",
-   "level_basis": "Software Engineer I; 0 - 3 years' work experience; Bachelor's CS/CE/SE",
+   "level_basis": "Software Engineer I; 0 - 3 years' work experience",
    "no_sponsorship": false
   },
   {
@@ -48,12 +48,12 @@
    "url": "https://careers.na.panasonic.com/jobs/51755",
    "location": "Irvine, CA",
    "opened": "2026-10-19",
-   "date_source": "jibe api posted_date",
+   "date_source": "page text (JSON-LD datePosted)",
    "deadline": null,
    "grad_window": null,
-   "live_verified": "api",
+   "live_verified": "browser",
    "level": "new-grad title",
-   "level_basis": "MTS I; '0 - 3 years' work experience'",
+   "level_basis": "MTS I (entry level); '0 - 3 years' work experience'",
    "no_sponsorship": false
   }
  ],
@@ -64,6 +64,6 @@
  "no_sponsorship": false,
  "jobs_page": "https://careers.na.panasonic.com/jobs",
  "jobs_spec": null,
- "evidence": "Jibe API (469 jobs) read 2026-11-03: four Irvine CA entry-level software roles listed (0-3 yrs, Bachelor's, no citizenship text). MTS II, SWE III and eCommerce (8+) need 3+ yrs; MTS II SDET 3+.",
+ "evidence": "2026-11-10: careers site job pages and search API still list all four Irvine CA postings (0-3 yrs, Bachelor, no citizenship text). SWE eCommerce needs 8+ yrs, MTS II 3+, Implementation Engineer 2-5; SCADA Engineer I is industrial controls.",
  "confidence": "high"
 }

@@ -120,10 +120,25 @@ for f in glob.glob(f'{T}/research/*.json'):
                 reason[e['url']] = str(e.get('reason') or '')
     except ValueError:
         pass
+for ko, o in list(gone.items()):  # the research file says so itself: "reposted: <new URL>"
+    why = reason.get(o['Link'], '')
+    if why.lower().startswith('reposted'):
+        kn = next((kn for kn, n in new_p.items() if n['Link'] and n['Link'] in why and n['Company'] == o['Company']), None)
+        if kn:
+            reposts.append((o, new_p[kn]))
+            del gone[ko]
+            fresh.pop(kn, None)
+            maybe[:] = [(a, b) for a, b in maybe if b is not new_p[kn]]
+for o, n in list(maybe):  # a "possible repost" the research file confirms
+    why = reason.get(o['Link'], '')
+    if why.lower().startswith('reposted') and n['Link'] and n['Link'] in why:
+        maybe.remove((o, n))
+        reposts.append((o, n))
 gone_closed = {k: r for k, r in gone.items() if reason.get(r['Link'], '').lower().startswith('gone')}
 gone_ruled = {k: r for k, r in gone.items() if k not in gone_closed and r['Link'] in reason}
 gone_none = {k: r for k, r in gone.items() if k not in gone_closed and k not in gone_ruled}
 since = lambda p: os.path.exists(p) and os.path.getmtime(p) >= os.path.getmtime(f'{PREV}/status.csv')
+carried = json.load(open(f'{T}/data/carried.json')).get('companies', {}) if since(f'{T}/data/carried.json') else {}
 restored = json.load(open(f'{T}/data/restored.json')) if since(f'{T}/data/restored.json') else {}
 val = json.load(open(f'{T}/data/validation.json')) if since(f'{T}/data/validation.json') else {}
 
@@ -170,6 +185,9 @@ else:
 out = [f'# Changes — {dt.date.today()} ({RUN})', '',
        f"Compared with the snapshot taken before this run. Open now: {sum(r['Status'] == 'open' for r in new.values())} "
        f"companies, {len(new_p)} postings.", '']
+if carried:
+    out += [f'{len(carried)} companies were carried forward without an agent: their whole job board is the same as '
+            'when it was last read (timeline/data/carried.json).', '']
 for title, items in [('Newly open', newly_open), ('No longer open', closed), ('Other status changes', other)] + \
         posting_sections + [('Added to the company list', [f'- {n}' for n in added]),
                             ('Removed from the company list', [f'- {n}' for n in removed])]:

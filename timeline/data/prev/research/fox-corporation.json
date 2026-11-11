@@ -1,21 +1,21 @@
 {
-  "company": "Fox Corporation",
-  "tier": 5,
-  "status": "closed",
+  "checked": "2026-11-09",
   "postings": [],
   "dropped": [
     {
       "url": "https://fox.wd1.myworkdayjobs.com/Domestic/job/New-York-New-York-USA/Machine-Learning-Engineer-I_R50033154",
-      "reason": "gone: not in Workday search for 'machine learning' 2026-11-02 (4 hits, none this role); earlier browser check showed the page missing"
+      "reason": "gone: not on Workday board read 2026-11-09 (324 postings, full); detail lookup fails"
     }
   ],
-  "last_cycle_opened": "2025-09-03",
-  "last_cycle_basis": "tracker first seen 2025-09-03: Software Engineer I - Android, Ohio (fox.wd1.myworkdayjobs.com/Domestic/job/Blue-Ash-Ohio-USA/Software-Engineer-I--Android_R50029814)",
   "excluded_reason": null,
   "no_sponsorship": false,
+  "company": "Fox Corporation",
+  "tier": 5,
+  "status": "closed",
+  "last_cycle_opened": "2025-09-03",
+  "last_cycle_basis": "tracker first seen 2025-09-03: Software Engineer I - Android, Ohio (fox.wd1.myworkdayjobs.com/Domestic/job/Blue-Ash-Ohio-USA/Software-Engineer-I--Android_R50029814)",
   "jobs_page": "https://fox.wd1.myworkdayjobs.com/Domestic",
   "jobs_spec": "wd:fox/wd1/Domestic",
-  "evidence": "Workday board read 2026-11-02 (319, full): no US entry SWE; Software Developer (LA) needs Salesforce AI experience plus 2 yrs integrations, others Bengaluru SDE, broadcast engineering. This-cycle ML Engineer I NYC no longer listed. Closed.",
-  "confidence": "medium",
-  "checked": "2026-11-02"
+  "evidence": "Workday full board (324) read 2026-11-09. Software Engineer II (LA/NY) is titled II, left out. Software Developer LA mentors juniors, not entry. This-cycle ML Engineer I (Jul 2026) no longer on board, so closed.",
+  "confidence": "medium"
 }

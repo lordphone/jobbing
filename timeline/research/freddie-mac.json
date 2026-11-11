@@ -1,13 +1,12 @@
 {
  "company": "Freddie Mac",
  "tier": 5,
- "checked": "2026-11-03",
  "status": "closed",
  "postings": [],
  "dropped": [
   {
    "url": "https://freddiemac.wd5.myworkdayjobs.com/External/job/McLean-VA/Software-Engineer--Associate-II_JR17189",
-   "reason": "gone: job API returns 403 permission denied and posting is absent from the full Workday board and search"
+   "reason": "gone: job API returns 403 while live reqs return 200, absent from the full Workday board"
   }
  ],
  "last_cycle_opened": "2025-11-20",
@@ -16,6 +15,7 @@
  "no_sponsorship": false,
  "jobs_page": "https://freddiemac.wd5.myworkdayjobs.com/External",
  "jobs_spec": "wd:freddiemac/wd5/External",
- "evidence": "Workday full board (74) read 2026-11-03: Software Engineer, Associate II JR17189 (McLean, counted 2026-11-02) is gone (job API 403, not in board or search). Remaining: Software Engineer Professional needs 2-4 yrs, Engineering Professional is non-SWE, rest senior/lead. Last cycle opened Associate 2025-11-20.",
- "confidence": "medium"
+ "evidence": "Workday full board (71) read 2026-11-10: Software Engineer Associate II JR17189 still gone (detail reports closed/not on board). No Associate/entry SWE remains; rest are Senior, Tech Lead, Manager or non-SWE.",
+ "confidence": "medium",
+ "checked": "2026-11-10"
 }

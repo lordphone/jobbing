@@ -1,16 +1,30 @@
 {
- "checked": "2026-11-03",
- "dropped": [],
- "postings": [],
- "no_sponsorship": false,
- "excluded_reason": null,
  "company": "Cox Automotive",
  "tier": 5,
- "status": "closed",
+ "status": "open",
+ "postings": [
+  {
+   "title": "Software Engineer I - 19025",
+   "url": "https://cox.wd1.myworkdayjobs.com/Cox_External_Career_Site_1/job/Atlanta-GA/Software-Engineer-I---19025_R202684623",
+   "location": "Atlanta, GA",
+   "opened": "2026-11-10",
+   "date_source": "workday startDate",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "api",
+   "level": "new-grad title",
+   "level_basis": "Software Engineer I; 'Bachelor's degree in a related discipline and generally less than 2 years' experience'",
+   "no_sponsorship": true
+  }
+ ],
+ "dropped": [],
  "last_cycle_opened": "2025-07-09",
- "last_cycle_basis": "tracker first seen: Software Engineer I, Atlanta GA, 2025-07-09 (rolling SWE I postings since Feb 2025)",
+ "last_cycle_basis": "2025-07-09 tracker first seen: Software Engineer I, Atlanta GA (rolling SWE I postings since Feb 2025)",
+ "excluded_reason": null,
+ "no_sponsorship": false,
  "jobs_page": "https://cox.wd1.myworkdayjobs.com/Cox_External_Career_Site_1",
  "jobs_spec": "wd:cox/wd1/Cox_External_Career_Site_1",
- "evidence": "Workday full board (776) read 2026-11-03: only Software/Platform/Mobile Engineer II, Senior, Lead roles; no entry-level SWE. Entry Level SWE and Software Engineer 1 postings ran rolling through Sep 2026 (tracker, e.g. Atlanta R202682766) and are gone from the board.",
- "confidence": "medium"
+ "evidence": "Workday search 2026-11-10 shows Software Engineer I - 19025 (Atlanta, Central Dispatch) posted today, live via API, Bachelor plus under 2 yrs, no sponsorship. Other engineering roles are II, Senior or Lead. Previous closed status replaced.",
+ "confidence": "high",
+ "checked": "2026-11-10"
 }

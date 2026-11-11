@@ -1,9 +1,36 @@
 {
   "company": "SS&C Technologies",
   "tier": 5,
-  "checked": "2026-11-02",
-  "status": "not_yet",
-  "postings": [],
+  "checked": "2026-11-09",
+  "status": "open",
+  "postings": [
+    {
+      "title": "Software Engineer P2 (AI Software Engineer)",
+      "url": "https://ssctech.wd1.myworkdayjobs.com/ssctechnologies/job/Ontario-Toronto/Software-Engineer-P2---PA2026JBGRAD02_R45794-1",
+      "location": "Toronto, ON, Canada",
+      "opened": "2026-11-02",
+      "date_source": "workday startDate",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "requires CS degree, asks no years of experience, no senior duties; CAD $55,000-85,000; req code PA2026JBGRAD02",
+      "no_sponsorship": false
+    },
+    {
+      "title": "AI Software Engineer",
+      "url": "https://ssctech.wd1.myworkdayjobs.com/ssctechnologies/job/Ontario-Toronto/AI-Software-Engineer_R45795",
+      "location": "Toronto, ON, Canada",
+      "opened": "2026-11-02",
+      "date_source": "workday startDate",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "requires CS degree, asks no years of experience, no senior duties; CAD $65,000-90,000",
+      "no_sponsorship": false
+    }
+  ],
   "dropped": [],
   "last_cycle_opened": "2025-08-08",
   "last_cycle_basis": "tracker history: Junior AI-Assisted SWE first seen 2025-08-08, since closed",
@@ -11,6 +38,6 @@
   "no_sponsorship": false,
   "jobs_page": "https://ssctech.wd1.myworkdayjobs.com/ssctechnologies",
   "jobs_spec": "wd:ssctech/wd1/ssctechnologies",
-  "evidence": "Workday full board (80) read 2026-11-02: no US entry SWE. Two Toronto AI Software Engineer postings (R45795, R45794-1 with internal code PA2026JBGRAD02 in its URL) posted today list no years or entry-level wording, so not counted; recheck. Others India/Poland/Romania. Prior: Junior AI-Assisted SWE first seen 2025-08-08, closed.",
+  "evidence": "Workday full board (381) re-read 2026-11-09: no US entry SWE (US roles senior/3+ yrs). Two Toronto SWE reqs (R45794-1, R45795) live via API, posting text asks CS degree and no years, no senior duties; counted unlabeled. Toronto AI Engineer R45458-1 asks 10+ yrs, excluded.",
   "confidence": "medium"
 }

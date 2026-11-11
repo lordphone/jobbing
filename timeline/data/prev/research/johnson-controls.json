@@ -1,25 +1,25 @@
 {
-  "company": "Johnson Controls",
-  "tier": 5,
-  "checked": "2026-11-02",
-  "status": "closed",
-  "postings": [],
-  "dropped": [
-    {
-      "url": "https://jci.wd5.myworkdayjobs.com/JCI/job/Glendale-Wisconsin-United-States-of-America/NextGen-Software-Engineer_WD30279373",
-      "reason": "gone: not on the Workday board (2783, full coverage) 2026-11-02; detail lookup returned 403"
-    },
-    {
-      "url": "https://jci.wd5.myworkdayjobs.com/JCI/job/Westford-Massachusetts-United-States-of-America/NextGen-Software-Engineer_WD30279369",
-      "reason": "gone: not on the Workday board (2783, full coverage) 2026-11-02; detail lookup returned 403"
-    }
-  ],
-  "last_cycle_opened": null,
-  "last_cycle_basis": "unknown; tracker history shows only Junior Embedded Software Developer (Ontario) 2024-12-10",
-  "excluded_reason": null,
-  "no_sponsorship": false,
-  "jobs_page": "https://jobs.johnsoncontrols.com/job-search",
-  "jobs_spec": "wd:jci/wd5/JCI",
-  "evidence": "Workday full board (2783) 2026-11-02: both NextGen Software Engineer reqs (opened 2026-09-13) absent from the board; page lookups blocked (403), so closed rests on the full board. Ai Engineer Milwaukee asks 2-5 yrs and mentors juniors; other US titles non-software.",
-  "confidence": "medium"
+ "company": "Johnson Controls",
+ "tier": 5,
+ "checked": "2026-11-09",
+ "status": "closed",
+ "postings": [],
+ "dropped": [
+  {
+   "url": "https://jci.wd5.myworkdayjobs.com/JCI/job/Glendale-Wisconsin-United-States-of-America/NextGen-Software-Engineer_WD30279373",
+   "reason": "gone: absent from Workday board and 'NextGen' search 2026-11-09 (detail lookup failed)"
+  },
+  {
+   "url": "https://jci.wd5.myworkdayjobs.com/JCI/job/Westford-Massachusetts-United-States-of-America/NextGen-Software-Engineer_WD30279369",
+   "reason": "gone: absent from Workday board and 'NextGen' search 2026-11-09 (detail lookup failed)"
+  }
+ ],
+ "last_cycle_opened": null,
+ "last_cycle_basis": "unknown; tracker history shows only Junior Embedded Software Developer (Ontario) 2024-12-10",
+ "excluded_reason": null,
+ "no_sponsorship": false,
+ "jobs_page": "https://jobs.johnsoncontrols.com/job-search",
+ "jobs_spec": "wd:jci/wd5/JCI",
+ "evidence": "Workday board (1860 listed; direct search 'NextGen' returns only Hardware Engineer reqs) 2026-11-09: both NextGen Software Engineer reqs (opened 2026-09-13) still absent, detail lookup failed so closed rests on board absence. Embedded Software Engineer (New Freedom PA, firmware-type) and Milwaukee AI Engineer (2-5 yrs, mentors juniors) not counted.",
+ "confidence": "medium"
 }

@@ -1,16 +1,21 @@
 {
  "company": "Genesys",
  "tier": 5,
- "checked": "2026-11-03",
- "status": "no_program_found",
+ "checked": "2026-11-10",
+ "status": "closed",
  "postings": [],
- "dropped": [],
+ "dropped": [
+  {
+   "url": "https://genesys.wd1.myworkdayjobs.com/Genesys/job/Toronto-Flexible/Associate-Software-Developer_JR112811",
+   "reason": "gone: jobs.py detail says CLOSED (Workday canApply false), not on the full 199-posting board; no repost seen"
+  }
+ ],
  "last_cycle_opened": null,
  "last_cycle_basis": "no tracker history",
  "excluded_reason": null,
  "no_sponsorship": false,
  "jobs_page": "https://genesys.wd1.myworkdayjobs.com/Genesys",
  "jobs_spec": "wd:genesys/wd1/Genesys",
- "evidence": "Workday full board (193) read 2026-11-03: entry-level Software Engineer roles are Galway, Budapest and Ireland only. US engineering roles are Senior, Staff, Lead or program roles. Software Developer Analytics Data Platform (remote Canada provinces, not Toronto/Vancouver; master's or bachelor's+2 yrs; owns test strategy/architecture) left out as out of scope and not clearly entry-level.",
+ "evidence": "Workday full board (199) read 2026-11-10. Toronto Associate Software Developer (opened 2026-11-06) is CLOSED and not on the board. Other entry SWE roles are Galway, Ireland and India only. US Experience Acceleration Developer (Platform Developer) asks 'strong, practical experience' with AWS and DevOps, no entry-level wording, so not counted. US/Canada engineering otherwise senior.",
  "confidence": "high"
 }

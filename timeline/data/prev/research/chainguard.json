@@ -1,25 +1,16 @@
 {
   "company": "Chainguard",
   "tier": 3,
+  "checked": "2026-11-09",
   "status": "closed",
   "postings": [],
-  "dropped": [
-    {
-      "url": "https://job-boards.greenhouse.io/chainguard/jobs/4714568006",
-      "reason": "gone: Greenhouse API returns 404 and the posting URL redirects to the board with error=true"
-    },
-    {
-      "url": "https://job-boards.greenhouse.io/chainguard/jobs/4723523006",
-      "reason": "ruled out: 'We're looking for 3-5 years of software engineering experience' (Software Engineer, Sustaining Automation)"
-    }
-  ],
+  "dropped": [],
   "last_cycle_opened": null,
   "last_cycle_basis": "no tracker history",
   "excluded_reason": null,
+  "no_sponsorship": false,
   "jobs_page": "https://job-boards.greenhouse.io/chainguard",
   "jobs_spec": "gh:chainguard",
-  "evidence": "Greenhouse board (97, full) 2026-11-02: engineering is Senior/Staff/Principal plus SWE Sustaining Automation (3-5 yrs, not counted). The earlier counted Software Engineer (Repositories, 4714568006) is gone (API 404, URL redirects), so closed.",
-  "confidence": "medium",
-  "checked": "2026-11-02",
-  "no_sponsorship": false
+  "evidence": "Greenhouse board (100, full) read 2026-11-09: only unlabeled SWE is Software Engineer, Sustaining Automation (3-5 yrs, not counted); other engineers are Senior, Principal or Staff. Earlier counted SWE (Repositories) is no longer on the board, so closed.",
+  "confidence": "high"
 }

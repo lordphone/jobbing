@@ -1,6 +1,7 @@
 {
   "company": "Wolverine Trading",
   "tier": 4,
+  "checked": "2026-11-10",
   "status": "open",
   "postings": [
     {
@@ -13,7 +14,7 @@
       "grad_window": "Spring 2027 (April-June)",
       "live_verified": "api",
       "level": "new-grad title",
-      "level_basis": null,
+      "level_basis": "title: Entry Level / Early Career",
       "no_sponsorship": true
     },
     {
@@ -26,28 +27,28 @@
       "grad_window": null,
       "live_verified": "api",
       "level": "new-grad title",
-      "level_basis": null,
+      "level_basis": "title: Entry Level / Early Career",
       "no_sponsorship": true
     },
     {
-      "title": "C++ Software Engineer (Early Career)",
-      "url": "https://careers.wolve.com/en/postings/4b0e86a1-db36-4490-9a98-17782ffcc648",
+      "title": "New Grad C++ Software Engineer",
+      "url": "https://careers.wolve.com/en/postings/33228344-bcc7-4bcd-b3cb-22b60aaee82c",
       "location": "Chicago, IL",
-      "opened": "2026-10-12",
-      "date_source": "tracker first seen",
+      "opened": "2026-11-09",
+      "date_source": "page text (JSON-LD datePosted)",
       "deadline": null,
       "grad_window": null,
       "live_verified": "api",
       "level": "new-grad title",
-      "level_basis": null,
+      "level_basis": "title: New Grad; recent or upcoming graduates with CS degree",
       "no_sponsorship": true
     },
     {
       "title": "C++ Software Engineer – WEX",
       "url": "https://careers.wolve.com/en/postings/c14659a9-52a3-4f09-8ebb-763899dee310",
       "location": "Chicago, IL",
-      "opened": "on or before 2026-10-21",
-      "date_source": "page text",
+      "opened": "2026-08-15",
+      "date_source": "page text (JSON-LD datePosted)",
       "deadline": null,
       "grad_window": null,
       "live_verified": "api",
@@ -57,10 +58,10 @@
     },
     {
       "title": "C++ Software Engineer",
-      "url": "https://careers.wolve.com/en/postings/856f5215-88c8-4c1b-bd47-5106b33ed37f",
+      "url": "https://careers.wolve.com/en/postings/fe42f0b3-5283-493c-ace0-53da8bef36db",
       "location": "Chicago, IL",
       "opened": "on or before 2026-10-30",
-      "date_source": "first seen this run",
+      "date_source": "first seen earlier run; reposted from 856f5215 (now 404)",
       "deadline": null,
       "grad_window": null,
       "live_verified": "api",
@@ -69,14 +70,13 @@
       "no_sponsorship": false
     }
   ],
+  "dropped": [],
   "last_cycle_opened": "2025-09-25",
   "last_cycle_basis": "tracker first seen: C++ Software Engineer (Chicago) 2025-09-25; Entry Level C# 2025-10-26",
   "excluded_reason": null,
   "no_sponsorship": false,
   "jobs_page": "https://careers.wolve.com/",
   "jobs_spec": "pinpoint:wolve",
-  "evidence": "Pinpoint board (19, full) re-read 2026-11-03: Entry Level C++ (general, Spring 2027, Early Career) and two 2+ yr C++ postings still listed. Dec 2026 Grads window is 2026, left out. Plain 'Software Engineer' (C# team, no years stated) unclear, not counted. No sponsorship stated.",
-  "confidence": "high",
-  "checked": "2026-11-03",
-  "dropped": []
+  "evidence": "Pinpoint board (19, full) and postings.json re-read 2026-11-10: Entry Level C++ (general, Spring 2027) and New Grad C++ live; WEX and C++ Software Engineer need 2+ yrs. Dec 2026 posting is 2026 window. Left out: N-Tiered .NET and options-risk Software Engineer (no entry signal).",
+  "confidence": "high"
 }

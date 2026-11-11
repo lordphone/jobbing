@@ -1,57 +1,43 @@
 {
- "company": "Dassault Systèmes",
- "tier": 5,
- "status": "open",
- "postings": [
-  {
-   "title": "AI Software Developer",
-   "url": "https://www.3ds.com/careers/jobs/ai-software-developer-550730",
-   "location": "Waltham, MA",
-   "opened": "2026-11-03",
-   "date_source": "page text",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "browser",
-   "level": "new-grad title",
-   "level_basis": "Job type 'Graduate Program'; experience level '0 to 3 years', Junior; $110K-$130K",
-   "no_sponsorship": false
-  },
-  {
-   "title": "Software Engineer",
-   "url": "https://www.3ds.com/careers/jobs/software-engineer-550016",
-   "location": "Waltham, MA",
-   "opened": "2026-10-27",
-   "date_source": "page text",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "unlabeled",
-   "level_basis": "Board experience level '0 to 3 years'; requires bachelor's and '1–4 years'; $110K-$138K",
-   "no_sponsorship": false
-  },
-  {
-   "title": "Fluids AI Engineer",
-   "url": "https://www.3ds.com/careers/jobs/fluids-ai-engineer-548989",
-   "location": "Johnston, RI",
-   "opened": "2026-10-20",
-   "date_source": "page text",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "unlabeled",
-   "level_basis": "Board experience level '0 to 3 years'; masters or PhD, no years stated; $116K-$140K",
-   "no_sponsorship": false
-  }
- ],
- "dropped": [],
- "last_cycle_opened": null,
- "last_cycle_basis": "no tracker history; only a '2026 Graduate Development Program - Technical Sales' (sales track)",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://www.3ds.com/careers/jobs",
- "jobs_spec": null,
- "evidence": "Read all 715 listings via 3ds.com card_search_api 2026-11-03 (US and Canada filtered by hand). New: AI Software Developer (Graduate Program, Waltham). Software Engineer 550016 (1-4 yrs, Junior) and Fluids AI Engineer (0-3 yrs, Junior) still listed. Left out AI QA Engineer (test), Software Engineer 549418 (2-5 yrs, Senior).",
- "confidence": "medium",
- "checked": "2026-11-03",
- "jobs_spec_basis": "3ds.com/careers/jobs search backend /apisearch/card_search_api (715 hits) lists the board; no jobs.py spec"
+  "company": "Dassault Systèmes",
+  "tier": 5,
+  "checked": "2026-11-10",
+  "status": "open",
+  "postings": [
+    {
+      "title": "Software Engineer",
+      "url": "https://www.3ds.com/careers/jobs/software-engineer-550016",
+      "location": "Waltham, MA",
+      "opened": "2026-10-27",
+      "date_source": "page text",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "browser",
+      "level": "unlabeled",
+      "level_basis": "board Experience level: 0 to 3 years; posting asks 1-4 years",
+      "no_sponsorship": false
+    },
+    {
+      "title": "Fluids AI Engineer",
+      "url": "https://www.3ds.com/careers/jobs/fluids-ai-engineer-548989",
+      "location": "Johnston, RI",
+      "opened": "2026-10-20",
+      "date_source": "page text",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "browser",
+      "level": "unlabeled",
+      "level_basis": "board Experience level: 0 to 3 years; Masters or PhD in engineering or CS",
+      "no_sponsorship": false
+    }
+  ],
+  "last_cycle_opened": null,
+  "last_cycle_basis": "no tracker history; only a 2026 Graduate Development Program - Technical Sales (sales track)",
+  "jobs_page": "https://www.3ds.com/careers/jobs",
+  "jobs_spec": null,
+  "evidence": "Read both 3ds.com posting pages 2026-11-10 (server-rendered, Apply present via curl): Software Engineer 550016 Waltham and Fluids AI Engineer 548989 Johnston, board level 0 to 3 years. Borderline, kept from earlier run. Full list not re-paged.",
+  "confidence": "low",
+  "dropped": [],
+  "excluded_reason": null,
+  "no_sponsorship": false
 }

@@ -1,35 +1,43 @@
 {
- "company": "Emerson Electric",
- "tier": 5,
- "checked": "2026-11-03",
- "status": "open",
- "postings": [
-  {
-   "title": "Software Engineer",
-   "url": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26013042",
-   "location": "Austin, TX",
-   "opened": "2026-10-27",
-   "date_source": "tracker first seen",
-   "deadline": null,
-   "grad_window": "December 2026 grads or early-career",
-   "live_verified": "browser",
-   "level": "unlabeled",
-   "level_basis": "entry-level software engineer; 0 - 2 years of relevant industry experience; recent graduates, December 2026 grads encouraged",
-   "no_sponsorship": true
-  }
- ],
- "dropped": [
-  {
-   "url": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26010904",
-   "reason": "gone: API says not on the board (2026-11-01), browser page showed no longer available on 2026-10-30"
-  }
- ],
- "last_cycle_opened": "2025-08-07",
- "last_cycle_basis": "tracker history: Embedded Software Engineer, Shakopee MN, first seen 2025-08-07",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1",
- "jobs_spec": "oracle:hdjq.fa.us2.oraclecloud.com/CX_1",
- "evidence": "Oracle full board (1149) read 2026-11-03. Austin Software Engineer 26013042 is absent from the list but its page shows Apply Now (0-2 yrs, Dec 2026 grads; no sponsorship). Austin 26010450 needs 2+ yrs and citizen/GC; Full Stack needs no sponsorship, others senior.",
- "confidence": "medium"
+  "company": "Emerson Electric",
+  "tier": 5,
+  "checked": "2026-11-10",
+  "status": "open",
+  "postings": [
+    {
+      "title": "Software Engineer",
+      "url": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26013042",
+      "location": "Austin, TX",
+      "opened": "2026-10-27",
+      "date_source": "tracker first seen",
+      "deadline": null,
+      "grad_window": "December 2026 grads or early-career",
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "entry-level software engineer; 0 - 2 years of relevant industry experience; recent graduates, December 2026 grads encouraged",
+      "no_sponsorship": true
+    },
+    {
+      "title": "Embedded Software Engineer \u2013 AI and Web",
+      "url": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26013465",
+      "location": "Marshalltown, IA",
+      "opened": "2026-11-04",
+      "date_source": "oracle posted date",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "'0+ years of professional software development experience. Recent graduates and early-career candidates are encouraged to apply'; web UI and AI agent software",
+      "no_sponsorship": true
+    }
+  ],
+  "dropped": [],
+  "last_cycle_opened": "2025-08-07",
+  "last_cycle_basis": "tracker history: Embedded Software Engineer, Shakopee MN, first seen 2025-08-07",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1",
+  "jobs_spec": "oracle:hdjq.fa.us2.oraclecloud.com/CX_1",
+  "evidence": "Oracle full board (1211) read 2026-11-10. Marshalltown Embedded SWE AI and Web (0+ yrs, recent grads, no sponsorship) and Austin Software Engineer 26013042 (0-2 yrs, entry-level, unlisted but opens via API) live. Shakopee Embedded SWE 26013259 asks 2+ yrs, not counted; others need 5+ yrs or citizenship.",
+  "confidence": "medium"
 }

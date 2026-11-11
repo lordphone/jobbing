@@ -1,30 +1,21 @@
 {
   "company": "Kikoff",
   "tier": 4,
-  "status": "open",
-  "postings": [
-    {
-      "title": "Software Engineer - Recent Grad",
-      "url": "https://job-boards.greenhouse.io/kikoff/jobs/4393822009",
-      "location": "San Francisco, CA",
-      "opened": "2026-08-19",
-      "date_source": "tracker first seen",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "new-grad title",
-      "level_basis": "Title 'Recent Grad'; page says 'Calling all new grad and junior software engineers' (2+ yrs 'or equivalent')",
-      "no_sponsorship": false
-    }
-  ],
+  "status": "closed",
+  "postings": [],
   "last_cycle_opened": "2024-10-29",
   "last_cycle_basis": "jobs.py history: New Grad: Software Engineer first seen 2024-10-29 (Ashby); no 2025 cycle posting found",
   "excluded_reason": null,
   "no_sponsorship": false,
   "jobs_page": "https://job-boards.greenhouse.io/kikoff",
   "jobs_spec": "gh:kikoff",
-  "evidence": "gh:kikoff full board (53) read 2026-11-02: Software Engineer - Recent Grad live via API (first published 2026-09-02, SF). Reposted from earlier link 4376677009 (first seen 2026-08-19), so opened kept at 2026-08-19. Other engineering roles Senior/Staff.",
+  "evidence": "gh:kikoff full board (43) read 2026-11-09: Software Engineer - Recent Grad (opened 2026-08-19) is gone; its URL redirects to the board and the API no longer lists it. Remaining engineering roles are Senior/Staff/Manager. Was open on 2026-11-06.",
   "confidence": "high",
-  "checked": "2026-11-02",
-  "dropped": []
+  "checked": "2026-11-09",
+  "dropped": [
+    {
+      "url": "https://job-boards.greenhouse.io/kikoff/jobs/4393822009",
+      "reason": "gone: Greenhouse page redirects to the board with error=true; not in the 43-job board API"
+    }
+  ]
 }

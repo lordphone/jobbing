@@ -1,7 +1,6 @@
 {
  "company": "Color Health",
  "tier": 4,
- "checked": "2026-11-02",
  "status": "leftover_2026",
  "postings": [
   {
@@ -11,20 +10,21 @@
    "opened": "2026-07-28",
    "date_source": "ashby publishedAt",
    "deadline": null,
-   "grad_window": "Graduated 2025 or 2026",
+   "grad_window": "Graduated in 2025 or 2026",
    "live_verified": "api",
    "level": "new-grad title",
-   "level_basis": "Title 'New Grad 2026'; 'Graduated in 2025 or 2026 with a four year degree in Computer Science'",
+   "level_basis": "2026 new grad cohort; requires graduated in 2025 or 2026 with a four year degree in Computer Science",
    "no_sponsorship": false
   }
  ],
- "dropped": [],
  "last_cycle_opened": "2026-07-28",
- "last_cycle_basis": "Only new-grad SWE posting found is this one (graduated 2025/2026), https://jobs.ashbyhq.com/color-health/41fa6f16-b2f2-46c6-bdb4-9aae3b9b5b96; counts as last-cycle leftover.",
- "excluded_reason": null,
- "no_sponsorship": false,
+ "last_cycle_basis": "tracker first seen of New Grad 2026 posting",
  "jobs_page": "https://jobs.ashbyhq.com/color-health",
  "jobs_spec": "ashby:color-health",
+ "evidence": "Ashby full board (18) 2026-11-09: only entry SWE is New Grad 2026 (graduated 2025 or 2026), published 2026-07-28, still listed; last-cycle leftover. Other engineering is Senior. No 2027 posting yet.",
  "confidence": "high",
- "evidence": "Ashby full board (21) read 2026-11-02: only entry-level SWE is New Grad 2026 (graduated 2025 or 2026), published 2026-07-28, still listed; last-cycle leftover, no 2027 role. Other engineering is senior."
+ "checked": "2026-11-09",
+ "dropped": [],
+ "excluded_reason": null,
+ "no_sponsorship": false
 }

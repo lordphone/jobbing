@@ -6,9 +6,16 @@ are skipped unless --redo is given. Order is tier, then list order, then (more t
 balanced batches, the costliest first; see the batching block below.
 
   worklist.py [--status open,tracker_lead,unknown,...] [--source first-pass,tracker,api,none]
-              [--tier 1-5] [--names "A|B|C"] [--limit 100] [--redo] [--blind]
+              [--tier 1-5] [--names "A|B|C"] [--limit 100] [--redo] [--blind] [--skip-unchanged]
 
 --blind leaves out previous_result, so a second-opinion run (the top-tier check) researches without the last answer.
+
+--skip-unchanged (the full search passes it) leaves out a company whose whole job board is the same as when an agent
+last read it, and lists it in timeline/data/carried.json; its research file stands as it is. All of these must hold:
+board_prints.py has a print for its saved board and the research file was checked on or after the day that print
+first appeared; the file is at most CARRY_DAYS old, so every company still gets an agent about once a week; the file
+names the same board; its status isn't unknown; its board isn't flagged; its evidence doesn't say the browser pane was
+unavailable; and the last check found no error in it. --names always researches the companies named.
 
 --source picks by where the current answer came from: first-pass (first-pass agents), tracker (tracker only),
 api (job-board API check), research (timeline/research files; implies --redo), none.
@@ -67,7 +74,6 @@ for r in rows:
         continue
     pick.append(r)
 pick.sort(key=lambda r: r['Tier'])
-pick = pick[:limit]
 
 src = {}
 if os.path.exists(f'{TIMELINE}/sources.csv'):
@@ -75,6 +81,59 @@ if os.path.exists(f'{TIMELINE}/sources.csv'):
     src = {x['Company']: x for x in csv.DictReader(open(f'{TIMELINE}/sources.csv'))}
 # doubtful saved boards from check_sources.py; the research agent confirms or replaces each one
 flags = json.load(open(f'{DATA}/source_flags.json')) if os.path.exists(f'{DATA}/source_flags.json') else {}
+
+CARRY_DAYS = 6
+NO_PANE = re.compile(r'tab cap|no free tab|(browser pane|browser|pane) (was |is |were )?(unavailable|not available)', re.I)
+last_errors = (json.load(open(f'{DATA}/validation.json')).get('errors', {})
+               if os.path.exists(f'{DATA}/validation.json') else {})
+
+
+def unchanged(r, prints):
+    """The day the board's current print first appeared, when this company can be carried forward; else None."""
+    spec = src.get(r['Company'], {}).get('jobs.py spec')
+    p = prints.get(spec) if spec else None
+    f = f"{TIMELINE}/research/{slug(r['Company'])}.json"
+    if not p or not p.get('print') or r['Company'] in flags or r['Company'] in last_errors or not os.path.exists(f):
+        return None
+    try:
+        d = json.load(open(f))
+    except ValueError:
+        return None
+    checked = str(d.get('checked'))
+    if not re.fullmatch(r'\d{4}-\d{2}-\d{2}', checked) or d.get('jobs_spec') != spec or d.get('status') in (None, 'unknown'):
+        return None
+    if checked < p['since'] or (TODAY - dt.date.fromisoformat(checked)).days > CARRY_DAYS or NO_PANE.search(str(d.get('evidence'))):
+        return None
+    return p['since']
+
+
+if '--skip-unchanged' in sys.argv and not names:
+    prints = json.load(open(f'{DATA}/board_prints.json')) if os.path.exists(f'{DATA}/board_prints.json') else {}
+    carried = {r['Company']: s for r in pick if (s := unchanged(r, prints))}
+    pick = [r for r in pick if r['Company'] not in carried]
+    json.dump({'date': TODAY.isoformat(), 'companies': carried}, open(f'{DATA}/carried.json', 'w'), indent=1)
+    print(f'{len(carried)} companies carried forward without an agent (board unchanged since their last check) '
+          f'-> timeline/data/carried.json')
+pick = pick[:limit]
+# A rerun inside one run: validate.py's errors for the company, and the postings its file had before the run
+# (the snapshot). Without them a rerun only sees the first pass's file, so it could never fix "a posting from the
+# previous file left out", and 8 companies failed the check twice for that.
+snap_time = os.path.getmtime(f'{DATA}/prev/status.csv') if os.path.exists(f'{DATA}/prev/status.csv') else None
+val = json.load(open(f'{DATA}/validation.json')) if os.path.exists(f'{DATA}/validation.json') else {}
+check_errors = val.get('errors', {}) if snap_time and val.get('run_start') == snap_time else {}
+
+
+def snapshot_postings(sl):
+    f, old = f'{TIMELINE}/research/{sl}.json', f'{DATA}/prev/research/{sl}.json'
+    if not (snap_time and os.path.exists(f) and os.path.exists(old) and os.path.getmtime(f) >= snap_time):
+        return None  # the file wasn't rewritten in this run, so it still is the previous file
+    try:
+        return [{'title': p.get('title'), 'url': p.get('url')} for p in json.load(open(old)).get('postings') or []
+                if isinstance(p, dict)] or None
+    except ValueError:
+        return None
+
+
 items = []
 for r in pick:
     s = src.get(r['Company'], {})
@@ -83,6 +142,8 @@ for r in pick:
                   'board_flag': flags.get(r['Company']),
                   'previous_result': None if '--blind' in sys.argv else
                   f"{r['Status']} ({r['Source'] or 'no source'}); {r['Notes'][:200]}",
+                  'check_errors': check_errors.get(r['Company']),
+                  'snapshot_postings': snapshot_postings(slug(r['Company'])),
                   'tracker_lead': r.get('Tracker lead') or None,
                   'tracker_last_cycle': r['Last year opened'] or None})
 # Balance the batches so no agent is left running long after the rest (in one full search, two agents of 20 slow

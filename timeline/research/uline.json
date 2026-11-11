@@ -1,16 +1,30 @@
 {
- "company": "Uline",
- "tier": 5,
- "status": "not_yet",
- "last_cycle_opened": "2025-11-06",
- "last_cycle_basis": "tracker history: Associate Software Developer first seen 2025-11-06 on Uline Workday",
- "jobs_page": "https://uline.wd1.myworkdayjobs.com/en-US/Uline_Careers",
- "jobs_spec": "wd:uline/wd1/Uline_Careers",
- "evidence": "Workday full board (411) read 2026-11-03: no Associate Software Developer live (it appeared Nov and Dec 2025, Jan 2026). Remaining dev roles are Senior or Manager; only a Software Development Internship Summer 2027.",
- "confidence": "high",
- "checked": "2026-11-03",
- "postings": [],
- "dropped": [],
- "no_sponsorship": false,
- "excluded_reason": null
+  "company": "Uline",
+  "tier": 5,
+  "checked": "2026-11-10",
+  "status": "open",
+  "postings": [
+    {
+      "title": "AI Engineer",
+      "url": "https://uline.wd1.myworkdayjobs.com/Uline_Careers/job/Pleasant-Prairie-WI/AI-Engineer_R268834",
+      "location": "Pleasant Prairie, WI; Milwaukee, WI; Waukegan, IL; Glenview, IL; Kenosha, WI",
+      "opened": "2026-11-04",
+      "date_source": "workday startDate",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "Minimum Requirements: '2+ years of AI, machine learning, data science or software engineering experience'; no lead or mentor duties",
+      "no_sponsorship": false
+    }
+  ],
+  "dropped": [],
+  "last_cycle_opened": "2025-11-06",
+  "last_cycle_basis": "tracker history: Associate Software Developer first seen 2025-11-06 on Uline Workday",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://uline.wd1.myworkdayjobs.com/en-US/Uline_Careers",
+  "jobs_spec": "wd:uline/wd1/Uline_Careers",
+  "evidence": "Workday full board (416) re-read 2026-11-10: AI Engineer (2+ yrs min per earlier read, live via API, posted 2026-11-04) kept as unlabeled; no no-sponsor statement. QA Automation, BI Analytics, ServiceNow and business programs not counted.",
+  "confidence": "medium"
 }

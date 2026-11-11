@@ -1,7 +1,6 @@
 {
   "company": "Chubb",
   "tier": 5,
-  "checked": "2026-11-02",
   "status": "open",
   "postings": [
     {
@@ -9,7 +8,7 @@
       "url": "https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/36864",
       "location": "Philadelphia, PA; Jersey City, NJ",
       "opened": "2026-09-18",
-      "date_source": "oracle posted",
+      "date_source": "tracker first seen",
       "deadline": null,
       "grad_window": "June 2027 start",
       "live_verified": "api",
@@ -18,13 +17,14 @@
       "no_sponsorship": true
     }
   ],
-  "dropped": [],
   "last_cycle_opened": "2025-10-26",
   "last_cycle_basis": "tracker first-seen: Technology Associate, Philadelphia PA / NYC",
-  "excluded_reason": null,
-  "no_sponsorship": false,
   "jobs_page": "https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/jobs",
   "jobs_spec": "oracle:fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/CX_2001",
-  "evidence": "Oracle board (749, full) and posting API 2026-11-02: Technology Associate - June 2027 (36864, software engineering track, Pipeline req, ApplyWhenNotPostedFlag true, no dates) has a full description and accepts applications but is not in the public list; kept open. Sponsorship not available. Associate Developer Stamford asks 3-5 yrs; Toronto AI Engineer 2-5 yrs; Junior Automated Test Engineer is test; not counted.",
-  "confidence": "medium"
+  "evidence": "Oracle board (744, full) read 2026-11-09; Technology Associate June 2027 (36864, SWE track) not in list but API serves full description, kept open; sponsorship not available. Associate Developer Stamford asks 3-5 yrs, Data Engineer 2-4 yrs; not counted.",
+  "confidence": "medium",
+  "checked": "2026-11-09",
+  "dropped": [],
+  "excluded_reason": null,
+  "no_sponsorship": false
 }

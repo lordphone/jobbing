@@ -1,21 +1,16 @@
 {
-  "company": "Southwest Airlines",
-  "tier": 5,
-  "status": "closed",
-  "last_cycle_opened": "2025-09-25",
-  "last_cycle_basis": "tracker history: Associate Software Engineer / Associate Data Engineer - Direct College Hire (Dallas) first seen 2025-09-25",
-  "jobs_page": "https://swa.wd1.myworkdayjobs.com/external",
-  "jobs_spec": "wd:swa/wd1/external",
-  "evidence": "Workday full board (25) read 2026-11-02. This-cycle Associate Software Engineer - Direct College Hire (Dallas, first seen 2026-09-21) and Operations Research Developer are absent and their API pages now return 403, so closed. Remaining software roles are India-based or tech lead.",
-  "confidence": "medium",
-  "dropped": [
-    {
-      "url": "https://swa.wd1.myworkdayjobs.com/external/job/TX-Dallas/Operations-Research-Developer_R-2026-73737",
-      "reason": "gone: not on full Workday board (25) 2026-11-02, API page returns 403"
-    }
-  ],
-  "checked": "2026-11-02",
-  "postings": [],
-  "excluded_reason": null,
-  "no_sponsorship": false
+ "company": "Southwest Airlines",
+ "tier": 5,
+ "status": "closed",
+ "last_cycle_opened": "2025-09-25",
+ "last_cycle_basis": "tracker history: Associate Software Engineer / Associate Data Engineer - Direct College Hire (Dallas) first seen 2025-09-25",
+ "jobs_page": "https://swa.wd1.myworkdayjobs.com/external",
+ "jobs_spec": "wd:swa/wd1/external",
+ "evidence": "2026-11-09: Workday full board (30) re-read: no Direct College Hire or entry-level US SWE listed (Associate Technical Data Manager is aircraft maintenance). This-cycle Associate SWE Direct College Hire (first seen 2026-09-21) is gone from the board. Remaining software roles are India-based or tech lead.",
+ "confidence": "medium",
+ "dropped": [],
+ "checked": "2026-11-09",
+ "postings": [],
+ "excluded_reason": null,
+ "no_sponsorship": false
 }

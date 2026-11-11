@@ -1,16 +1,22 @@
 {
-  "company": "Spirit AeroSystems",
-  "tier": 5,
-  "checked": "2026-11-03",
-  "status": "closed",
-  "postings": [],
-  "dropped": [],
-  "last_cycle_opened": null,
-  "last_cycle_basis": "none found",
-  "excluded_reason": null,
-  "no_sponsorship": false,
-  "jobs_page": "https://careers.spiritaero.com",
-  "jobs_spec": null,
-  "evidence": "Jibe careers API (software and engineer searches) read 2026-11-03: only software role is Mid-Level Software Engineer 17434. Entry-Level Software Engineer 17433 (tracker first seen 2026-09-04) returns 404 on careers.spiritaero.com, so closed.",
-  "confidence": "high"
+ "company": "Spirit AeroSystems",
+ "tier": 5,
+ "status": "closed",
+ "postings": [],
+ "dropped": [
+  {
+   "url": "https://careers-spiritaero.icims.com/jobs/17433/job",
+   "reason": "gone: not in the 207-job careers API; careers page 404"
+  }
+ ],
+ "last_cycle_opened": "2026-09-04",
+ "last_cycle_basis": "tracker first seen 2026-09-04: Entry-Level Software Engineer 17433 (this cycle)",
+ "excluded_reason": null,
+ "no_sponsorship": false,
+ "jobs_page": "https://careers.spiritaero.com",
+ "jobs_spec": null,
+ "jobs_spec_basis": "Jibe careers API (careers.spiritaero.com/api/jobs) works over HTTP, no jobs.py spec",
+ "evidence": "Jibe careers API (206 jobs) read 2026-11-10: only software role is Mid-Level Software Engineer 17434 (mid-level). Entry-Level Software Engineer 17433 (tracker first seen 2026-09-04) not listed and its iCIMS page is gone.",
+ "confidence": "medium",
+ "checked": "2026-11-10"
 }

@@ -1,17 +1,17 @@
 {
  "company": "Keysight",
  "tier": 5,
- "checked": "2026-11-03",
+ "checked": "2026-11-10",
  "postings": [
   {
-   "title": "Software Engineer – Oscilloscope & Measurement Solutions (Job Type: Campus)",
+   "title": "Software Engineer \u2013 Oscilloscope & Measurement Solutions (Job Type: Campus)",
    "url": "https://jobs.keysight.com/external/jobs/54394?lang=en-us",
    "location": "Colorado Springs, CO",
    "opened": "2026-09-23",
    "date_source": "page text (Jibe posted_date)",
    "deadline": null,
    "grad_window": null,
-   "live_verified": "api",
+   "live_verified": "browser",
    "level": "new-grad title",
    "level_basis": "Keysight job type tag 'Campus'; BS or MS required, no years asked",
    "no_sponsorship": true
@@ -24,7 +24,7 @@
    "date_source": "page text (Jibe posted_date)",
    "deadline": null,
    "grad_window": null,
-   "live_verified": "api",
+   "live_verified": "browser",
    "level": "unlabeled",
    "level_basis": "Requires undergraduate or graduate degree, no years asked; California pay $89,600-$149,330; no lead duties",
    "no_sponsorship": false
@@ -37,7 +37,7 @@
    "date_source": "page text (Jibe posted_date)",
    "deadline": null,
    "grad_window": null,
-   "live_verified": "api",
+   "live_verified": "browser",
    "level": "new-grad title",
    "level_basis": "Keysight job type tag 'Campus'; BS or MS required, no years asked; CA pay $122,580-$199,340",
    "no_sponsorship": true
@@ -51,6 +51,7 @@
  "status": "open",
  "jobs_page": "https://jobs.keysight.com",
  "jobs_spec": null,
- "evidence": "Keysight Jibe API (754 jobs) read 2026-11-03: Campus SWE 54394 and 54663 (no visa sponsorship) and R&D SWE 54745 still live and counted. 55077 and 53365 need citizen/LPR (left out); other US SWE ask 4-8+ yrs or are interns.",
- "confidence": "medium"
+ "evidence": "2026-11-10 browser: posting pages 54394, 54745, 54663 still load on jobs.keysight.com (54394 shows Campus type, Apply). Earlier read: 56448, 55077, 53365/53759 say US citizen or permanent resident (left out); others ask 4-8+ yrs. Jibe API not re-run.",
+ "confidence": "medium",
+ "jobs_spec_basis": "Keysight Jibe board at jobs.keysight.com; no jobs.py spec"
 }

@@ -1,21 +1,16 @@
 {
   "company": "Cambridge Mobile Telematics",
   "tier": 4,
-  "checked": "2026-11-03",
   "status": "closed",
-  "postings": [],
-  "dropped": [
-    {
-      "url": "https://www.cmtelematics.com/who-we-are/join-our-team/job-posting/?gh_jid=8331436",
-      "reason": "gone: Software Engineer, Cloud no longer on the Greenhouse board; API returns 404 and the page redirects to the careers listing"
-    }
-  ],
   "last_cycle_opened": "2025-12-19",
-  "last_cycle_basis": "tracker last-cycle first seen 2025-12-19 (Software Engineer - Backend, Cambridge MA)",
-  "excluded_reason": null,
-  "no_sponsorship": false,
+  "last_cycle_basis": "tracker first seen: Software Engineer - Backend, Cambridge MA 2025-12-19",
   "jobs_page": "https://job-boards.greenhouse.io/cambridgemobiletelematics",
   "jobs_spec": "gh:cambridgemobiletelematics",
-  "evidence": "gh board (21, full) read 2026-11-03: Software Engineer, Cloud (Software Engineer I, Cambridge MA, first published 2026-10-28) still gone (not on board, greenhouse page redirects with error=true). Remaining US engineering is Principal/Senior; SDET Embedded Firmware is test/firmware.",
-  "confidence": "medium"
+  "evidence": "gh board (20, full) read 2026-11-10. Software Engineer, Cloud (Software Engineer I, tracker first seen 2026-10-28, gh_jid 8331436) is gone: Greenhouse API returns job not found and its careers-page link redirects to the job list. Remaining US engineering is Principal/Senior or Embedded SDET.",
+  "confidence": "medium",
+  "dropped": [],
+  "postings": [],
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "checked": "2026-11-10"
 }

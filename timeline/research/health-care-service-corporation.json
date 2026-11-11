@@ -1,21 +1,16 @@
 {
-  "company": "Health Care Service Corporation (HCSC)",
-  "tier": 5,
-  "checked": "2026-11-03",
-  "status": "closed",
-  "postings": [],
-  "dropped": [
-    {
-      "url": "https://hcsc.wd1.myworkdayjobs.com/HCSC_External/job/National-Remote/Developer_R0056051-1",
-      "reason": "gone: browser shows 'The page you are looking for doesn't exist' and board no longer lists it"
-    }
-  ],
-  "last_cycle_opened": "2026-02-27",
-  "last_cycle_basis": "tracker first seen: Associate Developer - Mainframe (Helena, MT) 2026-02-27 (off-cycle); Associate Automation Programmer 2026-04-29",
-  "excluded_reason": null,
-  "no_sponsorship": false,
-  "jobs_page": "https://hcsc.wd1.myworkdayjobs.com/HCSC_External",
-  "jobs_spec": "wd:hcsc/wd1/HCSC_External",
-  "evidence": "Workday full board (173) read 2026-11-03: entry-level Developer R0056051 (bachelor + 2 yrs) is gone (page does not exist). Remaining Early Careers roles are interns or sales/non-software; other engineers senior.",
-  "confidence": "medium"
+ "company": "Health Care Service Corporation (HCSC)",
+ "tier": 5,
+ "checked": "2026-11-10",
+ "status": "closed",
+ "postings": [],
+ "dropped": [],
+ "last_cycle_opened": "2026-02-27",
+ "last_cycle_basis": "tracker first seen: Associate Developer - Mainframe (Helena, MT) 2026-02-27 (off-cycle); Associate Automation Programmer 2026-04-29",
+ "excluded_reason": null,
+ "no_sponsorship": false,
+ "jobs_page": "https://hcsc.wd1.myworkdayjobs.com/HCSC_External",
+ "jobs_spec": "wd:hcsc/wd1/HCSC_External",
+ "evidence": "Workday full board (187) re-read 2026-11-10: entry-level Developer R0056051 (tracker first seen 2026-02-27) is not on the board and its API returns 403 (taken down). Early Careers roles are interns or sales; developer roles are Senior or III. No live entry SWE.",
+ "confidence": "medium"
 }

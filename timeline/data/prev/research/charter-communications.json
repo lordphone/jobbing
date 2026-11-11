@@ -1,16 +1,17 @@
 {
  "company": "Charter Communications (Spectrum)",
  "tier": 5,
- "checked": "2026-11-02",
  "status": "not_yet",
- "postings": [],
- "dropped": [],
- "last_cycle_opened": null,
- "last_cycle_basis": "not found; Spectrum 'Software Engineer I' seen only 2025-02 and 2025-05 (tracker), none Jul 2025 - Jan 2026",
- "excluded_reason": null,
- "no_sponsorship": false,
+ "last_cycle_basis": "not found for Jul 2025 - Jan 2026; Spectrum 'Software Engineer I' seen only 2025-02 and 2025-05 (tracker)",
  "jobs_page": "https://jobs.spectrum.com",
  "jobs_spec": null,
- "evidence": "jobs.spectrum.com sitemap scan 2026-11-02, no API: software roles are Principal, Sr Manager, Director, Lead; Data Scientist asks 3 yrs analytics; only entry items are 2027 Summer Interns (software, DevOps, data science), not counted. No entry full-time SWE live.",
- "confidence": "medium"
+ "jobs_spec_basis": "jobs.spectrum.com is the Spectrum careers site (no API); read via sitemap (1481 job URLs) and search pages",
+ "evidence": "jobs.spectrum.com search 2026-11-09 (no API, 175-193 results): software roles are Principal, Sr, Lead, Manager; only entry items are 2027 Summer Interns. Software Engineer I ran in 2025 only. No entry full-time SWE live.",
+ "confidence": "medium",
+ "checked": "2026-11-09",
+ "postings": [],
+ "dropped": [],
+ "excluded_reason": null,
+ "no_sponsorship": false,
+ "last_cycle_opened": null
 }

@@ -1,30 +1,21 @@
 {
- "company": "Activision Blizzard",
- "tier": 4,
- "status": "open",
- "postings": [
-  {
-   "title": "Rotational Engineer, Central Technology",
-   "url": "https://xboxgaming.wd1.myworkdayjobs.com/External/job/Sherman-Oaks/Rotational-Engineer--Central-Technology_R028336-1",
-   "location": "Sherman Oaks, CA",
-   "opened": "2026-10-30",
-   "date_source": "workday postedOn (Posted Today)",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "unlabeled",
-   "level_basis": "18-month Central Tech Rotational Program for 'programmers starting their careers'; asks C++ basics; text still says March 2026 start",
-   "no_sponsorship": false
-  }
- ],
- "dropped": [],
- "last_cycle_opened": "2025-12-18",
- "last_cycle_basis": "tracker first seen 2025-12-18",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://careers.activisionblizzard.com/early-careers-jobs",
- "jobs_spec": "wd:xboxgaming/wd1/External",
- "evidence": "Workday xboxgaming full board (79) read 2026-11-02. Rotational Engineer, Central Technology (Sherman Oaks) still live via detail API, for programmers starting their careers; copy says 2026 start (stale). Other engineers Expert/Senior; Gameplay AI Toronto 5+ yrs; 2027 internships otherwise.",
- "confidence": "medium",
- "checked": "2026-11-02"
+  "company": "Activision Blizzard",
+  "tier": 4,
+  "status": "closed",
+  "dropped": [
+    {
+      "url": "https://xboxgaming.wd1.myworkdayjobs.com/External/job/Sherman-Oaks/Rotational-Engineer--Central-Technology_R028336-1",
+      "reason": "gone: browser page says 'The page you are looking for doesn't exist', not on the board list"
+    }
+  ],
+  "last_cycle_opened": "2025-12-18",
+  "last_cycle_basis": "tracker first seen 2025-12-18",
+  "jobs_page": "https://careers.activisionblizzard.com/early-careers-jobs",
+  "jobs_spec": "wd:xboxgaming/wd1/External",
+  "evidence": "Workday xboxgaming full board (71) read 2026-11-09: only 2027 internships/co-ops, Expert/Senior roles, Analytics Engineer (2+ yrs analytics) and Toronto Gameplay AI. Rotational Engineer, Central Technology (R028336-1) is off the board and its page says it doesn't exist: closed.",
+  "confidence": "high",
+  "checked": "2026-11-09",
+  "postings": [],
+  "excluded_reason": null,
+  "no_sponsorship": false
 }

@@ -1,21 +1,21 @@
 {
-  "company": "Fannie Mae",
-  "tier": 5,
-  "status": "closed",
-  "dropped": [
-    {
-      "url": "https://fanniemae.wd1.myworkdayjobs.com/FannieMaeCareers/job/Reston-VA/Jr-Cloud-Automation-Engineer_JR2956",
-      "reason": "gone: not on board, page redirects to Search All Jobs"
-    }
-  ],
-  "last_cycle_basis": "No SWE new-grad tracker hit; tracker only shows non-SWE Analytics & Modeling program (2025-10-31, 2026-08-19).",
-  "jobs_page": "https://fanniemae.wd1.myworkdayjobs.com/FannieMaeCareers",
-  "jobs_spec": "wd:fanniemae/wd1/FannieMaeCareers",
-  "evidence": "Workday full board (60) read 2026-11-03. Jr. Cloud Automation Engineer (JR2956, opened 2026-10-13) is no longer listed and its page redirects to Search All Jobs. Other engineers are Advisor, Senior or Lead; Campus roles are interns.",
-  "confidence": "medium",
-  "postings": [],
-  "checked": "2026-11-03",
-  "excluded_reason": null,
-  "no_sponsorship": false,
-  "last_cycle_opened": null
+ "company": "Fannie Mae",
+ "tier": 5,
+ "status": "closed",
+ "dropped": [
+  {
+   "url": "https://fanniemae.wd1.myworkdayjobs.com/FannieMaeCareers/job/Reston-VA/Full-Stack-Software-Engineer--Java-_JR3001",
+   "reason": "gone: jobs.py detail says CLOSED (Workday permission denied, req taken down), absent from the 61-posting board and from search"
+  }
+ ],
+ "last_cycle_basis": "No SWE new-grad tracker hit; tracker only shows non-SWE Analytics & Modeling program (2025-10-31, 2026-08-19).",
+ "jobs_page": "https://fanniemae.wd1.myworkdayjobs.com/FannieMaeCareers",
+ "jobs_spec": "wd:fanniemae/wd1/FannieMaeCareers",
+ "evidence": "Workday full board (61) read 2026-11-10 via cxs API. Full Stack Software Engineer (Java) JR3001 (opened 2026-11-04) is now taken down (permission denied, not on board), so closed. Remaining tech titles are Advisor/Lead/Senior/Director or non-SWE; no other entry SWE.",
+ "confidence": "medium",
+ "postings": [],
+ "checked": "2026-11-10",
+ "excluded_reason": null,
+ "no_sponsorship": false,
+ "last_cycle_opened": null
 }

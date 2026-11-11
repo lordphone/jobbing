@@ -1,21 +1,21 @@
 {
-  "company": "USAA",
-  "tier": 5,
-  "status": "closed",
-  "postings": [],
-  "dropped": [
-    {
-      "url": "https://usaa.wd1.myworkdayjobs.com/USAAJOBSWD/job/San-Antonio-Home-Office-I/Software-Engineer---Entry-Level_R0121057-1",
-      "reason": "gone: not on Workday board (222 full); earlier browser page showed 'page doesn't exist'; endDate was 2026-10-31"
-    }
-  ],
-  "last_cycle_opened": "2025-08-27",
-  "last_cycle_basis": "tracker first seen (tracker_last_cycle)",
-  "excluded_reason": null,
-  "no_sponsorship": true,
-  "jobs_page": "https://usaa.wd1.myworkdayjobs.com/USAAJOBSWD",
-  "jobs_spec": "wd:usaa/wd1/USAAJOBSWD",
-  "evidence": "Workday full board (222) read 2026-11-02. This-cycle Software Engineer - Entry Level (opened 2026-10-27, no visa sponsorship, endDate 2026-10-31) is not on the board and detail lookup fails; browser check 2026-11-01 showed page gone. Other software roles are Mid Level (4 yrs) or senior.",
-  "confidence": "high",
-  "checked": "2026-11-02"
+ "company": "USAA",
+ "tier": 5,
+ "checked": "2026-11-09",
+ "status": "closed",
+ "postings": [],
+ "dropped": [
+  {
+   "url": "https://usaa.wd1.myworkdayjobs.com/USAAJOBSWD/job/San-Antonio-Home-Office-I/Software-Engineer---Entry-Level_R0121057-1",
+   "reason": "gone: not on the full Workday board (216) 2026-11-09; page seen gone in browser 2026-11-06"
+  }
+ ],
+ "last_cycle_opened": "2026-10-27",
+ "last_cycle_basis": "Workday Software Engineer - Entry Level, first seen 2026-10-27 (tracker history)",
+ "excluded_reason": null,
+ "no_sponsorship": true,
+ "jobs_page": "https://usaa.wd1.myworkdayjobs.com/USAAJOBSWD",
+ "jobs_spec": "wd:usaa/wd1/USAAJOBSWD",
+ "evidence": "Workday full board (216) re-read 2026-11-09: software roles are Mid Level/Intermediate (4 yrs, or 2+ yrs incl. mentoring) or senior. Software Engineer - Entry Level (opened 2026-10-27, ended 2026-10-31) is not on the board; page gone.",
+ "confidence": "high"
 }

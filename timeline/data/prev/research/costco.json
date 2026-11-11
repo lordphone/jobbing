@@ -1,16 +1,17 @@
 {
  "company": "Costco",
  "tier": 5,
+ "checked": "2026-11-09",
  "status": "no_program_found",
  "postings": [],
  "dropped": [],
  "last_cycle_opened": null,
- "last_cycle_basis": "no new-grad SWE posting found",
- "jobs_page": "https://careers.costco.com/jobs",
- "jobs_spec": null,
- "evidence": "careers.costco.com Jibe API (21,000 jobs) read in full 2026-11-02 by category and keyword (software, engineer, developer, new grad, data, machine learning): only warehouse, depot, fleet and analyst-1 roles. No software engineering or new-grad tech roles.",
- "confidence": "high",
- "checked": "2026-11-02",
+ "last_cycle_basis": "no last-cycle new-grad SWE posting found",
  "excluded_reason": null,
- "no_sponsorship": false
+ "no_sponsorship": false,
+ "jobs_page": "https://phf.tbe.taleo.net/phf02/ats/careers/v2/jobSearch?act=redirectCwsV2&cws=41&org=COSTCO",
+ "jobs_spec": null,
+ "evidence": "2026-11-09 read Costco's IT Taleo board (39 reqs, all pages) and careers.costco.com Jibe: IT roles are CDS interns, Costco Travel DevOps/QA, Lead SWE, Manager, and Software Engineer - Message Queuing (5+ yrs). Jibe has only warehouse and depot roles. No entry SWE or new-grad track.",
+ "confidence": "medium",
+ "jobs_spec_basis": "Costco IT jobs sit on a separate Taleo board (careers.costco.com Jibe lists only warehouse and depot roles); no API spec"
 }

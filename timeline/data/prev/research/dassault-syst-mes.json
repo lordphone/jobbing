@@ -30,14 +30,20 @@
    "no_sponsorship": false
   }
  ],
- "dropped": [],
+ "dropped": [
+  {
+   "url": "https://www.3ds.com/careers/jobs/ai-software-developer-550730",
+   "reason": "gone: URL now 301-redirects away instead of rendering the posting"
+  }
+ ],
  "last_cycle_opened": null,
  "last_cycle_basis": "no tracker history; only a '2026 Graduate Development Program - Technical Sales' (sales track)",
- "excluded_reason": null,
- "no_sponsorship": false,
  "jobs_page": "https://www.3ds.com/careers/jobs",
  "jobs_spec": null,
- "evidence": "Both posting pages re-read 2026-11-02 (HTTP 200, Apply shown, posted 10/27 and 10/20, Experience level 0 to 3 years). Borderline (Waltham asks 1-4 yrs), kept as earlier run counted them. Full job list not scanned (browser pane unavailable).",
+ "jobs_spec_basis": "3ds.com/careers/jobs has no jobs.py spec; search backend /apisearch/card_search_api lists the board",
+ "evidence": "Read both 3ds.com posting pages 2026-11-09 (server-rendered with Apply, via curl since the browser pane was full): Software Engineer 550016 Waltham posted 10/27 and Fluids AI Engineer 548989 Johnston posted 10/20, board level 0 to 3 years. 550730 now redirects. Did not re-page the full list.",
  "confidence": "medium",
- "checked": "2026-11-02"
+ "checked": "2026-11-09",
+ "excluded_reason": null,
+ "no_sponsorship": false
 }

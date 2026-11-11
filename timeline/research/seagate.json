@@ -1,12 +1,14 @@
 {
-  "checked": "2026-11-03",
+  "company": "Seagate",
+  "tier": 5,
+  "status": "open",
   "postings": [
     {
       "title": "Embedded Software Engineer (Master's Level, Early Career)",
       "url": "https://seagatecareers.com/job/Longmont-Embedded-Software-Engineer-%28Master&apos;s-Level%2C-Early-Career%29-CO-80501/1437729300/",
       "location": "Longmont, CO; Shakopee, MN",
       "opened": "2026-10-07",
-      "date_source": "page text (Posting Start Date)",
+      "date_source": "page text (Posting Start Date 10/7/26)",
       "deadline": null,
       "grad_window": null,
       "live_verified": "browser",
@@ -15,22 +17,15 @@
       "no_sponsorship": false
     }
   ],
-  "dropped": [
-    {
-      "url": "https://seagatecareers.com/job/Longmont-Embedded-Software-Engineer-I-CO-80501/1443157100/",
-      "reason": "gone: page 2026-11-02 returns an empty job template (no title or description) and the id is absent from the 303-job sitemap"
-    }
-  ],
+  "dropped": [],
   "last_cycle_opened": "2025-08-29",
   "last_cycle_basis": "tracker first seen 2025-08-29 (Firmware Engineer - Early Career, Longmont CO)",
   "excluded_reason": null,
   "no_sponsorship": false,
-  "confidence": "medium",
-  "company": "Seagate",
-  "tier": 5,
-  "status": "open",
   "jobs_page": "https://seagatecareers.com",
   "jobs_spec": null,
-  "evidence": "Sitemap and posting page fetched 2026-11-03: Master's Embedded SWE (Early Career, posted 10/7/26, Software Engineering org, C/C++) loads with Apply Now, no citizenship limit. Embedded SWE I (10/23/26) still gone (empty template, not in sitemap). Other US Early Career roles are non-software or senior.",
-  "jobs_spec_basis": "No API; seagatecareers.com sitemap lists all jobs and posting pages load by fetch"
+  "jobs_spec_basis": "No API; seagatecareers.com sitemap lists all jobs and posting pages load by fetch",
+  "evidence": "Sitemap (300+ jobs) and posting page fetched 2026-11-10: Master's Embedded SWE (Early Career, req 15175, posted 10/7/26) still loads with Apply Now, Longmont CO or Shakopee MN, no citizenship limit. Other US Early Career roles are wafer, equipment, facilities, development or senior; no other SWE. Bachelor's Embedded SWE is a Summer 2027 intern.",
+  "confidence": "medium",
+  "checked": "2026-11-10"
 }

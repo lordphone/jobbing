@@ -1,16 +1,17 @@
 {
   "company": "Tanius Technology",
   "tier": 4,
-  "checked": "2026-11-03",
   "status": "no_program_found",
-  "postings": [],
-  "dropped": [],
   "last_cycle_opened": null,
-  "last_cycle_basis": "none found",
-  "excluded_reason": null,
-  "no_sponsorship": false,
+  "last_cycle_basis": "None found",
   "jobs_page": "https://www.tanius.com/jobs",
   "jobs_spec": null,
-  "evidence": "Company site tanius.com/jobs (Wix) rendered in browser pane 2026-11-03 shows only empty 'Latest Job' and 'Opportunities' headings, no postings. No ATS board found. No entry-level SWE posting this cycle or last.",
-  "confidence": "medium"
+  "jobs_spec_basis": "tanius.com/jobs shows no postings and links to no ATS; gh:tanius exists (8, stale) but is not linked from the careers page, so not used as the board",
+  "evidence": "tanius.com/jobs read in browser 2026-11-10: no postings, no ATS link. Unlinked gh:tanius (8) has only trader/quant/software developer roles first seen 2019-2025 (Alamo CA), none this cycle.",
+  "confidence": "medium",
+  "checked": "2026-11-10",
+  "dropped": [],
+  "postings": [],
+  "no_sponsorship": false,
+  "excluded_reason": null
 }

@@ -1,16 +1,16 @@
 {
   "company": "EPAM Systems",
   "tier": 5,
-  "status": "unknown",
-  "postings": [],
-  "last_cycle_opened": null,
-  "last_cycle_basis": "none found; EPAM hires US juniors only occasionally",
-  "excluded_reason": null,
-  "no_sponsorship": false,
+  "status": "no_program_found",
+  "last_cycle_basis": "no tracker history found",
   "jobs_page": "https://careers.epam.com/en/jobs/united_states_of_america",
   "jobs_spec": null,
-  "evidence": "Careers site is JS-only; browser pane unavailable (tab cap) so postings could not be opened 2026-11-03. Prior browser read (11-02) found no junior US role, but search surfaced Junior Android Engineer and Junior Python AI Developer (Sunnyvale, CA; client roles, ~2 yrs max, hourly pay). Retry in browser.",
-  "confidence": "low",
+  "evidence": "EPAM careers search API (US facet, 134 jobs fetched of 234 reported, seniority field) read in browser 2026-11-10: Senior, Lead, Director, management only; sole Middle is a Mechatronics/Automation Specialist (Boulder). No entry-level SWE.",
+  "confidence": "high",
+  "postings": [],
   "dropped": [],
-  "checked": "2026-11-03"
+  "checked": "2026-11-10",
+  "last_cycle_opened": null,
+  "excluded_reason": null,
+  "no_sponsorship": false
 }

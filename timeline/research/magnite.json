@@ -1,17 +1,31 @@
 {
- "company": "Magnite",
- "tier": 4,
- "status": "not_yet",
- "postings": [],
- "last_cycle_opened": "2025-11-03",
- "last_cycle_basis": "tracker first seen 2025-11-03",
- "jobs_page": "https://osv-rubicon.wd5.myworkdayjobs.com/MagniteCareers",
- "jobs_spec": "wd:osv_rubicon/wd5/MagniteCareers",
- "jobs_spec_basis": "Workday CXS tenant is osv_rubicon (underscore); jobs.py spec with hyphen fails, API works with underscore",
- "evidence": "Workday CXS read in full (28) 2026-11-03 via curl (jobs.py board returned no response): US engineering roles are Engineer II (level II in title, 2-3+ yrs) left out, rest management/sales; Belfast and India engineers are non-US. No new-grad track.",
- "confidence": "medium",
- "checked": "2026-11-03",
- "dropped": [],
- "excluded_reason": null,
- "no_sponsorship": false
+  "company": "Magnite",
+  "tier": 4,
+  "status": "open",
+  "postings": [
+    {
+      "title": "Engineer I (Automation and Custom Applications)",
+      "url": "https://osv-rubicon.wd5.myworkdayjobs.com/MagniteCareers/job/New-York---New-York/Engineer-I_R-01440",
+      "location": "New York, NY",
+      "opened": "2026-11-05",
+      "date_source": "workday startDate",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "Title 'Engineer I'; requires '0-2 years of professional or internship experience in software development'; works under guidance of senior engineers",
+      "no_sponsorship": false
+    }
+  ],
+  "dropped": [],
+  "last_cycle_opened": "2025-11-03",
+  "last_cycle_basis": "tracker first seen 2025-11-03",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://osv-rubicon.wd5.myworkdayjobs.com/MagniteCareers",
+  "jobs_spec": "wd:osv_rubicon/wd5/MagniteCareers",
+  "jobs_spec_basis": "jobs.py board returned no response; Workday CXS API works with tenant osv_rubicon (29 postings read directly)",
+  "evidence": "Workday CXS list read directly 2026-11-10 (23 postings; jobs.py board gets no response): Engineer I New York still listed (0-2 yrs, started 2026-11-05), counted. Engineer II roles carry a higher level in title and are left out; rest sales, marketing, management or India.",
+  "confidence": "medium",
+  "checked": "2026-11-10"
 }

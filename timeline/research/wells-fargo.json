@@ -1,16 +1,21 @@
 {
  "company": "Wells Fargo",
  "tier": 5,
- "status": "not_yet",
+ "status": "closed",
+ "postings": [],
  "last_cycle_opened": "2026-01-14",
- "last_cycle_basis": "tracker history: Engineering Associate postings (Chandler AZ / Irving TX) first seen 2026-01-14, more Mar-May 2026; Technology Analyst Development Program SWE (London only) 2025-10-29",
+ "last_cycle_basis": "tracker history: Engineering Associate postings (Chandler AZ / Irving TX) first seen 2026-01-14; Technology Analyst Development Program SWE (London) 2025-10-29",
  "jobs_page": "https://wf.wd1.myworkdayjobs.com/WellsFargoJobs",
  "jobs_spec": "wd:wf/wd1/WellsFargoJobs",
- "evidence": "Workday full board (1549) read 2026-11-03: US engineering titles are Lead/Senior/Principal; only entry-ish Infrastructure Engineer - Data Center (not SWE). Only 2027 tech roles are summer internships. Engineering Associate SWE roles (Jan-Mar 2026) are last cycle and off board; none this cycle seen, so not_yet (prior run said closed).",
+ "evidence": "2026-11-10 Workday CXS keyword searches (software engineer, developer, technology, early career): US software roles are Lead/Senior/Manager only. Earlier Java Software Engineer R-586193 (posted 2026-11-06) now CLOSED on the API. Board listing is capped, so searched by keyword.",
  "confidence": "medium",
- "checked": "2026-11-03",
- "dropped": [],
- "postings": [],
+ "checked": "2026-11-10",
+ "dropped": [
+  {
+   "url": "https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/IRVING-TX/Software-Engineer_R-586193-1",
+   "reason": "gone: jobs.py detail says CLOSED (Workday canApply false / req taken down) on 2026-11-10"
+  }
+ ],
  "excluded_reason": null,
  "no_sponsorship": false
 }

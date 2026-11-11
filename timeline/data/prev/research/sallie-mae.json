@@ -1,44 +1,43 @@
 {
- "company": "Sallie Mae (SLM Corporation)",
- "tier": 5,
- "checked": "2026-11-02",
- "status": "open",
- "postings": [
-  {
-   "title": "Engineer I",
-   "url": "https://sallie-mae.wd5.myworkdayjobs.com/en-US/Careers/job/Newark-DE/Engineer-I_R26_000505",
-   "location": "Newark, DE",
-   "opened": "2026-10-01",
-   "date_source": "page JSON-LD datePosted; listed in siteMap.xml; page JSON-LD datePosted now 2026-10-22, earlier recorded date kept",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "new-grad title",
-   "level_basis": "Engineer I; bachelor's in CS preferred; 1-2 yrs preferred, minimum is basic understanding of software development",
-   "no_sponsorship": false
-  },
-  {
-   "title": "Engineer I",
-   "url": "https://sallie-mae.wd5.myworkdayjobs.com/Careers/job/Indianapolis-IN/Engineer-I_R26_000476",
-   "location": "Indianapolis, IN",
-   "opened": "2026-10-19",
-   "date_source": "page JSON-LD datePosted; listed in siteMap.xml; page JSON-LD datePosted now 2026-10-22, earlier recorded date kept",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "new-grad title",
-   "level_basis": "Engineer I; software design/development; bachelor's in CS; 1-2 years listed",
-   "no_sponsorship": false
-  }
- ],
- "dropped": [],
- "last_cycle_opened": null,
- "last_cycle_basis": "No last-cycle SWE posting found; board shows Analytics and Lines of Defense Early Career Development Programs (Newark DE), not engineering.",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://sallie-mae.wd5.myworkdayjobs.com/Careers",
- "jobs_spec": null,
- "jobs_spec_basis": "Workday cxs search returns 422 for sallie-mae/Careers; read the board from siteMap.xml instead",
- "evidence": "No API. 2026-11-02: siteMap.xml (28 jobs) still lists both Engineer I reqs (Newark DE R26_000505, Indianapolis IN R26_000476) and the Newark page loads with 1-2 yrs software engineering. Engineer III and Solution Architect are senior; interns not counted.",
- "confidence": "medium"
+  "company": "Sallie Mae (SLM Corporation)",
+  "tier": 5,
+  "checked": "2026-11-09",
+  "status": "open",
+  "postings": [
+    {
+      "title": "Engineer I",
+      "url": "https://sallie-mae.wd5.myworkdayjobs.com/en-US/Careers/job/Newark-DE/Engineer-I_R26_000505",
+      "location": "Newark, DE",
+      "opened": "2026-10-01",
+      "date_source": "page JSON-LD datePosted; earlier recorded date kept",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "browser",
+      "level": "new-grad title",
+      "level_basis": "Engineer I; bachelor's in CS; \"1-2 years of experience in software engineering\"",
+      "no_sponsorship": false
+    },
+    {
+      "title": "Engineer I",
+      "url": "https://sallie-mae.wd5.myworkdayjobs.com/Careers/job/Indianapolis-IN/Engineer-I_R26_000476",
+      "location": "Indianapolis, IN",
+      "opened": "2026-10-19",
+      "date_source": "page JSON-LD datePosted; earlier recorded date kept",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "browser",
+      "level": "new-grad title",
+      "level_basis": "Engineer I \"intended for an early-career engineer\"; bachelor's in CS; \"1-2 years of experience\"",
+      "no_sponsorship": false
+    }
+  ],
+  "dropped": [],
+  "last_cycle_opened": null,
+  "last_cycle_basis": "No last-cycle SWE posting found; board shows Analytics and Lines of Defense Early Career Development Programs (Newark DE), not engineering.",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://sallie-mae.wd5.myworkdayjobs.com/Careers",
+  "jobs_spec": null,
+  "evidence": "No API. 2026-11-09: Workday siteMap.xml (26 jobs) lists both Engineer I reqs; both pages fetched with JSON-LD datePosted 2026-10-22 and 1-2 years software engineering listed. Engineer II (Private Credit Ops), Engineer III senior; interns not counted.",
+  "confidence": "high"
 }

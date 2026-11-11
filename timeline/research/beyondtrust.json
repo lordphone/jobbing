@@ -1,21 +1,22 @@
 {
- "company": "BeyondTrust",
- "tier": 5,
- "checked": "2026-11-03",
- "status": "closed",
- "postings": [],
- "dropped": [
-  {
-   "url": "https://job-boards.greenhouse.io/beyondtrust/jobs/8300876",
-   "reason": "gone: Associate Data Engineer (first published 2026-10-23) redirects to the board error page and is not on the 43-posting Greenhouse board 2026-11-02"
-  }
- ],
- "last_cycle_opened": null,
- "last_cycle_basis": "no new-grad tracker history found",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://job-boards.greenhouse.io/beyondtrust",
- "jobs_spec": "gh:beyondtrust",
- "evidence": "gh:beyondtrust full board (41) read 2026-11-03: Associate Data Engineer (8300876) still gone (redirects to board error, API 404). Remaining US SDE posts ask technical leadership; SRE and Cloud Network need 3-5 yrs; rest senior.",
- "confidence": "medium"
+  "company": "BeyondTrust",
+  "tier": 5,
+  "status": "closed",
+  "postings": [],
+  "dropped": [
+    {
+      "url": "https://job-boards.greenhouse.io/beyondtrust/jobs/8300876",
+      "reason": "gone: Greenhouse API returns 404 and the posting is not on the full board (38)"
+    }
+  ],
+  "last_cycle_opened": null,
+  "last_cycle_basis": "jobs.py history: only a 2024 SDE (Canada)",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://job-boards.greenhouse.io/beyondtrust",
+  "jobs_spec": "gh:beyondtrust",
+  "evidence": "Greenhouse full board (35) read 2026-11-10: Associate Data Engineer (8300876, tracker first seen 2026-10-23) is gone (API 404). Remaining US Software Development Engineer asks for technical leadership in system design; SRE and Cloud Network need more experience; rest senior/staff.",
+  "confidence": "medium",
+  "checked": "2026-11-10",
+  "slug": "beyondtrust"
 }

@@ -1,7 +1,7 @@
 {
   "company": "iManage",
   "tier": 4,
-  "checked": "2026-11-02",
+  "checked": "2026-11-09",
   "status": "open",
   "postings": [
     {
@@ -23,11 +23,11 @@
       "location": "Chicago, IL",
       "opened": "2026-10-23",
       "date_source": "page text (JSON-LD datePosted)",
-      "deadline": null,
+      "deadline": "at least 2027-01-21",
       "grad_window": null,
       "live_verified": "browser",
       "level": "unlabeled",
-      "level_basis": "requires 'A master's degree or higher' and '1-2 years of experience developing autonomous agents or agentic AI solutions'; IC role, no lead or mentoring duties; $130,000-$180,000",
+      "level_basis": "requires 'A master’s degree or higher' and '1-2 years of experience developing autonomous agents or agentic AI solutions'; IC role, no lead or mentoring duties; $130,000-$180,000",
       "no_sponsorship": false
     }
   ],
@@ -38,7 +38,7 @@
   "no_sponsorship": false,
   "jobs_page": "https://imanagecom.applytojob.com/apply/jobs/",
   "jobs_spec": null,
-  "jobs_spec_basis": "careers page embeds imanagecom.applytojob.com (JazzHR); no API spec",
-  "evidence": "JazzHR list and pages fetched 2026-11-02: AI Integration Engineer (1-2 yrs, master's, posted 2026-10-23, JSON-LD valid to 2027-01-21) listed with Apply. Applied AI Engineer (New or Recent Grad) page live with full description (grads Dec 2026 or May 2027, 0-2 yrs) though absent from the list, so counted. Test Automation SWE needs 2+ yrs testing, left out.",
-  "confidence": "medium"
+  "evidence": "JazzHR list and both pages fetched 2026-11-09. Applied AI Engineer (New or Recent Grad) page live (200) with description and form, Chicago, but not in the job list (unlisted); kept as before. AI Integration Engineer listed and live. Other engineering roles senior/principal or test.",
+  "confidence": "medium",
+  "slug": "imanage"
 }

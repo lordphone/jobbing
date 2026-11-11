@@ -1,17 +1,21 @@
 {
- "company": "Etsy",
- "tier": 4,
- "status": "closed",
- "postings": [],
- "dropped": [],
- "last_cycle_opened": "2025-12-01",
- "last_cycle_basis": "tracker first seen: Software Engineer 1 - Machine Learning, Brooklyn (2025-12-01); Software Engineer 1 - Core Data 2026-01-07",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://etsy.wd5.myworkdayjobs.com/Etsy_Careers",
- "jobs_spec": "wd:etsy/wd5/Etsy_Careers",
- "evidence": "Workday board (75, full) 2026-11-02: Software Engineer I, Marketplace Makers (JR6037-1) still absent. Remaining engineering roles are Senior, Staff or II; Search Ads MLE posting hires Senior and Staff levels.",
- "confidence": "high",
- "checked": "2026-11-02",
- "jobs_spec_basis": "saved board confirmed; board read 2026-11-02"
+  "company": "Etsy",
+  "tier": 4,
+  "status": "closed",
+  "postings": [],
+  "dropped": [
+    {
+      "url": "https://etsy.wd5.myworkdayjobs.com/Etsy_Careers/job/Brooklyn-New-York/Software-Engineer-I--Marketplace-Makers_JR6037-1",
+      "reason": "gone: not on the full Workday board (68) and absent from a 'Software Engineer I' search; direct posting API returns 403"
+    }
+  ],
+  "last_cycle_opened": "2025-12-01",
+  "last_cycle_basis": "tracker first-seen 2025-12-01 (Software Engineer I)",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://etsy.wd5.myworkdayjobs.com/Etsy_Careers",
+  "jobs_spec": "wd:etsy/wd5/Etsy_Careers",
+  "evidence": "Workday full board (68) read 2026-11-09. Software Engineer I Marketplace Makers (JR6037-1, seen 2026-10-20) is gone from the board. Remaining engineering roles are Senior, Staff, II, or the ML Engineer posting that says hiring at Senior and Staff levels. Closed.",
+  "confidence": "medium",
+  "checked": "2026-11-09"
 }

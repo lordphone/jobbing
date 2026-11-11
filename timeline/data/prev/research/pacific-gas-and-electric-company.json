@@ -1,16 +1,16 @@
 {
  "company": "Pacific Gas and Electric Company (PG&E)",
  "tier": 5,
- "checked": "2026-11-02",
  "status": "not_yet",
  "postings": [],
- "dropped": [],
  "last_cycle_opened": "2025-11-12",
  "last_cycle_basis": "tracker first seen 2025-11-12: 'AI and Automation Programmer Analyst - Associate - SAP S/4HANA Implementation' (no longer active)",
  "excluded_reason": null,
  "no_sponsorship": false,
  "jobs_page": "https://jobs.pge.com/search-jobs",
  "jobs_spec": null,
- "evidence": "jobs.pge.com keyword searches (software engineer/developer, programmer analyst, associate, data scientist, ML, early career) read over HTTP 2026-11-02: no entry-level software role. Data Platform Engineer (2 yrs infra ops) not counted; ERDP is hydro engineering. Last cycle had an associate programmer analyst role.",
- "confidence": "medium"
+ "evidence": "jobs.pge.com keyword searches (software engineer, developer, data scientist, machine learning, data engineer, programmer analyst, early career, associate engineer) read 2026-11-09 over HTTP: only Data Platform Engineer and Storage Platform Engineer (Oakland, each require 2 yrs infra/sysadmin/DBA experience), infrastructure roles left out; Associate ATS Engineer is electrical. No entry-level software role.",
+ "confidence": "medium",
+ "checked": "2026-11-09",
+ "dropped": []
 }

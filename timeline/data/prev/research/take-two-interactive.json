@@ -1,17 +1,22 @@
 {
- "company": "Take-Two Interactive",
- "tier": 4,
- "checked": "2026-11-02",
- "status": "closed",
- "postings": [],
- "dropped": [],
- "last_cycle_opened": "2025-09-03",
- "last_cycle_basis": "tracker first seen: US Engineering Graduate Program, 2K Greenhouse",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://job-boards.greenhouse.io/2kearlycareers",
- "jobs_spec": "gh:2kearlycareers",
- "evidence": "gh:2kearlycareers lists 0 postings 2026-11-02. 2027 Engineering Graduate Program (7992140003, first seen 2026-10-05) is off the board and its page redirects to the board with error=true, so closed. gh:2k (93) has only 3+ yr or senior engineering roles.",
- "confidence": "medium",
- "jobs_spec_basis": "2K Early Careers board is where Take-Two (2K) posts its graduate program; 2K label of Take-Two; kept"
+  "company": "Take-Two Interactive",
+  "tier": 4,
+  "status": "closed",
+  "last_cycle_opened": "2025-09-03",
+  "last_cycle_basis": "tracker history: Engineering Graduate Program, Novato CA, first seen 2025-09-03",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://job-boards.greenhouse.io/2kearlycareers",
+  "jobs_spec": "gh:2kearlycareers",
+  "jobs_spec_basis": "careers page links to gh:2kearlycareers (0 postings), gh:taketwo and gh:2k checked",
+  "evidence": "gh:2kearlycareers lists 0 postings 2026-11-09; the 2027 Engineering Graduate Program (7992140003) is NOT ON THE BOARD and its page redirects to the board with an error, so it is gone. gh:taketwo (34) and gh:2k (85) have only 3+ yr, senior or DevOps roles.",
+  "confidence": "high",
+  "checked": "2026-11-09",
+  "dropped": [
+    {
+      "url": "https://job-boards.greenhouse.io/2kearlycareers/jobs/7992140003",
+      "reason": "gone: board lists 0 postings, API says not on board, browser redirects to the board with error=true"
+    }
+  ],
+  "postings": []
 }

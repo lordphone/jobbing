@@ -1,7 +1,6 @@
 {
  "company": "The Voleon Group",
  "tier": 2,
- "checked": "2026-11-03",
  "status": "open",
  "postings": [
   {
@@ -14,17 +13,18 @@
    "grad_window": "Graduating class of 2027",
    "live_verified": "api",
    "level": "new-grad title",
-   "level_basis": "Title \"University Hire 2027\"; \"Graduating class of 2027\"",
+   "level_basis": null,
    "no_sponsorship": false
   }
  ],
- "dropped": [],
  "last_cycle_opened": "2025-10-30",
- "last_cycle_basis": "tracker first seen: Software Engineer - University Hire 2026 (Berkeley) 2025-10-30",
- "excluded_reason": null,
- "no_sponsorship": false,
+ "last_cycle_basis": "tracker first seen 2025-10-30 (Voleon University Hire SWE)",
  "jobs_page": "https://jobs.ashbyhq.com/voleon",
  "jobs_spec": "ashby:voleon",
- "evidence": "ashby:voleon full board (65) 2026-11-03: Software Engineer - University Hire 2027 (published 2026-08-25, class of 2027, Berkeley and NYC) live via API; requires US work authorization only. Other SWE roles are Senior/Staff or unlabeled mid-level (Platform Team, Data Infrastructure, SRE) needing 2-3+ years.",
- "confidence": "high"
+ "evidence": "2026-11-10: ashby:voleon full board (62) read; University Hire 2027 SWE (Berkeley, NYC) live via API, requires US work authorization, no sponsorship statement. Other SWE roles need 3+ yrs; SRE is ops, left out.",
+ "confidence": "high",
+ "dropped": [],
+ "no_sponsorship": false,
+ "excluded_reason": null,
+ "checked": "2026-11-10"
 }

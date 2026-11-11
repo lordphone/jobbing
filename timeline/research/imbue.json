@@ -1,17 +1,31 @@
 {
-  "company": "Imbue",
-  "tier": 4,
-  "status": "no_program_found",
-  "last_cycle_basis": "none found",
-  "jobs_page": "https://job-boards.greenhouse.io/imbue",
-  "jobs_spec": "gh:imbue",
-  "evidence": "gh:imbue full board (2) read 2026-11-03: User Success Manager and Product Engineer (SF, first published 2025-07-25, no years or entry-level wording, founder-minded, not counted). No new-grad track.",
-  "confidence": "high",
-  "checked": "2026-11-03",
-  "dropped": [],
-  "excluded_reason": null,
-  "no_sponsorship": false,
-  "postings": [],
-  "last_cycle_opened": null,
-  "jobs_spec_basis": "saved board confirmed; gh:imbue full coverage"
+ "company": "Imbue",
+ "tier": 4,
+ "checked": "2026-11-10",
+ "status": "open",
+ "postings": [
+  {
+   "title": "Software Engineer (New Grad)",
+   "url": "https://job-boards.greenhouse.io/imbueunlisted/jobs/4404628009",
+   "location": "San Francisco, CA",
+   "opened": "2026-09-11",
+   "date_source": "greenhouse first_published",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "api",
+   "level": "new-grad title",
+   "level_basis": "title Software Engineer (New Grad); 'looking for recent graduates'; $150,000-$165,000",
+   "no_sponsorship": false
+  }
+ ],
+ "dropped": [],
+ "last_cycle_opened": null,
+ "last_cycle_basis": "tracker first seen 2026-09-11 (this cycle); nothing earlier",
+ "excluded_reason": null,
+ "no_sponsorship": false,
+ "jobs_page": "https://imbue.com/careers/",
+ "jobs_spec": "gh:imbue",
+ "evidence": "gh:imbue has 2 postings, none new-grad. Imbue's own gh:imbueunlisted board (3, full) re-read 2026-11-10 still lists Software Engineer (New Grad), SF, first published 2026-09-11, page 200, live via API; same as 2026-11-09. Careers page links only gh:imbue; New Grad posting sits on unlisted gh:imbueunlisted.",
+ "confidence": "medium",
+ "jobs_spec_basis": "careers page links only gh:imbue; New Grad posting sits on unlisted gh:imbueunlisted"
 }

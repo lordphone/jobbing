@@ -1,35 +1,21 @@
 {
- "checked": "2026-11-03",
- "postings": [
-  {
-   "title": "Engineer I-Software",
-   "url": "https://microchiphr.wd5.myworkdayjobs.com/external/job/Canada---Toronto---67-Yonge-Street-10th-Floor/Engineer-I-Software_R3783-26",
-   "location": "Toronto, ON, Canada",
-   "opened": "2026-11-03",
-   "date_source": "workday startDate (Posted Today)",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "new-grad title",
-   "level_basis": "Engineer I title; minimum qualifications are a bachelor's in CS/EE and C++/algorithms, no years asked",
-   "no_sponsorship": false
-  }
- ],
- "dropped": [
-  {
-   "url": "https://microchiphr.wd5.myworkdayjobs.com/external/job/TX---Houston---Compaq-Center-Dr/Engineer-I-Software-Development_R3961-26",
-   "reason": "gone: absent from the full board list and the posting API returns 403 while live postings return 200"
-  }
- ],
- "excluded_reason": null,
- "no_sponsorship": false,
- "last_cycle_opened": "2025-10-17",
- "last_cycle_basis": "tracker first seen: Engineer I - Software (FPGA Place and Route), San Jose CA 2025-10-17",
- "company": "Microchip Technology",
- "tier": 5,
- "status": "open",
- "jobs_page": "https://microchiphr.wd5.myworkdayjobs.com/external",
- "jobs_spec": "wd:microchiphr/wd5/external",
- "evidence": "Workday full board (525) read 2026-11-03: new Engineer I-Software (Toronto FPGA timing software, R3783-26) posted today, live via API; opened as 'existing vacancy'. Houston Engineer I-Software Development stays gone. US Engineer I roles are test, quality, product (hardware); Santa Rosa/San Jose software roles are staff level.",
- "confidence": "medium"
+  "company": "Microchip Technology",
+  "tier": 5,
+  "checked": "2026-11-10",
+  "status": "closed",
+  "postings": [],
+  "dropped": [
+    {
+      "url": "https://microchiphr.wd5.myworkdayjobs.com/external/job/CA---San-Jose---3850-N-First-St/Engineer-I---Software_R4657-26",
+      "reason": "gone: jobs.py detail says CLOSED (Workday permission denied) on 2026-11-10"
+    }
+  ],
+  "last_cycle_opened": "2025-10-17",
+  "last_cycle_basis": "tracker first seen: Engineer I - Software (FPGA Place and Route), San Jose CA 2025-10-17",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://microchiphr.wd5.myworkdayjobs.com/external",
+  "jobs_spec": "wd:microchiphr/wd5/external",
+  "evidence": "Workday full board (501) read 2026-11-10: Engineer I - Software San Jose R4657-26 (opened 11-04) is CLOSED per detail. Remaining Engineer I roles are test/process/equipment/quality/hardware. Toronto Software Engineer R4603-26 asks 5+ yrs. Web GUI SWE 5+ yrs. This-cycle posting existed and is gone.",
+  "confidence": "medium"
 }

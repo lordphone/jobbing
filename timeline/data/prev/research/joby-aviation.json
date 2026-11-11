@@ -3,14 +3,14 @@
  "tier": 4,
  "status": "excluded",
  "postings": [],
- "dropped": [],
- "last_cycle_opened": null,
- "last_cycle_basis": "no new-grad SWE posting found",
  "excluded_reason": "us person / itar",
+ "last_cycle_basis": "no new-grad SWE posting found",
  "jobs_page": "https://careers-jobyaviation.icims.com/jobs/intro",
  "jobs_spec": null,
- "evidence": "iCIMS software keyword list (5 pages) fetched 2026-11-02: no entry-level SWE. The closest roles (Software Integration Engineer 5189, 2+ yrs; Autonomy UI Engineer 5398; GNC/flight research software) quote 'must qualify as a US Person as defined by 22 CFR' and 'US Person includes US Citizens, lawful permanent residents, refugees, or asylees'. Embedded SWE 5328 asks 3+ yrs or MS+1.",
+ "evidence": "2026-11-09: iCIMS list re-read over HTTP: no entry-labeled SWE. Software roles (Autonomy Embedded 5424, Autonomy UI 5398, Flight Research Navigation SWE 4828) quote 'candidate must qualify as a US Person' export-control requirement. Embedded SWE 5328 asks BS+3 yrs or MS+1 with architect duties, left out; rest senior.",
  "confidence": "medium",
- "checked": "2026-11-02",
- "no_sponsorship": false
+ "checked": "2026-11-09",
+ "dropped": [],
+ "no_sponsorship": false,
+ "last_cycle_opened": null
 }

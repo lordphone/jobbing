@@ -1,16 +1,17 @@
 {
- "postings": [],
- "dropped": [],
- "last_cycle_opened": null,
- "last_cycle_basis": "",
- "excluded_reason": null,
- "no_sponsorship": false,
- "checked": "2026-11-03",
  "company": "LMI",
  "tier": 5,
  "status": "no_program_found",
+ "postings": [],
+ "dropped": [],
+ "last_cycle_opened": null,
+ "last_cycle_basis": "none found; no tracker history",
+ "excluded_reason": null,
+ "no_sponsorship": false,
  "jobs_page": "https://careers-lmi.icims.com/jobs/search",
  "jobs_spec": null,
- "evidence": "iCIMS search read via HTTP 2026-11-03 (keywords software, engineer, developer, entry, junior, graduate): engineering roles need clearance or ask 5-10+ yrs (Full Stack 6+, Software Developer 7+, Platform 7-10, Data Engineer 5+). No entry-level SWE or new-grad program.",
- "confidence": "medium"
+ "jobs_spec_basis": "iCIMS board, no API spec; list read over HTTP",
+ "evidence": "iCIMS list (219 jobs) re-read via HTTP 2026-11-10: software and data roles need clearance or US citizenship, or ask 5-10+ yrs or are Lead/Senior/Staff. Spot-checked Platform, Full Stack, AI Full-Stack, FDE, Data Engineer postings. No entry-level SWE.",
+ "confidence": "medium",
+ "checked": "2026-11-10"
 }

@@ -1,7 +1,6 @@
 {
  "company": "Huron",
  "tier": 5,
- "checked": "2026-11-03",
  "status": "open",
  "postings": [
   {
@@ -18,18 +17,14 @@
    "no_sponsorship": false
   }
  ],
- "dropped": [
-  {
-   "url": "https://huron.wd1.myworkdayjobs.com/huroncareers/job/Chicago---550-Van-Buren/Forward-Deployed-Engineer-Associate--AI-Capability-Center----2-Openings_JR-0016510-1",
-   "reason": "gone: not in Workday searches for engineer/developer/software/data 2026-11-03 and its job API lookup fails"
-  }
- ],
+ "dropped": [],
  "last_cycle_opened": null,
  "last_cycle_basis": "Tracker history shows only Associate data roles (Data Scientist - Associate 2025-12-23); no dated new-grad SWE program found.",
- "excluded_reason": null,
- "no_sponsorship": false,
  "jobs_page": "https://huron.wd1.myworkdayjobs.com/huroncareers",
  "jobs_spec": "wd:huron/wd1/huroncareers",
- "evidence": "Workday (283 postings, paged via API) read 2026-11-03: Data Platform Engineer (Associate, Chicago, start 2026-09-16) still live (canApply), kept since earlier run counted it. GenAI Engineer, Associate asks 2-4 yrs, left out. Other engineers India or senior.",
- "confidence": "medium"
+ "evidence": "2026-11-10 Workday full board (277) read: Data Platform Engineer (Associate, Chicago, asks 3+ yrs) still live via API, kept on Associate title. Other engineer roles are India-based, Senior Associate, Lead or senior. Borderline, so medium.",
+ "confidence": "medium",
+ "checked": "2026-11-10",
+ "excluded_reason": null,
+ "no_sponsorship": false
 }

@@ -6,7 +6,8 @@ or every company on the list with --all.
 
 Errors mean the company's research has to be rerun: no file, not written during this run (newer than the snapshot
 and dated between the snapshot's day and today, so a run that crosses midnight is fine), a status or field outside the skill's
-format, an open posting nobody opened, a flagged board with no jobs_spec_basis, or a posting from the previous file
+format, an open posting nobody opened, a flagged board with no jobs_spec_basis, evidence saying the browser pane was
+unavailable (the board went unread; a small rerun gets a tab), or a posting from the previous file
 (timeline/data/prev/research/, saved by changes.py snapshot) left out with no `dropped` entry.
 Warnings go in the report only: deadline, opened or location values outside the skill's format, and an opened date
 later than one an earlier run recorded for the same link (timeline/data/first_seen.json; merge.py keeps the earlier).
@@ -24,6 +25,8 @@ DATE = r'\d{4}-\d{2}-\d{2}'
 # "Member of Technical Staff" and MTS are entry level (What counts), so Staff after Technical / Assistant is fine
 HIGHER = re.compile(r'\b(II|III|IV|Senior|Sr\.?|Lead|Principal|Manager)\b|(?<!Technical )(?<!Assistant )\bStaff\b(?!/Analyst)')
 ENTRY = re.compile(r'\b(I|1|Entry|Junior|Jr\.?|New Grad|Graduate|Grad|Campus|Early Career|University|Associate|20\d\d)\b(?![- ]?Senior)', re.I)
+# the words agents write when the shared browser pane had no free tab (the workflow prompt asks for the first form)
+NO_PANE = re.compile(r'tab cap|no free tab|(browser pane|browser|pane) (was |is |were )?(unavailable|not available)', re.I)
 PREV = f'{DATA}/prev/research'
 SNAP = f'{DATA}/prev/status.csv'  # changes.py snapshot: the run's start
 START = os.path.getmtime(SNAP) if os.path.exists(SNAP) else 0
@@ -35,6 +38,8 @@ for f in glob.glob(f'{TIMELINE}/research/*.json'):
         files[os.path.splitext(os.path.basename(f))[0]] = json.load(open(f))
     except ValueError as e:
         files[os.path.splitext(os.path.basename(f))[0]] = e
+_c = f'{DATA}/carried.json'
+CARRIED = set(json.load(open(_c)).get('companies', {})) if os.path.exists(_c) and os.path.getmtime(_c) >= START else set()
 flags = json.load(open(f'{DATA}/source_flags.json')) if os.path.exists(f'{DATA}/source_flags.json') else {}
 if '--all' in sys.argv:
     scope = [(c['name'], slug(c['name'])) for c in load_companies()]
@@ -57,7 +62,9 @@ def check(name, slug):
         return [f'not valid JSON ({str(d)[:60]})'], []
     if d.get('company') != name:
         errors.append(f'company is {d.get("company")!r}, not the list name')
-    if not START_DAY <= str(d.get('checked')) <= TODAY.isoformat() or \
+    if name in CARRIED:  # worklist.py --skip-unchanged left it to stand: its board is as the last agent read it
+        pass
+    elif not START_DAY <= str(d.get('checked')) <= TODAY.isoformat() or \
             os.path.getmtime(f'{TIMELINE}/research/{slug}.json') < START:
         errors.append(f'not written in this run (checked {d.get("checked")}; the run started {START_DAY})')
     if d.get('tier') != tier_of.get(name):
@@ -68,6 +75,8 @@ def check(name, slug):
     for k in ('evidence', 'jobs_page'):
         if not text(d.get(k)):
             errors.append(f'{k} is empty or not text: {str(d.get(k))[:40]!r}')
+    if NO_PANE.search(str(d.get('evidence'))):
+        errors.append('evidence says the browser pane was unavailable, so the board was not read; rerun it')
     if status == 'excluded' and not text(d.get('excluded_reason')):
         errors.append('excluded with no excluded_reason')
     if name in flags and not text(d.get('jobs_spec_basis')):

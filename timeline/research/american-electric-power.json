@@ -1,21 +1,16 @@
 {
- "checked": "2026-11-03",
- "dropped": [
-  {
-   "url": "https://aep.wd1.myworkdayjobs.com/AEPCareerSite/job/New-Albany-OH/TSOE-Tools---Analytics-Engineer_R19939",
-   "reason": "gone: not on full board; API detail returns 403 permission denied while live postings return 200; deadline 2026-10-31 passed"
-  }
- ],
+ "checked": "2026-11-10",
+ "dropped": [],
  "postings": [],
- "no_sponsorship": false,
  "excluded_reason": null,
+ "no_sponsorship": false,
  "company": "American Electric Power",
  "tier": 5,
- "status": "closed",
+ "status": "no_program_found",
  "last_cycle_opened": null,
  "last_cycle_basis": "no tracker or company source found",
  "jobs_page": "https://aep.wd1.myworkdayjobs.com/AEPCareerSite",
  "jobs_spec": "wd:aep/wd1/AEPCareerSite",
- "evidence": "Workday board (264, full) read 2026-11-03: no software roles at entry level (power, civil, plant engineers, managers or interns). TSOE Tools & Analytics Engineer R19939 (end 2026-10-31) is still off the board and API detail denies it; browser hit a bot check, so closure rests on board plus passed deadline.",
- "confidence": "low"
+ "evidence": "Workday full board (255) read 2026-11-10: no entry-level software roles. TSOE Tools & Analytics Engineer and Transmission System Ops Modeling Engineer are ABET power-engineering new-grad roles, not SWE. Kafka Platform Engineer needs 7 years. Others senior, manager or intern.",
+ "confidence": "high"
 }
