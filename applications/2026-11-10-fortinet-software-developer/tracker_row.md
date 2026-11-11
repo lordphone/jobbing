@@ -1,0 +1,1 @@
+| 2026-11-10 | Fortinet | Software Developer | https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/22633 | draft | — | 2026-11-10-fortinet-software-developer | AI Engineer Intern | 22633; Burnaby; CAD $79–97K; AI cybersecurity (FortiGuard IoC); posted Apr 8 |

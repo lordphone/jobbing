@@ -1,0 +1,58 @@
+% Magnite — Engineer I (Automation and Custom Applications) — R-01440
+\documentclass[11pt, letterpaper]{article}
+\input{../../shared/preamble}
+\setlist*[itemize]{itemsep=0.7pt}
+
+\begin{document}
+
+\header{New York, NY}
+
+\section{Education}
+\edu{Carnegie Mellon University}{M.S.\ in Software Engineering \ $|$ \ GPA: 4.0 / 4.0}{Expected May 2027}{}
+Selected Coursework: Large Language Model Systems, Distributed Systems, Foundations of Software Engineering\\[1pt]
+\edu{University of Wisconsin--Madison}{B.S.\ in Computer Science \& B.S.\ in Computer Engineering \ $|$ \ GPA: 3.72 / 4.0}{May 2024}{}
+Selected Coursework: Large Language Models in Practice, Algorithms, Data Structure \& Programming III
+
+\section{Work Experience}
+\role{NewsBreak}{AI Engineer Intern}{May -- August 2026}{Mountain View, CA}
+\begin{itemize}
+  \item Built a personalized breaking-news alert pipeline (embeddings, LLM scoring, LLM duplicate check) as a Kubernetes CronJob; ran it in shadow on production traffic for 11 days before launch, cutting filler alerts from 34\% to 4\%, then shipped it with a cap of two alerts per user per day.
+  \item Developed an LLM search API with fixed RAG retrieval on the first question and a capped tool-calling agent on follow-ups ($\leq$3 hops, 5 tools); entity resolution got 20/20 logged queries right that used to return nothing.
+  \item Shipped \href{https://apps.apple.com/app/id6762649287}{SportsBreak} to the App Store as the team's primary iOS engineer and sole backend author; the app reached $\sim$6{,}000 installs and 1{,}119 peak daily active users.
+  \item Built the Python FastAPI / MongoDB backend from its first commit to 89 REST endpoints and 7 Kubernetes CronJobs on AWS EKS, with $\sim$1{,}450 offline tests gating every merge in CI (ruff, pyright, pytest).
+  \item Diagnosed a 65\% failure rate in another team's LLM pipeline, via Langfuse traces, as an unbounded reasoning loop hitting a 16{,}384-token ceiling, and sized a 2{,}048-token cap against p95 output of 1{,}197 tokens.
+  \item Introduced the team's Jira backlog unprompted, wrote 34 contract-first API specs and $\sim$10{,}000 lines of engineering docs, and onboarded the second engineer.
+\end{itemize}
+
+\vspace{1pt}
+\role{Haddee Education}{Engineering Lead}{June -- September 2025}{San Diego, CA}
+\begin{itemize}
+  \item Designed schemas and REST APIs for LangChain resume parsing, suggestions, and AI job matching.
+  \item Led an 8-intern team through Agile sprints to take a React, Next.js, FastAPI, and Supabase web app from 0$\to$1 and ship it on GCP App Engine; led PR reviews and mentored interns on Git workflows.
+\end{itemize}
+
+\vspace{1pt}
+\role{ZenAI --- MiraclePlus (Formerly YC China) F23}{Full Stack Developer}{September -- December 2023}{Beijing, China}
+\begin{itemize}
+  \item Engineered a VC-backed startup's LLM mock-interview web app from 0$\to$1 as the sole engineer in React, Next.js, Supabase, and PostgreSQL; worked with recruiters so AI scoring matched real hiring.
+  \item Ran fast iterations with clients and demoed the product until three 200--500-person companies signed contracts.
+\end{itemize}
+
+\section{Projects}
+\begin{itemize}
+  \item \textbf{\href{https://github.com/lordphone/jobbing}{jobbing}:} Orchestrated Claude Code skills, Sonnet sub-agents (20 companies each), and Python validators that track new-grad hiring at $\sim$1{,}900 companies, sending any agent whose research fails validation back for a rerun; other skills tailor a one-page resume per application from an experience bank (130+ logged) and fill application forms in a browser, submitting only after an explicit yes.
+  \item \textbf{codingplans:} Building a site that rates LLM coding plans; bought Z.AI, MiniMax, and Kimi plans and tested KV caching, long context, and needle-in-a-haystack to expose providers that cut caching or quantize models.
+  \item \textbf{OS coursework (UW--Madison):} Wrote a pthread quicksort in C with mutex-protected worker counts and condition-variable completion signaling, and contributed xv6 system-call entry points and a clone wrapper.
+\end{itemize}
+
+\section{Skills}
+\begin{tabularx}{\textwidth}{@{}l @{\hspace{7pt}} >{\raggedright\arraybackslash}X@{}}
+  \textbf{AI \& LLM} & LLM tool calling / agents, MCP (Model Context Protocol), RAG, LangChain, Langfuse \\[1pt]
+  \textbf{Languages} & Python, TypeScript, JavaScript, Java, SQL, Bash \\[1pt]
+  \textbf{Web \& Data} & React, Next.js, FastAPI, REST APIs, PostgreSQL, MongoDB, Supabase \\[1pt]
+  \textbf{Cloud \& DevOps} & AWS, Docker, Kubernetes (EKS), CronJobs, Linux, GitHub Actions, Jenkins \\[1pt]
+  \textbf{Tools} & Claude Code / AI coding tools, Git, Jira, pytest, Agile/Scrum \\[1pt]
+  \textbf{Certifications} & AWS Certified Solutions Architect -- Associate, AWS Certified Cloud Practitioner \\
+\end{tabularx}
+
+\end{document}

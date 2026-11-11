@@ -1,0 +1,1 @@
+| 2026-11-10 | HP | Software Systems Engineer - HP IQ | https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/San-Francisco-California-United-States-of-America/Software-Systems-Engineer---HP-IQ_UNI4815-1 | draft | — | 2026-11-10-hp-software-systems-engineer-hp-iq | Software Engineering Intern | UNI4815; SF; $109–143K; asks 1+ yrs embedded + C/C++; weak fit (embedded) |

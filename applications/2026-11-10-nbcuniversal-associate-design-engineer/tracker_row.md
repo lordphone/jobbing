@@ -1,0 +1,1 @@
+| 2026-11-10 | NBCUniversal | Associate Design Engineer | https://jobs.smartrecruiters.com/NBCUniversal3/744000160955954 | applied | — | 2026-11-10-nbcuniversal-associate-design-engineer | Full-Stack Engineer Intern | Peacock Design Engineering; NYC hybrid 4 days; $120–165K; asks 1+ yrs, portfolio, Figma/Adobe (not in inventory) |

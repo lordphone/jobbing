@@ -1,0 +1,1 @@
+| 2026-11-10 | Zynga (Take-Two Interactive) | Software Developer 1 | https://job-boards.greenhouse.io/zyngacareers/jobs/6240735004 | applied | 2026-11-11 | 2026-11-10-zynga-software-developer-1 | Full-Stack Engineer Intern | 6240735004; Ad Tech, Toronto; CA$73.9–109.4K; asks 1–2 yrs Java or C#/C++ |

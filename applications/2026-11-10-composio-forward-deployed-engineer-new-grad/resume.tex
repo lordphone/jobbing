@@ -1,0 +1,57 @@
+% Composio — Forward Deployed Engineer (New Grad)
+\documentclass[11pt, letterpaper]{article}
+\input{../../shared/preamble}
+\setlist*[itemize]{itemsep=0.7pt}
+
+\begin{document}
+
+\header{Mountain View, CA}
+
+\section{Education}
+\edu{Carnegie Mellon University}{M.S.\ in Software Engineering \ $|$ \ GPA: 4.0 / 4.0}{Expected May 2027}{}
+Selected Coursework: Distributed Systems, Large Language Model Systems, Foundations of Software Engineering\\[1pt]
+\edu{University of Wisconsin--Madison}{B.S.\ in Computer Science \& B.S.\ in Computer Engineering \ $|$ \ GPA: 3.72 / 4.0}{May 2024}{}
+Selected Coursework: Operating Systems, Computer Architecture, Algorithms
+
+\section{Work Experience}
+\role{NewsBreak}{Engineering Intern}{May -- August 2026}{Mountain View, CA}
+\begin{itemize}
+  \item Shipped \href{https://apps.apple.com/app/id6762649287}{SportsBreak} to the App Store as the team's primary iOS engineer and sole backend author; the app reached $\sim$6{,}000 installs and 1{,}119 peak daily active users.
+  \item Stood up the FastAPI backend on production EKS on day 3 with Helm and Jenkins, then diagnosed a DNS, TLS, and admission-policy chain that blocked iOS clients on public networks and drove a public-domain fix.
+  \item Found a stale ArgoCD app pinned to v0.1.0 with prune and self-heal on that would have wiped Jenkins deploys, and added a ruff / pyright / pytest gate after two tests had sat red on main.
+  \item Root-caused a 65\% failure rate in another team's LLM workers via Langfuse traces and a Helm env value shadowing the code default; one stalled Redis Streams read killed a whole asyncio batch.
+  \item Fixed a 5-day silent CronJob outage (non-terminal ImagePullBackOff under Forbid concurrency) with paired job and scheduler deadlines, and set up Prometheus metrics and Grafana dashboards for the backend.
+  \item Migrated nine third-party integrations server-side so the iOS binary ships zero third-party API credentials, and audited two closed security tickets against the code, reopening both with evidence.
+\end{itemize}
+
+\vspace{1pt}
+\role{Haddee Education}{Engineering Lead}{June -- September 2025}{San Diego, CA}
+\begin{itemize}
+  \item Led an 8-intern team through Agile sprints to ship a React, Next.js, FastAPI, and Supabase MVP on GCP App Engine; broke down user stories, led PR reviews, and mentored interns on Git workflows.
+  \item Designed the database schemas and REST APIs for LangChain LLM features (resume parsing, improvement suggestions, and AI job matching).
+\end{itemize}
+
+\vspace{1pt}
+\role{ZenAI --- MiraclePlus (Formerly YC China) F23}{Full Stack Developer}{September -- December 2023}{Beijing, China}
+\begin{itemize}
+  \item Built a VC-backed startup's LLM mock-interview web app from 0$\to$1 as the sole engineer (React, Next.js, Supabase, PostgreSQL); owned auth, session state, and database interactions, and iterated with clients until three 200--500-person companies signed contracts.
+\end{itemize}
+
+\section{Skills}
+\begin{tabularx}{\textwidth}{@{}l @{\hspace{7pt}} >{\raggedright\arraybackslash}X@{}}
+  \textbf{Cloud \& Infra} & Kubernetes (EKS), Helm, kubectl, ArgoCD, Docker, Jenkins, GitHub Actions, CI/CD, AWS \\[1pt]
+  \textbf{Systems} & Linux, Bash, NGINX, GCP, Prometheus, Grafana, PostgreSQL, MongoDB, Redis Streams \\[1pt]
+  \textbf{Languages} & Python, Go, SQL, TypeScript, JavaScript, Swift, C \\[1pt]
+  \textbf{AI \& Backend} & MCP, LLM tool calling / agents, RAG, Langfuse, Claude Code / AI coding tools, asyncio \\[1pt]
+  \textbf{Certifications} & AWS Certified Solutions Architect -- Associate, AWS Certified Cloud Practitioner \\
+\end{tabularx}
+
+\section{Projects}
+\begin{itemize}
+  \item \textbf{\href{https://github.com/lordphone/jobbing}{jobbing}:} Built a job-search system from Claude Code skills, Sonnet sub-agents, and Python validators that tracks new-grad hiring at $\sim$1{,}900 companies and reruns any agent whose output fails validation; the form-filling agent never types passwords and submits only after explicit human approval.
+  \item \textbf{codingplans:} Building a site that rates LLM coding plans; bought Z.AI, MiniMax, and Kimi plans and ran KV-cache, long-context, and needle-in-a-haystack tests to expose providers that cut caching.
+  \item \textbf{OS coursework (UW--Madison):} Wrote a pthread quicksort in C with mutex-protected worker counts and condition-variable completion signaling, and contributed xv6 system-call entry points and a clone wrapper.
+  \item \textbf{Wisconsin Autonomous:} Integrated wheel-speed encoders with voltage-to-frequency converters on the competition rover and streamed real-time data to the onboard NVIDIA Jetson.
+\end{itemize}
+
+\end{document}

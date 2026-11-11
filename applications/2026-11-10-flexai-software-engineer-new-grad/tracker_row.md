@@ -1,0 +1,1 @@
+| 2026-11-10 | FlexAI | Software Engineer, New Grad | https://ats.rippling.com/flexai/jobs/93ada67c-8527-427c-b2f6-4a5557b00674 | draft | — | 2026-11-10-flexai-software-engineer-new-grad | Backend Engineer Intern | San Jose on-site 5 days; $100–150K; posted 2026-04-02; form asks sponsorship now or future |

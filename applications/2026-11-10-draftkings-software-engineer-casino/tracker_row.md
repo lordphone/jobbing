@@ -1,0 +1,1 @@
+| 2026-11-10 | DraftKings | Software Engineer, Casino | https://draftkings.wd1.myworkdayjobs.com/Campus_Career_Portal/job/Remote---Canada/Software-Engineer--Casino_JR15319-1 | draft | — | 2026-11-10-draftkings-software-engineer-casino | Full-Stack Engineer Intern | JR15319; Remote Canada; asks 1 yr C#/.NET, React, TypeScript; gaming license may be required |

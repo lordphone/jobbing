@@ -7,6 +7,7 @@
 - linkedin: https://www.linkedin.com/in/lordphone-wen
 - github: https://github.com/lordphone
 - work authorization: Canadian citizen on an F-1 student visa; can work in the U.S. on OPT or TN
+- citizenship: Canadian only, born in Canada. Never held PRC, Hong Kong, Macau or any other citizenship or permanent residency (export-control / designated-country questions: "None of these"; country of birth: Canada)
 
 ## Personal (for written answers, not the resume)
 
@@ -16,24 +17,29 @@
 - at NewsBreak, mostly directed and reviewed AI coding agents; in each planning session with the agent, discusses the design and reviews for clean, scalable code
 - hosts a group of CMU badminton players every weekend
 
-## Application forms (EEO and standard questions)
+## Application forms (facts for form questions)
+
+How to answer and when to submit live in `.agents/skills/submit-application/SKILL.md`. This section holds only facts and his preferences.
 
 - gender: male
+- gender identity: cisgender (transgender: No)
+- sexual orientation: straight / heterosexual
 - race / ethnicity: East Asian → pick "Asian (Not Hispanic or Latino)"; not Hispanic or Latino
 - veteran status: not a protected veteran
 - disability: no
 - pronouns: He/Him
+- AI familiarity self-rating: expert (top option)
 - work authorization: authorized to work in the US and in Canada
 - sponsorship (now or future): No by default, because OPT and TN are not strictly sponsorship. Yes only if the JD or form explicitly counts TN as sponsorship; a form that counts only OPT as sponsorship is still No
 - earliest start date: May 15, 2027
 - relocation: willing to relocate anywhere
-- salary expectation: a number high in the JD's posted range (around the 85th–90th percentile, not the very top; e.g. $140,000 for $65–150K); if no range is posted, ask
-- screening questions: answer so he is not disqualified (his rule, 2026-10-29). FINRA registration: No. Ever terminated or suspended: No. Related to a company employee: No. Bound by a non-compete or restrictive covenant: No. Able to work overtime: Yes. Can perform essential functions: Yes. Legal age to work: Yes. Other languages: Yes (Mandarin). Professional certifications: Yes (AWS)
-- work authorization questions are answered truthfully, never as citizen / permanent resident
-- consent / biometric / terms checkboxes: tick them for him (his rule, 2026-11-04)
-- consent to record / transcribe interviews: Yes, always (his rule, 2026-11-05)
-- currently employed: No
-- Health Care Provider and other questions that do not apply to him (government official, licensed professional and similar): No
+- salary expectation: the 75th percentile of the JD's posted range (bottom + 0.75 × spread), rounded to the nearest $10,000 (e.g. $130,000 for $65–150K, $300,000 for $225–325K). If the form asks for a range, center it there (his rule, 2026-11-05; replaces 85th–90th)
+- currently employed: No. "Current company" field: Carnegie Mellon University (M.S. student)
 - how he heard about the role: the company's official website
+- other languages: Mandarin
+- professional certifications: AWS (two)
+- FINRA registration: No. Ever terminated or suspended: No. Related to a company employee: No. Knows anyone at the company: No. He or close family ever employed at a named firm (Deloitte, KPMG, Baker Tilly and similar conflict-of-interest lists): No. Ever employed by a government entity: No (China Unicom does not count). Bound by a non-compete or restrictive covenant: No
+- Health Care Provider, government official, licensed professional and similar: No
 - mailing address: 1285 Montecito Ave #55, Mountain View, CA 94043
 - mailing address for Canadian postings: 11 Sarah Jane Ct, Markham, ON L3P 4A6
+- unofficial transcript (UW–Madison, B.S.): inventory/UW-Madison_Transcript.pdf. No CMU transcript on file

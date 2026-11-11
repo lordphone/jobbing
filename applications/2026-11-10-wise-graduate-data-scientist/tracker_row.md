@@ -1,0 +1,1 @@
+| 2026-11-10 | Wise | Graduate Data Scientist | https://jobs.smartrecruiters.com/Wise/744000160933600 | draft | — | 2026-11-10-wise-graduate-data-scientist | AI Engineer Intern | Austin; $114K; start 2027-09-06; "eligible without sponsorship" (OPT/TN) |

@@ -1,0 +1,56 @@
+% Kalshi — Software Engineer, Marketing (Growth)
+\documentclass[11pt, letterpaper]{article}
+\input{../../shared/preamble}
+\setlist*[itemize]{itemsep=1pt}
+
+\begin{document}
+
+\header{New York, NY}
+
+\section{Education}
+\edu{Carnegie Mellon University}{M.S.\ in Software Engineering \ $|$ \ GPA: 4.0 / 4.0}{Expected May 2027}{}
+Selected Coursework: Data Science for Software Engineering, Distributed Systems, Machine Learning\\[1pt]
+\edu{University of Wisconsin--Madison}{B.S.\ in Computer Science \& B.S.\ in Computer Engineering \ $|$ \ GPA: 3.72 / 4.0}{May 2024}{}
+Selected Coursework: Software Engineering, Algorithms, Mobile Computing Laboratory
+
+\section{Work Experience}
+\role{NewsBreak}{Software Engineering Intern}{May -- August 2026}{Mountain View, CA}
+\begin{itemize}
+  \item Shipped \href{https://apps.apple.com/app/id6762649287}{SportsBreak} to the App Store as the team's primary iOS engineer and sole backend author; the app reached $\sim$6{,}000 installs and 1{,}119 peak daily active users.
+  \item Built the FastAPI and MongoDB backend from its first commit to 89 REST endpoints over 26 collections, with $\sim$1{,}450 offline tests gating every merge in CI (ruff, pyright, pytest).
+  \item Shipped the app's 72-event Amplitude analytics catalog behind typed emit methods and a server-side allowlist, and ran a menu A/B test on \href{https://apps.apple.com/app/id6758861738}{DramaBreak}, reading click-through rates in Amplitude.
+  \item Expanded the app's \texttt{app-ads.txt} from 62 to 1{,}332 records, recovering three days of silently discarded bids, after migrating the ad stack to AppLovin MAX.
+  \item Built a manual segment-broadcast tool used live during the World Cup; its goal notifications beat other sports apps and arrived a minute before the FOX broadcast showed the goal.
+  \item Moved nine third-party integrations (SportsDataIO, YouTube, SerpApi, DeepInfra, APNs) behind the backend so the app ships zero third-party API credentials, and fixed the mechanism behind a 5-day silent CronJob outage in which one stuck image pull blocked every later run.
+\end{itemize}
+
+\vspace{1pt}
+\role{Haddee Education}{Engineering Lead}{June -- September 2025}{San Diego, CA}
+\begin{itemize}
+  \item Led an 8-intern team through Agile sprints to take a React, Next.js, FastAPI, and Supabase web app from 0$\to$1 on GCP App Engine; broke down user stories, led PR reviews, and mentored interns on Git workflows, testing protocols, and scalable code practices.
+  \item Designed the database schemas and REST APIs for LangChain LLM features (resume parsing, improvement suggestions, and AI job matching), and built and reviewed the team's API structure.
+\end{itemize}
+
+\vspace{1pt}
+\role{ZenAI --- MiraclePlus (Formerly YC China) F23}{Full Stack Developer}{September -- December 2023}{Beijing, China}
+\begin{itemize}
+  \item Engineered a VC-backed startup's LLM mock-interview web app from 0$\to$1 as the sole engineer in React, Next.js, Supabase, and PostgreSQL; owned authentication, session state, and database interactions.
+  \item Ran fast iterations with clients and recruiters on AI scoring and UI, and demoed the product until three 200--500-person companies signed contracts.
+\end{itemize}
+
+\section{Skills}
+\begin{tabularx}{\textwidth}{@{}l @{\hspace{7pt}} >{\raggedright\arraybackslash}X@{}}
+  \textbf{Languages} & Python, Go, JavaScript, TypeScript, SQL, Swift, Java, Bash \\[1pt]
+  \textbf{Data \& Growth} & PostgreSQL, MySQL, MongoDB, Amplitude, AppLovin MAX, REST APIs, Stripe \\[1pt]
+  \textbf{Frameworks} & FastAPI, React, Next.js, Supabase, Firebase, SwiftUI, LangChain \\[1pt]
+  \textbf{Tools \& Cloud} & Claude Code / AI coding tools, Git, GitHub Actions, AWS, Kubernetes (EKS), Docker \\[1pt]
+  \textbf{Certifications} & AWS Certified Solutions Architect -- Associate, AWS Certified Cloud Practitioner \\
+\end{tabularx}
+
+\section{Projects}
+\begin{itemize}
+  \item \textbf{\href{https://github.com/lordphone/jobbing}{jobbing}:} Developed a job-search system with Claude Code skills, Sonnet sub-agents, and Python validators that tracks new-grad hiring at $\sim$1{,}900 companies, reruns any agent whose research fails validation, and has logged 130+ tailored applications; its form-filling agent submits only after an explicit yes per form.
+  \item \textbf{codingplans:} Building a website that rates LLM coding plans; bought plans from Z.AI, MiniMax, and Kimi and tested KV caching, long context, and needle-in-a-haystack recall to show which providers weakened caching or heavily quantized their models.
+\end{itemize}
+
+\end{document}

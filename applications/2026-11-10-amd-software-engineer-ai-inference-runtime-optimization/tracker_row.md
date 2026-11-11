@@ -1,0 +1,1 @@
+| 2026-11-10 | AMD | Software Engineer – AI Inference and Runtime Optimization | https://careers.amd.com/careers-home/jobs/96262 | draft | — | 2026-11-10-amd-software-engineer-ai-inference-runtime-optimization | Software Engineering Intern | 96262; CG-AIM; Austin or Markham; no visa sponsorship; C++/ROCm/HIP/ONNX not in inventory |

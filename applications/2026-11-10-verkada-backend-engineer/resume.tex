@@ -1,0 +1,57 @@
+% Verkada — Backend Engineer — 5283634007
+\documentclass[11pt, letterpaper]{article}
+\input{../../shared/preamble}
+\setlist*[itemize]{itemsep=0.75pt}
+
+\begin{document}
+
+\header{Mountain View, CA}
+
+\section{Education}
+\edu{Carnegie Mellon University}{M.S.\ in Software Engineering \ $|$ \ GPA: 4.0 / 4.0}{Expected May 2027}{}
+Selected Coursework: Distributed Systems, Foundations of Software Engineering, Software Refactoring\\[1pt]
+\edu{University of Wisconsin--Madison}{B.S.\ in Computer Science \& B.S.\ in Computer Engineering \ $|$ \ GPA: 3.72 / 4.0}{May 2024}{}
+Selected Coursework: Operating Systems, Algorithms, Computer Architecture
+
+\section{Work Experience}
+\role{NewsBreak}{Backend Engineer Intern}{May -- August 2026}{Mountain View, CA}
+\begin{itemize}
+  \item Built the FastAPI and MongoDB backend as its sole author, from the first commit to 89 REST endpoints over 26 collections, with $\sim$1{,}450 offline tests gating every merge in CI (ruff, pyright, pytest).
+  \item Powered \href{https://apps.apple.com/app/id6762649287}{SportsBreak} ($\sim$6{,}000 installs, 1{,}119 peak daily active users) and moved nine third-party integrations behind the backend so the iOS app ships zero third-party API keys; built server-driven UI over 27 widget types so a new catalog surface ships without an App Store release.
+  \item Stood up the service on production AWS EKS on day 3 (Docker, Helm, Jenkins, autoscaling 2--4 pods), then diagnosed a DNS, TLS, and admission-policy chain that blocked iOS clients on public networks.
+  \item Cut the World feed from 25--30 client requests to one backend call, and fixed a cache that never hit because it was keyed per user (13.2 MB each) by sharing one 10.9 MB copy as the pod neared its memory limit.
+  \item Built a personalized LLM alert pipeline as a Kubernetes CronJob, calibrated it on production traffic in shadow mode, then shipped it live at 1.8 median sends/day (cap 2/day and 1/topic); filler 29\% $\to$ 3\% of devices.
+  \item Set up Prometheus and Grafana for the backend; fixed a 5-day silent CronJob outage where one stuck image pull blocked every later run, and traced another team's 65\% LLM-worker failure rate to a stalled Redis Streams read and an unbounded reasoning loop.
+\end{itemize}
+
+\vspace{1pt}
+\role{Haddee Education}{Engineering Lead}{June -- September 2025}{San Diego, CA}
+\begin{itemize}
+  \item Led an 8-intern team through Agile sprints to take a React, Next.js, FastAPI, and Supabase web app from 0$\to$1 on GCP App Engine; designed the database schemas and REST APIs for its LangChain features.
+  \item Broke down user stories, built and reviewed the API structure, led PR reviews, and mentored interns on Git workflows, testing protocols, and scalable code practices.
+\end{itemize}
+
+\vspace{1pt}
+\role{ZenAI --- MiraclePlus (Formerly YC China) F23}{Full Stack Developer}{September -- December 2023}{Beijing, China}
+\begin{itemize}
+  \item Engineered a VC-backed startup's LLM mock-interview web app from 0$\to$1 as the sole engineer in React, Next.js, Supabase, and PostgreSQL; owned authentication, session state, and database interactions.
+  \item Worked with recruiters and clients to turn feedback into fast iterations, and demoed the product until three 200--500-person companies signed contracts.
+\end{itemize}
+
+\section{Skills}
+\begin{tabularx}{\textwidth}{@{}l @{\hspace{7pt}} >{\raggedright\arraybackslash}X@{}}
+  \textbf{Languages} & Python, Go, Java, C, SQL, TypeScript, Swift \\[1pt]
+  \textbf{Backend} & FastAPI, REST APIs, Server-Sent Events (SSE), Pydantic, asyncio, pytest, Git \\[1pt]
+  \textbf{Data} & MongoDB, PostgreSQL, MySQL, Redis Streams, Supabase \\[1pt]
+  \textbf{Infrastructure} & AWS, Kubernetes (EKS), Docker, Helm, Jenkins, GitHub Actions, Prometheus, Grafana \\[1pt]
+  \textbf{Certifications} & AWS Certified Solutions Architect -- Associate, AWS Certified Cloud Practitioner \\
+\end{tabularx}
+
+\section{Projects}
+\begin{itemize}
+  \item \textbf{OS coursework (UW--Madison):} Wrote a pthread quicksort in C with mutex-protected worker counts and condition-variable completion signaling, and contributed xv6 system-call entry points and a clone wrapper.
+  \item \textbf{\href{https://github.com/lordphone/jobbing}{jobbing}:} Orchestrated Claude Code skills, Sonnet sub-agents (20 companies each), and Python validators that track new-grad hiring at $\sim$1{,}900 companies, rerunning any agent whose research fails validation.
+  \item \textbf{\href{https://github.com/lordphone/my-av}{my-av}:} Trained a PyTorch CNN-GRU that predicts steering angle and speed from 1\,s video on local CUDA and GCP Vertex AI, with a data pipeline over 33 hours of Comma2k19 and streaming inference.
+\end{itemize}
+
+\end{document}

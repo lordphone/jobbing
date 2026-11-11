@@ -10,23 +10,23 @@
 \edu{Carnegie Mellon University}{M.S.\ in Software Engineering \ $|$ \ GPA: 4.0 / 4.0}{Expected May 2027}{}
 Selected Coursework: Distributed Systems, Machine Learning, Large Language Model Systems\\[1pt]
 \edu{University of Wisconsin--Madison}{B.S.\ in Computer Science \& B.S.\ in Computer Engineering \ $|$ \ GPA: 3.72 / 4.0}{May 2024}{}
-Selected Coursework: Algorithms, Operating Systems, Data Structure \& Programming III
+Selected Coursework: Algorithms, Operating Systems, Computer Architecture
 
 \section{Work Experience}
 \role{NewsBreak}{Software Engineering Intern}{May -- August 2026}{Mountain View, CA}
 \begin{itemize}
-  \item Owned \href{https://apps.apple.com/app/id6762649287}{SportsBreak} from design to production as the team's primary iOS engineer and sole backend author; the app reached $\sim$6{,}000 installs and 1{,}119 peak daily active users.
-  \item Built the Python FastAPI and MongoDB backend from its first commit to 89 REST endpoints and 7 Kubernetes CronJobs on AWS EKS, with $\sim$1{,}450 offline tests gating every merge in CI (ruff, pyright, pytest).
-  \item Designed a personalized LLM news-alert ranking pipeline (embeddings, LLM scoring, duplicate check) and ran it in production shadow for 11 days before launch, cutting filler alerts from 34\% to 4\%.
-  \item Shipped an SSE-streaming LLM search API with hybrid retrieval (RRF) and a capped tool-calling agent; new entity resolution got 20/20 logged queries right that used to return nothing.
-  \item Cut the World feed from 25--30 client requests to one backend call, and fixed a cache that never hit because it was keyed per user (13.2\,MB each) by sharing one 10.9\,MB copy as the pod neared its memory limit.
-  \item Diagnosed a 5-day silent CronJob outage and fixed it with paired deadlines; traced another team's 65\% LLM failure rate via Langfuse to an unbounded reasoning loop.
+  \item Shipped \href{https://apps.apple.com/app/id6762649287}{SportsBreak} to the App Store as the team's primary iOS engineer and sole backend author; the app reached $\sim$6{,}000 installs and 1{,}119 peak daily active users.
+  \item Designed a personalized news-alert ranking pipeline (embeddings, LLM scoring, LLM duplicate check), shadow-tested on production traffic for 11 days before launch; cut hand-graded filler alerts from 34\% to 4\%.
+  \item Developed an SSE-streaming LLM search API with hybrid retrieval (text and vector search fused by RRF) and a capped tool-calling agent; new entity resolution got 20/20 logged queries right that used to return nothing.
+  \item Built the Python FastAPI and MongoDB backend from its first commit to 89 REST endpoints on Kubernetes (AWS EKS), with $\sim$1{,}450 offline tests gating every merge in CI (ruff, pyright, pytest).
+  \item Cut the World feed from 25--30 client requests to one backend call, and fixed a never-hit cache keyed per user (13.2\,MB per user) by sharing one 10.9\,MB copy across users as the pod neared its memory limit.
+  \item Diagnosed a 5-day silent Kubernetes CronJob outage and added deadlines so a stuck job cannot block later runs; traced another team's 65\% LLM failure rate via Langfuse to an unbounded reasoning loop.
 \end{itemize}
 
 \vspace{1pt}
 \role{Haddee Education}{Engineering Lead}{June -- September 2025}{San Diego, CA}
 \begin{itemize}
-  \item Led an 8-intern team through Agile sprints to take a React, Next.js, FastAPI, and Supabase web app from 0$\to$1 on GCP App Engine; designed schemas and REST APIs for LangChain resume parsing and AI job matching.
+  \item Led an 8-intern team through Agile sprints to ship an AI resume and job-matching web app (React, Next.js, FastAPI, Supabase) on GCP App Engine; designed the schemas and REST APIs for its LangChain features.
 \end{itemize}
 
 \vspace{1pt}
@@ -39,23 +39,23 @@ Selected Coursework: Algorithms, Operating Systems, Data Structure \& Programmin
 \section{Research Experience}
 \role{Control \& Learning Group --- Carnegie Mellon University}{Graduate Researcher $|$ Advisor: Prof.\ Yorie Nakahira}{February -- June 2026}{}
 \begin{itemize}
-  \item Mapped natural-language instructions to formal safety specs with multi-turn LLMs and implemented Bayesian estimators for real-time road-friction adaptation (LuGre tire models).
+  \item Mapped natural-language instructions to formal safety specs with multi-turn LLMs and implemented Bayesian estimators for real-time road-friction adaptation.
 \end{itemize}
 
 \section{Skills}
 \begin{tabularx}{\textwidth}{@{}l @{\hspace{7pt}} >{\raggedright\arraybackslash}X@{}}
-  \textbf{Languages} & Python, Java, C, JavaScript, TypeScript, Go, Swift, SQL, Bash \\[1pt]
-  \textbf{ML \& Retrieval} & PyTorch, CUDA, RAG, hybrid retrieval, RRF, LLM tool calling / agents, Langfuse \\[1pt]
+  \textbf{Languages} & Python, C, Java, JavaScript, TypeScript, Go, Swift, SQL, Bash \\[1pt]
+  \textbf{ML \& AI} & PyTorch, RAG, LLM tool calling / agents, Langfuse, Claude Code / AI coding tools \\[1pt]
   \textbf{Systems \& Cloud} & Linux, Kubernetes (EKS), Docker, AWS, GCP, GitHub Actions, CI/CD, Prometheus \\[1pt]
-  \textbf{Frameworks \& Data} & FastAPI, SwiftUI, React, MongoDB, PostgreSQL, Claude Code / AI coding tools \\[1pt]
+  \textbf{Frameworks \& Data} & FastAPI, SwiftUI, React, Next.js, MongoDB, PostgreSQL, LangChain \\[1pt]
   \textbf{Certifications} & AWS Certified Solutions Architect -- Associate, AWS Certified Cloud Practitioner \\
 \end{tabularx}
 
-\section{Projects \& Leadership}
+\section{Projects}
 \begin{itemize}
-  \item \textbf{\href{https://github.com/lordphone/my-av}{my-av}:} Developed a PyTorch CNN-GRU that predicts steering angle and speed from 20-frame (1s) video; processed 33 hours of Comma2k19 footage and ran streaming inference on local CUDA and GCP Vertex AI.
-  \item \textbf{ECE Leadership \& Engagement Fellow} (CMU, Aug 2026 -- present): Own budgeting, marketing, and outreach for ECE student programs --- company-sponsored hackathons, alumni events, and tech event outings.
-  \item \textbf{Wisconsin Autonomous:} Integrated wheel-speed encoders that stream live rover data to an NVIDIA Jetson.
+  \item \textbf{\href{https://github.com/lordphone/jobbing}{jobbing}:} Automated my job search with Claude Code agents that track new-grad hiring at $\sim$1{,}900 companies from each company's own job board, plus Python validators that rerun any agent whose research fails checks.
+  \item \textbf{\href{https://github.com/lordphone/my-av}{my-av}:} Trained a PyTorch CNN-GRU that predicts steering angle and speed from 20-frame (1\,s) video on local CUDA and GCP Vertex AI, with a data pipeline over 33 hours of Comma2k19 and streaming inference.
+  \item \textbf{OS (UW--Madison):} Implemented a pthread quicksort in C and contributed xv6 system-call entry points.
 \end{itemize}
 
 \end{document}

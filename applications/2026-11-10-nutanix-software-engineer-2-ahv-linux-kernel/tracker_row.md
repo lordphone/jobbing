@@ -1,0 +1,1 @@
+| 2026-11-10 | Nutanix | Software Engineer 2 – AHV / Linux Kernel | https://jobs.jobvite.com/nutanix/job/oKQ3AfwX | draft | — | 2026-11-10-nutanix-software-engineer-2-ahv-linux-kernel | Software Engineering Intern | Req 33021; San Jose hybrid; asks 1+ yrs; kernel/hypervisor, weak fit (xv6 coursework only) |

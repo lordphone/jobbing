@@ -1,0 +1,1 @@
+| 2026-11-10 | Intuitive Surgical | Software Engineer – Emulation and Automated Test | https://jobs.smartrecruiters.com/Intuitive/744000159724349 | draft | — | 2026-11-10-intuitive-software-engineer-emulation-and-automated-test | Software Engineering Intern | Sunnyvale onsite; $137.7–186.3K; C++ required, not in inventory; export-control notice |

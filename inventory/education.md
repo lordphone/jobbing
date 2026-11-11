@@ -23,6 +23,7 @@ Pick 2–4 courses per school. Reorder so JD-relevant courses come first. Do not
 - gpa: 3.72 / 4.0
 - dates: May 2024
 - start: September 2019 (for application forms; resume prints only the end date)
+- college: College of Letters & Science (B.S. Computer Science) and College of Engineering (B.S. Computer Engineering). On a form with one college field, match the degree entered: CS → Letters & Science, CE → Engineering; if the form takes one entry for both, use Letters & Science for software roles
 - coursework:
   - Algorithms
   - Operating Systems

@@ -1,0 +1,1 @@
+| 2026-11-10 | SailPoint | UI Engineer | https://sailpoint.wd1.myworkdayjobs.com/SailPoint/job/Headquarters-Austin-Texas-USA/UI-Engineer_R014604-2 | draft | — | 2026-11-10-sailpoint-ui-engineer | Full-Stack Engineer Intern | R014604; Austin hybrid; closes 2026-11-17; PERM-style, asks MS + 2 yrs Angular 10/Jest/Selenium/Azure (not in inventory) |

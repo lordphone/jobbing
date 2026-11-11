@@ -1,0 +1,61 @@
+% D. E. Shaw — Quant Systems: Systems Developer (New York) — 5739
+\documentclass[11pt, letterpaper]{article}
+\input{../../shared/preamble}
+\setlist*[itemize]{itemsep=0.5pt}
+
+\begin{document}
+
+\header{New York, NY}
+
+\section{Education}
+\edu{Carnegie Mellon University}{M.S.\ in Software Engineering \ $|$ \ GPA: 4.0 / 4.0}{Expected May 2027}{}
+Selected Coursework: Distributed Systems, Data Science for Software Engineering, Machine Learning\\[1pt]
+\edu{University of Wisconsin--Madison}{B.S.\ in Computer Science \& B.S.\ in Computer Engineering \ $|$ \ GPA: 3.72 / 4.0}{May 2024}{}
+Selected Coursework: Operating Systems, Computer Architecture, Algorithms
+
+\section{Work Experience}
+\role{NewsBreak}{Engineering Intern}{May -- August 2026}{Mountain View, CA}
+\begin{itemize}
+  \item Stood up a new service on production AWS EKS (Helm, Jenkins) on day 3, then traced why iOS clients on public networks could not connect through DNS, TLS, and an admission policy, and drove the public-domain fix; built a two-stage amd64 image after pymongo's C extension crashed with SIGILL on arm64.
+  \item Diagnosed a 5-day silent outage in a Kubernetes CronJob: a stuck image pull kept the Job active, so its no-overlap policy skipped every later run; fixed it with paired job and scheduler deadlines.
+  \item Fixed a cache that could never hit because it was keyed per user, caught as pod memory climbed toward its 512 MiB limit; re-keyed it on content so every user shares one copy.
+  \item Root-caused a 65\% run-failure rate in another team's LLM workers: one stalled Redis Streams read killed a whole asyncio batch, Langfuse traces showed an unbounded reasoning loop at a 16{,}384-token ceiling, and a Helm env value shadowed the code default.
+  \item Built the FastAPI / MongoDB backend from its first commit to 89 REST endpoints and 7 Kubernetes CronJobs as sole backend author, with $\sim$1{,}450 offline tests gating every merge in CI; set up Prometheus metrics and Grafana dashboards for its EKS nodes.
+  \item Designed a personalized LLM alert pipeline as a Kubernetes CronJob ($\sim$1{,}200 LLM calls a day) and calibrated it in shadow mode on production traffic (4{,}100+ logged decisions) before launch; filler alerts fell 34\% $\to$ 4\%.
+\end{itemize}
+
+\vspace{1pt}
+\role{Haddee Education}{Engineering Lead}{June -- September 2025}{San Diego, CA}
+\begin{itemize}
+  \item Led an 8-intern team through Agile sprints to take a React, Next.js, FastAPI, and Supabase web app from 0$\to$1 on GCP App Engine; designed the database schemas and REST APIs and led PR reviews.
+\end{itemize}
+
+\vspace{1pt}
+\role{ZenAI --- MiraclePlus (Formerly YC China) F23}{Full Stack Developer}{September -- December 2023}{Beijing, China}
+\begin{itemize}
+  \item Engineered a VC-backed startup's LLM mock-interview web app from 0$\to$1 as the sole engineer in React, Next.js, Supabase, and PostgreSQL; owned authentication, session state, and database interactions.
+\end{itemize}
+
+\vspace{1pt}
+\role{Control \& Learning Group --- Carnegie Mellon University}{Graduate Researcher}{February -- June 2026}{}
+\begin{itemize}
+  \item Developed an Online Adaptive Probabilistic Safety Certificate with PhD researchers for stochastic systems; outperformed Adaptive MPC in 3-DOF vehicle simulations under environmental uncertainty.
+\end{itemize}
+
+\section{Skills}
+\begin{tabularx}{\textwidth}{@{}l @{\hspace{7pt}} >{\raggedright\arraybackslash}X@{}}
+  \textbf{Languages} & Python, Go, C, Bash, SQL \\[1pt]
+  \textbf{Systems \& Infra} & Linux, Kubernetes (EKS), Docker, Helm, Jenkins, ArgoCD, AWS, GCP, NVIDIA Jetson \\[1pt]
+  \textbf{Metrics \& Data} & Prometheus, Grafana, Langfuse, MongoDB, PostgreSQL, Redis Streams \\[1pt]
+  \textbf{Tools} & asyncio, CUDA, pytest, GitHub Actions, Git \\[1pt]
+  \textbf{Certifications} & AWS Certified Solutions Architect -- Associate, AWS Certified Cloud Practitioner \\
+\end{tabularx}
+
+\section{Projects}
+\begin{itemize}
+  \item \textbf{OS coursework (UW--Madison):} Wrote a pthread quicksort in C with mutex-protected worker counts and condition-variable completion signaling, and contributed xv6 system-call entry points and a clone wrapper.
+  \item \textbf{\href{https://github.com/lordphone/my-av}{my-av}:} Trained a PyTorch CNN-GRU that predicts steering angle and speed from 1\,s video on local CUDA and GCP Vertex AI, with a data pipeline over 33 hours of Comma2k19 and streaming inference.
+  \item \textbf{Wisconsin Autonomous:} Integrated wheel-speed encoders on the competition rover with voltage-to-frequency converters and streamed real-time data to the onboard NVIDIA Jetson.
+\end{itemize}
+
+\end{document}

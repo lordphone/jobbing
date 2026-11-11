@@ -84,6 +84,19 @@ On the side, I've been buying LLM coding plans out of pocket from Z.AI, MiniMax,
 
 ---
 
+## Palo Alto Networks
+
+- question: Why are you interested in this role with Palo Alto Networks?
+- company: Palo Alto Networks (Staff Software Engineer (Masters))
+- date: 2026-11-06
+- story: `nb-third-party-proxy`, `nb-jira-process` (audit) (inventory/newsbreak.md); profile.md personal (directs and reviews AI coding agents)
+
+```text
+This summer at NewsBreak I built production LLM features, mostly by directing and reviewing AI coding agents, and the moments that stuck with me were about security. I moved nine third-party integrations server-side so our iOS app shipped with zero API credentials. Later I went back and checked two security tickets I had closed against the actual code, found the fixes weren't there, and reopened them with evidence. AI lets teams ship much faster, and that experience convinced me verification has to keep up. Palo Alto Networks puts AI at the center of how it defends systems, and I want to work where building with AI and getting security right are the same job.
+```
+
+---
+
 ## Pika
 
 - question: What excites you about Pika?
@@ -93,4 +106,69 @@ On the side, I've been buying LLM coding plans out of pocket from Z.AI, MiniMax,
 
 ```text
 What excites me about Pika is that the job is turning brand-new models into something people actually want to try and share. This summer at NewsBreak I was on a small venture team building SportsBreak from 0 to 1, and the part I loved most was the loop of shipping something quickly, seeing how real users reacted, and deciding what to keep. Our LLM morning digest ended up being viewed by about 81% of our users, while a news detector I wrote got deleted two days later once production data showed it was 15 hours too slow. I'd love to run that same loop with image, video and audio models at Pika, where people can see the result right away and pass it along.
+```
+
+---
+
+## Base Power
+
+- question: Tell us why you're a good fit for this position.
+- company: Base Power (Software Engineer, Backend - Factory Software)
+- date: 2026-11-11
+- story: `nb-fastapi-backend`, `nb-eks-standup`, `nb-cronjob-outage`, `nb-manual-broadcast` (inventory/newsbreak.md); `za-demos-contracts` (inventory/zenai.md); profile.md personal (directs and reviews AI coding agents)
+
+```text
+I like building software for people whose job isn't software, and I'm used to owning a system from the API down to the infrastructure it runs on. This summer at NewsBreak I was the only backend author on SportsBreak, so I built the FastAPI service from its first commit to 89 endpoints, had it running on production Kubernetes by day 3, and kept it running. When a scheduled job silently stopped for 5 days, I traced it to a stuck image pull and fixed the mechanism with paired deadlines so it couldn't fail that way again.
+
+I also built a manual broadcast tool we used live during the World Cup, and our goal notifications reached phones a minute before FOX showed the goal. Before that, at ZenAI, I worked with recruiters so our AI scoring categories matched how they actually hire, and kept iterating from user testing until three companies signed contracts. That's the part of the job I enjoy most: turning how someone really works into a tool they trust.
+
+I also build fast with AI. At NewsBreak I mostly directed and reviewed coding agents, talking through the design with them and reviewing for clean, scalable code, which is how I kept up as the only backend author. Replacing legacy ERP workflows with tools that warehouse, supply and manufacturing teams actually want to use is exactly the kind of messy, real-world problem I'd love to own at Base.
+```
+
+---
+
+## Mirantis
+
+- question: Message to the Hiring Team (Let the company know about your interest working there)
+- company: Mirantis (Software Development Engineer)
+- date: 2026-11-11
+- story: `nb-agentic-search`, `nb-llm-pipeline`, `nb-observability`, `nb-eks-standup` (inventory/newsbreak.md)
+
+```text
+Hi Mirantis team,
+
+This role lines up closely with what I did as an AI Engineer Intern at NewsBreak this summer. I built a bounded tool-calling agent behind an LLM search API, calibrated an LLM alert pipeline in an 11-day production shadow on 4,100+ logged decisions (alerts on non-events went from 34% to 4%), and set up Prometheus metrics and Grafana dashboards for our backend on EKS. I also stood up that service on production Kubernetes with Helm and Jenkins, so shipping tools that other teams depend on is familiar ground for me.
+
+What draws me to this team is building AI tooling that tests and monitors a real platform, where every change to a model or prompt has to be backed by measured results. I'm finishing my M.S. in Software Engineering at Carnegie Mellon in May 2027 and would love to talk.
+
+Thanks,
+Lordphone
+```
+
+---
+
+## Ande
+
+- question: Why Ande?
+- company: Ande (Software Engineer, AI, Early Career)
+- date: 2026-11-11
+- story: `nb-llm-pipeline`, `nb-agentic-search` (inventory/newsbreak.md)
+
+```text
+Ande's agent books real things with real money, so a confident wrong move costs a lot more than a bad chat reply, and that's the kind of agent work I want to do. This summer at NewsBreak I ran an LLM alert pipeline in production shadow for 11 days before it sent a single push, and I built a search agent with capped tool calls and citations the model can't make up. Ande's shadow-to-live rollouts and the proposals a booker confirms before anything happens come from the same instinct, and I'd love to build on that for an agent people trust with their client dinners.
+```
+
+---
+
+## Deepgram
+
+- question: What excites you about Deepgram?
+- company: Deepgram (Software Engineer - Applied AI)
+- date: 2026-11-11
+- story: `pj-jobbing`, `nb-llm-pipeline`
+
+```text
+What excites me most is how Deepgram talks about working with AI: build your own workflows and agents, and own everything they produce. That's already how I work. My job search runs on a system I built with Claude Code, where sub-agents track new-grad hiring at about 1,900 companies and a validator script checks every agent's output and sends failures back for a rerun. I trust the agents more because I built the checks around them.
+
+The Applied AI team's work also looks a lot like the part of my internship I enjoyed most. At NewsBreak I built an LLM breaking-news alert pipeline and ran it silently on production traffic for 11 days before it sent a single push. Hand-grading those alerts, I found the model scored fluff about the same as real news, so I added a step that just asks whether something actually happened, and filler dropped from 34% to 4%. Scoring agents, running experiments that show whether a change actually helps customers, and getting fixes into production on voice agents real people talk to is exactly what I want to do next.
 ```

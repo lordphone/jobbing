@@ -1,0 +1,1 @@
+| 2026-11-11 | Julius AI | Software Engineer - Product (New Grad) | https://jobs.ashbyhq.com/julius/5e0b677a-f677-44de-93c6-f7848ab5a8e6 | applied | — | 2026-11-10-julius-ai-software-engineer-product-new-grad | Full-Stack Engineer Intern | SF; $130–150K; posted May 21; paid 2–5 day work trial |

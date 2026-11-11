@@ -1,0 +1,1 @@
+| 2026-11-11 | Lyft | Data Engineer (Lyft Ads, Ad Infra) | https://app.careerpuck.com/job-board/lyft/job/8931413002?gh_jid=8931413002 | applied | — | 2026-11-10-lyft-data-engineer-ads-infra | Backend Engineer Intern | Greenhouse 8931413002; Toronto hybrid; CAD 108–135K; asks 2+ yrs, Airflow/Kafka not in inventory |

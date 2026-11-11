@@ -1,0 +1,112 @@
+# Deepgram — Software Engineer - Applied AI
+
+Link: https://jobs.ashbyhq.com/deepgram/3c9a9729-7ff1-49e3-a388-f108745e4b41
+Apply: https://jobs.ashbyhq.com/Deepgram/3c9a9729-7ff1-49e3-a388-f108745e4b41/application
+Location: San Francisco, CA (in person)
+Salary: $173.8K – $212.4K + equity + 10% bonus
+
+---
+
+$173.8K – $212.4K • Offers Equity • Offers Bonus • 10% Bonus
+COMPANY OVERVIEW
+
+Deepgram is bringing the world’s most natural interface, voice, to the technology we use every day. Our speech models and real-time infrastructure power AI systems that keep up with the way people actually speak. More than 5,000 organizations run conversational voice AI on Deepgram in production, including Twilio, Cloudflare, Sierra, Decagon, Vapi, Cresta, Granola, and Jack in the Box.
+
+
+
+The Deepgram Voice Agent Platform brings together speech-to-text, text-to-speech and speech-to-speech, with voice-native foundation models available through cloud APIs or self-hosted and on-premises deployments. Built for accuracy, low latency and cost efficiency, Deepgram makes high-quality voice experiences practical to build and run at scale. More than 650,000 developers have used Deepgram to process more than 200,000 years of audio. Every day, more of the world’s conversations with AI run on our models.
+
+
+
+Operating Principles:
+
+Deepgram is a research company that productizes as fast as possible. Four Operating Principles shape how we think, decide, and work together:
+
+ 1. Compress before you communicate. You think it through first, then lead with the bottom line.
+
+ 2. Resist entropy. You question what already exists before adding more process or tools.
+
+ 3. Solve the category. You fix recurring problems at the source, not one case at a time.
+
+ 4. Work at the frontier. You go after problems no one has solved yet.
+
+We look for people who already work this way, and these principles shape how we grow and evaluate our team.
+
+
+
+
+AI-FIRST BY DEFAULT
+
+We build AI that millions of people talk to, and we run the company the same way. AI is how we centralize work here, and is core to how we operate.
+
+
+
+That means more than using the tools. We expect you to:
+
+
+
+ - Build, not just use. Design your own workflows and agents, and use AI to remove whole categories of work instead of doing the same work faster.
+
+ - Own the output. AI can speed up the work. It doesn’t make anyone less accountable for it. You understand, verify, and stand behind everything you share, including what an agent produces for you.
+
+ - Spend the time you get back at the frontier. The capacity AI creates goes toward problems no one has solved yet.
+
+ - Keep pace. Models and tools change every month, and so will your work. You adopt what’s new quickly and drop what no longer earns its place.
+
+
+
+We judge AI by what it helps you deliver and whether you stand behind the result, not by how often you use it. In interviews, expect to walk us through a workflow you built and where you drew the line between AI and your own judgment.
+
+
+
+Team Overview
+
+The Applied AI team takes on the voice AI problems that don’t have off-the-shelf answers. We work directly with enterprise customers and technology partners, from conversational AI and customer experience platforms to restaurant brands, and much of the work is zero to one. Current focus areas include robust ASR in noisy outdoor environments, self-service fine-tuning and model adaptation, domain-aware voice agents for drive-thru and phone ordering, agent scoring and evaluation, real-time operational analytics, and on-site hardware integration. We’re a small team that works in person in San Francisco, ships to production quickly, and stays close to the customers we build for.
+
+Key Goals
+
+ - Ship production features in live voice agent products, such as drive-thru and phone ordering, within your first quarter.
+
+ - Own customer problems end to end: hear the issue, find the root cause, and get the fix into production.
+
+ - Help build reusable agent modules, like ordering and reservations, so new customers and industries launch faster.
+
+ - Make agents more accurate on real-world menus and catalogs, keeping structured data consistent across hundreds of locations.
+
+ - Contribute to fine-tuning and model adaptation so customers get accurate results on their own vocabulary and domains.
+
+ - Spot problems across the product before anyone asks, then fix them or bring a proposed solution.
+
+ - Run experiments that show whether new functionality improves outcomes for customers.
+
+Minimum Skills, Knowledge & Capabilities
+
+ - Experience building and shipping backend services that run in production in the cloud.
+
+ - Operates AI-native: you build with modern AI coding tools as your default way of working, not occasionally, and use them to move fast without lowering the quality bar.
+
+ - Learns quickly and takes on unfamiliar parts of the stack with little ramp-up.
+
+ - Finds work instead of waiting for it: you recognize problems, propose solutions, and follow them through.
+
+ - Has taken something from idea to production, at work or on your own time.
+
+ - Communicates clearly with teammates and is comfortable working directly with customers.
+
+ - Builds for the customer’s outcome, with a high bar for quality and no over-engineering.
+
+ - Comfortable working across languages. Our stack is mainly Kotlin and Python, with TypeScript on the front end.
+
+Preferred Qualifications (nice-to-have)
+
+ - Hands-on experience training, fine-tuning, or adapting models, through work, research, or substantial projects.
+
+ - Experience building evaluation or scoring for models or agents.
+
+ - Experience with audio, speech-to-text, or text-to-speech.
+
+ - Experience as a founder or early startup engineer, or taking a system from zero to one.
+
+ - Typically 2+ years of engineering experience, or equivalent demonstrated experience.
+
+Notice: We're aware of individuals impersonating Deepgram recruiters. All legitimate Deepgram recruiting communication comes from an @deepgram.com http://deepgram.com email address. If you've received a message claiming to be Deepgram, please forward it to careers@deepgram.com.

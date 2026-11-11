@@ -3,7 +3,8 @@
 - title: Data Intelligence Division Intern
 - dates: June -- August 2023
 - location: Guangzhou, GD, China
-- resume: leave off by default (his rule, 2026-11-04). Keep it on application forms that already list it, such as Workday profiles.
+- resume: leave off by default (his rule, 2026-11-04).
+- application forms: always include it in work history (his rule, 2026-11-05).
 
 Source: his Workday candidate profile (Exelixis), confirmed by him 2026-11-04.
 

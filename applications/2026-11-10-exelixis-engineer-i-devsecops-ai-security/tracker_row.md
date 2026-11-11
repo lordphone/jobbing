@@ -1,0 +1,1 @@
+| 2026-11-10 | Exelixis | Engineer I - DevSecOps (Ai Security) | https://exelixis.wd1.myworkdayjobs.com/Exel/job/Alameda-CA/Engineer-I---DevSecOps--Ai-Security-_JR7119 | draft | — | 2026-11-10-exelixis-engineer-i-devsecops-ai-security | AI Engineer Intern | JR7119; Alameda; $144–182K; asks BS + 3 yrs and Bedrock AgentCore (not in inventory) |

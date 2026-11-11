@@ -72,3 +72,22 @@ Machine learning: I built a PyTorch CNN-GRU that predicts steering angle and spe
 Question: "Describe your experience/familiarity coding and designing in C or C++ programing language (Any internship or project work experience is counted)."
 
 Source: `pj-cs537-os` (inventory/projects.md). Same answer as the 2026-10-08 Amazon entry.
+
+## Palo Alto Networks — Staff Software Engineer (Masters) — 2026-11-06
+
+Question: "Please rank your current tech stack usage with preferences for your preferred tools."
+
+Sources: inventory/skills.md, inventory/newsbreak.md stack, inventory/profile.md (Claude Code). The order is inferred from recent use, not stated by him.
+
+```text
+1. Python (FastAPI, Pydantic, pytest)
+2. Claude Code and AI coding agents
+3. LLM tooling (RAG, tool calling, MCP, Langfuse)
+4. AWS, Kubernetes (EKS), Docker, Helm
+5. MongoDB and PostgreSQL
+6. CI/CD (GitHub Actions, Jenkins), Prometheus, Grafana
+7. Swift and SwiftUI
+8. TypeScript, React, Next.js
+9. PyTorch
+10. Java, C, Go
+```

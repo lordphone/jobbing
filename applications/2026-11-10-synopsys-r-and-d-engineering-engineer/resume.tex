@@ -1,0 +1,56 @@
+% Synopsys — R&D Engineering, Engineer (Core Desktop, Electronics Desktop) — Job ID 19637
+\documentclass[11pt, letterpaper]{article}
+\input{../../shared/preamble}
+\setlist*[itemize]{itemsep=0.85pt}
+
+\begin{document}
+
+\header{Toronto, ON}
+
+\section{Education}
+\edu{Carnegie Mellon University}{M.S.\ in Software Engineering \ $|$ \ GPA: 4.0 / 4.0}{Expected May 2027}{}
+Selected Coursework: Software Refactoring, Foundations of Software Engineering, Distributed Systems\\[1pt]
+\edu{University of Wisconsin--Madison}{B.S.\ in Computer Science \& B.S.\ in Computer Engineering \ $|$ \ GPA: 3.72 / 4.0}{May 2024}{}
+Selected Coursework: Operating Systems, Data Structure \& Programming III, Algorithms
+
+\section{Work Experience}
+\role{NewsBreak}{Software Engineering Intern}{May -- August 2026}{Mountain View, CA}
+\begin{itemize}
+  \item Shipped \href{https://apps.apple.com/app/id6762649287}{SportsBreak} to the App Store as the team's primary iOS engineer and sole backend author; the app reached $\sim$6{,}000 installs and 1{,}119 peak daily active users.
+  \item Built the FastAPI / MongoDB backend from its first commit to 89 REST endpoints and 7 Kubernetes CronJobs on AWS EKS, with $\sim$1{,}450 offline tests gating every merge in CI (ruff, pyright, pytest).
+  \item Debugged a 65\% run-failure rate in another team's 1{,}661-commit LLM codebase: traced one stalled Redis Streams read that killed a whole asyncio batch, and used Langfuse traces to find an unbounded reasoning loop hitting a 16{,}384-token ceiling.
+  \item Fixed a cache that could never hit because it was keyed per user (13.2\,MB each) as the backend pod neared its 512\,MiB memory limit, re-keying it on content to share one 10.9\,MB copy.
+  \item Contributed to a mature two-repository app as a minority contributor on DramaBreak: diagnosed a black screen after rewarded ads as AVPlayer resource contention, and fixed a Swift Package Manager lockfile that had been invalid for 6 weeks, unblocking the team.
+  \item Designed a server-driven UI over 27 widget types, so a new catalog surface ships without an App Store release and an unknown widget kind is dropped instead of failing the page.
+\end{itemize}
+
+\vspace{1pt}
+\role{Haddee Education}{Engineering Lead}{June -- September 2025}{San Diego, CA}
+\begin{itemize}
+  \item Led an 8-intern team through Agile sprints to take a React, Next.js, FastAPI, and Supabase web app from 0$\to$1 on GCP App Engine; broke down user stories, led PR reviews, and mentored interns on Git workflows.
+  \item Designed the database schemas and REST APIs for LangChain LLM features (resume parsing, improvement suggestions, and AI job matching), and built and reviewed the team's API structure.
+\end{itemize}
+
+\vspace{1pt}
+\role{ZenAI --- MiraclePlus (Formerly YC China) F23}{Full Stack Developer}{September -- December 2023}{Beijing, China}
+\begin{itemize}
+  \item Engineered a VC-backed startup's LLM mock-interview web app from 0$\to$1 as the sole engineer in React, Next.js, Supabase, and PostgreSQL; owned authentication, session state, and database interactions.
+  \item Iterated AI scoring and UI from user-testing sessions and recruiter feedback, and demoed to clients until three 200--500-person companies signed contracts.
+\end{itemize}
+
+\section{Skills}
+\begin{tabularx}{\textwidth}{@{}l @{\hspace{7pt}} >{\raggedright\arraybackslash}X@{}}
+  \textbf{Languages} & C, Python, Java, Swift, Go, TypeScript, JavaScript, SQL, Bash \\[1pt]
+  \textbf{Tools \& Systems} & Linux, Git, pytest, GitHub Actions, Jenkins, Docker, Kubernetes (EKS), asyncio \\[1pt]
+  \textbf{Frameworks \& Data} & FastAPI, SwiftUI, React, Next.js, REST APIs, MongoDB, PostgreSQL, Redis Streams \\[1pt]
+  \textbf{Certifications} & AWS Certified Solutions Architect -- Associate, AWS Certified Cloud Practitioner \\
+\end{tabularx}
+
+\section{Projects}
+\begin{itemize}
+  \item \textbf{OS coursework (UW--Madison):} Built a pthread quicksort in C with dynamically allocated worker arguments, mutex-protected worker counts, and condition-variable completion signaling, and contributed xv6 system-call entry points and a clone wrapper with pointer-argument validation.
+  \item \textbf{\href{https://github.com/lordphone/jobbing}{jobbing}:} Wrote Python validators and Claude Code skills that track new-grad hiring at $\sim$1{,}900 companies, checking every agent's research file and sending failures back for a rerun.
+  \item \textbf{\href{https://github.com/lordphone/my-av}{my-av}:} Trained a PyTorch CNN-GRU that predicts steering angle and speed from 1\,s video on local CUDA and GCP Vertex AI, with a data pipeline over 33 hours of Comma2k19 and streaming inference.
+\end{itemize}
+
+\end{document}

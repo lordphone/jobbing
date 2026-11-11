@@ -1,0 +1,1 @@
+| 2026-11-10 | Base Power | Software Engineer, Backend - Factory Software | https://jobs.ashbyhq.com/base-power/e60a8f23-b542-43df-a4b5-c17b1afa4c25 | applied | 2026-11-11 | 2026-11-10-base-power-software-engineer-backend-factory-software | Backend Engineer Intern | e60a8f23; Austin in person; no salary posted; asks 2+ yrs |

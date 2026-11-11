@@ -1,0 +1,1 @@
+| 2026-11-10 | Cursor | Software Engineer, New Grad 2027 | https://jobs.ashbyhq.com/cursor/164e27cd-289e-4bcd-8aaf-5280e75c5ed6 | applied | 2026-11-11 | 2026-11-10-cursor-software-engineer-new-grad-2027 | Full-Stack Engineer Intern | 164e27cd; SF / Palo Alto / NYC; $185K; posting branded SpaceXSI |

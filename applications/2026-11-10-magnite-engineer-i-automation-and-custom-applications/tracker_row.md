@@ -1,0 +1,1 @@
+| 2026-11-10 | Magnite | Engineer I (Automation and Custom Applications) | https://osv-rubicon.wd5.myworkdayjobs.com/MagniteCareers/job/New-York---New-York/Engineer-I_R-01440 | draft | — | 2026-11-10-magnite-engineer-i-automation-and-custom-applications | AI Engineer Intern | R-01440; NYC hybrid; $80–100K; 0–2 yrs |

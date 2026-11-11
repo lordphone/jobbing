@@ -1,0 +1,1 @@
+| 2026-11-11 | Roblox | Software Engineer, Engine Harmony | https://careers.roblox.com/jobs/8243631?gh_jid=8243631 | applied | — | 2026-11-10-roblox-software-engineer-engine-harmony | Software Engineering Intern | 8243631; San Mateo hybrid; $153–197K; asks 2+ yrs, C++ preferred (not in inventory); may not support H-1B |

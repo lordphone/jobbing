@@ -1,0 +1,57 @@
+% TD Bank — Mobile Software Engineer I (iOS) — R_1520654
+\documentclass[11pt, letterpaper]{article}
+\input{../../shared/preamble}
+\setlist*[itemize]{itemsep=0.7pt}
+
+\begin{document}
+
+\header{Toronto, ON}
+
+\section{Education}
+\edu{Carnegie Mellon University}{M.S.\ in Software Engineering \ $|$ \ GPA: 4.0 / 4.0}{Expected May 2027}{}
+Selected Coursework: Foundations of Software Engineering, Software Refactoring, Distributed Systems\\[1pt]
+\edu{University of Wisconsin--Madison}{B.S.\ in Computer Science \& B.S.\ in Computer Engineering \ $|$ \ GPA: 3.72 / 4.0}{May 2024}{}
+Selected Coursework: Mobile Computing Laboratory, Operating Systems, Software Engineering, Algorithms
+
+\section{Work Experience}
+\role{NewsBreak}{iOS Engineer Intern}{May -- August 2026}{Mountain View, CA}
+\begin{itemize}
+  \item Shipped \href{https://apps.apple.com/app/id6762649287}{SportsBreak}, a 43{,}695-line SwiftUI app, to the App Store as the primary iOS engineer and onboarded the team's second engineer; the app reached $\sim$6{,}000 installs and 1{,}119 peak daily active users.
+  \item Migrated the ad stack to AppLovin MAX, root-causing dead-stripped mediation adapters to \texttt{NSClassFromString} and proving the \texttt{-ObjC} linker fix; on \href{https://apps.apple.com/app/id6758861738}{DramaBreak}, fixed an invalid \texttt{Package.resolved} that had blocked SPM for the team for six weeks.
+  \item Built Firebase sign-in with Google, Apple, and email/password, upgrading guest-first anonymous sessions in place, and moved nine third-party integrations server-side so the binary ships zero third-party API credentials.
+  \item Built server-driven UI with 31 SwiftUI widget renderers over a 27-type backend registry, so a new catalog surface ships without an App Store release and an unknown widget kind is dropped instead of failing the page.
+  \item Shipped ActivityKit Live Activities and a widget extension sharing one scoreboard module across both targets; found that iOS silently drops a start push with no alert while APNs still returns HTTP 200.
+  \item Cleared App Store review through three trademark rejections and an ATT rejection, tracing the latter to SwiftUI's \texttt{.onChange} not firing for its initial value and moving the prompt to \texttt{didBecomeActive}.
+\end{itemize}
+
+\vspace{1pt}
+\role{Haddee Education}{Engineering Lead}{June -- September 2025}{San Diego, CA}
+\begin{itemize}
+  \item Led an 8-intern team through Agile sprints to ship a React, Next.js, FastAPI, and Supabase web app on GCP App Engine; broke down user stories, led PR reviews, and mentored interns on Git workflows, testing protocols, and scalable code practices.
+  \item Designed the database schemas and REST APIs for LangChain LLM features (resume parsing, improvement suggestions, and AI job matching), and built and reviewed the team's API structure.
+\end{itemize}
+
+\vspace{1pt}
+\role{ZenAI --- MiraclePlus (Formerly YC China) F23}{Full Stack Developer}{September -- December 2023}{Beijing, China}
+\begin{itemize}
+  \item Engineered a VC-backed startup's LLM mock-interview web app from 0$\to$1 as the sole engineer in React, Next.js, Supabase, and PostgreSQL; owned authentication, session state, and database interactions.
+  \item Iterated AI scoring and UI from user-testing sessions and recruiter feedback, and demoed to clients until three 200--500-person companies signed contracts.
+\end{itemize}
+
+\section{Skills}
+\begin{tabularx}{\textwidth}{@{}l @{\hspace{7pt}} >{\raggedright\arraybackslash}X@{}}
+  \textbf{iOS} & SwiftUI, ActivityKit, WidgetKit, APNs, Swift Package Manager, App Store Connect \\[1pt]
+  \textbf{Practices} & Git, REST APIs, Unit Testing, GitHub Actions, CI/CD, Agile/Scrum, Jira \\[1pt]
+  \textbf{Languages} & Swift, Python, Java, C, TypeScript, JavaScript, SQL, Bash \\[1pt]
+  \textbf{Backend \& Cloud} & Firebase, FastAPI, MongoDB, PostgreSQL, AWS, Kubernetes (EKS), Docker, React \\[1pt]
+  \textbf{Certifications} & AWS Certified Solutions Architect -- Associate, AWS Certified Cloud Practitioner \\
+\end{tabularx}
+
+\section{Projects \& Leadership}
+\begin{itemize}
+  \item \textbf{OS coursework (UW--Madison):} Wrote a pthread quicksort in C with mutex-protected worker counts and condition-variable completion signaling, and contributed xv6 system-call entry points and a clone wrapper.
+  \item \textbf{\href{https://github.com/lordphone/jobbing}{jobbing}:} Orchestrated Claude Code skills, Sonnet sub-agents (20 companies each), and Python validators that track new-grad hiring at $\sim$1{,}900 companies, rerunning any agent whose research fails validation.
+  \item \textbf{ECE Leadership \& Engagement Fellow} (CMU, Aug 2026 -- present): Own budgeting, marketing, and outreach for ECE student programs, including company-sponsored hackathons and alumni events.
+\end{itemize}
+
+\end{document}

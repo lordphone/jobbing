@@ -1,0 +1,1 @@
+| 2026-11-11 | Ande | Software Engineer, AI (Early Career) | https://jobs.ashbyhq.com/ande/8ff8145e-8040-4a7a-a90c-cc1fdc36deb1 | applied | — | 2026-11-10-ande-software-engineer-ai-early-career | AI Engineer Intern | NYC; $120–160K + equity; asks 1 yr pro exp w/ strong internships or 1–2 yrs building with AI |

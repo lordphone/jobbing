@@ -1,0 +1,1 @@
+| 2026-11-10 | AMD | Software Engineer – AI Inference Integration and Optimization | https://careers.amd.com/careers-home/jobs/96263 | draft | — | 2026-11-10-amd-software-engineer-ai-inference-integration-optimization | Software Engineering Intern | 96263; CG-AIM; Austin or Markham; no visa sponsorship; C++/ROCm/HIP/ONNX not in inventory |

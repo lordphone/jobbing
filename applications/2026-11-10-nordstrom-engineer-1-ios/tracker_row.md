@@ -1,0 +1,1 @@
+| 2026-11-10 | Nordstrom | Engineer 1: iOS (Hybrid - Seattle, WA) | https://nordstrom.wd501.myworkdayjobs.com/nordstrom_careers/job/Seattle-WA/Engineer-1--iOS--Hybrid---Seattle--WA-_R-895887 | draft | — | 2026-11-10-nordstrom-engineer-1-ios | iOS Engineer Intern | R-895887; Seattle hybrid; $104.5–162.5K; "would love" 1+ yr; Kotlin not in inventory |

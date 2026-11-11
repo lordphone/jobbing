@@ -1,0 +1,1 @@
+| 2026-11-10 | AMD | MTS Software Development Engineer | https://careers.amd.com/careers-home/jobs/94460 | draft | — | 2026-11-10-amd-mts-software-development-engineer | Software Engineering Intern | 94460; Austin; PERM-style; MS + 2 yrs exp asked; weak fit on experience |

@@ -1,0 +1,1 @@
+| 2026-11-11 | StubHub | Software Engineer I (New Grad) - Consumer Experience | https://job-boards.eu.greenhouse.io/stubhubinc/jobs/5027626101 | applied | — | 2026-11-10-stubhub-software-engineer-i-new-grad-consumer-experience | Full-Stack Engineer Intern | 5027626101; NYC hybrid 3 days; $120–150K; up to ~1 yr experience |

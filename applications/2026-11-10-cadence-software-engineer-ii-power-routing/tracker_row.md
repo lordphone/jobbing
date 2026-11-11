@@ -1,0 +1,1 @@
+| 2026-11-10 | Cadence | Software Engineer II | https://cadence.wd1.myworkdayjobs.com/Univ_Careers/job/SAN-JOSE/Software-Engineer-II_R57067 | draft | — | 2026-11-10-cadence-software-engineer-ii-power-routing | Software Engineering Intern | R57067; Innovus power routing; San Jose; $105–195K; MS + C/C++ required, C++ and VLSI CAD not in inventory |

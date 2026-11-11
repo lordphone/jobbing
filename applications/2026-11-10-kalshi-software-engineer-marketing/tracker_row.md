@@ -1,0 +1,1 @@
+| 2026-11-11 | Kalshi | Software Engineer, Marketing | https://jobs.ashbyhq.com/kalshi/49734bb7-ca1f-40fe-a5cf-27ccb8f70c6e | applied | — | 2026-11-10-kalshi-software-engineer-marketing | Software Engineering Intern | no job ID; NYC office; $115K+ and equity; Growth team; asks Bachelor's + 2 yrs production, "new graduates encouraged" |

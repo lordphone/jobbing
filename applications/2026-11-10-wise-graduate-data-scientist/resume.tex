@@ -1,0 +1,62 @@
+% Wise — Graduate Data Scientist (Austin) — SmartRecruiters 744000160933600
+\documentclass[11pt, letterpaper]{article}
+\input{../../shared/preamble}
+\setlist*[itemize]{itemsep=0.7pt}
+
+\begin{document}
+
+\header{Mountain View, CA}
+
+\section{Education}
+\edu{Carnegie Mellon University}{M.S.\ in Software Engineering \ $|$ \ GPA: 4.0 / 4.0}{Expected May 2027}{}
+Selected Coursework: Machine Learning, Data Science for Software Engineering, Large Language Model Systems\\[1pt]
+\edu{University of Wisconsin--Madison}{B.S.\ in Computer Science \& B.S.\ in Computer Engineering \ $|$ \ GPA: 3.72 / 4.0}{May 2024}{}
+Selected Coursework: Algorithms, Large Language Models in Practice, Data Structure \& Programming III
+
+\section{Work Experience}
+\role{NewsBreak}{AI Engineer Intern}{May -- August 2026}{Mountain View, CA}
+\begin{itemize}
+  \item Built a news-alert pipeline that LLM-scores each article and fires above a percentile of its topic's 7-day score distribution; calibrated on 4{,}100+ decision rows in production shadow, cutting filler from 34\% to 4\%.
+  \item Hand-graded alerts and found that non-events and real events scored alike (median 89 vs.\ 90 of 100), so added a categorical event gate; its block rate held on a 127-alert holdout (36\% vs.\ 37\% on the tuned day).
+  \item Retired my own corroboration-based news detector once 19 hours of production data showed it fired a median 15 hours after a story's first article, vs.\ 1.8 min for the pipeline; kept its signal as offline ground truth.
+  \item Traced a 65\% failure rate in a shared LLM pipeline to an unbounded reasoning loop, sized a 2{,}048-token cap against a p95 of 1{,}197 tokens, and matched the rate with a binomial model (49--66\%).
+  \item Developed an LLM search API with hybrid retrieval (keyword, full-text, and bge embeddings fused by RRF); entity resolution answered 20/20 logged queries that used to return nothing.
+  \item Launched a personalized LLM morning digest in \href{https://apps.apple.com/app/id6762649287}{SportsBreak} that reached 5{,}026 users ($\sim$81\% of the base), and ran an A/B test of menu options on DramaBreak, reading click-through rate in Amplitude.
+\end{itemize}
+
+\vspace{1pt}
+\role{Haddee Education}{Engineering Lead}{June -- September 2025}{San Diego, CA}
+\begin{itemize}
+  \item Led an 8-intern team to ship a React, Next.js, FastAPI, and Supabase web app, and designed the schemas and REST APIs for LangChain resume parsing and AI job matching.
+\end{itemize}
+
+\vspace{1pt}
+\role{ZenAI --- MiraclePlus (Formerly YC China) F23}{Full Stack Developer}{September -- December 2023}{Beijing, China}
+\begin{itemize}
+  \item Built a VC-backed startup's LLM mock-interview web app from 0$\to$1 as the sole engineer, and iterated its AI scoring with recruiters and user-testing sessions until three 200--500-person companies signed contracts.
+\end{itemize}
+
+\section{Research Experience}
+\role{Control \& Learning Group --- Carnegie Mellon University}{Graduate Researcher $|$ Advisor: Prof.\ Yorie Nakahira}{February -- June 2026}{}
+\begin{itemize}
+  \item Implemented Bayesian estimators for real-time road-friction adaptation (LuGre tire models), and mapped natural-language instructions to formal safety specs with multi-turn LLMs.
+  \item Developed an Online Adaptive Probabilistic Safety Certificate with PhD researchers for stochastic systems under environmental uncertainty; it outperformed Adaptive MPC in 3-DOF vehicle simulations.
+\end{itemize}
+
+\section{Skills}
+\begin{tabularx}{\textwidth}{@{}l @{\hspace{7pt}} >{\raggedright\arraybackslash}X@{}}
+  \textbf{Languages} & Python, SQL, Java, Go, TypeScript, Swift, C \\[1pt]
+  \textbf{ML \& Statistics} & PyTorch, NumPy, OpenCV, CUDA, Bayesian estimation, RAG, bge embeddings \\[1pt]
+  \textbf{Data \& Tools} & PostgreSQL, MySQL, MongoDB, Amplitude, Langfuse, LLM tool calling / agents, Git \\[1pt]
+  \textbf{Cloud} & AWS, GCP Vertex AI, Kubernetes (EKS), Docker, FastAPI \\[1pt]
+  \textbf{Certifications} & AWS Certified Solutions Architect -- Associate, AWS Certified Cloud Practitioner \\
+\end{tabularx}
+
+\section{Projects}
+\begin{itemize}
+  \item \textbf{\href{https://github.com/lordphone/my-av}{my-av}:} Trained a PyTorch CNN-GRU that predicts steering angle and speed from 20-frame (1\,s) video on local CUDA and GCP Vertex AI, with a data pipeline (shuffling, temporal windowing) over 33 hours of Comma2k19.
+  \item \textbf{\href{https://github.com/lordphone/jobbing}{jobbing}:} Orchestrated Claude Code skills, Sonnet sub-agents (20 companies each), and Python validators that track new-grad hiring at $\sim$1{,}900 companies, rerunning any agent whose research fails validation.
+  \item \textbf{codingplans:} Building a site that tests LLM coding plans (Z.AI, MiniMax, Kimi) for degraded caching.
+\end{itemize}
+
+\end{document}

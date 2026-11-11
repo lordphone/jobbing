@@ -1,0 +1,1 @@
+| 2026-11-11 | D. E. Shaw | Quant Systems: Systems Developer (New York) | https://www.deshaw.com/careers/quant-systems-systems-developer-new-york-5739 | applied | — | 2026-11-10-de-shaw-quant-systems-systems-developer | Engineering Intern | 5739; NYC; $200–250K base; infra / HPC role, no YOE minimum |

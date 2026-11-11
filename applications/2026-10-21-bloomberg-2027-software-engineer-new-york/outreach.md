@@ -13,7 +13,7 @@ Hi [Name]! I'm at CMU for my master's and applying for Bloomberg's 2027 Software
 | Name | Link | Type | Sent | Status | Notes |
 |------|------|------|------|--------|-------|
 | Zekun Li | https://www.linkedin.com/in/leetsekun/ | CMU alum | 10-21 | no reply | |
-| Hao Yuan | https://www.linkedin.com/in/haoyuan7/ | CMU alum | 10-21 | no reply | ASKB team; banner line added |
+| Hao Yuan | https://www.linkedin.com/in/haoyuan7/ | CMU alum | 10-21 | replied | ASKB team; banner line added |
 | Siqi Xiong | https://www.linkedin.com/in/siqi-xiong/ | CMU alum | 10-21 | no reply | |
 | Tianrui Liu | https://www.linkedin.com/in/tianrui-liu-6443bb149/ | CMU alum | 10-21 | no reply | |
 | Andy Su | https://www.linkedin.com/in/andythsu/ | CMU alum | 10-21 | no reply | |

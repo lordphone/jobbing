@@ -1,0 +1,1 @@
+| 2026-11-10 | AMD | Software Development Engineer | https://careers.amd.com/careers-home/jobs/93936 | draft | — | 2026-11-10-amd-software-development-engineer-93936 | Software Engineering Intern | 93936; Austin; PERM-style ad; asks CUDA / GPU architecture |

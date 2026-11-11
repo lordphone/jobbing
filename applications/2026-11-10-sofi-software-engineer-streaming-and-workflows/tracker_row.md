@@ -1,0 +1,1 @@
+| 2026-11-11 | SoFi | Software Engineer, Streaming and Workflows | https://sofi.com/careers/job/8198207003?gh_jid=8198207003 | applied | — | 2026-11-10-sofi-software-engineer-streaming-and-workflows | Backend Engineer Intern | 8198207003; IC2, Seattle; Bachelor's + 2 yrs or Master's with none; no pay posted |

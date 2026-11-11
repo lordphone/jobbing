@@ -1,0 +1,56 @@
+% AMD — Software Engineer – AI Inference Integration and Optimization (CG-AIM) — Req 96263
+\documentclass[11pt, letterpaper]{article}
+\input{../../shared/preamble}
+\setlist*[itemize]{itemsep=0.7pt}
+
+\begin{document}
+
+\header{Mountain View, CA}
+
+\section{Education}
+\edu{Carnegie Mellon University}{M.S.\ in Software Engineering \ $|$ \ GPA: 4.0 / 4.0}{Expected May 2027}{}
+Selected Coursework: Large Language Model Systems, Machine Learning, Distributed Systems\\[1pt]
+\edu{University of Wisconsin--Madison}{B.S.\ in Computer Science \& B.S.\ in Computer Engineering \ $|$ \ GPA: 3.72 / 4.0}{May 2024}{}
+Selected Coursework: Operating Systems, Computer Architecture, Algorithms
+
+\section{Work Experience}
+\role{NewsBreak}{Software Engineering Intern}{May -- August 2026}{Mountain View, CA}
+\begin{itemize}
+  \item Profiled a 65\% run-failure rate in another team's LLM workers with Langfuse traces: an unbounded reasoning loop ran to a 16{,}384-token ceiling, so I sized a 2{,}048-token cap against the p95 of 1{,}197 tokens on successful reads; found one stalled Redis Streams read killed a whole asyncio batch.
+  \item Re-keyed a per-user cache that could never hit (13.2 MB per user) to one shared 10.9 MB copy as pod memory neared its 512\,MiB limit, and cut home-load copy time from 9.0\,ms to 0.89\,ms with shallow copies.
+  \item Integrated the AppLovin MAX ad SDK with Liftoff and Mintegral mediation; traced missing adapters to the linker dead-stripping static archives and proved the \texttt{-ObjC} fix (+7.5\,MB binary, 0 $\to$ 2 adapter symbols).
+  \item Built a personalized LLM news-alert pipeline (embeddings, per-article LLM scoring, LLM duplicate check) as a Kubernetes CronJob at $\sim$1{,}200 LLM calls/day and $\sim$2\,min from ingest to decision; validated it on 4{,}100+ logged decisions in production shadow and cut filler alerts 34\% $\to$ 4\%.
+  \item Shipped a streaming LLM search agent (0.85\,s to first token vs.\ 2.53\,s for the full answer) over hybrid keyword and vector retrieval fused by RRF; entity resolution got 20/20 logged queries right that had returned nothing.
+  \item Built the Python FastAPI / MongoDB backend for \href{https://apps.apple.com/app/id6762649287}{SportsBreak} ($\sim$6{,}000 installs) from its first commit to 89 endpoints on AWS EKS, with $\sim$1{,}450 offline tests in CI; its MongoDB fake reproduces a production failure that had silently killed a search leg behind HTTP 200.
+\end{itemize}
+
+\vspace{1pt}
+\role{Haddee Education}{Engineering Lead}{June -- September 2025}{San Diego, CA}
+\begin{itemize}
+  \item Led an 8-intern team through Agile sprints to ship a React, Next.js, FastAPI, and Supabase web app from 0$\to$1 on GCP App Engine; led PR reviews and mentored interns on Git workflows and testing.
+  \item Designed the database schemas and REST APIs for LangChain LLM features: resume parsing, improvement suggestions, and AI job matching.
+\end{itemize}
+
+\vspace{1pt}
+\role{ZenAI --- MiraclePlus (Formerly YC China) F23}{Full Stack Developer}{September -- December 2023}{Beijing, China}
+\begin{itemize}
+  \item Engineered a VC-backed startup's LLM mock-interview web app from 0$\to$1 as the sole engineer (React, Next.js, Supabase); iterated AI scoring with users and recruiters until three 200--500-person companies signed contracts.
+\end{itemize}
+
+\section{Skills}
+\begin{tabularx}{\textwidth}{@{}l @{\hspace{7pt}} >{\raggedright\arraybackslash}X@{}}
+  \textbf{Languages} & Python, C, Go, SQL, Bash, Swift, TypeScript, Java \\[1pt]
+  \textbf{ML \& Inference} & PyTorch, CUDA, NumPy, GCP Vertex AI, Langfuse, RAG, LLM tool calling \\[1pt]
+  \textbf{Systems \& Infra} & Linux, Docker, Kubernetes (EKS), Helm, asyncio, Redis Streams, Prometheus, Grafana \\[1pt]
+  \textbf{Tools \& CI} & pytest, GitHub Actions, Jenkins, ruff, pyright, Git, FastAPI, MongoDB \\[1pt]
+  \textbf{Certifications} & AWS Certified Solutions Architect -- Associate, AWS Certified Cloud Practitioner \\
+\end{tabularx}
+
+\section{Projects}
+\begin{itemize}
+  \item \textbf{\href{https://github.com/lordphone/my-av}{my-av}:} Trained a PyTorch CNN-GRU that predicts steering angle and speed from 20-frame (1\,s) video on local CUDA and GCP Vertex AI, with a data pipeline over 33 hours of Comma2k19 footage and streaming inference.
+  \item \textbf{codingplans:} Building a site that rates LLM coding plans; ran KV-cache, long-context, and needle-in-a-haystack tests on plans bought from Z.AI, MiniMax, and Kimi to show which providers weakened caching or heavily quantized models.
+  \item \textbf{OS coursework (UW--Madison):} Wrote a pthread quicksort in C with mutex-protected worker counts and condition-variable completion signaling, and contributed xv6 system-call entry points and a clone wrapper.
+\end{itemize}
+
+\end{document}

@@ -1,0 +1,57 @@
+% SailPoint — UI Engineer — R014604
+\documentclass[11pt, letterpaper]{article}
+\input{../../shared/preamble}
+\setlist*[itemize]{itemsep=0.7pt}
+
+\begin{document}
+
+\header{Mountain View, CA}
+
+\section{Education}
+\edu{Carnegie Mellon University}{M.S.\ in Software Engineering \ $|$ \ GPA: 4.0 / 4.0}{Expected May 2027}{}
+Selected Coursework: Foundations of Software Engineering, Software Refactoring, Distributed Systems\\[1pt]
+\edu{University of Wisconsin--Madison}{B.S.\ in Computer Science \& B.S.\ in Computer Engineering \ $|$ \ GPA: 3.72 / 4.0}{May 2024}{}
+Selected Coursework: Software Engineering, Mobile Computing Laboratory, Algorithms
+
+\section{Work Experience}
+\role{NewsBreak}{Full-Stack Engineer Intern}{May -- August 2026}{Mountain View, CA}
+\begin{itemize}
+  \item Shipped the \href{https://apps.apple.com/app/id6762649287}{SportsBreak} SwiftUI app (233 views, 196 previews) to the App Store as the team's primary iOS engineer and sole backend author; the app reached $\sim$6{,}000 installs and 1{,}119 peak daily active users.
+  \item Designed a server-driven UI over 27 widget types for feed paging, the topics catalog, and search, so a new catalog surface ships without an App Store release and unknown widget kinds drop instead of failing a page.
+  \item Cut the World feed from 25--30 client requests to one backend call, and paged its first load from a 2.8 MB payload ($\sim$4.7\,s) down to 20 sections of about 0.27 MB.
+  \item Built the FastAPI / MongoDB backend from its first commit to 89 REST endpoints on AWS EKS, with $\sim$1{,}450 offline tests gating every merge in CI (ruff, pyright, pytest); set up Prometheus and Grafana.
+  \item Shipped Firebase sign-in (Google, Apple, email) with guest-first sessions that upgrade in place, and a 72-event analytics catalog emitted through typed methods and checked against a server-side allowlist; moved nine third-party integrations server-side so the app ships zero third-party API credentials.
+  \item Fixed an App Store rejection by moving the tracking prompt off SwiftUI \texttt{.onChange}, which skipped it on cold launch; found iOS drops Live Activity start pushes with no alert while APNs returns HTTP 200.
+\end{itemize}
+
+\vspace{1pt}
+\role{Haddee Education}{Engineering Lead}{June -- September 2025}{San Diego, CA}
+\begin{itemize}
+  \item Led an 8-intern team through Agile sprints to take a React, Next.js, FastAPI, and Supabase web app from 0$\to$1 on GCP App Engine; broke down user stories, led PR reviews, and mentored interns on Git workflows.
+  \item Designed the database schemas and REST APIs behind LangChain LLM features (resume parsing, improvement suggestions, and AI job matching), and built and reviewed the API structure the front end called.
+\end{itemize}
+
+\vspace{1pt}
+\role{ZenAI --- MiraclePlus (Formerly YC China) F23}{Full Stack Developer}{September -- December 2023}{Beijing, China}
+\begin{itemize}
+  \item Engineered a VC-backed startup's LLM mock-interview web app from 0$\to$1 as the sole engineer in React, Next.js, Supabase, and PostgreSQL; owned authentication, session state, and database interactions.
+  \item Iterated the UI and AI scoring from user-testing sessions and recruiter feedback, and demoed the product to clients until three 200--500-person companies signed contracts.
+\end{itemize}
+
+\section{Skills}
+\begin{tabularx}{\textwidth}{@{}l @{\hspace{7pt}} >{\raggedright\arraybackslash}X@{}}
+  \textbf{Languages} & TypeScript, JavaScript, HTML, CSS, Python, Java, Swift, SQL \\[1pt]
+  \textbf{Web \& UI} & React, Next.js, Tailwind CSS, SwiftUI, REST APIs, FastAPI, Firebase, Supabase \\[1pt]
+  \textbf{CI/CD \& Testing} & Jenkins, GitHub Actions, Git, pytest, Unit Testing, Prometheus, Grafana, Jira \\[1pt]
+  \textbf{Cloud \& Data} & AWS, GCP, Kubernetes (EKS), Docker, MongoDB, PostgreSQL, Linux \\[1pt]
+  \textbf{Certifications} & AWS Certified Solutions Architect -- Associate, AWS Certified Cloud Practitioner \\
+\end{tabularx}
+
+\section{Projects}
+\begin{itemize}
+  \item \textbf{\href{https://github.com/lordphone/jobbing}{jobbing}:} Built a Claude Code job-search system of agent skills and Python validators that tracks new-grad hiring at $\sim$1{,}900 companies and tailors a one-page LaTeX resume per application.
+  \item \textbf{\href{https://github.com/lordphone/my-av}{my-av}:} Trained a PyTorch CNN-GRU that predicts steering angle and speed from 1\,s video on local CUDA and GCP Vertex AI, with a data pipeline over 33 hours of Comma2k19 and streaming inference.
+  \item \textbf{codingplans:} Building a website that rates LLM coding plans; bought plans from Z.AI, MiniMax, and Kimi and ran KV-cache, long-context, and needle-in-a-haystack tests that show which providers cut caching or heavily quantized their models, to see what tokens really cost without subsidies.
+\end{itemize}
+
+\end{document}

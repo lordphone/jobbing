@@ -1,0 +1,1 @@
+| 2026-11-10 | Western Digital | Software Engineer | https://jobs.smartrecruiters.com/WesternDigital/744000160973301 | applied | 2026-11-11 | 2026-11-10-western-digital-software-engineer | Software Engineering Intern | 744000160973301; early-career pipeline (San Jose, Fremont, Irvine, CO, MN); 0–2+ yrs; anticipated deadline 2027-01-20 |

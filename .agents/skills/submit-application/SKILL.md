@@ -2,40 +2,81 @@
 name: submit-application
 description: >-
   Fills in and submits an online job application (Ashby, Greenhouse, Lever,
-  Workday and similar) in Claude in Chrome, using the application's
-  tailored resume, inventory/profile.md, and the answers/ bank. Use when he
-  says "apply to X", "submit this application", or pastes an application-form
-  URL and wants it filled.
+  SmartRecruiters, Workday and similar) in Claude in Chrome, using the
+  application's tailored resume, inventory/profile.md, and the answers/ bank.
+  Use when he says "apply to X", "submit this application", or pastes an
+  application-form URL and wants it filled.
 ---
 
 # Submit an application
 
-The resume is built first. This skill fills the form and submits it. His "apply to X" is the approval to submit; do not stop for a review (his rule, 2026-11-04).
+The resume is built first. This skill fills the form and submits it. His request to apply is the approval to submit. A request covers every form it names: one posting, or a list or batch of postings. Do not stop for a review (his rule, 2026-11-04).
 
 ## Before opening the form
 
 1. Find the application in `applications/TRACKER.md` (match as in `update-application`). If there is no folder with a `Lordphone_Wen_Resume.pdf`, run `new-application` first.
    - Already applied to this role? If the posting has a different job ID (a repost under a new req), apply without asking. If it is the same job ID he already applied to, skip it and tell him.
-2. Read `inventory/profile.md` (contact details, work authorization, the "Application forms" section) and the folder's `jd.md`.
+2. Read `inventory/profile.md` (contact details, citizenship, the "Application forms" facts), `inventory/education.md`, and the folder's `jd.md`.
 
 ## Fill the form
 
-1. Use Claude in Chrome (load the chrome-browser skill; its `file_upload` tool can attach the resume). Always use Chrome, never the built-in browser (his rule, 2026-11-05). If Chrome is not connected, stop and ask him to connect the extension, then continue once it is. Open the application URL in a new tab. Ashby loads the form a second or two after the page; wait, then `find` / `read_page` to list every field and its options. On Workday, always choose **Apply Manually**, never "Use My Last Application" or "Autofill with Resume".
+1. Use Claude in Chrome (load the chrome-browser skill). Always use Chrome, never the built-in browser (his rule, 2026-11-05). If Chrome is not connected, stop and ask him to connect the extension. Open the application in a new tab, and touch only tabs you created.
+   - If a form offers apply-as-guest, use it instead of signing in (his rule, 2026-11-05).
+   - On Workday, always choose **Apply Manually**, never "Use My Last Application" or "Autofill with Resume".
+   - Wait for the form to load, then `find` / `read_page` to list every field and its options.
 2. Fill what the inventory answers, with `form_input`:
-   - name, email, phone, LinkedIn, GitHub, location from `profile.md`
-   - school, degree, GPA, dates from `inventory/education.md`
-   - work history: the roles on that application's resume. Leave China Unicom (`inventory/china-unicom.md`) off unless the form already lists it; then keep it
-   - EEO (gender, race, veteran, disability) from the "Application forms" section of `profile.md`
-3. Resume upload: call Chrome's `file_upload` on the Resume file input with the absolute path to `applications/<folder>/Lordphone_Wen_Resume.pdf`. Never click the upload button (it opens a native picker). Pick the Resume field's input, not the "autofill from resume" one, which overwrites fields already filled.
-4. Verify by script before review: read back every text value, the checked radios (via their `label[for=id]`), and the uploaded file name.
-5. Written questions: follow `.agents/skills/answers/SKILL.md`. Reuse a saved answer when the wording matches; otherwise write a new one from `answers/stories.md` and inventory. Copy-paste rules from AGENTS.md apply (no semicolons). Never invent a fact; if a story is missing what the question asks (a link, how he checked the work), ask him for it.
-6. Anything `profile.md` lists as "not given yet", or any question the inventory does not answer: ask him. This is the only reason to stop before submitting. Put all open questions in one message. Record each answer in `profile.md` so the next form does not ask again.
-7. Never create an account, type a password, or solve a CAPTCHA. If the site needs a sign-in (Workday, Oracle, Avature) or shows a CAPTCHA, ask him to do that step in the browser pane, then continue.
+   - name, email, phone, LinkedIn, GitHub, location from `profile.md`. Use the Canadian mailing address and Toronto location for Canada-only postings.
+   - school, degree, GPA, dates and college from `inventory/education.md`
+   - work history: the roles on that application's resume, plus China Unicom (`inventory/china-unicom.md`) on every form, even though it never goes on the resume (his rule, 2026-11-05)
+   - EEO from the "Application forms" section of `profile.md`
+3. Resume upload: call Chrome's `file_upload` on the Resume file input with the absolute path to `applications/<folder>/Lordphone_Wen_Resume.pdf`. Never click the upload button, because it opens a native picker. Pick the Resume field's input, not the "autofill from resume" one, which overwrites fields already filled. A transcript field takes the file `profile.md` names.
+4. Answer every other question by the rules in "Answering questions" below.
+5. Verify by script before submitting: read back every text value, the checked radios and checkboxes (via their `label[for=id]`), every dropdown, and the uploaded file names.
+
+## Answering questions
+
+Answer every question yourself with your best judgment. Never stop to ask him (his rule, 2026-11-11). This covers every question, including ones no rule below mentions.
+
+- **Facts:** take them from `profile.md`, `education.md` and inventory. Work authorization and citizenship are always answered truthfully, never as a US citizen or permanent resident.
+- **Screening questions:** answer so he is not disqualified (his rule, 2026-10-29). Can perform essential functions, able to work overtime, legal working age, legally authorized to work without restrictions (TN lets him work any SWE job): Yes.
+- **Experience and skill questions:** pick the answer that fits the job's requirements whenever inventory supports it on a fair reading. Coursework, projects and internships count unless the question says "professional" or "full-time". "Years with X" counts from when he started using X, including coursework since Sep 2019 (Python 2+ years: Yes). Never claim experience inventory contradicts (for example Unity or game development, or professional computer vision). In that case answer truthfully and still submit.
+- **Agreements and consents:** accept them. This covers arbitration agreements, AI interview note-taker or recording consent, accuracy affirmations, privacy notices, data-processing, biometric and terms checkboxes (his rules, 2026-11-04 / 05 / 11).
+- **Salary:** use the rule in `profile.md`.
+  - Hourly range: the 75th percentile rounded to the nearest $1/hr. Annualize at 2,080 hours if the form wants a yearly figure.
+  - Total compensation with only a base range posted: the base figure, and say he is open on bonus and equity if the field is free text.
+  - No range posted: leave it blank if optional. If free text, write "Open to discussion based on the full compensation package". If numeric-only, use your best market estimate for a new-grad role at that company and location.
+- **Written questions:** follow `.agents/skills/answers/SKILL.md`, but always write a fresh answer for the exact question. Never paste a saved answer unchanged (his rule, 2026-11-05). Write in his voice, modeled on answers marked `author: him` in `answers/questions/`. Facts come from `answers/stories.md` and inventory. Copy-paste rules from AGENTS.md apply: no semicolons, no jargon a recruiter can't parse. Never invent a fact. If no story covers what the question asks, write the best answer the inventory supports. Opinion questions ("most beautiful technical idea", "why us") are his to own, so pick from his real work and say why.
+- **Optional fields** no rule covers: leave them blank.
+
+## Things only he can do
+
+Stop and tell him only for actions he must take himself:
+- sign-in or account creation, including any form step that creates an account. Never type a password.
+- a CAPTCHA challenge
+- a take-home or assessment he must complete
+- a required file that doesn't exist yet
+
+Leave the tab open with everything else filled, and name the tab, company and exact action.
 
 ## Submit
 
-1. Once every field is filled and verified, click submit. Do not ask first: his request to apply is the approval. Each form needs its own request; "apply to X" does not cover a different company's form.
-2. Read the page and confirm the "application submitted" message. If a field errors, fix it and submit again.
-3. Then send him one summary of what was submitted: every filled field and every written answer (written answers in `text` blocks).
-4. Save any new written answer under `answers/questions/<type>.md` and add the company to the story's `used with`.
-5. Update the tracker row to `applied` with today's date, as in `update-application`.
+1. Once every field is filled and verified, click submit. Always submit (his rule, 2026-11-11). Do not ask first.
+2. If the permission system blocks the submit or a consent click, do not try another route. Leave the form filled and the tab open, and report the tab and the action. The coordinator, or he, clicks it.
+3. Read the page and confirm the "application submitted" message. If a field errors, fix it and submit again.
+4. Then send him one summary of what was submitted: every filled field and every written answer (written answers in `text` blocks).
+5. Save any new written answer under `answers/questions/<type>.md` and add the company to the story's `used with`.
+6. Update the tracker row to `applied` with today's date, as in `update-application`. When several applications run in parallel, write the row to the folder's `tracker_row.md` instead and let the coordinator sync `TRACKER.md`.
+
+## Site notes
+
+- **Ashby:** the form is the posting URL plus `/application`. The page has an invisible reCAPTCHA that usually never shows a challenge.
+- **Greenhouse behind a company page** (careerpuck, esri.com, sofi.com, fanduel.careers, newrocket.com and similar): the company page often embeds the form in a cross-origin iframe. Open `https://job-boards.greenhouse.io/embed/job_app?for=<board>&token=<job id>` directly.
+- **SmartRecruiters:** use guest Easy Apply. Typeahead fields (title, company, location, institution) only keep a value after you click a suggestion. Month pickers open on the current year.
+- **Shadow-DOM file inputs** (SmartRecruiters and others), where `file_upload` can't reach the input:
+  1. add a temporary light-DOM `<input type=file>` with JavaScript
+  2. `file_upload` to it
+  3. copy its `files` into the real input with a DataTransfer and dispatch `change` / `input`
+  4. remove the temporary input and confirm the form shows the file
+
+  Never start a local web server for this.
+- **Sign-in portals** need his account first: Workday, iCIMS (including AMD, Planview and Schwab), Oracle Cloud (Fortinet) and Avature (Intuit, Synopsys). Each company is a separate account.

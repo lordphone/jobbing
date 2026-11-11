@@ -1,0 +1,1 @@
+| 2026-11-10 | AMD | Software Development Engineer | https://careers.amd.com/careers-home/jobs/93935 | draft | — | 2026-11-10-amd-software-development-engineer-93935 | Software Engineering Intern | 93935; Austin; PERM-style; 1 yr exp + firmware/kernel/drivers asked; weak fit |
