@@ -27,7 +27,9 @@ The resume is built first. This skill fills the form and submits it. His request
 2. Fill what the inventory answers, with `form_input`:
    - name, email, phone, LinkedIn, GitHub, location from `profile.md`. Use the Canadian mailing address and Toronto location for Canada-only postings.
    - school, degree, GPA, dates and college from `inventory/education.md`
-   - work history: the roles on that application's resume, plus China Unicom (`inventory/china-unicom.md`) on every form, even though it never goes on the resume (his rule, 2026-11-05)
+   - work history: the roles on that application's resume, plus China Unicom (`inventory/china-unicom.md`) unless the work is sensitive. It never goes on the resume (his rules, 2026-11-05 / 11).
+     - **Sensitive** means the employer or the role is in defense, military, aerospace or space, intelligence, government (agencies, contractors, national labs), national-security or government-facing cybersecurity, telecom, or critical infrastructure (energy, utilities, water). It also means any posting that mentions export control (ITAR / EAR), "U.S. person", a security clearance, or ties to foreign governments or countries of concern. When it is a close call, treat it as sensitive and leave China Unicom off.
+     - Leaving it off is never a false answer. If a form asks for complete employment history, or directly asks about past work for a foreign government or a state-owned company, include China Unicom and answer truthfully.
    - EEO from the "Application forms" section of `profile.md`
 3. Resume upload: call Chrome's `file_upload` on the Resume file input with the absolute path to `applications/<folder>/Lordphone_Wen_Resume.pdf`. Never click the upload button, because it opens a native picker. Pick the Resume field's input, not the "autofill from resume" one, which overwrites fields already filled. A transcript field takes the file `profile.md` names.
 4. Answer every other question by the rules in "Answering questions" below.
