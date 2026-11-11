@@ -2,14 +2,13 @@
 
 Rewritten by `.agents/skills/apply-batch/scripts/queue.py`. Edit queue.json through the script, not by hand.
 
-Submitted 7 · Running 0 · Needs you 40 · Ready 1 · To build 1 · Skipped 3
+Submitted 9 · Running 0 · Needs you 39 · Ready 0 · To build 1 · Skipped 3
 
-## Needs you (4)
+## Needs you (3)
 
-- **FlexAI** — Software Engineer, New Grad: write: What interests you about working at FlexAI? (tab open) · rippling · [posting](https://ats.rippling.com/flexai/jobs/93ada67c-8527-427c-b2f6-4a5557b00674)
+- **FlexAI** — Software Engineer, New Grad: waiting on his answer to: What interests you about working at FlexAI? (form needs refilling) · rippling · [posting](https://ats.rippling.com/flexai/jobs/93ada67c-8527-427c-b2f6-4a5557b00674)
 - **Composio** — Fullstack Engineer, Product Team (New Grad): 1–2.5 hr take-home at apply.litmushiring.com/composio/ashby-newgrad (do it, or apply saying not yet) · ashby · [posting](https://jobs.ashbyhq.com/composio/01e0e7ad-44a2-44e8-9340-64ca70eff491)
 - **Composio** — Forward Deployed Engineer (New Grad): same Composio take-home as the Fullstack role · ashby · [posting](https://jobs.ashbyhq.com/composio/f83a19a0-8188-4100-9dd5-b259efb342e6)
-- **NewRocket** — AI Engineer/Anthropic-Campus Hire - US West: enter the 8-character security code Greenhouse emailed you, then click Submit application (tab open) · greenhouse · [posting](https://www.newrocket.com/careers/job?gh_jid=6163518004)
 
 ## Sign in first (36)
 
@@ -52,15 +51,11 @@ Open the posting in Chrome, sign in or create the account, leave the tab open, a
 - **HP** — Software Systems Engineer - HP IQ · workday · [posting](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/San-Francisco-California-United-States-of-America/Software-Systems-Engineer---HP-IQ_UNI4815-1)
 - **Sun Life** — ServiceNow Associate Software Engineer · workday · [posting](https://sunlife.wd3.myworkdayjobs.com/Experienced-Jobs/job/Waterloo-Ontario/ServiceNow-Associate-Software-Engineer_JR00129490)
 
-## Ready to apply (1)
-
-- **Intuitive Surgical** — Software Engineer – Emulation and Automated Test
-
 ## Resume not built yet (1)
 
 - **HCA Healthcare** — Associate Application Developer ServiceNow: page behind a Cloudflare bot check; build the resume from a JD read in Chrome
 
-## Submitted (7)
+## Submitted (9)
 
 - **Charles Schwab** — Jr. Software Developer (closes 2026-11-11)
 - **Verkada** — Software Engineer - Computer Vision
@@ -68,7 +63,9 @@ Open the posting in Chrome, sign in or create the account, leave the tab open, a
 - **Verkada** — Backend Engineer
 - **Wise** — Graduate Data Scientist
 - **Nutanix** — Software Engineer 2 – AHV / Linux Kernel
+- **NewRocket** — AI Engineer/Anthropic-Campus Hire - US West
 - **FanDuel** — Quantitative Software Engineer
+- **Intuitive Surgical** — Software Engineer – Emulation and Automated Test
 
 ## Skipped (3)
 

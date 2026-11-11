@@ -64,6 +64,18 @@ Run `python3 $AB/queue.py targets --exclude "<companies he ruled out>" -- <recen
   Point him to `applications/QUEUE.md` for the full state.
 - Then start the next batch.
 
+## Tabs (his rule, 2026-11-11)
+
+He should never have to hunt for a tab.
+- Every form agent reports its Chrome tab ID and the tab's title. Record it with `queue.py tab ID TABID "TITLE"`.
+- **Don't close tabs while any agent is still working.** Closing tabs can make Chrome dissolve the whole tab group, which cuts every running agent off from its tab (2026-11-11). Close a batch's confirmed tabs in one go, only after every agent in that batch has reported back. `queue.py sync` prints which tabs to close. Then run `queue.py tab ID -`.
+- The only tabs left open are forms waiting on him. Every message that sends him to a tab names it by its **title**, which he can find with Chrome's tab search (⌘⇧A), never by ID alone. Bring that tab to the front with `tabs_select` before you tell him.
+- **Lost tab group:** if the tab group disappears, every agent tab is out of reach.
+  1. Create a new group (`tabs_context_mcp` with `createIfEmpty: true`).
+  2. Tell him straight away which forms were left in unreachable tabs. He should close those without submitting.
+  3. Refill any form that still needs him in a new tab. Don't send him looking for the old tab.
+- Never close or touch a tab you didn't open.
+
 ## Rules carried over from the first run (2026-11-10)
 
 - **Pausing:** when he says pause, stop every background agent at once. Report which forms were filled but not submitted.

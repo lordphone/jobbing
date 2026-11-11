@@ -10,7 +10,10 @@ applications/QUEUE.md (rewritten on every command). Run from the repo root.
   queue.py built          match each folder's tracker_row.md to its queue entry, add the draft row to TRACKER.md
   queue.py next [N]       print the next N entries ready for a form agent (built, guest form), default 5
   queue.py set ID STATE [NOTE]   STATE: new building built signin running blocked submitted skipped
-  queue.py sync           copy `applied` from each folder's tracker_row.md into TRACKER.md and the queue
+  queue.py sync           copy `applied` from each folder's tracker_row.md into TRACKER.md and the queue, and
+                          print the tabs of newly submitted entries so they get closed
+  queue.py tab ID TABID [TITLE]   record the Chrome tab an entry's form is in ('-' clears it)
+  queue.py tabs           list every tab the run still owns
   queue.py render         rewrite applications/QUEUE.md
 """
 import json, os, re, subprocess, sys, glob
@@ -155,6 +158,22 @@ def cmd_set(i, state, note=''):
     save(q)
 
 
+def cmd_tab(i, tab, title=''):
+    """Record which Chrome tab an entry's form is in ('-' clears it once the tab is closed)."""
+    q = load()
+    r = next(r for r in q if str(r['id']) == str(i) or r['slug'] == i)
+    r['tab'] = '' if tab == '-' else tab
+    r['tab_title'] = '' if tab == '-' else title
+    save(q)
+
+
+def cmd_tabs():
+    """Every open tab the run owns, so nothing is lost and finished tabs get closed."""
+    for r in load():
+        if r.get('tab'):
+            print(r['tab'], r['state'], r['company'], '|', r.get('tab_title') or r['role'])
+
+
 def cmd_sync():
     q = load()
     lines = open(TRACKER).read().split('\n')
@@ -179,6 +198,8 @@ def cmd_sync():
                     n += 1
             if r['state'] != 'submitted':
                 r['state'], r['note'] = 'submitted', ''
+                if r.get('tab'):
+                    print(f"close tab {r['tab']} ({r['company']}, submitted)")
     open(TRACKER, 'w').write('\n'.join(lines))
     save(q)
     print(f'{n} tracker rows set to applied')
@@ -188,7 +209,8 @@ def render(q):
     by = {s: [r for r in q if r['state'] == s] for s in STATES}
     line = lambda r: (f"- **{r['company']}** — {r['role']}"
                       + (f" (closes {r['deadline']})" if r['deadline'] else '')
-                      + (f": {r['note']}" if r['note'] else ''))
+                      + (f": {r['note']}" if r['note'] else '')
+                      + (f" · Chrome tab \"{r.get('tab_title') or r['role']}\"" if r.get('tab') else ''))
     out = ['# Application queue', '',
            'Rewritten by `.agents/skills/apply-batch/scripts/queue.py`. Edit queue.json through the script, not by hand.', '',
            f"Submitted {len(by['submitted'])} · Running {len(by['running'])} · Needs you "
@@ -221,6 +243,10 @@ if __name__ == '__main__':
         cmd_set(a[1], a[2], ' '.join(a[3:]))
     elif cmd == 'sync':
         cmd_sync()
+    elif cmd == 'tab':
+        cmd_tab(a[1], a[2], ' '.join(a[3:]))
+    elif cmd == 'tabs':
+        cmd_tabs()
     else:
         render(load())
         print(open(MD).read())

@@ -20,7 +20,7 @@ The resume is built first. This skill fills the form and submits it. His request
 
 ## Fill the form
 
-1. Use Claude in Chrome (load the chrome-browser skill). Always use Chrome, never the built-in browser (his rule, 2026-11-05). If Chrome is not connected, stop and ask him to connect the extension. Open the application in a new tab, and touch only tabs you created.
+1. Use Claude in Chrome (load the chrome-browser skill). Always use Chrome, never the built-in browser (his rule, 2026-11-05). If Chrome is not connected, stop and ask him to connect the extension. Open the application in a new tab, and touch only tabs you created. Report that tab's ID and title. Close it once the submission is confirmed, unless other agents are working in Chrome at the same time. In that case leave closing to the coordinator, because closing a tab can dissolve the shared tab group (2026-11-11).
    - If a form offers apply-as-guest, use it instead of signing in (his rule, 2026-11-05).
    - On Workday, always choose **Apply Manually**, never "Use My Last Application" or "Autofill with Resume".
    - Wait for the form to load, then `find` / `read_page` to list every field and its options.
