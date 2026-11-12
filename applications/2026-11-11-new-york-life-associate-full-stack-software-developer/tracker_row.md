@@ -1,0 +1,1 @@
+| 2026-11-11 | New York Life Insurance Company | Associate - Full-Stack Software Developer | https://careers.newyorklife.com/careers/job/45404606 | applied | — | 2026-11-11-new-york-life-associate-full-stack-software-developer | Full-Stack Engineer Intern | Req 95354; NYC hybrid 3 days; $81–115.5K; requires Varicent ICM |

@@ -1,0 +1,1 @@
+| 2026-11-11 | McKesson | Full Stack Software Engineer | https://mckesson.wd3.myworkdayjobs.com/External_Careers/job/Work-at-Home---Ohio-USA-WOHA/Full-Stack-Software-Engineer_JR0150756 | draft | — | 2026-11-11-mckesson-full-stack-software-engineer | Full-Stack Engineer Intern | JR0150756; remote US; $83.4–139K; no sponsorship incl. TN and OPT; asks 2+ yrs |

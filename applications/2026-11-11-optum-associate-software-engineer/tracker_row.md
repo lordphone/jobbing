@@ -1,0 +1,1 @@
+| 2026-11-11 | Optum (UnitedHealth Group) | Associate Software Engineer | https://careers.unitedhealthgroup.com/job/hartford/associate-software-engineer/34088/96047099136 | draft | — | 2026-11-11-optum-associate-software-engineer | Software Engineering Intern | 2361811; Hartford CT or remote US; $60.2–107.4K; React / Node / LangGraph |

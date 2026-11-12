@@ -2,12 +2,14 @@
 
 Rewritten by `.agents/skills/apply-batch/scripts/queue.py`. Edit queue.json through the script, not by hand.
 
-Submitted 14 · Running 0 · Needs you 34 · Ready 0 · To build 1 · Skipped 3
+Submitted 17 · Running 1 · Needs you 36 · Ready 0 · To build 1 · Skipped 6
 
-## Needs you (2)
+## Needs you (4)
 
 - **Composio** — Fullstack Engineer, Product Team (New Grad): 1–2.5 hr take-home at apply.litmushiring.com/composio/ashby-newgrad (do it, or apply saying not yet) · ashby · [posting](https://jobs.ashbyhq.com/composio/01e0e7ad-44a2-44e8-9340-64ca70eff491)
 - **Composio** — Forward Deployed Engineer (New Grad): same Composio take-home as the Fullstack role · ashby · [posting](https://jobs.ashbyhq.com/composio/f83a19a0-8188-4100-9dd5-b259efb342e6)
+- **Optum (UnitedHealth Group)** — Associate Software Engineer (req 2361811): UHG Taleo sign-in: sign in (or Apply as Guest > Send Email to set a password) in tab 'Begin your career journey with us!' · Chrome tab "Begin your career journey with us!" · other · [posting](https://careers.unitedhealthgroup.com/job/hartford/associate-software-engineer/34088/96047099136)
+- **McKesson** — Full Stack Software Engineer: JD says no sponsorship and counts TN / OPT as sponsorship ('should not apply'); per profile.md his sponsorship answer here is Yes. Confirm whether to apply anyway. · workday · [posting](https://mckesson.wd3.myworkdayjobs.com/External_Careers/job/Work-at-Home---Ohio-USA-WOHA/Full-Stack-Software-Engineer_JR0150756)
 
 ## Sign in first (32)
 
@@ -46,16 +48,20 @@ Open the posting in Chrome, sign in or create the account, leave the tab open, a
 - **HP** — Software Systems Engineer - HP IQ · workday · [posting](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/San-Francisco-California-United-States-of-America/Software-Systems-Engineer---HP-IQ_UNI4815-1)
 - **Sun Life** — ServiceNow Associate Software Engineer · workday · [posting](https://sunlife.wd3.myworkdayjobs.com/Experienced-Jobs/job/Waterloo-Ontario/ServiceNow-Associate-Software-Engineer_JR00129490)
 
+## Running (1)
+
+- **Visa** — Software Engineer · Chrome tab "Software Engineer (Visa Workday)"
+
 ## Resume not built yet (1)
 
 - **HCA Healthcare** — Associate Application Developer ServiceNow: page behind a Cloudflare bot check; build the resume from a JD read in Chrome
 
-## Submitted (14)
+## Submitted (17)
 
 - **Charles Schwab** — Jr. Software Developer (closes 2026-11-11)
-- **Mercury Insurance** — Software Engineer I (closes 2026-11-13) · Chrome tab "Login (Mercury iCIMS)"
-- **CIBC** — Associate AI Scientist, Technology Leadership Advancement Program (TLAP) (closes 2026-11-16) · Chrome tab "CIBC Workday"
-- **SailPoint** — UI Engineer (closes 2026-11-17) · Chrome tab "SailPoint Workday"
+- **Mercury Insurance** — Software Engineer I (closes 2026-11-13)
+- **CIBC** — Associate AI Scientist, Technology Leadership Advancement Program (TLAP) (closes 2026-11-16) · Chrome tab "CIBC Workday Candidate Home (Take Candidate Assessment)"
+- **SailPoint** — UI Engineer (closes 2026-11-17)
 - **Verkada** — Software Engineer - Computer Vision
 - **Verkada** — Full Stack Engineer, Business Systems
 - **Verkada** — Backend Engineer
@@ -63,12 +69,18 @@ Open the posting in Chrome, sign in or create the account, leave the tab open, a
 - **Wise** — Graduate Data Scientist
 - **Nutanix** — Software Engineer 2 – AHV / Linux Kernel
 - **NewRocket** — AI Engineer/Anthropic-Campus Hire - US West
-- **Scotiabank (Bank of Nova Scotia)** — Full Stack Developer - Entry Level · Chrome tab "Career Opportunities: Sign In (Scotiabank)"
+- **Scotiabank (Bank of Nova Scotia)** — Full Stack Developer - Entry Level
 - **FanDuel** — Quantitative Software Engineer
 - **Intuitive Surgical** — Software Engineer – Emulation and Automated Test
+- **Jamf** — Associate Software Engineer · Chrome tab "Thank you for applying"
+- **New York Life Insurance Company** — Associate - Full-Stack Software Developer · Chrome tab "Submit application for Associate - Full-Stack Software Developer"
+- **Jamf** — Associate Software Engineer (Full Stack) · Chrome tab "Thank you for applying"
 
-## Skipped (3)
+## Skipped (6)
 
 - **Axon Enterprise** — Unity Developer - Internal Tools: requires Unity / game-dev experience and a gaming project
 - **Tableau / MuleSoft** — AI Labs Rotational Fellowship, Emerging Talent: would be 4th Salesforce application; they cap at 3 per 12 months
 - **Virtusa** — Associate Engineer (AI/ML, Master's graduates): position filled
+- **Audible** — Software Development Engineer, Creator Marketplace: he said skip Amazon (2026-11-11) · Chrome tab "Software Development Engineer, Creator Marketplace - Job ID: 10599970 | Amazon.jobs"
+- **Audible** — Software Development Engineer: he said skip Amazon (2026-11-11)
+- **Audible** — Software Development Engineer, iOS: he said skip Amazon (2026-11-11)
