@@ -2,21 +2,15 @@
 
 Rewritten by `.agents/skills/apply-batch/scripts/queue.py`. Edit queue.json through the script, not by hand.
 
-Submitted 22 · Running 0 · Needs you 43 · Ready 0 · To build 1 · Skipped 10
+Submitted 27 · Running 0 · Needs you 37 · Ready 0 · To build 1 · Skipped 11
 
-## Needs you (11)
+## Needs you (5)
 
 - **Composio** — Fullstack Engineer, Product Team (New Grad): 1–2.5 hr take-home at apply.litmushiring.com/composio/ashby-newgrad (do it, or apply saying not yet) · ashby · [posting](https://jobs.ashbyhq.com/composio/01e0e7ad-44a2-44e8-9340-64ca70eff491)
 - **Composio** — Forward Deployed Engineer (New Grad): same Composio take-home as the Fullstack role · ashby · [posting](https://jobs.ashbyhq.com/composio/f83a19a0-8188-4100-9dd5-b259efb342e6)
 - **Visa** — Software Engineer: Pick SMS and AI-review dropdowns on Application Questions step (consent click blocked), then Save and Continue · Chrome tab "Software Engineer (Visa Workday)" · workday · [posting](https://visa.wd5.myworkdayjobs.com/Visa/job/US---Foster-City-CA/Software-Engineer_REF088549W)
 - **Optum (UnitedHealth Group)** — Associate Software Engineer (req 2361811): UHG Taleo sign-in: sign in (or Apply as Guest > Send Email to set a password) in tab 'Begin your career journey with us!' · Chrome tab "Begin your career journey with us!" · other · [posting](https://careers.unitedhealthgroup.com/job/hartford/associate-software-engineer/34088/96047099136)
 - **McKesson** — Full Stack Software Engineer: JD says no sponsorship and counts TN / OPT as sponsorship ('should not apply'); per profile.md his sponsorship answer here is Yes. Confirm whether to apply anyway. · workday · [posting](https://mckesson.wd3.myworkdayjobs.com/External_Careers/job/Work-at-Home---Ohio-USA-WOHA/Full-Stack-Software-Engineer_JR0150756)
-- **Visa** — SW Engineer: pick SMS and AI-review consent dropdowns on Application Questions (3 of 6), then Save and Continue; agent finishes the rest (tab 'Create Account') · Chrome tab "Create Account" · workday · [posting](https://visa.wd5.myworkdayjobs.com/Visa/job/US---Foster-City-CA/SW-Engineer_REF089459W)
-- **Visa** — SW Engineer: tick 'I acknowledge that I have read and understand how my information will be processed' on Voluntary Disclosures (4 of 6), Save and Continue; agent finishes the rest (tab 'SW Engineer') · Chrome tab "SW Engineer" · workday · [posting](https://visa.wd5.myworkdayjobs.com/Visa/job/US---Austin-TX/SW-Engineer_REF088588W)
-- **HPE** — Systems/Software Engineer I: tick 'Yes, I have read and consent to the terms and conditions', Save and Continue, then Submit on Review (tab 'Create Account - Logo') · Chrome tab "Create Account - Logo" · workday · [posting](https://hpe.wd5.myworkdayjobs.com/acjobsite/job/Sunnyvale-California-United-States-of-America/Systems-Software-Engineer-I_1215821)
-- **Robert Half** — AI Engineer I: tick 'Yes, I have read and consent to the terms and conditions' on Voluntary Disclosures (4 of 5), Next, then Submit (tab 'AI Engineer I') · Chrome tab "AI Engineer I" · workday · [posting](https://roberthalf.wd1.myworkdayjobs.com/roberthalfcareers/job/SAN-RAMON/Software-Engineer-II---AI-Engineer--w--skills-in-AI-Data-Privacy--Security---Governance-Specialty-_JR-260829)
-- **CliftonLarsonAllen** — Marketing Technology Developer (Remote): tick 'Yes, I have read and consent to the terms and conditions' on Voluntary Disclosures (4 of 5), Save and Continue, Submit (tab 'Marketing Technology Developer (Remote)') · Chrome tab "Marketing Technology Developer (Remote)" · workday · [posting](https://cliftonlarsonallen.wd115.myworkdayjobs.com/CLA/job/Connection-Center-TempeAZ/Marketing-Technology-Developer--Remote-_R18462)
-- **Quest Diagnostics** — Technology Associate (rotational program; Software Engineering is one rotation): enter the 6-digit code Oracle emailed to him, click VERIFY (tab 'Technology Associate - Quest Diagnostics Careers Careers') · Chrome tab "Technology Associate - Quest Diagnostics Careers Careers" · oracle · [posting](https://careers.questdiagnostics.com/job/secaucus/technology-associate/38852/103183974848)
 
 ## Sign in first (32)
 
@@ -59,7 +53,7 @@ Open the posting in Chrome, sign in or create the account, leave the tab open, a
 
 - **HCA Healthcare** — Associate Application Developer ServiceNow: page behind a Cloudflare bot check; build the resume from a JD read in Chrome
 
-## Submitted (22)
+## Submitted (27)
 
 - **Charles Schwab** — Jr. Software Developer (closes 2026-11-11)
 - **Mercury Insurance** — Software Engineer I (closes 2026-11-13)
@@ -81,10 +75,15 @@ Open the posting in Chrome, sign in or create the account, leave the tab open, a
 - **Affirm** — Software Engineer I, Backend (Continuous Delivery)
 - **Affirm** — Software Engineer I, Backend (Continuous Delivery)
 - **ServiceNow** — Associate Agentic Search Infrastructure Engineer - Moveworks
+- **Visa** — SW Engineer
+- **Visa** — SW Engineer
 - **Juniper Networks** — Systems/Software Engineer I
 - **Didero** — Forward Deployed Engineer
+- **Robert Half** — AI Engineer I
+- **CliftonLarsonAllen** — Marketing Technology Developer (Remote)
+- **Quest Diagnostics** — Technology Associate (rotational program; Software Engineering is one rotation)
 
-## Skipped (10)
+## Skipped (11)
 
 - **Axon Enterprise** — Unity Developer - Internal Tools: requires Unity / game-dev experience and a gaming project
 - **Tableau / MuleSoft** — AI Labs Rotational Fellowship, Emerging Talent: would be 4th Salesforce application; they cap at 3 per 12 months
@@ -93,6 +92,7 @@ Open the posting in Chrome, sign in or create the account, leave the tab open, a
 - **Audible** — Software Development Engineer: he said skip Amazon (2026-11-11)
 - **Audible** — Software Development Engineer, iOS: he said skip Amazon (2026-11-11)
 - **Zingage** — Software Engineer (New Grads): he chose to skip (form needs a Loom walkthrough)
+- **HPE** — Systems/Software Engineer I: Workday: 'You already applied to this job' (the Juniper 1215821-2 submission covers the same req)
 - **Bask Health** — Backend Engineer, New Grad: he chose to skip (required professional references file)
 - **Bask Health** — Junior Applied AI Engineer: Workable refused submit without the required references file ('Please select a file.')
 - **Bask Health** — Junior Full Stack Engineer: same required references upload as the other Bask forms; Workable refuses without it
