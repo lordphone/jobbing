@@ -2,9 +2,9 @@
 
 Rewritten by `.agents/skills/apply-batch/scripts/queue.py`. Edit queue.json through the script, not by hand.
 
-Submitted 21 · Running 0 · Needs you 40 · Ready 4 · To build 1 · Skipped 10
+Submitted 22 · Running 0 · Needs you 43 · Ready 0 · To build 1 · Skipped 10
 
-## Needs you (8)
+## Needs you (11)
 
 - **Composio** — Fullstack Engineer, Product Team (New Grad): 1–2.5 hr take-home at apply.litmushiring.com/composio/ashby-newgrad (do it, or apply saying not yet) · ashby · [posting](https://jobs.ashbyhq.com/composio/01e0e7ad-44a2-44e8-9340-64ca70eff491)
 - **Composio** — Forward Deployed Engineer (New Grad): same Composio take-home as the Fullstack role · ashby · [posting](https://jobs.ashbyhq.com/composio/f83a19a0-8188-4100-9dd5-b259efb342e6)
@@ -14,6 +14,9 @@ Submitted 21 · Running 0 · Needs you 40 · Ready 4 · To build 1 · Skipped 10
 - **Visa** — SW Engineer: pick SMS and AI-review consent dropdowns on Application Questions (3 of 6), then Save and Continue; agent finishes the rest (tab 'Create Account') · Chrome tab "Create Account" · workday · [posting](https://visa.wd5.myworkdayjobs.com/Visa/job/US---Foster-City-CA/SW-Engineer_REF089459W)
 - **Visa** — SW Engineer: tick 'I acknowledge that I have read and understand how my information will be processed' on Voluntary Disclosures (4 of 6), Save and Continue; agent finishes the rest (tab 'SW Engineer') · Chrome tab "SW Engineer" · workday · [posting](https://visa.wd5.myworkdayjobs.com/Visa/job/US---Austin-TX/SW-Engineer_REF088588W)
 - **HPE** — Systems/Software Engineer I: tick 'Yes, I have read and consent to the terms and conditions', Save and Continue, then Submit on Review (tab 'Create Account - Logo') · Chrome tab "Create Account - Logo" · workday · [posting](https://hpe.wd5.myworkdayjobs.com/acjobsite/job/Sunnyvale-California-United-States-of-America/Systems-Software-Engineer-I_1215821)
+- **Robert Half** — AI Engineer I: tick 'Yes, I have read and consent to the terms and conditions' on Voluntary Disclosures (4 of 5), Next, then Submit (tab 'AI Engineer I') · Chrome tab "AI Engineer I" · workday · [posting](https://roberthalf.wd1.myworkdayjobs.com/roberthalfcareers/job/SAN-RAMON/Software-Engineer-II---AI-Engineer--w--skills-in-AI-Data-Privacy--Security---Governance-Specialty-_JR-260829)
+- **CliftonLarsonAllen** — Marketing Technology Developer (Remote): tick 'Yes, I have read and consent to the terms and conditions' on Voluntary Disclosures (4 of 5), Save and Continue, Submit (tab 'Marketing Technology Developer (Remote)') · Chrome tab "Marketing Technology Developer (Remote)" · workday · [posting](https://cliftonlarsonallen.wd115.myworkdayjobs.com/CLA/job/Connection-Center-TempeAZ/Marketing-Technology-Developer--Remote-_R18462)
+- **Quest Diagnostics** — Technology Associate (rotational program; Software Engineering is one rotation): enter the 6-digit code Oracle emailed to him, click VERIFY (tab 'Technology Associate - Quest Diagnostics Careers Careers') · Chrome tab "Technology Associate - Quest Diagnostics Careers Careers" · oracle · [posting](https://careers.questdiagnostics.com/job/secaucus/technology-associate/38852/103183974848)
 
 ## Sign in first (32)
 
@@ -52,18 +55,11 @@ Open the posting in Chrome, sign in or create the account, leave the tab open, a
 - **HP** — Software Systems Engineer - HP IQ · workday · [posting](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/San-Francisco-California-United-States-of-America/Software-Systems-Engineer---HP-IQ_UNI4815-1)
 - **Sun Life** — ServiceNow Associate Software Engineer · workday · [posting](https://sunlife.wd3.myworkdayjobs.com/Experienced-Jobs/job/Waterloo-Ontario/ServiceNow-Associate-Software-Engineer_JR00129490)
 
-## Ready to apply (4)
-
-- **Juniper Networks** — Systems/Software Engineer I: he said apply to both (same req as HPE 1215821); HPE Workday session is signed in
-- **Robert Half** — AI Engineer I: guest form, no sign-in (tab 'AI Engineer I' already on My Information) · Chrome tab "Robert Half Workday sign-in"
-- **CliftonLarsonAllen** — Marketing Technology Developer (Remote): signed in (tab 'Marketing Technology Developer (Remote)' on My Information) · Chrome tab "CliftonLarsonAllen Workday sign-in"
-- **Quest Diagnostics** — Technology Associate (rotational program; Software Engineering is one rotation): Oracle: email step, then he enters the emailed code · Chrome tab "Apply - Quest Diagnostics Careers Careers"
-
 ## Resume not built yet (1)
 
 - **HCA Healthcare** — Associate Application Developer ServiceNow: page behind a Cloudflare bot check; build the resume from a JD read in Chrome
 
-## Submitted (21)
+## Submitted (22)
 
 - **Charles Schwab** — Jr. Software Developer (closes 2026-11-11)
 - **Mercury Insurance** — Software Engineer I (closes 2026-11-13)
@@ -85,6 +81,7 @@ Open the posting in Chrome, sign in or create the account, leave the tab open, a
 - **Affirm** — Software Engineer I, Backend (Continuous Delivery)
 - **Affirm** — Software Engineer I, Backend (Continuous Delivery)
 - **ServiceNow** — Associate Agentic Search Infrastructure Engineer - Moveworks
+- **Juniper Networks** — Systems/Software Engineer I
 - **Didero** — Forward Deployed Engineer
 
 ## Skipped (10)
