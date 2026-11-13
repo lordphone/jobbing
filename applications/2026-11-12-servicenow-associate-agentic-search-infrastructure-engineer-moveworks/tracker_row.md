@@ -1,0 +1,3 @@
+| Date | Company | Role | Link | Status | Outreach | Folder | NB title | Notes |
+|---|---|---|---|---|---|---|---|---|
+| 2026-11-12 | ServiceNow | Associate Agentic Search Infrastructure Engineer - Moveworks | https://jobs.smartrecruiters.com/ServiceNow/744000161349929 | applied | — | 2026-11-12-servicenow-associate-agentic-search-infrastructure-engineer-moveworks | Backend Engineer Intern | JB0077221; Mountain View, in office daily; $108.8–157.8K; requires Lucene/Solr/Elasticsearch/OpenSearch (not in inventory); EAR export-control clause; applied 2026-11-12 via SmartRecruiters guest Easy Apply |

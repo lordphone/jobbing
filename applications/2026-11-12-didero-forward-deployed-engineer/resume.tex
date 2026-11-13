@@ -1,0 +1,58 @@
+% Didero — Forward Deployed Engineer (new grad), Toronto hybrid — Ashby 02895105-d069-47cf-b1e2-be7d24909173
+\documentclass[11pt, letterpaper]{article}
+\input{../../shared/preamble}
+\setlist*[itemize]{itemsep=0.8pt}
+
+\begin{document}
+
+\header{Toronto, ON}
+
+\section{Education}
+\edu{Carnegie Mellon University}{M.S.\ in Software Engineering \ $|$ \ GPA: 4.0 / 4.0}{Expected May 2027}{}
+Selected Coursework: Foundations of Software Engineering, Data Science for Software Engineering\\[1pt]
+\edu{University of Wisconsin--Madison}{B.S.\ in Computer Science \& B.S.\ in Computer Engineering \ $|$ \ GPA: 3.72 / 4.0}{May 2024}{}
+Selected Coursework: Software Engineering, Algorithms, Operating Systems
+
+\section{Work Experience}
+\role{NewsBreak}{Backend Engineer Intern}{May -- August 2026}{Mountain View, CA}
+\begin{itemize}
+  \item Shipped \href{https://apps.apple.com/app/id6762649287}{SportsBreak} to the App Store as the team's sole backend author and primary iOS engineer; the app reached $\sim$6{,}000 installs and 1{,}119 peak daily active users.
+  \item Built the Python FastAPI and MongoDB backend from its first commit to 89 REST endpoints and 7 Kubernetes CronJobs on AWS EKS, with $\sim$1{,}450 offline tests gating every merge in CI.
+  \item Migrated nine third-party integrations server-side (sports data feeds, YouTube, LLM and embedding APIs, Apple push notifications) so the iOS app ships zero third-party API credentials.
+  \item Built a personalized news-alert pipeline that ingests, embeds, and LLM-scores each article, then logs why every item fired or not; ran it in shadow mode on production traffic for 11 days, cutting filler alerts from 34\% to 4\%.
+  \item Shipped a Stripe web-checkout path for \href{https://apps.apple.com/app/id6758861738}{DramaBreak} across backend and iOS, with idempotent, US-gated fulfillment triggered only by a signature-verified webhook.
+  \item Started the team's Jira backlog unprompted, wrote 34 contract-first API specs, and worked across departments, especially legal, when the app needed best-practice guidance.
+\end{itemize}
+
+\vspace{1pt}
+\role{Haddee Education}{Engineering Lead}{June -- September 2025}{San Diego, CA}
+\begin{itemize}
+  \item Led an 8-intern team through Agile sprints to take a React, Next.js, FastAPI, and Supabase web app from 0$\to$1 and ship it on GCP App Engine.
+  \item Designed the database schemas and REST APIs for LangChain LLM features, including resume parsing, improvement suggestions, and AI job matching.
+  \item Broke down user stories, led PR reviews, and mentored interns on Git workflows, testing protocols, and scalable code practices.
+\end{itemize}
+
+\vspace{1pt}
+\role{ZenAI --- MiraclePlus (Formerly YC China) F23}{Full Stack Developer}{September -- December 2023}{Beijing, China}
+\begin{itemize}
+  \item Engineered a VC-backed startup's LLM mock-interview web app from 0$\to$1 as the sole engineer in React, Next.js, Supabase, and PostgreSQL; owned authentication, session state, and database interactions.
+  \item Demoed the product to clients and iterated with them and with recruiters until three 200--500-person companies signed contracts.
+\end{itemize}
+
+\section{Skills}
+\begin{tabularx}{\textwidth}{@{}l @{\hspace{7pt}} >{\raggedright\arraybackslash}X@{}}
+  \textbf{Languages} & Python, SQL, TypeScript, JavaScript, Go, Java \\[1pt]
+  \textbf{Backend \& Web} & FastAPI, Pydantic, REST APIs, Stripe, React, Next.js, Supabase, Firebase \\[1pt]
+  \textbf{Data \& AI} & PostgreSQL, MySQL, MongoDB, Redis Streams, LLM tool calling / agents, RAG, LangChain \\[1pt]
+  \textbf{Cloud \& Tools} & AWS, GCP, Kubernetes (EKS), Docker, GitHub Actions, Git, Jira, Agile/Scrum \\[1pt]
+  \textbf{Certifications} & AWS Certified Solutions Architect -- Associate, AWS Certified Cloud Practitioner \\
+\end{tabularx}
+
+\section{Projects \& Leadership}
+\begin{itemize}
+  \item \textbf{\href{https://github.com/lordphone/jobbing}{jobbing}:} Automated my job search with Claude Code skills and Python scripts: Sonnet sub-agents track new-grad hiring at $\sim$1{,}900 companies, and a validator sends failed research back for a rerun.
+  \item \textbf{codingplans:} Building a site that rates LLM coding plans; bought Z.AI, MiniMax, and Kimi plans and tested KV caching, long context, and needle-in-a-haystack to expose cut-down caching and heavy quantization.
+  \item \textbf{ECE Leadership \& Engagement Fellow} (CMU, Aug 2026 -- present): Own budgeting, marketing, and outreach for ECE student programs such as company-sponsored hackathons and alumni events.
+\end{itemize}
+
+\end{document}

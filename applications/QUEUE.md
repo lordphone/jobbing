@@ -2,16 +2,17 @@
 
 Rewritten by `.agents/skills/apply-batch/scripts/queue.py`. Edit queue.json through the script, not by hand.
 
-Submitted 17 · Running 1 · Needs you 36 · Ready 0 · To build 1 · Skipped 6
+Submitted 21 · Running 0 · Needs you 38 · Ready 9 · To build 1 · Skipped 7
 
-## Needs you (4)
+## Needs you (5)
 
 - **Composio** — Fullstack Engineer, Product Team (New Grad): 1–2.5 hr take-home at apply.litmushiring.com/composio/ashby-newgrad (do it, or apply saying not yet) · ashby · [posting](https://jobs.ashbyhq.com/composio/01e0e7ad-44a2-44e8-9340-64ca70eff491)
 - **Composio** — Forward Deployed Engineer (New Grad): same Composio take-home as the Fullstack role · ashby · [posting](https://jobs.ashbyhq.com/composio/f83a19a0-8188-4100-9dd5-b259efb342e6)
+- **Visa** — Software Engineer: Pick SMS and AI-review dropdowns on Application Questions step (consent click blocked), then Save and Continue · Chrome tab "Software Engineer (Visa Workday)" · workday · [posting](https://visa.wd5.myworkdayjobs.com/Visa/job/US---Foster-City-CA/Software-Engineer_REF088549W)
 - **Optum (UnitedHealth Group)** — Associate Software Engineer (req 2361811): UHG Taleo sign-in: sign in (or Apply as Guest > Send Email to set a password) in tab 'Begin your career journey with us!' · Chrome tab "Begin your career journey with us!" · other · [posting](https://careers.unitedhealthgroup.com/job/hartford/associate-software-engineer/34088/96047099136)
 - **McKesson** — Full Stack Software Engineer: JD says no sponsorship and counts TN / OPT as sponsorship ('should not apply'); per profile.md his sponsorship answer here is Yes. Confirm whether to apply anyway. · workday · [posting](https://mckesson.wd3.myworkdayjobs.com/External_Careers/job/Work-at-Home---Ohio-USA-WOHA/Full-Stack-Software-Engineer_JR0150756)
 
-## Sign in first (32)
+## Sign in first (33)
 
 Open the posting in Chrome, sign in or create the account, leave the tab open, and tell Claude.
 
@@ -47,16 +48,25 @@ Open the posting in Chrome, sign in or create the account, leave the tab open, a
 - **Intel** — Compiler Engineer for AI Tile-based DSL · workday · [posting](https://intel.wd1.myworkdayjobs.com/External/job/Canada-Toronto/Compiler-Engineer-for-AI-Tile-based-DSL_JR0288443)
 - **HP** — Software Systems Engineer - HP IQ · workday · [posting](https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/San-Francisco-California-United-States-of-America/Software-Systems-Engineer---HP-IQ_UNI4815-1)
 - **Sun Life** — ServiceNow Associate Software Engineer · workday · [posting](https://sunlife.wd3.myworkdayjobs.com/Experienced-Jobs/job/Waterloo-Ontario/ServiceNow-Associate-Software-Engineer_JR00129490)
+- **Juniper Networks** — Systems/Software Engineer I: waiting: he decides whether to submit both Juniper and HPE (same req) · workday · [posting](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Sunnyvale-California-United-States-of-America/Systems-Software-Engineer-I_1215821-2)
 
-## Running (1)
+## Ready to apply (9)
 
-- **Visa** — Software Engineer · Chrome tab "Software Engineer (Visa Workday)"
+- **Visa** — SW Engineer: signed in (Visa tab 'Create Account' now on My Information) · Chrome tab "Visa Workday sign-in"
+- **Visa** — SW Engineer: signed in to Visa Workday; open a new tab
+- **HPE** — Systems/Software Engineer I: signed in (HPE tab now on My Information) · Chrome tab "HPE Workday sign-in"
+- **Bask Health** — Backend Engineer, New Grad
+- **Bask Health** — Junior Applied AI Engineer
+- **Bask Health** — Junior Full Stack Engineer
+- **Robert Half** — AI Engineer I: guest form, no sign-in (tab 'AI Engineer I' already on My Information) · Chrome tab "Robert Half Workday sign-in"
+- **CliftonLarsonAllen** — Marketing Technology Developer (Remote): signed in (tab 'Marketing Technology Developer (Remote)' on My Information) · Chrome tab "CliftonLarsonAllen Workday sign-in"
+- **Quest Diagnostics** — Technology Associate (rotational program; Software Engineering is one rotation): Oracle: email step, then he enters the emailed code · Chrome tab "Apply - Quest Diagnostics Careers Careers"
 
 ## Resume not built yet (1)
 
 - **HCA Healthcare** — Associate Application Developer ServiceNow: page behind a Cloudflare bot check; build the resume from a JD read in Chrome
 
-## Submitted (17)
+## Submitted (21)
 
 - **Charles Schwab** — Jr. Software Developer (closes 2026-11-11)
 - **Mercury Insurance** — Software Engineer I (closes 2026-11-13)
@@ -75,8 +85,12 @@ Open the posting in Chrome, sign in or create the account, leave the tab open, a
 - **Jamf** — Associate Software Engineer · Chrome tab "Thank you for applying"
 - **New York Life Insurance Company** — Associate - Full-Stack Software Developer · Chrome tab "Submit application for Associate - Full-Stack Software Developer"
 - **Jamf** — Associate Software Engineer (Full Stack) · Chrome tab "Thank you for applying"
+- **Affirm** — Software Engineer I, Backend (Continuous Delivery)
+- **Affirm** — Software Engineer I, Backend (Continuous Delivery)
+- **ServiceNow** — Associate Agentic Search Infrastructure Engineer - Moveworks
+- **Didero** — Forward Deployed Engineer
 
-## Skipped (6)
+## Skipped (7)
 
 - **Axon Enterprise** — Unity Developer - Internal Tools: requires Unity / game-dev experience and a gaming project
 - **Tableau / MuleSoft** — AI Labs Rotational Fellowship, Emerging Talent: would be 4th Salesforce application; they cap at 3 per 12 months
@@ -84,3 +98,4 @@ Open the posting in Chrome, sign in or create the account, leave the tab open, a
 - **Audible** — Software Development Engineer, Creator Marketplace: he said skip Amazon (2026-11-11) · Chrome tab "Software Development Engineer, Creator Marketplace - Job ID: 10599970 | Amazon.jobs"
 - **Audible** — Software Development Engineer: he said skip Amazon (2026-11-11)
 - **Audible** — Software Development Engineer, iOS: he said skip Amazon (2026-11-11)
+- **Zingage** — Software Engineer (New Grads): he chose to skip (form needs a Loom walkthrough)

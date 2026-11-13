@@ -31,6 +31,7 @@ Run `python3 $AB/queue.py targets --exclude "<companies he ruled out>" -- <recen
   - **Shared files:** keep any helper scripts in your own scratch folder, not a shared one.
 - As each resume agent reports back, run `queue.py built`, and mark skipped postings with `queue.py set`.
 - Postings whose application system needs a sign-in (Workday, iCIMS, Oracle, Avature) land in `signin`.
+- **Check before asking him to sign in** (his rule, 2026-11-12). The ATS label is only a guess: some Workday tenants (Robert Half) take guest applications, and Oracle may need only an email and a code. For each `signin` entry, open the posting in its own Chrome tab and click through Apply / Apply Manually until the page actually demands a sign-in or account. If the form opens without one, move the entry back to `built`. Ask him to sign in only for tabs that really stopped at a sign-in page, and name each by its tab title.
 
 ## 3. Fill forms in batches of 5
 

@@ -1,0 +1,17 @@
+# Juniper Networks (HPE) — Systems/Software Engineer I (1215821-2) — outreach
+
+## Search
+- [Juniper Networks Carnegie Mellon](https://www.linkedin.com/search/results/people/?keywords=Juniper%20Networks%20Carnegie%20Mellon)
+- [Juniper Networks University of Wisconsin](https://www.linkedin.com/search/results/people/?keywords=Juniper%20Networks%20University%20of%20Wisconsin)
+- [Juniper Networks routing](https://www.linkedin.com/search/results/people/?keywords=Juniper%20Networks%20routing)
+
+## Note (292 characters, [Name] counted as 10)
+
+```text
+Hi [Name]! I'm at CMU for my master's and applying for Juniper's Systems/Software Engineer I role. Would you be open to taking a look at my resume, and referring me if it seems like a fit? Kept it short out of respect for your time, but I'd love to chat more if you're open to it. Thanks!
+```
+
+## Contacts
+
+| Name | Link | Type | Sent | Status | Notes |
+|------|------|------|------|--------|-------|

@@ -1,0 +1,57 @@
+% CliftonLarsonAllen (CLA) — Marketing Technology Developer (Remote) — R18462
+\documentclass[11pt, letterpaper]{article}
+\input{../../shared/preamble}
+\setlist*[itemize]{itemsep=0.8pt}
+
+\begin{document}
+
+\header{Mountain View, CA}
+
+\section{Education}
+\edu{Carnegie Mellon University}{M.S.\ in Software Engineering \ $|$ \ GPA: 4.0 / 4.0}{Expected May 2027}{}
+Selected Coursework: Foundations of Software Engineering, Software Refactoring, Distributed Systems\\[1pt]
+\edu{University of Wisconsin--Madison}{B.S.\ in Computer Science \& B.S.\ in Computer Engineering \ $|$ \ GPA: 3.72 / 4.0}{May 2024}{}
+Selected Coursework: Software Engineering, Algorithms, Operating Systems
+
+\section{Work Experience}
+\role{NewsBreak}{Backend Engineer Intern}{May -- August 2026}{Mountain View, CA}
+\begin{itemize}
+  \item Shipped \href{https://apps.apple.com/app/id6762649287}{SportsBreak} to the App Store as the team's primary iOS engineer and sole backend author; the app reached $\sim$6{,}000 installs and 1{,}119 peak daily active users.
+  \item Built the FastAPI and MongoDB backend from its first commit to 89 REST endpoints and 7 Kubernetes CronJobs on AWS EKS, with $\sim$1{,}450 offline tests gating every pull request in CI (ruff, pyright, pytest).
+  \item Moved nine third-party integrations (sports data, YouTube, LLM and embedding APIs, APNs) behind the backend so the app ships zero third-party API keys; on \href{https://apps.apple.com/app/id6758861738}{DramaBreak}, shipped Stripe web checkout with a signature-verified webhook as the only trusted, idempotent fulfillment path.
+  \item Shipped a 72-event Amplitude analytics catalog with a server-side allowlist, and ran an A/B test on DramaBreak that showed users different menu options and compared click-through rates.
+  \item Set up Prometheus metrics and Grafana dashboards, and root-caused a 5-day silent CronJob outage where one stuck image pull blocked every later run; fixed it with paired job and scheduler deadlines.
+  \item Introduced the team's Jira backlog unprompted, wrote 34 contract-first API specs and $\sim$10{,}000 lines of engineering docs, and onboarded the second engineer.
+\end{itemize}
+
+\vspace{1pt}
+\role{Haddee Education}{Engineering Lead}{June -- September 2025}{San Diego, CA}
+\begin{itemize}
+  \item Led an 8-intern team through Agile sprints to take a React, Next.js, FastAPI, and Supabase web app from 0$\to$1 on GCP App Engine; designed its database schemas and REST APIs.
+  \item Broke down user stories, led PR reviews, and mentored interns on Git workflows, testing protocols, and scalable code practices.
+\end{itemize}
+
+\vspace{1pt}
+\role{ZenAI --- MiraclePlus (Formerly YC China) F23}{Full Stack Developer}{September -- December 2023}{Beijing, China}
+\begin{itemize}
+  \item Engineered a VC-backed startup's LLM mock-interview web app from 0$\to$1 as the sole engineer in React, Next.js, Supabase, and PostgreSQL; owned authentication, session state, and database interactions.
+  \item Turned recruiter and client feedback into fast iterations, and demoed the product until three 200--500-person companies signed contracts.
+\end{itemize}
+
+\section{Skills}
+\begin{tabularx}{\textwidth}{@{}l @{\hspace{7pt}} >{\raggedright\arraybackslash}X@{}}
+  \textbf{Languages} & JavaScript, TypeScript, Python, SQL, Java, HTML, CSS \\[1pt]
+  \textbf{Web \& APIs} & REST APIs, Stripe, Amplitude, Firebase, React, Next.js, Express, FastAPI \\[1pt]
+  \textbf{DevOps} & Git, GitHub Actions, Jenkins, CI/CD, Docker, Kubernetes (EKS), AWS, Grafana \\[1pt]
+  \textbf{Data \& Process} & MongoDB, PostgreSQL, Unit Testing, pytest, Jira, Agile/Scrum \\[1pt]
+  \textbf{Certifications} & AWS Certified Solutions Architect -- Associate, AWS Certified Cloud Practitioner \\
+\end{tabularx}
+
+\section{Projects \& Leadership}
+\begin{itemize}
+  \item \textbf{\href{https://github.com/lordphone/jobbing}{jobbing}:} Automated my job search with Claude Code skills and Python scripts: Sonnet sub-agents track new-grad hiring at $\sim$1{,}900 companies, validators rerun failed research, 130+ tailored applications are logged in a tracker, and the form-filling agent submits only after my explicit yes.
+  \item \textbf{codingplans:} Building a site that rates LLM coding plans: bought Z.AI, MiniMax, and Kimi plans and ran KV-cache, long-context, and needle-in-a-haystack tests to expose cut caching or heavy quantization.
+  \item \textbf{ECE Leadership \& Engagement Fellow} (CMU, Aug 2026 -- present): Own budgeting, marketing, and outreach for ECE student programs, from company-sponsored hackathons to alumni events and tech outings.
+\end{itemize}
+
+\end{document}

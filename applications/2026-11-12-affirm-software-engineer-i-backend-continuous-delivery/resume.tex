@@ -1,0 +1,56 @@
+% Affirm — Software Engineer I, Backend (Continuous Delivery), Remote US — Greenhouse 8181183003 (JR104565)
+\documentclass[11pt, letterpaper]{article}
+\input{../../shared/preamble}
+
+\begin{document}
+
+\header{Mountain View, CA}
+
+\section{Education}
+\edu{Carnegie Mellon University}{M.S.\ in Software Engineering \ $|$ \ GPA: 4.0 / 4.0}{Expected May 2027}{}
+Selected Coursework: Distributed Systems, Foundations of Software Engineering, Software Refactoring\\[1pt]
+\edu{University of Wisconsin--Madison}{B.S.\ in Computer Science \& B.S.\ in Computer Engineering \ $|$ \ GPA: 3.72 / 4.0}{May 2024}{}
+Selected Coursework: Operating Systems, Software Engineering, Algorithms
+
+\section{Work Experience}
+\role{NewsBreak}{Backend Engineer Intern}{May -- August 2026}{Mountain View, CA}
+\begin{itemize}
+  \item Shipped \href{https://apps.apple.com/app/id6762649287}{SportsBreak} to the App Store as the team's sole backend author and primary iOS engineer; the app reached $\sim$6{,}000 installs and 1{,}119 peak daily active users.
+  \item Built the Python FastAPI and MongoDB backend from its first commit to 89 REST endpoints and 7 Kubernetes CronJobs on AWS EKS, growing the test suite from 25 to $\sim$1{,}450 fully offline tests, including a MongoDB fake that reproduces a production cluster failure as a regression guard.
+  \item Stood up production EKS (Helm, Jenkins) on day 3, caught a stale ArgoCD app that would have wiped Jenkins deploys, and added a ruff, pyright, and pytest CI gate after two tests had sat red on main.
+  \item Diagnosed a 5-day silent outage of a Live Activity push CronJob, where a Job stuck on a bad image pull made Forbid concurrency skip every later run, and fixed it with paired job and scheduler deadlines.
+  \item Debugged another team's LLM pipeline with a 65\% run-failure rate: traced it in Langfuse to an unbounded reasoning loop hitting a 16{,}384-token ceiling, and found a Helm env value shadowing the code default.
+  \item Cut the World feed from 25--30 client requests to one backend call, and fixed a cache that never hit because it was keyed per user (13.2~MB each) by sharing one 10.9~MB copy as the pod neared its memory limit.
+\end{itemize}
+
+\vspace{1pt}
+\role{Haddee Education}{Engineering Lead}{June -- September 2025}{San Diego, CA}
+\begin{itemize}
+  \item Led an 8-intern team through Agile sprints to take a React, Next.js, FastAPI, and Supabase web app from 0$\to$1 and ship it on GCP App Engine.
+  \item Designed the database schemas and REST APIs for LangChain LLM features, including resume parsing, improvement suggestions, and AI job matching.
+  \item Broke down user stories, led PR reviews, and mentored interns on Git workflows, testing protocols, and scalable code practices.
+\end{itemize}
+
+\vspace{1pt}
+\role{ZenAI --- MiraclePlus (Formerly YC China) F23}{Full Stack Developer}{September -- December 2023}{Beijing, China}
+\begin{itemize}
+  \item Engineered a VC-backed startup's LLM mock-interview web app from 0$\to$1 as the sole engineer in React, Next.js, Supabase, and PostgreSQL; owned authentication, session state, and database interactions.
+  \item Iterated AI scoring and UI from user testing, worked with recruiters so scoring matched real hiring, and demoed the product until three 200--500-person companies signed contracts.
+\end{itemize}
+
+\section{Skills}
+\begin{tabularx}{\textwidth}{@{}l @{\hspace{7pt}} >{\raggedright\arraybackslash}X@{}}
+  \textbf{Languages} & Python, Go, Java, SQL, TypeScript, Swift \\[1pt]
+  \textbf{Cloud \& CI/CD} & AWS, Kubernetes (EKS), Helm, Docker, Jenkins, ArgoCD, GitHub Actions, Prometheus \\[1pt]
+  \textbf{Backend \& Data} & FastAPI, Pydantic, asyncio, REST APIs, MySQL, MongoDB, PostgreSQL, Redis Streams \\[1pt]
+  \textbf{Testing \& Tools} & pytest, ruff, pyright, Git, Jira, Linux, Claude Code / AI coding tools \\[1pt]
+  \textbf{Certifications} & AWS Certified Solutions Architect -- Associate, AWS Certified Cloud Practitioner \\
+\end{tabularx}
+
+\section{Projects}
+\begin{itemize}
+  \item \textbf{\href{https://github.com/lordphone/jobbing}{jobbing}:} Automated my job search with Claude Code skills and Python scripts: Sonnet sub-agents track new-grad hiring at $\sim$1{,}900 companies, a validator sends failed research back for a rerun, and the form-filling agent never types passwords and submits only after my explicit yes.
+  \item \textbf{Operating systems coursework (C):} Implemented a pthread-based quicksort with mutex-protected worker counts and condition-variable completion signaling, and contributed xv6 system-call entry points and a clone wrapper with pointer-argument validation.
+\end{itemize}
+
+\end{document}
