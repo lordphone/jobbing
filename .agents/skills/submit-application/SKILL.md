@@ -29,7 +29,10 @@ The resume is built first. This skill fills the form and submits it. His request
    - school, degree, GPA, dates and college from `inventory/education.md`
    - work history: the roles on that application's resume, plus China Unicom (`inventory/china-unicom.md`) unless the work is sensitive. It never goes on the resume (his rules, 2026-11-05 / 11).
      - **Sensitive** means the employer or the role is in defense, military, aerospace or space, intelligence, government (agencies, contractors, national labs), national-security or government-facing cybersecurity, telecom, or critical infrastructure (energy, utilities, water). It also means any posting that mentions export control (ITAR / EAR), "U.S. person", a security clearance, or ties to foreign governments or countries of concern. When it is a close call, treat it as sensitive and leave China Unicom off.
-     - Leaving it off is never a false answer. If a form asks for complete employment history, or directly asks about past work for a foreign government or a state-owned company, include China Unicom and answer truthfully.
+     - Leaving it off is never a false answer.
+     - **Government-employment questions** (his rule, 2026-11-12): answer **No** to questions about past work for a government, government agency, government entity or quasi-governmental entity, in the US or abroad. On a form that asks one, leave China Unicom out of the work history.
+     - **Required file you don't have** (references list, writing sample and similar; his rule, 2026-11-12): try submitting without it. If the form refuses, skip the posting (report it as skipped with the field's wording) instead of blocking on him.
+     - A question that explicitly names **state-owned companies / enterprises** is different: China Unicom is one, so "No" would be false. Don't answer it; stop and report it as a blocker for him to answer himself.
    - EEO from the "Application forms" section of `profile.md`
 3. Resume upload: call Chrome's `file_upload` on the Resume file input with the absolute path to `applications/<folder>/Lordphone_Wen_Resume.pdf`. Never click the upload button, because it opens a native picker. Pick the Resume field's input, not the "autofill from resume" one, which overwrites fields already filled. A transcript field takes the file `profile.md` names.
 4. Answer every other question by the rules in "Answering questions" below.
@@ -70,11 +73,21 @@ Stop and tell him only for:
 - a written or behavioral answer (handled as in **Written questions**)
 - sign-in or account creation, including any form step that creates an account. Never type a password.
 - a CAPTCHA challenge
+- a security or verification code (see **Security codes**)
 - a take-home or assessment he must complete
 - a required file that doesn't exist yet
 - a submit or consent click the permission system blocks
 
 Notify him as soon as a blocker appears; don't wait until the end of a batch (his rule, 2026-11-11). Each message has to stand on its own, because he won't scroll back. Restate every pending question and action in full, and have its tab open and ready before asking. Leave the tab open with everything else filled, and name the company, the tab and the exact action.
+
+## Security codes
+
+Some forms email him a code to confirm he's human. Greenhouse sends an 8-character one. As soon as the form asks for it:
+1. Search his Gmail for the newest code for that company. For Greenhouse, the subject is "Security code for your application to <company>".
+2. Paste the code to him in a `text` block, with the tab title.
+3. After he enters it and submits, check the tab and confirm the result.
+
+Never type the code into the form yourself. It is a human-verification check (his rule for fetching, 2026-11-11).
 
 ## Submit
 

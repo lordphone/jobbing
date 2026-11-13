@@ -884,12 +884,12 @@
   "location": "Foster City, CA",
   "deadline": "",
   "ats": "workday",
-  "state": "built",
+  "state": "blocked",
   "slug": "2026-11-12-visa-sw-engineer-ref089459w-foster-city",
-  "note": "signed in (Visa tab 'Create Account' now on My Information)",
+  "note": "pick SMS and AI-review consent dropdowns on Application Questions (3 of 6), then Save and Continue; agent finishes the rest (tab 'Create Account')",
   "id": 66,
   "tab": "193265554",
-  "tab_title": "Visa Workday sign-in"
+  "tab_title": "Create Account"
  },
  {
   "company": "Visa",
@@ -899,10 +899,12 @@
   "location": "Austin, TX",
   "deadline": "",
   "ats": "workday",
-  "state": "built",
+  "state": "blocked",
   "slug": "2026-11-12-visa-sw-engineer-ref088588w-austin",
-  "note": "signed in to Visa Workday; open a new tab",
-  "id": 67
+  "note": "tick 'I acknowledge that I have read and understand how my information will be processed' on Voluntary Disclosures (4 of 6), Save and Continue; agent finishes the rest (tab 'SW Engineer')",
+  "id": 67,
+  "tab": "193265602",
+  "tab_title": "SW Engineer"
  },
  {
   "company": "Juniper Networks",
@@ -912,9 +914,9 @@
   "location": "Sunnyvale, CA",
   "deadline": "",
   "ats": "workday",
-  "state": "signin",
+  "state": "built",
   "slug": "2026-11-12-juniper-systems-software-engineer-i-1215821-2",
-  "note": "waiting: he decides whether to submit both Juniper and HPE (same req)",
+  "note": "he said apply to both (same req as HPE 1215821); HPE Workday session is signed in",
   "id": 68
  },
  {
@@ -940,12 +942,12 @@
   "location": "Sunnyvale, CA",
   "deadline": "",
   "ats": "workday",
-  "state": "built",
+  "state": "blocked",
   "slug": "2026-11-12-hpe-systems-software-engineer-i-1215821",
-  "note": "signed in (HPE tab now on My Information)",
+  "note": "tick 'Yes, I have read and consent to the terms and conditions', Save and Continue, then Submit on Review (tab 'Create Account - Logo')",
   "id": 70,
   "tab": "193265555",
-  "tab_title": "HPE Workday sign-in"
+  "tab_title": "Create Account - Logo"
  },
  {
   "company": "Bask Health",
@@ -955,10 +957,12 @@
   "location": "Remote (US)",
   "deadline": "",
   "ats": "other",
-  "state": "built",
+  "state": "skipped",
   "slug": "2026-11-12-bask-health-backend-engineer-new-grad",
-  "note": "",
-  "id": 71
+  "note": "he chose to skip (required professional references file)",
+  "id": 71,
+  "tab": "",
+  "tab_title": ""
  },
  {
   "company": "Bask Health",
@@ -968,10 +972,12 @@
   "location": "Remote (US)",
   "deadline": "",
   "ats": "other",
-  "state": "built",
+  "state": "skipped",
   "slug": "2026-11-12-bask-health-junior-applied-ai-engineer",
-  "note": "",
-  "id": 72
+  "note": "Workable refused submit without the required references file ('Please select a file.')",
+  "id": 72,
+  "tab": "",
+  "tab_title": ""
  },
  {
   "company": "Bask Health",
@@ -981,10 +987,12 @@
   "location": "Remote (US)",
   "deadline": "",
   "ats": "other",
-  "state": "built",
+  "state": "skipped",
   "slug": "2026-11-12-bask-health-junior-full-stack-engineer",
-  "note": "",
-  "id": 73
+  "note": "same required references upload as the other Bask forms; Workable refuses without it",
+  "id": 73,
+  "tab": "",
+  "tab_title": ""
  },
  {
   "company": "Robert Half",

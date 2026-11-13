@@ -36,9 +36,10 @@ How to answer and when to submit live in `.agents/skills/submit-application/SKIL
 - salary expectation: the 75th percentile of the JD's posted range (bottom + 0.75 × spread), rounded to the nearest $10,000 (e.g. $130,000 for $65–150K, $300,000 for $225–325K). If the form asks for a range, center it there (his rule, 2026-11-05; replaces 85th–90th)
 - currently employed: No. "Current company" field: Carnegie Mellon University (M.S. student)
 - how he heard about the role: the company's official website
-- other languages: Mandarin
+- other languages: Mandarin (fluent)
+- master's degree questions: answer Yes (CMU M.S. in Software Engineering, expected May 2027) unless the question explicitly asks for a completed degree; then the highest completed degree is the B.S. (his rule, 2026-11-11)
 - professional certifications: AWS (two)
-- FINRA registration: No. Ever terminated or suspended: No. Related to a company employee: No. Knows anyone at the company: No. He or close family ever employed at a named firm (Deloitte, KPMG, Baker Tilly and similar conflict-of-interest lists): No. Ever employed by a government entity: No (China Unicom does not count). Bound by a non-compete or restrictive covenant: No
+- FINRA registration: No. Ever terminated or suspended: No. Related to a company employee: No. Knows anyone at the company: No. He or close family ever employed at a named firm (Deloitte, KPMG, Baker Tilly and similar conflict-of-interest lists): No. Ever employed by a government, government agency or quasi-governmental entity (US or abroad): No; China Unicom does not count, and is left off any form that asks. A question that explicitly names state-owned companies is his to answer himself. Bound by a non-compete or restrictive covenant: No
 - Health Care Provider, government official, licensed professional and similar: No
 - mailing address: 1285 Montecito Ave #55, Mountain View, CA 94043
 - mailing address for Canadian postings: 11 Sarah Jane Ct, Markham, ON L3P 4A6
