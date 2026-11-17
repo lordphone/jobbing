@@ -1,16 +1,17 @@
 {
  "company": "Brookhaven National Laboratory",
  "tier": 4,
+ "checked": "2026-11-17",
  "status": "no_program_found",
  "postings": [],
+ "dropped": [],
  "last_cycle_opened": null,
  "last_cycle_basis": "tracker history shows only postdocs, no new-grad SWE",
+ "excluded_reason": null,
+ "no_sponsorship": false,
  "jobs_page": "https://bnl.wd1.myworkdayjobs.com/Externa",
  "jobs_spec": "wd:bnl/wd1/Externa",
- "evidence": "Workday full board (47) read 2026-11-10: Research Software Engineer JR102766 requires Bachelor 8+ yrs or Master 6+ yrs; AI Computational Scientist needs PhD and 10 yrs; rest are postdocs, controls/electrical/safety engineers, admin. No entry-level SWE.",
- "confidence": "high",
- "checked": "2026-11-10",
- "dropped": [],
- "excluded_reason": null,
- "no_sponsorship": false
+ "jobs_spec_basis": "saved board read in full and still lists this company's postings",
+ "evidence": "Workday full board (46) read via API 2026-11-17: no software engineer roles; Cyber Security Data/SIEM Architect is senior, AI Computational Scientist needs PhD, rest are postdocs, mechanical, electrical, safety. No entry SWE.",
+ "confidence": "high"
 }

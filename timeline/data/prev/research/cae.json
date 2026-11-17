@@ -1,7 +1,7 @@
 {
  "company": "CAE",
  "tier": 5,
- "checked": "2026-11-09",
+ "checked": "2026-11-16",
  "status": "excluded",
  "postings": [],
  "dropped": [],
@@ -11,6 +11,7 @@
  "no_sponsorship": false,
  "jobs_page": "https://cae.wd3.myworkdayjobs.com/career",
  "jobs_spec": "wd:cae/wd3/career",
- "evidence": "Workday full board (382) read 2026-11-09: US SWE roles (Binghamton, Charleston MTS, Altus ATS) say 'Government contract requirements, only U.S. citizens are eligible for this role'; Binghamton also wants 5+ years. No Toronto or Vancouver software roles.",
- "confidence": "high"
+ "evidence": "Workday full board (359) read 2026-11-16 via curl. US software roles quote 'DoD Secret Clearance (or higher, required to start)' (Arlington Visualization Engineer) and 'only U.S. citizens are eligible for this role' (also new Wright-Patterson Software Engineer, 0-2 yrs, 2026-11-16). Other roles are non-US or non-SWE.",
+ "confidence": "high",
+ "jobs_spec_basis": "board unflagged; saved Workday board lists 378 postings"
 }

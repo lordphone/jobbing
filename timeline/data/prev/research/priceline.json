@@ -1,5 +1,5 @@
 {
-  "checked": "2026-11-09",
+  "checked": "2026-11-16",
   "postings": [
     {
       "title": "Associate Software Engineer",
@@ -15,19 +15,6 @@
       "no_sponsorship": false
     },
     {
-      "title": "Junior Software Engineer",
-      "url": "https://priceline.wd1.myworkdayjobs.com/Priceline/job/New-York/Junior-Software-Engineer_R5885",
-      "location": "New York, NY",
-      "opened": "2026-10-28",
-      "date_source": "workday startDate",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "new-grad title",
-      "level_basis": "Junior title; requires '0-1 years of experience with JavaScript/ Typescript'",
-      "no_sponsorship": false
-    },
-    {
       "title": "Associate Java Developer (Associate Software Engineer - Java)",
       "url": "https://priceline.wd1.myworkdayjobs.com/Priceline/job/Toronto/Associate-Java-Developer_R5644",
       "location": "Toronto, ON, Canada",
@@ -39,9 +26,27 @@
       "level": "unlabeled",
       "level_basis": "Associate title; requires \"2+ years of experience in Core Java\"; $85,000-100,000 CAD",
       "no_sponsorship": false
+    },
+    {
+      "title": "Associate Software Developer",
+      "url": "https://priceline.wd1.myworkdayjobs.com/Priceline/job/Toronto/Associate-Software-Developer_R5914",
+      "location": "Toronto, ON, Canada",
+      "opened": "2026-11-10",
+      "date_source": "workday startDate",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "new-grad title",
+      "level_basis": "Associate title; requires '1+ years of experience in software engineering'; $85,000-100,000 CAD",
+      "no_sponsorship": false
     }
   ],
-  "dropped": [],
+  "dropped": [
+    {
+      "url": "https://priceline.wd1.myworkdayjobs.com/Priceline/job/New-York/Junior-Software-Engineer_R5885",
+      "reason": "gone: jobs.py detail says CLOSED (Workday canApply=false), absent from the board list"
+    }
+  ],
   "excluded_reason": null,
   "no_sponsorship": false,
   "last_cycle_opened": null,
@@ -52,6 +57,6 @@
   "jobs_page": "https://priceline.wd1.myworkdayjobs.com/Priceline",
   "jobs_spec": "wd:priceline/wd1/Priceline",
   "jobs_spec_basis": "saved board confirmed; careers Apply links go to priceline.wd1 Workday",
-  "evidence": "Workday full board (57) read 2026-11-09: Associate SWE (NY, R5911, 1+ yr), Junior SWE (NY, R5885, 0-1 yrs) and Associate Java Developer (Toronto, 2+ yrs) all still live via API. iOS (3+), Java and full-stack (5+) roles are not entry; Mumbai roles non-US.",
+  "evidence": "Workday full board (55) read 2026-11-16: Associate SWE (NY, R5911, 1+ yr), Associate Java Developer (Toronto, R5644, 2+ yrs) and Associate Software Developer (Toronto, R5914, 1+ yr) live via API, canApply true. Software Developer Toronto 5+ yrs, iOS 3+; Mumbai roles non-US.",
   "confidence": "high"
 }

@@ -1,7 +1,7 @@
 {
  "company": "Anduril",
  "tier": 2,
- "checked": "2026-11-09",
+ "checked": "2026-11-16",
  "status": "excluded",
  "postings": [
   {
@@ -38,6 +38,7 @@
  "no_sponsorship": false,
  "jobs_page": "https://job-boards.greenhouse.io/andurilindustries",
  "jobs_spec": "gh:andurilindustries",
- "evidence": "Greenhouse board (2590, full) and detail 2026-11-09: US 2027 Early Career SWE (5162263007) and Flight SWE (5228868007) live; both say 'Must be a U.S. Person due to required access to U' (export-controlled). Dublin SWE and SDET roles are non-US.",
- "confidence": "high"
+ "evidence": "Greenhouse API detail 2026-11-16: US 2027 Early Career SWE (5162263007) and Flight SWE (5228868007) still live; both say \"Must be a U.S. Person due to required access to U.S. export-controlled information or facilities\". Status excluded.",
+ "confidence": "high",
+ "jobs_spec_basis": "saved gh:andurilindustries board is Anduril's own board; read in full"
 }

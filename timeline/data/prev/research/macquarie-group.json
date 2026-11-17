@@ -1,17 +1,16 @@
 {
-  "checked": "2026-11-09",
+  "company": "Macquarie Group",
+  "tier": 5,
+  "checked": "2026-11-16",
+  "status": "not_yet",
   "postings": [],
   "dropped": [],
   "last_cycle_opened": "2024-09-08",
   "last_cycle_basis": "tracker first seen: New Grad: Software Engineer, New York (jobs.py history); two cycles ago",
   "excluded_reason": null,
   "no_sponsorship": false,
-  "jobs_spec": null,
-  "company": "Macquarie Group",
-  "tier": 5,
-  "status": "not_yet",
   "jobs_page": "https://recruitment.macquarie.com/en_US/careers/SearchJobs/",
-  "evidence": "Avature, no API. WebFetch 2026-11-09 of searches (software engineer 78, all 571 only partly paged): US software roles are Houston Software Engineer 24755 and two Full Stack Developer (Commodity Financing) 24856/24857, all labeled Mid-level, no entry label. Not counted. No graduate SWE track seen; later pages unread.",
-  "confidence": "medium",
-  "jobs_spec_basis": "Avature recruitment.macquarie.com is the careers Search jobs destination; no API"
+  "jobs_spec": null,
+  "evidence": "Avature, no API; SearchJobs listing (426 roles, all pages) read over HTTP 2026-11-16 with detail pages for every tech title. Only junior tech roles are in Sydney, Geneva, Hyderabad; US tech roles (Houston Full Stack, Platform Engineer, Linux) are labeled Mid-level or Mid-senior. 2027 Financial Management Graduate Program (Jacksonville) is finance, not SWE.",
+  "confidence": "medium"
 }

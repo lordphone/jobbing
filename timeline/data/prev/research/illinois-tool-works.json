@@ -1,6 +1,7 @@
 {
  "company": "Illinois Tool Works (ITW)",
  "tier": 5,
+ "checked": "2026-11-16",
  "status": "open",
  "postings": [
   {
@@ -8,12 +9,12 @@
    "url": "https://itw.wd5.myworkdayjobs.com/External/job/Rogers---55374/Software-Engineer_JR8874-1",
    "location": "Rogers, MN",
    "opened": "2026-07-07",
-   "date_source": "tracker first seen",
+   "date_source": "workday startDate",
    "deadline": null,
    "grad_window": null,
    "live_verified": "api",
    "level": "unlabeled",
-   "level_basis": "Requires bachelor's in CS/SWE and no years of experience; pay $68,000 - $84,000",
+   "level_basis": "'We are seeking an early career Software Engineer'; no years required; $68,000 - $84,000",
    "no_sponsorship": false
   },
   {
@@ -32,12 +33,12 @@
  ],
  "dropped": [],
  "last_cycle_opened": null,
- "last_cycle_basis": "no earlier ITW new-grad SWE posting found in tracker history (only unrelated Kitware hits)",
+ "last_cycle_basis": "no earlier ITW new-grad SWE posting found in tracker history",
  "excluded_reason": null,
  "no_sponsorship": false,
  "jobs_page": "https://careers.itw.com/us/en",
  "jobs_spec": "wd:itw/wd5/External",
- "evidence": "Workday board (755 listed, 764 total) plus cxs search for software/developer/embedded and posting text 2026-11-09: Rogers MN SWE (no years) and Appleton embedded SWE (1+ yr) live. Left out Lake Bluff (3+), Orting (2+, technical lead), Grand Prairie (senior), MTS embedded (4), Troy ERP (Dynamics 365 required).",
+ "evidence": "Workday board read in browser via its API 2026-11-16: Rogers MN Software Engineer (early career, no years) and Appleton embedded SWE (1+ yr) still listed and applyable. Left out Lake Bluff (3+), Orting, Grand Prairie, Hopkinton SWE II, MTS embedded (4+), remote MN embedded (4+), AI Focus (4-8).",
  "confidence": "medium",
- "checked": "2026-11-09"
+ "jobs_spec_basis": "saved board unflagged; confirmed via Workday API"
 }

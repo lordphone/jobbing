@@ -4,19 +4,6 @@
   "status": "open",
   "postings": [
     {
-      "title": "Associate, Software Engineer",
-      "url": "https://careers.l3harris.com/en/job/carlsbad/associate-software-engineer/4832/102173097120",
-      "location": "Carlsbad, CA",
-      "opened": "2026-10-19",
-      "date_source": "page text (JSON-LD datePosted)",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "browser",
-      "level": "new-grad title",
-      "level_basis": "Board category 'Engineering|New Grads'",
-      "no_sponsorship": false
-    },
-    {
       "title": "Associate, Software Engineering",
       "url": "https://careers.l3harris.com/en/job/rochester/associate-software-engineering/4832/102466837824",
       "location": "Rochester, NY",
@@ -56,29 +43,16 @@
       "no_sponsorship": false
     },
     {
-      "title": "Associate, Software Engineer",
-      "url": "https://careers.l3harris.com/en/job/richardson/associate-software-engineer/4832/101624040064",
-      "location": "Richardson, TX",
-      "opened": "2026-11-06",
+      "title": "Associate, Application Development",
+      "url": "https://careers.l3harris.com/en/job/melbourne/associate-application-development/4832/103214384352",
+      "location": "Melbourne, FL",
+      "opened": "2026-11-12",
       "date_source": "page text (JSON-LD datePosted)",
       "deadline": null,
       "grad_window": null,
       "live_verified": "browser",
       "level": "new-grad title",
-      "level_basis": "Board category 'Engineering|New Grads'",
-      "no_sponsorship": false
-    },
-    {
-      "title": "Associate, Software Engineering",
-      "url": "https://careers.l3harris.com/en/job/palm-bay/associate-software-engineering/4832/102810510960",
-      "location": "Palm Bay, FL",
-      "opened": "2026-11-10",
-      "date_source": "page text (JSON-LD datePosted)",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "browser",
-      "level": "new-grad title",
-      "level_basis": "Associate level; Bachelor's with 0 to 2 years of prior related experience",
+      "level_basis": "Board category 'Information Technology|New Grads'; pursuing or completed Bachelor's within last 12 months",
       "no_sponsorship": false
     }
   ],
@@ -102,16 +76,28 @@
     {
       "url": "https://careers.l3harris.com/en/job/anaheim/associate-software-engineering/4832/103096576752",
       "reason": "gone: page returns 404 on 2026-11-10 (repeated) and is not in careers search results"
+    },
+    {
+      "url": "https://careers.l3harris.com/en/job/palm-bay/associate-software-engineering/4832/102810510960",
+      "reason": "gone: page returns HTTP 404 on 2026-11-11 and is not in careers search results"
+    },
+    {
+      "url": "https://careers.l3harris.com/en/job/carlsbad/associate-software-engineer/4832/102173097120",
+      "reason": "gone: page returns 404 on 2026-11-16 and is not in careers search results"
+    },
+    {
+      "url": "https://careers.l3harris.com/en/job/richardson/associate-software-engineer/4832/101624040064",
+      "reason": "gone: page returns 404 on 2026-11-16 and is not in careers search results"
     }
   ],
   "last_cycle_opened": "2025-11-23",
   "last_cycle_basis": "tracker first seen: Software Engineering Associate (jobs.l3harris.com), tracker history",
-  "excluded_reason": null,
-  "no_sponsorship": false,
   "jobs_page": "https://careers.l3harris.com/en/search-jobs",
   "jobs_spec": null,
-  "evidence": "Careers search results and job pages (curl) 2026-11-10: 6 Associate / entry software postings live (Carlsbad, Rochester, Clifton, Richardson, Palm Bay x2); 5 earlier ones now 404 (Palm Bay x3, San Diego, Anaheim). Pages say many roles require ability to obtain clearance and clearances go to US citizens only, but no posting states citizenship as required; kept.",
-  "confidence": "medium",
   "jobs_spec_basis": "L3Harris TalentBrew careers site search-jobs/results endpoint lists jobs; no jobs.py spec",
-  "checked": "2026-11-10"
+  "evidence": "2026-11-17 careers search-jobs results endpoint (7 keyword searches) and job pages over HTTP: the 4 counted Associate / entry software postings (Rochester, Palm Bay, Clifton/Clinton, Melbourne) still return 200 with Apply and JSON-LD dates unchanged. Pages mention clearances only go to US citizens, but no posting requires citizenship as stated; kept. Embedded Software Developer in Waterdown, Canada not counted (not Toronto/Vancouver).",
+  "confidence": "medium",
+  "checked": "2026-11-17",
+  "excluded_reason": null,
+  "no_sponsorship": false
 }

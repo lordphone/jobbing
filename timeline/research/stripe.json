@@ -1,7 +1,6 @@
 {
   "company": "Stripe",
   "tier": 1,
-  "checked": "2026-11-10",
   "status": "open",
   "postings": [
     {
@@ -31,13 +30,15 @@
       "no_sponsorship": false
     }
   ],
-  "dropped": [],
   "last_cycle_opened": "2025-09-02",
   "last_cycle_basis": "tracker last-cycle first seen 2025-09-02",
-  "excluded_reason": null,
-  "no_sponsorship": false,
   "jobs_page": "https://stripe.com/jobs/search",
   "jobs_spec": "gh:stripe",
-  "evidence": "gh:stripe full board (779) read 2026-11-10: US (SF/Seattle/NY) and Toronto SWE New Grad postings live via API, degree by summer 2027. Early Career Immediate Start roles need start before Dec 2026, left out. Other New Grad roles are outside US/Canada.",
-  "confidence": "high"
+  "jobs_spec_basis": "saved gh:stripe board confirmed; careers search uses gh_jid links",
+  "evidence": "gh:stripe full board (789) re-read 2026-11-17; Greenhouse API shows US (SF/Seattle/NY) and Toronto SWE New Grad still live, degree by summer 2027. Early Career Immediate Start roles need start before 2026-12-01, left out. Other New Grad roles are outside US/Canada.",
+  "confidence": "high",
+  "checked": "2026-11-17",
+  "dropped": [],
+  "no_sponsorship": false,
+  "excluded_reason": null
 }

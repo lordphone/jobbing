@@ -1,69 +1,61 @@
 {
-  "company": "Applied Materials",
-  "tier": 5,
-  "status": "open",
-  "postings": [
-    {
-      "title": "2027 Software Engineer New College Grad (Bachelor's) - Gloucester, MA",
-      "url": "https://amat.wd1.myworkdayjobs.com/External/job/GloucesterMA/XMLNAME-2027-Software-Engineer-New-College-Grad--Bachelor-s----Gloucester--MA_R2625914",
-      "location": "Gloucester, MA",
-      "opened": "2026-10-23",
-      "date_source": "workday startDate",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "new-grad title",
-      "level_basis": "title: New College Grad",
-      "no_sponsorship": false
-    },
-    {
-      "title": "Software Engineer, Bachelors Degree, New College Grad (Santa Clara)",
-      "url": "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Software-Engineer--Bachelors-Degree--New-College-Grad--Santa-Clara-_R2630683",
-      "location": "Santa Clara, CA",
-      "opened": "2026-10-18",
-      "date_source": "workday startDate",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "new-grad title",
-      "level_basis": "title: New College Grad",
-      "no_sponsorship": false
-    },
-    {
-      "title": "Algorithm Developer II - New College Grad (Masters - Santa Clara, CA)",
-      "url": "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Algorithm-Developer-II---New-College-Grad--Masters---Santa-Clara--CA-_R2631924",
-      "location": "Santa Clara, CA",
-      "opened": "2026-10-20",
-      "date_source": "workday startDate",
-      "deadline": "2026-12-04",
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "new-grad title",
-      "level_basis": "title: New College Grad",
-      "no_sponsorship": false
-    },
-    {
-      "title": "Software Engineer, New College Grad- Master's (Chandler, AZ)",
-      "url": "https://amat.wd1.myworkdayjobs.com/External/job/ChandlerAZ/Software-Engineer--New-College-Grad--Master-s--Chandler--AZ-_R2627911",
-      "location": "Chandler, AZ",
-      "opened": "2026-07-06",
-      "date_source": "tracker first seen",
-      "deadline": "2026-11-30",
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "new-grad title",
-      "level_basis": "title: New College Grad",
-      "no_sponsorship": false
-    }
-  ],
-  "last_cycle_opened": "2025-09-25",
-  "last_cycle_basis": "tracker first seen: Software Engineer New College Grad - Masters Degree (Santa Clara, CA), 2025-09-25",
-  "jobs_page": "https://amat.wd1.myworkdayjobs.com/External",
-  "jobs_spec": "wd:amat/wd1/External",
-  "evidence": "Workday board (2000, full) read 2026-11-09; four NCG SWE/algorithm postings (Gloucester, Santa Clara x2, Chandler) live via API detail. Unlabeled SWE roles ask 4-6 yrs; Global Software Support Engineer I is support; PhD roles not counted.",
-  "confidence": "high",
-  "dropped": [],
-  "excluded_reason": null,
-  "no_sponsorship": false,
-  "checked": "2026-11-09"
+ "company": "Applied Materials",
+ "tier": 5,
+ "status": "open",
+ "postings": [
+  {
+   "title": "2027 Software Engineer New College Grad (Bachelor's) - Gloucester, MA",
+   "url": "https://amat.wd1.myworkdayjobs.com/External/job/GloucesterMA/XMLNAME-2027-Software-Engineer-New-College-Grad--Bachelor-s----Gloucester--MA_R2625914",
+   "location": "Gloucester, MA",
+   "opened": "2026-10-23",
+   "date_source": "workday startDate",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "api",
+   "level": "new-grad title",
+   "level_basis": "title: New College Grad",
+   "no_sponsorship": false
+  },
+  {
+   "title": "Algorithm Developer II - New College Grad (Masters - Santa Clara, CA)",
+   "url": "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Algorithm-Developer-II---New-College-Grad--Masters---Santa-Clara--CA-_R2631924",
+   "location": "Santa Clara, CA",
+   "opened": "2026-10-20",
+   "date_source": "workday startDate",
+   "deadline": "2026-12-04",
+   "grad_window": null,
+   "live_verified": "api",
+   "level": "new-grad title",
+   "level_basis": "title: New College Grad",
+   "no_sponsorship": false
+  },
+  {
+   "title": "Software Engineer, New College Grad- Master's (Chandler, AZ)",
+   "url": "https://amat.wd1.myworkdayjobs.com/External/job/ChandlerAZ/Software-Engineer--New-College-Grad--Master-s--Chandler--AZ-_R2627911",
+   "location": "Chandler, AZ",
+   "opened": "2026-07-06",
+   "date_source": "tracker first seen",
+   "deadline": "2026-11-30",
+   "grad_window": null,
+   "live_verified": "api",
+   "level": "new-grad title",
+   "level_basis": "title: New College Grad",
+   "no_sponsorship": false
+  }
+ ],
+ "last_cycle_opened": "2025-09-25",
+ "last_cycle_basis": "tracker first seen: Software Engineer New College Grad - Masters Degree (Santa Clara, CA), 2025-09-25",
+ "jobs_page": "https://amat.wd1.myworkdayjobs.com/External",
+ "jobs_spec": "wd:amat/wd1/External",
+ "evidence": "Workday board (2000 listed) plus new-college-grad searches read 2026-11-16: three NCG SWE/algorithm postings (Gloucester, Santa Clara Algorithm Dev II, Chandler) live via API detail; Santa Clara Bachelors SWE NCG R2630683 taken down. Unlabeled SWE roles ask 2-6 yrs; PhD roles not counted.",
+ "confidence": "high",
+ "dropped": [
+  {
+   "url": "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Software-Engineer--Bachelors-Degree--New-College-Grad--Santa-Clara-_R2630683",
+   "reason": "gone: Workday detail API answers 403 permission denied (taken down) and the board search no longer lists it"
+  }
+ ],
+ "excluded_reason": null,
+ "no_sponsorship": false,
+ "checked": "2026-11-16"
 }

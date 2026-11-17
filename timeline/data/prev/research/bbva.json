@@ -1,16 +1,17 @@
 {
  "company": "BBVA",
  "tier": 5,
+ "checked": "2026-11-16",
  "status": "no_program_found",
- "last_cycle_basis": "none found; tracker history empty",
- "jobs_page": "https://bbva.wd3.myworkdayjobs.com/bbva",
- "jobs_spec": "wd:bbva/wd3/bbva",
- "evidence": "Workday full board (613) read 2026-11-09: entry software/data roles are Mexico, Colombia, Peru, Spain only. US roles (New York, Houston) are banking, compliance, risk or management (AI Strategy VP, IT Operations Manager); no entry-level SWE in the US.",
- "confidence": "medium",
- "checked": "2026-11-09",
  "postings": [],
  "dropped": [],
  "last_cycle_opened": null,
+ "last_cycle_basis": null,
  "excluded_reason": null,
- "no_sponsorship": false
+ "no_sponsorship": false,
+ "jobs_page": "https://bbva.wd3.myworkdayjobs.com/bbva",
+ "jobs_spec": "wd:bbva/wd3/bbva",
+ "evidence": "Workday full board (557) read 2026-11-16 via API: entry software/data roles are Mexico, Colombia, Peru, Spain only. US roles (New York, Houston) are banking, risk and management; AI Solutions & Analytics Associate asks 10+ yrs.",
+ "confidence": "high",
+ "jobs_spec_basis": "saved wd:bbva board is the careers page's job list; jobs.py board failed on rate limit, read directly via Workday API"
 }

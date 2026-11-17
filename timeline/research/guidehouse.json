@@ -1,21 +1,17 @@
 {
  "company": "Guidehouse",
  "tier": 5,
+ "checked": "2026-11-17",
  "status": "closed",
- "dropped": [
-  {
-   "url": "https://guidehouse.wd1.myworkdayjobs.com/External/job/US---IL-Chicago/Technical-Associate-Application-Developer---Campus-2027_45783",
-   "reason": "gone: not in Workday search for 'Campus 2027' (only consulting analyst/intern roles remain), detail returns 403"
-  }
- ],
+ "postings": [],
+ "dropped": [],
  "last_cycle_opened": "2025-10-08",
  "last_cycle_basis": "tracker first seen: Junior AI Specialist (Springfield, VA), U.S. citizenship required",
+ "excluded_reason": null,
+ "no_sponsorship": false,
  "jobs_page": "https://guidehouse.wd1.myworkdayjobs.com/External",
  "jobs_spec": "wd:guidehouse/wd1/External",
- "evidence": "Workday full board (300) read 2026-11-10. Campus 2027 Technical Associate Application Developer (Chicago) detail says CLOSED. Remaining Campus 2027 roles are consulting analyst/intern. Software Engineer Springfield needs TS/SCI and 8 yrs; Jr OneStream is defense finance; rest senior.",
- "confidence": "medium",
- "checked": "2026-11-10",
- "postings": [],
- "no_sponsorship": false,
- "excluded_reason": null
+ "jobs_spec_basis": "saved board confirmed: Workday board lists 854 via direct API",
+ "evidence": "Workday full board (855) read 2026-11-17 via API. Campus 2027 Technical Associate Application Developer (Chicago, from prior check) not on board. US software/data roles need clearance (Huntsville Data Engineer requires active SECRET) or 6-8 yrs; Campus 2027 consulting roles are not SWE.",
+ "confidence": "medium"
 }

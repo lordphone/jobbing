@@ -1,7 +1,7 @@
 {
   "company": "Sentry",
   "tier": 3,
-  "checked": "2026-11-09",
+  "checked": "2026-11-16",
   "status": "open",
   "postings": [
     {
@@ -12,7 +12,7 @@
       "date_source": "Ashby posting API publishedDate 2026-08-17; tracker first seen 2026-08-11",
       "deadline": null,
       "grad_window": null,
-      "live_verified": "browser",
+      "live_verified": "api",
       "level": "new-grad title",
       "level_basis": "\"Software Engineer, New Grad (2027)\"; requires degree plus 1 internship",
       "no_sponsorship": false
@@ -25,7 +25,7 @@
   "no_sponsorship": false,
   "jobs_page": "https://jobs.ashbyhq.com/sentry",
   "jobs_spec": "ashby:sentry",
-  "evidence": "2026-11-09: Ashby list (41) omits SF New Grad (2027); posting API returns it (published 2026-08-17, $145-150K, sponsorship available, isListed false) and browser shows its live application form. Unlisted but live. Vienna 2027 new grad is non-US; Toronto SWE asks 2-3 yrs.",
+  "evidence": "2026-11-16: Ashby list (39) omits SF New Grad (2027); Ashby GraphQL posting API still returns it (isListed false, full description, published 2026-08-17), so kept as unlisted but live. Vienna 2027 new grad (listed) is non-US; Streaming Platform SWE asks 2-3 yrs; other US SWE roles senior.",
   "confidence": "medium",
   "jobs_spec_basis": "ashby:sentry confirmed; careers page links to jobs.ashbyhq.com/sentry"
 }

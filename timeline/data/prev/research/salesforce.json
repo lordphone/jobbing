@@ -1,69 +1,49 @@
 {
-  "company": "Salesforce",
-  "tier": 3,
-  "checked": "2026-11-09",
-  "status": "open",
-  "postings": [
-    {
-      "title": "Software Engineering AMTS (College Grad)",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Software-Engineering-AMTS--College-Grad-_JR355250-1",
-      "location": "San Francisco, CA; Palo Alto, CA; New York, NY; Seattle, WA; Bellevue, WA; Dallas, TX; Indianapolis, IN",
-      "opened": "2026-08-05",
-      "date_source": "tracker first seen 2026-08-05; workday reposted (startDate 2026-10-14)",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "new-grad title",
-      "level_basis": null,
-      "no_sponsorship": false
-    },
-    {
-      "title": "AI Labs Rotational Fellowship, Emerging Talent",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/AI-Labs-Rotational-Fellowship--Emerging-Talent_JR363678-1",
-      "location": "San Francisco, CA; Seattle, WA; New York, NY",
-      "opened": "2026-10-16",
-      "date_source": "workday startDate",
-      "deadline": "2026-11-06",
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "new-grad title",
-      "level_basis": "Emerging Talent program for interns and new graduates; asks up to 2 years of internship or professional experience; $114,400-$147,000",
-      "no_sponsorship": false
-    },
-    {
-      "title": "Forward Deployment Engineer MTS (Systems Integration Agent, Salesforce AI Labs)",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Value-Acceleration-Engineer-MTS_JR360493-1",
-      "location": "San Francisco, CA; Bellevue, WA; New York, NY",
-      "opened": "2026-10-30",
-      "date_source": "workday cxs startDate",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "unlabeled",
-      "level_basis": "required '2+ years of relevant experience'; writes code, no lead/mentor duties; MTS (entry/early ladder)",
-      "no_sponsorship": false
-    },
-    {
-      "title": "Systems Engineering Associate, Early Talent",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Texas---Dallas/Systems-Engineering-Associate--Early-Talent_JR367534-2",
-      "location": "Dallas, TX",
-      "opened": "2026-11-05",
-      "date_source": "workday startDate",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "new-grad title",
-      "level_basis": "Early Talent; 'DET IT is looking for new graduates'; job category Software Engineering; develops and tests Finance/HR apps",
-      "no_sponsorship": false
-    }
-  ],
-  "dropped": [],
-  "last_cycle_opened": "2025-08-12",
-  "last_cycle_basis": "jobs.py history: Software Engineering AMTS - New Grad first seen 2025-08-12 on Salesforce Workday",
-  "excluded_reason": null,
-  "no_sponsorship": false,
-  "jobs_page": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site",
-  "jobs_spec": "wd:salesforce/wd12/External_Career_Site",
-  "evidence": "Workday full board (1560) re-read and screened 2026-11-09. AMTS College Grad (7 US cities), AI Labs Rotational Fellowship (page says apply by Nov 6, still listed), Systems Engineering Associate Early Talent (Dallas) and Forward Deployment Engineer MTS (2+ yrs) live. Other US MTS roles ask 3+ years; Missionforce FDE asks 3-7 yrs.",
-  "confidence": "high"
+ "company": "Salesforce",
+ "tier": 3,
+ "checked": "2026-11-16",
+ "status": "open",
+ "postings": [
+  {
+   "title": "Software Engineering AMTS (College Grad)",
+   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Software-Engineering-AMTS--College-Grad-_JR368047-1",
+   "location": "San Francisco, CA; Palo Alto, CA; New York, NY; Seattle, WA; Bellevue, WA; Dallas, TX; Indianapolis, IN",
+   "opened": "2026-08-05",
+   "date_source": "tracker first seen 2026-08-05; workday reposted (startDate 2026-11-11)",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "api",
+   "level": "new-grad title",
+   "level_basis": null,
+   "no_sponsorship": false
+  },
+  {
+   "title": "AI Labs Rotational Fellowship, Emerging Talent",
+   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/AI-Labs-Rotational-Fellowship--Emerging-Talent_JR367643-1",
+   "location": "San Francisco, CA; Seattle, WA; New York, NY",
+   "opened": "2026-11-12",
+   "date_source": "workday cxs startDate (reposted; earlier copy closed)",
+   "deadline": null,
+   "grad_window": "cohort start July 6, 2027",
+   "live_verified": "api",
+   "level": "unlabeled",
+   "level_basis": "Futureforce University Recruiting, Software Engineering category, 24-month fellowship for emerging talent, up to 2 years experience, cohort start July 6, 2027",
+   "no_sponsorship": false
+  }
+ ],
+ "dropped": [
+  {
+   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Value-Acceleration-Engineer-MTS_JR360493-1",
+   "reason": "gone: Workday cxs returns 403 (req taken down) and it is not in the full board list (2026-11-16)"
+  }
+ ],
+ "last_cycle_opened": "2025-08-12",
+ "last_cycle_basis": "jobs.py history: Software Engineering AMTS - New Grad first seen 2025-08-12 on Salesforce Workday",
+ "excluded_reason": null,
+ "no_sponsorship": false,
+ "jobs_page": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site",
+ "jobs_spec": "wd:salesforce/wd12/External_Career_Site",
+ "jobs_spec_basis": "saved board read in full and still lists this company's postings",
+ "evidence": "Workday full board (1565) read 2026-11-16. AMTS College Grad (7 US locations) and AI Labs Rotational Fellowship (SWE category, cohort July 2027) live. Forward Deployment Engineer MTS (2+ yrs) is gone. Other US MTS roles ask 3+ yrs or 6+; Toronto MTS (ACE team) states no years, left out.",
+ "confidence": "high"
 }

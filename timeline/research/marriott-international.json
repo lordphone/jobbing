@@ -2,14 +2,23 @@
  "company": "Marriott International",
  "tier": 5,
  "status": "closed",
- "dropped": [],
+ "dropped": [
+  {
+   "url": "https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26099780",
+   "reason": "gone: Oracle requisition API returns no item for this id (2026-11-16); earlier page said no longer available"
+  },
+  {
+   "url": "https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26099783",
+   "reason": "gone: Oracle requisition API returns no item for this id (2026-11-16)"
+  }
+ ],
  "last_cycle_opened": "2025-11-05",
  "last_cycle_basis": "tracker first-seen: Associate Software Engineer - Platform Engineering, Bethesda MD, https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25174792",
  "jobs_page": "https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/jobs",
  "jobs_spec": "oracle:ejwl.fa.us2.oraclecloud.com/CX",
- "evidence": "Oracle CX board searched 2026-11-10 (keyword searches, not the full 13060): US tech roles are hotel Engineer I-IV, FLEX/senior/director SWE. FLEX SWE Conversational AI (26123873) is a temporary flex assignment, left out. This-cycle Associate SWE reqs 26099780 and 26099783 (Aug 2026) are NOT ON THE BOARD per API, so closed.",
+ "evidence": "2026-11-17: Oracle REST detail query returns no item for the Aug 2026 Associate SWE reqs 26099780 and 26099783 while live reqs return, so both are gone. Keyword searches show hotel/international roles and Bethesda senior/director tech only. jobs.py board gave no output (timeout). No entry-level US SWE live.",
  "confidence": "medium",
- "checked": "2026-11-10",
+ "checked": "2026-11-17",
  "postings": [],
  "excluded_reason": null,
  "no_sponsorship": false

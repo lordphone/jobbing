@@ -1,25 +1,21 @@
 {
  "company": "Klaviyo",
  "tier": 4,
+ "checked": "2026-11-12",
  "status": "closed",
  "postings": [],
- "last_cycle_opened": "2025-10-05",
- "last_cycle_basis": "tracker history: 'Machine Learning Engineer 1' first seen 2025-10-05 and 'Software Engineer I' 2025-10-08, klaviyocampus board",
- "jobs_page": "https://job-boards.greenhouse.io/klaviyocampus",
- "jobs_spec": "gh:klaviyocampus",
- "evidence": "gh:klaviyocampus (1) lists only Sales Intern Summer 2027; earlier Software Engineer 1 and AI Engineer 1 campus reqs are absent from the board. gh:klaviyo main board (145) engineers ask 3-5+ yrs. No entry-level SWE.",
- "confidence": "high",
- "checked": "2026-11-10",
  "dropped": [
   {
    "url": "https://job-boards.greenhouse.io/klaviyocampus/jobs/7989324003",
-   "reason": "gone: req absent from gh:klaviyocampus (1 posting, a sales intern) 2026-11-10"
-  },
-  {
-   "url": "https://job-boards.greenhouse.io/klaviyocampus/jobs/8003259003",
-   "reason": "gone: req absent from gh:klaviyocampus (1 posting, a sales intern) 2026-11-10"
+   "reason": "gone: req absent from gh:klaviyocampus (lists only SWE Co-op Spring 2027 and Sales Intern) 2026-11-12"
   }
  ],
+ "last_cycle_opened": "2025-10-05",
+ "last_cycle_basis": "tracker first seen 2025-10-05 (ML Engineer 1 / Software Engineer I, klaviyocampus)",
  "excluded_reason": null,
- "no_sponsorship": false
+ "no_sponsorship": false,
+ "jobs_page": "https://job-boards.greenhouse.io/klaviyocampus",
+ "jobs_spec": "gh:klaviyocampus",
+ "evidence": "2026-11-12: gh:klaviyocampus (2) lists only Software Engineer Co-op Spring 2027 and Sales Intern. Earlier Software Engineer 1 / New Grad 2027 SWE 1 (seen 2026-09-12/18) is gone. gh:klaviyo main board (145) engineers need 3-5+ yrs or are SWE II.",
+ "confidence": "high"
 }

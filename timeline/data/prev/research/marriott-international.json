@@ -2,14 +2,23 @@
  "company": "Marriott International",
  "tier": 5,
  "status": "closed",
- "dropped": [],
+ "dropped": [
+  {
+   "url": "https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26099780",
+   "reason": "gone: Oracle requisition API returns no item for this id (2026-11-16); earlier page said no longer available"
+  },
+  {
+   "url": "https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26099783",
+   "reason": "gone: Oracle requisition API returns no item for this id (2026-11-16)"
+  }
+ ],
  "last_cycle_opened": "2025-11-05",
  "last_cycle_basis": "tracker first-seen: Associate Software Engineer - Platform Engineering, Bethesda MD, https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25174792",
  "jobs_page": "https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/jobs",
  "jobs_spec": "oracle:ejwl.fa.us2.oraclecloud.com/CX",
- "evidence": "Oracle CX board searched 2026-11-09 (keyword search, not the full 12986): US tech roles are hotel Engineer I-IV, senior or director SWE. FLEX SWE Conversational AI (26123873, 2+ yrs) is a temporary assignment through 2027-09-11, left out. This-cycle Associate SWE reqs 26099780 and 26099783 (Aug 2026, Android and iOS) return no item from the requisition API, so closed.",
+ "evidence": "jobs.py board times out; Oracle REST keyword searches 2026-11-16 return hotel/intl roles and Bethesda senior/director tech only. Aug 2026 Associate SWE reqs 26099780 and 26099783 return no item from the API, so closed.",
  "confidence": "medium",
- "checked": "2026-11-09",
+ "checked": "2026-11-16",
  "postings": [],
  "excluded_reason": null,
  "no_sponsorship": false

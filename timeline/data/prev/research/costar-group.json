@@ -17,27 +17,14 @@
       "no_sponsorship": true
     }
   ],
-  "dropped": [
-    {
-      "url": "https://costar.wd1.myworkdayjobs.com/Costar_Campus/job/Sunnyvale-US/Associate-Software-Engineer---Sunnyvale--CA_R39942",
-      "reason": "gone: Workday CXS API returns HTTP 404 and the posting is not on the Campus board (1 posting, an APM)"
-    },
-    {
-      "url": "https://costar.wd1.myworkdayjobs.com/Costar_Campus/job/Sunnyvale-US/Associate-Embedded-Software-Engineer_R39949",
-      "reason": "gone: Workday CXS API returns HTTP 404 and the posting is not on the Campus board (1 posting, an APM)"
-    },
-    {
-      "url": "https://costar.wd1.myworkdayjobs.com/Costar_Campus/job/Irvine-US/Associate-Software-Engineer---Irvine--CA_R39736",
-      "reason": "gone: not on the Campus board and Workday detail says not on the board (deadline was 2026-10-30)"
-    }
-  ],
+  "dropped": [],
   "last_cycle_opened": "2025-09-10",
   "last_cycle_basis": "tracker first seen, Associate Software Engineer, Sunnyvale CA",
   "excluded_reason": null,
   "no_sponsorship": false,
   "jobs_page": "https://costar.wd1.myworkdayjobs.com/Costar_Campus",
   "jobs_spec": "wd:costar/wd1/CoStarCareers",
-  "evidence": "Main board (362) and Campus board (1, an APM) read via API 2026-11-09: Sunnyvale and Irvine Associate SWE postings still NOT ON THE BOARD. Arlington Software Engineer I R40234 live (3+ yrs asked, level I title, no visa sponsorship). Kept as open.",
+  "evidence": "Main board (searched via Workday API 2026-11-16, rate-limited so read by keyword) and Campus board (6 postings) checked. Software Engineer I R40234 (Arlington) still live, posted 2026-11-03, 3+ yrs asked, no sponsorship; kept. Campus Associate Security Engineer (Dec 2026-Jun 2027 grads, posted 2026-11-13) is security, not software, so left out. Other software roles are II or senior.",
   "confidence": "medium",
-  "checked": "2026-11-09"
+  "checked": "2026-11-16"
 }

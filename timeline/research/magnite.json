@@ -1,31 +1,31 @@
 {
-  "company": "Magnite",
-  "tier": 4,
-  "status": "open",
-  "postings": [
-    {
-      "title": "Engineer I (Automation and Custom Applications)",
-      "url": "https://osv-rubicon.wd5.myworkdayjobs.com/MagniteCareers/job/New-York---New-York/Engineer-I_R-01440",
-      "location": "New York, NY",
-      "opened": "2026-11-05",
-      "date_source": "workday startDate",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "unlabeled",
-      "level_basis": "Title 'Engineer I'; requires '0-2 years of professional or internship experience in software development'; works under guidance of senior engineers",
-      "no_sponsorship": false
-    }
-  ],
-  "dropped": [],
-  "last_cycle_opened": "2025-11-03",
-  "last_cycle_basis": "tracker first seen 2025-11-03",
-  "excluded_reason": null,
-  "no_sponsorship": false,
-  "jobs_page": "https://osv-rubicon.wd5.myworkdayjobs.com/MagniteCareers",
-  "jobs_spec": "wd:osv_rubicon/wd5/MagniteCareers",
-  "jobs_spec_basis": "jobs.py board returned no response; Workday CXS API works with tenant osv_rubicon (29 postings read directly)",
-  "evidence": "Workday CXS list read directly 2026-11-10 (23 postings; jobs.py board gets no response): Engineer I New York still listed (0-2 yrs, started 2026-11-05), counted. Engineer II roles carry a higher level in title and are left out; rest sales, marketing, management or India.",
-  "confidence": "medium",
-  "checked": "2026-11-10"
+ "company": "Magnite",
+ "tier": 4,
+ "checked": "2026-11-17",
+ "status": "open",
+ "postings": [
+  {
+   "title": "Engineer I (Automation and Custom Applications)",
+   "url": "https://osv-rubicon.wd5.myworkdayjobs.com/MagniteCareers/job/New-York---New-York/Engineer-I_R-01440",
+   "location": "New York, NY",
+   "opened": "2026-11-05",
+   "date_source": "workday startDate",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "api",
+   "level": "unlabeled",
+   "level_basis": "Title 'Engineer I'; requires '0-2 years of professional or internship experience in software development'; works under guidance of senior engineers",
+   "no_sponsorship": false
+  }
+ ],
+ "dropped": [],
+ "last_cycle_opened": "2025-11-03",
+ "last_cycle_basis": "tracker first seen 2025-11-03",
+ "excluded_reason": null,
+ "no_sponsorship": false,
+ "jobs_page": "https://osv-rubicon.wd5.myworkdayjobs.com/MagniteCareers",
+ "jobs_spec": "wd:osv_rubicon/wd5/MagniteCareers",
+ "jobs_spec_basis": "jobs.py board returned no response; Workday CXS API works with tenant osv_rubicon, read directly with curl",
+ "evidence": "Workday CXS list (22 postings) read 2026-11-17: Engineer I New York R-01440 still listed, canApply true (0-2 yrs, started 2026-11-05), counted. Engineer II (Boston/Colorado, higher level) left out; rest sales, marketing, management or India.",
+ "confidence": "high"
 }

@@ -1,31 +1,21 @@
 {
- "company": "WebMD (Internet Brands)",
- "tier": 5,
- "status": "open",
- "postings": [
-  {
-   "title": "Associate AI Software Engineer (AI Automation Analyst)",
-   "url": "https://jobs.jobvite.com/webmd/job/oepEAfwB",
-   "location": "Newark, NJ",
-   "opened": "2026-08-14",
-   "date_source": "page text (jobvite datePosted)",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "browser",
-   "level": "unlabeled",
-   "level_basis": "body: 'Up to 3 years of experience in a technical or analyst role'; Associate title; $50,000-$75,000",
-   "no_sponsorship": false
-  }
- ],
- "last_cycle_opened": "2025-11-14",
- "last_cycle_basis": "tracker first seen 2025-11-14: Associate AI Software Engineer (El Segundo, CA), Internet Brands Jobvite https://jobs.jobvite.com/internetbrands/job/oX3Oyfw6",
- "jobs_page": "https://jobs.jobvite.com/webmd",
- "jobs_spec": null,
- "jobs_spec_basis": "Jobvite has no API spec; list and posting pages read over plain HTTP (JSON-LD on each posting)",
- "evidence": "Jobvite list (full, ~65 jobs) and posting page re-read 2026-11-10: Associate AI Software Engineer (Newark NJ, datePosted 2026-08-14) still listed and fetchable; up to 3 yrs technical or analyst experience, kept as unlabeled. Lead Software Developer, Risk & Compliance Engineer senior; Software Engineer is Navi Mumbai.",
- "confidence": "high",
- "checked": "2026-11-10",
- "dropped": [],
- "excluded_reason": null,
- "no_sponsorship": false
+  "company": "WebMD (Internet Brands)",
+  "tier": 5,
+  "checked": "2026-11-17",
+  "status": "closed",
+  "postings": [],
+  "dropped": [
+    {
+      "url": "https://jobs.jobvite.com/webmd/job/oepEAfwB",
+      "reason": "gone: posting URL redirects to the board with error=404 and the 2026-11-17 job list no longer shows it"
+    }
+  ],
+  "last_cycle_opened": "2025-11-14",
+  "last_cycle_basis": "tracker first seen 2025-11-14: Associate AI Software Engineer (El Segundo, CA), Internet Brands Jobvite https://jobs.jobvite.com/internetbrands/job/oX3Oyfw6",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://jobs.jobvite.com/webmd",
+  "jobs_spec": null,
+  "evidence": "Jobvite list (79 jobs) read 2026-11-17: Associate AI Software Engineer (posted 2026-08-14) is gone, its link redirects to the list with error=404. Remaining tech roles are Lead Software Developer, Senior SDET and BI Engineer, not entry-level.",
+  "confidence": "medium"
 }

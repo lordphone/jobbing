@@ -13,19 +13,45 @@
       "grad_window": null,
       "live_verified": "api",
       "level": "unlabeled",
-      "level_basis": "'early-career engineers can take on real ownership'; basic qualifications list only experience through internships, projects, research or open-source; no years",
+      "level_basis": "'early-career engineers can take on real ownership'; basic qualifications: 1+ years building software through internships, projects, research, open-source work",
+      "no_sponsorship": false
+    },
+    {
+      "title": "Software Engineer, Ads Serving",
+      "url": "https://job-boards.greenhouse.io/xai/jobs/5297311007",
+      "location": "Palo Alto, CA",
+      "opened": "2026-11-16",
+      "date_source": "greenhouse first_published",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "Basic qualifications: 2+ years building software through internships, projects, research, open-source work; no lead or mentoring duties; $140,000-$225,000",
+      "no_sponsorship": false
+    },
+    {
+      "title": "Software Engineer, Safety",
+      "url": "https://job-boards.greenhouse.io/xai/jobs/5297316007",
+      "location": "Palo Alto, CA",
+      "opened": "2026-11-16",
+      "date_source": "greenhouse first_published",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "Basic qualifications: a bachelor's or master's degree in computer science or software engineering, no years asked; no lead duties",
       "no_sponsorship": false
     }
   ],
   "dropped": [],
   "last_cycle_opened": "2025-07-20",
   "last_cycle_basis": "tracker first seen 2025-07-20",
+  "excluded_reason": null,
+  "no_sponsorship": false,
   "jobs_page": "https://x.ai/careers/open-roles",
   "jobs_spec": "gh:xai",
-  "jobs_spec_basis": "Greenhouse board name is SpaceXSI (renamed xAI); postings describe Grok and X teams and x.ai careers is the same company.",
-  "evidence": "gh:xai full board (297) read and screened 2026-11-10. Ads Product SWE explicitly early-career, 1+ yr incl. projects, live via API (kept). Evals/Data Eng/Observability/Data Center SWE ask 3+ yrs; Evaluation Infrastructure pay 180-440K. 1+ yr C/C++ kernel/Linux roles and 2+ yr product SWEs own and architect systems, left out as mid-level.",
+  "evidence": "gh:xai full board (301) read 2026-11-17, postings screened. Ads Product (1+ yrs, early-career) still live. Added Ads Serving (2+ yrs incl. internships/projects) and Safety (degree only), both first published 2026-11-16. Other SWE roles ask 2-3+ yrs or own end-to-end systems: left out.",
   "confidence": "medium",
-  "checked": "2026-11-10",
-  "excluded_reason": null,
-  "no_sponsorship": false
+  "jobs_spec_basis": "Greenhouse board name is SpaceXSI (renamed xAI); postings describe Grok and X teams and x.ai careers is the same company.",
+  "checked": "2026-11-17"
 }

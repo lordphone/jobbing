@@ -1,7 +1,7 @@
 {
   "company": "Pinterest",
   "tier": 3,
-  "checked": "2026-11-10",
+  "checked": "2026-11-17",
   "status": "open",
   "postings": [
     {
@@ -11,7 +11,7 @@
       "opened": "2026-10-01",
       "date_source": "greenhouse first_published",
       "deadline": null,
-      "grad_window": "Bachelor's or Master's by June 2027; start Jan–Sep 2027",
+      "grad_window": "Bachelor's or Master's by June 2027; start Jan\u2013Sep 2027",
       "live_verified": "api",
       "level": "new-grad title",
       "level_basis": null,
@@ -55,19 +55,6 @@
       "level": "unlabeled",
       "level_basis": "requires '2+ years of industry experience applying machine learning methods'; evergreen",
       "no_sponsorship": false
-    },
-    {
-      "title": "Software Engineer, iOS",
-      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=6922682",
-      "location": "Toronto, ON, Canada",
-      "opened": "2025-12-12",
-      "date_source": "greenhouse first_published",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "unlabeled",
-      "level_basis": "requires '2+ years of industry iOS application development experience'",
-      "no_sponsorship": false
     }
   ],
   "last_cycle_opened": "2025-09-24",
@@ -76,7 +63,12 @@
   "no_sponsorship": false,
   "jobs_page": "https://www.pinterestcareers.com",
   "jobs_spec": "gh:pinterest",
-  "evidence": "gh:pinterest full board (164) read 2026-11-10: UG SWE 2027 (not eligible for sponsorship) and Master's UG MLE 2027 live, first published 2026-10-01; PhD UG MLE left out. Evergreen MLEs (2+ yrs) and iOS Toronto kept as unlabeled.",
+  "evidence": "gh:pinterest full board (173) read 2026-11-17: UG SWE 2027 (no immigration sponsorship) and Master's UG MLE 2027 live via API, first published 2026-10-01; PhD UG MLE left out. Evergreen MLEs kept as unlabeled (2+ yrs). iOS Toronto now titled Software Engineer II, dropped.",
   "confidence": "high",
-  "dropped": []
+  "dropped": [
+    {
+      "url": "https://www.pinterestcareers.com/jobs/?gh_jid=6922682",
+      "reason": "ruled out: retitled 'Software Engineer II, iOS' on the board (level II)"
+    }
+  ]
 }

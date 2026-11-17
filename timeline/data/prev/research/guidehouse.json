@@ -1,21 +1,17 @@
 {
   "company": "Guidehouse",
   "tier": 5,
+  "checked": "2026-11-16",
   "status": "closed",
-  "dropped": [
-    {
-      "url": "https://guidehouse.wd1.myworkdayjobs.com/External/job/US---IL-Chicago/Technical-Associate-Application-Developer---Campus-2027_45783",
-      "reason": "gone: not in Workday search for 'Campus 2027' (only consulting analyst/intern roles remain), detail returns 403"
-    }
-  ],
+  "postings": [],
+  "dropped": [],
   "last_cycle_opened": "2025-10-08",
   "last_cycle_basis": "tracker first seen: Junior AI Specialist (Springfield, VA), U.S. citizenship required",
+  "excluded_reason": null,
+  "no_sponsorship": false,
   "jobs_page": "https://guidehouse.wd1.myworkdayjobs.com/External",
   "jobs_spec": "wd:guidehouse/wd1/External",
-  "evidence": "Workday full board (828) read 2026-11-09. Campus 2027 Technical Associate Application Developer (Chicago) gone; remaining Campus 2027 roles are consulting analyst/intern. Junior Developer Scott AFB and Software Engineer roles need TS clearance or 8 yrs; rest senior or non-SWE.",
-  "confidence": "medium",
-  "checked": "2026-11-09",
-  "postings": [],
-  "no_sponsorship": false,
-  "excluded_reason": null
+  "jobs_spec_basis": "saved board confirmed: Workday board lists 854 via direct API",
+  "evidence": "Workday full board (854) read 2026-11-16 via API. Campus 2027 Technical Associate Application Developer (Chicago, from prior check) not on board. Software Engineer roles need TS clearance and 6-8 yrs; Junior Developer (Scott AFB) requires obtaining Top Secret; Jr. OneStream Developer is finance-system config needing 1 yr OneStream; Campus 2027 Consulting Analysts are not SWE.",
+  "confidence": "medium"
 }

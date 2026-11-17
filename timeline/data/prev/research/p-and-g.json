@@ -37,7 +37,8 @@
  "no_sponsorship": true,
  "jobs_page": "https://pg.wd5.myworkdayjobs.com/1000",
  "jobs_spec": "wd:pg/wd5/1000",
- "evidence": "Workday board (881, full) and detail 2026-11-09: both 2027 Grads postings live in Cincinnati, no end date, 'Immigration Sponsorship is not available'. Junior GEN AI Engineer is Athens, not US. Other tech roles are non-US or senior.",
+ "evidence": "Workday CXS list (881) and posting API read 2026-11-16: IT Engineering and Data & AI Engineering 2027 Grads live in Cincinnati, no end date, sponsorship not available. Data Science (Master's) 2027 Grads not counted as software.",
  "confidence": "high",
- "checked": "2026-11-09"
+ "checked": "2026-11-16",
+ "jobs_spec_basis": "jobs.py board gave no response; direct Workday CXS pg/1000 worked and careers Apply links go there"
 }

@@ -1,16 +1,21 @@
 {
   "company": "Docusign",
   "tier": 4,
-  "checked": "2026-11-10",
-  "status": "not_yet",
+  "checked": "2026-11-17",
+  "status": "closed",
   "postings": [],
-  "dropped": [],
+  "dropped": [
+    {
+      "url": "https://uscareers-docusign.icims.com/jobs/30536/login",
+      "reason": "gone: careers.docusign.com/careers-home/jobs/30536 shows 404 'job may be no longer available' and it is absent from the 234-job API list"
+    }
+  ],
   "last_cycle_opened": "2025-10-22",
   "last_cycle_basis": "tracker first seen 2025-10-22",
   "excluded_reason": null,
   "no_sponsorship": false,
   "jobs_page": "https://careers.docusign.com/careers-home/jobs",
   "jobs_spec": null,
-  "evidence": "Docusign Jibe API (228 jobs, all pages) read 2026-11-10: only US plain-title Software Engineer is req 30427 (Seattle) requiring 3+ yrs; AI Agentic (5+) and Cloud Ops (5+) need more; others senior/lead or non-US. US University roles are internships only.",
-  "confidence": "high"
+  "evidence": "Docusign Jibe API (234 jobs, all pages) read 2026-11-17: Software Engineer req 30536 (Seattle, posted 2026-11-09) is gone (404 page, not in list), so closed. Remaining Seattle Software Engineer 30427 needs 3+ yrs; other eng roles senior or non-US. US University roles are internships only.",
+  "confidence": "medium"
 }

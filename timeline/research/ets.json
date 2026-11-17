@@ -1,16 +1,16 @@
 {
  "company": "ETS (Educational Testing Service)",
  "tier": 5,
- "status": "no_program_found",
+ "checked": "2026-11-17",
+ "status": "unknown",
+ "postings": [],
+ "dropped": [],
  "last_cycle_opened": null,
- "last_cycle_basis": "no tracker history",
+ "last_cycle_basis": "unknown; board unreadable",
  "excluded_reason": null,
  "no_sponsorship": false,
  "jobs_page": "https://etscareers.pereless.com/83080/talent.cfm",
  "jobs_spec": null,
- "evidence": "Browser read of ETS careers page 2026-11-10: featured US roles are scoring, product mgmt, UX/UI, CTO, Salesforce lead, PR; about 25 US jobs by discipline. Early Careers (3) is internships per prior check. No entry-level software/ML engineer.",
- "confidence": "medium",
- "dropped": [],
- "postings": [],
- "checked": "2026-11-10"
+ "evidence": "2026-11-17 careers landing renders (8 featured US roles: Salesforce Technical Lead, Lead Product Management, Associate R&D UX/UI Specialist, none entry SWE; disciplines list Early Careers 3 jobs) but the job search on etscareers.submit4jobs.com loads blank in the browser pane and over HTTP, so the full list could not be read. Retry later.",
+ "confidence": "low"
 }

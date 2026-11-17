@@ -1,22 +1,22 @@
 {
-  "company": "Demiurge Studios",
-  "tier": 4,
-  "checked": "2026-11-10",
-  "status": "closed",
-  "postings": [],
-  "dropped": [
-    {
-      "url": "https://jobs.lever.co/demiurgestudios/85f401d2-5242-4096-b852-2947492d0035",
-      "reason": "gone: Lever posting page returns 404 and the board API lists nothing (2026-11-06)"
-    }
-  ],
-  "last_cycle_opened": "2025-09-09",
-  "last_cycle_basis": "tracker first seen 2025-09-09: 2026 Associate Software Engineer, Boston, MA (jobs.lever.co/demiurgestudios)",
-  "excluded_reason": null,
-  "no_sponsorship": false,
-  "jobs_page": "https://demiurgestudios.com/job-openings/",
-  "jobs_spec": "lever:demiurgestudios",
-  "evidence": "Lever API returns [] 2026-11-10 and the 2026-09-08 Associate Software Engineer (85f401d2) returns 404, so this-cycle posting is closed. Job Openings page previously said check back soon.",
-  "confidence": "medium",
-  "jobs_spec_basis": "lever:demiurgestudios kept: board page loads (200) and API returns empty list, no openings now"
+ "company": "Demiurge Studios",
+ "tier": 4,
+ "checked": "2026-11-17",
+ "postings": [],
+ "dropped": [
+  {
+   "url": "https://jobs.lever.co/demiurgestudios/85f401d2-5242-4096-b852-2947492d0035",
+   "reason": "gone: Lever posting page returns 404 and the board API lists nothing (2026-11-11)"
+  }
+ ],
+ "last_cycle_opened": "2025-09-09",
+ "last_cycle_basis": "tracker first seen 2025-09-09: 2026 Associate Software Engineer, Boston, MA (jobs.lever.co/demiurgestudios)",
+ "excluded_reason": null,
+ "no_sponsorship": false,
+ "status": "not_yet",
+ "jobs_page": "https://demiurgestudios.com/job-openings/",
+ "jobs_spec": "lever:demiurgestudios",
+ "jobs_spec_basis": "lever:demiurgestudios kept: board page loads (200), API empty, no openings now",
+ "evidence": "2026-11-17: Lever board API returns nothing, the job-openings page says 'Things are in the works', and the Associate Software Engineer page (85f401d2, the 2026-class role first seen 2025-09-09) returns 404. No this-cycle posting seen, so not_yet (was closed); it posted last cycle in Sept.",
+ "confidence": "medium"
 }

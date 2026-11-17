@@ -1,21 +1,16 @@
 {
- "postings": [],
- "dropped": [
-  {
-   "url": "https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/298784",
-   "reason": "gone: page shows 'This job is no longer available'; detail API returns nothing and the 533-job board omits it"
-  }
- ],
- "no_sponsorship": false,
- "excluded_reason": null,
- "last_cycle_opened": "2025-11-03",
- "last_cycle_basis": "jobs.py history: Software Engineer 1, Round Rock TX, first seen 2025-11-03 (also SWE Rotation Programs 2025-11-05)",
- "checked": "2026-11-10",
  "company": "Dell",
  "tier": 5,
  "status": "closed",
+ "last_cycle_opened": "2025-11-03",
+ "last_cycle_basis": "jobs.py history: Software Engineer 1, Round Rock TX, first seen 2025-11-03",
  "jobs_page": "https://iawmqy.fa.ocs.oraclecloud.com",
  "jobs_spec": "oracle:iawmqy.fa.ocs.oraclecloud.com/298784",
- "evidence": "Oracle full board (533) read 2026-11-10: no US new-grad SWE (Campus Hire SWE is Taiwan, other US eng roles hardware, federal or experienced). ITDP Software Engineer 1 (req 298784) page now says 'This job is no longer available' in browser, so closed.",
- "confidence": "high"
+ "evidence": "Oracle full board (596) read 2026-11-17: Campus Hire SWE is Taiwan; US eng roles ask 5+ yrs, federal or hardware. AI PC/AI Performance Engineer (Austin) show no requirements text, left out. This-cycle Software Engineer 1 - IT (2026-09-09) seen earlier is gone, so closed.",
+ "confidence": "medium",
+ "postings": [],
+ "dropped": [],
+ "no_sponsorship": false,
+ "excluded_reason": null,
+ "checked": "2026-11-17"
 }

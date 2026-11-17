@@ -1,7 +1,7 @@
 {
   "company": "Capgemini",
   "tier": 5,
-  "checked": "2026-11-10",
+  "checked": "2026-11-17",
   "status": "open",
   "postings": [
     {
@@ -134,6 +134,7 @@
   "no_sponsorship": false,
   "jobs_page": "https://careers.capgemini.com",
   "jobs_spec": null,
-  "evidence": "careers.capgemini.com US searches and each posting page fetched 2026-11-10: all 9 Associate Application Consultant (Students/Graduates) pages show Apply now and are in search. Junior Salesforce Developer page has no description or Apply and is not in search (shell). Other SWE reqs are Experienced Professionals; Associate Data Scientist also Experienced.",
-  "confidence": "medium"
+  "evidence": "All 9 Associate Application Consultant (Students/Graduates) posting pages re-fetched via curl 2026-11-17: each returns 200 with Apply now. Junior Salesforce Developer remains a shell, left out. Other SWE reqs (Dallas Software Engineer, AI Platform Engineer) are Experienced Professionals.",
+  "confidence": "medium",
+  "jobs_spec_basis": "no API; careers.capgemini.com SuccessFactors search pages read"
 }

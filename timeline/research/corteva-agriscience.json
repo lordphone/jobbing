@@ -1,7 +1,7 @@
 {
  "company": "Corteva Agriscience",
  "tier": 5,
- "checked": "2026-11-10",
+ "checked": "2026-11-17",
  "status": "no_program_found",
  "postings": [],
  "dropped": [],
@@ -11,6 +11,7 @@
  "no_sponsorship": false,
  "jobs_page": "https://corteva.wd5.myworkdayjobs.com/corteva",
  "jobs_spec": "wd:corteva/wd5/corteva",
- "evidence": "Workday full board read 2026-11-10: engineering roles are reliability, downstream process, SAP solution engineers and interns; data role is Senior Data Scientist. No software engineer or entry-level SWE.",
- "confidence": "high"
+ "evidence": "Workday board (44) read in full 2026-11-17 via cxs API: engineering roles are reliability, process and SAP solution; data role is Senior Data Scientist; intern roles only (R&D Intern Computer & Data Science). No SWE or entry-level SWE posting.",
+ "confidence": "medium",
+ "jobs_spec_basis": "saved board unflagged; confirmed via API"
 }

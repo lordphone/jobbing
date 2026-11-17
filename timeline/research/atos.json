@@ -1,16 +1,16 @@
 {
  "company": "Atos",
  "tier": 5,
- "checked": "2026-11-10",
  "status": "no_program_found",
- "postings": [],
- "dropped": [],
  "last_cycle_opened": null,
  "last_cycle_basis": "no tracker or board history",
- "excluded_reason": null,
- "no_sponsorship": false,
  "jobs_page": "https://jobs.atos.net/search/?q=&locationsearch=United+States",
  "jobs_spec": null,
- "evidence": "jobs.atos.net US search read in browser 2026-11-10 (about 40 US rows). US tech roles are Phoenix and Irving client roles (Application Developer, QA Automation, Java Backend Lead, network, architect), previously read as 4-10+ yrs or lead. No entry-level or graduate SWE.",
- "confidence": "high"
+ "evidence": "jobs.atos.net searches (engineer, developer, software) fetched with curl 2026-11-17. US tech roles are Phoenix and Irving client roles (SRE 6+, DBA 8+, Java 4-6, Mainframe 5+, QA Automation 10+ yrs, Technical Engineer); entry-level and apprentice roles are UK. No entry-level US software role.",
+ "confidence": "high",
+ "postings": [],
+ "dropped": [],
+ "checked": "2026-11-17",
+ "excluded_reason": null,
+ "no_sponsorship": false
 }

@@ -1,5 +1,5 @@
 {
-  "company": "Nestl\u00e9",
+  "company": "Nestlé",
   "tier": 5,
   "status": "closed",
   "postings": [],
@@ -7,15 +7,11 @@
   "last_cycle_basis": "no new-grad SWE tracker history found",
   "jobs_page": "https://jobdetails.nestle.com",
   "jobs_spec": null,
-  "evidence": "Nespresso Full Stack Engineer (New York, posted 2026-10-13, live 2026-11-06) now shows \"This position is not currently accepting applications\" and is missing from the sitemap, so closed. Sitemap scan 2026-11-09: no other entry SWE; 2027 roles are internships and non-software programs; data/AI roles are lead/senior.",
+  "evidence": "jobdetails.nestle.com searches (software engineer 473, software developer US 1250, graduate/early career IT) read 2026-11-16: US results are controls/automation, E&A and management programs; only graduate software-type roles are UK. No US entry-level software role. Earlier Nespresso Full Stack Engineer seen closed (kept status).",
   "confidence": "medium",
-  "checked": "2026-11-09",
-  "dropped": [
-    {
-      "url": "https://jobdetails.nestle.com/job/New-York-Full-Stack-Engineer-%28Hybrid%29-NY-10001/1446697433/",
-      "reason": "gone: page shows 'This position is not currently accepting applications' and the job is absent from the jobdetails.nestle.com sitemap"
-    }
-  ],
+  "checked": "2026-11-16",
+  "dropped": [],
   "excluded_reason": null,
-  "no_sponsorship": false
+  "no_sponsorship": false,
+  "jobs_spec_basis": "no API board; read the careers site directly"
 }

@@ -1,17 +1,16 @@
 {
  "company": "PACCAR",
  "tier": 5,
+ "checked": "2026-11-17",
  "status": "not_yet",
- "last_cycle_opened": "2025-10",
- "last_cycle_basis": "tracker history: PACCAR entry-level software/IT roles first seen 2025-10",
- "jobs_page": "https://jobs.paccar.com",
- "jobs_spec": null,
- "jobs_spec_basis": "jobs.paccar.com (SuccessFactors-style) has no jobs.py spec; paged /search/?q=&startrow= lists the full board",
- "evidence": "2026-11-10 jobs.paccar.com list (307 jobs) re-read: US software roles need 5-7+ yrs (Mount Vernon 7+, Denton 7+, Bellevue 5+, Kirkland 5+), Data Engineer 5+. Pune AMTS-type roles are India; US entries are interns only. No entry SWE.",
- "confidence": "medium",
- "checked": "2026-11-10",
  "postings": [],
  "dropped": [],
+ "last_cycle_opened": "2025-10",
+ "last_cycle_basis": "2025-10 tracker history: PACCAR entry-level software/IT roles first seen 2025-10",
  "excluded_reason": null,
- "no_sponsorship": false
+ "no_sponsorship": false,
+ "jobs_page": "https://jobs.paccar.com",
+ "jobs_spec": null,
+ "evidence": "jobs.paccar.com search read over HTTP 2026-11-17: US software roles need 5+ yrs (Robotics SWE 1, Embedded Application SWE, Software Integration Test, Embedded Systems) or 7+ (Data & Engineering Applications); Associate Data Scientist needs 5+. Associate SWE roles are Pune. Purchasing Data Engineer Bellevue is analytics, left out. US entries are interns.",
+ "confidence": "medium"
 }

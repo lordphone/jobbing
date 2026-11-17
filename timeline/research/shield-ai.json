@@ -1,70 +1,61 @@
 {
- "checked": "2026-11-10",
- "postings": [
-  {
-   "title": "Software Development Engineer - New Graduate",
-   "url": "https://jobs.lever.co/shieldai/79c3b65f-ce0c-4868-bedf-4ddcc4cfe583",
-   "location": "San Diego, CA; Washington, D.C.; Boston, MA",
-   "opened": "2026-10-06",
-   "date_source": "lever createdAt (tracker first seen 2026-10-06)",
-   "deadline": null,
-   "grad_window": "Dec 2026 - Aug 2027",
-   "live_verified": "api",
-   "level": "new-grad title",
-   "level_basis": "SDE - New Graduate title; graduating Dec 2026 - Aug 2027",
-   "no_sponsorship": false
-  },
-  {
-   "title": "Engineer I, Software Integration (R6214) - New Grad",
-   "url": "https://jobs.lever.co/shieldai/7c8aaf63-ab92-4c0f-8a54-9cf1ce07ca69",
-   "location": "Washington, D.C.; San Diego, CA",
-   "opened": "2026-10-09",
-   "date_source": "lever createdAt",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "new-grad title",
-   "level_basis": "Engineer I - New Grad title; C++ through coursework, projects, research, or student teams",
-   "no_sponsorship": false
-  },
-  {
-   "title": "Software Engineer I - New Grad (R6052)",
-   "url": "https://jobs.lever.co/shieldai/633a3038-574c-45ff-babb-7e1b8b7c6196",
-   "location": "Seattle, WA",
-   "opened": "2026-09-17",
-   "date_source": "lever createdAt",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "new-grad title",
-   "level_basis": "New Grad title; requires bachelor's in CS; no citizenship line",
-   "no_sponsorship": false
-  },
-  {
-   "title": "Engineer II, Software Test and Automation (R6221) - New Grad",
-   "url": "https://jobs.lever.co/shieldai/ebf49595-032b-493d-a80e-3ac00eb4d0ab",
-   "location": "Washington, D.C.",
-   "opened": "2026-10-09",
-   "date_source": "lever createdAt",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "new-grad title",
-   "level_basis": "Engineer II - New Grad title; requires Master's, Python from coursework, no years",
-   "no_sponsorship": false
-  }
- ],
- "dropped": [],
- "last_cycle_opened": "2025-07-10",
- "last_cycle_basis": "tracker first seen 'Software Engineer I - Hardware Test' (Dallas)",
- "excluded_reason": null,
- "no_sponsorship": false,
- "company": "Shield AI",
- "tier": 3,
- "status": "open",
- "jobs_page": "https://jobs.lever.co/shieldai",
- "jobs_spec": "lever:shieldai",
- "evidence": "2026-11-10: Lever full board (678) read; four software new-grad roles (SDE New Grad, Engineer I Software Integration, SWE I Internal Tools Seattle, Engineer II Test and Automation) live via API with no citizenship or clearance line. Autonomy/Perception/Pilot Integration/GCS (6125/6129/6135/6140), Factory 6235/6217, Simulation 6203/6204, Integration 6202 list a SECRET clearance, so not counted.",
- "confidence": "medium",
- "jobs_spec_basis": "saved lever board is Shield AI careers board; read in full"
+  "company": "Shield AI",
+  "tier": 3,
+  "checked": "2026-11-17",
+  "status": "open",
+  "postings": [
+    {
+      "title": "Software Development Engineer - New Graduate",
+      "url": "https://jobs.ashbyhq.com/shield/c0735824-2b3c-46a2-a888-99e7376a9606",
+      "location": "San Diego, CA",
+      "opened": "2026-10-06",
+      "date_source": "lever createdAt (tracker first seen 2026-10-06); reposted on Ashby",
+      "deadline": null,
+      "grad_window": "Dec 2026 - Aug 2027",
+      "live_verified": "api",
+      "level": "new-grad title",
+      "level_basis": "SDE - New Graduate title; graduating Dec 2026 - Aug 2027",
+      "no_sponsorship": false
+    },
+    {
+      "title": "Software Engineer I - Internal Tools (New Grad) - R6052",
+      "url": "https://jobs.ashbyhq.com/shield/986a26e9-0597-4402-85ee-0f05a6012902",
+      "location": "Seattle, WA",
+      "opened": "2026-09-17",
+      "date_source": "lever createdAt; reposted on Ashby",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "new-grad title",
+      "level_basis": "New Grad title; requires bachelor's in CS; no citizenship line",
+      "no_sponsorship": false
+    }
+  ],
+  "dropped": [
+    {
+      "url": "https://jobs.lever.co/shieldai/79c3b65f-ce0c-4868-bedf-4ddcc4cfe583",
+      "reason": "reposted: https://jobs.ashbyhq.com/shield/c0735824-2b3c-46a2-a888-99e7376a9606"
+    },
+    {
+      "url": "https://jobs.lever.co/shieldai/633a3038-574c-45ff-babb-7e1b8b7c6196",
+      "reason": "reposted: https://jobs.ashbyhq.com/shield/986a26e9-0597-4402-85ee-0f05a6012902"
+    },
+    {
+      "url": "https://jobs.lever.co/shieldai/7c8aaf63-ab92-4c0f-8a54-9cf1ce07ca69",
+      "reason": "gone: old Lever link returns 404; Engineer I Software Integration R6214 is not on the Ashby board (654, full)"
+    },
+    {
+      "url": "https://jobs.lever.co/shieldai/ebf49595-032b-493d-a80e-3ac00eb4d0ab",
+      "reason": "gone: old Lever link returns 404; Engineer II Software Test and Automation R6221 is not on the Ashby board (654, full)"
+    }
+  ],
+  "last_cycle_opened": "2025-07-10",
+  "last_cycle_basis": "tracker first seen 'Software Engineer I - Hardware Test' (Dallas)",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://jobs.ashbyhq.com/shield",
+  "jobs_spec": "ashby:shield",
+  "evidence": "2026-11-17 ashby:shield full board (656) read. SDE New Graduate (San Diego) and SWE I Internal Tools (Seattle) live, no clearance line. Other new-grad software roles say 'Ability to obtain a SECRET clearance', not counted. Same as previous file.",
+  "confidence": "medium",
+  "jobs_spec_basis": "shield.ai careers page links to jobs.ashbyhq.com/shield; Lever board lists 0 and old links 404"
 }

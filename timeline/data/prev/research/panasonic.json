@@ -1,7 +1,6 @@
 {
  "company": "Panasonic",
  "tier": 5,
- "checked": "2026-11-09",
  "status": "open",
  "postings": [
   {
@@ -9,10 +8,10 @@
    "url": "https://careers.na.panasonic.com/jobs/49874",
    "location": "Irvine, CA",
    "opened": "2026-07-30",
-   "date_source": "page text (JSON-LD datePosted)",
+   "date_source": "careers site API posted_date",
    "deadline": null,
    "grad_window": null,
-   "live_verified": "browser",
+   "live_verified": "api",
    "level": "unlabeled",
    "level_basis": "requires '0-3 years of proven experience in software engineering'; Bachelor's CS/SE/EE",
    "no_sponsorship": false
@@ -22,10 +21,10 @@
    "url": "https://careers.na.panasonic.com/jobs/50895",
    "location": "Irvine, CA",
    "opened": "2026-09-29",
-   "date_source": "page text (JSON-LD datePosted)",
+   "date_source": "careers site API posted_date",
    "deadline": null,
    "grad_window": null,
-   "live_verified": "browser",
+   "live_verified": "api",
    "level": "unlabeled",
    "level_basis": "requires '0-3 years of proven experience in software engineering'; Bachelor's CS/SE/EE",
    "no_sponsorship": false
@@ -35,35 +34,23 @@
    "url": "https://careers.na.panasonic.com/jobs/50269",
    "location": "Irvine, CA",
    "opened": "2026-10-08",
-   "date_source": "page text (JSON-LD datePosted)",
+   "date_source": "careers site API posted_date",
    "deadline": null,
    "grad_window": null,
-   "live_verified": "browser",
+   "live_verified": "api",
    "level": "new-grad title",
    "level_basis": "Software Engineer I; 0 - 3 years' work experience",
-   "no_sponsorship": false
-  },
-  {
-   "title": "MTS I, Software Engineer",
-   "url": "https://careers.na.panasonic.com/jobs/51755",
-   "location": "Irvine, CA",
-   "opened": "2026-10-19",
-   "date_source": "page text (JSON-LD datePosted)",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "browser",
-   "level": "new-grad title",
-   "level_basis": "MTS I (entry level); '0 - 3 years' work experience'",
    "no_sponsorship": false
   }
  ],
  "dropped": [],
  "last_cycle_opened": "2025-09-10",
  "last_cycle_basis": "tracker first seen: Software Engineer 1 - Microservices, Beaverton OR (careers.na.panasonic.com/jobs/44350)",
- "excluded_reason": null,
- "no_sponsorship": false,
  "jobs_page": "https://careers.na.panasonic.com/jobs",
  "jobs_spec": null,
- "evidence": "Opened all four Irvine CA postings in browser 2026-11-09: each shows Apply, 0-3 yrs, Bachelor, no citizenship text. MTS II SDET, MTS II+ and Sr roles need more experience; SCADA Engineer I (Sparks) is industrial controls.",
- "confidence": "high"
+ "evidence": "2026-11-16: careers site API (432 jobs) lists the same three Irvine CA postings still live (0-3 yrs, Bachelor, no citizenship text). MTS II Software asks 3-6 yrs, MTS III/IV, SWE III, Senior roles above entry; AI Automation Process Assurance Engineer I is process assurance, Systems Engineer I and SCADA are controls.",
+ "confidence": "high",
+ "checked": "2026-11-16",
+ "excluded_reason": null,
+ "no_sponsorship": false
 }

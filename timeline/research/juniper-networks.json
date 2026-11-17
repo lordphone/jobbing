@@ -1,7 +1,7 @@
 {
   "company": "Juniper Networks",
   "tier": 4,
-  "checked": "2026-11-10",
+  "checked": "2026-11-17",
   "status": "open",
   "postings": [
     {
@@ -12,7 +12,7 @@
       "date_source": "workday startDate 2026-08-28 (postedOn 30+ days ago)",
       "deadline": null,
       "grad_window": null,
-      "live_verified": "api",
+      "live_verified": "browser",
       "level": "new-grad title",
       "level_basis": null,
       "no_sponsorship": false
@@ -25,7 +25,7 @@
       "date_source": "workday startDate 2026-08-28 (postedOn 30+ days ago)",
       "deadline": null,
       "grad_window": null,
-      "live_verified": "api",
+      "live_verified": "browser",
       "level": "new-grad title",
       "level_basis": null,
       "no_sponsorship": false
@@ -38,7 +38,7 @@
       "date_source": "workday startDate",
       "deadline": "2027-02-26",
       "grad_window": null,
-      "live_verified": "api",
+      "live_verified": "browser",
       "level": "new-grad title",
       "level_basis": null,
       "no_sponsorship": false
@@ -51,7 +51,7 @@
       "date_source": "workday startDate",
       "deadline": "2027-02-26",
       "grad_window": null,
-      "live_verified": "api",
+      "live_verified": "browser",
       "level": "new-grad title",
       "level_basis": null,
       "no_sponsorship": false
@@ -64,7 +64,7 @@
       "date_source": "workday startDate",
       "deadline": null,
       "grad_window": null,
-      "live_verified": "api",
+      "live_verified": "browser",
       "level": "new-grad title",
       "level_basis": null,
       "no_sponsorship": false
@@ -77,7 +77,7 @@
       "date_source": "workday startDate",
       "deadline": null,
       "grad_window": null,
-      "live_verified": "api",
+      "live_verified": "browser",
       "level": "new-grad title",
       "level_basis": null,
       "no_sponsorship": false
@@ -90,7 +90,7 @@
       "date_source": "workday startDate",
       "deadline": null,
       "grad_window": null,
-      "live_verified": "api",
+      "live_verified": "browser",
       "level": "unlabeled",
       "level_basis": "Posting level line: 'Typically 0-2 years experience'",
       "no_sponsorship": false
@@ -103,25 +103,33 @@
       "date_source": "workday postedOn",
       "deadline": null,
       "grad_window": null,
-      "live_verified": "api",
+      "live_verified": "browser",
       "level": "new-grad title",
       "level_basis": "Engineer I title; requires 0-3 years of relevant experience",
       "no_sponsorship": false
-    }
-  ],
-  "dropped": [
+    },
     {
-      "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Durham-North-Carolina-United-States-of-America/AI-and-Machine-Learning-Engineering-Graduate_1213475",
-      "reason": "gone: Workday API marked it no longer taking applications (CLOSED) on 2026-11-10"
+      "title": "Systems/Software Engineer I",
+      "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Sunnyvale-California-United-States-of-America/Systems-Software-Engineer-I_1215821-2",
+      "location": "Sunnyvale, CA",
+      "opened": "2026-11-12",
+      "date_source": "workday startDate (postedOn Today)",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "browser",
+      "level": "new-grad title",
+      "level_basis": "Engineer I title; Bachelor's or Master's CS, 'Typically 0-2 years experience'",
+      "no_sponsorship": false
     }
   ],
+  "dropped": [],
   "last_cycle_opened": "2025-08-15",
   "last_cycle_basis": "tracker first seen: HPE Systems/Software Engineer I (San Jose/Spring) 2025-08-15",
   "excluded_reason": null,
   "no_sponsorship": false,
   "jobs_page": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe",
   "jobs_spec": "wd:hpe/wd5/Jobsathpe",
-  "evidence": "Workday hpe board read 2026-11-10; 8 counted postings re-checked live via API detail (Graduate SWE/Cloud/Systems-Software, SRE I, Storage Andover). AI/ML Graduate Durham now closed. New Spring Storage (2-4 yrs), Kernel, Compiler (4-6 yrs) are not entry-level. Open.",
+  "evidence": "Browser 2026-11-17 on the hpe Workday board (Juniper posts there; API rate-limited): search 'graduate' lists Software Engineer Graduate and both Cloud Engineer Graduate reqs; the other 6 saved postings reload with Apply buttons. Test/firmware roles and OEM SWE I (2-4 yrs) not counted. Open.",
   "confidence": "high",
-  "jobs_spec_basis": "Juniper hires under HPE Workday (wd:hpe/wd5/Jobsathpe); board read in full via API."
+  "jobs_spec_basis": "Juniper hires under HPE Workday (wd:hpe/wd5/Jobsathpe); board read via API."
 }

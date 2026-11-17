@@ -1,21 +1,17 @@
 {
   "company": "Humana",
   "tier": 5,
-  "checked": "2026-11-10",
+  "checked": "2026-11-17",
   "status": "closed",
   "postings": [],
-  "dropped": [
-    {
-      "url": "https://humana.wd5.myworkdayjobs.com/humana_external_career_site/job/Louisville-KY/AI-Engineer_R-434028",
-      "reason": "gone: not on full Workday board (240)"
-    }
-  ],
+  "dropped": [],
   "last_cycle_opened": "2025-10-10",
-  "last_cycle_basis": "tracker first-seen: Software Engineer 1 - Cybersecurity Identity, 2025-10-10",
+  "last_cycle_basis": "tracker first seen 2025-10-10: Software Engineer 1 - Cybersecurity Identity",
   "excluded_reason": null,
   "no_sponsorship": false,
   "jobs_page": "https://humana.wd5.myworkdayjobs.com/humana_external_career_site",
   "jobs_spec": "wd:humana/wd5/humana_external_career_site",
-  "evidence": "Workday board (240, full) read 2026-11-10. AI Engineer R-434028 not on the board. ECM Software Engineer says DoD contract requires US citizenship; Data Engineer needs 5 yrs; rest Senior/Lead/Director.",
+  "jobs_spec_basis": "saved board confirmed; queried Workday cxs API with curl since jobs.py got no response",
+  "evidence": "Browser search of Humana Workday 2026-11-17 (API rate-limited): 'software engineer' gives 56 jobs, all Senior, Lead, Director or Software Engineer II (R-432135, R-432908, level II not counted); 'entry level' gives no engineering role. AI Engineer R-434028 still gone. Nothing entry-level open.",
   "confidence": "medium"
 }

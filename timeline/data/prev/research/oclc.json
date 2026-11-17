@@ -1,16 +1,17 @@
 {
   "company": "OCLC",
   "tier": 5,
-  "checked": "2026-11-09",
   "status": "closed",
-  "postings": [],
-  "dropped": [],
   "last_cycle_opened": "2026-01-06",
   "last_cycle_basis": "tracker history: Associate Software Engineer (Dublin, OH) first seen 2026-01-06",
-  "excluded_reason": null,
-  "no_sponsorship": false,
   "jobs_page": "https://oclc.wd1.myworkdayjobs.com/OCLC_Careers",
   "jobs_spec": "wd:oclc/wd1/OCLC_Careers",
-  "evidence": "2026-11-09: Workday full board (24) read; no Associate/entry-level SWE listed. Associate Software Engineer - Search Team (R0003958, first seen 2026-10-22) is off the board and its Workday job endpoint returns permission denied (live jobs return 200), earlier browser page showed it gone, so closed. Software Engineer R0003919 requires 2-4 yrs, not counted; rest Senior/Principal.",
-  "confidence": "medium"
+  "evidence": "Workday full board (26) read 2026-11-16: Associate Software Engineer R0003958 (first seen 2026-10-22) is no longer on the board and its API page returns not found, so closed. Software Engineer R0003919 requires 2-4 yrs, not counted; rest senior or principal.",
+  "confidence": "medium",
+  "checked": "2026-11-16",
+  "dropped": [],
+  "postings": [],
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_spec_basis": "saved board unflagged; confirmed via API"
 }

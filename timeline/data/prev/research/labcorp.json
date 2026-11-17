@@ -1,7 +1,7 @@
 {
   "company": "Labcorp",
   "tier": 5,
-  "checked": "2026-11-09",
+  "checked": "2026-11-16",
   "status": "not_yet",
   "postings": [],
   "dropped": [],
@@ -11,6 +11,7 @@
   "no_sponsorship": false,
   "jobs_page": "https://labcorp.wd1.myworkdayjobs.com/external",
   "jobs_spec": "wd:labcorp/wd1/external",
-  "evidence": "Workday board read 2026-11-09 (pull size varies; search used too). US software roles: Senior SWE Bloomfield, Lead QA, Director, AEM Developer (experienced). Only entry-level SWE items are Durham co-ops (internships). Associate SWE track (Durham, Sep 2025 last cycle) not posted yet.",
+  "jobs_spec_basis": "saved Workday board confirmed; jobs.py rate-limited, read the full board via the site's own API in the browser",
+  "evidence": "Workday full board (1681) read 2026-11-16 via browser: only US developer roles are AEM Developer (Durham/Burlington NC, requires 5+ yrs software development) and senior/lead software roles; co-ops and interns excluded. No entry SWE or new-grad title. Last cycle's Associate SWE not yet reposted.",
   "confidence": "high"
 }

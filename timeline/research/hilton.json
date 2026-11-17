@@ -6,16 +6,16 @@
  "dropped": [
   {
    "url": "https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1009/job/229427",
-   "reason": "gone: browser page shows 'This job is no longer available' and the Oracle API no longer lists it"
+   "reason": "gone: jobs.py detail says NOT ON THE BOARD; earlier browser page showed 'This job is no longer available'"
   }
  ],
  "last_cycle_opened": null,
  "last_cycle_basis": "no tracker history and no dated new-grad SWE source found",
- "excluded_reason": null,
- "no_sponsorship": false,
  "jobs_page": "https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1009/jobs",
  "jobs_spec": "oracle:efet.fa.us2.oraclecloud.com/CX_1009",
- "evidence": "Oracle board re-searched 2026-11-10 (keyword, not full ~4300): US software roles are Senior/Lead/Manager; Engineer I are hotel maintenance. AI Software Engineer 229427 (seen live earlier) is gone: browser showed 'no longer available' on 2026-11-09, API still omits it.",
+ "evidence": "Oracle board searched 2026-11-17 (2242 of 4328 via keyword searches): US software roles are Senior/Lead/Manager; Engineer I are hotel maintenance. Earlier-counted AI Software Engineer 229427 still gone.",
  "confidence": "medium",
- "checked": "2026-11-10"
+ "checked": "2026-11-17",
+ "no_sponsorship": false,
+ "excluded_reason": null
 }

@@ -1,7 +1,7 @@
 {
  "company": "John Deere",
  "tier": 5,
- "checked": "2026-11-10",
+ "checked": "2026-11-17",
  "status": "open",
  "postings": [
   {
@@ -70,19 +70,6 @@
    "no_sponsorship": true
   },
   {
-   "title": "Engineer, Software",
-   "url": "https://johndeere.eightfold.ai/careers/job/137483615949",
-   "location": "Waterloo, IL",
-   "opened": "2026-10-02",
-   "date_source": "eightfold board date",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "unlabeled",
-   "level_basis": "no years asked; bachelor's in SWE/CS/EE; pay $74,988-$112,476; no senior duties",
-   "no_sponsorship": true
-  },
-  {
    "title": "Software Controls Engineer",
    "url": "https://johndeere.eightfold.ai/careers/job/137483512133",
    "location": "Coffeyville, KS",
@@ -109,19 +96,6 @@
    "no_sponsorship": true
   },
   {
-   "title": "Software Test Engineer - Embedded Software",
-   "url": "https://johndeere.eightfold.ai/careers/job/137483239357",
-   "location": "Dubuque, IA",
-   "opened": "2026-08-31",
-   "date_source": "eightfold board date",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "unlabeled",
-   "level_basis": "no years asked; bachelor's in EE/CS/Software; pay up to $112,476, starting ~$74,988",
-   "no_sponsorship": true
-  },
-  {
    "title": "Embedded Software Engineer",
    "url": "https://johndeere.eightfold.ai/careers/job/137484268298",
    "location": "Urbandale, IA",
@@ -132,19 +106,6 @@
    "live_verified": "api",
    "level": "unlabeled",
    "level_basis": "requires '2 or more years of software development experience'; bachelor's degree; no lead duties",
-   "no_sponsorship": true
-  },
-  {
-   "title": "Embedded Software Engineer",
-   "url": "https://johndeere.eightfold.ai/careers/job/137484300580",
-   "location": "Dubuque, IA",
-   "opened": "2026-11-09",
-   "date_source": "eightfold board date",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "unlabeled",
-   "level_basis": "skills list asks C/C++ proficiency and teamwork, no years asked; no senior duties",
    "no_sponsorship": true
   },
   {
@@ -161,13 +122,19 @@
    "no_sponsorship": true
   }
  ],
- "dropped": [],
+ "dropped": [
+  {
+   "url": "https://johndeere.eightfold.ai/careers/job/137483239357",
+   "reason": "gone: page shows 'No longer accepting applications' and it is not on the board list"
+  }
+ ],
  "last_cycle_opened": "2026-03-09",
  "last_cycle_basis": "tracker: IT Development Program - Software Engineering (Des Moines IA; Chicago IL; Davenport IA) first seen 2026-03-09",
  "excluded_reason": null,
  "no_sponsorship": true,
  "jobs_page": "https://johndeere.eightfold.ai/careers",
  "jobs_spec": "eightfold:johndeere.eightfold.ai/johndeere.com",
- "evidence": "Eightfold board (163 US, full) read 2026-11-10: all 12 previously counted unlabeled entry-level software roles still listed. Left out as before: Waterloo 137483015302, Milan, Moline Software Engineer, Application Integration (3-5+ yrs). Engineering Development Programs are non-software. No visa sponsorship.",
- "confidence": "medium"
+ "evidence": "Eightfold board (155 US, full) read 2026-11-17; 9 earlier unlabeled entry-level software roles still listed on board (Dubuque test engineer now closed). New Moline Software Engineers: 137484318471 is network ops (2+ yrs 'stand out'), 137483370937 needs 3+ yrs Java; left out with Chicago, Waterloo 137483015302. No sponsorship.",
+ "confidence": "medium",
+ "jobs_spec_basis": "same eightfold board as careers page; jobs.py board lists 155 US postings"
 }

@@ -1,7 +1,7 @@
 {
  "company": "Danaher",
  "tier": 5,
- "checked": "2026-11-10",
+ "checked": "2026-11-17",
  "status": "open",
  "postings": [
   {
@@ -25,7 +25,7 @@
  "no_sponsorship": false,
  "jobs_page": "https://danaher.wd1.myworkdayjobs.com/DanaherJobs",
  "jobs_spec": "wd:danaher/wd1/DanaherJobs",
- "evidence": "2026-11-10 Workday board (480, full) has no software roles in the list; Engineer, Desktop Software Irvine not in list but jobs.py detail still returns it live (BS CS, no years, $70K-$100K), kept as earlier counted. Field Service Engineer I roles are not software.",
+ "evidence": "2026-11-17: Workday searches (software engineer, developer, graduate, entry level) list no US entry software roles. Masimo Engineer, Desktop Software Irvine (R1320349) absent from search but position API returns it, canApply true, startDate 2026-10-02; BS CS, no years, so kept.",
  "confidence": "medium",
  "jobs_spec_basis": "Saved Workday board matches careers page; listing size varies between reads (680 vs 1120)"
 }

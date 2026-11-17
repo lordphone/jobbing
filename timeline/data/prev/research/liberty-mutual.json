@@ -1,17 +1,17 @@
 {
- "checked": "2026-11-09",
- "postings": [],
- "dropped": [],
- "last_cycle_opened": null,
- "last_cycle_basis": "unknown; no TechStart or entry SWE posting in tracker history Jul 2025 - Jan 2026 (tracker has Analyst 1 - Data Science 2025-12-09, not SWE)",
- "excluded_reason": null,
- "no_sponsorship": false,
  "company": "Liberty Mutual",
  "tier": 5,
- "status": "closed",
+ "status": "no_program_found",
+ "last_cycle_opened": null,
+ "last_cycle_basis": "unknown; no TechStart or entry SWE posting in tracker history Jul 2025 - Jan 2026 (tracker has Analyst 1 - Data Science 2025-12-09, not SWE)",
  "jobs_page": "https://searchjobs.libertymutualgroup.com/careers",
  "jobs_spec": null,
- "jobs_spec_basis": "Eightfold site: /api/apply/v2/jobs?domain=libertymutual.com lists jobs over plain HTTP",
- "evidence": "Eightfold apply API 2026-11-09 (queries software engineer, techstart, early career, 2027, developer): new Plano Software Engineer asks 3+ yrs and no sponsorship; others are Principal/Senior. 2027 programs are claims, underwriting, analyst, co-ops. Earlier Associate Software Developer and TechStart still gone.",
- "confidence": "medium"
+ "jobs_spec_basis": "Eightfold site: /api/apply/v2/jobs?domain=libertymutual.com works from the browser pane (plain curl gets 403)",
+ "evidence": "Eightfold API read in browser 2026-11-16 (228 postings): software roles are Principal, Manager or Director level only. Analyst Development Program (Sept 2027, Boston) is analytics rotation (SQL, Excel), not software engineering; claims development programs and internships not SWE. No entry-level SWE this cycle or last.",
+ "confidence": "medium",
+ "checked": "2026-11-16",
+ "postings": [],
+ "dropped": [],
+ "excluded_reason": null,
+ "no_sponsorship": false
 }

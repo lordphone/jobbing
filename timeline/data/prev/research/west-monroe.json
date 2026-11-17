@@ -1,56 +1,29 @@
 {
-  "company": "West Monroe",
-  "tier": 5,
-  "checked": "2026-11-09",
-  "status": "open",
-  "postings": [
-    {
-      "title": "2027 Software Engineering (AI Concentration) Consultant",
-      "url": "https://westmonroe.com/careers/job-details-students?gh_jid=6183016004",
-      "location": "Chicago, IL",
-      "opened": "2026-10-05",
-      "date_source": "greenhouse first_published",
-      "deadline": null,
-      "grad_window": "Dec 2026 - Aug 2027",
-      "live_verified": "api",
-      "level": "new-grad title",
-      "level_basis": null,
-      "no_sponsorship": true
-    },
-    {
-      "title": "2027 Software Engineering (AI Concentration) Consultant",
-      "url": "https://westmonroe.com/careers/job-details-students?gh_jid=6181199004",
-      "location": "New York, NY",
-      "opened": "2026-10-05",
-      "date_source": "greenhouse first_published",
-      "deadline": null,
-      "grad_window": "Dec 2026 - Aug 2027",
-      "live_verified": "api",
-      "level": "new-grad title",
-      "level_basis": null,
-      "no_sponsorship": true
-    },
-    {
-      "title": "2027 Software Engineering (AI Concentration) Consultant",
-      "url": "https://westmonroe.com/careers/job-details-students?gh_jid=6183029004",
-      "location": "Seattle, WA",
-      "opened": "2026-10-05",
-      "date_source": "greenhouse first_published",
-      "deadline": null,
-      "grad_window": "Dec 2026 - Aug 2027",
-      "live_verified": "api",
-      "level": "new-grad title",
-      "level_basis": null,
-      "no_sponsorship": true
-    }
-  ],
-  "dropped": [],
-  "last_cycle_opened": null,
-  "last_cycle_basis": "no last-cycle SWE posting found in tracker history; this cycle's intern postings opened 2026-08-28",
-  "excluded_reason": null,
-  "no_sponsorship": false,
-  "jobs_page": "https://www.westmonroe.com/careers/job-search-students",
-  "jobs_spec": "gh:westmonroe5",
-  "evidence": "gh:westmonroe5 (60, full) read 2026-11-09 via Greenhouse API: 2027 Software Engineering (AI Concentration) Consultant still live in Chicago, New York, Seattle (first published 2026-10-05); posting requires authorization to work without sponsorship. Platforms & Business Consultant roles are Salesforce/ServiceNow consulting, not SWE.",
-  "confidence": "high"
+ "company": "West Monroe",
+ "tier": 5,
+ "checked": "2026-11-16",
+ "status": "closed",
+ "postings": [],
+ "dropped": [
+  {
+   "url": "https://westmonroe.com/careers/job-details-students?gh_jid=6183016004",
+   "reason": "gone: gh API 404 'Job not found', not on gh:westmonroe5 board (37), job-details-students page renders empty with no title or Apply button, not in student job list"
+  },
+  {
+   "url": "https://westmonroe.com/careers/job-details-students?gh_jid=6181199004",
+   "reason": "gone: gh API 404 'Job not found', not on gh:westmonroe5 board (37), job-details-students page renders empty with no title or Apply button, not in student job list"
+  },
+  {
+   "url": "https://westmonroe.com/careers/job-details-students?gh_jid=6183029004",
+   "reason": "gone: gh API 404 'Job not found', not on gh:westmonroe5 board (37), job-details-students page renders empty with no title or Apply button, not in student job list"
+  }
+ ],
+ "last_cycle_opened": null,
+ "last_cycle_basis": "no last-cycle SWE posting found in tracker history; this cycle's intern postings opened 2026-08-28",
+ "excluded_reason": null,
+ "no_sponsorship": false,
+ "jobs_page": "https://www.westmonroe.com/careers/job-search-students",
+ "jobs_spec": "gh:westmonroe5",
+ "evidence": "gh:westmonroe5 board (35, full) read 2026-11-16. The three 2027 Software Engineering (AI Concentration) Consultant reqs (first published 2026-10-05) are still gone (API 404, not on board). Remaining 2027 Platforms & Business and Data & Analytics Consultant roles are consulting, not SWE. Status closed from earlier this-cycle posting.",
+ "confidence": "medium"
 }

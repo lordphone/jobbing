@@ -1,17 +1,16 @@
 {
  "company": "ADM (Archer Daniels Midland)",
  "tier": 5,
+ "checked": "2026-11-16",
  "status": "no_program_found",
- "last_cycle_opened": null,
- "last_cycle_basis": "none found",
- "jobs_page": "https://sjobs.brassring.com/TGnewUI/Search/Home/Home?partnerid=25416&siteid=5998",
- "jobs_spec": null,
- "jobs_spec_basis": "no API; BrassRing board, full list read via its search endpoint in the browser pane",
- "evidence": "ADM early-careers page 2026-11-09 names internships, traineeships, leadership programs and no software track. BrassRing board not re-read (browser pane full); kept 2026-11-06 read: only Sr Automation Developer, Modernization Software Lead, IFS ERP Analyst, Connected Worker Engineer.",
- "confidence": "medium",
- "checked": "2026-11-09",
  "postings": [],
  "dropped": [],
+ "last_cycle_opened": null,
+ "last_cycle_basis": "none found",
  "excluded_reason": null,
- "no_sponsorship": false
+ "no_sponsorship": false,
+ "jobs_page": "https://sjobs.brassring.com/TGnewUI/Search/Home/Home?partnerid=25416&siteid=5998",
+ "jobs_spec": null,
+ "evidence": "BrassRing board (518 jobs) opened in browser 2026-11-16; visible results are plant, trucking, warehouse and operations roles; keyword search did not filter by script. Earlier full read (505 jobs) found only Sr Director Data Engineering, Director Applied AI Engineering and Modernization Software Lead. No entry SWE found.",
+ "confidence": "medium"
 }

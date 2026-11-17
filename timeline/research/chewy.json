@@ -1,7 +1,4 @@
 {
- "company": "Chewy",
- "tier": 4,
- "status": "open",
  "postings": [
   {
    "title": "Software Engineer I, Full Stack, Promotions",
@@ -13,7 +10,7 @@
    "grad_window": null,
    "live_verified": "api",
    "level": "new-grad title",
-   "level_basis": "Title 'Software Engineer I'; '0–2 years of software engineering experience, including internships'; $97,500-$160,000",
+   "level_basis": "Title 'Software Engineer I'; '0\u20132 years of software engineering experience, including internships'; $97,500-$160,000",
    "no_sponsorship": false
   },
   {
@@ -30,14 +27,17 @@
    "no_sponsorship": false
   }
  ],
+ "dropped": [],
  "last_cycle_opened": "2025-07-07",
  "last_cycle_basis": "tracker first seen 2025-07-07 (jobs.py history: Software Engineer I postings through 2025)",
- "jobs_page": "https://chewy.wd5.myworkdayjobs.com/External",
- "jobs_spec": "wd:chewy/wd5/External",
- "evidence": "2026-11-10 Workday board (237) re-read: two Software Engineer I postings (R31442 Boston, R31431 Boston/Plantation) live via API, startDate 2026-11-06, entry level with 0-2 / 1+ yrs. Other SWE roles are II, III, Principal.",
- "confidence": "high",
- "checked": "2026-11-10",
- "dropped": [],
  "excluded_reason": null,
- "no_sponsorship": false
+ "no_sponsorship": false,
+ "jobs_spec": "wd:chewy/wd5/External",
+ "confidence": "high",
+ "checked": "2026-11-17",
+ "company": "Chewy",
+ "tier": 4,
+ "status": "open",
+ "jobs_page": "https://chewy.wd5.myworkdayjobs.com/External",
+ "evidence": "Workday board (234, full) read 2026-11-17 via in-page API: two Software Engineer I postings (R31442 Boston, R31431 Boston/Plantation) still listed, startDate 2026-11-06, entry level with 0-2 / 1+ yrs. Other SWE roles are II, III, Principal."
 }

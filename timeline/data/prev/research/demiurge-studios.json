@@ -1,22 +1,22 @@
 {
- "company": "Demiurge Studios",
- "tier": 4,
- "checked": "2026-11-09",
- "status": "closed",
- "postings": [],
- "dropped": [
-  {
-   "url": "https://jobs.lever.co/demiurgestudios/85f401d2-5242-4096-b852-2947492d0035",
-   "reason": "gone: Lever posting page returns 404 and the board API lists nothing (2026-11-06)"
-  }
- ],
- "last_cycle_opened": "2025-09-09",
- "last_cycle_basis": "tracker first seen 2025-09-09: 2026 Associate Software Engineer, Boston, MA (jobs.lever.co/demiurgestudios)",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://demiurgestudios.com/job-openings/",
- "jobs_spec": "lever:demiurgestudios",
- "evidence": "Job Openings page (2026-11-09) says 'Things are in the works... Check back with us soon!'; Lever API returns [] and the 2026-09-08 Associate Software Engineer (85f401d2) returns 404, so this-cycle posting is closed.",
- "confidence": "medium",
- "jobs_spec_basis": "lever:demiurgestudios kept: board page loads (200) and API returns empty list, no openings now"
+  "company": "Demiurge Studios",
+  "tier": 4,
+  "checked": "2026-11-16",
+  "status": "closed",
+  "postings": [],
+  "dropped": [
+    {
+      "url": "https://jobs.lever.co/demiurgestudios/85f401d2-5242-4096-b852-2947492d0035",
+      "reason": "gone: Lever posting page returns 404 and the board API lists nothing (2026-11-11)"
+    }
+  ],
+  "last_cycle_opened": "2025-09-09",
+  "last_cycle_basis": "tracker first seen 2025-09-09: 2026 Associate Software Engineer, Boston, MA (jobs.lever.co/demiurgestudios)",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://demiurgestudios.com/job-openings/",
+  "jobs_spec": "lever:demiurgestudios",
+  "evidence": "Lever board API empty (not responding to jobs.py today), the Associate Software Engineer posting page (85f401d2) returns 404, and the job-openings page shows no openings 2026-11-16, so the posting is closed.",
+  "confidence": "medium",
+  "jobs_spec_basis": "lever:demiurgestudios kept: board page loads (200), API empty, no openings now"
 }

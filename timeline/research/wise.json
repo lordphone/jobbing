@@ -1,30 +1,21 @@
 {
   "company": "Wise",
   "tier": 4,
-  "checked": "2026-11-10",
-  "status": "open",
-  "postings": [
+  "checked": "2026-11-17",
+  "status": "closed",
+  "postings": [],
+  "dropped": [
     {
-      "title": "Graduate Data Scientist",
       "url": "https://jobs.smartrecruiters.com/Wise/744000160933600",
-      "location": "Austin, TX",
-      "opened": "2026-11-10",
-      "date_source": "smartrecruiters releasedDate",
-      "deadline": null,
-      "grad_window": "Graduating in 2027 or in 2026; start 6 September 2027",
-      "live_verified": "api",
-      "level": "new-grad title",
-      "level_basis": "Graduate role; must be graduating in 2027 or did in 2026 (Bachelors or Masters)",
-      "no_sponsorship": true
+      "reason": "gone: SmartRecruiters API marks it CLOSED (inactive)"
     }
   ],
-  "dropped": [],
   "last_cycle_opened": null,
   "last_cycle_basis": "no 2025 US posting found; tracker first-seen 2026-07-17 is a London Graduate Analyst; Austin Graduate SWE posted 2026-09-22 is this cycle, now closed",
   "excluded_reason": null,
   "no_sponsorship": false,
   "jobs_page": "https://jobs.smartrecruiters.com/Wise",
   "jobs_spec": "sr:Wise",
-  "evidence": "SmartRecruiters full board (432) read 2026-11-10: new Graduate Data Scientist (Austin, 2027 grads, builds ML-based solutions, Python/ML fundamentals) counted as ML, borderline since title is data scientist; says eligible to work without sponsorship. Austin Graduate SWE 744000151030889 detail API says CLOSED. API Integration Support Engineer is support.",
-  "confidence": "medium"
+  "evidence": "SmartRecruiters board (443) read 2026-11-17: Austin Graduate SWE and Graduate Data Scientist (this cycle) are CLOSED via API. New Austin Software Engineer 744000161891767 is Mid-Senior with mentoring duties, not counted. Other SWE roles are Europe/Asia.",
+  "confidence": "high"
 }

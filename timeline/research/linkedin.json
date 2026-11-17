@@ -1,11 +1,12 @@
 {
   "company": "LinkedIn",
   "tier": 2,
+  "checked": "2026-11-17",
   "status": "open",
   "postings": [
     {
-      "title": "Software Engineer - Systems and Infrastructure",
-      "url": "https://jobs.smartrecruiters.com/LinkedIn3/744000149665989",
+      "title": "Software Engineer, Systems and Infrastructure",
+      "url": "https://jobs.smartrecruiters.com/LinkedIn3/744000161375119",
       "location": "Mountain View, CA",
       "opened": "2026-09-15",
       "date_source": "smartrecruiters releasedDate",
@@ -15,29 +16,20 @@
       "level": "unlabeled",
       "level_basis": "basic qualifications 1+ years; preferred 2+ yrs; $120,000 - $195,000",
       "no_sponsorship": false
-    },
+    }
+  ],
+  "dropped": [
     {
-      "title": "Software Engineer, Systems and Infrastructure",
       "url": "https://jobs.smartrecruiters.com/LinkedIn3/744000158161003",
-      "location": "Bellevue, WA",
-      "opened": "2026-10-27",
-      "date_source": "smartrecruiters releasedDate",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "unlabeled",
-      "level_basis": "basic qualifications 1+ years; preferred 2+ yrs; $120,000 - $195,000",
-      "no_sponsorship": false
+      "reason": "gone: SmartRecruiters API active=false, detail says CLOSED"
     }
   ],
   "last_cycle_opened": "2025-09-02",
   "last_cycle_basis": "tracker first seen 2025-09-02: Associate Product Builder (APB) - Rotational Program, Mountain View / San Francisco",
-  "jobs_page": "https://linkedin.com/jobs",
-  "jobs_spec": "sr:LinkedIn3",
-  "evidence": "sr:LinkedIn3 full board (202) read and screened 2026-11-10: no new-grad SWE title (Associate Engineer, Data Center is hardware). Two US SWE Systems and Infrastructure postings (Mountain View, Bellevue) still live via API; basic quals 1+ yrs, preferred 2+, pay 120-195K. Rest Staff/Senior/intern.",
-  "confidence": "medium",
-  "dropped": [],
   "excluded_reason": null,
   "no_sponsorship": false,
-  "checked": "2026-11-10"
+  "jobs_page": "https://linkedin.com/jobs",
+  "jobs_spec": "sr:LinkedIn3",
+  "evidence": "sr:LinkedIn3 full board (203) read 2026-11-17: no new-grad SWE title. Mountain View SWE Systems and Infrastructure live via API (1+ yrs basic, 120-195K), reposted 2026-11-12, opened date kept. Other engineer roles are senior or India.",
+  "confidence": "medium"
 }

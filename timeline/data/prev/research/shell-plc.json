@@ -1,30 +1,31 @@
 {
- "company": "Shell plc (Shell USA)",
- "tier": 5,
- "status": "open",
  "postings": [
   {
    "title": "Shell Graduate Program 2027 - United States",
    "url": "https://shell.wd3.myworkdayjobs.com/ShellCareers/job/Texas---Houston---Woodcreek/Shell-Graduate-Program-2027---United-States_R205157-1",
-   "location": "Houston, TX; Norco, LA; Midland, TX; New Orleans, LA; San Diego, CA",
-   "opened": "2026-09-02",
-   "date_source": "tracker first seen",
+   "location": "Houston, TX; Midland, TX; San Diego, CA; Norco, LA; New Orleans, LA; Deer Park, TX; Geismar, LA; Monaca, PA; Sewaren, NJ; Galena Park, TX",
+   "opened": "2026-10-01",
+   "date_source": "page text",
    "deadline": "2027-02-01",
-   "grad_window": "Start Feb or Aug 2027, final-year students",
+   "grad_window": "graduated before start; start Feb or Aug 2027",
    "live_verified": "api",
    "level": "new-grad title",
-   "level_basis": null,
-   "no_sponsorship": false
+   "level_basis": "Shell Graduate Programme 2027; covers Information Digital Technologies function",
+   "no_sponsorship": true
   }
  ],
  "dropped": [],
- "last_cycle_opened": "on or before 2026-06-13",
- "last_cycle_basis": "jobs.py history: Shell Graduate Programme 2026 postings first seen on or before 2026-06-13",
+ "last_cycle_opened": null,
+ "last_cycle_basis": "tracker shows on or before 2026-06-13 only; not a software role",
  "excluded_reason": null,
- "no_sponsorship": false,
+ "no_sponsorship": true,
+ "checked": "2026-11-16",
+ "company": "Shell plc (Shell USA)",
+ "tier": 5,
+ "status": "open",
  "jobs_page": "https://shell.wd3.myworkdayjobs.com/ShellCareers",
  "jobs_spec": "wd:shell/wd3/ShellCareers",
- "evidence": "Workday full board (137) + detail 2026-11-09: US Graduate Program 2027 live via api (ends 2027-02-01). One posting covers all functions incl. Information Digital Technologies, so SWE slots uncertain. UK IDT programme not US.",
- "confidence": "medium",
- "checked": "2026-11-09"
+ "jobs_spec_basis": "jobs.py board failed here; queried Workday cxs API directly and it answered",
+ "evidence": "Workday cxs API read directly (jobs.py failed here): Graduate Program 2027 live, canApply true, ends 2027-02-01. One posting covers all functions incl. Information Digital Technologies; software track not separate. Temporary-visa holders not eligible. Kept from earlier run as counted; status was open.",
+ "confidence": "medium"
 }

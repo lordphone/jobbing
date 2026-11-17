@@ -1,22 +1,30 @@
 {
  "company": "PitchBook (Morningstar)",
- "slug": "pitchbook",
  "tier": 5,
- "status": "not_yet",
- "postings": [],
- "dropped": [
+ "checked": "2026-11-17",
+ "status": "open",
+ "postings": [
   {
-   "url": "https://morningstar.wd5.myworkdayjobs.com/morningstar/job/Chicago/Associate-Software-Engineer--Central-Tech-AI-_REQ-059108",
-   "reason": "gone: last-cycle (grad by June 2026) MDP posting no longer on the Workday board (179 postings, full) or in its search; its apply-by was 2026-11-09"
+   "title": "Software Engineer - Data Processing Backend",
+   "url": "https://morningstar.wd5.myworkdayjobs.com/morningstar/job/Toronto/Software-Engineer--Data-Processing-Backend_REQ-059027",
+   "location": "Toronto, ON, Canada",
+   "opened": "2026-11-16",
+   "date_source": "workday startDate / Posted Today",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "api",
+   "level": "unlabeled",
+   "level_basis": "requires '2+ years of professional software development experience'; no lead or architecture duties; no level in title",
+   "no_sponsorship": false
   }
  ],
- "last_cycle_opened": "2025-12-19",
- "last_cycle_basis": "Tracker history: Associate Machine Learning Engineer (NYC, Seattle) first seen 2025-12-19; Morningstar Associate Software Engineer Chicago 2025-12-01",
+ "dropped": [],
+ "last_cycle_opened": "2025-12-01",
+ "last_cycle_basis": "Tracker history: Morningstar Associate Software Engineer Chicago first seen 2025-12-01; PitchBook Associate ML Engineer 2025-12-19",
  "excluded_reason": null,
  "no_sponsorship": false,
  "jobs_page": "https://morningstar.wd5.myworkdayjobs.com/morningstar",
  "jobs_spec": "wd:morningstar/wd5/morningstar",
- "evidence": "Morningstar Workday (184, full) read 2026-11-10: US/Toronto engineering roles are Senior, Lead or manager; unlabeled Software Engineer roles are Mumbai/New Delhi. MDP Credit Analyst (Toronto) is not software. No entry-level SWE.",
- "confidence": "medium",
- "checked": "2026-11-10"
+ "evidence": "Morningstar Workday full board (196) read 2026-11-17 via curl. Toronto Software Engineer - Data Processing Backend (REQ-059027, started 2026-11-16, canApply true) asks 2+ yrs, no lead duties: kept as unlabeled. US engineering roles are Senior, Lead or Manager; no Associate SWE live (Chicago one stays closed).",
+ "confidence": "medium"
 }

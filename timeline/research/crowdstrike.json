@@ -1,7 +1,6 @@
 {
  "company": "CrowdStrike",
  "tier": 3,
- "checked": "2026-11-10",
  "status": "open",
  "postings": [
   {
@@ -18,13 +17,15 @@
    "no_sponsorship": false
   }
  ],
- "dropped": [],
  "last_cycle_opened": "2026-02-17",
  "last_cycle_basis": "tracker: Engineer 1 - Sensor - SSP (Toronto) first seen 2026-02-17; Engineer 1 New Grad - Agentic AI (Sunnyvale) 2026-06-11, closed; none Jul 2025-Jan 2026",
- "excluded_reason": null,
- "no_sponsorship": false,
  "jobs_page": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers",
  "jobs_spec": "wd:crowdstrike/wd5/crowdstrikecareers",
- "evidence": "Workday board listing partial/flaky today (80-160 of earlier 391) so searched by keyword too. R29874 Sensor Performance and Stability (Redmond/Sunnyvale) is absent from listing and search but its cxs detail still answers with canApply true (not CLOSED), so kept; text says entry-level engineer, $90K-$125K. Other US SWE roles are Sr, II/III or consultant; new-grad roles are interns.",
- "confidence": "medium"
+ "jobs_spec_basis": "jobs.py board returned no response (rate limit); CXS API read directly with curl",
+ "evidence": "Workday CXS searched 2026-11-17 (engineer 315, software 185, entry, graduate): Sensor Performance and Stability SWE (R29874) still live with Apply, says 'hiring an entry-level engineer'. Other roles are Engineer II/III security, Sr, Manager or interns.",
+ "confidence": "high",
+ "checked": "2026-11-17",
+ "dropped": [],
+ "excluded_reason": null,
+ "no_sponsorship": false
 }

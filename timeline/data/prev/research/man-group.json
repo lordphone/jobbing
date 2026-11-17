@@ -1,21 +1,21 @@
 {
-  "company": "Man Group",
-  "tier": 3,
-  "status": "closed",
-  "postings": [],
-  "dropped": [
-    {
-      "url": "https://job-boards.eu.greenhouse.io/mangroup/jobs/4978937101",
-      "reason": "gone: page redirects to the board with error=true, API says NOT ON THE BOARD (2027 Technology Rotational Program Associate Engineer, Boston)"
-    }
-  ],
-  "last_cycle_opened": "2025-11-13",
-  "last_cycle_basis": "tracker: Technology Rotational Program - Associate Engineer, Boston, first seen 2025-11-13",
-  "jobs_page": "https://job-boards.eu.greenhouse.io/mangroup",
-  "jobs_spec": "gh:mangroup",
-  "evidence": "gh:mangroup full board (71) 2026-11-09: the 2027 Technology Rotational Program Associate Engineer (Boston, opened 2026-09-24 per earlier run) is gone, page redirects to board error. New Technology Graduate Programme SWE roles are Sofia only. US roles are quant or senior.",
-  "confidence": "high",
-  "checked": "2026-11-09",
-  "excluded_reason": null,
-  "no_sponsorship": false
+ "company": "Man Group",
+ "tier": 3,
+ "checked": "2026-11-16",
+ "status": "closed",
+ "postings": [],
+ "dropped": [
+  {
+   "url": "https://job-boards.eu.greenhouse.io/mangroup/jobs/4978937101",
+   "reason": "gone: board API says NOT ON THE BOARD on 2026-11-11 (2027 Technology Rotational Program Associate Engineer, Boston); earlier run saw redirect to board with error=true"
+  }
+ ],
+ "last_cycle_opened": "2025-11-13",
+ "last_cycle_basis": "tracker: Technology Rotational Program - Associate Engineer, Boston, first seen 2025-11-13",
+ "excluded_reason": null,
+ "no_sponsorship": false,
+ "jobs_page": "https://job-boards.eu.greenhouse.io/mangroup",
+ "jobs_spec": "gh:mangroup",
+ "evidence": "2026-11-16 gh:mangroup full board (66): the 2027 Technology Rotational Program Associate Engineer (Boston, opened 2026-09-24) is still gone (detail NOT ON THE BOARD). Technology Graduate Programme SWE roles are Sofia only. US roles are quant, intern or non-tech. Status unchanged.",
+ "confidence": "high"
 }

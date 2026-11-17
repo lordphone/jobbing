@@ -1,7 +1,7 @@
 {
  "company": "Kohl's",
  "tier": 5,
- "status": "open",
+ "checked": "2026-11-17",
  "postings": [
   {
    "title": "Associate Reliability Engineer (Remote)",
@@ -35,10 +35,10 @@
  "last_cycle_basis": "no tracker history found",
  "excluded_reason": null,
  "no_sponsorship": false,
+ "status": "open",
  "jobs_page": "https://kohls.wd504.myworkdayjobs.com/kohlscareers",
  "jobs_spec": "wd:kohls/wd504/kohlscareers",
  "jobs_spec_basis": "careers page Apply links go to kohls.wd504; board works on retry",
- "evidence": "Workday full board (2000) re-read 2026-11-10; both Associate Reliability Engineer reqs (R500170, R508397) still on board and live via API, bachelor's, no years. Other tech roles senior or 2+ yr systems engineer.",
- "confidence": "medium",
- "checked": "2026-11-10"
+ "evidence": "Workday keyword search via CXS API 2026-11-17 (board listing rate-limited): both Associate Reliability Engineer reqs (R500170, R508397) still listed and live with canApply true, bachelor degree, no years line. Other tech roles are senior, staff or platform engineer without entry label.",
+ "confidence": "medium"
 }

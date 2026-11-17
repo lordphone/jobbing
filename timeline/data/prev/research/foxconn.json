@@ -11,7 +11,7 @@
    "date_source": "page text (datePosted)",
    "deadline": null,
    "grad_window": null,
-   "live_verified": "browser",
+   "live_verified": "api",
    "level": "new-grad title",
    "level_basis": "Board labels it 'Entry Level'; 1 - 3 years of development experience",
    "no_sponsorship": false
@@ -24,7 +24,7 @@
    "date_source": "page text (datePosted)",
    "deadline": null,
    "grad_window": null,
-   "live_verified": "browser",
+   "live_verified": "api",
    "level": "new-grad title",
    "level_basis": "Board labels it 'Entry Level'; 1 - 3 years of development experience",
    "no_sponsorship": false
@@ -37,7 +37,7 @@
    "date_source": "page text (no date shown)",
    "deadline": null,
    "grad_window": null,
-   "live_verified": "browser",
+   "live_verified": "api",
    "level": "unlabeled",
    "level_basis": "Requires '1-2 years of experience in software development or enterprise system integration'; assist/under supervision duties",
    "no_sponsorship": false
@@ -47,10 +47,10 @@
  "last_cycle_basis": "no dated source; tracker has no Foxconn SWE entry",
  "jobs_page": "https://foxconnassemblyllc.applytojob.com/",
  "jobs_spec": null,
- "jobs_spec_basis": "no API; JazzHR board listing (166 jobs) read and candidate posting pages fetched",
- "evidence": "JazzHR board read 2026-11-09; all three posting pages live with application forms. Two Full Stack Web Developer postings labeled Entry Level (1-3 yrs), Software Developer asks 1-2 yrs. Not counted: Data Engineer (3+ yrs, Mid Level), Software Engineer Leader, hardware and manufacturing roles.",
+ "jobs_spec_basis": "no API; JazzHR board listing (164 jobs) read over HTTP and candidate posting pages fetched",
+ "evidence": "Read 2026-11-16 over HTTP: JazzHR board (164) still lists the Full Stack Web Developer (Houston, WI) Entry Level postings (datePosted 2026-10-14, 1-3 yrs) and Software Developer (1-2 yrs). Not counted: Data Engineer (3+ yrs), SRE, Product Engineer (SW), Software Engineer Leader, hardware and manufacturing roles.",
  "confidence": "medium",
- "checked": "2026-11-09",
+ "checked": "2026-11-16",
  "dropped": [],
  "excluded_reason": null,
  "no_sponsorship": false

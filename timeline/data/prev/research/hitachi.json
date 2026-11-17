@@ -1,5 +1,7 @@
 {
- "checked": "2026-11-09",
+ "company": "Hitachi (incl. Hitachi Vantara, GlobalLogic)",
+ "tier": 5,
+ "status": "open",
  "postings": [
   {
    "title": "Software Analyst (Hitachi Rail Canada, railway signaling software)",
@@ -11,20 +13,19 @@
    "grad_window": null,
    "live_verified": "api",
    "level": "unlabeled",
-   "level_basis": "Minimum 1 year of relevant professional experience in software development or engineering; $68,000 - $85,000; works under guidance of a Senior Software Analyst",
+   "level_basis": "Minimum 1 year of relevant professional experience in software development; works under guidance of a Senior Software Analyst",
    "no_sponsorship": false
   }
  ],
- "dropped": [],
  "last_cycle_opened": null,
- "last_cycle_basis": "no 2025-07 to 2026-01 US new-grad SWE in tracker history (UK STEM Power+ 2025-10 only); Waltham Python Engineer Early-Career first seen 2026-07-07 (this cycle, now gone)",
- "excluded_reason": null,
- "no_sponsorship": false,
- "company": "Hitachi (incl. Hitachi Vantara, GlobalLogic)",
- "tier": 5,
- "status": "open",
+ "last_cycle_basis": "no 2025-07 to 2026-01 US new-grad SWE in tracker history; Waltham Python Engineer Early-Career first seen 2026-07-07 (now closed)",
  "jobs_spec": "wd:hitachi/wd1/hitachi",
  "jobs_page": "https://hitachi.wd1.myworkdayjobs.com/hitachi",
- "evidence": "Workday board (full, 2000) read 2026-11-09: US roles are controls/mechanical/electrical, interns/co-ops, or senior (Full Stack Developer asks 10+ yrs, Federal Data Engineer 8+). Software Analyst Toronto live per posting API, 1+ yr, junior duties.",
- "confidence": "medium"
+ "evidence": "Workday board searched 2026-11-16 via curl (jobs.py got 429; 'software' search 942 hits): US/Canada roles are controls, mechanical, ops or senior; Full Stack Developer (VA) needs 10+ yrs. Toronto Software Analyst (R0143365, posted 2026-09-25) still live via cxs (canApply true, 1+ yr, works under a Senior); kept.",
+ "confidence": "medium",
+ "checked": "2026-11-16",
+ "dropped": [],
+ "excluded_reason": null,
+ "no_sponsorship": false,
+ "jobs_spec_basis": "saved board confirmed: careers page links to hitachi.wd1 Workday; board lists capped at 2000"
 }

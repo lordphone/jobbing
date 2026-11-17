@@ -3,19 +3,19 @@
  "tier": 5,
  "status": "closed",
  "postings": [],
- "last_cycle_opened": "2026-01-14",
- "last_cycle_basis": "tracker history: Engineering Associate postings (Chandler AZ / Irving TX) first seen 2026-01-14; Technology Analyst Development Program SWE (London) 2025-10-29",
- "jobs_page": "https://wf.wd1.myworkdayjobs.com/WellsFargoJobs",
- "jobs_spec": "wd:wf/wd1/WellsFargoJobs",
- "evidence": "2026-11-10 Workday CXS keyword searches (software engineer, developer, technology, early career): US software roles are Lead/Senior/Manager only. Earlier Java Software Engineer R-586193 (posted 2026-11-06) now CLOSED on the API. Board listing is capped, so searched by keyword.",
- "confidence": "medium",
- "checked": "2026-11-10",
  "dropped": [
   {
    "url": "https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/IRVING-TX/Software-Engineer_R-586193-1",
-   "reason": "gone: jobs.py detail says CLOSED (Workday canApply false / req taken down) on 2026-11-10"
+   "reason": "gone: Workday detail answers permission denied (req taken down) on 2026-11-17; not on the board"
   }
  ],
+ "last_cycle_opened": "2026-01-14",
+ "last_cycle_basis": "tracker history: Engineering Associate postings (Chandler AZ / Irving TX) first seen 2026-01-14; Technology Analyst Development Program SWE (London) 2025-10-29",
  "excluded_reason": null,
- "no_sponsorship": false
+ "no_sponsorship": false,
+ "jobs_page": "https://wf.wd1.myworkdayjobs.com/WellsFargoJobs",
+ "jobs_spec": "wd:wf/wd1/WellsFargoJobs",
+ "evidence": "2026-11-17: Workday keyword searches (software engineer, early careers technology, developer, engineer) show no US entry software roles; early-careers postings are investment banking only. Java Software Engineer R-586193 (Irving, this cycle) still returns permission denied (req taken down), so closed.",
+ "confidence": "medium",
+ "checked": "2026-11-17"
 }

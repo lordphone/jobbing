@@ -1,16 +1,30 @@
 {
- "company": "National Hockey League (NHL)",
- "status": "no_program_found",
- "last_cycle_opened": null,
- "last_cycle_basis": "none found",
- "jobs_page": "https://www.teamworkonline.com/hockey-jobs/hockeyjobs/nhl-league-office",
- "jobs_spec": null,
- "evidence": "2026-11-09 TeamWork board read in browser: NHL league-office listings are Partnership Marketing AE (NY, Toronto) and Retail Sales manager. Search shows only senior engineering roles (Director Software Engineering, Senior Platform Engineer, DevSecOps). No entry-level SWE; clubs are separate employers.",
- "confidence": "medium",
- "tier": 5,
- "checked": "2026-11-09",
- "postings": [],
- "dropped": [],
- "excluded_reason": null,
- "no_sponsorship": false
+  "company": "National Hockey League (NHL)",
+  "tier": 5,
+  "status": "open",
+  "postings": [
+    {
+      "title": "Software Engineer I (Tampa Bay Lightning, DevOps and hockey analytics)",
+      "url": "https://www.teamworkonline.com/hockey-jobs/tampanhl/tampa-bay-lightning-jobs/software-engineer-i-2199208",
+      "location": "Tampa, FL",
+      "opened": "2026-11-11",
+      "date_source": "page text (posted 8 hours ago)",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "browser",
+      "level": "new-grad title",
+      "level_basis": "Board labels it 'Entry Level'; title 'Software Engineer I'; requires bachelor's and '1+ years of prior work experience'",
+      "no_sponsorship": false
+    }
+  ],
+  "dropped": [],
+  "jobs_page": "https://www.teamworkonline.com/hockey-jobs/hockeyjobs/nhl-league-office",
+  "jobs_spec": null,
+  "evidence": "NHL TeamWork board (league and member clubs) read in browser 2026-11-16. Software Engineer I (Tampa Bay Lightning club, DevOps/hockey analytics, Entry Level, 1+ yrs, 'with guidance from senior team members') page shows Apply Now, posted 5 days ago. League office itself lists no engineering roles; first board page only.",
+  "confidence": "medium",
+  "checked": "2026-11-16",
+  "last_cycle_opened": null,
+  "last_cycle_basis": "none found",
+  "excluded_reason": null,
+  "no_sponsorship": false
 }

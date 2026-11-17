@@ -1,6 +1,7 @@
 {
  "company": "Commure",
  "tier": 4,
+ "checked": "2026-11-16",
  "status": "open",
  "postings": [
   {
@@ -11,7 +12,7 @@
    "date_source": "tracker first seen",
    "deadline": null,
    "grad_window": "graduating recently or within the upcoming academic year",
-   "live_verified": "api",
+   "live_verified": "browser",
    "level": "new-grad title",
    "level_basis": null,
    "no_sponsorship": false
@@ -30,15 +31,14 @@
    "no_sponsorship": false
   }
  ],
+ "dropped": [],
  "last_cycle_opened": "2025-08-27",
  "last_cycle_basis": "Tracker history: 'New Grad 2026: Software Engineer' first seen 2025-08-27, Mountain View, CA.",
+ "excluded_reason": null,
+ "no_sponsorship": false,
  "jobs_page": "https://jobs.ashbyhq.com/Commure",
  "jobs_spec": "ashby:Commure",
- "jobs_spec_basis": "careers page Apply links go to Ashby Commure board",
- "evidence": "Ashby board (71, full) screened 2026-11-10. Early Career 2027 SWE is unlisted from the board list but its posting page loads via Ashby's job-posting endpoint with full description (published 2026-09-24; earlier tracker date kept). Scribe AI counted (new grads encouraged). Other US SWE roles ask 2+ to 3+ yrs.",
+ "evidence": "Ashby board (71, full) read 2026-11-16. Early Career 2027 SWE is unlisted from the board API but its page loads in the browser with full description (Mountain View, LA, $130-150K). Scribe AI counted (new grads encouraged). Claims & AI Billing, AI Integrations, Autonomous RevOps ask 2+ yrs, left out.",
  "confidence": "medium",
- "checked": "2026-11-10",
- "dropped": [],
- "excluded_reason": null,
- "no_sponsorship": false
+ "jobs_spec_basis": "careers page Apply links go to Ashby Commure board"
 }

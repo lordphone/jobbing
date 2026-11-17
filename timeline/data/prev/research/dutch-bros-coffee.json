@@ -1,16 +1,16 @@
 {
  "company": "Dutch Bros Coffee",
  "tier": 5,
+ "checked": "2026-11-16",
  "status": "no_program_found",
  "postings": [],
+ "dropped": [],
  "last_cycle_opened": null,
- "last_cycle_basis": "no tracker or board history",
+ "last_cycle_basis": "none found; no tracker history",
  "excluded_reason": null,
  "no_sponsorship": false,
  "jobs_page": "https://dutchbros.wd1.myworkdayjobs.com/DBShops",
  "jobs_spec": "wd:dutchbros/wd1/DBShops",
- "evidence": "2026-11-09: Workday full board (970) read. Engineering roles are only Senior AI Platform, Lead Shop Technology, Staff Shop Technology, Lead Integration. No entry-level SWE or new-grad program.",
- "confidence": "high",
- "checked": "2026-11-09",
- "dropped": []
+ "evidence": "jobs.py board returned no response, so I queried the Workday API directly: engineer/software/developer/new grad/graduate searches show only Lead, Staff and Senior engineers (Shop Technology, Integration, AI Platform) plus non-SWE roles. No entry-level SWE.",
+ "confidence": "high"
 }

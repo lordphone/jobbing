@@ -1,7 +1,7 @@
 {
  "company": "Augment Code",
  "tier": 3,
- "checked": "2026-11-09",
+ "checked": "2026-11-16",
  "status": "no_program_found",
  "postings": [],
  "dropped": [],
@@ -11,6 +11,7 @@
  "no_sponsorship": false,
  "jobs_page": "https://www.augmentcode.com/careers",
  "jobs_spec": "gh:augmentcomputing",
- "evidence": "Greenhouse gh:augmentcomputing returns 0 jobs; careers page opened in browser 2026-11-09 says \"No open positions at the moment\" (open roles 0). No entry SWE this or last cycle.",
- "confidence": "high"
+ "evidence": "Greenhouse gh:augmentcomputing returns 0 jobs (API 2026-11-16); browser read of augmentcode.com/careers shows 'Open roles 0' and 'No open positions at the moment'. No entry SWE this or last cycle.",
+ "confidence": "high",
+ "jobs_spec_basis": "gh:augmentcomputing is empty; careers page lists no open roles, so board kept"
 }

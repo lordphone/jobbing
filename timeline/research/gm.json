@@ -4,19 +4,6 @@
  "status": "open",
  "postings": [
   {
-   "title": "Software Systems Engineer, Data Labeling Engineering - Early Career",
-   "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/ML-Systems-Engineer--Data-Labeling-Engineering---Early-Career_JR-202619939",
-   "location": "Sunnyvale, CA; Seattle, WA",
-   "opened": "2026-11-04",
-   "date_source": "workday startDate",
-   "deadline": "2026-11-13",
-   "grad_window": "degree completed within the past 12 months",
-   "live_verified": "api",
-   "level": "new-grad title",
-   "level_basis": null,
-   "no_sponsorship": false
-  },
-  {
    "title": "Software Engineer, Data Software Engineering and Cloud Platforms, Early Careers",
    "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Austin-Texas-United-States-of-America/Software-Engineer--Data-Software-Engineering-and-Cloud-Platforms--Early-Careers_JR-202620418",
    "location": "Austin, TX; Warren, MI",
@@ -48,7 +35,7 @@
    "location": "Sunnyvale, CA",
    "opened": "2026-11-02",
    "date_source": "workday startDate",
-   "deadline": "2026-11-15",
+   "deadline": "2026-12-02",
    "grad_window": null,
    "live_verified": "api",
    "level": "unlabeled",
@@ -56,15 +43,20 @@
    "no_sponsorship": false
   }
  ],
- "dropped": [],
+ "dropped": [
+  {
+   "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/ML-Systems-Engineer--Data-Labeling-Engineering---Early-Career_JR-202619939",
+   "reason": "gone: Workday job API returns no posting and a search for 'data labeling' no longer lists it (earlier end date 2026-11-13 passed)"
+  }
+ ],
  "last_cycle_opened": "2025-09-27",
  "last_cycle_basis": "tracker first-seen date for 'Software Engineer - Early Career - Software Development'",
  "excluded_reason": null,
  "no_sponsorship": false,
  "jobs_page": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM",
  "jobs_spec": "wd:generalmotors/wd5/Careers_GM",
- "evidence": "Workday board (708, full) read 2026-11-10; same 4 postings re-opened via API and live (Data Labeling ends 11-13, AV HIL ends 11-15, Austin/Warren SWE and Data Engineer no sponsorship). Left out: AV Platform MCU (2+ yrs embedded firmware), Data Governance Engineer, Software Developer (3-5 yrs), mainframe/researcher roles.",
+ "evidence": "Workday cxs searches 2026-11-17 (jobs.py board no response): Software Engineer and Data Engineer Early Careers (Austin/Warren, 0-2 yrs, no GM sponsorship) and AV HIL Platform (2+ yrs, unlabeled, end 2026-12-02) still live with canApply. Milford Software Engineer asks 2+ yrs, Data Governance Engineer is not software; others senior or staff.",
  "confidence": "high",
- "checked": "2026-11-10",
+ "checked": "2026-11-17",
  "jobs_spec_basis": "careers Apply links go to Workday Careers_GM; board read in full via API"
 }

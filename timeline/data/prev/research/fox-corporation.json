@@ -1,21 +1,21 @@
 {
-  "checked": "2026-11-09",
+  "company": "Fox Corporation",
+  "tier": 5,
+  "checked": "2026-11-16",
+  "status": "closed",
   "postings": [],
   "dropped": [
     {
       "url": "https://fox.wd1.myworkdayjobs.com/Domestic/job/New-York-New-York-USA/Machine-Learning-Engineer-I_R50033154",
-      "reason": "gone: not on Workday board read 2026-11-09 (324 postings, full); detail lookup fails"
+      "reason": "gone: cxs posting lookup returns no posting and it is not in Workday search results"
     }
   ],
-  "excluded_reason": null,
-  "no_sponsorship": false,
-  "company": "Fox Corporation",
-  "tier": 5,
-  "status": "closed",
   "last_cycle_opened": "2025-09-03",
   "last_cycle_basis": "tracker first seen 2025-09-03: Software Engineer I - Android, Ohio (fox.wd1.myworkdayjobs.com/Domestic/job/Blue-Ash-Ohio-USA/Software-Engineer-I--Android_R50029814)",
+  "excluded_reason": null,
+  "no_sponsorship": false,
   "jobs_page": "https://fox.wd1.myworkdayjobs.com/Domestic",
   "jobs_spec": "wd:fox/wd1/Domestic",
-  "evidence": "Workday full board (324) read 2026-11-09. Software Engineer II (LA/NY) is titled II, left out. Software Developer LA mentors juniors, not entry. This-cycle ML Engineer I (Jul 2026) no longer on board, so closed.",
+  "evidence": "Workday cxs searched 2026-11-16 (software, developer, engineer, graduate). Software Developer LA needs 5 yrs; Software Engineer II LA/NY says 'mid-level engineer', 2+ yrs; India backend roles 4-8 yrs; only 2027 roles are internships. Jul 2026 ML Engineer I is gone, so closed.",
   "confidence": "medium"
 }

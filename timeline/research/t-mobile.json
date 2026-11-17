@@ -1,21 +1,17 @@
 {
- "checked": "2026-11-10",
- "postings": [],
- "dropped": [
-  {
-   "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/New-York-New-York/Front-End-Developer--Dynamic-Ad-Creative_REQ368337",
-   "reason": "gone: jobs.py detail says CLOSED and it is absent from the board"
-  }
- ],
- "excluded_reason": null,
- "no_sponsorship": false,
  "company": "T-Mobile",
  "tier": 5,
+ "checked": "2026-11-17",
  "status": "closed",
+ "postings": [],
+ "dropped": [],
  "last_cycle_opened": "2025-09-04",
  "last_cycle_basis": "Tracker history: Associate AI Engineer (Bellevue) first seen 2025-09-04; Associate Software Engineer postings Nov 2025",
+ "excluded_reason": null,
+ "no_sponsorship": false,
  "jobs_page": "https://tmobile.wd1.myworkdayjobs.com/External",
  "jobs_spec": "wd:tmobile/wd1/External",
- "evidence": "Workday board (2000, full) read 2026-11-10: only Summer 2027 internships. T-Ads Full Stack (Bellevue) needs bachelor's plus 2 yrs with 2-4 yrs stack experience; SDET needs plus 2 yrs. No entry SWE. Earlier counted Front-End Developer posting is CLOSED, so closed.",
+ "jobs_spec_basis": "saved board serves T-Mobile jobs; board search works over API",
+ "evidence": "2026-11-17 Workday searches by curl and detail reads: AI Engineer REQ382145 needs Bachelor's plus 3 yrs; Forward Deployment Engineer 2-4+ yrs; Engineer Software Core & IP REQ366778 and Database Developer ask 3 yrs (1 with advanced degree), mid-level Engineer title, not counted; rest interns (Summer 2027) or senior. Aug-Oct 2026 Associate Engineer postings gone, so closed.",
  "confidence": "medium"
 }

@@ -1,7 +1,7 @@
 {
   "company": "iHeartMedia",
   "tier": 5,
-  "checked": "2026-11-10",
+  "checked": "2026-11-17",
   "status": "open",
   "postings": [
     {
@@ -12,7 +12,7 @@
       "date_source": "workday startDate",
       "deadline": null,
       "grad_window": null,
-      "live_verified": "api",
+      "live_verified": "browser",
       "level": "unlabeled",
       "level_basis": "Requires a Master's degree and 24 months experience; builds web/programmatic ad platform, no lead or mentor duties; accepting applications on an ongoing basis",
       "no_sponsorship": false
@@ -25,7 +25,7 @@
       "date_source": "workday startDate",
       "deadline": null,
       "grad_window": null,
-      "live_verified": "api",
+      "live_verified": "browser",
       "level": "unlabeled",
       "level_basis": "Requires a Master's degree and 24 months experience; integration/testing duties, no lead or mentor duties",
       "no_sponsorship": false
@@ -38,19 +38,19 @@
       "date_source": "workday startDate",
       "deadline": null,
       "grad_window": null,
-      "live_verified": "api",
+      "live_verified": "browser",
       "level": "unlabeled",
       "level_basis": "Requires a Master's degree and 24 months experience; cloud backend, only 'interest in mentoring', no lead duties; accepting applications on an ongoing basis",
       "no_sponsorship": false
     }
   ],
-  "dropped": [],
+  "evidence": "Workday board searched via API 2026-11-17: Req38905, Req38734, Req37558 still listed, each Master's + 24 months per the 2026-11-16 read, no lead duties, kept unlabeled. Left out Req39449 (5+ yrs), Full-Stack Req39448 (3+), Data Engineer (6+), NY Req38372 (5+).",
+  "confidence": "medium",
   "last_cycle_opened": "2026-01-26",
   "last_cycle_basis": "Tracker: Software Engineer Level 1 (NYC), https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/Virtual-NY/Software-Engineer-Level-1_Req36805-2",
+  "dropped": [],
   "excluded_reason": null,
   "no_sponsorship": false,
   "jobs_page": "https://iheartmedia.wd5.myworkdayjobs.com/External_iHM",
-  "jobs_spec": "wd:iheartmedia/wd5/External_iHM",
-  "evidence": "2026-11-10 Workday full board (296) read; Req38905, Req38734, Req37558 still live via API. Each requires Master's + 24 months and has no lead duties (Req37558 only interest in mentoring), kept as unlabeled. Left out Req39449 (5+ yrs), Full-Stack Req39448 (3+), Data Engineer (6+), NY Req38372 (5+).",
-  "confidence": "medium"
+  "jobs_spec": "wd:iheartmedia/wd5/External_iHM"
 }

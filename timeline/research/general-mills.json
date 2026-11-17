@@ -1,22 +1,22 @@
 {
  "company": "General Mills",
  "tier": 5,
+ "checked": "2026-11-17",
  "status": "closed",
  "postings": [],
  "dropped": [
   {
    "url": "https://genmills.wd1.myworkdayjobs.com/GMI_External_Careers/job/Minneapolis-MN/Digital---Technology-Associate---Campus-Recruiting_10128732",
-   "reason": "gone: browser 2026-11-09 shows \"The page you are looking for doesn't exist\"; absent from full board"
+   "reason": "gone: Workday API answers permission denied (403) and the posting is absent from the board 2026-11-17"
   }
  ],
+ "last_cycle_opened": null,
+ "last_cycle_basis": "none found",
+ "excluded_reason": null,
  "no_sponsorship": true,
  "jobs_page": "https://genmills.wd1.myworkdayjobs.com/GMI_External_Careers",
  "jobs_spec": "wd:genmills/wd1/GMI_External_Careers",
- "jobs_spec_basis": "General Mills careers links go to genmills.wd1 GMI_External_Careers",
- "evidence": "Re-read 2026-11-10 first-party board in full. 2026-11-09: full Workday board (387) read. US campus roles are R&D, manufacturing, finance; tech entry roles (Engineer I, Data Engineer I) are Mumbai only. D&T Associate Campus Recruiting (seen live 2026-11-02) page no longer exists, so closed.",
+ "evidence": "Workday full board (375) read 2026-11-17 via API. D&T Associate Campus Recruiting (Minneapolis) still returns 403 permission denied and is off the board, so closed. Remaining US campus roles are manufacturing, R&D, food safety, brand; tech roles are Mumbai only.",
  "confidence": "medium",
- "checked": "2026-11-10",
- "excluded_reason": null,
- "last_cycle_opened": null,
- "last_cycle_basis": null
+ "jobs_spec_basis": "General Mills careers links go to genmills.wd1 GMI_External_Careers"
 }

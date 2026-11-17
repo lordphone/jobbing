@@ -1,28 +1,15 @@
 {
   "company": "KPMG",
   "tier": 5,
-  "checked": "2026-11-09",
+  "checked": "2026-11-16",
   "status": "open",
   "postings": [
-    {
-      "title": "Engineer, Development (Tax)",
-      "url": "https://www.kpmguscareers.com/jobdetail/?jobId=134317",
-      "location": "Atlanta, GA; Denver, CO",
-      "opened": "2026-10-01",
-      "date_source": "page text (JSON-LD datePosted)",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "browser",
-      "level": "unlabeled",
-      "level_basis": "Associate-level Tax Technology role; requires 'Minimum one year of recent experience in software development'",
-      "no_sponsorship": false
-    },
     {
       "title": "Associate, Forward Deployed Engineer",
       "url": "https://www.kpmguscareers.com/jobdetail/?jobId=139560",
       "location": "Chicago, IL",
       "opened": "2026-10-01",
-      "date_source": "page text (JSON-LD datePosted Oct 1; may be a repost date)",
+      "date_source": "page text (JSON-LD datePosted Oct 1; reposted Nov 1)",
       "deadline": null,
       "grad_window": null,
       "live_verified": "browser",
@@ -35,14 +22,18 @@
     {
       "url": "https://www.kpmguscareers.com/jobdetail/?jobId=139768",
       "reason": "gone: page shows Job Not Found, this job has been filled or is no longer available"
+    },
+    {
+      "url": "https://www.kpmguscareers.com/jobdetail/?jobId=134317",
+      "reason": "ruled out: duties say 'Mentor junior engineers on AI principles, code reviews, and system design' and the career level is Experienced"
     }
   ],
   "last_cycle_opened": null,
-  "last_cycle_basis": "",
+  "last_cycle_basis": "none found",
   "excluded_reason": null,
   "no_sponsorship": false,
   "jobs_page": "https://www.kpmguscareers.com/job-search",
   "jobs_spec": null,
-  "evidence": "Re-checked 2026-11-09 on kpmguscareers.com. Montvale Winter 2027 Engineer Development Tax Technology (139768) now Job Not Found. Early Career filter (34 results) has no SWE. Engineer, Development Tax (Atlanta/Denver) and Associate FDE (Chicago, no sponsorship) still live with Apply, 1 yr minimum; kept as unlabeled. Page validThrough Nov 30 not a deadline.",
+  "evidence": "2026-11-16 fetch: Associate FDE (Chicago, min 1 yr, Bachelor's, will not sponsor) still live with Apply Now; opened Oct 1 kept. Keyword search does not filter the ~900-job list, so no full rescan; earlier drops (139768 not found, 134317 mentors juniors) stand.",
   "confidence": "medium"
 }

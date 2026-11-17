@@ -1,21 +1,22 @@
 {
-  "company": "Humana",
-  "tier": 5,
-  "checked": "2026-11-09",
-  "status": "closed",
-  "postings": [],
-  "dropped": [
-    {
-      "url": "https://humana.wd5.myworkdayjobs.com/humana_external_career_site/job/Louisville-KY/AI-Engineer_R-434028",
-      "reason": "gone: not on full Workday board (315)"
-    }
-  ],
-  "last_cycle_opened": "2025-10-10",
-  "last_cycle_basis": "tracker first-seen: Software Engineer 1 - Cybersecurity Identity, 2025-10-10",
-  "excluded_reason": null,
-  "no_sponsorship": false,
-  "jobs_page": "https://humana.wd5.myworkdayjobs.com/humana_external_career_site",
-  "jobs_spec": "wd:humana/wd5/humana_external_career_site",
-  "evidence": "Workday board (315, full) read 2026-11-09: AI Engineer R-434028 not on the board. New Salesforce 'Software Engineer 2' (2+ yrs Salesforce) names level 2, not counted. Rest are Senior/Lead/Director, Data Engineer needs 5 yrs.",
-  "confidence": "medium"
+ "company": "Humana",
+ "tier": 5,
+ "checked": "2026-11-16",
+ "status": "closed",
+ "postings": [],
+ "dropped": [
+  {
+   "url": "https://humana.wd5.myworkdayjobs.com/humana_external_career_site/job/Louisville-KY/AI-Engineer_R-434028",
+   "reason": "gone: not on full Workday board, detail API permission denied"
+  }
+ ],
+ "last_cycle_opened": "2025-10-10",
+ "last_cycle_basis": "tracker first seen 2025-10-10: Software Engineer 1 - Cybersecurity Identity",
+ "excluded_reason": null,
+ "no_sponsorship": false,
+ "jobs_page": "https://humana.wd5.myworkdayjobs.com/humana_external_career_site",
+ "jobs_spec": "wd:humana/wd5/humana_external_career_site",
+ "jobs_spec_basis": "saved board confirmed; queried Workday cxs API with curl since jobs.py got no response",
+ "evidence": "2026-11-16 Workday board (317, full via API) read. AI Engineer R-434028 still gone. Software Engineer II R-432908 and R-432135 carry a II level so are not counted; ECM and Software Engineer R-436968 needed US citizenship; others Senior/Lead. Nothing entry-level open.",
+ "confidence": "medium"
 }

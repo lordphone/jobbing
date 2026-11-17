@@ -1,6 +1,7 @@
 {
  "company": "Netsmart",
  "tier": 5,
+ "checked": "2026-11-17",
  "status": "open",
  "postings": [
   {
@@ -13,14 +14,14 @@
    "grad_window": "Dec 2026 / May 2027",
    "live_verified": "api",
    "level": "new-grad title",
-   "level_basis": "Title 'Dec.26/May 27 Grads'; Early Career Associate; bachelor's degree, no years",
+   "level_basis": "Title 'Dec.26/May 27 Grads'; Early Career; bachelor's degree, no years",
    "no_sponsorship": true
   }
  ],
  "dropped": [
   {
-   "url": "https://ntst.wd1.myworkdayjobs.com/careers/job/Overland-Park-KS/Software-Engineer--NET-Expereince-Onsite-Overland-Park--KS-_R015836",
-   "reason": "gone: jobs.py detail says CLOSED (Workday canApply=false) and the req is not on the board"
+   "url": "https://ntst.wd1.myworkdayjobs.com/careers/job/Great-River-NY/Software-Engineer-Programming-Knowledge--Onsite-Great-River--NY_R016025",
+   "reason": "gone: Workday API returns 403 permission denied for the req and it is not on the full board listing (2026-11-17)"
   }
  ],
  "last_cycle_opened": "2025-11-01",
@@ -29,8 +30,7 @@
  "no_sponsorship": false,
  "jobs_page": "https://ntst.wd1.myworkdayjobs.com/careers",
  "jobs_spec": "wd:ntst/wd1/careers",
- "evidence": "2026-11-10 Workday board (64) re-read: grad Software Engineer (Dec26/May27 Grads) live via API, no sponsorship. The .NET Software Engineer posting now reads CLOSED and is off the board, so dropped. Others senior, manager or non-SWE.",
- "confidence": "high",
- "checked": "2026-11-10",
- "slug": "netsmart"
+ "jobs_spec_basis": "saved board confirmed; full board read",
+ "evidence": "Workday full board (65) read 2026-11-17 via the site's own API: grad Software Engineer (Dec26/May27 Grads) R015658 live (canApply true), no visa sponsorship. Great River NY entry-level SWE R016025 now gone (403, off board). Summer 2027 internships excluded; others senior, manager, lead, India or non-SWE.",
+ "confidence": "high"
 }

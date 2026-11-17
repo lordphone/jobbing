@@ -1,17 +1,16 @@
 {
  "company": "Duke Energy",
  "tier": 5,
+ "checked": "2026-11-17",
  "status": "not_yet",
- "last_cycle_opened": "2026-02-02",
- "last_cycle_basis": "tracker: Data Engineer, Charlotte/Raleigh, first seen 2026-02-02 (Simplify); Associate IT Software Engineer first seen 2026-04-16",
- "jobs_page": "https://dukeenergy.wd1.myworkdayjobs.com/search",
- "jobs_spec": "wd:dukeenergy/wd1/search",
- "evidence": "Re-read 2026-11-10, no change from 2026-11-09 result. Workday full board (83) read 2026-11-09: no software roles. Engineer I/II postings are transmission design, nuclear fuels, safety analysis and electrical (nuclear engineering, not software); GIS Technologist is not software. Interns are Summer 2027 non-software.",
- "confidence": "medium",
- "checked": "2026-11-10",
  "postings": [],
  "dropped": [],
+ "last_cycle_opened": "2026-02-02",
+ "last_cycle_basis": "tracker: Data Engineer, Charlotte/Raleigh, first seen 2026-02-02 (Simplify); Associate IT Software Engineer first seen 2026-04-16",
  "excluded_reason": null,
  "no_sponsorship": false,
- "slug": "duke-energy"
+ "jobs_page": "https://dukeenergy.wd1.myworkdayjobs.com/search",
+ "jobs_spec": "wd:dukeenergy/wd1/search",
+ "evidence": "Workday full board (77) read 2026-11-17 via cxs API (jobs.py board got no response): no software roles. Engineer I/II postings are electrical, transmission, nuclear and safety analysis; only IT roles are Sr. IT Audit Consultant and Senior Business Analyst. Tracker saw entry IT roles in Feb and Apr 2026.",
+ "confidence": "medium"
 }

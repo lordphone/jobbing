@@ -1,31 +1,22 @@
 {
  "company": "Perseus Group",
  "tier": 5,
- "status": "open",
- "postings": [
-  {
-   "title": "Software Engineer I",
-   "url": "https://talentmanagementsolution.wd3.myworkdayjobs.com/perseus-careers/job/Sharon-Pennsylvania---USA/Software-Engineer-I_R54341",
-   "location": "Sharon, PA; Jacksonville, FL",
-   "opened": "on or before 2026-09-18",
-   "date_source": "tracker first seen 2026-09-18; workday postedOn 30+ days ago",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "new-grad title",
-   "level_basis": "Software Engineer I; 'ideal for recent graduates or early-career'; 0-3 years",
-   "no_sponsorship": false
-  }
- ],
- "last_cycle_opened": null,
+ "status": "closed",
+ "postings": [],
+ "last_cycle_opened": "2024-11-21",
  "last_cycle_basis": "no tracker history found",
  "jobs_page": "https://talentmanagementsolution.wd3.myworkdayjobs.com/en-US/perseus-careers",
  "jobs_spec": "wd:talentmanagementsolution/wd3/perseus-careers",
  "jobs_spec_basis": "csiperseus.com/careers 'Explore Jobs' links to this Workday portal",
- "evidence": "2026-11-09: Workday board (44, full) read. Software Engineer I (Sharon PA, Jacksonville FL) live via API, 'ideal for recent graduates', 0-3 yrs. Forward Deployed Engineer needs professional experience; others senior or non-engineering. A similar Remote USA SWE I opened 2024-11-21.",
- "confidence": "medium",
- "checked": "2026-11-09",
- "dropped": [],
+ "evidence": "Workday board (43, full) read in browser 2026-11-16. Software Engineer I R54341 (opened on or before 2026-09-18) stays off the board, so closed. Forward Deployed Engineer R55007 (2026-11-03) needs professional software engineering experience; Software Specialist is an older req.",
+ "confidence": "high",
+ "checked": "2026-11-16",
+ "dropped": [
+  {
+   "url": "https://talentmanagementsolution.wd3.myworkdayjobs.com/perseus-careers/job/Sharon-Pennsylvania---USA/Software-Engineer-I_R54341",
+   "reason": "gone: jobs.py detail says CLOSED (Workday req taken down) and it is absent from the full board (43)"
+  }
+ ],
  "excluded_reason": null,
  "no_sponsorship": false
 }

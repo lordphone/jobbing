@@ -1,30 +1,21 @@
 {
   "company": "GSK",
   "tier": 5,
-  "status": "open",
-  "postings": [
+  "status": "closed",
+  "postings": [],
+  "dropped": [
     {
-      "title": "Engineer I - Forward Deployed Engineer",
       "url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/Cambridge-300-Technology-Square/Engineer-I---Forward-Deployed-Engineer_450885",
-      "location": "Cambridge, MA; Philadelphia, PA; Durham, NC; London, UK",
-      "opened": "2026-11-06",
-      "date_source": "workday startDate",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "unlabeled",
-      "level_basis": "Title 'Engineer I'; basic qualification '1+ years of experience in full-stack software engineering, AI engineering, machine learning engineering'; US base from $95,700",
-      "no_sponsorship": false
+      "reason": "gone: not on the Workday board (800 listed) and its page returns not found, earlier browser read showed page does not exist"
     }
   ],
-  "dropped": [],
   "last_cycle_opened": null,
   "last_cycle_basis": "no SWE new-grad posting found; tracker history none",
   "excluded_reason": null,
   "no_sponsorship": false,
   "jobs_page": "https://gsk.wd5.myworkdayjobs.com/GSKCareers",
   "jobs_spec": "wd:gsk/wd5/GSKCareers",
-  "evidence": "Workday full board (884) read 2026-11-09. Engineer I FDE (1+ yrs) live, counted. Engineer II FDE needs 3+ yrs. AI/ML Engineer (SF/Seattle, posted 11-09) asks no years but reads as 'accomplished', $136K+, so left out as unclear.",
+  "evidence": "Workday board (800 read via API 2026-11-16): Engineer I FDE (450885) still gone, so closed. Engineer II FDE 450884 requires 3+ yrs. Only US software-like role is AI/ML Engineer 450418 (SF/Seattle, 2026-11-09), no years but wants an accomplished engineer with shipping record, left out as unclear. Site FDE needs 6+ yrs. US 2027 graduate programs are quality and manufacturing.",
   "confidence": "medium",
-  "checked": "2026-11-09"
+  "checked": "2026-11-16"
 }

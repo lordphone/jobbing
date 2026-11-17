@@ -9,6 +9,7 @@ Pick 2–4 courses per school. Reorder so JD-relevant courses come first. Do not
 - dates: Expected May 2027
 - start: January 2026 (for application forms; resume prints only the end date)
 - college: College of Engineering (for application forms)
+- field of study on forms: pick Software Engineering. If the list doesn't have it, pick Other and type "Software Engineering". If there is no Other, pick Computer Science (his rule, 2026-11-11)
 - coursework:
   - Machine Learning
   - Distributed Systems

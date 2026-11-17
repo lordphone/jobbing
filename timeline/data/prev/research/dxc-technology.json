@@ -8,14 +8,9 @@
  "excluded_reason": "us person / itar",
  "jobs_page": "https://dxctechnology.wd1.myworkdayjobs.com/dxcjobs",
  "jobs_spec": "wd:dxctechnology/wd1/dxcjobs",
- "evidence": "2026-11-09: Workday searched (software engineer 417, developer 788 hits; plain board listing is flaky). Only US entry-level SWE, Analyst I Software Engineering (CT, ITAR / US citizen), is gone. Remaining US dev roles are 5+ yrs, mainframe 6+ yrs, or Sr Analyst I needing US citizen and 5+ yrs. 2027 grad programs are Australia.",
+ "evidence": "2026-11-16 Workday searches (graduate, junior, entry level, analyst, associate, software) read; Workday partly rate-limited. 2027 Graduate Programs are Australia/NZ only. US software roles are Mainframe Software Engineering (6+ yrs, ITAR/US citizenship proof) and Manager level. Closed stands; earlier Analyst I Software Engineering (CT, ITAR) is gone.",
  "confidence": "medium",
- "checked": "2026-11-09",
- "dropped": [
-  {
-   "url": "https://dxctechnology.wd1.myworkdayjobs.com/dxcjobs/job/USA---CT---ANY-CITY/Analyst-I-Software-Engineering_51586935",
-   "reason": "gone: browser page shows 'The page you are looking for doesn't exist' and it is not on the Workday board on 2026-11-06 (earlier today it required ITAR compliance and US citizenship)"
-  }
- ],
+ "checked": "2026-11-16",
+ "dropped": [],
  "no_sponsorship": false
 }

@@ -1,17 +1,30 @@
 {
- "company": "Morningstar",
- "tier": 5,
- "checked": "2026-11-10",
- "status": "not_yet",
- "postings": [],
- "dropped": [],
- "last_cycle_opened": "2025-12-01",
- "last_cycle_basis": "jobs.py history: Associate Software Engineer, Chicago, first seen 2025-12-01",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://morningstar.wd5.myworkdayjobs.com/Morningstar",
- "jobs_spec": "wd:morningstar/wd5/Morningstar",
- "confidence": "high",
- "jobs_spec_basis": "saved board confirmed; wd:morningstar full coverage",
- "evidence": "Workday full board (184) read 2026-11-10: no US or Toronto entry SWE. US/Toronto software roles are Senior/Lead/Manager; MDP posted is Credit Analyst track (Toronto). Prior MDP SWE (2026 grads) is gone. Software Engineer roles are India."
+  "company": "Morningstar",
+  "tier": 5,
+  "status": "open",
+  "postings": [
+    {
+      "title": "Software Engineer -Data Processing Backend",
+      "url": "https://morningstar.wd5.myworkdayjobs.com/Morningstar/job/Toronto/Software-Engineer--Data-Processing-Backend_REQ-059027",
+      "location": "Toronto, ON",
+      "opened": "2026-11-16",
+      "date_source": "workday postedOn (Posted Today; startDate 2026-11-16)",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "requires '2+ years of professional software development experience'; no level in title, no leading or mentoring duties",
+      "no_sponsorship": false
+    }
+  ],
+  "dropped": [],
+  "last_cycle_opened": "2025-12-01",
+  "last_cycle_basis": "jobs.py history: Associate Software Engineer, Chicago, first seen 2025-12-01",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://morningstar.wd5.myworkdayjobs.com/Morningstar",
+  "jobs_spec": "wd:morningstar/wd5/Morningstar",
+  "evidence": "Workday board (196) listed in full 2026-11-17 via API: Toronto Software Engineer (2+ yrs, posted 2026-11-16, canApply) still live and counted as unlabeled, borderline. Other software roles are Senior, Lead, Manager or India. No US entry-level SWE.",
+  "confidence": "medium",
+  "checked": "2026-11-17"
 }

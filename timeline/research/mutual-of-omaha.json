@@ -1,21 +1,21 @@
 {
  "company": "Mutual of Omaha",
  "tier": 5,
- "checked": "2026-11-10",
- "status": "closed",
+ "checked": "2026-11-17",
  "postings": [],
  "dropped": [
   {
    "url": "https://www.mutualofomaha.com/careers/jobs/detail/505274",
-   "reason": "gone: browser 2026-11-09 page says \"That job doesn't exist\" and it is absent from the search list"
+   "reason": "gone: 2026-11-11 page says \"That job doesn't exist\" and it is absent from the search list"
   }
  ],
  "last_cycle_opened": null,
  "last_cycle_basis": "",
  "excluded_reason": null,
  "no_sponsorship": true,
+ "status": "closed",
  "jobs_page": "https://www.mutualofomaha.com/careers/jobs/search",
  "jobs_spec": null,
- "evidence": "Browser 2026-11-10: 505274 Engineer I/II still gone. New Full Stack Engineer 505387 (remote) requires 5+ years, so not entry-level. Other engineering roles are senior or director. No entry SWE open.",
+ "evidence": "Search pages 1-7 read over HTTP 2026-11-17. Engineer I/II 505274 still gone. Full Stack Engineers need 4-7+ yrs, AWS platform roles 5-8+ yrs. Financial Data Products Developer 505228 is a BI/data role for an experienced hire, not SWE. All say no sponsorship. No entry SWE open.",
  "confidence": "medium"
 }

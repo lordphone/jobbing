@@ -1,17 +1,17 @@
 {
-  "company": "Dyson",
-  "tier": 5,
-  "checked": "2026-11-09",
+  "checked": "2026-11-16",
   "postings": [],
   "dropped": [],
   "excluded_reason": null,
   "no_sponsorship": false,
   "last_cycle_opened": null,
   "last_cycle_basis": "no dated source found",
+  "company": "Dyson",
+  "tier": 5,
+  "status": "no_program_found",
   "jobs_page": "https://careers.dyson.com/en-gb/search-results/?countries=1440",
   "jobs_spec": null,
-  "status": "no_program_found",
-  "evidence": "2026-11-09: read careers.dyson.com full US list in browser (23 jobs): service technicians, account managers, finance, tax, rewards, customs, Reliability Engineer (hardware). No software or entry-level SWE roles; no early-career program found.",
-  "confidence": "high",
-  "jobs_spec_basis": "No API board; careers.dyson.com is Dyson's own Phenom site, read in browser."
+  "jobs_spec_basis": "No API board; careers.dyson.com is Dyson's own Phenom site (Cloudflare blocks scripts), read in browser.",
+  "evidence": "careers.dyson.com US list (18 jobs) read in browser 2026-11-16: page 1 is stylist and service technician roles; page 2 read 2026-11-12 held account managers, finance, tax, treasury, Reliability Engineer (hardware). No software or entry-level SWE role.",
+  "confidence": "medium"
 }

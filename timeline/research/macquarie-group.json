@@ -1,16 +1,16 @@
 {
   "company": "Macquarie Group",
   "tier": 5,
-  "checked": "2026-11-10",
+  "checked": "2026-11-17",
   "status": "not_yet",
+  "postings": [],
+  "dropped": [],
   "last_cycle_opened": "2024-09-08",
   "last_cycle_basis": "tracker first seen: New Grad: Software Engineer, New York (jobs.py history); two cycles ago",
+  "excluded_reason": null,
+  "no_sponsorship": false,
   "jobs_page": "https://recruitment.macquarie.com/en_US/careers/SearchJobs/",
   "jobs_spec": null,
-  "evidence": "Avature, no API. Keyword searches (software engineer, developer, full stack, python, java, data engineer, graduate, new grad) read 2026-11-10: US software roles are Houston Software Engineer 24755 (Mid-level, Mid-senior, strong Java/Python experience) and Full Stack Developer 24856/24857, no entry label. Only 2027 Technology Summer Internship. Not counted; full list not paged.",
-  "confidence": "medium",
-  "dropped": [],
-  "postings": [],
-  "excluded_reason": null,
-  "no_sponsorship": false
+  "evidence": "Avature SearchJobs (573 roles, every page) read over HTTP 2026-11-17 with office locations. US tech roles (Houston Full Stack, Software Engineer, Data Platform, Platform Engineer) are labeled Mid-level or Mid-senior. 2027 Technology Summer Internship (Houston) is an internship. Junior tech roles are outside US/Canada. 2027 Financial Management Graduate Program (Jacksonville) is finance.",
+  "confidence": "medium"
 }

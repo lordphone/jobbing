@@ -1,31 +1,44 @@
 {
- "company": "X",
- "tier": 4,
- "status": "open",
- "postings": [
-  {
-   "title": "Software Engineer, Ads Product",
-   "url": "https://job-boards.greenhouse.io/xai/jobs/5152408007",
-   "location": "Palo Alto, CA",
-   "opened": "2026-06-01",
-   "date_source": "greenhouse first_published",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "unlabeled",
-   "level_basis": "'early-career engineers can take on real ownership'; requires 1+ years incl. internships/projects; $140,000-$225,000",
-   "no_sponsorship": false
-  }
- ],
- "last_cycle_opened": null,
- "last_cycle_basis": "none found; no new-grad-labeled SWE posting on the xAI/X Greenhouse board in tracker history",
- "jobs_page": "https://job-boards.greenhouse.io/xai",
- "jobs_spec": "gh:xai",
- "evidence": "gh:xai full board (297) screened 2026-11-10. Ads Product SWE (Palo Alto) live, early-career wording, 1+ yrs incl. projects. Not counted: Kernels/Linux Kernel/Training-Inference C++ (specialist), Grok/Imagine/Voice Product, Network C++ (2+ yrs professional), Data Eng/Data Center 3+.",
- "confidence": "medium",
- "checked": "2026-11-10",
- "dropped": [],
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_spec_basis": "saved gh:xai board is the careers page board; read in full"
+  "company": "X",
+  "tier": 4,
+  "status": "open",
+  "postings": [
+    {
+      "title": "Software Engineer, Ads Product",
+      "url": "https://job-boards.greenhouse.io/xai/jobs/5152408007",
+      "location": "Palo Alto, CA",
+      "opened": "2026-06-01",
+      "date_source": "greenhouse first_published",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "'early-career engineers can take on real ownership'; requires 1+ years incl. internships/projects; $140,000-$225,000",
+      "no_sponsorship": false
+    },
+    {
+      "title": "Software Engineer, Safety",
+      "url": "https://job-boards.greenhouse.io/xai/jobs/5297316007",
+      "location": "Palo Alto, CA",
+      "opened": "2026-11-16",
+      "date_source": "greenhouse first_published",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "Full Stack SWE; basic qualifications are only a bachelor or master in CS, no years asked; $140,000-$225,000",
+      "no_sponsorship": false
+    }
+  ],
+  "last_cycle_opened": null,
+  "last_cycle_basis": "none found; no new-grad-labeled SWE posting on the xAI/X Greenhouse board in tracker history",
+  "jobs_page": "https://job-boards.greenhouse.io/xai",
+  "jobs_spec": "gh:xai",
+  "evidence": "gh:xai full board (301) re-read and screened 2026-11-17. Ads Product SWE still live (1+ yrs incl. projects, early-career wording). New Safety full-stack SWE (2026-11-16) asks only a CS degree, added as unlabeled. Not counted: Ads Serving/Consumer Subscriptions/Grok/Voice (2+ yrs), Super Intelligence (2+ yrs C++/Rust), Data Eng/Evals (3+).",
+  "confidence": "medium",
+  "checked": "2026-11-17",
+  "dropped": [],
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_spec_basis": "saved gh:xai board is the careers page board; read in full"
 }

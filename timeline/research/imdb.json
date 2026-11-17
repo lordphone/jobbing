@@ -1,16 +1,17 @@
 {
- "status": "no_program_found",
- "last_cycle_opened": null,
- "last_cycle_basis": "no tracker history found",
- "evidence": "Re-read 2026-11-10 first-party board in full. amazon.jobs search for IMDb 2026-11-09 (41 US-filtered hits): only SDE II Engagement and Growth Tech (Seattle) and Senior SDE Discovery Services (Santa Monica) in engineering; no IMDb entry-level SDE. Generic Amazon early-career SDE roles are not IMDb-specific.",
- "confidence": "medium",
  "company": "IMDb",
  "tier": 4,
- "checked": "2026-11-10",
+ "checked": "2026-11-17",
+ "status": "no_program_found",
  "postings": [],
  "dropped": [],
+ "last_cycle_opened": null,
+ "last_cycle_basis": "no tracker history found",
  "excluded_reason": null,
  "no_sponsorship": false,
  "jobs_page": "https://www.amazon.jobs",
- "jobs_spec": "amazon:"
+ "jobs_spec": "amazon:",
+ "jobs_spec_basis": "saved amazon: spec confirmed: IMDb roles are posted on amazon.jobs under IMDb.com, Inc.",
+ "evidence": "amazon.jobs search.json for IMDb software / engineer read 2026-11-17 (US/Canada): only IMDb SWE role is Senior SDE Discovery Services (Santa Monica); SDE II Engagement and Growth Tech no longer listed. No entry-level IMDb SDE. Amazon-wide SDE Early Career 2027 posts are Amazon, not IMDb.",
+ "confidence": "high"
 }

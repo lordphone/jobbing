@@ -1,21 +1,22 @@
 {
- "company": "Genesys",
- "tier": 5,
- "checked": "2026-11-09",
- "status": "closed",
- "postings": [],
- "dropped": [
-  {
-   "url": "https://genesys.wd1.myworkdayjobs.com/Genesys/job/Toronto-Flexible/Associate-Software-Developer_JR112811",
-   "reason": "gone: browser page shows 'The page you are looking for doesn't exist'; not on full Workday board (199) 2026-11-09"
-  }
- ],
- "last_cycle_opened": null,
- "last_cycle_basis": "no tracker history",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://genesys.wd1.myworkdayjobs.com/Genesys",
- "jobs_spec": "wd:genesys/wd1/Genesys",
- "evidence": "Workday full board (199) read 2026-11-09. Associate Software Developer (Toronto, opened 2026-11-06) is gone: page not found in browser and not on board; no repost seen. Other entry SWE roles are Galway, Ireland, India only; US/Canada roles senior.",
- "confidence": "high"
+  "company": "Genesys",
+  "tier": 5,
+  "checked": "2026-11-16",
+  "status": "closed",
+  "postings": [],
+  "dropped": [
+    {
+      "url": "https://genesys.wd1.myworkdayjobs.com/Genesys/job/Toronto-Flexible/Associate-Software-Developer_JR112811",
+      "reason": "gone: jobs.py detail says CLOSED (Workday canApply false), not on the board; no repost seen"
+    }
+  ],
+  "last_cycle_opened": null,
+  "last_cycle_basis": "no tracker history",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://genesys.wd1.myworkdayjobs.com/Genesys",
+  "jobs_spec": "wd:genesys/wd1/Genesys",
+  "jobs_spec_basis": "saved board confirmed: Workday board lists 205 via direct API",
+  "evidence": "Workday full board (205) read 2026-11-16 via API. Toronto Associate Software Developer (JR112811, tracker first seen 2026-11-05) is gone: not on board, API returns 403. Other entry SWE roles are Galway, India or France only. US Experience Acceleration Developer is a senior-sounding demo platform role, not counted.",
+  "confidence": "high"
 }

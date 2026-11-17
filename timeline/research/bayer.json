@@ -1,16 +1,17 @@
 {
  "company": "Bayer",
  "tier": 5,
- "status": "no_program_found",
- "last_cycle_opened": null,
- "last_cycle_basis": "no tracker history",
- "jobs_page": "https://talent.bayer.com/careers?domain=bayer.com",
- "jobs_spec": null,
- "evidence": "talent.bayer.com returned HTTP 403 (CDN block) on every request 2026-11-10, so not re-read; the 2026-11-09 browser read of its jobs API (US and Canada) found only co-ops and a Head of ML Research. No entry-level SWE then; status kept.",
- "confidence": "low",
- "checked": "2026-11-10",
+ "checked": "2026-11-17",
+ "status": "unknown",
  "postings": [],
  "dropped": [],
+ "last_cycle_opened": null,
+ "last_cycle_basis": "none found",
  "excluded_reason": null,
- "no_sponsorship": false
+ "no_sponsorship": false,
+ "jobs_page": "https://talent.bayer.com/careers?domain=bayer.com",
+ "jobs_spec": null,
+ "jobs_spec_basis": "careers page job search links to talent.bayer.com Eightfold; jobs API reachable but 0 jobs today, no spec",
+ "evidence": "talent.bayer.com (Eightfold) returned 0 jobs for every query on 2026-11-17, including the unfiltered list, and a posting URL gave 404, so the board looks down or empty today. 2026-11-16 read found 43 hits and only co-ops, interns and non-software roles. Web search shows Engineer II (Digital Farming, 2+ yrs, II level) not counted. Retry.",
+ "confidence": "low"
 }

@@ -1,7 +1,7 @@
 {
   "company": "Saab",
   "tier": 5,
-  "checked": "2026-11-09",
+  "checked": "2026-11-16",
   "status": "excluded",
   "postings": [],
   "dropped": [],
@@ -11,6 +11,7 @@
   "no_sponsorship": false,
   "jobs_page": "https://saabusa.wd1.myworkdayjobs.com/saab_careers",
   "jobs_spec": "wd:saabusa/wd1/saab_careers",
-  "evidence": "Workday full board (98) read 2026-11-09. Associate Software Engineer R-03377-1 (East Syracuse NY) says 'Citizenship Requirements: Must be a U.S. citizen'; Software Engineer R-03210-1 is citizen or permanent resident. No other entry SWE.",
-  "confidence": "high"
+  "evidence": "Workday full board (103) read 2026-11-16 via the CXS API (jobs.py was rate-limited). Associate Software Engineer R-03377-1 (East Syracuse NY, opened 2026-10-30, ends 2027-01-30, live) says 'Citizenship Requirements: Must be a U.S. citizen'. Software Engineer R-03210-1 is not entry-level. No other entry SWE.",
+  "confidence": "high",
+  "jobs_spec_basis": "saved board unflagged; confirmed via Workday CXS API"
 }

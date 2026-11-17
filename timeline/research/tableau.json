@@ -1,48 +1,44 @@
 {
-  "checked": "2026-11-10",
+  "company": "Tableau",
+  "tier": 4,
+  "checked": "2026-11-17",
+  "status": "open",
   "postings": [
     {
       "title": "Software Engineering AMTS (College Grad)",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Software-Engineering-AMTS--College-Grad-_JR355250-1",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Software-Engineering-AMTS--College-Grad-_JR368047-1",
       "location": "San Francisco, CA; Palo Alto, CA; New York, NY; Seattle, WA; Bellevue, WA; Dallas, TX; Indianapolis, IN",
       "opened": "2026-08-05",
-      "date_source": "tracker first seen 2026-08-05; workday reposted (startDate 2026-10-14)",
+      "date_source": "tracker first seen 2026-08-05 for earlier req JR355250; reposted 2026-11-11 as JR368047",
       "deadline": null,
       "grad_window": null,
       "live_verified": "api",
       "level": "new-grad title",
-      "level_basis": null,
+      "level_basis": "College Grad AMTS; 'looking for the best and brightest college graduates'",
       "no_sponsorship": false
     },
     {
       "title": "AI Labs Rotational Fellowship, Emerging Talent",
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/AI-Labs-Rotational-Fellowship--Emerging-Talent_JR367643-1",
       "location": "San Francisco, CA; Seattle, WA; New York, NY",
-      "opened": "2026-10-16",
-      "date_source": "workday startDate of old req JR363678; reposted 2026-11-10 as JR367643",
+      "opened": "2026-11-12",
+      "date_source": "workday postedOn (Posted Today)",
       "deadline": null,
-      "grad_window": null,
+      "grad_window": "Cohort start July 6, 2027",
       "live_verified": "api",
       "level": "new-grad title",
-      "level_basis": "Emerging Talent program for interns and new graduates; asks up to 2 years of internship or professional experience; $114,400-$147,000",
+      "level_basis": "Emerging Talent fellowship; Futureforce university recruiting, category Software Engineering, up to 2 years experience",
       "no_sponsorship": false
     }
   ],
-  "dropped": [
-    {
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/AI-Labs-Rotational-Fellowship--Emerging-Talent_JR363678-1",
-      "reason": "reposted: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/AI-Labs-Rotational-Fellowship--Emerging-Talent_JR367643-1"
-    }
-  ],
-  "excluded_reason": null,
-  "no_sponsorship": false,
+  "dropped": [],
   "last_cycle_opened": "2025-08-12",
   "last_cycle_basis": "Salesforce Software Engineering AMTS New Grad, tracker first seen 2025-08-12 (jobs.py history salesforce)",
-  "company": "Tableau",
-  "tier": 4,
-  "status": "open",
+  "excluded_reason": null,
+  "no_sponsorship": false,
   "jobs_page": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site",
   "jobs_spec": "wd:salesforce/wd12/External_Career_Site",
-  "evidence": "Salesforce Workday (1567, full) read 2026-11-10: AMTS College Grad JR355250 (7 US cities) live via API. AI Labs Rotational Fellowship JR363678 closed, reposted as JR367643 (no deadline now). Reposted from JR363678. No Tableau-specific entry SWE.",
-  "confidence": "medium"
+  "evidence": "Salesforce Workday CXS API 2026-11-17: AMTS College Grad JR368047 (7 US cities, canApply, start Nov 2026-Apr 2027) and AI Labs Rotational Fellowship JR367643 (July 2027 cohort) both live. Tableau posts under Salesforce. Same as prior run.",
+  "confidence": "high",
+  "jobs_spec_basis": "saved board confirmed; Tableau posts under Salesforce Workday"
 }

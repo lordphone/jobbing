@@ -1,17 +1,17 @@
 {
+ "postings": [],
+ "dropped": [],
+ "last_cycle_opened": null,
+ "last_cycle_basis": "none found",
+ "excluded_reason": null,
+ "no_sponsorship": false,
+ "checked": "2026-11-17",
  "company": "REI",
  "tier": 5,
  "status": "no_program_found",
- "last_cycle_opened": null,
- "last_cycle_basis": "no this-cycle or last-cycle new-grad posting found",
  "jobs_page": "https://www.rei.jobs/jobs/categories/Information%20Technology",
  "jobs_spec": null,
- "jobs_spec_basis": "rei.jobs Jibe API at www.rei.jobs/api/jobs; no jobs.py spec supported",
- "evidence": "2026-11-10: rei.jobs Jibe API read in full (191 jobs). Tech roles are Senior Detection Engineer, ITAM Operations Lead, Enterprise Architect Data & AI, Apparel Test Engineer; rest are retail, DC and corporate non-engineering. No entry-level SWE.",
- "confidence": "high",
- "checked": "2026-11-10",
- "postings": [],
- "dropped": [],
- "excluded_reason": null,
- "no_sponsorship": false
+ "jobs_spec_basis": "rei.jobs Jibe API read over HTTP; all 174 postings",
+ "evidence": "rei.jobs Jibe API read 2026-11-17 (all 172 postings): only tech roles are Senior Detection Engineer, ITAM Operations Lead, Apparel Test Engineer, Manager Logistics Data & Analytics; the rest are retail, DC and corporate. No entry SWE.",
+ "confidence": "high"
 }

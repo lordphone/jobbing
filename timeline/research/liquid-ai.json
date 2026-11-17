@@ -1,16 +1,30 @@
 {
   "company": "Liquid AI",
   "tier": 3,
-  "status": "no_program_found",
+  "status": "open",
+  "postings": [
+    {
+      "title": "Member of Technical Staff - Research Engineer, Omni",
+      "url": "https://jobs.ashbyhq.com/liquid-ai/d3522c8d-a2ec-498e-b8d7-02fdf5211f2c",
+      "location": "Boston, MA",
+      "opened": "2026-11-11",
+      "date_source": "ashby publishedAt",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "'We are open on level: experienced engineers and strong early-career candidates are both considered'; no years required",
+      "no_sponsorship": false
+    }
+  ],
   "last_cycle_opened": "2025-10-28",
-  "last_cycle_basis": "tracker history only a comms MTS role (2025-10)",
+  "last_cycle_basis": "tracker first seen 2025-10-28 (Liquid AI MTS posting)",
   "jobs_page": "https://jobs.ashbyhq.com/liquid-ai",
   "jobs_spec": "ashby:liquid-ai",
-  "evidence": "2026-11-10: Ashby full board (25) read, 13 MTS postings checked via API text incl. new Evaluations, Pre-Training Data and RecSys: no years or entry label, all ask end-to-end ownership or hands-on depth. None judged entry-level, no new-grad program.",
+  "evidence": "Ashby full board (27) read 2026-11-12, 14 MTS postings screened via API text. Only Omni Research Engineer (Boston, published 2026-11-11) says early-career candidates are considered with no years required; other MTS roles state no level, left out. Borderline: duties include owning inference and deployment.",
   "confidence": "medium",
-  "postings": [],
   "dropped": [],
-  "no_sponsorship": false,
+  "checked": "2026-11-12",
   "excluded_reason": null,
-  "checked": "2026-11-10"
+  "no_sponsorship": false
 }

@@ -1,7 +1,7 @@
 {
  "company": "Principal Financial Group",
  "tier": 5,
- "status": "closed",
+ "checked": "2026-11-17",
  "postings": [],
  "dropped": [
   {
@@ -15,7 +15,8 @@
  "no_sponsorship": true,
  "jobs_page": "https://careers.principal.com/careers-home/jobs",
  "jobs_spec": null,
- "evidence": "careers.principal.com jobs API read in full 2026-11-10 (152 jobs): Software Engineer I req 53906 (Des Moines, posted 2026-10-29) still absent from the list, so closed. Other US SWE roles are Sr/Lead; Quantitative Developer (ML & AI) 52604 needs master+2 yrs or bachelor+8 yrs with production ML ownership, left out. No immigration sponsorship.",
+ "status": "closed",
+ "evidence": "careers.principal.com jobs API read in full 2026-11-17 (146 jobs): Software Engineer I req 53906 (Des Moines, posted 2026-10-29) still absent, endpoint 404, so closed. Other US SWE roles are Sr; Quantitative Developer (ML & AI) 52604 needs master+2 yrs or bachelor+8, left out. No sponsorship.",
  "confidence": "high",
- "checked": "2026-11-10"
+ "jobs_spec_basis": "No API spec; careers.principal.com/api/jobs lists all jobs (146 read)."
 }

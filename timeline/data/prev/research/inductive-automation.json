@@ -1,31 +1,31 @@
 {
- "company": "Inductive Automation",
- "tier": 5,
- "status": "open",
- "postings": [
-  {
-   "title": "Software Engineer I",
-   "url": "https://jobs.ashbyhq.com/inductive-automation-llc/5413d62b-1f0c-4592-9ce6-b6f261674ecb",
-   "location": "Folsom, CA",
-   "opened": "2026-08-27",
-   "date_source": "ashby publishedDate",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "unlabeled",
-   "level_basis": "Requirements: bachelor's in CS or 1 year of industry experience; works under the guidance of the Senior Development team; $95K-$105K",
-   "no_sponsorship": true
-  }
- ],
- "last_cycle_opened": "2025-12-12",
- "last_cycle_basis": "jobs.py history: Software Engineer 1, Folsom CA, first seen 2025-12-12",
- "no_sponsorship": true,
- "jobs_page": "https://jobs.ashbyhq.com/inductive-automation-llc",
- "jobs_spec": "ashby:inductive-automation-llc",
- "jobs_spec_basis": "inductiveautomation.com/careers job links go to jobs.ashbyhq.com/inductive-automation-llc",
- "evidence": "Ashby board (13) 2026-11-09 does not list Software Engineer I, but the Ashby posting query still returns it with full description (isListed=false, published 2026-08-27, no sponsorship). Unlisted, so medium. Software Solutions Engineer I (Columbia MD, 2026-10-30) is support-type, left out; other engineering is Senior.",
- "confidence": "medium",
- "checked": "2026-11-09",
- "dropped": [],
- "excluded_reason": null
+  "company": "Inductive Automation",
+  "tier": 5,
+  "status": "open",
+  "postings": [
+    {
+      "title": "Software Engineer I",
+      "url": "https://jobs.ashbyhq.com/inductive-automation-llc/5413d62b-1f0c-4592-9ce6-b6f261674ecb",
+      "location": "Folsom, CA",
+      "opened": "2026-08-27",
+      "date_source": "ashby publishedDate",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "browser",
+      "level": "unlabeled",
+      "level_basis": "Requirements: bachelor's in CS or 1 year of industry experience; works under the guidance of the Senior Development team; $95K-$105K",
+      "no_sponsorship": true
+    }
+  ],
+  "last_cycle_opened": "2025-12-12",
+  "last_cycle_basis": "jobs.py history: Software Engineer 1, Folsom CA, first seen 2025-12-12",
+  "no_sponsorship": true,
+  "jobs_page": "https://jobs.ashbyhq.com/inductive-automation-llc",
+  "jobs_spec": "ashby:inductive-automation-llc",
+  "jobs_spec_basis": "inductiveautomation.com/careers job links go to jobs.ashbyhq.com/inductive-automation-llc",
+  "evidence": "Ashby API board (12, full) read 2026-11-16 does not list Software Engineer I, but its page opened in browser shows full description and Apply tab (unlisted, published 2026-08-27, no sponsorship). Software Solutions Engineer I (Columbia MD) is support-type, left out; other engineering is Senior.",
+  "confidence": "medium",
+  "checked": "2026-11-16",
+  "dropped": [],
+  "excluded_reason": null
 }

@@ -1,7 +1,5 @@
 {
- "company": "Bank of America",
- "tier": 5,
- "status": "open",
+ "checked": "2026-11-16",
  "postings": [
   {
    "title": "AI Engineer - Data Scientist I",
@@ -11,7 +9,7 @@
    "date_source": "workday startDate",
    "deadline": null,
    "grad_window": null,
-   "live_verified": "api",
+   "live_verified": "browser",
    "level": "unlabeled",
    "level_basis": "Title level I; requires 'Minimum 2 years of experience developing production-quality software, machine learning systems, or AI-powered applications'",
    "no_sponsorship": false
@@ -20,11 +18,14 @@
  "dropped": [],
  "last_cycle_opened": "2025-11-20",
  "last_cycle_basis": "tracker history: 'Software Engineer I' postings (Year Up) first seen 2025-11-20 across NYC/Plano/Charlotte (2024 cycle: New Grad SWE I 2024-08-25)",
+ "excluded_reason": null,
+ "no_sponsorship": false,
+ "company": "Bank of America",
+ "tier": 5,
+ "status": "open",
  "jobs_page": "https://ghr.wd1.myworkdayjobs.com/us-emplsv",
  "jobs_spec": "wd:ghr/wd1/us-emplsv",
- "evidence": "Workday us-emplsv searched board (2042 listed, 3031 total) read 2026-11-09. AI Engineer - Data Scientist I (2 yrs min) still live via API, kept. Other engineer roles need 5-8+ yrs. No labeled new-grad SWE.",
- "confidence": "medium",
- "checked": "2026-11-09",
- "excluded_reason": null,
- "no_sponsorship": false
+ "jobs_spec_basis": "saved board confirmed; searched-not-full Workday board, 482 listed of 3052 on 2026-11-12",
+ "evidence": "Workday us-emplsv searched in browser 2026-11-16 (14 keyword searches, 3000+ board not full; python API got 429). AI Engineer - Data Scientist I (level I, 2 yrs min) still live, canApply true, kept. Other developer/engineer roles ask 5+ to 10+ yrs; Data Scientist I asks 8+. No labeled new-grad SWE.",
+ "confidence": "medium"
 }

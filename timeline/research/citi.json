@@ -1,6 +1,7 @@
 {
  "company": "Citi",
  "tier": 5,
+ "checked": "2026-11-17",
  "status": "open",
  "postings": [
   {
@@ -10,7 +11,7 @@
    "opened": "2026-10-23",
    "date_source": "workday startDate",
    "deadline": null,
-   "grad_window": "Dec 2026 – Jun 2027",
+   "grad_window": "Dec 2026 \u2013 Jun 2027",
    "live_verified": "api",
    "level": "new-grad title",
    "level_basis": "Full-Time Analyst 2027 program; 'Graduation between Dec 2026 and June 2027'",
@@ -23,7 +24,7 @@
    "opened": "2026-10-23",
    "date_source": "workday startDate",
    "deadline": null,
-   "grad_window": "Dec 2026 – Jun 2027",
+   "grad_window": "Dec 2026 \u2013 Jun 2027",
    "live_verified": "api",
    "level": "new-grad title",
    "level_basis": "Full-Time Analyst 2027 program; 'Graduation between Dec 2026 and June 2027'",
@@ -36,7 +37,7 @@
    "opened": "2026-10-23",
    "date_source": "workday startDate",
    "deadline": null,
-   "grad_window": "Dec 2026 – Jun 2027",
+   "grad_window": "Dec 2026 \u2013 Jun 2027",
    "live_verified": "api",
    "level": "new-grad title",
    "level_basis": "Full-Time Analyst 2027 program; 'Graduation between Dec 2026 and June 2027'",
@@ -49,7 +50,7 @@
    "opened": "2026-10-23",
    "date_source": "workday startDate",
    "deadline": null,
-   "grad_window": "Dec 2026 – Jun 2027",
+   "grad_window": "Dec 2026 \u2013 Jun 2027",
    "live_verified": "api",
    "level": "new-grad title",
    "level_basis": "Full-Time Analyst 2027 program; 'Graduation between Dec 2026 and June 2027'",
@@ -62,23 +63,23 @@
    "opened": "2026-10-23",
    "date_source": "workday startDate",
    "deadline": null,
-   "grad_window": "Dec 2026 – Jun 2027",
+   "grad_window": "Dec 2026 \u2013 Jun 2027",
    "live_verified": "api",
    "level": "new-grad title",
    "level_basis": "Full-Time Analyst 2027 program; 'Graduation between Dec 2026 and June 2027'",
    "no_sponsorship": false
   },
   {
-   "title": "Junior Application Developer",
-   "url": "https://citi.wd5.myworkdayjobs.com/2/job/Tampa-Florida-United-States/Junior-Application-Developer_261003010",
-   "location": "Tampa, FL",
-   "opened": "2026-10-29",
+   "title": "Junior Developer",
+   "url": "https://citi.wd5.myworkdayjobs.com/2/job/Mississauga-Ontario-Canada/Junior-Developer_261007699-1",
+   "location": "Mississauga, ON, Canada (Greater Toronto Area)",
+   "opened": "2026-11-13",
    "date_source": "workday startDate",
    "deadline": null,
    "grad_window": null,
    "live_verified": "api",
    "level": "new-grad title",
-   "level_basis": "Junior in title; salary $76,560",
+   "level_basis": "Junior in title; requires 1+ years of software development; salary to $110,680",
    "no_sponsorship": false
   }
  ],
@@ -89,8 +90,7 @@
  "no_sponsorship": false,
  "jobs_page": "https://citi.wd5.myworkdayjobs.com/2",
  "jobs_spec": "wd:citi/wd5/2",
- "evidence": "2026-11-10 Workday full board (1480) re-read: five 2027 Technology App Dev Full-Time Analyst postings (NY/NJ, Jacksonville, Irving, Tampa, Mississauga) plus Junior Application Developer Tampa still live via API detail. US ones need authorization without sponsorship.",
- "confidence": "high",
- "checked": "2026-11-10",
- "jobs_spec_basis": "saved board confirmed; wd:citi lists 240, full coverage, careers links go there"
+ "jobs_spec_basis": "saved board confirmed; careers links go there; jobs.py had network errors so queried Workday cxs API directly",
+ "evidence": "2026-11-17 Workday CXS search in browser: five 2027 Technology Application Development Full-Time Analyst postings (NY/NJ, Jacksonville, Irving, Tampa, Mississauga) and Junior Developer Mississauga all listed live. Production Support and Cyber Security analyst roles not counted. Junior Application Developer Tampa still gone.",
+ "confidence": "high"
 }

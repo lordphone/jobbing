@@ -1,17 +1,17 @@
 {
  "company": "JLL (Jones Lang LaSalle)",
  "tier": 5,
+ "checked": "2026-11-16",
  "status": "no_program_found",
+ "postings": [],
+ "dropped": [],
  "last_cycle_opened": null,
- "last_cycle_basis": "none found; no tracker history",
+ "last_cycle_basis": "no last-cycle new-grad SWE posting found",
+ "excluded_reason": null,
+ "no_sponsorship": false,
  "jobs_page": "https://jll.wd1.myworkdayjobs.com/jllcareers",
  "jobs_spec": "wd:jll/wd1/jllcareers",
- "jobs_spec_basis": "saved board confirmed; Workday jllcareers carries JLL postings, lists 2000 and is slow",
- "evidence": "Workday board (2000, full coverage) read 2026-11-09 plus CXS searches (software engineer, graduate, entry level developer). Only US software role is Staff Software Engineer (Chicago); entry-labeled roles are trade apprentices or non-US. No entry SWE.",
- "confidence": "high",
- "checked": "2026-11-09",
- "dropped": [],
- "postings": [],
- "excluded_reason": null,
- "no_sponsorship": false
+ "jobs_spec_basis": "saved wd:jll board lists only 20 of ~2000 jobs in board API, so searched with Workday keyword queries",
+ "evidence": "Workday keyword searches 2026-11-16 (software engineer, developer, data engineer, graduate, machine learning; board has no full-list API access, fuzzy search): software roles are in Bengaluru and Mexico (Software Engineer 2, Staff Software Engineer, Senior Enterprise Collaboration Developer); US roles are facilities, project management, 2027 internships and senior product. No US entry-level SWE.",
+ "confidence": "medium"
 }

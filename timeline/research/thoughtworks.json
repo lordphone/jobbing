@@ -1,25 +1,40 @@
 {
- "checked": "2026-11-10",
- "postings": [],
+ "company": "Thoughtworks",
+ "tier": 5,
+ "status": "open",
  "dropped": [
   {
    "url": "https://www.thoughtworks.com/careers/jobs/8333235?gh_jid=8333235",
-   "reason": "gone: page returns HTTP 404, not on the board"
+   "reason": "gone: Greenhouse API returns 404; Toronto grad role now on Ashby board"
   },
   {
    "url": "https://www.thoughtworks.com/careers/jobs/8333236?gh_jid=8333236",
-   "reason": "gone: thoughtworks.com page 404, not on main board"
+   "reason": "gone: Greenhouse API returns 404, not on the board"
   }
  ],
- "excluded_reason": null,
- "no_sponsorship": false,
- "company": "Thoughtworks",
- "tier": 5,
- "status": "closed",
  "last_cycle_opened": "2025-11-14",
  "last_cycle_basis": "tracker first seen: Consultant Graduate Developer, Chicago IL (also Graduate Developer, Toronto); repeats Feb, Mar, Apr, Jul 2026",
  "jobs_page": "https://www.thoughtworks.com/en-us/careers/jobs",
- "jobs_spec": "gh:thoughtworks",
- "evidence": "Greenhouse full board (44) read 2026-11-09: graduate developer roles are Ecuador, Chile, Singapore, Brazil only; no US/Toronto posting. This-cycle Chicago and Toronto postings first seen 2026-10-29 (8333235, 8333236) are gone (404).",
- "confidence": "medium"
+ "jobs_spec": "ashby:thoughtworks",
+ "jobs_spec_basis": "company Ashby board jobs.ashbyhq.com/thoughtworks lists Toronto grad role; careers page still shows Greenhouse list",
+ "evidence": "Thoughtworks Ashby board (69, full) lists Associate (Graduate) Developer, Toronto, published 2026-10-29, live via API; same date as Toronto role that 404s on Greenhouse (likely migrated). Careers page still lists Greenhouse (36), where grad roles are non-US. Chicago new-grad not found.",
+ "confidence": "medium",
+ "postings": [
+  {
+   "title": "Associate (Graduate) Developer",
+   "url": "https://jobs.ashbyhq.com/thoughtworks/b6bcff88-eb9a-4df1-8695-bc4e7dc1dbc7",
+   "location": "Toronto, ON, Canada",
+   "opened": "2026-10-29",
+   "date_source": "ashby publishedAt",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "api",
+   "level": "new-grad title",
+   "level_basis": "Title Associate (Graduate) Developer; entry-level First Year Graduate Experience; less than one year of experience",
+   "no_sponsorship": false
+  }
+ ],
+ "no_sponsorship": false,
+ "excluded_reason": null,
+ "checked": "2026-11-17"
 }

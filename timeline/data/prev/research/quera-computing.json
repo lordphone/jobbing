@@ -1,16 +1,30 @@
 {
  "company": "QuEra Computing",
  "tier": 4,
- "status": "no_program_found",
- "postings": [],
+ "checked": "2026-11-16",
+ "status": "open",
+ "postings": [
+  {
+   "title": "Scientific Software Engineer \u2013 Machine Programming",
+   "url": "https://job-boards.greenhouse.io/queracomputinginc/jobs/5460475008",
+   "location": "Boston, MA",
+   "opened": "2026-10-21",
+   "date_source": "greenhouse first_published",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "api",
+   "level": "unlabeled",
+   "level_basis": "requires Bachelor's or Master's degree, no years of experience required; maintains DSL toolchain; $102,400-$166,400",
+   "no_sponsorship": false
+  }
+ ],
+ "dropped": [],
  "last_cycle_opened": null,
  "last_cycle_basis": "no tracker or board history",
  "excluded_reason": null,
  "no_sponsorship": false,
  "jobs_page": "https://job-boards.greenhouse.io/queracomputinginc",
  "jobs_spec": "gh:queracomputinginc",
- "evidence": "2026-11-09: Greenhouse full board (72) read. No new-grad title. QPU SWE needs 5+ yrs, SRE 5-8; Machine Programming and Developer Experience SWE list no years but own compiler/toolchain scope, judged not entry-level; VM & Emulation needs a Masters with quantum focus plus senior scope.",
- "confidence": "medium",
- "checked": "2026-11-09",
- "dropped": []
+ "evidence": "gh:queracomputinginc full board (76) read 2026-11-16. No new-grad title; QPU SWE 5+ yrs, SRE 5-8, Photonics 3-4+. Machine Programming SWE (Boston, Oct 21) needs only BS/MS, no years: counted as unlabeled (borderline). Developer Experience SWE hires across levels, no years stated, left out. Compiler/VM roles want specialization.",
+ "confidence": "medium"
 }

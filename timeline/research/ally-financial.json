@@ -1,16 +1,16 @@
 {
  "company": "Ally Financial",
  "tier": 5,
+ "checked": "2026-11-17",
  "status": "closed",
- "last_cycle_opened": "2025-08",
- "last_cycle_basis": "tracker last cycle 2025-08; not confirmed on first-party board",
- "jobs_page": "https://ally.wd1.myworkdayjobs.com/Ally",
- "jobs_spec": "wd:ally/wd1/Ally",
- "evidence": "Workday full board (80) and CXS software/developer searches 2026-11-10: all software roles Senior/Principal/Manager. Software Engineer R2600942 (Charlotte, 1+ yrs, posted 2026-10-30, seen by an earlier run) now returns CLOSED/permission denied on the API, so closed.",
- "confidence": "medium",
- "checked": "2026-11-10",
  "postings": [],
  "dropped": [],
+ "last_cycle_opened": "2025-08",
+ "last_cycle_basis": "tracker last cycle 2025-08; not confirmed on first-party board",
  "excluded_reason": null,
- "no_sponsorship": false
+ "no_sponsorship": false,
+ "jobs_page": "https://ally.wd1.myworkdayjobs.com/Ally",
+ "jobs_spec": "wd:ally/wd1/Ally",
+ "evidence": "Workday cxs API full board (88) read 2026-11-17: software roles are Sr Engineer, Principal, Manager, Sr SRE. Software Engineer R2600942 (Charlotte, seen earlier this cycle) absent and its detail returns 403 permission denied (taken down), so closed.",
+ "confidence": "medium"
 }

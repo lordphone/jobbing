@@ -1,6 +1,7 @@
 {
  "company": "Chubb",
  "tier": 5,
+ "checked": "2026-11-17",
  "status": "open",
  "postings": [
   {
@@ -17,14 +18,14 @@
    "no_sponsorship": true
   }
  ],
+ "dropped": [],
  "last_cycle_opened": "2025-10-26",
  "last_cycle_basis": "tracker first-seen: Technology Associate, Philadelphia PA / NYC",
+ "excluded_reason": null,
+ "no_sponsorship": false,
  "jobs_page": "https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/jobs",
  "jobs_spec": "oracle:fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/CX_2001",
- "evidence": "Oracle board (749, full) read 2026-11-10; Technology Associate June 2027 (36864, SWE track) not in list but API serves full description, kept open; sponsorship not available. Associate Developer Stamford asks 3-5 yrs, Data Engineer 2-4 yrs, Johnston IA Programmer Analyst has no description; not counted.",
- "confidence": "medium",
- "checked": "2026-11-10",
- "dropped": [],
- "excluded_reason": null,
- "no_sponsorship": false
+ "jobs_spec_basis": "saved board confirmed; careers page Apply links go to Chubb Oracle CX_2001",
+ "evidence": "Oracle board (764, full) read 2026-11-17. Technology Associate June 2027 (36864, SWE track) not in board list but requisition API returns the full posting live; kept open, no sponsorship. Associate Developer Stamford asks 3-5 yrs, Toronto AI Engineer 2-5 yrs; not counted.",
+ "confidence": "medium"
 }

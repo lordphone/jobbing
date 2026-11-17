@@ -1,7 +1,7 @@
 {
  "company": "Micron",
  "tier": 5,
- "checked": "2026-11-09",
+ "checked": "2026-11-16",
  "status": "open",
  "postings": [
   {
@@ -31,7 +31,12 @@
    "no_sponsorship": false
   }
  ],
- "dropped": [],
+ "dropped": [
+  {
+   "url": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/New-College-Grad---Software-Engineer_JR109692",
+   "reason": "gone: Workday cxs detail answers 403 permission denied (req taken down) and it is no longer on the board"
+  }
+ ],
  "last_cycle_opened": "2025-11-01",
  "last_cycle_basis": "tracker first seen: New College Grad - IT Software Engineer (Boise, ID), 2025-11-01; New College Grad - Software Development Engineer (Boise) first seen 2026-03-23",
  "excluded_reason": null,
@@ -39,6 +44,6 @@
  "jobs_page": "https://micron.wd1.myworkdayjobs.com/External",
  "jobs_spec": "wd:micron/wd1/External",
  "jobs_spec_basis": "careers page Apply links go to micron.wd1 External board; confirmed again",
- "evidence": "Workday board read 2026-11-09 (2886 postings, full). NCG Computer Engineer (EDA) JR115116 and SDE JR114339 still live via detail. IT Software Engineer asks 3 yrs, Full Stack AI roles ask 3+ yrs, Firmware MTS and NCG Data Scientist not SWE or not counted.",
+ "evidence": "Workday External board searched via cxs API 2026-11-16. NCG Software Engineer JR109692 now taken down (403). NCG Computer Engineer EDA JR115116 and SDE JR114339 still live and kept. Full Stack AI Engineer asks 5+ yrs; other NCG roles are hardware, process or data science.",
  "confidence": "medium"
 }

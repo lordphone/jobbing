@@ -1,7 +1,7 @@
 {
   "company": "DoorDash",
   "tier": 2,
-  "checked": "2026-11-10",
+  "checked": "2026-11-17",
   "status": "open",
   "postings": [
     {
@@ -29,6 +29,45 @@
       "level": "new-grad title",
       "level_basis": null,
       "no_sponsorship": false
+    },
+    {
+      "title": "Software Engineer, ML Infrastructure (MDX)",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8283735",
+      "location": "San Francisco, CA; Sunnyvale, CA; Seattle, WA",
+      "opened": "2026-10-14",
+      "date_source": "greenhouse first_published",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "requires 2+ years of industry experience; 'You'll own well-scoped components end to end'; no lead or senior duties",
+      "no_sponsorship": false
+    },
+    {
+      "title": "Software Engineer, ML Serving Platform",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8263726",
+      "location": "San Francisco, CA; Sunnyvale, CA; Seattle, WA",
+      "opened": "2026-10-08",
+      "date_source": "greenhouse first_published",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "requires 2+ years of software engineering experience; 'Working alongside experienced platform engineers, you'll own defined projects'",
+      "no_sponsorship": false
+    },
+    {
+      "title": "Software Engineer, Spark Platform",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8192190",
+      "location": "San Francisco, CA; Sunnyvale, CA; Seattle, WA; New York, NY",
+      "opened": "2026-10-13",
+      "date_source": "greenhouse first_published",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "requires 2+ years of industry experience; 'Partner with senior engineers on shuffle, runtime, and architecture work, and grow into deeper ownership'",
+      "no_sponsorship": false
     }
   ],
   "dropped": [],
@@ -38,7 +77,7 @@
   "no_sponsorship": false,
   "jobs_page": "https://job-boards.greenhouse.io/doordashusa",
   "jobs_spec": "gh:doordashusa",
-  "evidence": "gh:doordashusa (444 lines) and gh:doordashcanada full boards read 2026-11-10: both entry-level SWE postings (first published 2026-09-04) live by detail API. Backend/Data/ML roles ask 2+ yrs with no entry signal and are left out.",
+  "evidence": "gh:doordashusa (427) and gh:doordashcanada (41) full boards read 2026-11-17: both entry-level SWE postings (first published 2026-09-04) live by detail API. Added three 2+ yr unlabeled roles with junior-scope duties (ML Infra, ML Serving, Spark). Left out other 2+ yr roles (Backend All Teams defines architecture, Full Stack leads/mentors, Storage, Data Platform, Android, Reliability) and 3+ yr roles.",
   "confidence": "high",
   "jobs_spec_basis": "saved board confirmed; gh:doordashusa full coverage plus gh:doordashcanada"
 }

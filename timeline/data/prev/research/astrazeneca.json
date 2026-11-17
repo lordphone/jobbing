@@ -1,31 +1,22 @@
 {
   "company": "AstraZeneca",
   "tier": 5,
-  "checked": "2026-11-09",
-  "status": "open",
-  "postings": [
+  "status": "closed",
+  "dropped": [
     {
-      "title": "Digital Automation Engineer, Cell Therapy",
       "url": "https://astrazeneca.wd3.myworkdayjobs.com/Careers/job/US--Tarzana--CA/Digital-Automation-Engineer--Cell-Therapy_R-262614",
-      "location": "Tarzana, CA",
-      "opened": "2026-11-03",
-      "date_source": "page text (Date Posted 03-Nov-2026)",
-      "deadline": "2026-11-10",
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "unlabeled",
-      "level_basis": "'early-career engineer'; requires 1+ years software development through internships, co-ops, academic projects; $103K-$155K",
-      "no_sponsorship": true
+      "reason": "gone: jobs.py detail says CLOSED, not on the 1448-posting board; stated deadline 2026-11-10 has passed"
     }
   ],
-  "dropped": [],
   "last_cycle_opened": "2025-11-10",
   "last_cycle_basis": "tracker first seen: 'R&D Data Sciences & AI Graduate Program - Boston - MA' 2025-11-10",
   "excluded_reason": null,
   "no_sponsorship": false,
   "jobs_page": "https://astrazeneca.wd3.myworkdayjobs.com/Careers",
   "jobs_spec": "wd:astrazeneca/wd3/Careers",
-  "jobs_spec_basis": "saved board confirmed: full read (1359) returned the company's own postings",
-  "evidence": "Workday full board (1399) read 2026-11-09: Digital Automation Engineer Tarzana still live via API (posted 2026-11-03, closes 2026-11-10, 1+ yrs incl. internships, no visa sponsorship). Other US software/data roles are senior, director or internships.",
-  "confidence": "medium"
+  "jobs_spec_basis": "saved board confirmed; lists full",
+  "evidence": "Workday full board (1409) read 2026-11-16: no new-grad software title. US software/AI roles are Senior, Director or Evinova senior; AI Engineer Discovery needs 5+ yrs (earlier read). Entry roles are interns only. Earlier Digital Automation Engineer is gone.",
+  "confidence": "medium",
+  "postings": [],
+  "checked": "2026-11-16"
 }

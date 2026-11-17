@@ -1,5 +1,8 @@
 {
- "checked": "2026-11-09",
+ "company": "Qualcomm",
+ "tier": 3,
+ "checked": "2026-11-16",
+ "status": "open",
  "postings": [
   {
    "title": "Machine Learning Engineer - College Graduate",
@@ -72,19 +75,6 @@
    "location": "Santa Clara, CA",
    "opened": "2026-10-08",
    "date_source": "eightfold postedTs",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "unlabeled",
-   "level_basis": "Min quals: Bachelor's degree only (2+ yrs preferred only); Software Engineering job area; $113K-$169.6K",
-   "no_sponsorship": false
-  },
-  {
-   "title": "GPU Kernel Development Engineer (Multiple Levels Available)",
-   "url": "https://qualcomm.eightfold.ai/careers/job/446715939731",
-   "location": "San Diego, CA",
-   "opened": "2025-12-18",
-   "date_source": "eightfold api creationTs",
    "deadline": null,
    "grad_window": null,
    "live_verified": "api",
@@ -210,32 +200,6 @@
    "no_sponsorship": false
   },
   {
-   "title": "#Embedded Software Engineer (Engineer or Senior)",
-   "url": "https://qualcomm.eightfold.ai/careers/job/446720889828",
-   "location": "San Diego, CA",
-   "opened": "2026-08-27",
-   "date_source": "eightfold creationTs",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "unlabeled",
-   "level_basis": "Min quals: Bachelor's only; 'considering candidates at Engineer and Senior Engineer level ... 0-7 years encouraged'",
-   "no_sponsorship": true
-  },
-  {
-   "title": "#Platform SW Engineer, Automotive",
-   "url": "https://qualcomm.eightfold.ai/careers/job/446718852057",
-   "location": "San Diego, CA",
-   "opened": "2026-05-29",
-   "date_source": "eightfold api creationTs",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "unlabeled",
-   "level_basis": "Min quals: Bachelor's degree only, no years of experience; no senior duties; '#' entry-level style posting",
-   "no_sponsorship": true
-  },
-  {
    "title": "#Software Engineer - Power and Limits Management",
    "url": "https://qualcomm.eightfold.ai/careers/job/446719426158",
    "location": "San Diego, CA",
@@ -246,19 +210,6 @@
    "live_verified": "api",
    "level": "unlabeled",
    "level_basis": "Min quals: Bachelor's degree only, no years of experience; no senior duties; '#' entry-level style posting",
-   "no_sponsorship": true
-  },
-  {
-   "title": "#AI Infrastructure Software Engineer",
-   "url": "https://qualcomm.eightfold.ai/careers/job/446720212566",
-   "location": "San Diego, CA",
-   "opened": "2026-07-30",
-   "date_source": "eightfold creationTs (board shows 2026-09-16)",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "unlabeled",
-   "level_basis": "Min quals: Bachelor's degree only, no years of experience; no senior duties",
    "no_sponsorship": true
   },
   {
@@ -340,19 +291,6 @@
    "no_sponsorship": true
   },
   {
-   "title": "#Software Engineer",
-   "url": "https://qualcomm.eightfold.ai/careers/job/446721477865",
-   "location": "San Diego, CA",
-   "opened": "2026-10-08",
-   "date_source": "eightfold api creationTs",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "unlabeled",
-   "level_basis": "Min quals: Bachelor's degree only, no years of experience; no senior duties; '#' entry-level style posting",
-   "no_sponsorship": true
-  },
-  {
    "title": "#Machine Learning Engineer \u2013 Agentic AI",
    "url": "https://qualcomm.eightfold.ai/careers/job/446721159438",
    "location": "San Diego, CA",
@@ -402,19 +340,6 @@
    "live_verified": "api",
    "level": "unlabeled",
    "level_basis": "Min quals: Bachelor's degree only, no years; '#' entry-level style posting",
-   "no_sponsorship": true
-  },
-  {
-   "title": "#5G/6G Modem Software Engineer",
-   "url": "https://qualcomm.eightfold.ai/careers/job/446721230796",
-   "location": "San Diego, CA",
-   "opened": "2026-09-23",
-   "date_source": "eightfold creationTs",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "unlabeled",
-   "level_basis": "Min quals: Bachelor's only; quals '1-2 years of academic or industry experience in C/C++'",
    "no_sponsorship": true
   },
   {
@@ -496,16 +421,18 @@
    "no_sponsorship": false
   }
  ],
- "dropped": [],
+ "dropped": [
+  {
+   "url": "https://qualcomm.eightfold.ai/careers/job/446721477865",
+   "reason": "gone: position API returns 404 on 2026-11-16 and it is not in the Eightfold board list"
+  }
+ ],
  "last_cycle_opened": "2025-07-05",
  "last_cycle_basis": "tracker first seen: Software Engineer - Hypervisor (San Diego, CA), careers.qualcomm.com, active 2025-07-05",
  "excluded_reason": null,
  "no_sponsorship": false,
- "jobs_spec": "eightfold:qualcomm.eightfold.ai/qualcomm.com",
- "company": "Qualcomm",
- "tier": 3,
- "status": "open",
  "jobs_page": "https://qualcomm.eightfold.ai/careers",
- "evidence": "2026-11-09: Eightfold board listing now returns only 200 US postings (truncated); all 38 counted postings were re-fetched live from the position API (College Graduate ML, Entry level AI SWE, #Backend SWE and others). Kept; no new qualifying ones confirmed.",
+ "jobs_spec": "eightfold:qualcomm.eightfold.ai/qualcomm.com",
+ "evidence": "2026-11-16: Eightfold board (360 US postings) listed; each of the previously counted postings re-fetched from position API, gone ones dropped. New SWE 5G/6G L2 roles (2+ yrs, own responsibilities) stay uncounted. Status unchanged.",
  "confidence": "medium"
 }

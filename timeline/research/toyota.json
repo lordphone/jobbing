@@ -1,26 +1,17 @@
 {
  "company": "Toyota",
  "tier": 5,
+ "checked": "2026-11-17",
  "status": "closed",
  "postings": [],
- "dropped": [
-  {
-   "url": "https://toyota.wd503.myworkdayjobs.com/tmna/job/Plano-North/AI-ML-Platform-Engineer_10337203",
-   "reason": "gone: absent from the full Workday board and its API page returns 403 like the other removed req, 2026-11-09 (it was due to end 2026-11-09)"
-  },
-  {
-   "url": "https://toyota.wd503.myworkdayjobs.com/tmna/job/Plano-Texas/Software-Engineer--Early-Career-Professional-_10325071",
-   "reason": "gone: not on the Workday board, API page 403, 2026-11-09"
-  }
- ],
+ "dropped": [],
  "last_cycle_opened": "2025-08-22",
- "last_cycle_basis": "tracker first seen, Toyota (tracker_last_cycle)",
+ "last_cycle_basis": "tracker first seen 2025-08-22 (jobs.py history)",
  "excluded_reason": null,
  "no_sponsorship": true,
  "jobs_page": "https://toyota.wd503.myworkdayjobs.com/tmna",
  "jobs_spec": "wd:toyota/wd503/tmna",
- "jobs_spec_basis": "saved board confirmed; wd:toyota/wd503/tmna full coverage",
- "evidence": "Workday full board (117) and CXS searches 2026-11-10: earlier AI/ML Platform Engineer and Early Career SWE still gone (API 403). Remaining Plano SWE roles are Senior/Lead/Manager; Plano Software Engineer 10338652 (ends 2026-11-20) states no years or entry signal, left out. Company says no sponsorship.",
+ "evidence": "Workday full board (113) read 2026-11-17: earlier AI/ML Platform Engineer and Early Career Professional SWE are still off the board. Plano Software Engineer 10338652 (ends 2026-11-20) and Snowflake & Analytics Platform Engineer state no years or entry signal, no sponsorship, left out as unclear. Other Plano SWE roles are Senior/Lead.",
  "confidence": "medium",
- "checked": "2026-11-10"
+ "jobs_spec_basis": "saved board confirmed, lists Toyota jobs"
 }

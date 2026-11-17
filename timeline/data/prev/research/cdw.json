@@ -1,16 +1,17 @@
 {
   "company": "CDW",
   "tier": 5,
+  "checked": "2026-11-16",
   "status": "not_yet",
-  "last_cycle_opened": "2026-04-13",
-  "last_cycle_basis": "tracker first seen 2026-04-13 (spring 2026 posting, per earlier research)",
-  "jobs_page": "https://cdw.wd5.myworkdayjobs.com/careers",
-  "jobs_spec": "wd:cdw/wd5/careers",
-  "evidence": "Workday full board (212) re-read 2026-11-09: no entry-level software titles in US/Canada. Engineering postings are infrastructure, network, consulting or clearance roles; Middleware Engineer is senior. Only 2027 internships (sales) are early-career.",
-  "confidence": "high",
-  "checked": "2026-11-09",
   "postings": [],
   "dropped": [],
+  "last_cycle_opened": "2026-04-13",
+  "last_cycle_basis": "tracker first seen 2026-04-13 (spring 2026 posting, per earlier research)",
   "excluded_reason": null,
-  "no_sponsorship": false
+  "no_sponsorship": false,
+  "jobs_page": "https://cdw.wd5.myworkdayjobs.com/careers",
+  "jobs_spec": "wd:cdw/wd5/careers",
+  "jobs_spec_basis": "saved board confirmed: Workday board lists 206 via direct API",
+  "evidence": "Workday full board (206) read 2026-11-16 via API: no entry-level software titles in US/Canada. US engineering roles are consulting (AI Software Consulting Engineer needs 3+ yrs), infrastructure, TS/SCI clearance or middleware. Tracker shows a spring 2026 posting.",
+  "confidence": "high"
 }

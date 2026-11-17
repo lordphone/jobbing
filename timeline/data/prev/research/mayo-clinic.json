@@ -1,7 +1,7 @@
 {
  "company": "Mayo Clinic",
  "tier": 5,
- "checked": "2026-11-09",
+ "checked": "2026-11-16",
  "status": "open",
  "postings": [
   {
@@ -16,25 +16,12 @@
    "level": "unlabeled",
    "level_basis": "Requires 'Bachelor's degree' and 'a minimum of internships and a minimum of 1 yr' experience; no lead duties",
    "no_sponsorship": true
-  },
-  {
-   "title": "AI-ML Engineer - Finance-Hybrid",
-   "url": "https://jobs.mayoclinic.org/job/rochester/ai-ml-engineer-finance-hybrid/33647/95421497344",
-   "location": "Rochester, MN",
-   "opened": "2026-05-14",
-   "date_source": "page text",
-   "deadline": "2026-11-10",
-   "grad_window": null,
-   "live_verified": "browser",
-   "level": "unlabeled",
-   "level_basis": "Qualifications: 'master's degree ... and 1 year experience, OR a bachelor's degree with 3 years'; no lead duties, non-senior title; hybrid, no visa sponsorship",
-   "no_sponsorship": true
   }
  ],
  "dropped": [
   {
-   "url": "https://jobs.mayoclinic.org/job/rochester/data-engineer-api-platform-engineer/33647/102008455120",
-   "reason": "gone: page returns HTTP 404 and it is absent from careers search 'api platform' on 2026-11-06"
+   "url": "https://jobs.mayoclinic.org/job/rochester/software-engineer-limited-tenure-hybrid/33647/103189591248",
+   "reason": "gone: page shows 'We are sorry this job post no longer exists' and it is not in the careers search results"
   }
  ],
  "last_cycle_opened": null,
@@ -43,6 +30,6 @@
  "no_sponsorship": false,
  "jobs_page": "https://jobs.mayoclinic.org/search-jobs/software%20engineer",
  "jobs_spec": null,
- "evidence": "Mayo careers search and job pages read via WebFetch 2026-11-09: Oracle Integration SWE (BS, 1 yr) and AI-ML Engineer Finance (MS+1yr) still show Apply Now; no sponsorship. Older deadline 2026-11-10 kept from earlier run. Cloud Engineer needs 3 yrs plus leadership; dev engineer needs 4 yrs and Secret clearance.",
+ "evidence": "Mayo careers searches and job pages read over HTTP 2026-11-16: Oracle Integration SWE (posted 2026-08-20, 1 yr experience, no sponsorship) still shows Apply Now. Software Engineer Limited Tenure (ID 395187) now says post no longer exists. Others are senior or interns.",
  "confidence": "medium"
 }

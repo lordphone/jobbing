@@ -1,17 +1,17 @@
 {
  "company": "GoPro",
  "tier": 5,
+ "checked": "2026-11-16",
  "status": "no_program_found",
- "jobs_page": "https://job-boards.greenhouse.io/goprojobs",
- "jobs_spec": "gh:goprojobs",
- "evidence": "Greenhouse goprojobs API returns 0 postings on 2026-11-09 (full coverage). No entry-level SWE this cycle or last; no tracker history.",
- "confidence": "medium",
- "checked": "2026-11-09",
  "postings": [],
  "dropped": [],
- "excluded_reason": null,
- "no_sponsorship": false,
  "last_cycle_opened": null,
  "last_cycle_basis": "none found",
- "jobs_spec_basis": "jobs.gopro.com redirects to job-boards.greenhouse.io/goprojobs, which says no current openings; kept gh:goprojobs"
+ "excluded_reason": null,
+ "no_sponsorship": false,
+ "jobs_page": "https://job-boards.greenhouse.io/goprojobs",
+ "jobs_spec": "gh:goprojobs",
+ "evidence": "gh:goprojobs returns 0 postings on 2026-11-16 (Greenhouse board API empty); jobs.gopro.com engineering redirects to same board. No entry-level SWE this cycle.",
+ "confidence": "medium",
+ "jobs_spec_basis": "jobs.gopro.com careers URLs 301-redirect to job-boards.greenhouse.io/goprojobs; page shows no openings"
 }

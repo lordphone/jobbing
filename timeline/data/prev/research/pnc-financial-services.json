@@ -59,7 +59,7 @@
   "dropped": [
     {
       "url": "https://pnc.wd5.myworkdayjobs.com/External/job/PA---Pittsburgh-15222/Technology-Development-Program-Analyst-Associate_R231442-1",
-      "reason": "gone: not in the 1360-row Workday board or search API for R231442 on 2026-11-09, posting API returns 403 while live postings return 200"
+      "reason": "gone: jobs.py detail says CLOSED (Workday took the req down), not in the board"
     }
   ],
   "last_cycle_opened": "2025-11-04",
@@ -68,7 +68,7 @@
   "no_sponsorship": true,
   "jobs_page": "https://pnc.wd5.myworkdayjobs.com/External",
   "jobs_spec": "wd:pnc/wd5/External",
-  "evidence": "Workday board and search API read 2026-11-09: four SWE/AI postings (2+ yrs, degree) live via API, each says no visa sponsorship. TDP Analyst/Associate R231442 not in board or search, detail lookup failed.",
+  "evidence": "Workday board (full, 1405) read 2026-11-16 via API: same four SWE/AI postings live (Pittsburgh, Dallas, Birmingham, Strongsville, Denver), canApply true, unlabeled, degree with 2+ yrs, each says no visa sponsorship. No labeled new-grad program posted.",
   "confidence": "medium",
-  "checked": "2026-11-09"
+  "checked": "2026-11-16"
 }

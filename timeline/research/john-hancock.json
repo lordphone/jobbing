@@ -1,16 +1,31 @@
 {
  "company": "John Hancock (Manulife)",
  "tier": 5,
- "status": "not_yet",
- "postings": [],
+ "checked": "2026-11-17",
+ "status": "open",
+ "postings": [
+  {
+   "title": "Associate Machine Learning Engineer",
+   "url": "https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs/job/Toronto-Ontario/Associate-Machine-Learning-Engineer_JR26110418-1",
+   "location": "Toronto, ON, Canada",
+   "opened": "2026-11-16",
+   "date_source": "workday startDate",
+   "deadline": "2026-11-22",
+   "grad_window": null,
+   "live_verified": "api",
+   "level": "unlabeled",
+   "level_basis": "'Associate' title; required qualifications list skills only, no years; CAD $69,525-$115,875 (lowest band on board)",
+   "no_sponsorship": false
+  }
+ ],
  "dropped": [],
  "last_cycle_opened": "2025-11-24",
- "last_cycle_basis": "tracker: Associate Full-Stack Software Engineer (Toronto/Kitchener) first seen 2025-11-24",
+ "last_cycle_basis": "tracker first seen 2025-11-24: Associate Full-Stack Software Engineer (Toronto/Kitchener); Associate ML Engineer 2025-12-03",
  "excluded_reason": null,
  "no_sponsorship": false,
  "jobs_page": "https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs",
  "jobs_spec": "wd:manulife/wd3/MFCJH_Jobs",
- "evidence": "Workday MFCJH_Jobs (633, full) read 2026-11-10: Toronto/Waterloo/Boston/Montreal SWE roles screened, all ask 3-7+ yrs; Associate SWE and 2027 NEXT roles are Asia only. Last cycle had a Toronto Associate role (Nov 2025); nothing live now.",
+ "evidence": "Workday MFCJH_Jobs searched via API 2026-11-17 (256 unique). Toronto Associate Machine Learning Engineer still live (canApply true, start 2026-11-16, ends 2026-11-22, no years required) counted. Other Toronto/Boston SWE roles ask 3-5+ yrs; Associate SWE roles are Philippines only.",
  "confidence": "medium",
- "checked": "2026-11-10"
+ "jobs_spec_basis": "saved board unflagged; confirmed via Workday API in browser"
 }

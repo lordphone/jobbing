@@ -1,21 +1,21 @@
 {
- "company": "WorldQuant",
- "tier": 3,
- "checked": "2026-11-10",
- "status": "closed",
- "postings": [],
- "dropped": [
-  {
-   "url": "https://job-boards.greenhouse.io/worldquant/jobs/4704076006",
-   "reason": "gone: Greenhouse API 404, absent from full board (85), page redirects to board list"
-  }
- ],
- "last_cycle_opened": null,
- "last_cycle_basis": "none found; no dated last-cycle new-grad SWE posting in tracker history",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://job-boards.greenhouse.io/worldquant",
- "jobs_spec": "gh:worldquant",
- "evidence": "gh:worldquant full board (85) read 2026-11-10: Full Stack Developer (NY, 2-5+ yrs) earlier counted is gone (API 404, page redirects to the board list). Junior Quant Developer is Singapore only; Execution Developer and Trading Systems SWE ask 4+ yrs C++. No entry SWE now.",
- "confidence": "medium"
+  "company": "WorldQuant",
+  "tier": 3,
+  "checked": "2026-11-17",
+  "status": "closed",
+  "postings": [],
+  "dropped": [
+    {
+      "url": "https://job-boards.greenhouse.io/worldquant/jobs/4704076006",
+      "reason": "gone: posting URL redirects to the board with error=true, API 404, not on the full board (81)"
+    }
+  ],
+  "last_cycle_opened": null,
+  "last_cycle_basis": "none found; no dated last-cycle new-grad SWE posting in tracker history",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://job-boards.greenhouse.io/worldquant",
+  "jobs_spec": "gh:worldquant",
+  "evidence": "gh:worldquant full board (81) read 2026-11-17: NY Execution Developer and Trading Systems SWE need 4+ yrs C++; AI Scientist is research (2+ yrs ML). Earlier Full Stack Developer (NY, 4704076006) redirects to the board with error. Entry roles are outside US/Toronto/Vancouver. No open entry SWE.",
+  "confidence": "medium"
 }

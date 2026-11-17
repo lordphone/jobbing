@@ -13,7 +13,7 @@
    "grad_window": null,
    "live_verified": "api",
    "level": "unlabeled",
-   "level_basis": "Posted on Univ_Careers board; minimum 'MS in Computer Science...' with no years; works with experienced engineers (borderline)",
+   "level_basis": "Posted on Univ_Careers board; minimum Master's in CS/EE with no years (borderline entry)",
    "no_sponsorship": false
   },
   {
@@ -26,7 +26,20 @@
    "grad_window": null,
    "live_verified": "api",
    "level": "unlabeled",
-   "level_basis": "Posted on Univ_Careers board; minimum 'MS in Computer Science...' with no years (borderline)",
+   "level_basis": "Posted on Univ_Careers board; minimum Master's in CS/EE with no years (borderline entry)",
+   "no_sponsorship": false
+  },
+  {
+   "title": "Software Engineer II",
+   "url": "https://cadence.wd1.myworkdayjobs.com/External_Careers/job/SAN-JOSE/Software-Engineer-II_R56541",
+   "location": "San Jose, CA",
+   "opened": "2026-11-10",
+   "date_source": "workday startDate",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "api",
+   "level": "unlabeled",
+   "level_basis": "Minimum Qualifications: Bachelor's and at least 2 years of experience or Master's degree in Computer Science, Electrical Engineering, Computer Engineering",
    "no_sponsorship": false
   }
  ],
@@ -34,15 +47,10 @@
  "last_cycle_basis": "jobs.py history: Software Development Engineer (new college grad) Burlington MA first seen 2025-12-09",
  "jobs_page": "https://cadence.wd1.myworkdayjobs.com/External_Careers",
  "jobs_spec": "wd:cadence/wd1/External_Careers",
- "evidence": "Re-read External (120), Univ_Careers (21), University_Talent_NCG (3) boards 2026-11-10. Two Software Engineer II (San Jose, posted 2026-11-05, MS, no years) still live and kept. AI Engineer Ontologies R56380 now gone. Dec 2026 new-grad SWE and Recent Grad 2026 Adams are 2026 leftovers.",
+ "evidence": "Workday cxs read 2026-11-17 (Univ_Careers 20, External searches): three San Jose Software Engineer II postings (MS or BS+2 yrs) still live with Apply. Dec 2026 new-college-grad SWE (R55738) is a 2026 leftover, not counted. jobs.py board failed (429), used curl.",
  "confidence": "medium",
- "checked": "2026-11-10",
- "dropped": [
-  {
-   "url": "https://cadence.wd1.myworkdayjobs.com/External_Careers/job/LIVONIA-01/AI-Engineer--Ontologies---Knowledge-Graphs_R56380",
-   "reason": "gone: jobs.py detail says CLOSED (Workday permission denied), absent from External_Careers board and keyword search 2026-11-10"
-  }
- ],
+ "checked": "2026-11-17",
+ "dropped": [],
  "excluded_reason": null,
  "no_sponsorship": false
 }

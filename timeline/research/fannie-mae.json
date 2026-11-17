@@ -1,20 +1,47 @@
 {
  "company": "Fannie Mae",
  "tier": 5,
- "status": "closed",
+ "status": "open",
  "dropped": [
   {
    "url": "https://fanniemae.wd1.myworkdayjobs.com/FannieMaeCareers/job/Reston-VA/Full-Stack-Software-Engineer--Java-_JR3001",
-   "reason": "gone: jobs.py detail says CLOSED (Workday permission denied, req taken down), absent from the 61-posting board and from search"
+   "reason": "gone: closed per earlier detail check, absent from the board"
   }
  ],
  "last_cycle_basis": "No SWE new-grad tracker hit; tracker only shows non-SWE Analytics & Modeling program (2025-10-31, 2026-08-19).",
  "jobs_page": "https://fanniemae.wd1.myworkdayjobs.com/FannieMaeCareers",
  "jobs_spec": "wd:fanniemae/wd1/FannieMaeCareers",
- "evidence": "Workday full board (61) read 2026-11-10 via cxs API. Full Stack Software Engineer (Java) JR3001 (opened 2026-11-04) is now taken down (permission denied, not on board), so closed. Remaining tech titles are Advisor/Lead/Senior/Director or non-SWE; no other entry SWE.",
+ "evidence": "Workday board read via API 2026-11-17 (first 40 of 65 listed). Two Software Engineer - Associate (AWS) postings (Reston, startDate 2026-11-13) are live with canApply true, routine work under guidance, no years asked, counted as unlabeled. Other engineering roles are Senior/Advisor/Lead.",
  "confidence": "medium",
- "postings": [],
- "checked": "2026-11-10",
+ "postings": [
+  {
+   "title": "Software Engineer - Associate (AWS)",
+   "url": "https://fanniemae.wd1.myworkdayjobs.com/FannieMaeCareers/job/Reston-VA/Software-Engineer---Associate--AWS-_JR3005",
+   "location": "Reston, VA",
+   "opened": "2026-11-13",
+   "date_source": "workday startDate",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "api",
+   "level": "unlabeled",
+   "level_basis": "Associate level; 'routine or foundational software', 'Under the guidance of management'; bachelor's required, no years stated; $109,000-142,000",
+   "no_sponsorship": false
+  },
+  {
+   "title": "Software Engineer - Associate (AWS)",
+   "url": "https://fanniemae.wd1.myworkdayjobs.com/FannieMaeCareers/job/Reston-VA/Software-Engineer---Associate--AWS-_JR2983",
+   "location": "Reston, VA",
+   "opened": "2026-11-13",
+   "date_source": "workday startDate",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "api",
+   "level": "unlabeled",
+   "level_basis": "Associate level; 'routine or foundational software', 'Under the guidance of management'; bachelor's required, no years stated; $109,000-142,000",
+   "no_sponsorship": false
+  }
+ ],
+ "checked": "2026-11-17",
  "excluded_reason": null,
  "no_sponsorship": false,
  "last_cycle_opened": null

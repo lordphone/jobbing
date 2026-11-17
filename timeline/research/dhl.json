@@ -1,31 +1,22 @@
 {
- "company": "DHL (DHL Group, US)",
- "tier": 5,
- "checked": "2026-11-10",
- "status": "open",
- "postings": [
-  {
-   "title": "Data Engineer I",
-   "url": "https://careers.dhl.com/global/en/job/DPDHGLOBAL11113014ENGLOBALEXTERNALTALENTREEF",
-   "location": "Whiteland, IN",
-   "opened": "2026-08-25",
-   "date_source": "page text (Phenom postedDate)",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "unlabeled",
-   "level_basis": "Data Engineer I title; required: 1+ years in data engineering, bachelor's degree",
-   "no_sponsorship": false
-  }
- ],
- "dropped": [],
- "last_cycle_opened": null,
- "last_cycle_basis": "no new-grad SWE posting found in tracker history or on the site",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://careers.dhl.com/amer/en/students-graduates",
- "jobs_spec": null,
- "jobs_spec_basis": "Phenom site with no jobs.py spec; job page fetched over HTTP 2026-11-02",
- "evidence": "2026-11-10: careers.dhl.com Phenom search API (software, developer, engineer, data engineer, graduate, ML, full stack; US/Canada) re-read. Data Engineer I (Whiteland IN, posted 2026-08-25) still listed and page has apply URL; 1+ yrs, borderline role type. HR Data Engineer left out. No US software engineer roles.",
- "confidence": "medium"
+  "company": "DHL (DHL Group, US)",
+  "tier": 5,
+  "checked": "2026-11-17",
+  "status": "closed",
+  "postings": [],
+  "dropped": [
+    {
+      "url": "https://careers.dhl.com/global/en/job/DPDHGLOBAL11113014ENGLOBALEXTERNALTALENTREEF",
+      "reason": "gone: page returns HTTP 410 and Data Engineer I is no longer in the careers.dhl.com US search"
+    }
+  ],
+  "last_cycle_opened": null,
+  "last_cycle_basis": "no new-grad SWE posting found in tracker history or on the site",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://careers.dhl.com/amer/en/students-graduates",
+  "jobs_spec": null,
+  "jobs_spec_basis": "Phenom site with no jobs.py spec; job page fetched over HTTP 2026-11-02",
+  "evidence": "2026-11-17 careers.dhl.com Phenom search (keywords software engineer, developer, new grad, data engineer, ML, full stack) shows no US software or entry engineering roles; Data Engineer I (Whiteland IN, posted 2026-08-25) stays gone, so closed. US engineering roles are industrial engineering or HR data engineer.",
+  "confidence": "medium"
 }

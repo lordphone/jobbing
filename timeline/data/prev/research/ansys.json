@@ -1,35 +1,30 @@
 {
- "company": "Ansys",
- "tier": 4,
- "status": "open",
- "postings": [
-  {
-   "title": "R&D Engineering, Engineer",
-   "url": "https://careers.synopsys.com/job/vancouver/r-and-d-engineering-engineer/44408/103099251776",
-   "location": "Vancouver, BC, Canada",
-   "opened": "2026-11-08",
-   "date_source": "page text",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "browser",
-   "level": "unlabeled",
-   "level_basis": "requires 0 to 2 years of software development experience incl. internships; 'You are early in your career'; C++ for Electronics Desktop product",
-   "no_sponsorship": false
-  }
- ],
- "dropped": [
-  {
-   "url": "https://careers.synopsys.com/job/canonsburg/hpc-software-engineer/44408/87085299616",
-   "reason": "gone: re-opened in browser 2026-11-09, redirects to the careers landing page, not in the 671-job list"
-  }
- ],
- "last_cycle_opened": null,
- "last_cycle_basis": "no tracker or first-party new-grad posting found; HPC Software Engineer (Canonsburg) posted 2026-09-24 was a this-cycle role, now gone",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://careers.synopsys.com",
- "jobs_spec": null,
- "evidence": "2026-11-09 browser: pulled full careers.synopsys.com list (671 jobs) via its results endpoint. US software roles are all staff/senior or hardware. New: R&D Engineering, Engineer (Vancouver, Electronics Desktop), 0-2 yrs, Apply shown, posted 11/08. Ansys posts under Synopsys; HPC Software Engineer Canonsburg gone.",
- "confidence": "medium",
- "checked": "2026-11-09"
+  "company": "Ansys",
+  "tier": 4,
+  "checked": "2026-11-16",
+  "status": "open",
+  "postings": [
+    {
+      "title": "R&D Engineering, Engineer",
+      "url": "https://careers.synopsys.com/job/vancouver/r-and-d-engineering-engineer/44408/103099251776",
+      "location": "Vancouver, BC, Canada",
+      "opened": "2026-11-08",
+      "date_source": "page text",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "browser",
+      "level": "unlabeled",
+      "level_basis": "'You are early in your career'; C++ from school, internships or side projects; well-defined features with guidance from senior engineers; Electronics Desktop product",
+      "no_sponsorship": false
+    }
+  ],
+  "dropped": [],
+  "last_cycle_opened": null,
+  "last_cycle_basis": "no tracker or first-party new-grad posting found; HPC Software Engineer (Canonsburg) posted 2026-09-24 was a this-cycle role, now gone",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://careers.synopsys.com",
+  "jobs_spec": null,
+  "evidence": "2026-11-16 careers.synopsys.com (Ansys posts there): posting page and keyword searches (software engineer, early career, graduate, ansys). R&D Engineering, Engineer (Vancouver, posted 11/08) live with Apply, early-career C++. Other US/Canada software roles are Architect, Principal or Staff.",
+  "confidence": "medium"
 }

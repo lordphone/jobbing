@@ -1,43 +1,31 @@
 {
-  "company": "Zip",
-  "tier": 4,
-  "status": "open",
-  "postings": [
-    {
-      "title": "Software Engineer, New Grad (2027 Start)",
-      "url": "https://jobs.ashbyhq.com/zip/b5242472-5679-4084-af77-238b6335b792",
-      "location": "Toronto, ON, Canada",
-      "opened": "2026-08-25",
-      "date_source": "page text (JSON-LD datePosted)",
-      "deadline": null,
-      "grad_window": "Dec 2026 - Jun 2027",
-      "live_verified": "api",
-      "level": "new-grad title",
-      "level_basis": null,
-      "no_sponsorship": false
-    },
-    {
-      "title": "Software Engineer, New Grad (2027 Start)",
-      "url": "https://jobs.ashbyhq.com/zip/df6eb1ee-b360-46fe-b23f-658626ec59ea",
-      "location": "San Francisco, CA",
-      "opened": "2026-08-25",
-      "date_source": "tracker first seen",
-      "deadline": null,
-      "grad_window": "Dec 2026 - Jun 2027",
-      "live_verified": "api",
-      "level": "new-grad title",
-      "level_basis": null,
-      "no_sponsorship": false
-    }
-  ],
-  "last_cycle_opened": "2025-08-22",
-  "last_cycle_basis": "tracker first seen",
-  "jobs_page": "https://jobs.ashbyhq.com/zip",
-  "jobs_spec": "ashby:zip",
-  "evidence": "2026-11-10 Ashby board (97, full) lists only all-level/mid/senior SWE. Two New Grad 2027 postings (Toronto, SF) are unlisted (isListed false) but load via Ashby posting API with full description, published 2026-08-25 (Toronto) and 2026-10-02 (SF; earlier first-seen kept). Not shells.",
-  "confidence": "medium",
-  "checked": "2026-11-10",
-  "dropped": [],
-  "excluded_reason": null,
-  "no_sponsorship": false
+ "checked": "2026-11-17",
+ "postings": [
+  {
+   "title": "Software Engineer, New Grad (2027 Start)",
+   "url": "https://jobs.ashbyhq.com/zip/df6eb1ee-b360-46fe-b23f-658626ec59ea",
+   "location": "San Francisco, CA",
+   "opened": "2026-08-25",
+   "date_source": "tracker first seen",
+   "deadline": null,
+   "grad_window": "Dec 2026 - Jun 2027",
+   "live_verified": "api",
+   "level": "new-grad title",
+   "level_basis": "Title says New Grad (2027 Start)",
+   "no_sponsorship": false
+  }
+ ],
+ "dropped": [],
+ "last_cycle_opened": "2025-08-22",
+ "last_cycle_basis": "tracker first seen: https://jobs.ashbyhq.com/zip/5f28357a-c95d-485a-84f9-feff64ce9fb3",
+ "excluded_reason": null,
+ "no_sponsorship": false,
+ "company": "Zip",
+ "tier": 4,
+ "status": "open",
+ "jobs_page": "https://jobs.ashbyhq.com/zip",
+ "jobs_spec": "ashby:zip",
+ "jobs_spec_basis": "careers page links to ashby:zip",
+ "evidence": "Ashby board (99, full) 2026-11-17 lists only all-level SWE roles (3+ yrs), no new grad. SF 'Software Engineer, New Grad (2027 Start)' is unlisted (isListed false) but loads via hosted-page API with full description, published 2026-11-11, grad Dec 2026-Jun 2027; kept open with earlier tracker date.",
+ "confidence": "medium"
 }

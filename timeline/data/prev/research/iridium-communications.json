@@ -1,16 +1,22 @@
 {
- "company": "Iridium Communications",
- "tier": 5,
- "checked": "2026-11-09",
- "status": "excluded",
+ "checked": "2026-11-16",
  "postings": [],
- "dropped": [],
+ "dropped": [
+  {
+   "url": "https://careers-iridium.icims.com/jobs/5200/applications-programmer-i/job",
+   "reason": "gone: iCIMS says 'requested job could not be found' and it is missing from the 3-page search listing on 2026-11-16"
+  }
+ ],
  "last_cycle_opened": "2025-07-01",
  "last_cycle_basis": "tracker first seen 2025-07-01",
- "excluded_reason": "citizenship",
+ "excluded_reason": null,
  "no_sponsorship": false,
+ "company": "Iridium Communications",
+ "tier": 5,
+ "status": "closed",
  "jobs_page": "https://careers-iridium.icims.com",
  "jobs_spec": null,
- "evidence": "iCIMS search listing read 2026-11-09 (57 jobs, curl). Software Engineer I (jobs/5186, Chandler AZ, 0-2 yrs) is live and says 'Be a US Citizen with no dual citizenship'. Other engineering roles are III/Senior or Summer 2027 interns. Excluded on citizenship.",
- "confidence": "medium"
+ "evidence": "iCIMS listing (3 pages) read 2026-11-16: Applications Programmer I (5200) is gone, page says job could not be found. Software Engineer I (5186) and Systems Development Engineer I (5109) require US citizenship. Rest senior or non-software; interns excluded.",
+ "confidence": "medium",
+ "jobs_spec_basis": "careers page iCIMS portal; no API"
 }

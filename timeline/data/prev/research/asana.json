@@ -1,35 +1,35 @@
 {
- "dropped": [
-  {
-   "url": "https://www.asana.com/jobs/apply/8194522?gh_jid=8194522",
-   "reason": "gone: Greenhouse API returns nothing for the job and it is not on the gh:asana board"
-  }
- ],
- "postings": [
-  {
-   "title": "Software Engineer, AI",
-   "url": "https://www.asana.com/jobs/apply/7962306?gh_jid=7962306",
-   "location": "Vancouver, BC",
-   "opened": "2026-10-23",
-   "date_source": "greenhouse first_published",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "unlabeled",
-   "level_basis": "requires '2+ years of professional software engineering experience'; no lead/mentor duties; $146,000-$162,000",
-   "no_sponsorship": false
-  }
- ],
- "last_cycle_opened": "on or before 2026-06-03",
- "last_cycle_basis": "Tracker: 'Software Engineer Early Career - Product' (Vancouver, Canada) first seen on or before 2026-06-03; outside the Jul-Jan window. US new-grad opening unknown.",
- "excluded_reason": null,
- "no_sponsorship": false,
- "checked": "2026-11-09",
- "company": "Asana",
- "tier": 3,
- "status": "open",
- "jobs_page": "https://job-boards.greenhouse.io/asana",
- "jobs_spec": "gh:asana",
- "evidence": "gh:asana (112, full) read 2026-11-09 with Greenhouse API: Vancouver Software Engineer, AI live, needs 2+ yrs, no lead/mentor duties, kept unlabeled. SF AI Teammates Platform SWE is gone from the board. Vancouver Product SWE needs 3+. Others senior or Warsaw/Reykjavik.",
- "confidence": "medium"
+  "company": "Asana",
+  "tier": 3,
+  "checked": "2026-11-16",
+  "status": "open",
+  "postings": [
+    {
+      "title": "Software Engineer, AI",
+      "url": "https://www.asana.com/jobs/apply/7962306?gh_jid=7962306",
+      "location": "Vancouver, BC",
+      "opened": "2026-10-23",
+      "date_source": "greenhouse first_published",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "requires '2+ years of professional software engineering experience'; no lead/mentor duties; $146,000-$162,000",
+      "no_sponsorship": false
+    }
+  ],
+  "dropped": [
+    {
+      "url": "https://www.asana.com/jobs/apply/8194522?gh_jid=8194522",
+      "reason": "gone: 404 on greenhouse API and not on the full gh:asana board 2026-11-16"
+    }
+  ],
+  "jobs_page": "https://job-boards.greenhouse.io/asana",
+  "evidence": "gh:asana (113, full) read 2026-11-16: Vancouver Software Engineer, AI (first published 2026-10-23, 2+ yrs, $146-162K CAD, no lead duties) still live via API, kept unlabeled. Vancouver Software Engineer, Product needs 3+. Others senior/staff or Warsaw/Reykjavik.",
+  "confidence": "medium",
+  "last_cycle_opened": "on or before 2026-06-03",
+  "last_cycle_basis": "Tracker: 'Software Engineer Early Career - Product' (Vancouver, Canada) first seen on or before 2026-06-03; outside the Jul-Jan window. US new-grad opening unknown.",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_spec": "gh:asana"
 }

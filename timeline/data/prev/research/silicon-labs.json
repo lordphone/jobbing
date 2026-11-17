@@ -1,43 +1,44 @@
 {
- "checked": "2026-11-09",
- "dropped": [],
- "postings": [
-  {
-   "title": "2027 New College Graduates (talent pool incl. Software and Firmware Engineering: Embedded SW, Cloud SW, Tools, SDK, Software Test)",
-   "url": "https://silabs.wd1.myworkdayjobs.com/SiliconlabsCareers/job/Austin/XMLNAME-2027-New-College-Graduates_21057-1",
-   "location": "Austin, TX",
-   "opened": "2026-09-09",
-   "date_source": "workday startDate",
-   "deadline": null,
-   "grad_window": "Dec 2026 or May 2027 graduation",
-   "live_verified": "api",
-   "level": "new-grad title",
-   "level_basis": "Title '2027 New College Graduates'; graduation Dec 2026 or May 2027",
-   "no_sponsorship": false
-  },
-  {
-   "title": "Software Engineer I (embedded C/C++ firmware, RAIL team) - counted as a software title",
-   "url": "https://silabs.wd1.myworkdayjobs.com/SiliconlabsCareers/job/Austin/Software-Engineer-I_21011-1",
-   "location": "Austin, TX",
-   "opened": "on or before 2026-09-14",
-   "date_source": "workday startDate",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "new-grad title",
-   "level_basis": "Title 'Software Engineer I'; minimum qualification is a Master's degree, no years asked",
-   "no_sponsorship": false
-  }
- ],
- "excluded_reason": null,
- "no_sponsorship": false,
- "last_cycle_opened": null,
- "last_cycle_basis": "jobs.py history: only 2024-09-03 New Grad Software Engineer (closed) and 2025-03-09 Applications Engineer I; nothing 2025-07 to 2026-01",
- "company": "Silicon Labs",
- "tier": 5,
- "status": "open",
- "jobs_page": "https://silabs.wd1.myworkdayjobs.com/SiliconlabsCareers",
- "jobs_spec": "wd:silabs/wd1/SiliconlabsCareers",
- "evidence": "Workday full board (82) re-read 2026-11-09: 2027 New College Graduates talent pool (Austin, software and firmware teams, grad Dec 2026 or May 2027) and Software Engineer I (Austin, Master's minimum) both live via API. Design Engineering pool is hardware.",
- "confidence": "high"
+  "company": "Silicon Labs",
+  "tier": 5,
+  "checked": "2026-11-16",
+  "status": "open",
+  "postings": [
+    {
+      "title": "2027 New College Graduates (talent pool incl. Software and Firmware Engineering: Embedded SW, Cloud SW, Tools, SDK, Software Test)",
+      "url": "https://silabs.wd1.myworkdayjobs.com/SiliconlabsCareers/job/Austin/XMLNAME-2027-New-College-Graduates_21057-1",
+      "location": "Austin, TX",
+      "opened": "2026-09-09",
+      "date_source": "workday startDate",
+      "deadline": null,
+      "grad_window": "Dec 2026 or May 2027 graduation",
+      "live_verified": "api",
+      "level": "new-grad title",
+      "level_basis": "Title '2027 New College Graduates'; graduation Dec 2026 or May 2027",
+      "no_sponsorship": false
+    },
+    {
+      "title": "Software Engineer I (embedded C/C++ firmware, RAIL team) - counted as a software title",
+      "url": "https://silabs.wd1.myworkdayjobs.com/SiliconlabsCareers/job/Austin/Software-Engineer-I_21011-1",
+      "location": "Austin, TX",
+      "opened": "on or before 2026-09-14",
+      "date_source": "workday startDate",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "new-grad title",
+      "level_basis": "Title 'Software Engineer I'; minimum qualification is a Master's degree, no years asked",
+      "no_sponsorship": false
+    }
+  ],
+  "dropped": [],
+  "last_cycle_opened": null,
+  "last_cycle_basis": "jobs.py history: only 2024-09-03 New Grad Software Engineer (closed) and 2025-03-09 Applications Engineer I; nothing 2025-07 to 2026-01",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://silabs.wd1.myworkdayjobs.com/SiliconlabsCareers",
+  "jobs_spec": "wd:silabs/wd1/SiliconlabsCareers",
+  "jobs_spec_basis": "saved board confirmed: Workday board lists 82 via direct API",
+  "evidence": "Workday full board (82) read 2026-11-16 via API: 2027 New College Graduates talent pool (Austin, Dec 2026 or May 2027 graduation) and Software Engineer I (Austin, RAIL firmware, master's min) both live, canApply true. Other SWE roles are II, senior or non-US.",
+  "confidence": "high"
 }

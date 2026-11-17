@@ -1,8 +1,8 @@
 {
   "company": "Health Care Service Corporation (HCSC)",
   "tier": 5,
-  "checked": "2026-11-09",
-  "status": "closed",
+  "checked": "2026-11-16",
+  "status": "not_yet",
   "postings": [],
   "dropped": [],
   "last_cycle_opened": "2026-02-27",
@@ -11,6 +11,7 @@
   "no_sponsorship": false,
   "jobs_page": "https://hcsc.wd1.myworkdayjobs.com/HCSC_External",
   "jobs_spec": "wd:hcsc/wd1/HCSC_External",
-  "evidence": "Workday full board (182) read 2026-11-09: entry-level Developer R0056051 is not on the board and its API returns 403 while live reqs return 200. Early Careers roles are interns or sales; developer roles are Senior or III; BI Engineer is data. No live entry SWE.",
-  "confidence": "medium"
+  "evidence": "Workday full board (211) read 2026-11-16: no developer or software roles at entry level (Senior Developer FACETS, Sr architects). Early Careers New Grad postings are sales/account associates; tech Early Careers items are interns only (Automation Programmer, Product Engineering Developer, Infrastructure). Old Developer R0056051 (tracker 2026-02-27) not on board. Status changed from closed: no this-cycle SWE posting was seen, but an Early Careers program is running, so a tech new-grad posting may follow.",
+  "confidence": "medium",
+  "jobs_spec_basis": "saved board unflagged; jobs.py board not responding, full listing read via direct request"
 }

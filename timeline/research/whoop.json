@@ -1,30 +1,21 @@
 {
-  "company": "WHOOP",
-  "tier": 4,
-  "status": "open",
-  "postings": [
-    {
-      "title": "Software Engineer I (Backend, Growth)",
-      "url": "https://jobs.ashbyhq.com/whoop/d31312c2-236a-45f1-8da7-61a7ca8d1622",
-      "location": "Boston, MA",
-      "opened": "2026-11-09",
-      "date_source": "ashby publishedAt",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "new-grad title",
-      "level_basis": "Software Engineer I; internship, co-op or academic project experience acceptable; works with experienced engineers",
-      "no_sponsorship": false
-    }
-  ],
-  "dropped": [],
-  "last_cycle_opened": "2025-10-30",
-  "last_cycle_basis": "tracker first-seen: Android Engineer 1 - Growth, Boston (jobs.lever.co/whoop/c1ee90e7-697b-49c2-b805-fa2c1ee20e4f); 2024 cycle had 'New Grad: Software Engineer' 2024-08-22",
-  "jobs_page": "https://jobs.ashbyhq.com/whoop",
-  "jobs_spec": "ashby:whoop",
-  "evidence": "Ashby full board (117) read 2026-11-10: SWE I (Backend, Growth) published 2026-11-09, live via API, entry-level but says it is an immediate hire and points Winter 2026/Spring 2027 grads to a separate New Grad Opportunities posting that is not on the board, so a dedicated new-grad req is still to come.",
-  "confidence": "medium",
-  "checked": "2026-11-10",
-  "excluded_reason": null,
-  "no_sponsorship": false
+ "company": "WHOOP",
+ "tier": 4,
+ "status": "closed",
+ "postings": [],
+ "dropped": [
+  {
+   "url": "https://jobs.ashbyhq.com/whoop/d31312c2-236a-45f1-8da7-61a7ca8d1622",
+   "reason": "gone: page shows Job not found and not on Ashby board"
+  }
+ ],
+ "last_cycle_opened": "2025-10-30",
+ "last_cycle_basis": "tracker first-seen: Android Engineer 1 - Growth, Boston (jobs.lever.co/whoop/c1ee90e7-697b-49c2-b805-fa2c1ee20e4f); 2024 cycle had 'New Grad: Software Engineer' 2024-08-22",
+ "jobs_page": "https://jobs.ashbyhq.com/whoop",
+ "jobs_spec": "ashby:whoop",
+ "evidence": "Ashby full board (108) read 2026-11-17: SWE I (Backend, Growth) published 2026-11-09 is gone from the API board and its page shows Job not found. Remaining software roles are SWE II or higher; Mechanical Engineer I is not software. Closed.",
+ "confidence": "medium",
+ "checked": "2026-11-17",
+ "excluded_reason": null,
+ "no_sponsorship": false
 }

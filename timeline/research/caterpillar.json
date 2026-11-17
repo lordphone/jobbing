@@ -1,36 +1,22 @@
 {
-  "company": "Caterpillar",
-  "tier": 5,
-  "checked": "2026-11-10",
-  "status": "open",
-  "postings": [
-    {
-      "title": "Software Engineer",
-      "url": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Chicago-Illinois/Software-Engineer_R0000392873",
-      "location": "Chicago, IL; Peoria, IL; Irving, TX",
-      "opened": "2026-09-06",
-      "date_source": "tracker first seen",
-      "deadline": "2026-11-14",
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "unlabeled",
-      "level_basis": "\"generally within the first 24 months of their career\"; \"0-2 years of relevant experience\"; internships or academic projects a plus; $89,210 start",
-      "no_sponsorship": true
-    }
-  ],
-  "dropped": [
-    {
-      "url": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Irving-Texas/XMLNAME-2027-IT-Analyst---Entry-Level_R0000385332",
-      "reason": "gone: not on the 1031-posting board; deadline 2026-11-09 passed"
-    }
-  ],
-  "last_cycle_opened": "2026-01-26",
-  "last_cycle_basis": "tracker history: Software Engineer (Peoria/Chicago/Irving) first seen 2026-01-26; Early Career Software Engineer 2025-02-18 (spring)",
-  "excluded_reason": null,
-  "no_sponsorship": false,
-  "jobs_page": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers",
-  "jobs_spec": "wd:cat/wd5/CaterpillarCareers",
-  "evidence": "Workday full board (1031) read 2026-11-10. Software Engineer R0000392873 (0-2 yrs, ends 11-14, no sponsorship) listed and live via API. 2027 IT Analyst Entry Level gone. Left out: Autonomy Services SWE (no years stated), embedded, 2+ yr roles.",
-  "confidence": "medium",
-  "jobs_spec_basis": "saved wd board confirmed, lists Caterpillar jobs"
+ "company": "Caterpillar",
+ "tier": 5,
+ "checked": "2026-11-17",
+ "status": "closed",
+ "postings": [],
+ "dropped": [
+  {
+   "url": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Chicago-Illinois/Software-Engineer_R0000392873",
+   "reason": "gone: Workday detail returns permission denied (req taken down), not in board, stated deadline 2026-11-14 passed"
+  }
+ ],
+ "last_cycle_opened": "2026-01-26",
+ "last_cycle_basis": "tracker history: Software Engineer (Peoria/Chicago/Irving) first seen 2026-01-26; Early Career Software Engineer 2025-02-18 (spring)",
+ "excluded_reason": null,
+ "no_sponsorship": false,
+ "jobs_page": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers",
+ "jobs_spec": "wd:cat/wd5/CaterpillarCareers",
+ "evidence": "Workday board (1048, full) read 2026-11-17. Software Engineer R0000392873 (0-2 yrs) still gone. Mossville Software Development Engineer, Irving Software Engineer (Autonomy Services) and Embedded Software Test Engineer state no years or entry signal (no sponsorship, pay $97.5K+), left out as unclear. 2027 ERDP is mechanical/electrical/computer product development, not SWE.",
+ "confidence": "medium",
+ "jobs_spec_basis": "saved board confirmed, lists Caterpillar jobs"
 }

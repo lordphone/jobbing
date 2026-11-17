@@ -1,8 +1,21 @@
 {
-  "company": "SpaceX",
-  "tier": 2,
-  "checked": "2026-11-09",
-  "status": "excluded",
+  "checked": "2026-11-16",
+  "dropped": [
+    {
+      "url": "https://boards.greenhouse.io/spacex/jobs/8493079002",
+      "reason": "gone: Greenhouse API returns Job not found"
+    },
+    {
+      "url": "https://boards.greenhouse.io/spacex/jobs/8802882002",
+      "reason": "ruled out: ability to secure the necessary clearance is essential (Starshield)"
+    },
+    {
+      "url": "https://boards.greenhouse.io/spacex/jobs/8802897002",
+      "reason": "ruled out: ability to secure the necessary clearance is essential (Starshield)"
+    }
+  ],
+  "excluded_reason": null,
+  "no_sponsorship": false,
   "postings": [
     {
       "title": "New Graduate Engineer, Software - '26/'27 (Starlink)",
@@ -38,19 +51,6 @@
       "date_source": "greenhouse first_published",
       "deadline": null,
       "grad_window": "Class of 2026 or 2027",
-      "live_verified": "api",
-      "level": "new-grad title",
-      "level_basis": null,
-      "no_sponsorship": false
-    },
-    {
-      "title": "New Graduate Engineer, Software",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8493079002",
-      "location": "Hawthorne, CA",
-      "opened": "2026-04-03",
-      "date_source": "greenhouse first_published",
-      "deadline": null,
-      "grad_window": "Graduating 2026 or 2027",
       "live_verified": "api",
       "level": "new-grad title",
       "level_basis": null,
@@ -161,39 +161,26 @@
       "no_sponsorship": false
     },
     {
-      "title": "New Graduate Engineer, Security Software (Starshield)",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8802882002",
+      "title": "New Graduate Engineer, Aerospace Software (Starfall)",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8939697002",
       "location": "Hawthorne, CA",
-      "opened": "2026-09-11",
+      "opened": "2026-11-12",
       "date_source": "greenhouse first_published",
       "deadline": null,
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "new-grad title",
-      "level_basis": null,
-      "no_sponsorship": false
-    },
-    {
-      "title": "New Graduate Engineer, Security Software (Starshield)",
-      "url": "https://boards.greenhouse.io/spacex/jobs/8802897002",
-      "location": "Washington, DC",
-      "opened": "2026-09-11",
-      "date_source": "greenhouse first_published",
-      "deadline": null,
-      "grad_window": null,
+      "grad_window": "Class of 2026 or 2027",
       "live_verified": "api",
       "level": "new-grad title",
       "level_basis": null,
       "no_sponsorship": false
     }
   ],
-  "dropped": [],
+  "company": "SpaceX",
+  "tier": 2,
+  "status": "open",
   "last_cycle_opened": "2025-09-02",
   "last_cycle_basis": "tracker first seen: New Graduate Engineer - Software - Starlink (Redmond, WA), jobs.py history",
-  "excluded_reason": "us person / itar",
-  "no_sponsorship": false,
   "jobs_page": "https://job-boards.greenhouse.io/spacex",
   "jobs_spec": "gh:spacex",
-  "evidence": "Greenhouse API (full, 2901) read 2026-11-09: same 14 software new-grad postings live. Posting text: 'ITAR REQUIREMENTS: ... applicant must be a (i) U.S. citizen or national, (ii) U.S. lawful, permanent resident ..., (iii) Refugee ..., or (iv) Asylee', so excluded.",
+  "evidence": "Greenhouse API full board (2787) read 2026-11-16: 12 software new-grad postings still live incl. Aerospace Software (Starfall) first published 2026-11-12; Hawthorne Software 8493079002 now 404 (dropped). ITAR line allows green card holders and those eligible for authorization, so not excluded. Starshield security roles need clearance.",
   "confidence": "high"
 }

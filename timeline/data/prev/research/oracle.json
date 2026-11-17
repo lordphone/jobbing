@@ -1,32 +1,45 @@
 {
- "company": "Oracle",
- "slug": "oracle",
- "tier": 3,
- "checked": "2026-11-09",
- "status": "open",
- "postings": [
-  {
-   "title": "February 2027 - Undergrad Software Engineer - Oracle Cloud Infrastructure (OCI) - Nashville, TN",
-   "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/346357",
-   "location": "Nashville, TN, United States",
-   "opened": "2026-09-30",
-   "date_source": "oracle API posted date",
-   "deadline": null,
-   "grad_window": "Bachelor's completed by Jan 2027, or graduated within 12 months before Feb 2027 start",
-   "live_verified": "api",
-   "level": "new-grad title",
-   "level_basis": null,
-   "no_sponsorship": true
-  }
- ],
- "dropped": [],
- "last_cycle_opened": "2025-08-07",
- "last_cycle_basis": "tracker first seen 'Undergrad Software Engineer' (Seattle, WA), jobs.py history; 'Advanced Degree Software Engineer' postings appeared 2025-10-26",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://careers.oracle.com/en/sites/jobsearch",
- "jobs_spec": "oracle:eeho.fa.us2.oraclecloud.com/CX_45001",
- "jobs_spec_basis": "careers.oracle.com redirects to jobsearch site; CX_45001 board holds the Undergrad SWE",
- "evidence": "Oracle API CX_45001 full board (2855) re-read 2026-11-09, engineering titles screened: only entry SWE is Feb 2027 Undergrad SWE OCI Nashville (posted 2026-09-30, live via API, no visa sponsorship). Other US SWE ask 3+ to 8+ yrs; Support Engineer 1 is support.",
- "confidence": "high"
+  "company": "Oracle",
+  "slug": "oracle",
+  "tier": 3,
+  "checked": "2026-11-16",
+  "status": "open",
+  "postings": [
+    {
+      "title": "February 2027 - Undergrad Software Engineer - Oracle Cloud Infrastructure (OCI) - Nashville, TN",
+      "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/346357",
+      "location": "Nashville, TN, United States",
+      "opened": "2026-09-30",
+      "date_source": "oracle API posted date",
+      "deadline": null,
+      "grad_window": "Bachelor's completed by Jan 2027, or graduated within 12 months before Feb 2027 start",
+      "live_verified": "api",
+      "level": "new-grad title",
+      "level_basis": null,
+      "no_sponsorship": true
+    },
+    {
+      "title": "Site Reliability Engineer - OCI (Start Date: Feb 2027)",
+      "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/350510",
+      "location": "Nashville, TN, United States",
+      "opened": "2026-11-12",
+      "date_source": "oracle API posted date",
+      "deadline": null,
+      "grad_window": "Bachelor's by or within 12 months of Feb 2027 cohort start",
+      "live_verified": "api",
+      "level": "new-grad title",
+      "level_basis": null,
+      "no_sponsorship": true
+    }
+  ],
+  "dropped": [],
+  "last_cycle_opened": "2025-08-07",
+  "last_cycle_basis": "tracker first seen 'Undergrad Software Engineer' (Seattle, WA), jobs.py history; 'Advanced Degree Software Engineer' postings appeared 2025-10-26",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://careers.oracle.com/en/sites/jobsearch",
+  "jobs_spec": "oracle:eeho.fa.us2.oraclecloud.com/CX_45001",
+  "jobs_spec_basis": "saved board read in full 2026-11-11",
+  "evidence": "Oracle API CX_45001 full board (2842) read 2026-11-16: Feb 2027 Undergrad SWE OCI Nashville (2026-09-30) and Feb 2027 SRE OCI Nashville (2026-11-12) live via API, both no visa sponsorship. Other SWE roles need 3+ to 8+ years; Support Engineer 1 roles are support, not software.",
+  "confidence": "high"
 }

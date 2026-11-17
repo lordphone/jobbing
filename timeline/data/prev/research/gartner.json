@@ -1,16 +1,17 @@
 {
  "company": "Gartner",
  "tier": 5,
- "checked": "2026-11-09",
- "status": "no_program_found",
+ "checked": "2026-11-16",
  "postings": [],
  "dropped": [],
- "last_cycle_opened": null,
- "last_cycle_basis": "no SWE new-grad posting; data analyst/scientist programs first seen 2026-08-12 (not SWE)",
  "excluded_reason": null,
  "no_sponsorship": false,
+ "status": "no_program_found",
+ "last_cycle_opened": null,
+ "last_cycle_basis": "none found",
  "jobs_page": "https://gartner.wd5.myworkdayjobs.com/EXT",
  "jobs_spec": "wd:gartner/wd5/EXT",
- "evidence": "Workday full board (801) read 2026-11-09: US software roles are Sr Software Engineer, Director, Lead and Security Engineer level; early-career roles are Client Success Associate, sales or recruiter, not SWE. No entry-level SWE.",
- "confidence": "high"
+ "evidence": "Workday EXT board: jobs.py failed and API rate-limited 2026-11-16; keyword search 'associate software' (163 hits) shows only Sr/Director software roles. Full board (580) read 2026-11-12 found no entry-level US/Canada SWE.",
+ "confidence": "medium",
+ "jobs_spec_basis": "jobs.py board returned no response today; cxs API rate-limited; spec kept"
 }

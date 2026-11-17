@@ -1,30 +1,17 @@
 {
-  "checked": "2026-11-10",
-  "postings": [
-    {
-      "title": "Kearney Activate - Full Stack Developer",
-      "url": "https://kearney.recsolu.com/jobs/pFWlCf7NgPtjotUYjjuWHQ?job_board_id=EPd41qlA4_03IncZMnWyRQ",
-      "location": "Washington, DC",
-      "opened": "2026-07-28",
-      "date_source": "page text",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "browser",
-      "level": "unlabeled",
-      "level_basis": "roughly 1-3 years of experience, or equivalent aptitude demonstrated through coursework",
-      "no_sponsorship": false
-    }
-  ],
-  "dropped": [],
-  "last_cycle_opened": null,
-  "last_cycle_basis": "none found; tracker has no dated Kearney SWE entry",
-  "excluded_reason": "clearance",
-  "no_sponsorship": false,
-  "jobs_spec": null,
-  "company": "Kearney",
-  "tier": 5,
-  "status": "excluded",
-  "jobs_page": "https://kearney.recsolu.com/job_boards/1",
-  "evidence": "2026-11-10: Activate Full Stack Developer (DC) page loads and states 'Ability to obtain, or current possession of, a U.S. Secret security clearance is required'. Recsolu board has no other US software roles (page 1 read 2026-11-09).",
-  "confidence": "medium"
+ "company": "Kearney",
+ "tier": 5,
+ "checked": "2026-11-17",
+ "status": "no_program_found",
+ "postings": [],
+ "dropped": [],
+ "last_cycle_opened": null,
+ "last_cycle_basis": "jobs.py history: Full Stack Developer (Boston/DC) first seen 2026-07-28, not entry-level cycle",
+ "excluded_reason": null,
+ "no_sponsorship": false,
+ "jobs_page": "https://kearney.recsolu.com/job_boards/1",
+ "jobs_spec": null,
+ "jobs_spec_basis": "careers page job search links to recsolu board; no API",
+ "evidence": "Browser read of kearney.recsolu.com 2026-11-17, all 164 results loaded: only software roles are Activate Senior Full Stack Developer (Washington DC), Senior Data Scientist & Product Engineer (posting states U.S. Secret clearance), Data and AI Solution Architect (Boston) and a Warsaw Forward Deployed Engineer. Rest are consulting. No entry-level US SWE.",
+ "confidence": "medium"
 }

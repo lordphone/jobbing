@@ -1,21 +1,21 @@
 {
-  "company": "Schweitzer Engineering Laboratories",
-  "tier": 5,
-  "checked": "2026-11-10",
-  "status": "closed",
-  "postings": [],
-  "dropped": [
-    {
-      "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Associate-Software-Engineer_2026-23435",
-      "reason": "gone: not on the full Workday board list and detail lookup finds no posting"
-    }
-  ],
-  "last_cycle_opened": null,
-  "last_cycle_basis": "no tracker history for SEL software roles; tracker history shows Associate Software Engineer postings Apr-Jul 2026 (all closed)",
-  "excluded_reason": null,
-  "no_sponsorship": false,
-  "jobs_page": "https://selinc.wd1.myworkdayjobs.com/SEL",
-  "jobs_spec": "wd:selinc/wd1/SEL",
-  "evidence": "Workday full board (80) read 2026-11-10: Associate Software Engineer (Pullman, Oct 2026) still gone. Software Engineering Technician is an hourly technician role, Project Engineer I Automation is power-systems substation work, Firmware Engineer is firmware. Prior run saw Data Engineer needing citizenship or green card.",
-  "confidence": "medium"
+ "company": "Schweitzer Engineering Laboratories",
+ "tier": 5,
+ "checked": "2026-11-17",
+ "status": "closed",
+ "postings": [],
+ "dropped": [
+  {
+   "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Associate-Software-Engineer_2026-23435",
+   "reason": "gone: Workday job API 403 permission denied (S22, taken down), absent from full board"
+  }
+ ],
+ "last_cycle_opened": null,
+ "last_cycle_basis": "no tracker history for SEL software roles; tracker history shows Associate Software Engineer postings Apr-Jul 2026 (all closed)",
+ "excluded_reason": null,
+ "no_sponsorship": false,
+ "jobs_page": "https://selinc.wd1.myworkdayjobs.com/SEL",
+ "jobs_spec": "wd:selinc/wd1/SEL",
+ "evidence": "Workday full board (306) read 2026-11-17. Associate Software Engineer (Pullman, 2026-23435) stays taken down. Software Engineering Technician is a technician role; Associate Integration & Automation and Rotation Program are power-systems/hardware. Firmware roles are firmware/hardware or Lead; software intern only.",
+ "confidence": "medium"
 }

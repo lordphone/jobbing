@@ -1,6 +1,7 @@
 {
  "company": "Plex",
  "tier": 4,
+ "checked": "2026-11-17",
  "status": "no_program_found",
  "postings": [],
  "dropped": [],
@@ -10,8 +11,7 @@
  "no_sponsorship": false,
  "jobs_page": "https://www.plex.tv/careers/open-jobs/",
  "jobs_spec": null,
- "evidence": "2026-11-10: plex.tv/careers/open-jobs fetched (HTTP 200): 'Current Openings (0) ... No open positions at the moment'. Also 0 openings on 2026-11-06. Earlier web search found only senior roles; no new-grad posting or program.",
+ "evidence": "plex.tv/careers/open-jobs fetched over HTTP 2026-11-17 shows 'Current Openings (0) ... No open positions at the moment'. No new-grad posting or program.",
  "confidence": "medium",
- "checked": "2026-11-10",
- "slug": "plex"
+ "jobs_spec_basis": "careers page itself lists openings; no external board"
 }

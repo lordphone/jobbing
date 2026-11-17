@@ -1,30 +1,43 @@
 {
- "company": "Q2",
- "tier": 5,
- "checked": "2026-11-09",
- "status": "open",
- "postings": [
-  {
-   "title": "Data Engineer",
-   "url": "https://q2ebanking.wd5.myworkdayjobs.com/Q2/job/Austin-TX/Data-Engineer_REQ-12855-1",
-   "location": "Austin, TX",
-   "opened": "2026-10-22",
-   "date_source": "workday postedOn (5 days ago, as read 2026-10-28)",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "unlabeled",
-   "level_basis": "'minimum of 2 years of related work experience; or an advanced degree'; 'work closely with experienced engineers... gradually take on more responsibility'",
-   "no_sponsorship": true
-  }
- ],
- "dropped": [],
- "last_cycle_opened": "2025-09-19",
- "last_cycle_basis": "tracker history: Software Engineer (Morrisville, NC) first seen 2025-09-19",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://q2ebanking.wd5.myworkdayjobs.com/Q2",
- "jobs_spec": "wd:q2ebanking/wd5/Q2",
- "evidence": "2026-11-09: Workday board (64, full) read; Data Engineer REQ-12855 live (listed, apply enabled), 2 yrs or advanced degree, works with experienced engineers; unable to sponsor. Left out Intermediate SWE REQ-12925 (mid-level title, duty to mentor teammates), ML Eng 12877 (2-5), 12438 (5-8), Implementation Eng (5-7).",
- "confidence": "medium"
+  "company": "Q2",
+  "tier": 5,
+  "checked": "2026-11-16",
+  "status": "open",
+  "postings": [
+    {
+      "title": "Software Engineer",
+      "url": "https://q2ebanking.wd5.myworkdayjobs.com/Q2/job/Austin-TX/Software-Engineer_REQ-12953",
+      "location": "Austin, TX",
+      "opened": "2026-11-13",
+      "date_source": "workday cxs startDate",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "'Typically requires a Bachelor's degree and up to 2 years of software development experience'",
+      "no_sponsorship": true
+    },
+    {
+      "title": "Data Engineer",
+      "url": "https://q2ebanking.wd5.myworkdayjobs.com/Q2/job/Austin-TX/Data-Engineer_REQ-12855-1",
+      "location": "Austin, TX",
+      "opened": "2026-10-22",
+      "date_source": "workday postedOn (5 days ago, as read 2026-10-28)",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "'minimum of 2 years of related work experience; or an advanced degree'; 'work closely with experienced engineers... gradually take on more responsibility'",
+      "no_sponsorship": true
+    }
+  ],
+  "dropped": [],
+  "last_cycle_opened": "2025-09-19",
+  "last_cycle_basis": "tracker history: Software Engineer (Morrisville, NC) first seen 2025-09-19",
+  "excluded_reason": null,
+  "no_sponsorship": true,
+  "jobs_page": "https://q2ebanking.wd5.myworkdayjobs.com/Q2",
+  "jobs_spec": "wd:q2ebanking/wd5/Q2",
+  "evidence": "2026-11-16: Workday cxs search read. New Software Engineer REQ-12953 (up to 2 yrs) and Data Engineer REQ-12855 (2 yrs or advanced degree) live, no sponsorship. Left out Intermediate SWE REQ-12925 (mid level, mentor duties), ML Engineer 12877/12438 (2-5 yrs), Implementation Engineer.",
+  "confidence": "medium"
 }

@@ -1,48 +1,48 @@
 {
-  "company": "AbbVie",
-  "tier": 5,
-  "status": "open",
-  "postings": [
-    {
-      "title": "Associate Software Engineer I",
-      "url": "https://jobs.smartrecruiters.com/AbbVie/3743990016715126",
-      "location": "North Chicago, IL",
-      "opened": "2026-11-07",
-      "date_source": "smartrecruiters releasedDate",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "unlabeled",
-      "level_basis": "Associate Software Engineer I, API level Entry Level; required: Bachelor's in CS, no years of experience asked",
-      "no_sponsorship": false
-    },
-    {
-      "title": "Associate Engineer, Technology II",
-      "url": "https://jobs.smartrecruiters.com/AbbVie/3743990015744723",
-      "location": "North Chicago, IL",
-      "opened": "2026-09-28",
-      "date_source": "smartrecruiters releasedDate",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "unlabeled",
-      "level_basis": "Bachelor's with 2 yrs OR Master's with no additional experience; Associate title; API level Entry Level",
-      "no_sponsorship": false
-    }
-  ],
-  "dropped": [
-    {
-      "url": "https://jobs.smartrecruiters.com/AbbVie/3743990016568546",
-      "reason": "gone: jobs.py detail says CLOSED, SmartRecruiters active=false (Associate Device Software Engineer, Irvine)"
-    }
-  ],
-  "last_cycle_opened": null,
-  "last_cycle_basis": "tracker: 2024-08 New Grad 2025 Technical Early Talent Program (two cycles ago); nothing SWE-entry between Jul 2025-Jan 2026 (only a 2026 BTS Extern, 2025-11)",
-  "jobs_page": "https://jobs.smartrecruiters.com/AbbVie",
-  "jobs_spec": "sr:AbbVie",
-  "evidence": "SmartRecruiters full board (2010) screened 2026-11-09. New Associate Software Engineer I (Entry Level, Bachelor's, no years) added; Device SWE now closed. Associate Engineer, Technology I (entry, software/data/infra track unspecified) left out as not clearly SWE. AI Platform, Semantic AI, InfoSec SWE need 4-6 yrs.",
-  "confidence": "medium",
-  "checked": "2026-11-09",
-  "excluded_reason": null,
-  "no_sponsorship": false
+ "checked": "2026-11-16",
+ "postings": [
+  {
+   "title": "Associate Engineer, Technology II",
+   "url": "https://jobs.smartrecruiters.com/AbbVie/3743990015744723",
+   "location": "North Chicago, IL",
+   "opened": "2026-09-28",
+   "date_source": "smartrecruiters releasedDate",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "api",
+   "level": "unlabeled",
+   "level_basis": "Bachelor's with 2 yrs OR Master's with 0 yrs; Associate title; API level Entry Level (HPC software, CI/CD)",
+   "no_sponsorship": false
+  },
+  {
+   "title": "Associate Engineer, Technology II (Integration Services)",
+   "url": "https://jobs.smartrecruiters.com/AbbVie/3743990016890636",
+   "location": "Irvine, CA",
+   "opened": "2026-11-16",
+   "date_source": "smartrecruiters releasedDate",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "api",
+   "level": "unlabeled",
+   "level_basis": "Bachelor's with 2 yrs OR Master's with 0 yrs; API level Entry Level; builds API/middleware integrations under guidance",
+   "no_sponsorship": false
+  }
+ ],
+ "dropped": [
+  {
+   "url": "https://jobs.smartrecruiters.com/AbbVie/3743990016715126",
+   "reason": "gone: jobs.py detail says CLOSED (SmartRecruiters active=false) and not on the board"
+  }
+ ],
+ "last_cycle_opened": null,
+ "last_cycle_basis": "tracker: 2024-08 New Grad 2025 Technical Early Talent Program (two cycles ago); nothing SWE-entry between Jul 2025-Jan 2026",
+ "excluded_reason": null,
+ "no_sponsorship": false,
+ "company": "AbbVie",
+ "tier": 5,
+ "status": "open",
+ "jobs_page": "https://jobs.smartrecruiters.com/AbbVie",
+ "jobs_spec": "sr:AbbVie",
+ "evidence": "SmartRecruiters board (2080, full) read 2026-11-16. Associate Software Engineer I now CLOSED. Kept HPC Associate Engineer Technology II; added new Irvine integration role (entry level, Master 0 yrs). DevSecOps, AI Platform, InfoSec SWE need 4-6 yrs; TDP is manufacturing.",
+ "confidence": "medium"
 }

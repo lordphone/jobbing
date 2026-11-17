@@ -3,14 +3,19 @@
  "tier": 4,
  "status": "closed",
  "postings": [],
- "dropped": [],
+ "dropped": [
+  {
+   "url": "https://sofi.com/careers/job/8198207003?gh_jid=8198207003",
+   "reason": "gone: Greenhouse API 404 Job not found; same team now lists only Staff Software Engineer 8198249003"
+  }
+ ],
  "last_cycle_opened": "2025-08-15",
  "last_cycle_basis": "tracker first seen 2025-08-15, New Grad Fullstack Software Engineer - Home Loans, Seattle WA / Helena MT",
- "excluded_reason": null,
- "no_sponsorship": false,
  "jobs_page": "https://job-boards.greenhouse.io/sofi",
  "jobs_spec": "gh:sofi",
- "evidence": "gh:sofi full board (45) read 2026-11-09: engineering roles are Senior, Staff, Principal or Manager only. Software Engineer, AML (Seattle, published 2026-10-23, Master's + 2 yrs) was already gone (API 404) and is not on the board. No entry-level SWE open; last cycle opened 2025-08.",
- "confidence": "high",
- "checked": "2026-11-09"
+ "evidence": "gh:sofi full board (50) read 2026-11-16: no entry-level software roles; all engineering titles are Senior/Staff/Principal/Manager. Earlier Software Engineer (IC2) Streaming and Workflows posting stays gone (404), so closed.",
+ "confidence": "medium",
+ "checked": "2026-11-16",
+ "excluded_reason": null,
+ "no_sponsorship": false
 }

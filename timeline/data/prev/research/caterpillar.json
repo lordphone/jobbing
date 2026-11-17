@@ -1,27 +1,13 @@
 {
   "company": "Caterpillar",
   "tier": 5,
-  "checked": "2026-11-09",
-  "status": "open",
-  "postings": [
-    {
-      "title": "Software Engineer",
-      "url": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Chicago-Illinois/Software-Engineer_R0000392873",
-      "location": "Chicago, IL; Peoria, IL; Irving, TX",
-      "opened": "2026-09-06",
-      "date_source": "tracker first seen",
-      "deadline": "2026-11-14",
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "unlabeled",
-      "level_basis": "\"generally within the first 24 months of their career\"; \"0-2 years of relevant experience\"; internships or academic projects a plus; $89,210 start",
-      "no_sponsorship": true
-    }
-  ],
+  "checked": "2026-11-16",
+  "status": "closed",
+  "postings": [],
   "dropped": [
     {
-      "url": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Irving-Texas/XMLNAME-2027-IT-Analyst---Entry-Level_R0000385332",
-      "reason": "gone: deadline 2026-11-09 passed; not in the 560-posting board or search, CXS API returns 403 permission denied (same as other removed reqs)"
+      "url": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Chicago-Illinois/Software-Engineer_R0000392873",
+      "reason": "gone: Workday detail returns permission denied (req taken down), not in board searches, stated deadline 2026-11-14 passed"
     }
   ],
   "last_cycle_opened": "2026-01-26",
@@ -30,7 +16,7 @@
   "no_sponsorship": false,
   "jobs_page": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers",
   "jobs_spec": "wd:cat/wd5/CaterpillarCareers",
-  "evidence": "Workday full board (560) read 2026-11-09. Software Engineer R0000392873 (0-2 yrs, ends 11-14, no sponsorship) live via API. 2027 IT Analyst Entry Level gone from board. Left out: Autonomy Services SWE (no years stated, Java backend, $97K-158K), Digital Twin, embedded, 2+ yr roles.",
+  "evidence": "Workday searched 2026-11-16 (board 1042, software/early-career/graduate/developer/ML queries). Software Engineer R0000392873 (0-2 yrs) is now taken down. New Mossville Software Development Engineer and Irving Software Engineer (Autonomy Services) state no years or entry signal (Java/Python skills, architecture duties, no sponsorship), left out as unclear. Early Career Welder not software.",
   "confidence": "medium",
-  "jobs_spec_basis": "saved wd board confirmed, lists Caterpillar jobs"
+  "jobs_spec_basis": "saved board confirmed, lists Caterpillar jobs"
 }

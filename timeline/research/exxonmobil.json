@@ -1,6 +1,7 @@
 {
   "company": "ExxonMobil",
   "tier": 5,
+  "checked": "2026-11-17",
   "status": "open",
   "postings": [
     {
@@ -37,7 +38,7 @@
   "no_sponsorship": false,
   "jobs_page": "https://jobs.exxonmobil.com/search/",
   "jobs_spec": null,
-  "evidence": "jobs.exxonmobil.com software search read 2026-11-10 (29 US results): Trading new-grad program (listed Nov 5) and 2026USH Trading Desk Full Stack Developer (listed Oct 28) both still listed. Other software roles are Advanced or Lead. Earlier dates kept.",
+  "evidence": "jobs.exxonmobil.com searches and both posting pages fetched over HTTP 2026-11-17: both still show Apply now (Global Trading new-grad program, graduating 2026/2027; 2026USH Trading Desk Full Stack Developer, listed Sep 29). Other full stack roles are Advanced/Lead or non-US; STEM Early Career pool not software-specific, not counted. Earlier dates kept.",
   "confidence": "medium",
-  "checked": "2026-11-10"
+  "jobs_spec_basis": "no API board; jobs.exxonmobil.com search and posting pages read over HTTP"
 }

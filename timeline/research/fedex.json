@@ -1,35 +1,17 @@
 {
  "company": "FedEx",
  "tier": 5,
- "status": "open",
- "postings": [
-  {
-   "title": "AI Engineer I",
-   "url": "https://careers.fedex.com/ai-engineer-i/job/P25-394289-1",
-   "location": "Memphis, TN; Plano, TX; Pittsburgh, PA",
-   "opened": "2026-11-05",
-   "date_source": "tracker first seen / earlier page JSON-LD datePosted",
-   "deadline": "2026-11-12",
-   "grad_window": null,
-   "live_verified": "browser",
-   "level": "unlabeled",
-   "level_basis": "Level I; minimum experience 'academic projects or internships' with Pandas, Scikit-learn, basic PyTorch/TensorFlow; Bachelor's",
-   "no_sponsorship": false
-  }
- ],
+ "status": "closed",
+ "postings": [],
  "last_cycle_opened": null,
  "last_cycle_basis": "tracker 2025-01-25 Software Engineer I and II - Gen AI (Memphis), before the Jul 2025 window; nothing found Jul 2025-Jan 2026",
  "jobs_page": "https://careers.fedex.com/jobs",
  "jobs_spec": null,
- "evidence": "2026-11-10 re-read: AI Engineer I Memphis/Plano/Pittsburgh (P25-394289-1) live with Apply, needs only academic projects, apply by 2026-11-12. P25-394914-1 now returns 404 page. Other listed SWE roles are II or Senior.",
+ "evidence": "careers.fedex.com English sitemap (3064 URLs) read 2026-11-17: AI Engineer I P25-394289-1 (opened 2026-11-05) still 404 and absent, so closed. Remaining SWE/AI roles are Senior, III, Principal or Lead; Full Stack Developer II is Hyderabad; Data Engineer II (Memphis) prefers 2-3 yrs and mentors juniors; only interns/co-ops at entry level.",
  "confidence": "medium",
- "checked": "2026-11-10",
- "dropped": [
-  {
-   "url": "https://careers.fedex.com/ai-engineer-i/job/P25-394914-1",
-   "reason": "gone: page returns 404 Page Not Found 2026-11-10"
-  }
- ],
+ "checked": "2026-11-17",
+ "dropped": [],
  "excluded_reason": null,
- "no_sponsorship": false
+ "no_sponsorship": false,
+ "deadline": null
 }

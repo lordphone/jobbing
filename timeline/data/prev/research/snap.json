@@ -1,7 +1,6 @@
 {
   "company": "Snap",
   "tier": 3,
-  "checked": "2026-11-09",
   "status": "open",
   "postings": [
     {
@@ -14,14 +13,14 @@
       "grad_window": null,
       "live_verified": "api",
       "level": "unlabeled",
-      "level_basis": "Level 3 (Snap's entry level); requires 2+ yrs after a bachelor's, or master's plus 1+ yr post-graduate full-stack experience",
+      "level_basis": "Level 3 (Snap's entry level); requires 2+ yrs after a bachelor's, or master's plus 1+ yr post-graduate full-stack experience; pay from $107,000",
       "no_sponsorship": false
     }
   ],
   "dropped": [
     {
       "url": "https://snapchat.wd1.myworkdayjobs.com/sourced/job/Toronto-Canada/Software-Engineer--Level-3--Backend_R0047218",
-      "reason": "gone: browser page shows 'The page you are looking for doesn't exist', not on snap or sourced boards"
+      "reason": "gone: browser page shows page does not exist, not on snap or sourced boards"
     }
   ],
   "last_cycle_opened": "2024-09-26",
@@ -30,7 +29,8 @@
   "no_sponsorship": false,
   "jobs_page": "https://snapchat.wd1.myworkdayjobs.com/snap",
   "jobs_spec": "wd:snapchat/wd1/snap",
-  "evidence": "2026-11-09 Workday snap (215) and sourced (187) boards read in full. Toronto Level 3 Backend (R0047218, Snap's entry level, opened 2026-10-16) gone: browser page says it doesn't exist, not on either board. US SWE roles are Level 4+ (Level 4 asks 2+ yrs post-BS or Master's + 1 yr, pay $157K+), left out. verify_dropped: put back \"Applications Engineer, Level 3\", its API shows it live.",
+  "jobs_spec_basis": "saved wd1 snap board confirmed: 215 postings read in full; sourced site is a mirror",
+  "evidence": "Workday snap board (215, full) read 2026-11-16. Applications Engineer Level 3 (Snap entry level, 2+ yrs or MS+1) live via API, kept (Workday date moved to 2026-11-10, earlier 2026-10-15 kept). US SWE Level 4 roles (Backend, Full Stack, Android, ML; pay $157K+) ask the same 2+ yrs but sit a level above entry, left out; tracker Backend L4 lead is on the sourced mirror.",
   "confidence": "medium",
-  "jobs_spec_basis": "saved wd1 snap board confirmed: 215 postings read in full; sourced site is a mirror"
+  "checked": "2026-11-16"
 }

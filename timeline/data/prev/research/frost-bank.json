@@ -1,21 +1,21 @@
 {
-  "company": "Frost Bank",
-  "tier": 5,
-  "status": "closed",
-  "postings": [],
-  "dropped": [
-    {
-      "url": "https://frostbank.wd5.myworkdayjobs.com/External/job/San-Antonio-TX---Downtown/Trust-Programmer-Analyst-I_R262045",
-      "reason": "gone: not on the Workday board; detail API returns permission denied, page does not exist"
-    }
-  ],
-  "last_cycle_opened": "2025-10-26",
-  "last_cycle_basis": "tracker first seen 2025-10-26: Engineer 1 - AI, San Antonio (frostbank Workday R251733)",
-  "excluded_reason": null,
-  "no_sponsorship": false,
-  "jobs_page": "https://careers.frostbank.com/us/en",
-  "jobs_spec": "wd:frostbank/wd5/External",
-  "evidence": "Workday full board (189) read 2026-11-09. Trust Programmer Analyst I (opened 2026-10-21) still not on the board and its detail API returns permission denied (gone). Remaining: Software Engineer II/III, Quality Automation Engineer I (test automation role, left out).",
-  "confidence": "medium",
-  "checked": "2026-11-09"
+ "company": "Frost Bank",
+ "tier": 5,
+ "status": "closed",
+ "postings": [],
+ "dropped": [
+  {
+   "url": "https://frostbank.wd5.myworkdayjobs.com/External/job/San-Antonio-TX---Downtown/Trust-Programmer-Analyst-I_R262045",
+   "reason": "gone: not on the Workday board; detail API returns permission denied, page does not exist"
+  }
+ ],
+ "last_cycle_opened": "2025-10-26",
+ "last_cycle_basis": "tracker first seen 2025-10-26: Engineer 1 - AI, San Antonio (frostbank Workday R251733)",
+ "excluded_reason": null,
+ "no_sponsorship": false,
+ "jobs_page": "https://careers.frostbank.com/us/en",
+ "jobs_spec": "wd:frostbank/wd5/External",
+ "evidence": "Workday full board (185) read 2026-11-16. Trust Programmer Analyst I (opened 2026-10-21) detail says CLOSED, only Analyst II remains. Quality Automation Engineer I (Playwright) is a test role, left out; Software Engineer roles are II/III. This-cycle entry posting gone, so closed.",
+ "confidence": "medium",
+ "checked": "2026-11-16"
 }

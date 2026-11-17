@@ -1,16 +1,17 @@
 {
-  "checked": "2026-11-09",
+  "company": "MSG Entertainment (Madison Square Garden Entertainment)",
+  "tier": 5,
+  "checked": "2026-11-16",
+  "status": "no_program_found",
   "postings": [],
   "dropped": [],
   "last_cycle_opened": null,
-  "last_cycle_basis": "none found; no tracker history",
+  "last_cycle_basis": "no last-cycle new-grad SWE posting found",
   "excluded_reason": null,
   "no_sponsorship": false,
-  "jobs_spec": null,
-  "company": "MSG Entertainment (Madison Square Garden Entertainment)",
-  "tier": 5,
-  "status": "no_program_found",
   "jobs_page": "https://www.msgentertainment.com/jobs/",
-  "evidence": "msgentertainment.com/jobs (58 listings, server-rendered, Greenhouse-backed) fetched 2026-11-09: tech listings are VP Technology Transformation, Director Network Operations, Senior Manager DevOps and Cloud Engineering, Manager Engineering, Senior Manager Engineering. No entry-level or new-grad software role; no university program found.",
-  "confidence": "medium"
+  "jobs_spec": null,
+  "jobs_spec_basis": "site lists jobs itself (Greenhouse-backed gh_jid links); no jobs.py spec; page read over HTTP",
+  "evidence": "msgentertainment.com/jobs listings (Greenhouse-backed, no API spec saved) fetched 2026-11-16: tech roles are Director, VP, Senior Manager or Manager level (e.g. Director Network Operations, Senior Manager DevOps & Cloud Engineering); rest are venue, security, finance, HR. No entry software role or university program.",
+  "confidence": "high"
 }

@@ -1,26 +1,70 @@
 {
- "company": "American Airlines",
- "tier": 5,
- "checked": "2026-11-10",
- "status": "closed",
- "postings": [],
- "dropped": [
-  {
-   "url": "https://jobs.aa.com/job/Sr-Associate-EngineerEngineer%2C-IT-Software/89117-en_US",
-   "reason": "gone: page shows \"You can't view this job because it's not available at this time\" (seen twice 2026-11-10)"
-  },
-  {
-   "url": "https://jobs.aa.com/job/Sr-Associate-EngineerEngineer%2C-IT-Software/89114-en_US",
-   "reason": "gone: page shows \"You can't view this job because it's not available at this time\""
-  }
- ],
- "last_cycle_opened": null,
- "last_cycle_basis": "no evidence found",
+ "checked": "2026-11-17",
  "excluded_reason": null,
  "no_sponsorship": false,
+ "dropped": [],
+ "postings": [
+  {
+   "title": "Sr Associate Engineer/Engineer, IT Software",
+   "url": "https://jobs.aa.com/job/Sr-Associate-EngineerEngineer%2C-IT-Software/88619-en_US",
+   "location": "Fort Worth, TX",
+   "opened": "2026-11-11",
+   "date_source": "page text (Posting Start Date 11/11/26)",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "browser",
+   "level": "unlabeled",
+   "level_basis": "Sr Associate Engineer level; minimum Bachelor and 1+ years of experience; no lead duties",
+   "no_sponsorship": false
+  },
+  {
+   "title": "Sr Associate Engineer/ Engineer, IT AI",
+   "url": "https://jobs.aa.com/job/Sr-Associate-Engineer-Engineer%2C-IT-AI/88912-en_US",
+   "location": "Fort Worth, TX",
+   "opened": "2026-11-11",
+   "date_source": "page text (Posting Start Date 11/11/26)",
+   "deadline": "at least 2026-11-26",
+   "grad_window": null,
+   "live_verified": "browser",
+   "level": "unlabeled",
+   "level_basis": "Sr Associate Engineer level; minimum Bachelor and 1+ years of SDLC experience; no lead duties",
+   "no_sponsorship": false
+  },
+  {
+   "title": "Sr Associate Engineer/ Engineer, IT AI",
+   "url": "https://jobs.aa.com/job/Sr-Associate-Engineer-Engineer%2C-IT-AI/88911-en_US",
+   "location": "Fort Worth, TX",
+   "opened": "2026-11-11",
+   "date_source": "page text (Posting Start Date 11/11/26)",
+   "deadline": "at least 2026-11-26",
+   "grad_window": null,
+   "live_verified": "browser",
+   "level": "unlabeled",
+   "level_basis": "Sr Associate Engineer level; minimum Bachelor and 1+ years of SDLC experience; no lead duties",
+   "no_sponsorship": false
+  },
+  {
+   "title": "Sr Associate Engineer/ Engineer, IT AI",
+   "url": "https://jobs.aa.com/job/Sr-Associate-Engineer-Engineer%2C-IT-AI/88909-en_US",
+   "location": "Fort Worth, TX",
+   "opened": "2026-11-11",
+   "date_source": "page text (Posting Start Date 11/11/26)",
+   "deadline": "at least 2026-11-26",
+   "grad_window": null,
+   "live_verified": "browser",
+   "level": "unlabeled",
+   "level_basis": "Sr Associate Engineer level; minimum Bachelor and 1+ years of SDLC experience; no lead duties",
+   "no_sponsorship": false
+  }
+ ],
+ "company": "American Airlines",
+ "tier": 5,
+ "status": "open",
+ "last_cycle_opened": null,
+ "last_cycle_basis": "no evidence found",
  "jobs_page": "https://jobs.aa.com",
  "jobs_spec": null,
- "evidence": "2026-11-10: jobs.aa.com paged in browser (86 of 118 listings read). Sr Associate Engineer/Engineer IT Software 89117 (opened 2026-11-02) now shows not available, so closed. New Engineer/Sr Engineer IT Software 89256 asks 3+ yrs; other engineer roles senior or 3+.",
- "confidence": "medium",
- "jobs_spec_basis": "No API board; jobs.aa.com is American's own site, paged in browser."
+ "jobs_spec_basis": "No API board; jobs.aa.com is American's own site, paged in browser.",
+ "evidence": "2026-11-17 browser: four Sr Associate Engineer reqs (IT Software 88619, IT AI 88909/88911/88912) re-opened, all show Apply now and Posting Start Date 11/11/26, 1+ yrs. Search paging in the pane was unreliable, so no new list scan; earlier 2026-11-16 full 'engineer' scan found Engineer/Sr Engineer reqs asking 3+ yrs, left out.",
+ "confidence": "medium"
 }

@@ -1,21 +1,21 @@
 {
-  "company": "Airbnb",
-  "tier": 2,
-  "status": "closed",
-  "dropped": [
-    {
-      "url": "https://careers.airbnb.com/positions/8332157?gh_jid=8332157",
-      "reason": "gone: Greenhouse API returns 404 Job not found and it is absent from the 205-job board list"
-    }
-  ],
-  "last_cycle_opened": "2026-04-28",
-  "last_cycle_basis": "tracker first seen: iOS Software Engineer New Grad and Software Engineer New Grad (Seattle/SF), 2026-04-28/30; Airbnb posts new grads in spring",
-  "jobs_page": "https://job-boards.greenhouse.io/airbnb",
-  "jobs_spec": "gh:airbnb",
-  "evidence": "gh:airbnb full board (205) with posting text via API, 2026-11-09. The unlabeled Payments SWE (2+ yrs, opened 2026-10-28) is gone (404). No new-grad titles; ML Engineer Assistance (US remote) needs 3+ YOE; other SWE roles senior or non-US. Spring cycle expected.",
-  "confidence": "high",
-  "checked": "2026-11-09",
-  "postings": [],
-  "excluded_reason": null,
-  "no_sponsorship": false
+ "company": "Airbnb",
+ "tier": 2,
+ "checked": "2026-11-16",
+ "status": "closed",
+ "postings": [],
+ "dropped": [
+  {
+   "url": "https://careers.airbnb.com/positions/8332157?gh_jid=8332157",
+   "reason": "gone: Greenhouse API returns 404 Job not found and it is absent from the 210-job board list"
+  }
+ ],
+ "last_cycle_opened": "2026-04-28",
+ "last_cycle_basis": "tracker first seen: iOS Software Engineer New Grad and Software Engineer New Grad (Seattle/SF), 2026-04-28/30; Airbnb posts new grads in spring",
+ "excluded_reason": null,
+ "no_sponsorship": false,
+ "jobs_page": "https://job-boards.greenhouse.io/airbnb",
+ "jobs_spec": "gh:airbnb",
+ "evidence": "2026-11-16 gh:airbnb full board (210) read: no new-grad titles; US Software Engineer DevAI 8280222 asks 2+ yrs and owns technical direction and coaches (not counted); others senior/staff or non-US. Payments SWE 8332157 still 404. Keeping closed.",
+ "confidence": "medium"
 }

@@ -1,16 +1,21 @@
 {
  "company": "Electronic Arts",
  "tier": 4,
+ "checked": "2026-11-16",
  "status": "closed",
+ "postings": [],
+ "dropped": [
+  {
+   "url": "https://jobs.ea.com/en_US/careers/JobDetail/216357",
+   "reason": "gone: page says This position is no longer accepting applications (2026-11-16)"
+  }
+ ],
  "last_cycle_opened": "2025-09-24",
  "last_cycle_basis": "tracker first seen 'Software Engineer 1', Vancouver BC (jobs.ea.com/en_US/careers/JobDetail/Software-Engineer-I/210201); EA Sports Academy (Orlando) posted 2025-12-15",
+ "excluded_reason": null,
+ "no_sponsorship": false,
  "jobs_page": "https://jobs.ea.com",
  "jobs_spec": null,
- "evidence": "jobs.ea.com 2026-11-09: 2027 EA SPORTS SE Academy (216357, Orlando) page says 'no longer accepting applications', so closed. Searches (software engineer, Software Engineer I, new grad) show only interns/co-ops (Summer 2027) and 3+ to 7+ yr or senior/III roles. Gameplay SWE FC Vancouver (215783) states no years but asks for architecting gameplay systems, left out.",
- "confidence": "medium",
- "checked": "2026-11-09",
- "dropped": [],
- "postings": [],
- "excluded_reason": null,
- "no_sponsorship": false
+ "evidence": "jobs.ea.com (WebFetch) 2026-11-16: 2027 EA SPORTS Academy SE (216357, Orlando) page says 'This position is no longer accepting applications'. 'software engineer' search (152) pages 1-2 and academy search (6): Summer 2027 interns, Senior roles, Software Engineer II (Malaysia), Vancouver/Orlando Generalist SWE asking 6-7+ yrs. No entry-level SWE open.",
+ "confidence": "medium"
 }

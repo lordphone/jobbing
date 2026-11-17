@@ -1,69 +1,61 @@
 {
-  "company": "Decagon",
-  "tier": 2,
-  "checked": "2026-11-09",
-  "status": "open",
-  "postings": [
-    {
-      "title": "Member of Technical Staff - New Grad (2027 Start)",
-      "url": "https://jobs.ashbyhq.com/decagon/a8ff946f-d6b1-4059-bc9f-fe6b11504f2f",
-      "location": "San Francisco, CA; New York, NY",
-      "opened": "2026-08-18",
-      "date_source": "ashby publishedAt",
-      "deadline": null,
-      "grad_window": "Dec 2026 \u2013 Jul 2027",
-      "live_verified": "api",
-      "level": "new-grad title",
-      "level_basis": null,
-      "no_sponsorship": false
-    },
-    {
-      "title": "Research Engineer",
-      "url": "https://jobs.ashbyhq.com/decagon/9231a1ba-d9f5-4ddd-b398-158297ea7db9",
-      "location": "San Francisco, CA; New York, NY",
-      "opened": "2026-07-22",
-      "date_source": "ashby publishedAt",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "unlabeled",
-      "level_basis": "requires 2+ years of AI/ML experience; $200K-$400K",
-      "no_sponsorship": false
-    },
-    {
-      "title": "Research Engineer, Safety",
-      "url": "https://jobs.ashbyhq.com/decagon/f84db19b-8de3-49d6-a954-c9ee2e365956",
-      "location": "San Francisco, CA; New York, NY",
-      "opened": "2026-09-04",
-      "date_source": "ashby publishedAt",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "unlabeled",
-      "level_basis": "requires 2+ years of AI/ML experience; $200K-$400K",
-      "no_sponsorship": false
-    },
-    {
-      "title": "Research Engineer, Audio and Speech",
-      "url": "https://jobs.ashbyhq.com/decagon/69fd28a8-0de2-45a5-9b98-33725515add4",
-      "location": "San Francisco, CA; New York, NY",
-      "opened": "2026-09-04",
-      "date_source": "ashby publishedAt",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "unlabeled",
-      "level_basis": "requires 2+ years of AI/ML experience; $200K-$400K",
-      "no_sponsorship": false
-    }
-  ],
-  "dropped": [],
-  "last_cycle_opened": "2025-09-03",
-  "last_cycle_basis": "jobs.py history: 'Agent Software Engineer - New Grad - 2026 Start' first seen 2025-09-03",
-  "excluded_reason": null,
-  "no_sponsorship": false,
-  "jobs_page": "https://jobs.ashbyhq.com/decagon",
-  "jobs_spec": "ashby:decagon",
-  "evidence": "2026-11-09 Ashby full board (130) re-read: MTS New Grad (2027 Start) live (SF/NYC, grads Dec 2026-Jul 2027, published 2026-08-18, no deadline). Three Research Engineer roles ask 2+ yrs AI/ML, kept unlabeled. Other engineer roles ask 3-6+ yrs.",
-  "confidence": "high"
+ "checked": "2026-11-16",
+ "postings": [
+  {
+   "title": "Research Engineer",
+   "url": "https://jobs.ashbyhq.com/decagon/9231a1ba-d9f5-4ddd-b398-158297ea7db9",
+   "location": "San Francisco, CA; New York, NY",
+   "opened": "2026-07-22",
+   "date_source": "ashby publishedAt",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "api",
+   "level": "unlabeled",
+   "level_basis": "requires 2+ years of AI/ML experience; $200K-$400K",
+   "no_sponsorship": false
+  },
+  {
+   "title": "Research Engineer, Safety",
+   "url": "https://jobs.ashbyhq.com/decagon/f84db19b-8de3-49d6-a954-c9ee2e365956",
+   "location": "San Francisco, CA; New York, NY",
+   "opened": "2026-09-04",
+   "date_source": "ashby publishedAt",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "api",
+   "level": "unlabeled",
+   "level_basis": "requires 2+ years of AI/ML experience; $200K-$400K",
+   "no_sponsorship": false
+  },
+  {
+   "title": "Research Engineer, Audio and Speech",
+   "url": "https://jobs.ashbyhq.com/decagon/69fd28a8-0de2-45a5-9b98-33725515add4",
+   "location": "San Francisco, CA; New York, NY",
+   "opened": "2026-09-04",
+   "date_source": "ashby publishedAt",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "api",
+   "level": "unlabeled",
+   "level_basis": "requires 2+ years of AI/ML experience; $200K-$400K",
+   "no_sponsorship": false
+  }
+ ],
+ "dropped": [
+  {
+   "url": "https://jobs.ashbyhq.com/decagon/a8ff946f-d6b1-4059-bc9f-fe6b11504f2f",
+   "reason": "gone: MTS New Grad (2027 Start) page returns 404 and is not on the Ashby board (118 postings) on 2026-11-16"
+  }
+ ],
+ "last_cycle_opened": "2025-09-03",
+ "last_cycle_basis": "jobs.py history: 'Agent Software Engineer - New Grad - 2026 Start' first seen 2025-09-03",
+ "excluded_reason": null,
+ "no_sponsorship": false,
+ "company": "Decagon",
+ "tier": 2,
+ "status": "open",
+ "jobs_page": "https://jobs.ashbyhq.com/decagon",
+ "jobs_spec": "ashby:decagon",
+ "evidence": "2026-11-16 Ashby full board (118) read: MTS New Grad (2027 Start) is gone (page 404, not on board). Three Research Engineer roles still live ask 2+ yrs AI/ML, kept as unlabeled; other engineer roles ask 3-6+ yrs or are senior. Status stays open on those.",
+ "confidence": "medium"
 }

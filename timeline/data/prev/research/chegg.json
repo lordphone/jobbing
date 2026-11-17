@@ -6,12 +6,12 @@
   "last_cycle_basis": "no tracker history for entry SWE at Chegg (only a Jan 2026 Data Engineer in London/Madrid)",
   "jobs_page": "https://osv-chegg.wd5.myworkdayjobs.com/Chegg",
   "jobs_spec": null,
-  "jobs_spec_basis": "jobs.py spec fails; Workday cxs API (host osv-chegg, tenant osv_chegg, site Chegg) works by direct POST",
-  "evidence": "Workday cxs API full list (13) read 2026-11-09: engineering roles are Software Engineer II New Delhi, Senior SWE India remote, Madrid ML. No US engineering role, no entry SWE.",
+  "jobs_spec_basis": "saved page confirmed; board reachable only via tenant osv_chegg, no jobs.py spec",
+  "evidence": "Workday cxs API (tenant osv_chegg) full board (10 jobs) read 2026-11-16: engineering roles are Software Engineer II New Delhi and Senior SWE AI Evals India. No US engineering role, no entry SWE.",
   "confidence": "high",
-  "checked": "2026-11-09",
-  "dropped": [],
+  "checked": "2026-11-16",
   "postings": [],
+  "dropped": [],
   "excluded_reason": null,
   "no_sponsorship": false
 }

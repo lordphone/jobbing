@@ -1,21 +1,16 @@
 {
  "company": "Gulfstream",
  "tier": 5,
- "checked": "2026-11-09",
+ "checked": "2026-11-16",
  "status": "closed",
  "postings": [],
- "dropped": [
-  {
-   "url": "https://careers.gulfstream.com/en/jobs/236712/ai-specialist/",
-   "reason": "gone: browser page shows Not found and the job is absent from the full 412-job list"
-  }
- ],
+ "dropped": [],
  "last_cycle_opened": null,
- "last_cycle_basis": "no new-grad SWE posting found in tracker history (only 2026 entry analyst/developer roles)",
+ "last_cycle_basis": "Earlier run: AI Specialist 236712 posted this cycle, now gone; tracker history otherwise only 2026 entry analyst/developer roles",
  "excluded_reason": null,
  "no_sponsorship": false,
  "jobs_page": "https://careers.gulfstream.com/en/jobs/",
  "jobs_spec": null,
- "evidence": "Browser pane 2026-11-09: AI Specialist 236712 (stated end 2026-10-22) now Not found and absent from the full 412-job list. Remaining software roles need 5-7+ yrs (Flight Test Data Application Developer, Software and Performance Engineer); Software Eng Completions Tech Spec I is hardware (2-7 yrs).",
- "confidence": "high"
+ "evidence": "WebFetch of careers.gulfstream.com searches 2026-11-16 (software 99 jobs, 2027/early career/entry 128): software roles read ask 5-7+ yrs (Flight Test Data App Developer 7 yrs, Software and Performance Engineer 5 yrs); early-career listings are interns, collegiate associates and Entry-Level Engineer I Service Engineering Stress (not software). Earlier AI Specialist 236712 gone. No entry SWE live.",
+ "confidence": "medium"
 }

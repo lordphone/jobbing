@@ -1,21 +1,30 @@
 {
  "company": "Howmet Aerospace",
  "tier": 5,
- "status": "no_program_found",
- "last_cycle_opened": null,
- "last_cycle_basis": "none found; tracker history shows only Product Engineer, ML Engineer, Data Scientist and a 2027 Manufacturing Data Analyst program, no new-grad SWE",
- "jobs_page": "https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs",
- "jobs_spec": "oracle:fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/CX_1",
- "dropped": [
+ "checked": "2026-11-16",
+ "status": "open",
+ "postings": [
   {
-   "url": "https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs",
-   "reason": "gone: Software Developer (Big Lake MN) cited for ITAR on 2026-11-06 is no longer on the board, so no current quote supports excluded"
+   "title": "Programmer Analyst",
+   "url": "https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/120264",
+   "location": "Whitehall, MI",
+   "opened": "2026-11-11",
+   "date_source": "oracle posted date",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "api",
+   "level": "unlabeled",
+   "level_basis": "requires a bachelor's plus 'a minimum of two years or more' as an application developer; no lead duties; shop-floor app development and support",
+   "no_sponsorship": true
   }
  ],
- "evidence": "Oracle full board (792) read 2026-11-09: no software developer posting remains. Data Engineer asks 3+ yrs, Cloud & AI Engineer 3+; 2027 Engineer Training Program and Manufacturing Engineer are mechanical/manufacturing. Earlier Software Developer ITAR posting is gone, so excluded no longer supported.",
- "confidence": "medium",
- "checked": "2026-11-09",
- "postings": [],
+ "dropped": [],
+ "last_cycle_opened": null,
+ "last_cycle_basis": "none found; tracker history shows only Product Engineer, ML Engineer, Data Scientist and a 2027 Manufacturing Data Analyst program, no new-grad SWE",
  "excluded_reason": null,
- "no_sponsorship": false
+ "no_sponsorship": false,
+ "jobs_page": "https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs",
+ "jobs_spec": "oracle:fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/CX_1",
+ "evidence": "Oracle CX_1 board (830, full) read 2026-11-16. Programmer Analyst 120264 (Whitehall MI) live, requires 2+ yrs as application developer, no visa sponsorship: only entry software role. Data Engineer 3+ yrs; Cloud & AI Engineer 3+ yrs and U.S. person. 2027 Engineer Training Program and interns are manufacturing.",
+ "confidence": "low"
 }

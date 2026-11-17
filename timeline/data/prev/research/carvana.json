@@ -1,43 +1,43 @@
 {
-  "company": "Carvana",
-  "tier": 4,
-  "status": "open",
-  "last_cycle_opened": "2026-01-09",
-  "last_cycle_basis": "tracker first-seen: Data Engineer - Production Analytics, Tempe AZ (not clearly new grad), https://www.carvana.com/careers/apply?gh_jid=7507650",
-  "jobs_page": "https://job-boards.greenhouse.io/carvana",
-  "jobs_spec": "gh:carvana",
-  "postings": [
-    {
-      "title": "Engineering Apex",
-      "url": "https://www.carvana.com/careers/apply?gh_jid=7542940",
-      "location": "Tempe, AZ",
-      "opened": "2026-01-23",
-      "date_source": "greenhouse first_published",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "unlabeled",
-      "level_basis": "Carvana Apex early-career program; 'Experience: 0\u20133 years of software development experience'; eligible for visa sponsorship",
-      "no_sponsorship": false
-    },
-    {
-      "title": "Software Engineer",
-      "url": "https://www.carvana.com/careers/apply?gh_jid=8120638",
-      "location": "Carmel, IN",
-      "opened": "2026-08-10",
-      "date_source": "greenhouse first_published",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "unlabeled",
-      "level_basis": "requires 2+ years software development, bachelor's degree; no lead or mentor duties; eligible for visa sponsorship",
-      "no_sponsorship": false
-    }
-  ],
-  "evidence": "Greenhouse full board (1666) read 2026-11-09; opened postings via Greenhouse API. Engineering Apex (Tempe, early-career cohort, 0-3 yrs, sponsors) and Software Engineer (Carmel IN, 2+ yrs, no senior duties, sponsors) live. Data Product Engineer (Tempe, 2+ yrs, internal data tools) not counted. Tracker gh_jid 7542940 is the Apex posting.",
-  "confidence": "medium",
-  "checked": "2026-11-09",
-  "dropped": [],
-  "excluded_reason": null,
-  "no_sponsorship": false
+ "company": "Carvana",
+ "tier": 4,
+ "status": "open",
+ "postings": [
+  {
+   "title": "Engineering Apex",
+   "url": "https://www.carvana.com/careers/apply?gh_jid=7542940",
+   "location": "Tempe, AZ",
+   "opened": "2026-01-23",
+   "date_source": "greenhouse first_published",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "api",
+   "level": "unlabeled",
+   "level_basis": "Carvana Apex early-career program; 'Experience: 0-3 years of software development experience'; eligible for visa sponsorship",
+   "no_sponsorship": false
+  },
+  {
+   "title": "Software Engineer",
+   "url": "https://www.carvana.com/careers/apply?gh_jid=8120638",
+   "location": "Carmel, IN; Indianapolis, IN",
+   "opened": "2026-08-10",
+   "date_source": "greenhouse first_published",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "api",
+   "level": "unlabeled",
+   "level_basis": "requires 2+ years software development, bachelor's degree; no lead or mentor duties; eligible for visa sponsorship",
+   "no_sponsorship": false
+  }
+ ],
+ "dropped": [],
+ "last_cycle_opened": "2026-01-09",
+ "last_cycle_basis": "tracker first-seen: Data Engineer - Production Analytics, Tempe AZ (not clearly new grad), https://www.carvana.com/careers/apply?gh_jid=7507650",
+ "excluded_reason": null,
+ "no_sponsorship": false,
+ "jobs_page": "https://job-boards.greenhouse.io/carvana",
+ "jobs_spec": "gh:carvana",
+ "evidence": "Greenhouse full board (1659) read 2026-11-16; both postings still on the board and live. Engineering Apex (Tempe, early-career, 0-3 yrs, sponsors) and Software Engineer (Carmel/Indianapolis IN, 2+ yrs, no senior duties, sponsors). Data Product Engineer not counted (owns architecture). Tracker gh_jid 7542940 is the Apex posting.",
+ "confidence": "medium",
+ "checked": "2026-11-16"
 }

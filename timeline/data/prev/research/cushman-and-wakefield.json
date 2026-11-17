@@ -1,7 +1,7 @@
 {
  "company": "Cushman & Wakefield",
  "tier": 5,
- "checked": "2026-11-09",
+ "checked": "2026-11-16",
  "status": "no_program_found",
  "postings": [],
  "dropped": [],
@@ -11,6 +11,6 @@
  "no_sponsorship": false,
  "jobs_page": "https://cw.wd1.myworkdayjobs.com/external",
  "jobs_spec": "wd:cw/wd1/external",
- "evidence": "2026-11-09 Workday board (760, full) read: US engineering titles are facilities (Operating/Building/HVAC/Automation Engineer at client sites); software-like roles (Junior BI Developer) are outside US. No entry-level SWE or early-career software program.",
- "confidence": "high"
+ "evidence": "jobs.py board failed (rate limit); Workday search API read 2026-11-16 for software, engineer, developer, new grad, graduate, analyst: US hits are property, facilities, brokerage and building engineer roles; grad programmes are UK. No entry software role.",
+ "confidence": "medium"
 }

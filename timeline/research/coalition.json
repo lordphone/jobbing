@@ -1,26 +1,16 @@
 {
- "company": "Coalition",
- "tier": 4,
- "checked": "2026-11-10",
- "status": "closed",
- "postings": [],
- "dropped": [
-  {
-   "url": "https://www.coalitioninc.com/job-posting?gh_jid=4734028005",
-   "reason": "gone: Greenhouse API returns 404, absent from the 44-job board, job page redirects to coalitioninc.com/jobs"
-  },
-  {
-   "url": "https://www.coalitioninc.com/job-posting?gh_jid=4734029005",
-   "reason": "gone: Greenhouse API returns 404, absent from the 44-job board"
-  }
- ],
- "last_cycle_opened": "2025-07-21",
- "last_cycle_basis": "tracker first-seen 2025-07-21",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://job-boards.greenhouse.io/coalition",
- "jobs_spec": "gh:coalition",
- "evidence": "gh:coalition full board (44) read 2026-11-10. The Underwriting SWE (US) and Frontend (Canada) postings counted on 2026-11-09 are now gone (API 404, page redirects to job list). AI Automation SWE asks 5+ yrs, rest Senior/Staff. Closed.",
- "confidence": "high",
- "jobs_spec_basis": "saved board confirmed; full board read"
+  "checked": "2026-11-17",
+  "postings": [],
+  "dropped": [],
+  "last_cycle_opened": "2025-07-21",
+  "last_cycle_basis": "tracker first-seen 2025-07-21",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "company": "Coalition",
+  "tier": 4,
+  "status": "closed",
+  "jobs_page": "https://job-boards.greenhouse.io/coalition",
+  "jobs_spec": "gh:coalition",
+  "evidence": "gh:coalition full board (48) read 2026-11-17: only engineering role is Software Engineer, AI Automation (US, Canada) requiring 5+ yrs. Earlier this-cycle entry postings are gone from the board.",
+  "confidence": "high"
 }

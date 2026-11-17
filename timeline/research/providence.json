@@ -1,22 +1,17 @@
 {
-  "company": "Providence",
-  "tier": 5,
-  "status": "closed",
-  "postings": [],
-  "dropped": [
-    {
-      "url": "https://evac.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/456122",
-      "reason": "gone: Data Engineer I IS (posted 2026-09-24) NOT ON THE BOARD per detail, absent from list, and the Oracle REST requisition-details and keyword search return nothing; the posting page is JS-only and showed no job"
-    }
-  ],
-  "last_cycle_opened": "2025-09-23",
-  "last_cycle_basis": "tracker first seen 2025-09-23: Data Software Engineer 1 - Enterprise Information Services (evac.fa.us2.oraclecloud.com CX_2 job 388647)",
-  "jobs_page": "https://providence.jobs/jobs/?q=software+engineer",
-  "jobs_spec": "oracle:evac.fa.us2.oraclecloud.com/CX_1001",
-  "jobs_spec_basis": "saved board confirmed; Oracle CX_1001 lists Providence postings",
-  "evidence": "Oracle full board (2099) read 2026-11-10. Data Engineer I IS (456122, posted 2026-09-24) still not on board or in detail lookup, so closed. Other IS roles are Applications Engineer II, senior, facilities or clinical; no entry software role.",
-  "confidence": "medium",
-  "checked": "2026-11-10",
-  "excluded_reason": null,
-  "no_sponsorship": false
+ "company": "Providence",
+ "tier": 5,
+ "checked": "2026-11-17",
+ "status": "closed",
+ "postings": [],
+ "dropped": [],
+ "last_cycle_opened": "2025-09-23",
+ "last_cycle_basis": "tracker first seen 2025-09-23: Data Software Engineer 1 - Enterprise Information Services (evac.fa.us2.oraclecloud.com CX_2 job 388647)",
+ "excluded_reason": null,
+ "no_sponsorship": false,
+ "jobs_page": "https://providence.jobs/jobs/?q=software+engineer",
+ "jobs_spec": "oracle:evac.fa.us2.oraclecloud.com/CX_1001",
+ "jobs_spec_basis": "saved board confirmed; Oracle CX_1001 lists Providence postings",
+ "evidence": "Oracle full board (2125) read 2026-11-17. Data Engineer I IS (456122, posted 2026-09-24) still NOT ON THE BOARD, so closed. Remaining IS roles are senior, AVP, director, analyst or support; no entry software role.",
+ "confidence": "medium"
 }

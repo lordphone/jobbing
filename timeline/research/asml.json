@@ -1,16 +1,31 @@
 {
- "checked": "2026-11-10",
- "postings": [],
- "dropped": [],
- "excluded_reason": null,
- "no_sponsorship": false,
- "company": "ASML",
- "tier": 5,
- "status": "not_yet",
- "last_cycle_opened": "2025-10-11",
- "last_cycle_basis": "tracker last cycle 2025-10-11 (trackers.json)",
- "jobs_page": "https://asml.wd3.myworkdayjobs.com/asmlext1",
- "jobs_spec": "wd:asml/wd3/asmlext1",
- "evidence": "Workday full board (812) read 2026-11-10: new-grad titles are Asia/Taiwan only. US software roles ask 5+ yrs (Software Integration, PLC, Cloud FinOps) or 4-6 yrs (Austin application SWE). AI Engineer San Diego requires PhD (quoted from posting); AI R&D San Jose is MS/PhD. No entry US SWE.",
- "confidence": "medium"
+  "checked": "2026-11-17",
+  "postings": [
+    {
+      "title": "Embedded Software Engineer",
+      "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Embedded-Software-Engineer_J-00352651",
+      "location": "Wilton, CT",
+      "opened": "2026-11-12",
+      "date_source": "workday startDate",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "Education: 'Graduate degree (MSc or PhD) or Bachelor's degree + minimum 3 years of relevant experience', so a master's needs no experience; no lead or mentoring duties",
+      "no_sponsorship": false
+    }
+  ],
+  "dropped": [],
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "company": "ASML",
+  "tier": 5,
+  "status": "open",
+  "last_cycle_opened": "2025-10-11",
+  "last_cycle_basis": "tracker last cycle 2025-10-11 (trackers.json)",
+  "jobs_page": "https://asml.wd3.myworkdayjobs.com/asmlext1",
+  "jobs_spec": "wd:asml/wd3/asmlext1",
+  "evidence": "2026-11-17 Workday CXS searches: new-grad titles are Asia/Taiwan only. Embedded Software Engineer (Wilton, CT) accepts a master's with no experience (or bachelor's + 3 yrs), counted as unlabeled; has an export-control authorization statement but no citizenship requirement. Others need 3+ to 6 yrs (DevOps Apps 3+, Software Integration 5+, Austin application SWE 4-6, PLC 5+), AI Engineer San Diego needs PhD.",
+  "confidence": "medium",
+  "jobs_spec_basis": "saved board confirmed, lists ASML jobs"
 }

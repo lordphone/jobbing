@@ -1,43 +1,26 @@
 {
- "company": "Harvey",
- "tier": 2,
- "checked": "2026-11-10",
- "status": "open",
- "postings": [
-  {
-   "title": "Software Engineer, New Grad (2027)",
-   "url": "https://jobs.ashbyhq.com/harvey/b0996df6-6b6e-42be-a4f9-0084536068f5",
-   "location": "San Francisco, CA",
-   "opened": "2026-10-02",
-   "date_source": "ashby publishedAt",
-   "deadline": "2026-10-25",
-   "grad_window": "Winter 2026 - Spring 2027",
-   "live_verified": "browser",
-   "level": "new-grad title",
-   "level_basis": null,
-   "no_sponsorship": false
-  },
-  {
-   "title": "Software Engineer, New Grad (2027)",
-   "url": "https://jobs.ashbyhq.com/harvey/4d8dc9ba-eb86-4d88-af7d-65d2fdaf3fdc",
-   "location": "New York, NY",
-   "opened": "2026-10-02",
-   "date_source": "ashby publishedAt",
-   "deadline": "2026-10-25",
-   "grad_window": "Winter 2026 - Spring 2027",
-   "live_verified": "browser",
-   "level": "new-grad title",
-   "level_basis": null,
-   "no_sponsorship": false
-  }
- ],
- "dropped": [],
- "last_cycle_opened": "2025-08-22",
- "last_cycle_basis": "jobs.py history: Software Engineer - New Grad, SF, Harvey Ashby posting first seen 2025-08-22",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://jobs.ashbyhq.com/harvey",
- "jobs_spec": "ashby:harvey",
- "evidence": "2026-11-10 Ashby full board (373) read: both Software Engineer, New Grad (2027) postings (San Francisco, New York, published 2026-10-02) still listed and live via API.",
- "confidence": "medium"
+  "company": "Harvey",
+  "tier": 2,
+  "status": "closed",
+  "dropped": [
+    {
+      "url": "https://jobs.ashbyhq.com/harvey/b0996df6-6b6e-42be-a4f9-0084536068f5",
+      "reason": "gone: not on Ashby board or API (404 in browser 2026-11-16)"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/harvey/4d8dc9ba-eb86-4d88-af7d-65d2fdaf3fdc",
+      "reason": "gone: not on Ashby board or API (404 in browser 2026-11-16)"
+    }
+  ],
+  "last_cycle_opened": "2025-08-22",
+  "last_cycle_basis": "jobs.py history: Software Engineer - New Grad, SF, Harvey Ashby posting first seen 2025-08-22",
+  "jobs_page": "https://jobs.ashbyhq.com/harvey",
+  "jobs_spec": "ashby:harvey",
+  "jobs_spec_basis": "saved board confirmed; careers page embeds Ashby board",
+  "evidence": "Ashby full board (384) read 2026-11-17. The two Software Engineer, New Grad (2027) postings (SF, NY, published 2026-10-02, deadline 2026-10-25) are gone from board and API (404 in browser on 2026-11-16). Associate Legal Engineer is a legal training role, not SWE. Other SWE are Senior/Staff.",
+  "confidence": "medium",
+  "checked": "2026-11-17",
+  "postings": [],
+  "no_sponsorship": false,
+  "excluded_reason": null
 }

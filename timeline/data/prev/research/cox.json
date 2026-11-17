@@ -1,16 +1,35 @@
 {
-  "company": "Cox",
-  "tier": 5,
-  "status": "closed",
-  "last_cycle_opened": "2025-07-09",
-  "last_cycle_basis": "jobs.py history: Software Engineer I Atlanta GA first seen 2025-07-09",
-  "jobs_page": "https://cox.wd1.myworkdayjobs.com/Cox_External_Career_Site_1",
-  "jobs_spec": "wd:cox/wd1/Cox_External_Career_Site_1",
-  "evidence": "Workday full board (791) read 2026-11-09: software/data roles are Lead, Senior, Software Engineer II, Data Engineer II. No entry SWE or Data Engineer 1. Earlier this-cycle entry reqs (Data Engineer 1 Carmel, SWE 1 Atlanta) are gone from the board, so closed.",
-  "confidence": "high",
-  "checked": "2026-11-09",
-  "postings": [],
-  "dropped": [],
-  "excluded_reason": null,
-  "no_sponsorship": false
+ "company": "Cox",
+ "tier": 5,
+ "checked": "2026-11-16",
+ "status": "open",
+ "postings": [
+  {
+   "title": "Entry Level Software Engineer - Atlanta, GA",
+   "url": "https://cox.wd1.myworkdayjobs.com/Cox_External_Career_Site_1/job/Atlanta-GA/Entry-Level-Software-Engineer---Atlanta--GA_R202680858-1",
+   "location": "Atlanta, GA",
+   "opened": "2026-11-10",
+   "date_source": "workday startDate (reposted; earlier link first seen 2026-11-10)",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "api",
+   "level": "new-grad title",
+   "level_basis": "Job profile 'Software Engineer I', title 'Entry Level Software Engineer'; $74,000-$111,000",
+   "no_sponsorship": true
+  }
+ ],
+ "dropped": [
+  {
+   "url": "https://cox.wd1.myworkdayjobs.com/Cox_External_Career_Site_1/job/Atlanta-GA/Software-Engineer-I---19025_R202684623",
+   "reason": "reposted: https://cox.wd1.myworkdayjobs.com/Cox_External_Career_Site_1/job/Atlanta-GA/Entry-Level-Software-Engineer---Atlanta--GA_R202680858-1"
+  }
+ ],
+ "last_cycle_opened": "2025-07-09",
+ "last_cycle_basis": "jobs.py history: Software Engineer I Atlanta GA first seen 2025-07-09",
+ "excluded_reason": null,
+ "no_sponsorship": false,
+ "jobs_page": "https://cox.wd1.myworkdayjobs.com/Cox_External_Career_Site_1",
+ "jobs_spec": "wd:cox/wd1/Cox_External_Career_Site_1",
+ "evidence": "2026-11-16 Workday keyword searches via API (jobs.py board rate-limited): Software Engineer I - 19025 now 404; Entry Level Software Engineer - Atlanta (profile Software Engineer I, startDate 2026-11-16, Apply live) is the same job reposted from 2026-11-10 link. Says no OPT/CPT/visa sponsorship. Other SWE roles are II, Lead or Senior.",
+ "confidence": "high"
 }

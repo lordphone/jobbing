@@ -1,48 +1,35 @@
 {
-  "company": "TD Bank (TD Bank Group)",
-  "tier": 5,
-  "status": "open",
-  "postings": [
-    {
-      "title": "Global Transaction Banking (GTB), Engineer I",
-      "url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Global-Transaction-Banking--GTB---Engineer-I_R_1500942",
-      "location": "Toronto, ON, Canada",
-      "opened": "2026-10-20",
-      "date_source": "workday startDate",
-      "deadline": "2026-11-12",
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "new-grad title",
-      "level_basis": "Level I title; posting asks 4+ years (years not disqualifying for a Level I title)",
-      "no_sponsorship": false
-    },
-    {
-      "title": "Mobile Software Engineer I (iOS)",
-      "url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Mobile-Software-Engineer-I_R_1520654-1",
-      "location": "Toronto, ON, Canada",
-      "opened": "2026-11-05",
-      "date_source": "workday startDate",
-      "deadline": "2026-11-30",
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "new-grad title",
-      "level_basis": "Level I title; 'Junior/Intermediate iOS developer', asks 1-3 years; $69.7K-$98.2K",
-      "no_sponsorship": false
-    }
-  ],
-  "dropped": [
-    {
-      "url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/London-Ontario/Associate-Software-Engineer_R_1520502",
-      "reason": "gone: absent from the full 1783-posting board and from search; job API returns permission denied; its stated end date 2026-11-07 has passed (detail lookups failed, page not opened in a browser)"
-    }
-  ],
-  "last_cycle_opened": "2025-08-25",
-  "last_cycle_basis": "tracker first-seen 2025-08-25 Machine Learning Engineer I Toronto (SWE I Toronto 2025-11-04); NY New Grad 2025 on 2024-10-08 two cycles back",
-  "jobs_page": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers",
-  "jobs_spec": "wd:td/wd3/TD_Bank_Careers",
-  "evidence": "Workday full board (1783) read 2026-11-09. GTB Engineer I (ends 11-12) and Mobile SWE I iOS (ends 11-30) live via API, both Toronto only. Associate SWE gone. Software Engineer I (Cobol) asks 5+ yrs and mentoring, left out; Engineer I (SIEM security) and Java Developer (Senior, Engineer I) not entry software. US roles are II/III or 3-7 yrs; Tech Graduate Programme is UK/Ireland only.",
-  "confidence": "medium",
-  "checked": "2026-11-09",
-  "excluded_reason": null,
-  "no_sponsorship": false
+ "checked": "2026-11-16",
+ "excluded_reason": null,
+ "no_sponsorship": false,
+ "dropped": [
+  {
+   "url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Software-Engineer-I_R_1511144",
+   "reason": "gone: Workday job API returns 403 permission denied (S22, taken down), absent from full board"
+  }
+ ],
+ "postings": [
+  {
+   "title": "Mobile Software Engineer I (iOS)",
+   "url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/Toronto-Ontario/Mobile-Software-Engineer-I_R_1520654-1",
+   "location": "Toronto, ON, Canada",
+   "opened": "2026-11-05",
+   "date_source": "workday startDate",
+   "deadline": "2026-11-30",
+   "grad_window": null,
+   "live_verified": "api",
+   "level": "new-grad title",
+   "level_basis": "Level I title; 'Junior/Intermediate iOS developer', asks 1-3 years; $69.7K-$98.2K",
+   "no_sponsorship": false
+  }
+ ],
+ "company": "TD Bank (TD Bank Group)",
+ "tier": 5,
+ "status": "open",
+ "last_cycle_opened": "2025-08-25",
+ "last_cycle_basis": "tracker first-seen 2025-08-25 Machine Learning Engineer I Toronto (SWE I Toronto 2025-11-04); NY New Grad 2025 on 2024-10-08 two cycles back",
+ "jobs_page": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers",
+ "jobs_spec": "wd:td/wd3/TD_Bank_Careers",
+ "evidence": "Workday full board (1710) read 2026-11-16: Mobile SWE I iOS (ends 11-30) live via API. Software Engineer I R_1511144 now taken down. Cobol SWE I asks 5+ yrs, Engineer I asks 5+ yrs, US roles 3+ yrs; Tech Graduate Programme is UK only.",
+ "confidence": "medium"
 }

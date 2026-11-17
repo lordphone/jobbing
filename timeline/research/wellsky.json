@@ -2,15 +2,20 @@
  "company": "WellSky",
  "tier": 5,
  "status": "closed",
- "postings": [],
+ "dropped": [
+  {
+   "url": "https://wellsky.wd1.myworkdayjobs.com/WellSkyCareers/job/Overland-Park-KS/Associate-Software-Engineer_JR5078",
+   "reason": "gone: Workday API returns permission denied (req taken down), absent from board"
+  }
+ ],
  "last_cycle_opened": "2025-11-20",
  "last_cycle_basis": "tracker history: Associate Software Engineer, Overland Park KS, first seen 2025-11-20",
- "excluded_reason": null,
- "no_sponsorship": false,
  "jobs_page": "https://wellsky.wd1.myworkdayjobs.com/WellSkyCareers",
  "jobs_spec": "wd:wellsky/wd1/WellSkyCareers",
- "evidence": "2026-11-10 Workday board (39, full): only entry-ish software role is Software Engineer JR5077 asking 2-4 years (not counted). This-cycle Associate Software Engineer JR5078 is CLOSED per detail, so closed.",
- "confidence": "medium",
- "dropped": [],
- "checked": "2026-11-10"
+ "evidence": "Workday CXS search 2026-11-17 (jobs.py board returned no response; searches for software/engineer/associate/developer read): Software Engineer JR5077 asks 2-4 yrs (not counted). Associate Software Engineer JR5078 (first seen 2026-08-30) returns permission denied and is off the list, so closed.",
+ "confidence": "high",
+ "postings": [],
+ "checked": "2026-11-17",
+ "excluded_reason": null,
+ "no_sponsorship": false
 }

@@ -1,30 +1,22 @@
 {
   "company": "Mercury Insurance",
   "tier": 5,
-  "checked": "2026-11-09",
-  "status": "open",
-  "postings": [
+  "checked": "2026-11-16",
+  "status": "closed",
+  "postings": [],
+  "dropped": [
     {
-      "title": "Software Engineer I",
       "url": "https://careers-mercuryinsurance.icims.com/jobs/6943/software-engineer-i/job",
-      "location": "Remote (US) (no city listed)",
-      "opened": "2026-11-08",
-      "date_source": "tracker first seen (page datePosted 2026-11-09)",
-      "deadline": "2026-11-13",
-      "grad_window": null,
-      "live_verified": "browser",
-      "level": "new-grad title",
-      "level_basis": "Title Software Engineer I: works under guidance of senior engineers, simple scenarios; bachelor degree, no years required",
-      "no_sponsorship": false
+      "reason": "gone: page says 'The job that you were looking for either does not exist or is no longer open', absent from list, 2026-11-16"
     }
   ],
-  "dropped": [],
   "last_cycle_opened": "2025-11-05",
   "last_cycle_basis": "tracker first seen 2025-11-05 (new-grad posting, Mercury Insurance)",
   "excluded_reason": null,
   "no_sponsorship": false,
   "jobs_page": "https://careers-mercuryinsurance.icims.com",
   "jobs_spec": null,
-  "evidence": "iCIMS list read via curl 2026-11-09: only entry role is Software Engineer I (ID 2026-6943, US-Remote), live with Apply, bachelor required, no years; page validThrough 2026-11-13. Everything else is Senior, Staff, Principal, Director or Manager. Changed from not_yet: new posting.",
-  "confidence": "medium"
+  "evidence": "iCIMS list (61 postings, all pages) and posting page read over HTTP 2026-11-16: Software Engineer I (6943, validThrough 2026-11-13) now says 'job does not exist or is no longer open' and is absent from the list, so closed. Remaining engineering roles are Software Engineer II, Senior, Staff, Lead, Manager.",
+  "confidence": "medium",
+  "jobs_spec_basis": "no API; iCIMS board is the company's own careers site"
 }

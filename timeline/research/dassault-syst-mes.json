@@ -1,43 +1,56 @@
 {
-  "company": "Dassault Systèmes",
-  "tier": 5,
-  "checked": "2026-11-10",
-  "status": "open",
-  "postings": [
-    {
-      "title": "Software Engineer",
-      "url": "https://www.3ds.com/careers/jobs/software-engineer-550016",
-      "location": "Waltham, MA",
-      "opened": "2026-10-27",
-      "date_source": "page text",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "browser",
-      "level": "unlabeled",
-      "level_basis": "board Experience level: 0 to 3 years; posting asks 1-4 years",
-      "no_sponsorship": false
-    },
-    {
-      "title": "Fluids AI Engineer",
-      "url": "https://www.3ds.com/careers/jobs/fluids-ai-engineer-548989",
-      "location": "Johnston, RI",
-      "opened": "2026-10-20",
-      "date_source": "page text",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "browser",
-      "level": "unlabeled",
-      "level_basis": "board Experience level: 0 to 3 years; Masters or PhD in engineering or CS",
-      "no_sponsorship": false
-    }
-  ],
-  "last_cycle_opened": null,
-  "last_cycle_basis": "no tracker history; only a 2026 Graduate Development Program - Technical Sales (sales track)",
-  "jobs_page": "https://www.3ds.com/careers/jobs",
-  "jobs_spec": null,
-  "evidence": "Read both 3ds.com posting pages 2026-11-10 (server-rendered, Apply present via curl): Software Engineer 550016 Waltham and Fluids AI Engineer 548989 Johnston, board level 0 to 3 years. Borderline, kept from earlier run. Full list not re-paged.",
-  "confidence": "low",
-  "dropped": [],
-  "excluded_reason": null,
-  "no_sponsorship": false
+ "company": "Dassault Systèmes",
+ "tier": 5,
+ "checked": "2026-11-17",
+ "status": "open",
+ "postings": [
+  {
+   "title": "Software Engineer",
+   "url": "https://www.3ds.com/careers/jobs/software-engineer-550016",
+   "location": "Waltham, MA",
+   "opened": "2026-10-27",
+   "date_source": "page text",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "browser",
+   "level": "unlabeled",
+   "level_basis": "board Experience level: 0 to 3 years; posting asks 1-4 years",
+   "no_sponsorship": false
+  },
+  {
+   "title": "Fluids AI Engineer",
+   "url": "https://www.3ds.com/careers/jobs/fluids-ai-engineer-548989",
+   "location": "Johnston, RI",
+   "opened": "2026-10-20",
+   "date_source": "page text",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "browser",
+   "level": "unlabeled",
+   "level_basis": "board Experience level: 0 to 3 years; Masters or PhD in engineering or CS",
+   "no_sponsorship": false
+  },
+  {
+   "title": "AI Scientific Software Engineer - Marie",
+   "url": "https://www.3ds.com/careers/jobs/ai-scientific-software-engineer-marie-550021",
+   "location": "San Diego, CA",
+   "opened": "2026-10-11",
+   "date_source": "page text",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "browser",
+   "level": "unlabeled",
+   "level_basis": "board Experience level: 0 to 3 years, seniority Junior; posting asks Master's and 3+ years software development with AI/ML",
+   "no_sponsorship": false
+  }
+ ],
+ "last_cycle_opened": null,
+ "last_cycle_basis": "no tracker history; only a 2026 Graduate Development Program - Technical Sales (sales track)",
+ "jobs_page": "https://www.3ds.com/careers/jobs",
+ "jobs_spec": null,
+ "evidence": "3ds.com card-search API (705 jobs, all read) and card details 2026-11-17: Software Engineer 550016 (Waltham, 0 to 3 yrs board, asks 1-4), Fluids AI Engineer 548989 (Johnston RI, 0 to 3) and AI Scientific Software Engineer 550021 (San Diego, 0 to 3 Junior, asks 3+ yrs) live. Other US software roles are 4 to 5 yrs or senior; AI QA Engineer is test.",
+ "confidence": "medium",
+ "dropped": [],
+ "excluded_reason": null,
+ "no_sponsorship": false
 }

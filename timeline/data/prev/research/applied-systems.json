@@ -1,30 +1,21 @@
 {
- "company": "Applied Systems",
- "tier": 5,
- "status": "open",
- "postings": [
-  {
-   "title": "Associate Software Engineer / Software Engineer",
-   "url": "https://careers-appliedsystems.icims.com/jobs/7318/job?mobile=true&needsRedirect=false",
-   "location": "Chicago, IL; Dallas, TX; Toronto, ON",
-   "opened": "2026-07-06",
-   "date_source": "page text (JSON-LD datePosted)",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "browser",
-   "level": "new-grad title",
-   "level_basis": "'Associate Software Engineer' title; qualifications ask a CS degree and foundational knowledge, no years; works with guidance from senior engineers",
-   "no_sponsorship": false
-  }
- ],
- "dropped": [],
- "last_cycle_opened": null,
- "last_cycle_basis": "no new-grad SWE posting between 2025-07 and 2026-01 in tracker history (Associate AI Engineer first seen 2026-04-27)",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://careers-appliedsystems.icims.com",
- "jobs_spec": null,
- "evidence": "Fetched the iCIMS posting page 2026-11-09: Associate Software Engineer (Chicago, Dallas, Toronto) has an Apply button, datePosted 2026-07-06, no years asked. iCIMS search for software, engineer, associate and developer shows only senior/staff or Bengaluru engineering roles otherwise.",
- "confidence": "medium",
- "checked": "2026-11-09"
+  "checked": "2026-11-16",
+  "dropped": [
+    {
+      "url": "https://careers-appliedsystems.icims.com/jobs/7318/job?mobile=true&needsRedirect=false",
+      "reason": "gone: iCIMS page says the requested job could not be found (2026-11-16); not in keyword searches"
+    }
+  ],
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "postings": [],
+  "company": "Applied Systems",
+  "tier": 5,
+  "status": "closed",
+  "last_cycle_opened": null,
+  "last_cycle_basis": "no new-grad SWE posting between 2025-07 and 2026-01 in tracker history (Associate AI Engineer first seen 2026-04-27)",
+  "jobs_page": "https://careers-appliedsystems.icims.com",
+  "jobs_spec": null,
+  "evidence": "iCIMS searches 2026-11-16 (software, associate, engineer, developer, graduate): Associate Software Engineer job 7318 (posted 2026-07-06) still says requested job could not be found. Remaining tech roles are Staff/Senior/Principal, or Bengaluru (Software Engineer, Data Engineer), so closed.",
+  "confidence": "medium"
 }

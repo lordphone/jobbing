@@ -1,7 +1,7 @@
 {
   "company": "Audible",
   "tier": 4,
-  "checked": "2026-11-10",
+  "checked": "2026-11-17",
   "status": "open",
   "postings": [
     {
@@ -109,19 +109,6 @@
       "no_sponsorship": false
     },
     {
-      "title": "Software Development Engineer, Audible AI Voice Production",
-      "url": "https://www.amazon.jobs/en/jobs/10599972/software-development-engineer-audible-ai-voice-production",
-      "location": "Cambridge, MA",
-      "opened": "2026-11-09",
-      "date_source": "amazon.jobs posted date",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "unlabeled",
-      "level_basis": "basic quals: 1+ years non-internship professional software development experience; no lead duties listed",
-      "no_sponsorship": false
-    },
-    {
       "title": "Software Development Engineer",
       "url": "https://www.amazon.jobs/en/jobs/10601102/software-development-engineer",
       "location": "Newark, NJ",
@@ -133,15 +120,46 @@
       "level": "unlabeled",
       "level_basis": "basic quals ask for a Bachelor's in CS and one modern language, no years of experience; no senior duties",
       "no_sponsorship": false
+    },
+    {
+      "title": "Software Development Engineer, Creator Marketplace",
+      "url": "https://www.amazon.jobs/en/jobs/10599970/software-development-engineer-creator-marketplace",
+      "location": "Culver City, CA",
+      "opened": "2026-11-11",
+      "date_source": "amazon.jobs posted_date",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "basic quals: 1+ years of non-internship professional software development experience; no senior duties",
+      "no_sponsorship": false
+    },
+    {
+      "title": "Software Development Engineer",
+      "url": "https://www.amazon.jobs/en/jobs/10607536/software-development-engineer",
+      "location": "Cambridge, MA",
+      "opened": "2026-11-17",
+      "date_source": "page text",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "Basic quals list no years of experience: modern language, AI-assisted development tools in academic or professional settings, Bachelor's in CS",
+      "no_sponsorship": false
     }
   ],
-  "dropped": [],
+  "dropped": [
+    {
+      "url": "https://www.amazon.jobs/en/jobs/10599972/software-development-engineer-audible-ai-voice-production",
+      "reason": "gone: page returns 404 and amazon.jobs search by id finds nothing; a new req 10604939 with the same title asks 3+ yrs non-internship experience, so not counted"
+    }
+  ],
   "last_cycle_opened": null,
   "last_cycle_basis": "prior hint: a Newark NJ early-career SWE existed last cycle but its page was 404; no tracker confirmation, so unknown.",
   "excluded_reason": null,
   "no_sponsorship": false,
   "jobs_page": "https://www.amazon.jobs/en/search?base_query=audible",
   "jobs_spec": "amazon:",
-  "evidence": "2026-11-10: amazon.jobs search json (audible, US) re-read. SDE Early Career (Cambridge) plus nine unlabeled Audible SDE roles with 0-1+ yrs basic quals (new: Newark SDE 10601102 posted Nov 10). Creator Marketplace and Playback (3+ yrs), SDE II, Sr SDE left out.",
+  "evidence": "2026-11-17: amazon.jobs search json (audible, US) re-read. SDE Early Career (Cambridge) plus ten unlabeled Audible SDE roles with 0-1+ yrs basic quals, all listed; new SDE 10607536 (Cambridge, 2026-11-17) added. 10599972 gone. Creator Marketplace 10599971 (3+), Playback (3+), AI Voice 10604939 (3+), SDE II and Sr SDE left out.",
   "confidence": "high"
 }

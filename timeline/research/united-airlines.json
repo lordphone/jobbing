@@ -1,69 +1,61 @@
 {
- "company": "United Airlines",
- "tier": 5,
- "checked": "2026-11-10",
- "status": "open",
- "postings": [
-  {
-   "title": "Software Developer - Customer Care Technology",
-   "url": "https://careers.united.com/us/en/job/WHQ00026870",
-   "location": "Chicago, IL",
-   "opened": "2026-09-30",
-   "date_source": "page JSON postedDate",
-   "deadline": "2026-11-23",
-   "grad_window": null,
-   "live_verified": "browser",
-   "level": "unlabeled",
-   "level_basis": "requires 2+ years software development; $89,965-$117,212; developer supports leads",
-   "no_sponsorship": true
-  },
-  {
-   "title": "Developer - Information Technology",
-   "url": "https://careers.united.com/us/en/job/WHQ00026982/Developer-Information-Technology",
-   "location": "Chicago, IL",
-   "opened": "2026-10-23",
-   "date_source": "page JSON postedDate",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "browser",
-   "level": "unlabeled",
-   "level_basis": "requires 2 or more years hands-on production software; $89,965-$117,212",
-   "no_sponsorship": true
-  },
-  {
-   "title": ".NET Developer",
-   "url": "https://careers.united.com/us/en/job/HSC00001096/-NET-Developer",
-   "location": "Houston, TX",
-   "opened": "2026-11-02",
-   "date_source": "page JSON postedDate",
-   "deadline": "2026-12-02",
-   "grad_window": null,
-   "live_verified": "browser",
-   "level": "unlabeled",
-   "level_basis": "requires 2+ years software development or United DT Early Career Digital Leadership Program; $89,965-$117,212",
-   "no_sponsorship": true
-  },
-  {
-   "title": "Associate Developer - Information Technology",
-   "url": "https://careers.united.com/us/en/job/HSC00001092",
-   "location": "Houston, TX",
-   "opened": "2026-11-10",
-   "date_source": "page JSON postedDate",
-   "deadline": "2026-11-17",
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "unlabeled",
-   "level_basis": "Associate title; minimum 1+ years experience in similar role; $73,150-$95,224; HTML/CSS/JS/React web and email development",
-   "no_sponsorship": true
-  }
- ],
- "dropped": [],
- "last_cycle_opened": null,
- "last_cycle_basis": "unknown; tracker shows only 2026 analyst roles and Developer - IT Front End (Houston, 2026-07-23, closed); United runs an Early Career Digital Leadership Program",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://careers.united.com/us/en/search-results",
- "jobs_spec": null,
- "evidence": "2026-11-10: careers pages and Phenom search API list the 3 saved developer postings (2+ yrs, .NET accepts Early Career Digital Leadership Program) plus new Associate Developer - IT (Houston, 1+ yrs, posted today, closes 2026-11-17). No sponsorship. Borderline unlabeled, kept. Data Engineer and Cybersecurity Engineer not counted; others Senior.",
- "confidence": "medium"
+  "company": "United Airlines",
+  "tier": 5,
+  "checked": "2026-11-17",
+  "status": "open",
+  "postings": [
+    {
+      "title": ".NET Developer",
+      "url": "https://careers.united.com/us/en/job/HSC00001096/-NET-Developer",
+      "location": "Houston, TX",
+      "opened": "2026-11-02",
+      "date_source": "careers.united.com search JSON postedDate",
+      "deadline": "2026-12-02",
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "requires 2+ years software development or United DT Early Career Digital Leadership Program; $89,965-$117,212",
+      "no_sponsorship": true
+    },
+    {
+      "title": "Associate Developer - Information Technology",
+      "url": "https://careers.united.com/us/en/job/HSC00001092",
+      "location": "Houston, TX",
+      "opened": "2026-11-10",
+      "date_source": "careers.united.com search JSON postedDate",
+      "deadline": "2026-11-17",
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "Associate title; minimum 1+ years experience in similar role; $73,150-$95,224; HTML/CSS/JS/React web and email development",
+      "no_sponsorship": true
+    },
+    {
+      "title": "Developer - Java, Spring Boot",
+      "url": "https://careers.united.com/us/en/job/WHQ00026827",
+      "location": "Chicago, IL",
+      "opened": "2026-11-12",
+      "date_source": "careers.united.com search JSON postedDate",
+      "deadline": "2026-11-20",
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "requires 2+ years related experience or successful completion of United DT Early Career Digital Leadership Program; $89,965-$117,212",
+      "no_sponsorship": true
+    }
+  ],
+  "dropped": [
+    {
+      "url": "https://careers.united.com/us/en/job/WHQ00026982/Developer-Information-Technology",
+      "reason": "ruled out: req WHQ00026982 now reads Senior Procurement Technology Engineer, asks 2+ yrs and mentoring engineers"
+    }
+  ],
+  "last_cycle_opened": null,
+  "last_cycle_basis": "unknown; tracker shows only 2026 analyst roles and Developer - IT Front End (Houston, 2026-07-23, closed); United runs an Early Career Digital Leadership Program",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://careers.united.com/us/en/search-results",
+  "jobs_spec": null,
+  "evidence": "2026-11-17 careers.united.com search data and job pages: .NET Developer Houston (2+ yrs or ECDLP), Associate Developer IT Houston (1+ yrs, ends 2026-11-17) and Developer Java Spring Boot Chicago (2+ yrs or ECDLP) live. Data Engineer (2+ yrs) not counted. Req WHQ00026982 became a Senior role. No sponsorship.",
+  "confidence": "medium"
 }

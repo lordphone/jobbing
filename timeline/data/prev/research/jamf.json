@@ -1,16 +1,25 @@
 {
-  "company": "Jamf",
-  "tier": 4,
-  "status": "not_yet",
-  "last_cycle_opened": "2025-10-03",
-  "last_cycle_basis": "tracker history: Software Engineer I (Eau Claire, WI; Minneapolis, MN) first seen 2025-10-03",
-  "excluded_reason": null,
-  "no_sponsorship": false,
-  "jobs_page": "https://www.jamf.com/about/careers/jobs/",
-  "jobs_spec": "gh:jamf",
-  "evidence": "Greenhouse full board (24) read 2026-11-09: no Software Engineer I now; last cycle's SWE I opened 2025-10-03 (so not_yet, since no this-cycle posting ever existed). US Software Engineer II (Eau Claire/Minneapolis, 2026-11-03) needs 3 years, level II, not counted. Digital Success Engineer is support. Other SWE roles are Senior or Europe.",
-  "confidence": "medium",
-  "postings": [],
-  "dropped": [],
-  "checked": "2026-11-09"
+ "company": "Jamf",
+ "tier": 4,
+ "checked": "2026-11-16",
+ "status": "closed",
+ "postings": [],
+ "dropped": [
+  {
+   "url": "https://www.jamf.com/about/careers/jobs/?gh_jid=6253670004&gh_jid=6253670004",
+   "reason": "gone: Greenhouse 6253670004 redirects to board with error, not on board list"
+  },
+  {
+   "url": "https://www.jamf.com/about/careers/jobs/?gh_jid=6254227004&gh_jid=6254227004",
+   "reason": "gone: Greenhouse 6254227004 redirects to board with error, not on board list"
+  }
+ ],
+ "last_cycle_opened": "2025-10-03",
+ "last_cycle_basis": "tracker history: Software Engineer I (Eau Claire, WI; Minneapolis, MN) first seen 2025-10-03",
+ "excluded_reason": null,
+ "no_sponsorship": false,
+ "jobs_page": "https://www.jamf.com/about/careers/jobs/",
+ "jobs_spec": "gh:jamf",
+ "evidence": "gh:jamf full board (22) read 2026-11-16: the two Associate SWE postings (US Remote, opened 2026-11-11) are gone (404, redirect with error). SWE II (US) requires 3 yrs minimum; B2B SWE I is Katowice, Poland.",
+ "confidence": "medium"
 }

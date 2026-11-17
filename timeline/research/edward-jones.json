@@ -1,22 +1,17 @@
 {
- "company": "Edward Jones",
- "tier": 5,
- "checked": "2026-11-10",
- "status": "closed",
- "postings": [],
- "dropped": [
-  {
-   "url": "https://careers.edwardjones.com/job/24110393/engineer-i-technology-saint-louis-mo/",
-   "reason": "gone: careers page 301-redirects to /job-not-found/?jobid=24110393 and the m-cloud job API (2279 jobs) no longer lists it"
-  }
- ],
- "last_cycle_opened": null,
- "last_cycle_basis": "none found",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://careers.edwardjones.com/job-search-results/",
- "jobs_spec": null,
- "evidence": "Read the full m-cloud jobs API (2279 jobs) 2026-11-10. Engineer I, Technology (Saint Louis, posted 2026-11-05) now redirects to job-not-found, so closed. Remaining engineer roles are Engineer III/IV, senior, security or AI manager. No entry-level SWE open.",
- "confidence": "medium",
- "jobs_spec_basis": "careers.edwardjones.com search is powered by the m-cloud jobs API (organization 2144); no jobs.py spec"
+  "company": "Edward Jones",
+  "tier": 5,
+  "checked": "2026-11-17",
+  "status": "closed",
+  "postings": [],
+  "dropped": [],
+  "last_cycle_opened": null,
+  "last_cycle_basis": "none found",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://careers.edwardjones.com/job-search-results/",
+  "jobs_spec": null,
+  "evidence": "m-cloud jobs API (organization 2144, full 2219 jobs) read 2026-11-17: engineering titles are Engineer III/IV, Senior, Architect, AI product/strategy roles, Solutions Engineer TECH; no Engineer I or new-grad role. Engineer I, Technology (Saint Louis, posted 2026-11-05) seen gone earlier, so closed.",
+  "confidence": "medium",
+  "jobs_spec_basis": "careers.edwardjones.com search is powered by the m-cloud jobs API (organization 2144); no jobs.py spec"
 }

@@ -20,21 +20,13 @@
  "last_cycle_basis": "Tracker shows Associate SDE in Boise ID from 2026-04 onward; none in 2025-07 to 2026-01.",
  "jobs_page": "https://clearwateranalytics.wd1.myworkdayjobs.com/Clearwater_Analytics_Careers",
  "jobs_spec": "wd:clearwateranalytics/wd1/Clearwater_Analytics_Careers",
- "evidence": "Workday full board (279) and detail API 2026-11-10: SDE NYC (2+ yrs, no senior duties) still live. Quantitative Developer I NYC now closed (API says CLOSED, off board). SDE I Boise gone earlier. London Associate SDE outside scope; other SDE roles India/Paris or Staff/III+.",
+ "evidence": "Workday searches and detail API read 2026-11-17: SDE New York R11464 (2+ yrs, not expected at entry level for extras, no senior duties) still listed and live, counted. Other SDE roles are India/Paris, II or Sr; US interns excluded; London Associate SDE outside scope; Boise Data Flow Engineer is data operations.",
  "confidence": "high",
- "checked": "2026-11-10",
- "dropped": [
-  {
-   "url": "https://clearwateranalytics.wd1.myworkdayjobs.com/Clearwater_Analytics_Careers/job/Office---New-York/Quantitative-Developer-I_R12180",
-   "reason": "gone: Workday detail API says CLOSED and the full board no longer lists it"
-  },
-  {
-   "url": "https://clearwateranalytics.wd1.myworkdayjobs.com/Clearwater_Analytics_Careers/job/Office---Boise/Software-Development-Engineer-I_R12059",
-   "reason": "gone: Workday detail API says CLOSED and not on the board"
-  }
- ],
+ "checked": "2026-11-17",
+ "dropped": [],
  "excluded_reason": null,
  "no_sponsorship": false,
  "last_cycle_opened": null,
- "slug": "clearwater-analytics"
+ "slug": "clearwater-analytics",
+ "jobs_spec_basis": "saved board confirmed; full board read 2026-11-16"
 }

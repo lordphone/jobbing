@@ -1,35 +1,30 @@
 {
   "company": "Battelle",
   "tier": 5,
-  "checked": "2026-11-09",
+  "checked": "2026-11-16",
   "status": "open",
   "postings": [
     {
       "title": "AI/ML Engineer - Entry Level",
       "url": "https://jobs.battelle.org/us/en/job/76620/AI-ML-Engineer-Entry-Level",
       "location": "Columbus, OH",
-      "opened": "2026-10-12",
-      "date_source": "page text (datePosted 2026-11-02; earlier 2026-10-12 from prior run kept)",
+      "opened": "2026-11-02",
+      "date_source": "page text (JSON-LD datePosted)",
       "deadline": null,
       "grad_window": null,
       "live_verified": "browser",
       "level": "new-grad title",
-      "level_basis": "titled Entry Level; zero to two years of relevant experience; $71,200-$101,400",
+      "level_basis": "Title 'Entry Level'; requires 'Zero to two years of relevant experience'; $71,200-$101,400",
       "no_sponsorship": true
     }
   ],
-  "dropped": [
-    {
-      "url": "https://jobs.battelle.org/us/en/job/76480/Software-Engineer-Embedded-Systems-Entry-Level",
-      "reason": "ruled out: \"Must be a sole U.S. citizen and able to obtain and maintain a government TS/SCI security clearance\""
-    }
-  ],
+  "dropped": [],
   "last_cycle_opened": "2025-10-21",
   "last_cycle_basis": "tracker first seen 2025-10-21 (Early Career Software Engineer, Columbus OH)",
   "excluded_reason": null,
   "no_sponsorship": false,
   "jobs_page": "https://jobs.battelle.org/us/en/search-results?keywords=software",
   "jobs_spec": null,
-  "evidence": "Phenom search API and posting pages read 2026-11-09: AI/ML Engineer - Entry Level 76620 live (datePosted 2026-11-02, 0-2 yrs, no visa sponsorship). Embedded SWE Entry Level 76480 and Junior Embedded Systems Developer 76361 need US citizen plus clearance; other software roles need 2-5+ yrs plus clearance.",
+  "evidence": "2026-11-16: AI/ML Engineer - Entry Level (Columbus, 76620) opened in browser shows Apply Now and jobStatus Open (earlier run read a hidden filled-notice template as closed). 0-2 yrs, no citizenship or clearance text; will not sponsor visas. Embedded SWE Entry Level 76480 (TS/SCI) and Junior Embedded 76361 (US citizen, clearance) left out.",
   "confidence": "medium"
 }

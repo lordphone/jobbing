@@ -2,19 +2,14 @@
   "company": "Zebra Technologies",
   "tier": 5,
   "status": "closed",
-  "dropped": [
-    {
-      "url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Holtsville-New-York/Software-Engineer--Professional-I_JR103835",
-      "reason": "gone: Workday job API returns 403 permission denied (live reqs return 200) and it is not on the board"
-    }
-  ],
+  "dropped": [],
   "last_cycle_opened": "2026-02-02",
   "last_cycle_basis": "tracker first seen 2026-02-02; Zebra also posted Software Engineer 1 roles in Jun-Sep 2026 (tracker history)",
   "jobs_page": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers",
   "jobs_spec": "wd:zebra/wd501/Zebra_careers",
-  "evidence": "Workday board (238, full) re-read 2026-11-10. Holtsville Software Engineer, Professional I JR103835 is still gone (detail says CLOSED, not on board). US software roles left are Advanced/Senior, SW Engineer/AI Enterprise Systems Analyst (3-5+ yrs). No entry SWE.",
-  "confidence": "high",
-  "checked": "2026-11-10",
+  "evidence": "Workday searched 2026-11-17 via API (software, engineer, developer, graduate): Holtsville SWE I JR103835 and the other SWE 1 reqs gone. Remaining US software roles are Senior/II/Principal; Montreal II. No entry SWE in US.",
+  "confidence": "medium",
+  "checked": "2026-11-17",
   "postings": [],
   "excluded_reason": null,
   "no_sponsorship": false

@@ -1,16 +1,17 @@
 {
- "company": "Bass Pro Shops (incl. Cabela's)",
- "tier": 5,
- "status": "no_program_found",
- "last_cycle_opened": null,
- "last_cycle_basis": "jobs.py history: no new-grad SWE posting between 2025-07 and 2026-01 (only data analyst / clerk roles)",
- "jobs_page": "https://basspro.wd1.myworkdayjobs.com/careers",
- "jobs_spec": "wd:basspro/wd1/careers",
- "evidence": "Workday full board (420) read 2026-11-10: tech roles are senior, a Summer 2027 intern, or marine manufacturing. No entry-level SWE.",
- "confidence": "high",
- "checked": "2026-11-10",
+ "checked": "2026-11-17",
  "postings": [],
  "dropped": [],
  "excluded_reason": null,
- "no_sponsorship": false
+ "no_sponsorship": false,
+ "last_cycle_opened": null,
+ "last_cycle_basis": "jobs.py history: no new-grad SWE posting between 2025-07 and 2026-01 (only data analyst / clerk roles)",
+ "company": "Bass Pro Shops (incl. Cabela's)",
+ "tier": 5,
+ "status": "no_program_found",
+ "jobs_page": "https://basspro.wd1.myworkdayjobs.com/careers",
+ "jobs_spec": "wd:basspro/wd1/careers",
+ "evidence": "Workday API searched 2026-11-17 (software 62, developer 7, engineer 38, graduate 1): software roles are Principal React Developer, Sr. Application Engineer, Sr. Engineer BI and an IT Developer Intern (Summer 2027). No entry-level SWE.",
+ "confidence": "high",
+ "jobs_spec_basis": "saved board confirmed; careers page Apply links go to basspro.wd1 careers"
 }

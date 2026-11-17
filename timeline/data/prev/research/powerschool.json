@@ -1,16 +1,16 @@
 {
   "company": "PowerSchool",
   "tier": 5,
-  "checked": "2026-11-09",
   "status": "closed",
-  "postings": [],
-  "dropped": [],
   "last_cycle_opened": null,
   "last_cycle_basis": "no last-cycle posting found in tracker history or board",
-  "excluded_reason": null,
-  "no_sponsorship": false,
   "jobs_page": "https://careers-powerschool.icims.com",
   "jobs_spec": null,
-  "evidence": "iCIMS listing (14 titles parsed, page 1 of 1) fetched 2026-11-09 has no software engineer roles (sales, PM, IAM, network, architect, VP). Earlier Associate Software Engineer IC1 (53084) and Software Engineer 52965 both still return HTTP 410 Gone.",
-  "confidence": "medium"
+  "evidence": "iCIMS listing (20 titles over 2 pages) read over HTTP 2026-11-16 has no software engineer roles (sales, PM, security, IAM, infra IC2, VP, architect). Earlier Associate Software Engineer IC1 and Software Engineer reqs are gone (HTTP 410 in an earlier run).",
+  "confidence": "medium",
+  "checked": "2026-11-16",
+  "dropped": [],
+  "postings": [],
+  "excluded_reason": null,
+  "no_sponsorship": false
 }

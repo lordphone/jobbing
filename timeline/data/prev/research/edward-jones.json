@@ -1,23 +1,9 @@
 {
   "company": "Edward Jones",
   "tier": 5,
-  "checked": "2026-11-09",
-  "status": "open",
-  "postings": [
-    {
-      "title": "Engineer I, Technology",
-      "url": "https://careers.edwardjones.com/job/24110393/engineer-i-technology-saint-louis-mo/",
-      "location": "Saint Louis, MO",
-      "opened": "2026-11-05",
-      "date_source": "page text (JSON-LD datePosted 2026-11-05)",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "browser",
-      "level": "unlabeled",
-      "level_basis": "Engineer I (entry level); bachelor degree preferred, 1-3 years web application development; Java/Spring/React web apps",
-      "no_sponsorship": false
-    }
-  ],
+  "checked": "2026-11-16",
+  "status": "closed",
+  "postings": [],
   "dropped": [],
   "last_cycle_opened": null,
   "last_cycle_basis": "none found",
@@ -25,6 +11,7 @@
   "no_sponsorship": false,
   "jobs_page": "https://careers.edwardjones.com/job-search-results/",
   "jobs_spec": null,
-  "evidence": "Searched careers site (software, engineer, Engineer I) 2026-11-09 in browser; Engineer I, Technology (Saint Louis) page live with Apply, datePosted 2026-11-05, 1-3 yrs, not in fuzzy search results. Other engineer roles are III/IV/architect. No deadline.",
-  "confidence": "medium"
+  "evidence": "2026-11-16 m-cloud jobs API (organization 2144, full 2206 jobs) read: engineering titles are Engineer III/IV, Senior, Architect, AI product/strategy managers; no Engineer I or new-grad role. Engineer I, Technology (Saint Louis, posted 2026-11-05) seen gone earlier, so closed.",
+  "confidence": "medium",
+  "jobs_spec_basis": "careers.edwardjones.com search is powered by the m-cloud jobs API (organization 2144); no jobs.py spec"
 }

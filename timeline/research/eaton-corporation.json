@@ -1,15 +1,8 @@
 {
  "company": "Eaton Corporation",
  "tier": 5,
+ "checked": "2026-11-17",
  "status": "open",
- "last_cycle_opened": null,
- "last_cycle_basis": "jobs.py history: 2025-10-30 entries are Product Engineer / D-IT Technical Support Engineer, not SWE; no dated Jul 2025-Jan 2026 SWE new-grad posting",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://eaton.eightfold.ai",
- "jobs_spec": "eightfold:eaton.eightfold.ai/eaton.com",
- "evidence": "Eightfold US board (1215, full) read 2026-11-10. Raleigh Software Engineer (posted 2026-11-05) still listed, kept as unlabeled. Development Programs are field/power/applications tracks; IT Early Career program is rotational IT; others senior.",
- "confidence": "medium",
  "postings": [
   {
    "title": "Software Engineer",
@@ -21,10 +14,18 @@
    "grad_window": null,
    "live_verified": "api",
    "level": "unlabeled",
-   "level_basis": "Requires bachelor's in EE/CE/CS, 'At least 1 year of programming experience', coursework or internships count; $80000 - $118000; embedded software integration and validation for power monitoring products",
+   "level_basis": "Requires bachelor's in EE/CE/CS, 'At least 1 year of programming experience'; $80000 - $118000; embedded software integration and validation for power monitoring products",
    "no_sponsorship": false
   }
  ],
+ "jobs_page": "https://eaton.eightfold.ai",
+ "evidence": "2026-11-17: eightfold board (1162 US postings) read in full via API. Raleigh Software Engineer 687239574071 (posted 2026-11-05, 1 yr programming, BS EE/CE/CS) still listed. Other software roles are embedded specialists or senior; Development Programs are non-software.",
+ "confidence": "medium",
+ "last_cycle_opened": null,
+ "last_cycle_basis": "jobs.py history: 2025-10-30 entries are Product Engineer / D-IT Technical Support Engineer, not SWE; no dated Jul 2025-Jan 2026 SWE new-grad posting",
  "dropped": [],
- "checked": "2026-11-10"
+ "excluded_reason": null,
+ "no_sponsorship": false,
+ "jobs_spec": "eightfold:eaton.eightfold.ai/eaton.com",
+ "jobs_spec_basis": "saved eightfold board confirmed; jobs.py board read 1163 postings"
 }

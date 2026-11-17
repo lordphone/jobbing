@@ -1,21 +1,22 @@
 {
- "company": "Frost Bank",
- "tier": 5,
- "status": "closed",
- "postings": [],
- "dropped": [
-  {
-   "url": "https://frostbank.wd5.myworkdayjobs.com/External/job/San-Antonio-TX---Downtown/Trust-Programmer-Analyst-I_R262045",
-   "reason": "gone: not on the Workday board; detail API returns permission denied, page does not exist"
-  }
- ],
- "last_cycle_opened": "2025-10-26",
- "last_cycle_basis": "tracker first seen 2025-10-26: Engineer 1 - AI, San Antonio (frostbank Workday R251733)",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://careers.frostbank.com/us/en",
- "jobs_spec": "wd:frostbank/wd5/External",
- "evidence": "Workday full board (182) re-read 2026-11-10. Trust Programmer Analyst I (opened 2026-10-21) detail API says CLOSED (gone). Remaining: Software Engineer II/III, Quality Automation Engineer I (test automation role, left out).",
- "confidence": "medium",
- "checked": "2026-11-10"
+  "company": "Frost Bank",
+  "tier": 5,
+  "status": "closed",
+  "postings": [],
+  "dropped": [
+    {
+      "url": "https://frostbank.wd5.myworkdayjobs.com/External/job/San-Antonio-TX---Downtown/Trust-Programmer-Analyst-I_R262045",
+      "reason": "gone: not on the Workday board; detail API returns permission denied, page does not exist"
+    }
+  ],
+  "last_cycle_opened": "2025-10-26",
+  "last_cycle_basis": "tracker first seen 2025-10-26: Engineer 1 - AI, San Antonio (frostbank Workday R251733)",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://careers.frostbank.com/us/en",
+  "jobs_spec": "wd:frostbank/wd5/External",
+  "evidence": "Workday full board (183) re-read 2026-11-17: only Software Engineer II/III and Quality Automation I/II/III roles; Trust Programmer Analyst I (opened 2026-10-21) is gone from the board, only Analyst II remains. This-cycle entry posting gone, so closed.",
+  "confidence": "medium",
+  "checked": "2026-11-17",
+  "jobs_spec_basis": "saved Workday board confirmed: careers.frostbank.com jobs are on frostbank wd5 External, full read 183"
 }

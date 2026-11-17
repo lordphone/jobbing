@@ -1,21 +1,22 @@
 {
- "company": "Yext",
- "tier": 5,
- "checked": "2026-11-09",
- "status": "closed",
- "postings": [],
- "dropped": [
-  {
-   "url": "https://job-boards.greenhouse.io/yext/jobs/8334973",
-   "reason": "gone: not on gh:yext board, boards-api 404, page redirects to board list"
-  }
- ],
- "last_cycle_opened": "2025-12-02",
- "last_cycle_basis": "tracker first seen; Software Engineer, Washington DC: https://job-boards.greenhouse.io/yext/jobs/7011931",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://job-boards.greenhouse.io/yext",
- "jobs_spec": "gh:yext",
- "evidence": "Greenhouse full board (31) 2026-11-09: NYC Software Engineer 8334973 (first published 2026-11-02) still gone: not on board, API 404, posting page redirects to the board list. Budapest SWE non-US, AI Transformation Engineer needs 3-8 yrs, rest senior or non-SWE. Closed.",
- "confidence": "medium"
+  "company": "Yext",
+  "tier": 5,
+  "checked": "2026-11-16",
+  "status": "closed",
+  "postings": [],
+  "dropped": [
+    {
+      "url": "https://job-boards.greenhouse.io/yext/jobs/8334973",
+      "reason": "gone: not on gh:yext board; posting page redirects to the board with error=true, API says Job not found"
+    }
+  ],
+  "last_cycle_opened": "2025-12-02",
+  "last_cycle_basis": "tracker first seen; Software Engineer, Washington DC: https://job-boards.greenhouse.io/yext/jobs/7011931",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://job-boards.greenhouse.io/yext",
+  "jobs_spec": "gh:yext",
+  "evidence": "Greenhouse full board (30) read 2026-11-16: NYC Software Engineer 8334973 (first published 2026-11-02) still gone, API 404. Budapest SWE is non-US; AI Transformation Engineer needs 3 to 8 yrs. Closed.",
+  "confidence": "medium",
+  "jobs_spec_basis": "saved board confirmed, lists Yext jobs"
 }

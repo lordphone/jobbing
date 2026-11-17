@@ -1,21 +1,31 @@
 {
-  "company": "OKX",
-  "tier": 4,
-  "checked": "2026-11-09",
-  "status": "closed",
-  "postings": [],
-  "dropped": [
-    {
-      "url": "https://job-boards.greenhouse.io/okx/jobs/7897680003",
-      "reason": "gone: browser redirects to board with error=true, API says NOT ON THE BOARD"
-    }
-  ],
-  "last_cycle_opened": "2025-09-22",
-  "last_cycle_basis": "tracker: Software Engineer - New Grad - Backend, San Jose, first seen 2025-09-22; https://job-boards.greenhouse.io/okx/jobs/7384630003",
-  "excluded_reason": null,
-  "no_sponsorship": false,
-  "jobs_page": "https://job-boards.greenhouse.io/okx/jobs/",
-  "jobs_spec": "gh:okx",
-  "evidence": "2026-11-09 gh:okx full board (377) read. US roles (San Jose, New York) are Principal/Senior/Staff engineering or non-engineering; entry roles are Asia-only. Tracker's AI-Native Mobile Engineer New Grad (7897680003, first seen 2026-08-18) redirects to the board with error=true and the API omits it, so closed.",
-  "confidence": "high"
+ "company": "OKX",
+ "tier": 4,
+ "checked": "2026-11-16",
+ "status": "open",
+ "postings": [
+  {
+   "title": "Machine Learning Engineer \u2014 Risk & AI",
+   "url": "https://job-boards.greenhouse.io/okx/jobs/8201140003",
+   "location": "San Jose, CA",
+   "opened": "2026-11-10",
+   "date_source": "greenhouse first_published",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "api",
+   "level": "unlabeled",
+   "level_basis": "No years required; 'Prototypes and personal projects are welcome'; no lead duties (pay $214,666-$321,999 is high)",
+   "no_sponsorship": false
+  }
+ ],
+ "dropped": [],
+ "last_cycle_opened": "2025-09-22",
+ "last_cycle_basis": "tracker: Software Engineer - New Grad - Backend, San Jose, first seen 2025-09-22; https://job-boards.greenhouse.io/okx/jobs/7384630003",
+ "excluded_reason": null,
+ "no_sponsorship": false,
+ "jobs_page": "https://job-boards.greenhouse.io/okx/jobs/",
+ "jobs_spec": "gh:okx",
+ "evidence": "gh:okx full board (396) read 2026-11-16 and posting text opened. ML Engineer Risk & AI (San Jose, first published 2026-11-10) live, no years stated, no lead duties, counted as unlabeled; pay is high so borderline. Other US roles senior; entry roles are Asia-only.",
+ "confidence": "medium",
+ "jobs_spec_basis": "saved board gh:okx confirmed, lists full OKX board"
 }

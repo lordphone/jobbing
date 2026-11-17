@@ -1,25 +1,26 @@
 {
-  "checked": "2026-11-09",
-  "postings": [],
-  "dropped": [
-    {
-      "url": "https://www.thoughtworks.com/careers/jobs/8333235?gh_jid=8333235",
-      "reason": "gone: page returns HTTP 404, not on the board"
-    },
-    {
-      "url": "https://www.thoughtworks.com/careers/jobs/8333236?gh_jid=8333236",
-      "reason": "gone: thoughtworks.com page 404, not on main board"
-    }
-  ],
-  "excluded_reason": null,
-  "no_sponsorship": false,
-  "company": "Thoughtworks",
-  "tier": 5,
-  "status": "closed",
-  "last_cycle_opened": "2025-11-14",
-  "last_cycle_basis": "tracker first seen: Consultant Graduate Developer, Chicago IL (also Graduate Developer, Toronto); repeats Feb, Mar, Apr, Jul 2026",
-  "jobs_page": "https://www.thoughtworks.com/en-us/careers/jobs",
-  "jobs_spec": "gh:thoughtworks",
-  "evidence": "Greenhouse full board (44) read 2026-11-09: graduate developer roles are Ecuador, Chile, Singapore, Brazil only; no US/Toronto posting. This-cycle Chicago and Toronto postings first seen 2026-10-29 (8333235, 8333236) are gone (404).",
-  "confidence": "medium"
+ "company": "Thoughtworks",
+ "tier": 5,
+ "status": "closed",
+ "dropped": [
+  {
+   "url": "https://www.thoughtworks.com/careers/jobs/8333235?gh_jid=8333235",
+   "reason": "gone: Greenhouse API and thoughtworks.com page return HTTP 404, not on the board"
+  },
+  {
+   "url": "https://www.thoughtworks.com/careers/jobs/8333236?gh_jid=8333236",
+   "reason": "gone: Greenhouse API and thoughtworks.com page return HTTP 404, not on the board"
+  }
+ ],
+ "last_cycle_opened": "2025-11-14",
+ "last_cycle_basis": "tracker first seen: Consultant Graduate Developer, Chicago IL (also Graduate Developer, Toronto); repeats Feb, Mar, Apr, Jul 2026",
+ "jobs_page": "https://www.thoughtworks.com/en-us/careers/jobs",
+ "jobs_spec": "gh:thoughtworks",
+ "jobs_spec_basis": "saved board confirmed; full board read",
+ "evidence": "2026-11-16 Greenhouse full board (41) read: graduate developer roles are Singapore and similar non-US only; careers page shows no US/Toronto grad roles. This-cycle Chicago Software Developer New Grad and Toronto Associate Developer (first seen 2026-10-29) now 404.",
+ "confidence": "medium",
+ "postings": [],
+ "no_sponsorship": false,
+ "excluded_reason": null,
+ "checked": "2026-11-16"
 }

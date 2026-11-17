@@ -1,35 +1,30 @@
 {
- "company": "Justworks",
- "tier": 5,
- "status": "open",
- "postings": [
-  {
-   "title": "Software Engineer, Solutions Engineering",
-   "url": "https://boards.greenhouse.io/justworks/jobs/8286381",
-   "location": "New York, NY",
-   "opened": "2026-10-16",
-   "date_source": "greenhouse first_published",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "unlabeled",
-   "level_basis": "requires '2+ years of professional software engineering experience, or equivalent'; pairs with senior engineers; $131K-$169K",
-   "no_sponsorship": false
-  }
- ],
- "dropped": [
-  {
-   "url": "https://boards.greenhouse.io/justworks/jobs/8236815",
-   "reason": "gone: Greenhouse API returns 404 Job not found (Associate SWE Frontend)"
-  }
- ],
- "last_cycle_opened": null,
- "last_cycle_basis": "tracker history: Associate Software Engineer - Frontend (NYC) first seen 2026-10-13 is this cycle and now gone; no earlier new-grad posting",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://boards.greenhouse.io/justworks",
- "jobs_spec": "gh:justworks",
- "evidence": "gh:justworks full board (111) read 2026-11-10: SWE Solutions Engineering NYC (2+ yrs or equivalent) live via API, kept as borderline. SWE Backend requires 4+ yrs. Associate SWE Frontend 8236815 is gone (API 404).",
- "confidence": "medium",
- "checked": "2026-11-10"
+  "company": "Justworks",
+  "tier": 5,
+  "status": "open",
+  "postings": [
+    {
+      "title": "Software Engineer, Solutions Engineering",
+      "url": "https://boards.greenhouse.io/justworks/jobs/8286381",
+      "location": "New York, NY",
+      "opened": "2026-10-16",
+      "date_source": "greenhouse first_published",
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "requires '2+ years of professional software engineering experience, or equivalent'; pairs with senior engineers; $131K-$169K",
+      "no_sponsorship": false,
+      "deadline": null,
+      "grad_window": null
+    }
+  ],
+  "dropped": [],
+  "last_cycle_opened": null,
+  "last_cycle_basis": "tracker history: Associate Software Engineer - Frontend (NYC) first seen 2026-10-13 is this cycle and now gone; no earlier new-grad posting",
+  "jobs_page": "https://boards.greenhouse.io/justworks",
+  "jobs_spec": "gh:justworks",
+  "evidence": "gh:justworks full board (108) read 2026-11-17: SWE Solutions Engineering NYC (2+ yrs or equivalent) still live, kept as borderline from the earlier run. SWE Backend (8179714) not counted per earlier run (4+ yrs); Associate GTM Engineer is not SWE.",
+  "confidence": "low",
+  "checked": "2026-11-17",
+  "excluded_reason": null,
+  "no_sponsorship": false
 }

@@ -1,13 +1,27 @@
 {
  "company": "The Boring Company",
  "tier": 4,
- "checked": "2026-11-09",
- "status": "closed",
- "postings": [],
+ "checked": "2026-11-16",
+ "status": "open",
+ "postings": [
+  {
+   "title": "Full Stack Web Developer (Full Stack Engineer - External Tools)",
+   "url": "https://jobs.gem.com/the-boring-company/2b319704-7d85-4f10-9cf2-f60229e0992f",
+   "location": "Las Vegas, NV",
+   "opened": "on or before 2026-11-13",
+   "date_source": "gem updated_at 2026-11-13 (first_published 2020-06-02 predates this posting)",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "api",
+   "level": "unlabeled",
+   "level_basis": "'This is a junior role suited for a fresh graduate or someone at an early stage in their career'; internships or school projects suffice; starts as internship converting to full time",
+   "no_sponsorship": false
+  }
+ ],
  "dropped": [
   {
    "url": "https://jobs.gem.com/the-boring-company/1946fb4f-2b0a-493f-a547-477d149f461d",
-   "reason": "gone: Gem API returns 404 'Job post not found' and it is absent from the board's 135 posts on 2026-11-09"
+   "reason": "gone: absent from the Gem API board's 137 posts on 2026-11-12"
   }
  ],
  "last_cycle_opened": null,
@@ -16,7 +30,7 @@
  "no_sponsorship": false,
  "jobs_page": "https://www.boringcompany.com/careers",
  "jobs_spec": null,
- "jobs_spec_basis": "no jobs.py spec; Gem public API api.gem.com/job_board/v0/the-boring-company used (jobs.gem.com board linked from careers page)",
- "evidence": "Gem API (135 posts) read 2026-11-09: the associate Full Stack SWE posting counted earlier is still gone (404). Remaining software-adjacent roles (Embedded Software, Automation Controls PLC, Embedded Perception) are not SWE.",
- "confidence": "medium"
+ "evidence": "Gem API (137 posts) read 2026-11-16: Full Stack Web Developer (Las Vegas, body 'Full Stack Engineer - External Tools', junior role for fresh grads, updated 2026-11-13) is live on the board; the older associate posting 1946fb4f stays gone. Embedded and Automation Controls roles are not entry SWE. Status changed from closed to open because this posting was found.",
+ "confidence": "medium",
+ "jobs_spec_basis": "no jobs.py spec; Gem public API api.gem.com/job_board/v0/the-boring-company used (jobs.gem.com board linked from careers page)"
 }

@@ -1,30 +1,35 @@
 {
-  "company": "Cox",
-  "tier": 5,
-  "status": "open",
-  "last_cycle_opened": "2025-07-09",
-  "last_cycle_basis": "jobs.py history: Software Engineer I Atlanta GA first seen 2025-07-09",
-  "jobs_page": "https://cox.wd1.myworkdayjobs.com/Cox_External_Career_Site_1",
-  "jobs_spec": "wd:cox/wd1/Cox_External_Career_Site_1",
-  "evidence": "Workday full board (800) read 2026-11-10: Software Engineer I - 19025 (Atlanta, Cox Automotive Central Dispatch) posted today, requires less than 2 years, no sponsorship, live via API. Earlier this-cycle entry reqs (Data Engineer 1 Carmel, SWE 1 Atlanta) were gone yesterday; this is a new req. Other software roles are Lead/Senior/II.",
-  "confidence": "high",
-  "checked": "2026-11-10",
-  "postings": [
-    {
-      "title": "Software Engineer I - 19025",
-      "url": "https://cox.wd1.myworkdayjobs.com/Cox_External_Career_Site_1/job/Atlanta-GA/Software-Engineer-I---19025_R202684623",
-      "location": "Atlanta, GA",
-      "opened": "2026-11-10",
-      "date_source": "workday postedOn",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "new-grad title",
-      "level_basis": "Software Engineer I; \"generally less than 2 years\u2019 experience\"",
-      "no_sponsorship": true
-    }
-  ],
-  "dropped": [],
-  "excluded_reason": null,
-  "no_sponsorship": false
+ "company": "Cox",
+ "tier": 5,
+ "checked": "2026-11-17",
+ "status": "open",
+ "postings": [
+  {
+   "title": "Entry Level Software Engineer - Atlanta, GA",
+   "url": "https://cox.wd1.myworkdayjobs.com/Cox_External_Career_Site_1/job/Atlanta-GA/Entry-Level-Software-Engineer---Atlanta--GA_R202680858-1",
+   "location": "Atlanta, GA",
+   "opened": "2026-11-10",
+   "date_source": "workday startDate (reposted; earlier link first seen 2026-11-10)",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "api",
+   "level": "new-grad title",
+   "level_basis": "Job profile 'Software Engineer I', title 'Entry Level Software Engineer'; $74,000-$111,000",
+   "no_sponsorship": true
+  }
+ ],
+ "dropped": [
+  {
+   "url": "https://cox.wd1.myworkdayjobs.com/Cox_External_Career_Site_1/job/Atlanta-GA/Software-Engineer-I---19025_R202684623",
+   "reason": "reposted: https://cox.wd1.myworkdayjobs.com/Cox_External_Career_Site_1/job/Atlanta-GA/Entry-Level-Software-Engineer---Atlanta--GA_R202680858-1"
+  }
+ ],
+ "last_cycle_opened": "2025-07-09",
+ "last_cycle_basis": "jobs.py history: Software Engineer I Atlanta GA first seen 2025-07-09",
+ "excluded_reason": null,
+ "no_sponsorship": false,
+ "jobs_page": "https://cox.wd1.myworkdayjobs.com/Cox_External_Career_Site_1",
+ "jobs_spec": "wd:cox/wd1/Cox_External_Career_Site_1",
+ "evidence": "2026-11-17 Workday CXS search (software engineer 19 results) via API: Entry Level Software Engineer - Atlanta (profile Software Engineer I, $74-111K) still listed and live; same job reposted from the 2026-11-10 link (old 19025 link gone), no OPT/CPT/visa sponsorship. Other SWE roles are II, Lead or Senior.",
+ "confidence": "high"
 }

@@ -1,30 +1,25 @@
 {
- "company": "Robert Half",
- "tier": 5,
- "status": "open",
- "postings": [
+ "checked": "2026-11-16",
+ "dropped": [
   {
-   "title": "Software Engineer I",
+   "url": "https://roberthalf.wd1.myworkdayjobs.com/roberthalfcareers/job/SAN-RAMON/Software-Engineer-II---AI-Engineer--w--skills-in-AI-Data-Privacy--Security---Governance-Specialty-_JR-260829",
+   "reason": "gone: Workday detail returns permission denied (req taken down), not on the 28-posting board"
+  },
+  {
    "url": "https://roberthalf.wd1.myworkdayjobs.com/roberthalfcareers/job/SAN-RAMON/Software-Engineer-I_JR-259943",
-   "location": "San Ramon, CA",
-   "opened": "2026-11-09",
-   "date_source": "workday startDate (Posted Today)",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "new-grad title",
-   "level_basis": null,
-   "no_sponsorship": false
+   "reason": "gone: closed, not on the board"
   }
  ],
- "dropped": [],
- "last_cycle_opened": "2025-10-31",
- "last_cycle_basis": "Tracker: Software Engineer I, San Ramon, first seen 2025-10-31 (JR-258714, now gone); earlier I postings 2025-04 and 2025-06",
  "excluded_reason": null,
  "no_sponsorship": false,
+ "postings": [],
+ "last_cycle_opened": "2025-10-31",
+ "company": "Robert Half",
+ "tier": 5,
+ "status": "closed",
+ "last_cycle_basis": "Tracker: Software Engineer I, San Ramon, first seen 2025-10-31 (JR-258714, now gone); earlier I postings 2025-04 and 2025-06",
  "jobs_page": "https://roberthalf.wd1.myworkdayjobs.com/roberthalfcareers",
  "jobs_spec": "wd:roberthalf/wd1/roberthalfcareers",
- "evidence": "Workday full board (35) 2026-11-09: Software Engineer I (San Ramon, JR-259943) newly posted today and live via API; 'requires no previous professional experience' and 1+ yr language. Reposts on a rolling basis. Systems Engineer I is cloud ops, AI Engineer II, SWE III/IV senior.",
- "confidence": "high",
- "checked": "2026-11-09"
+ "evidence": "Workday full board (28) read 2026-11-16. The AI Engineer I (JR-260829, opened 2026-11-12) now answers permission denied on detail and is not on the board, so it is gone. Remaining engineers are II, III, IV or Systems Engineer I (not SWE); no entry SWE live.",
+ "confidence": "medium"
 }

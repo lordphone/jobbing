@@ -1,17 +1,16 @@
 {
+ "checked": "2026-11-17",
+ "postings": [],
+ "dropped": [],
+ "last_cycle_opened": null,
+ "last_cycle_basis": "no tracker or board history",
+ "excluded_reason": null,
+ "no_sponsorship": false,
  "company": "TGS Management",
  "tier": 3,
  "status": "no_program_found",
- "last_cycle_opened": null,
- "last_cycle_basis": "none found; no tracker history",
  "jobs_page": "https://www.tgsmc.com/join-our-team/",
  "jobs_spec": null,
- "jobs_spec_basis": "careers page 'Explore careers at TGS' links to a single Lever general-interest application (lever:tgsmc); Lever list API returns empty",
- "evidence": "tgsmc.com join-our-team re-read 2026-11-10: lists role categories only (software and research engineers among them), Apply link goes to one general-interest Lever form (jobs.lever.co/tgsmc), Lever API lists 0 postings. No posting or new-grad program.",
- "confidence": "medium",
- "checked": "2026-11-10",
- "postings": [],
- "dropped": [],
- "excluded_reason": null,
- "no_sponsorship": false
+ "evidence": "2026-11-17 tgsmc.com join-our-team lists role categories only; its Apply link goes to a general-interest Lever form (jobs.lever.co/tgsmc, no job description) and the Lever API lists 0 postings. No specific or entry-level posting.",
+ "confidence": "high"
 }

@@ -1,7 +1,7 @@
 {
  "company": "Stellantis",
  "tier": 5,
- "checked": "2026-11-09",
+ "checked": "2026-11-16",
  "status": "open",
  "postings": [
   {
@@ -29,6 +29,19 @@
    "level": "unlabeled",
    "level_basis": "'Junior' title; requires 'A minimum of 2 years of experience as a cloud or embedded engineer'; Bachelor's in CS/CE/EE; no citizenship text",
    "no_sponsorship": false
+  },
+  {
+   "title": "Software Engineer - Connected Vehicle Data",
+   "url": "https://careers.stellantis.com/job/24114859/software-engineer-connected-vehicle-data/",
+   "location": "Auburn Hills, MI",
+   "opened": "2026-11-05",
+   "date_source": "page text (Date Posted)",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "browser",
+   "level": "unlabeled",
+   "level_basis": "'This role is for a recent graduate'; minimum 2 years of experience in software engineering or automotive domain",
+   "no_sponsorship": false
   }
  ],
  "dropped": [],
@@ -38,7 +51,6 @@
  "no_sponsorship": false,
  "jobs_page": "https://careers.stellantis.com/job-search-results/",
  "jobs_spec": null,
- "evidence": "Re-fetched both posting pages 2026-11-09 (HTTP 200, Apply present): Software Developer (Date Posted Nov 3) and Onboard Junior Software Engineer (Nov 4), Auburn Hills, 2 yrs min, no citizenship text. Search page is JS only and not re-paged; earlier run found other SW roles need 5-10 yrs.",
- "confidence": "medium",
- "jobs_spec_basis": "no board API in jobs.py; careers search backed by jobsapi-google.m-cloud.io; posting pages read directly"
+ "evidence": "2026-11-16 browser: scraped 'software', 'developer', 'junior', 'entry' searches (all pages) and re-read posting pages via curl (Date Posted, Apply present). Counted Software Developer (Nov 3, entry level), Onboard Junior SWE (Nov 4), CV Data SWE (Nov 5, 2 yrs). Left out Software Engineer Nov 11 (leads design), 8-yr roles; CIE and student programs are not software tracks.",
+ "confidence": "medium"
 }

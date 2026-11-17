@@ -6,11 +6,12 @@
  "last_cycle_basis": "no US SWE new-grad history found (jobs.py history empty)",
  "jobs_page": "https://careers.hcltech.com/search/?locationsearch=United+States",
  "jobs_spec": null,
- "evidence": "2026-11-09: SuccessFactors RSS search (24 keyword sweeps, about 230 US/other postings) found no entry-level SWE: Early Career Associate is sales, Developer is a robotics lab role, Full Stack Java roles are senior/specialist. Prior full paging of 591 US jobs agreed.",
+ "evidence": "2026-11-16 SuccessFactors search page renders no results without JS and RSS is global; prior 2026-11-12 RSS sweeps (276 postings) found US roles Senior/Architect/SME/Manager or non-SWE trainee. No entry SWE found.",
  "confidence": "medium",
  "postings": [],
  "dropped": [],
  "no_sponsorship": false,
  "excluded_reason": null,
- "checked": "2026-11-09"
+ "checked": "2026-11-16",
+ "jobs_spec_basis": "careers.hcltech.com is SuccessFactors; no API spec, read via its RSS feed"
 }

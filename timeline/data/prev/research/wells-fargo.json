@@ -1,30 +1,21 @@
 {
   "company": "Wells Fargo",
   "tier": 5,
-  "status": "open",
-  "postings": [
+  "status": "closed",
+  "postings": [],
+  "dropped": [
     {
-      "title": "Software Engineer (Java, CCIBT technology)",
       "url": "https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/IRVING-TX/Software-Engineer_R-586193-1",
-      "location": "Irving, TX; Charlotte, NC",
-      "opened": "2026-11-06",
-      "date_source": "workday startDate (posted today)",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "unlabeled",
-      "level_basis": "\"opportunity for an early-career technologist\"; requires 2+ years Technology Engineering, 1+ Java",
-      "no_sponsorship": true
+      "reason": "gone: Workday detail answers permission denied (req taken down) on 2026-11-16; not on the board"
     }
   ],
   "last_cycle_opened": "2026-01-14",
   "last_cycle_basis": "tracker history: Engineering Associate postings (Chandler AZ / Irving TX) first seen 2026-01-14; Technology Analyst Development Program SWE (London) 2025-10-29",
+  "excluded_reason": null,
+  "no_sponsorship": false,
   "jobs_page": "https://wf.wd1.myworkdayjobs.com/WellsFargoJobs",
   "jobs_spec": "wd:wf/wd1/WellsFargoJobs",
-  "evidence": "jobs.py board lists only 20 of the Workday board (paging cap), so I searched the Workday API by keyword. Java Software Engineer R-586193 (Irving/Charlotte) live, early-career, 2+ yrs, not visa eligible. Other SWE roles senior; no Engineering Associate live.",
+  "evidence": "Workday board (1358, full) read 2026-11-16: US software/AI roles are Lead, Senior, Principal or Manager; early-careers postings are investment banking only. Java Software Engineer R-586193 (Irving), a this-cycle role, stays taken down.",
   "confidence": "medium",
-  "checked": "2026-11-09",
-  "dropped": [],
-  "excluded_reason": null,
-  "no_sponsorship": false
+  "checked": "2026-11-16"
 }

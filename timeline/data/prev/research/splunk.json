@@ -1,7 +1,7 @@
 {
  "company": "Splunk",
  "tier": 4,
- "checked": "2026-11-09",
+ "checked": "2026-11-16",
  "status": "open",
  "postings": [
   {
@@ -14,7 +14,7 @@
    "grad_window": "degree completed within past 3 years or expected within next 12 months",
    "live_verified": "api",
    "level": "unlabeled",
-   "level_basis": "Level I; minimum 'Bachelor's degree with 0 years of work experience'",
+   "level_basis": "Level I; minimum \"Bachelor's degree with 0 years of work experience\"",
    "no_sponsorship": false
   }
  ],
@@ -25,7 +25,7 @@
  "no_sponsorship": false,
  "jobs_page": "https://careers.cisco.com/global/en/entry-level-careers",
  "jobs_spec": "wd:cisco/wd5/cisco_careers",
- "evidence": "Cisco Workday (board 280 plus CXS searches) read 2026-11-09. Opened 2026-11-04, window closes 11/17: posting is for the Splunk APM / Observability team (description names Splunk), Level I, 0 yrs min. Other Splunk US roles are senior/staff. Krakow juniors out of scope. Changed from no_program_found.",
- "confidence": "high",
- "jobs_spec_basis": "Splunk postings are under Cisco's Workday; saved board confirmed"
+ "jobs_spec_basis": "Splunk postings are under Cisco's Workday; saved board confirmed",
+ "evidence": "Cisco Workday searched via API 2026-11-16 (jobs.py board failed to reach it): SWE Full Stack/Backend I (Splunk APM) still live, startDate 2026-11-04, endDate 2026-11-18, text says window closes 11/17/2026, 0 yrs min. Other Splunk US engineering roles are II or senior.",
+ "confidence": "high"
 }

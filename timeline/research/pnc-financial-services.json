@@ -1,65 +1,28 @@
 {
   "company": "PNC Financial Services",
   "tier": 5,
-  "status": "open",
-  "postings": [
-    {
-      "title": "Software Engineer (Python, APIs, OCP/Kubernetes, Nvidia GPUs)",
-      "url": "https://pnc.wd5.myworkdayjobs.com/External/job/PA---Pittsburgh-15219/Software-Engineer--Python--APIs--OCP-Kubernetes--Nvidia-GPUs-_R240018-1",
-      "location": "Pittsburgh, PA; Birmingham, AL; Strongsville, OH; Dallas, TX",
-      "opened": "2026-11-04",
-      "date_source": "workday startDate",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "unlabeled",
-      "level_basis": "Roles at this level typically require a degree with 2+ years of relevant professional experience",
-      "no_sponsorship": true
-    },
-    {
-      "title": "Artificial Intelligence Software Engineer",
-      "url": "https://pnc.wd5.myworkdayjobs.com/External/job/PA---Pittsburgh-15222/Artificial-Intelligence-Software-Engineer_R240296-1",
-      "location": "Pittsburgh, PA; Denver, CO; Strongsville, OH; Birmingham, AL; Dallas, TX",
-      "opened": "2026-11-06",
-      "date_source": "workday startDate",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "unlabeled",
-      "level_basis": "Roles at this level typically require a degree with 2+ years of relevant professional experience",
-      "no_sponsorship": true
-    },
-    {
-      "title": "Software Engineer - AI",
-      "url": "https://pnc.wd5.myworkdayjobs.com/External/job/PA---Pittsburgh-15222/Software-Engineer---AI_R240299-1",
-      "location": "Pittsburgh, PA; Denver, CO; Strongsville, OH; Birmingham, AL; Dallas, TX",
-      "opened": "2026-11-06",
-      "date_source": "workday startDate",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "unlabeled",
-      "level_basis": "Roles at this level typically require a degree with 2+ years of relevant professional experience",
-      "no_sponsorship": true
-    },
-    {
-      "title": "Software Engineer - AI Agents / Generative AI",
-      "url": "https://pnc.wd5.myworkdayjobs.com/External/job/PA---Pittsburgh-15222/Software-Engineer---AI-Agents---Generative-AI_R240298-1",
-      "location": "Pittsburgh, PA; Denver, CO; Strongsville, OH; Birmingham, AL; Dallas, TX",
-      "opened": "2026-11-06",
-      "date_source": "workday startDate",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "unlabeled",
-      "level_basis": "Roles at this level typically require a degree with 2+ years of relevant professional experience",
-      "no_sponsorship": true
-    }
-  ],
+  "status": "closed",
+  "postings": [],
   "dropped": [
     {
       "url": "https://pnc.wd5.myworkdayjobs.com/External/job/PA---Pittsburgh-15222/Technology-Development-Program-Analyst-Associate_R231442-1",
       "reason": "gone: jobs.py detail says CLOSED (Workday took the req down), not in the board"
+    },
+    {
+      "url": "https://pnc.wd5.myworkdayjobs.com/External/job/PA---Pittsburgh-15219/Software-Engineer--Python--APIs--OCP-Kubernetes--Nvidia-GPUs-_R240018-1",
+      "reason": "gone: Workday CXS answers 'permission denied' (req taken down) and keyword searches no longer list it, 2026-11-17"
+    },
+    {
+      "url": "https://pnc.wd5.myworkdayjobs.com/External/job/PA---Pittsburgh-15222/Artificial-Intelligence-Software-Engineer_R240296-1",
+      "reason": "gone: Workday CXS answers 'permission denied' (req taken down) and keyword searches no longer list it, 2026-11-17"
+    },
+    {
+      "url": "https://pnc.wd5.myworkdayjobs.com/External/job/PA---Pittsburgh-15222/Software-Engineer---AI_R240299-1",
+      "reason": "gone: Workday CXS answers 'permission denied' (req taken down) and keyword searches no longer list it, 2026-11-17"
+    },
+    {
+      "url": "https://pnc.wd5.myworkdayjobs.com/External/job/PA---Pittsburgh-15222/Software-Engineer---AI-Agents---Generative-AI_R240298-1",
+      "reason": "gone: Workday CXS answers 'permission denied' (req taken down) and keyword searches no longer list it, 2026-11-17"
     }
   ],
   "last_cycle_opened": "2025-11-04",
@@ -68,7 +31,7 @@
   "no_sponsorship": true,
   "jobs_page": "https://pnc.wd5.myworkdayjobs.com/External",
   "jobs_spec": "wd:pnc/wd5/External",
-  "evidence": "Workday board (1971, full) read 2026-11-10: four SWE/AI postings (2+ yrs with degree, unlabeled) live via API, each says no visa sponsorship. TDP Analyst R231442 now CLOSED. Data Engineer and infra roles ask 3+ yrs.",
+  "evidence": "2026-11-17 Workday CXS searches (software engineer, developer, graduate, technology development program, AI engineer): remaining software roles are Senior, Principal, Lead or Manager. The four SWE/AI postings counted 2026-11-16 (R240018, R240296, R240298, R240299) now return permission denied and are unlisted, so closed.",
   "confidence": "medium",
-  "checked": "2026-11-10"
+  "checked": "2026-11-17"
 }

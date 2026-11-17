@@ -1,16 +1,17 @@
 {
  "company": "Groq",
  "tier": 4,
+ "checked": "2026-11-16",
  "status": "no_program_found",
  "postings": [],
+ "dropped": [],
  "last_cycle_opened": null,
  "last_cycle_basis": "none in 2025-26; tracker shows a posting first seen 2024-09-03 (two cycles ago)",
+ "excluded_reason": null,
+ "no_sponsorship": false,
  "jobs_page": "https://jobs.gem.com/groq",
  "jobs_spec": null,
- "evidence": "2026-11-09 Gem board API (34 posts) read in full: engineering roles are Sr/Staff (FDE, networking, security, Kubernetes, staff SWE) or non-SWE (data center, finance, ops). Network Engineer Deployment & Support is networking, not SWE. No entry-level SWE or new-grad program.",
+ "evidence": "Gem board API (33 posts) read in full 2026-11-16: engineering roles are Staff/Sr or non-SWE. Platform Engineer, Kubernetes Infrastructure (GroqMetal, Dallas) has no level or years but wants hands-on production Kubernetes experience, no entry wording; left out as not entry-level.",
  "confidence": "high",
- "checked": "2026-11-09",
- "dropped": [],
- "excluded_reason": null,
- "no_sponsorship": false
+ "jobs_spec_basis": "careers page jobs go to jobs.gem.com/groq; no jobs.py spec for Gem"
 }

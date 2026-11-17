@@ -1,17 +1,16 @@
 {
  "company": "Keurig Dr Pepper",
  "tier": 5,
+ "checked": "2026-11-16",
  "status": "no_program_found",
  "postings": [],
+ "dropped": [],
  "last_cycle_opened": null,
- "last_cycle_basis": "no new-grad software posting found",
+ "last_cycle_basis": "no tracker history found",
+ "excluded_reason": null,
+ "no_sponsorship": false,
  "jobs_page": "https://careers.keurigdrpepper.com/en/search-jobs",
  "jobs_spec": null,
- "jobs_spec_basis": "no API; server-rendered keyword search pages fetched with curl",
- "evidence": "careers.keurigdrpepper.com keyword searches (software, developer, engineer, data, information technology, graduate, analyst) read 2026-11-09: only software role is Sr Embedded Software Engineer; Salesforce Application Architect is senior; tech entries are 2027 co-ops and Summer 2027 interns only.",
- "confidence": "medium",
- "checked": "2026-11-09",
- "dropped": [],
- "excluded_reason": null,
- "no_sponsorship": false
+ "evidence": "Read all 715 jobs on careers.keurigdrpepper.com results 2026-11-16: only software role is Sr Embedded Software Engineer; Winter/Fall 2027 co-ops (Mobile App Development, Platform Integrations) are co-ops, not counted; rest senior or non-software.",
+ "confidence": "high"
 }

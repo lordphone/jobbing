@@ -1,17 +1,17 @@
 {
  "company": "LMI",
  "tier": 5,
- "status": "no_program_found",
+ "checked": "2026-11-17",
+ "status": "excluded",
  "postings": [],
  "dropped": [],
  "last_cycle_opened": null,
  "last_cycle_basis": "none found; no tracker history",
- "excluded_reason": null,
+ "excluded_reason": "clearance",
  "no_sponsorship": false,
  "jobs_page": "https://careers-lmi.icims.com/jobs/search",
  "jobs_spec": null,
  "jobs_spec_basis": "iCIMS board, no API spec; list read over HTTP",
- "evidence": "iCIMS list (219 jobs) re-read via HTTP 2026-11-10: software and data roles need clearance or US citizenship, or ask 5-10+ yrs or are Lead/Senior/Staff. Spot-checked Platform, Full Stack, AI Full-Stack, FDE, Data Engineer postings. No entry-level SWE.",
- "confidence": "medium",
- "checked": "2026-11-10"
+ "evidence": "iCIMS list (224 jobs) re-read over HTTP 2026-11-17. Entry-plausible software roles are gated: Junior Platform Engineer 14863/14864 say \"This position requires an active TS/SCI security clearance\"; Full Stack SWE and AI Full Stack Engineer say \"Only US Citizens are eligible for a security clearance\"; others need Secret or CBP BI with US citizenship, or 5-10+ yrs.",
+ "confidence": "medium"
 }

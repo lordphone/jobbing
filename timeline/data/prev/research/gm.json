@@ -1,69 +1,62 @@
 {
-  "company": "GM",
-  "tier": 5,
-  "status": "open",
-  "postings": [
-    {
-      "title": "Software Systems Engineer, Data Labeling Engineering - Early Career",
-      "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/ML-Systems-Engineer--Data-Labeling-Engineering---Early-Career_JR-202619939",
-      "location": "Sunnyvale, CA; Seattle, WA",
-      "opened": "2026-11-04",
-      "date_source": "workday startDate",
-      "deadline": "2026-11-13",
-      "grad_window": "degree completed within the past 12 months",
-      "live_verified": "api",
-      "level": "new-grad title",
-      "level_basis": null,
-      "no_sponsorship": false
-    },
-    {
-      "title": "Software Engineer, Data Software Engineering and Cloud Platforms, Early Careers",
-      "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Austin-Texas-United-States-of-America/Software-Engineer--Data-Software-Engineering-and-Cloud-Platforms--Early-Careers_JR-202620418",
-      "location": "Austin, TX; Warren, MI",
-      "opened": "2026-09-15",
-      "date_source": "tracker first seen",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "new-grad title",
-      "level_basis": null,
-      "no_sponsorship": true
-    },
-    {
-      "title": "Data Engineer - Data Software Engineering and Cloud Platforms, Early Career",
-      "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Austin-Texas-United-States-of-America/Data-Engineer---Data-Software-Engineering-and-Cloud-Platforms--Early-Career_JR-202620428",
-      "location": "Austin, TX; Warren, MI",
-      "opened": "2026-09-16",
-      "date_source": "tracker first seen",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "new-grad title",
-      "level_basis": null,
-      "no_sponsorship": true
-    },
-    {
-      "title": "Software Engineer, AV HIL Platform",
-      "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/Software-Engineer--AV-HIL-Platform_JR-202619689",
-      "location": "Sunnyvale, CA",
-      "opened": "2026-11-02",
-      "date_source": "workday startDate",
-      "deadline": "2026-11-15",
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "unlabeled",
-      "level_basis": "Requires 2+ years of experience writing production-quality software; $123,000 - $190,000; no lead duties",
-      "no_sponsorship": false
-    }
-  ],
-  "dropped": [],
-  "last_cycle_opened": "2025-09-27",
-  "last_cycle_basis": "tracker first-seen date for 'Software Engineer - Early Career - Software Development'",
-  "excluded_reason": null,
-  "no_sponsorship": false,
-  "jobs_page": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM",
-  "jobs_spec": "wd:generalmotors/wd5/Careers_GM",
-  "evidence": "Workday board re-read 2026-11-09 (board paging flaky, counts varied) and postings opened via API. Same 4 still live: Data Labeling SWE Early Career (ends 11-13), Austin/Warren SWE and Data Engineer Early Careers (no sponsorship), AV HIL SWE (2+ yrs, ends 11-15). Mainframe, researcher roles not SWE.",
-  "confidence": "high",
-  "checked": "2026-11-09"
+ "company": "GM",
+ "tier": 5,
+ "status": "open",
+ "postings": [
+  {
+   "title": "Software Engineer, Data Software Engineering and Cloud Platforms, Early Careers",
+   "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Austin-Texas-United-States-of-America/Software-Engineer--Data-Software-Engineering-and-Cloud-Platforms--Early-Careers_JR-202620418",
+   "location": "Austin, TX; Warren, MI",
+   "opened": "2026-09-15",
+   "date_source": "tracker first seen",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "api",
+   "level": "new-grad title",
+   "level_basis": null,
+   "no_sponsorship": true
+  },
+  {
+   "title": "Data Engineer - Data Software Engineering and Cloud Platforms, Early Career",
+   "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Austin-Texas-United-States-of-America/Data-Engineer---Data-Software-Engineering-and-Cloud-Platforms--Early-Career_JR-202620428",
+   "location": "Austin, TX; Warren, MI",
+   "opened": "2026-09-16",
+   "date_source": "tracker first seen",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "api",
+   "level": "new-grad title",
+   "level_basis": null,
+   "no_sponsorship": true
+  },
+  {
+   "title": "Software Engineer, AV HIL Platform",
+   "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/Software-Engineer--AV-HIL-Platform_JR-202619689",
+   "location": "Sunnyvale, CA",
+   "opened": "2026-11-02",
+   "date_source": "workday startDate",
+   "deadline": "2026-12-02",
+   "grad_window": null,
+   "live_verified": "api",
+   "level": "unlabeled",
+   "level_basis": "Requires 2+ years of experience writing production-quality software; $123,000 - $190,000; no lead duties",
+   "no_sponsorship": false
+  }
+ ],
+ "dropped": [
+  {
+   "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/ML-Systems-Engineer--Data-Labeling-Engineering---Early-Career_JR-202619939",
+   "reason": "gone: Workday job API returns no posting and a search for 'data labeling' no longer lists it (earlier end date 2026-11-13 passed)"
+  }
+ ],
+ "last_cycle_opened": "2025-09-27",
+ "last_cycle_basis": "tracker first-seen date for 'Software Engineer - Early Career - Software Development'",
+ "excluded_reason": null,
+ "no_sponsorship": false,
+ "jobs_page": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM",
+ "jobs_spec": "wd:generalmotors/wd5/Careers_GM",
+ "evidence": "Workday Careers_GM read 2026-11-16: Software Engineer and Data Engineer Early Careers (Austin/Warren, 0-2 yrs, no GM sponsorship) and AV HIL Platform (2+ yrs, unlabeled, end date now 2026-12-02) live. Data Labeling Early Career is gone. Data Governance Engineer Early Careers is a governance role, not counted.",
+ "confidence": "high",
+ "checked": "2026-11-16",
+ "jobs_spec_basis": "careers Apply links go to Workday Careers_GM; board read in full via API"
 }

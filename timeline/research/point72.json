@@ -1,6 +1,8 @@
 {
- "checked": "2026-11-10",
- "dropped": [],
+ "company": "Point72",
+ "tier": 3,
+ "checked": "2026-11-17",
+ "status": "open",
  "postings": [
   {
    "title": "Quantitative Analyst / Software Developer (Cubist KEPL)",
@@ -29,19 +31,6 @@
    "no_sponsorship": false
   },
   {
-   "title": "NLP Engineer",
-   "url": "https://job-boards.greenhouse.io/point72/jobs/8018850002",
-   "location": "New York, NY",
-   "opened": "2025-05-31",
-   "date_source": "greenhouse first_published (updated 2026-09-24)",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "unlabeled",
-   "level_basis": "requires 'Bachelor, Master's or PhD graduate or candidate'; no years or senior duties",
-   "no_sponsorship": false
-  },
-  {
    "title": "Data Engineer",
    "url": "https://job-boards.greenhouse.io/point72/jobs/7829230002",
    "location": "New York, NY",
@@ -55,15 +44,18 @@
    "no_sponsorship": false
   }
  ],
- "excluded_reason": null,
- "no_sponsorship": false,
- "company": "Point72",
- "tier": 3,
- "status": "open",
+ "dropped": [
+  {
+   "url": "https://job-boards.greenhouse.io/point72/jobs/8018850002",
+   "reason": "gone: NLP Engineer absent from gh:point72 board and API 404"
+  }
+ ],
  "last_cycle_opened": "2025-09-04",
  "last_cycle_basis": "tracker history: 2026 Cubist Quant Academy - Developers first seen 2025-09-04 (London); Software Engineer 2026 Graduate (NYC, gh 8202068002) 2025-10-07",
+ "excluded_reason": null,
+ "no_sponsorship": false,
  "jobs_page": "https://job-boards.greenhouse.io/point72",
  "jobs_spec": "gh:point72",
- "evidence": "gh:point72 full board (196) re-read 2026-11-10. Four NY evergreen roles (Quant Analyst/SWE, Quant SWE, Data Engineer, NLP Engineer) still live via API, 1-3 yrs or open to grads. Quantitative Software Developer 8032153002 states no years or level, left out. Other US SWE/data roles need 3-7+ yrs.",
+ "evidence": "gh:point72 full board (199) read 2026-11-17. Three NY evergreen roles (Quant Analyst/SWE, Quant SWE, Data Engineer) live via API, master/PhD with 1-3 yrs. Quant Software Developer 8032153002 states no years, left out. Other US SWE/data roles need 3-7+ yrs or pay 200K+. NLP Engineer still gone.",
  "confidence": "medium"
 }

@@ -1,16 +1,30 @@
 {
-  "company": "Highmark Health",
-  "tier": 5,
-  "status": "excluded",
-  "excluded_reason": "citizenship",
-  "last_cycle_opened": "2025-12-03",
-  "last_cycle_basis": "tracker first-seen: Associate Software Engineer 2025-12-03",
-  "jobs_page": "https://highmarkhealth.wd1.myworkdayjobs.com/highmark",
-  "jobs_spec": "wd:highmarkhealth/wd1/highmark",
-  "evidence": "Workday full board (1917) read 2026-11-09. Associate Software Engineer (enGen, J288021-1, posted 2026-11-05) says 'CANDIDATE MUST BE US Citizen (due to contractual/access requirements)' and asks 3+ yrs. Software Engineer and Platform Engineer require 3 yrs; rest senior.",
-  "confidence": "high",
-  "postings": [],
-  "dropped": [],
-  "no_sponsorship": false,
-  "checked": "2026-11-09"
+ "postings": [
+  {
+   "title": "Associate Software Engineer",
+   "url": "https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/PA-Working-at-Home---Pennsylvania/Associate-Software-Engineer_J290145",
+   "location": "PA, Working at Home - Pennsylvania (Remote US)",
+   "opened": "2026-11-13",
+   "date_source": "workday startDate",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "api",
+   "level": "unlabeled",
+   "level_basis": "Associate level title; required 1 year programming and 1 year web services experience",
+   "no_sponsorship": false
+  }
+ ],
+ "dropped": [],
+ "last_cycle_opened": "2025-12-03",
+ "last_cycle_basis": "tracker first seen: Associate Software Engineer (2025-12-03)",
+ "excluded_reason": null,
+ "no_sponsorship": false,
+ "checked": "2026-11-16",
+ "company": "Highmark Health",
+ "tier": 5,
+ "status": "open",
+ "jobs_page": "https://highmarkhealth.wd1.myworkdayjobs.com/highmark",
+ "jobs_spec": "wd:highmarkhealth/wd1/highmark",
+ "evidence": "Searched Workday board via API (jobs.py board failed). Associate Software Engineer J290145 live with no citizenship line. Sibling J288021-1 says \"CANDIDATE MUST BE US Citizen\", left out. Associate Technical Engineer J291538 (1 yr) is borderline, not counted. Summer 2027 enGen interns excluded.",
+ "confidence": "medium"
 }

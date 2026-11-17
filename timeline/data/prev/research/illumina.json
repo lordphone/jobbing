@@ -1,16 +1,31 @@
 {
-  "checked": "2026-11-09",
-  "postings": [],
-  "dropped": [],
-  "excluded_reason": null,
-  "no_sponsorship": false,
-  "company": "Illumina",
-  "tier": 4,
-  "status": "no_program_found",
-  "last_cycle_opened": null,
-  "last_cycle_basis": "none found; no tracker history",
-  "jobs_page": "https://illumina.wd1.myworkdayjobs.com/illumina-careers",
-  "jobs_spec": "wd:illumina/wd1/illumina-careers",
-  "evidence": "Workday full board (172) read 2026-11-09: US software roles are Senior/Staff only. Entry-level US titles (Engineer 1/2 Process Development, Systems Support Engineer 1) are not software. No tracker history.",
-  "confidence": "medium"
+ "company": "Illumina",
+ "tier": 4,
+ "checked": "2026-11-16",
+ "status": "open",
+ "postings": [
+  {
+   "title": "Software Development Test Engineer 1",
+   "url": "https://illumina.wd1.myworkdayjobs.com/illumina-careers/job/US---California---San-Diego/Software-Development-Test-Engineer-1_43752-JOB",
+   "location": "San Diego, CA",
+   "opened": "2026-11-16",
+   "date_source": "workday startDate (API)",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "api",
+   "level": "unlabeled",
+   "level_basis": "'Typically requires 0 to 2 years of previous professional experience'; 'looking for a motivated Software Engineer ... writing tools'; $82,500-$123,700; no lead duties",
+   "no_sponsorship": false
+  }
+ ],
+ "dropped": [],
+ "last_cycle_opened": null,
+ "last_cycle_basis": "none found; no tracker history",
+ "excluded_reason": null,
+ "no_sponsorship": false,
+ "jobs_page": "https://illumina.wd1.myworkdayjobs.com/illumina-careers",
+ "jobs_spec": "wd:illumina/wd1/illumina-careers",
+ "jobs_spec_basis": "saved board read in full and still lists this company's postings",
+ "evidence": "2026-11-16 Workday searches (software, engineer, developer, entry level, associate) read: new Software Development Test Engineer 1 (San Diego, 0-2 yrs, software test-automation tooling, posted today) counted as borderline unlabeled; it is test-flavored so check fit. Other US entry titles (Engineer 1/2 Process Development, Systems Support) are not software; software and bioinformatics roles are senior, staff or non-US.",
+ "confidence": "medium"
 }

@@ -1,16 +1,22 @@
 {
  "company": "Electronic Arts",
  "tier": 4,
+ "checked": "2026-11-17",
  "status": "closed",
+ "postings": [],
+ "dropped": [
+  {
+   "url": "https://jobs.ea.com/en_US/careers/JobDetail/216357",
+   "reason": "gone: page says This position is no longer accepting applications (2026-11-16)"
+  }
+ ],
  "last_cycle_opened": "2025-09-24",
  "last_cycle_basis": "tracker first seen 'Software Engineer 1', Vancouver BC (jobs.ea.com/en_US/careers/JobDetail/Software-Engineer-I/210201); EA Sports Academy (Orlando) posted 2025-12-15",
+ "excluded_reason": null,
+ "no_sponsorship": false,
  "jobs_page": "https://jobs.ea.com",
  "jobs_spec": null,
- "evidence": "2026-11-10 jobs.ea.com: 2027 EA SPORTS Academy SE (216357, Orlando) page says 'no longer accepting applications', so closed. 'software engineer' search (160) shows only Summer 2027 interns, Senior roles, and Vancouver Generalist/Games SWE asking 5-6+ yrs. No entry-level SWE open.",
+ "evidence": "jobs.ea.com (WebFetch) 2026-11-17: 2027 EA SPORTS Academy SE (216357, Orlando) page still says 'This position is no longer accepting applications'. 'software engineer' search (152) page 1 and academy search (7): Summer 2027 interns, Senior roles, Generalist Platform SWE asks 7+ yrs, DevOps 7+. No entry-level SWE open.",
  "confidence": "medium",
- "checked": "2026-11-10",
- "dropped": [],
- "postings": [],
- "excluded_reason": null,
- "no_sponsorship": false
+ "jobs_spec_basis": "saved board unflagged; confirmed"
 }

@@ -1,16 +1,43 @@
 {
-  "company": "Wolters Kluwer",
-  "tier": 5,
-  "status": "not_yet",
-  "postings": [],
-  "last_cycle_opened": "2025-11-26",
-  "last_cycle_basis": "jobs.py history: Associate Product Software Engineer, Waltham MA first seen 2025-11-26",
-  "jobs_page": "https://wk.wd3.myworkdayjobs.com/External",
-  "jobs_spec": "wd:wk/wd3/External",
-  "evidence": "Workday full board (458) read 2026-11-09: US software roles are Senior/Principal/Lead/Manager; Forward Deployed Engineer asks 7+ years. No entry-level SWE live now. Last cycle had an Associate Product Software Engineer (tracker 2025-11-26).",
-  "confidence": "medium",
-  "checked": "2026-11-09",
-  "dropped": [],
-  "excluded_reason": null,
-  "no_sponsorship": false
+ "company": "Wolters Kluwer",
+ "tier": 5,
+ "checked": "2026-11-16",
+ "status": "open",
+ "postings": [
+  {
+   "title": "Product Software Engineer",
+   "url": "https://wk.wd3.myworkdayjobs.com/External/job/USA---Waltham-MA/Product-Software-Engineer_R0061394",
+   "location": "Waltham, MA",
+   "opened": "2026-11-12",
+   "date_source": "workday startDate",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "api",
+   "level": "unlabeled",
+   "level_basis": "Full-time; requires 'Currently pursuing a bachelor's or master's degree' and foundational programming skills, no years asked; pay $89,600; works alongside experienced engineers",
+   "no_sponsorship": false
+  },
+  {
+   "title": "Enterprise Software Engineer",
+   "url": "https://wk.wd3.myworkdayjobs.com/External/job/USA---Waltham-MA/Enterprise-Software-Engineer_R0061393",
+   "location": "Waltham, MA",
+   "opened": "2026-11-12",
+   "date_source": "workday startDate",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "api",
+   "level": "unlabeled",
+   "level_basis": "Full-time cloud/SRE-style role; requires 'Currently pursuing a bachelor's or master's degree', no years asked; learning-oriented duties",
+   "no_sponsorship": false
+  }
+ ],
+ "dropped": [],
+ "last_cycle_opened": "2025-11-26",
+ "last_cycle_basis": "jobs.py history: Associate Product Software Engineer, Waltham MA first seen 2025-11-26",
+ "excluded_reason": null,
+ "no_sponsorship": false,
+ "jobs_page": "https://wk.wd3.myworkdayjobs.com/External",
+ "jobs_spec": "wd:wk/wd3/External",
+ "evidence": "Workday board (469, read in browser session) 2026-11-16. Two Waltham roles (Product Software Engineer, Enterprise Software Engineer, start 2026-11-12) still listed, canApply true, need only degree-in-progress and no years, kept as unlabeled. Other US SWE roles senior; FDE asks 7+ yrs.",
+ "confidence": "medium"
 }

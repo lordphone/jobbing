@@ -1,10 +1,8 @@
 {
-  "dropped": [
-    {
-      "url": "https://www.asana.com/jobs/apply/8194522?gh_jid=8194522",
-      "reason": "gone: Greenhouse API returns nothing for the job and it is not on the gh:asana board"
-    }
-  ],
+  "company": "Asana",
+  "tier": 3,
+  "checked": "2026-11-17",
+  "status": "open",
   "postings": [
     {
       "title": "Software Engineer, AI",
@@ -20,16 +18,13 @@
       "no_sponsorship": false
     }
   ],
+  "dropped": [],
+  "jobs_page": "https://job-boards.greenhouse.io/asana",
+  "evidence": "gh:asana (114, full) read 2026-11-17: Vancouver Software Engineer, AI (first published 2026-10-23, 2+ yrs, no lead duties) still on the board, kept as unlabeled. Vancouver Software Engineer, Product needs 3+. Others senior/staff or Warsaw/Reykjavik.",
+  "confidence": "medium",
   "last_cycle_opened": "on or before 2026-06-03",
   "last_cycle_basis": "Tracker: 'Software Engineer Early Career - Product' (Vancouver, Canada) first seen on or before 2026-06-03; outside the Jul-Jan window. US new-grad opening unknown.",
   "excluded_reason": null,
   "no_sponsorship": false,
-  "checked": "2026-11-10",
-  "company": "Asana",
-  "tier": 3,
-  "status": "open",
-  "jobs_page": "https://job-boards.greenhouse.io/asana",
-  "jobs_spec": "gh:asana",
-  "evidence": "gh:asana (107, full) read 2026-11-10 with Greenhouse API: Vancouver Software Engineer, AI live, needs 2+ yrs, no lead/mentor duties, kept unlabeled. Vancouver Product SWE needs 3+. SF AI Teammates SWE gone from board. Others senior or Warsaw/Reykjavik.",
-  "confidence": "medium"
+  "jobs_spec": "gh:asana"
 }

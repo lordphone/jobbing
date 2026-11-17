@@ -1,26 +1,16 @@
 {
  "company": "Bain",
  "tier": 5,
+ "checked": "2026-11-17",
  "status": "closed",
  "postings": [],
- "dropped": [
-  {
-   "url": "https://careers.bain.com/jobs/FolderDetail/Engineer-PEG-AI-and-Machine-Learning-Engineering/108806",
-   "reason": "gone: careers.bain.com returns 404 and bain.com position page says 'This job post is no longer available'; not in US PEG engineer search"
-  },
-  {
-   "url": "https://careers.bain.com/jobs/FolderDetail/Engineer-PEG-Platform-Engineering/109001",
-   "reason": "gone: careers.bain.com returns 404 and bain.com position page says 'This job post is no longer available'; not in US PEG engineer search"
-  }
- ],
+ "dropped": [],
  "last_cycle_opened": null,
  "last_cycle_basis": "no tracker history and no dated first-party source found",
  "excluded_reason": null,
  "no_sponsorship": false,
  "jobs_page": "https://careers.bain.com/jobs/SearchJobs",
  "jobs_spec": null,
- "jobs_spec_basis": "no API; careers.bain.com is Bain's own site",
- "evidence": "careers.bain.com 2026-11-10 (browser): 'engineer' search (123 hits) shows Lead/Senior/Director roles in US; entry-level ones are India or Mexico. 108806 and 109001 remain gone.",
- "confidence": "medium",
- "checked": "2026-11-10"
+ "evidence": "careers.bain.com 2026-11-17 (browser): software engineer search (89 hits, all pages) read. US roles are Lead, Senior, Staff, Expert, Principal or Director; Associate engineer roles (PEG, Data Business CoE, Consumer Products AI, CTE) are all New Delhi. Earlier US PEG engineer postings 108806 and 109001 stay gone. No entry-level US software role open.",
+ "confidence": "medium"
 }

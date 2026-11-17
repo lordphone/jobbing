@@ -1,6 +1,7 @@
 {
  "company": "FIS",
  "tier": 5,
+ "checked": "2026-11-17",
  "status": "open",
  "postings": [
   {
@@ -32,12 +33,11 @@
  ],
  "dropped": [],
  "last_cycle_opened": "2025-10-23",
- "last_cycle_basis": "tracker: 'Entry Level Technical Systems Analyst', Jacksonville FL, first seen 2025-10-23 (closest entry-level tech role)",
+ "last_cycle_basis": "tracker first seen 2025-10-23 (jobs.py history)",
  "excluded_reason": null,
  "no_sponsorship": false,
  "jobs_page": "https://fis.wd5.myworkdayjobs.com/searchjobs",
  "jobs_spec": "wd:fis/wd5/searchjobs",
- "evidence": "Workday full board (509) read 2026-11-10: earlier Mainframe SWE I COBOL (JR0309079) still live via API, plus new Mainframe SWE I (JR0310604-1, 0-2+ yrs, no sponsorship). Platform Governance & Risk is a Lead; AI/ML, Data, DevOps, SWE II roles need more years.",
- "confidence": "medium",
- "checked": "2026-11-10"
+ "evidence": "Workday CXS searches (software engineer 107, mainframe 16) read 2026-11-17: Mainframe SWE I (Columbus GA) fetched live via cxs with Apply, Mainframe SWE I COBOL (Atlanta, Milwaukee, Jacksonville) still listed in the mainframe search results; both no sponsorship. Platform Governance & Risk SWE and others not entry-labeled, left out.",
+ "confidence": "high"
 }

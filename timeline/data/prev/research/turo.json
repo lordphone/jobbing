@@ -1,16 +1,17 @@
 {
  "company": "Turo",
  "tier": 4,
+ "checked": "2026-11-16",
  "status": "no_program_found",
+ "postings": [],
+ "dropped": [],
  "last_cycle_opened": null,
- "last_cycle_basis": "no tracker history for a new-grad SWE role",
+ "last_cycle_basis": "none found",
  "excluded_reason": null,
  "no_sponsorship": false,
  "jobs_page": "https://turo.wd12.myworkdayjobs.com/Turo_careers",
  "jobs_spec": "wd:turo/wd12/Turo_careers",
- "evidence": "Workday full board (41) read 2026-11-09: engineering roles are all Senior or Staff; rest are legal, ops, product, data science. No entry SWE; no new-grad track found.",
+ "evidence": "Workday full board (37) read 2026-11-16 via cxs API (jobs.py board failed): engineering roles are Senior or Staff; Data Scientist Dynamic Pricing is not SWE. No entry-level software role or new-grad track.",
  "confidence": "high",
- "checked": "2026-11-09",
- "postings": [],
- "dropped": []
+ "jobs_spec_basis": "jobs.py board failed but Workday cxs API answers; read all 37 postings directly"
 }

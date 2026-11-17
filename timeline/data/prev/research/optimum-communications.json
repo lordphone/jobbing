@@ -1,21 +1,21 @@
 {
+  "company": "Optimum Communications (formerly Altice USA)",
+  "tier": 5,
   "status": "closed",
+  "postings": [],
   "dropped": [
     {
       "url": "https://www.optimumcareers.com/job/Bethpage-Software-Development-Engineer-I%2C-Tools-NY-11714/1447659100/",
-      "reason": "gone: page now says \"Sorry, we are no longer accepting applications for this role at this time\" and it is not in the 34-job Engineering list"
+      "reason": "gone: page says no longer accepting applications, not in Engineering list"
     }
   ],
   "last_cycle_opened": "2025-08-14",
-  "last_cycle_basis": "tracker: Software Development Engineer 1 postings Aug-Nov 2025 (Plainview/Bethpage NY, Plano TX)",
-  "no_sponsorship": true,
-  "evidence": "2026-11-09 Engineering list (34 jobs, 2 pages) read: SDE I, Tools (posted 2026-11-04) is off the list and its page says no longer accepting, so closed. Remaining software roles are SDE II/III, Manager or Sr; Software Quality Engineer I is test, not counted.",
-  "confidence": "medium",
-  "company": "Optimum Communications (formerly Altice USA)",
-  "tier": 5,
-  "checked": "2026-11-09",
-  "postings": [],
+  "last_cycle_basis": "tracker history: first seen 2025-08-14 (from previous file)",
   "excluded_reason": null,
+  "no_sponsorship": false,
   "jobs_page": "https://www.optimumcareers.com/go/Engineering/9117300/",
-  "jobs_spec": null
+  "jobs_spec": null,
+  "evidence": "Engineering list (45 jobs, 2 pages) read over HTTP 2026-11-16. SDE I, Tools (posted 2026-11-04) page says no longer accepting. Remaining software roles are SDE II/III, Software Quality Engineer I (3+ yrs), Manager or Senior; interns not counted.",
+  "confidence": "high",
+  "checked": "2026-11-16"
 }

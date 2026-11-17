@@ -1,9 +1,22 @@
 {
   "company": "DraftKings",
   "tier": 4,
-  "checked": "2026-11-10",
+  "checked": "2026-11-17",
   "status": "open",
   "postings": [
+    {
+      "title": "Software Engineer (December 2026 Grads)",
+      "url": "https://draftkings.wd1.myworkdayjobs.com/Campus_Career_Portal/job/Boston-MA/Software-Engineer--December-2026-Grads-_JR15389",
+      "location": "Boston, MA",
+      "opened": "2026-11-11",
+      "date_source": "workday startDate",
+      "deadline": null,
+      "grad_window": "degree completed by December 2026",
+      "live_verified": "api",
+      "level": "new-grad title",
+      "level_basis": "Campus_Career_Portal; title 'December 2026 Grads'; requires degree completed by December 2026, coursework/projects experience only",
+      "no_sponsorship": false
+    },
     {
       "title": "Software Engineer (December 2026 Grads)",
       "url": "https://draftkings.wd1.myworkdayjobs.com/Campus_Career_Portal/job/Remote---Canada/Software-Engineer--December-2026-Grads-_JR15324",
@@ -29,28 +42,21 @@
       "level": "unlabeled",
       "level_basis": "posted on Campus_Career_Portal; requires 'At least 1 year of experience'; works 'in close collaboration with senior engineers'",
       "no_sponsorship": false
-    },
-    {
-      "title": "Data Science Engineer (December 2026 Grads)",
-      "url": "https://draftkings.wd1.myworkdayjobs.com/Campus_Career_Portal/job/Boston-MA/Data-Science-Engineer--December-2026-and-May-2027-Grads-_JR14959",
-      "location": "Boston, MA",
-      "opened": "2026-10-23",
-      "date_source": "workday startDate",
-      "deadline": null,
-      "grad_window": "December 2026 and May 2027 grads (per URL slug)",
-      "live_verified": "api",
-      "level": "new-grad title",
-      "level_basis": "Campus_Career_Portal; title 'December 2026 Grads', URL slug 'December-2026-and-May-2027-Grads'; builds ML models and data pipelines, 1 yr experience",
-      "no_sponsorship": false
     }
   ],
-  "dropped": [],
+  "dropped": [
+    {
+      "url": "https://draftkings.wd1.myworkdayjobs.com/Campus_Career_Portal/job/Boston-MA/Data-Science-Engineer--December-2026-and-May-2027-Grads-_JR14959",
+      "reason": "gone: no longer in Campus_Career_Portal listing (14 jobs) and Workday job API returns 403 (req taken down)"
+    }
+  ],
   "last_cycle_opened": "2025-10-22",
   "last_cycle_basis": "tracker first seen: Software Engineer (Remote US) https://draftkings.wd1.myworkdayjobs.com/draftkings/job/Remote---US/Software-Engineer_JR13105-3",
   "excluded_reason": null,
   "no_sponsorship": false,
   "jobs_page": "https://careers.draftkings.com/jobs/",
   "jobs_spec": "wd:draftkings/wd1/draftkings",
-  "evidence": "Campus_Career_Portal (11) and main board (74) read via API 2026-11-10. Three postings still live: Remote Canada JR15324 (Dec 2026 grads), Remote Canada Software Engineer Casino JR15319 (1 yr), Boston Data Science Engineer JR14959. Main board has no entry US SWE; Boston SWE JR15389 stays absent.",
-  "confidence": "medium"
+  "evidence": "2026-11-17 Workday API: Campus_Career_Portal (14) and main board software searches. Three SWE postings live (JR15389 Boston, JR15324 and Casino JR15319 Remote Canada); Data Science Engineer JR14959 now gone. New Associate Data Engineer JR15400 is data/SQL, not counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "saved board wd:draftkings/wd1/draftkings confirmed; campus postings on Campus_Career_Portal site, same tenant"
 }

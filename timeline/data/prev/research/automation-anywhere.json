@@ -7,16 +7,16 @@
  "dropped": [
   {
    "url": "https://automationanywhere.wd5.myworkdayjobs.com/AutomationAnywhereJobs/job/San-Jose-California/Software-Engineer_JR1492",
-   "reason": "gone: browser page shows 'The page you are looking for doesn't exist'; absent from full Workday board (35)"
+   "reason": "gone: jobs.py detail says CLOSED (Workday took the req down); absent from the Workday board"
   }
  ],
  "jobs_page": "https://automationanywhere.wd5.myworkdayjobs.com/AutomationAnywhereJobs",
  "jobs_spec": "wd:automationanywhere/wd5/AutomationAnywhereJobs",
- "evidence": "Workday full board (35) read 2026-11-09: no US engineering roles (US are sales; engineering in India/Japan, senior). Earlier Software Engineer JR1492 (San Jose, first seen 2026-10-06) opened in browser: page does not exist. Closed.",
+ "evidence": "Workday board (32, full) read 2026-11-16: no US engineering roles (US are sales/finance/revops; engineering in India, senior). Earlier Software Engineer JR1492 (San Jose, first seen 2026-10-06) is absent from the board and was CLOSED per the API on 2026-11-12.",
  "confidence": "high",
- "checked": "2026-11-09",
+ "checked": "2026-11-16",
  "postings": [],
  "excluded_reason": null,
  "no_sponsorship": false,
- "jobs_spec_basis": "board is careers page Workday; confirmed full board lists 35 postings"
+ "jobs_spec_basis": "board is careers page Workday; confirmed full board lists 32 postings"
 }

@@ -1,30 +1,21 @@
 {
  "company": "SEI Investments",
  "tier": 5,
- "status": "open",
- "postings": [
+ "checked": "2026-11-16",
+ "status": "closed",
+ "postings": [],
+ "dropped": [
   {
-   "title": "Software Engineer",
    "url": "https://seic.wd1.myworkdayjobs.com/SEI_Global_Services/job/USA---PA---Oaks/Software-Engineer_R0038203-1",
-   "location": "Oaks, PA",
-   "opened": "2026-11-04",
-   "date_source": "workday startDate",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "unlabeled",
-   "level_basis": "requires 'A minimum of 1 year of experience working on a multi-tiered application'; works with senior full stack engineers, no lead duties",
-   "no_sponsorship": false
+   "reason": "gone: not on the full Workday board (129 jobs) and detail API answers permission denied (200 for live reqs), i.e. taken down"
   }
  ],
  "last_cycle_opened": null,
  "last_cycle_basis": "no dated source; SEI posts 'December 2026 and Spring/Summer 2027 Graduates' operations roles but no earlier software new-grad listing found",
+ "excluded_reason": null,
+ "no_sponsorship": false,
  "jobs_page": "https://seic.wd1.myworkdayjobs.com/SEI_Global_Services",
  "jobs_spec": "wd:seic/wd1/SEI_Global_Services",
- "evidence": "Workday full board (127) read and screened 2026-11-09. Software Engineer (Oaks PA, R0038203, start 2026-11-04) needs 1 yr, bachelor's, works with senior engineers, still listed. Other US engineering roles ask 3+ yrs or are Senior; graduate program posting is operations/fund accounting.",
- "confidence": "medium",
- "checked": "2026-11-09",
- "dropped": [],
- "excluded_reason": null,
- "no_sponsorship": false
+ "evidence": "Workday board (129, full) read 2026-11-16. Software Engineer R0038203 (Oaks PA, 1 yr) seen 2026-11-12 is now off the board and permission denied, so closed. Infrastructure Engineer needs 3+ yrs; other software roles senior or India-based; fund accountant grad roles are not SWE.",
+ "confidence": "medium"
 }

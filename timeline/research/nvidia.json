@@ -1,6 +1,7 @@
 {
  "company": "Nvidia",
  "tier": 1,
+ "checked": "2026-11-17",
  "status": "open",
  "postings": [
   {
@@ -9,7 +10,7 @@
    "location": "Durham, NC",
    "opened": "2026-10-30",
    "date_source": "workday startDate",
-   "deadline": "at least 2026-11-05",
+   "deadline": "at least 2026-11-03",
    "grad_window": null,
    "live_verified": "api",
    "level": "unlabeled",
@@ -22,7 +23,7 @@
    "location": "Santa Clara, CA",
    "opened": "2026-10-30",
    "date_source": "workday startDate",
-   "deadline": "at least 2026-11-05",
+   "deadline": "at least 2026-11-03",
    "grad_window": null,
    "live_verified": "api",
    "level": "unlabeled",
@@ -35,7 +36,7 @@
    "location": "Santa Clara, CA",
    "opened": "2026-11-03",
    "date_source": "workday startDate",
-   "deadline": null,
+   "deadline": "at least 2026-11-07",
    "grad_window": null,
    "live_verified": "api",
    "level": "unlabeled",
@@ -43,23 +44,13 @@
    "no_sponsorship": false
   }
  ],
- "dropped": [
-  {
-   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Deep-Learning-Compiler-Verification-Engineer_JR2028930",
-   "reason": "gone: detail says CLOSED (canApply=false)"
-  },
-  {
-   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Performance-Engineer--Deep-Learning-and-HPC_JR2027095",
-   "reason": "gone: detail says CLOSED (canApply=false)"
-  }
- ],
+ "dropped": [],
  "last_cycle_opened": "2025-10-16",
  "last_cycle_basis": "tracker first-seen date for 'New Grad 2026: AI and ML Infra Software Engineer, GPU Clusters'",
  "excluded_reason": null,
  "no_sponsorship": false,
  "jobs_page": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite",
  "jobs_spec": "wd:nvidia/wd5/NVIDIAExternalCareerSite",
- "evidence": "Workday board (1580, full) 2026-11-10: 2027 NCG US titles are ASIC/verification/hardware; SWE NCG says 2026 (leftover). Three US unlabeled SWE reqs ask 2+ yrs, API-live; two earlier ones now CLOSED.",
- "confidence": "medium",
- "checked": "2026-11-10"
+ "evidence": "Workday searches (new college grad, 2027, university, software engineer) read 2026-11-17 via API: 2027 NCG US titles are ASIC/hardware; SWE NCG titles say 2026 (SoC Software, DL Framework Communications, Hardware Tools: leftover, not counted). Three unlabeled US SWE reqs (2+ yrs) still live; other new US SWE reqs need 3+ to 12+ yrs.",
+ "confidence": "medium"
 }

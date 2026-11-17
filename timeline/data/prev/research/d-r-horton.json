@@ -1,36 +1,31 @@
 {
- "company": "D.R. Horton",
- "tier": 5,
- "checked": "2026-11-09",
- "status": "open",
- "postings": [
-  {
-   "title": "Application Developer I",
-   "url": "https://drhorton.taleo.net/careersection/2/jobdetail.ftl?job=2605503",
-   "location": "Arlington, TX",
-   "opened": "2026-09-25",
-   "date_source": "earlier run: taleo posting date of the same job under the old link; new link dated 2026-11-09",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "unlabeled",
-   "level_basis": "Requires 0-1 years .Net web application development or related experience; title level I",
-   "no_sponsorship": false
-  }
- ],
- "dropped": [
-  {
-   "url": "https://drhorton.taleo.net/careersection/2/jobdetail.ftl?job=269275",
-   "reason": "gone: Taleo page says job is no longer available; reposted as job=2605503 (same title and location)"
-  }
- ],
- "last_cycle_opened": null,
- "last_cycle_basis": "tracker history shows only a 2025-10-31 Help Desk Technician; no SWE posting last cycle",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://drhorton.taleo.net/careersection/2/jobsearch.ftl?lang=en",
- "jobs_spec": null,
- "jobs_spec_basis": "drhorton.com/careers links to Taleo careersection 2; searched via its REST search (586 jobs, full)",
- "evidence": "Taleo job page fetched 2026-11-09: Application Developer I 2605503 (Arlington TX, 0-1 yrs .Net) loads with full description, a repost of the 2026-09-25 posting 269275, which is now gone. Reposted from job=269275. Other tech roles senior or 5+ yrs (earlier search of 586 jobs).",
- "confidence": "medium"
+  "company": "D.R. Horton",
+  "tier": 5,
+  "checked": "2026-11-16",
+  "status": "open",
+  "postings": [
+    {
+      "title": "Application Developer I",
+      "url": "https://drhorton.taleo.net/careersection/2/jobdetail.ftl?job=2605503",
+      "location": "Arlington, TX",
+      "opened": "2026-09-25",
+      "date_source": "earlier run: taleo posting date of the same job under the old link; new link dated 2026-11-09",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "browser",
+      "level": "unlabeled",
+      "level_basis": "Requires 0-1 years .Net web application development or related experience; title level I",
+      "no_sponsorship": false
+    }
+  ],
+  "dropped": [],
+  "last_cycle_opened": null,
+  "last_cycle_basis": "tracker history shows only a 2025-10-31 Help Desk Technician; no SWE posting last cycle",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://drhorton.taleo.net/careersection/2/jobsearch.ftl?lang=en",
+  "jobs_spec": null,
+  "jobs_spec_basis": "drhorton.com/careers links to Taleo careersection 2; searched via its REST search (586 jobs, full)",
+  "evidence": "Taleo posting 2605503 opened in browser 2026-11-16: Application Developer I (Arlington TX, 0-1 yrs .Net, HS diploma) loads with full description and Apply; link dated 2026-11-09 is a repost of 2026-09-25 posting 269275, so earlier date kept. Other tech roles senior per earlier full search read.",
+  "confidence": "medium"
 }

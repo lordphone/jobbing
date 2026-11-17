@@ -1,16 +1,17 @@
 {
- "company": "Sephora (LVMH)",
- "tier": 5,
- "status": "no_program_found",
+ "checked": "2026-11-17",
+ "postings": [],
+ "dropped": [],
  "last_cycle_opened": null,
  "last_cycle_basis": "no tracker history",
  "excluded_reason": null,
  "no_sponsorship": false,
+ "company": "Sephora (LVMH)",
+ "tier": 5,
+ "status": "no_program_found",
  "jobs_page": "https://join.sephora.com/careers",
  "jobs_spec": "eightfold:join.sephora.com/sephora.com",
- "evidence": "Eightfold API blocked from scripts; join.sephora.com search API read in browser 2026-11-10 (1062 postings, full). Tech titles are Director, Senior Manager, Senior Engineering Systems Manager, Systems Technologist, Desktop Analyst and technology/AI interns. No entry-level software engineer.",
- "confidence": "high",
- "dropped": [],
- "postings": [],
- "checked": "2026-11-10"
+ "jobs_spec_basis": "keep saved Eightfold board; careers page is join.sephora.com and its pcsx search API answers",
+ "evidence": "join.sephora.com Eightfold board via jobs.py (802 US postings, full) read 2026-11-17. Tech titles are Director/Senior Manager Engineering, Systems Technologist, Senior Analysts and interns. No entry SWE.",
+ "confidence": "medium"
 }

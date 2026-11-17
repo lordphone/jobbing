@@ -28,19 +28,6 @@
       "level": "new-grad title",
       "level_basis": "title: New Grad - 2026-2027",
       "no_sponsorship": false
-    },
-    {
-      "title": "Software Engineer (Agent Platform) - New Grad - 2026-2027",
-      "url": "https://jobs.ashbyhq.com/netic/d9bcb6a2-0e54-4cb3-baec-43f2d74db18f",
-      "location": "San Francisco, CA",
-      "opened": "2026-07-16",
-      "date_source": "ashby publishedAt",
-      "deadline": null,
-      "grad_window": "start between winter 2026 and summer 2027",
-      "live_verified": "api",
-      "level": "new-grad title",
-      "level_basis": "title: New Grad - 2026-2027",
-      "no_sponsorship": false
     }
   ],
   "last_cycle_opened": "2025-08-31",
@@ -50,8 +37,13 @@
   "jobs_page": "https://jobs.ashbyhq.com/netic",
   "jobs_spec": "ashby:netic",
   "jobs_spec_basis": "Ashby board jobs.ashbyhq.com/netic lists Netic's own roles (36, full)",
-  "evidence": "Ashby board (36, full) read 2026-11-10: three New Grad 2026-2027 roles (FDE, Full-Stack, Agent Platform) published July 2026, each live on the API board. Gap Year role is for enrolled undergrads, not counted; other SWE roles are experienced.",
+  "evidence": "Ashby board (32, full) read 2026-11-16: New Grad 2026-2027 FDE and Full-Stack roles (published July 2026) still live on the API. Agent Platform New Grad role is gone (404 Job not found). Gap Year role is for enrolled undergrads, other SWE roles are experienced.",
   "confidence": "high",
-  "checked": "2026-11-10",
-  "dropped": []
+  "checked": "2026-11-16",
+  "dropped": [
+    {
+      "url": "https://jobs.ashbyhq.com/netic/d9bcb6a2-0e54-4cb3-baec-43f2d74db18f",
+      "reason": "gone: Ashby page shows 'Job not found' (404) and it is not on the board"
+    }
+  ]
 }

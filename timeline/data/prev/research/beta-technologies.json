@@ -1,30 +1,21 @@
 {
  "company": "Beta Technologies",
  "tier": 4,
- "status": "open",
- "postings": [
+ "checked": "2026-11-16",
+ "postings": [],
+ "dropped": [
   {
-   "title": "Platform Software Engineer, Digital Operations",
    "url": "https://job-boards.greenhouse.io/betatechnologiesinc/jobs/4265190009",
-   "location": "South Burlington, VT",
-   "opened": "2026-05-29",
-   "date_source": "greenhouse first_published",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "unlabeled",
-   "level_basis": "requires 2+ years software development; internal tooling duties, no lead or mentor duties; $100,000-$150,000",
-   "no_sponsorship": false
+   "reason": "gone: Greenhouse API 404 and not on the board"
   }
  ],
  "last_cycle_opened": null,
  "last_cycle_basis": "none found; tracker history shows only non-SWE roles",
+ "excluded_reason": null,
+ "no_sponsorship": false,
  "jobs_page": "https://job-boards.greenhouse.io/betatechnologiesinc",
  "jobs_spec": "gh:betatechnologiesinc",
- "evidence": "gh full board re-read 2026-11-09, 50 eng postings screened. Platform Software Engineer, Digital Operations (2+ yrs, internal tooling, no lead duties) still live via API, kept as unlabeled from earlier run. Other SWE roles ask 3-6 yrs; Data Platform 3+; Associate Supplier Development Engineer is not software.",
- "confidence": "medium",
- "checked": "2026-11-09",
- "dropped": [],
- "excluded_reason": null,
- "no_sponsorship": false
+ "status": "closed",
+ "evidence": "Greenhouse board (124, full) read 2026-11-16: Platform Software Engineer 4265190009 gone (404). Remaining SWE roles ask 3-6+ yrs; AI/ML Advanced Concepts asks 3+ and US Person.",
+ "confidence": "high"
 }

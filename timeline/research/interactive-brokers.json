@@ -1,30 +1,21 @@
 {
   "company": "Interactive Brokers",
   "tier": 4,
-  "status": "open",
-  "postings": [
+  "checked": "2026-11-17",
+  "status": "closed",
+  "postings": [],
+  "dropped": [
     {
-      "title": "Software Engineer - Compliance Tech",
       "url": "https://jobs.dayforcehcm.com/en-US/ibgllc/CANDIDATEPORTAL/jobs/2768",
-      "location": "Greenwich, CT; Fort Lauderdale, FL",
-      "opened": "2026-11-03",
-      "date_source": "page text (Dayforce 'Posted Tuesday, November 3, 2026')",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "browser",
-      "level": "unlabeled",
-      "level_basis": "'1\u20132 years of professional software development experience. Recent graduates should have completed at least one software development internship.'",
-      "no_sponsorship": false
+      "reason": "gone: job page renders empty (no posting) on 2026-11-17 and it is absent from the newest-first board list"
     }
   ],
   "last_cycle_opened": null,
   "last_cycle_basis": "nothing dated found; hires entry developers ad hoc",
+  "excluded_reason": null,
+  "no_sponsorship": false,
   "jobs_page": "https://jobs.dayforcehcm.com/en-US/ibgllc/CANDIDATEPORTAL",
   "jobs_spec": null,
-  "evidence": "Dayforce board paged in browser 2026-11-10 (all 8 pages): Req 796 Software Engineer - Compliance Tech shows Apply, 1-2 yrs, recent grads with an internship welcome, posted 2026-11-03. Data Platform Engineer 5+ yrs, SDET 3+ yrs, others Senior/III or non-US.",
-  "confidence": "medium",
-  "checked": "2026-11-10",
-  "dropped": [],
-  "excluded_reason": null,
-  "no_sponsorship": false
+  "evidence": "Dayforce board read in browser 2026-11-17 (newest-first list back to about req 2676, Oct): Software Engineer - Compliance Tech (job 2768) still has no page, so closed. Other US SWE are Software Engineer III, Sr Software Engineer, Senior Java Developer; Junior QA is Tallinn. Earlier run read the full 187-posting board.",
+  "confidence": "medium"
 }

@@ -1,21 +1,22 @@
 {
-  "company": "Microchip Technology",
-  "tier": 5,
-  "checked": "2026-11-09",
-  "status": "closed",
-  "postings": [],
-  "dropped": [
-    {
-      "url": "https://microchiphr.wd5.myworkdayjobs.com/external/job/CA---San-Jose---3850-N-First-St/Engineer-I---Software_R4657-26",
-      "reason": "gone: not on the 501-posting board or search, CXS API returns 403 permission denied on 2026-11-09 (live 2026-11-06)"
-    }
-  ],
-  "last_cycle_opened": "2025-10-17",
-  "last_cycle_basis": "tracker first seen: Engineer I - Software (FPGA Place and Route), San Jose CA 2025-10-17",
-  "excluded_reason": null,
-  "no_sponsorship": false,
-  "jobs_page": "https://microchiphr.wd5.myworkdayjobs.com/external",
-  "jobs_spec": "wd:microchiphr/wd5/external",
-  "evidence": "Workday full board (501) read 2026-11-09: Engineer I - Software San Jose R4657-26 (opened 11-04) is gone. Remaining Engineer I roles are test/process/equipment/hardware. Toronto Software Engineer R4603-26 asks 5+ yrs. Web GUI SWE 5+ yrs. This-cycle posting existed and is gone.",
-  "confidence": "medium"
+ "company": "Microchip Technology",
+ "tier": 5,
+ "status": "closed",
+ "postings": [],
+ "dropped": [
+  {
+   "url": "https://microchiphr.wd5.myworkdayjobs.com/external/job/CA---San-Jose---3850-N-First-St/Engineer-I---Software_R4657-26",
+   "reason": "gone: API 403 permission denied, not on the 320-posting board"
+  }
+ ],
+ "last_cycle_opened": "2025-10-17",
+ "last_cycle_basis": "tracker first seen: Engineer I - Software (FPGA Place and Route), San Jose CA 2025-10-17",
+ "excluded_reason": null,
+ "no_sponsorship": false,
+ "jobs_page": "https://microchiphr.wd5.myworkdayjobs.com/external",
+ "jobs_spec": "wd:microchiphr/wd5/external",
+ "evidence": "Workday searches read 2026-11-16 (software, engineer I, developer, machine learning, firmware; about 450 unique results): Engineer I - Software San Jose R4657-26 is still gone (API 403 permission denied, not listed). Toronto Software Engineer asks 2.5-5 yrs, Web GUI and Engineer II Software ask 2.5+ yrs; rest are Senior, hardware or process roles. No entry SWE. Last-cycle opening kept from tracker.",
+ "confidence": "medium",
+ "checked": "2026-11-16",
+ "jobs_spec_basis": "saved board confirmed; keyword searches read this run"
 }

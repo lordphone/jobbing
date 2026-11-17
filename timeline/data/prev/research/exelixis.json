@@ -1,7 +1,7 @@
 {
   "company": "Exelixis",
   "tier": 5,
-  "checked": "2026-11-09",
+  "checked": "2026-11-16",
   "status": "open",
   "postings": [
     {
@@ -29,14 +29,22 @@
       "level": "new-grad title",
       "level_basis": "Engineer I level; Master's plus 1 year or bachelor's plus 3 years, 'up to 2 years' relevant experience; no supervisory or senior duties",
       "no_sponsorship": false
-    }
-  ],
-  "dropped": [
+    },
     {
-      "url": "https://exelixis.wd1.myworkdayjobs.com/Exel/job/Alameda-CA/Associate-AI-and-Agentic-Engineer_JR7184",
-      "reason": "gone: browser 2026-11-09 shows \"The page you are looking for doesn't exist\"; not on full board"
+      "title": "Engineer I - DevSecOps (Ai Security)",
+      "url": "https://exelixis.wd1.myworkdayjobs.com/Exel/job/Alameda-CA/Engineer-I---DevSecOps--Ai-Security-_JR7119",
+      "location": "Alameda, CA",
+      "opened": "2026-11-09",
+      "date_source": "workday startDate",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "new-grad title",
+      "level_basis": "Engineer I level; no supervisory duties; bachelor's plus 3 years or equivalent, foundational programming shown through coursework or projects",
+      "no_sponsorship": false
     }
   ],
+  "dropped": [],
   "last_cycle_opened": null,
   "last_cycle_basis": "no tracker history or last-cycle posting found",
   "excluded_reason": null,
@@ -44,6 +52,6 @@
   "jobs_page": "https://www.exelixis.com/careers/job-openings/",
   "jobs_spec": "wd:exelixis/wd1/Exel",
   "jobs_spec_basis": "exelixis.com/careers job-openings Apply links go to exelixis.wd1.myworkdayjobs.com/Exel; board read in full (70)",
-  "evidence": "2026-11-09 Workday board (64, full) read: Associate Engineer AI and Agentics JR7183 and AI and Agentic Engineer I JR7022-1 still listed, live via API. Engineer I DevSecOps needs 3 yrs. JR7184 page no longer exists.",
+  "evidence": "Workday full board (66) read 2026-11-16 via CXS API: Associate Engineer AI and Agentics JR7183, AI and Agentic Engineer I JR7022-1 and Engineer I DevSecOps JR7119 still listed and open. AI Engineer II and Staff roles are senior. Packaging Engineer I is not software.",
   "confidence": "high"
 }

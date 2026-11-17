@@ -1,16 +1,16 @@
 {
  "company": "Domino's Pizza",
  "tier": 5,
+ "checked": "2026-11-17",
  "status": "closed",
+ "postings": [],
+ "dropped": [],
  "last_cycle_opened": null,
  "last_cycle_basis": "not in tracker history 2025-07 to 2026-01; unknown",
+ "excluded_reason": null,
+ "no_sponsorship": false,
  "jobs_page": "https://jobs.smartrecruiters.com/Dominos",
  "jobs_spec": "sr:Dominos",
- "evidence": "SmartRecruiters API 2026-11-10: Technology Rotation Program (Ann Arbor, released 2026-08-27, id 744000145997269) detail says CLOSED (active=false); a second TRP posting from 2026-08-26 also closed. Open tech roles are Software Engineer II and Director Data Platform Engineering; no entry SWE.",
- "confidence": "high",
- "checked": "2026-11-10",
- "dropped": [],
- "postings": [],
- "excluded_reason": null,
- "no_sponsorship": false
+ "evidence": "SmartRecruiters API 2026-11-17 (board lists 10000, mostly store jobs): Technology Rotation Program postings (Ann Arbor, 2026-08-26/27) previously read CLOSED (active=false) and are not listed. Tech roles listed are Software Engineer II and Data Platform Engineer (5+ yrs); no entry SWE.",
+ "confidence": "high"
 }

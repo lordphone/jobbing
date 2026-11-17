@@ -1,16 +1,17 @@
 {
   "company": "GE Aerospace",
   "tier": 5,
+  "checked": "2026-11-17",
   "status": "not_yet",
-  "last_cycle_opened": "2026-06-02",
-  "last_cycle_basis": "tracker first seen: DTLP (Sharonville, OH) 2026-06-02, now closed; UK DTLP first seen 2025-11-25",
-  "jobs_page": "https://geaerospace.wd5.myworkdayjobs.com/ge_externalsite",
-  "jobs_spec": "wd:geaerospace/wd5/ge_externalsite",
-  "evidence": "Workday board (260 listed, coverage full) read 2026-11-10: no US software roles at entry level. Software Architect is senior, Consulting Engineer Ingestion needs 15 yrs, new-grad titles are FPGA/hydro testing (hardware, non-software), 2027 interns not counted. No Digital Technology Leadership Program posting live.",
-  "confidence": "medium",
-  "checked": "2026-11-10",
   "postings": [],
   "dropped": [],
+  "last_cycle_opened": "2025-11-25",
+  "last_cycle_basis": "tracker first seen: UK DTLP 2025-11-25; US DTLP (Sharonville, OH) 2026-06-02, now closed",
   "excluded_reason": null,
-  "no_sponsorship": false
+  "no_sponsorship": false,
+  "jobs_page": "https://geaerospace.wd5.myworkdayjobs.com/ge_externalsite",
+  "jobs_spec": "wd:geaerospace/wd5/ge_externalsite",
+  "evidence": "Workday board searched via API 2026-11-17 (software, digital technology, new grad; 180 unique). Only US software role is Embedded Product Cybersecurity (3+ yrs, earlier noted U.S. Person/clearance); other software roles Senior/Staff/Lead. Entry titles are FPGA hardware or UK/EU apprentices. No entry SWE live.",
+  "confidence": "high",
+  "jobs_spec_basis": "saved board confirmed"
 }

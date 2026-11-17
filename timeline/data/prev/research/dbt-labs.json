@@ -1,22 +1,22 @@
 {
-  "company": "dbt Labs",
-  "tier": 3,
-  "status": "closed",
-  "dropped": [
-    {
-      "url": "https://www.fivetran.com/careers/job?gh_jid=8028409003",
-      "reason": "gone: Greenhouse API returns 404 Job not found 2026-11-06"
-    }
-  ],
-  "last_cycle_opened": null,
-  "last_cycle_basis": "tracker history has no dbt Labs or Fivetran entry",
-  "jobs_page": "https://www.getdbt.com/about-us/careers",
-  "jobs_spec": "gh:fivetran",
-  "jobs_spec_basis": "dbt Labs merged into Fivetran; careers page links to Fivetran Greenhouse board",
-  "evidence": "Fivetran/dbt Labs board (171) re-read 2026-11-09: earlier Software Engineer I (gh_jid 8028409003) not on the board, API 404. Oakland Software Engineer postings need 5+ and 3+ yrs; Toronto SWE II is II-level; rest senior/staff/manager.",
-  "confidence": "medium",
-  "checked": "2026-11-09",
-  "postings": [],
-  "excluded_reason": null,
-  "no_sponsorship": false
+ "postings": [],
+ "dropped": [
+  {
+   "url": "https://www.fivetran.com/careers/job?gh_jid=8028409003",
+   "reason": "gone: Greenhouse API 404 Job not found, not on the board list 2026-11-12"
+  }
+ ],
+ "last_cycle_opened": null,
+ "last_cycle_basis": "tracker history has no dbt Labs or Fivetran entry",
+ "excluded_reason": null,
+ "no_sponsorship": false,
+ "checked": "2026-11-16",
+ "company": "dbt Labs",
+ "tier": 3,
+ "status": "closed",
+ "jobs_page": "https://www.getdbt.com/about-us/careers",
+ "jobs_spec": "gh:fivetran",
+ "jobs_spec_basis": "dbt Labs merged into Fivetran; careers page links to Fivetran Greenhouse board",
+ "evidence": "Fivetran/dbt Labs Greenhouse board (186, full) read 2026-11-16: the two Oakland Software Engineer postings ask 3+ and 5+ yrs; Software Engineer II is Toronto mid-level. Earlier Software Engineer I (gh_jid 8028409003) returns API 404 and is not on the board, so closed.",
+ "confidence": "medium"
 }

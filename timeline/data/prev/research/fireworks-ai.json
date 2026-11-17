@@ -1,31 +1,21 @@
 {
  "company": "Fireworks AI",
  "tier": 2,
- "status": "open",
- "postings": [
+ "status": "closed",
+ "postings": [],
+ "dropped": [
   {
-   "title": "Member of Technical Staff, New Grad (BS/MS)",
    "url": "https://jobs.ashbyhq.com/fireworks/0c78aede-7c21-4d1e-88f1-f309deb9819e",
-   "location": "San Mateo, CA; New York, NY",
-   "opened": "2026-09-08",
-   "date_source": "ashby publishedAt",
-   "deadline": null,
-   "grad_window": "Dec 2026 grads prioritized; degree completed within last 6 months or by Summer 2027",
-   "live_verified": "api",
-   "level": "new-grad title",
-   "level_basis": "Title 'New Grad (BS/MS)'; 'built for new graduates'",
-   "no_sponsorship": false
+   "reason": "gone: not in the Ashby board list and the posting page returns 404 (2026-11-16)"
   }
  ],
- "dropped": [],
  "last_cycle_opened": "2025-10-13",
  "last_cycle_basis": "tracker first seen: 'Software Engineer - Early Career - Cloud Infrastructure' (Greenhouse job 4036755009, now off the board)",
  "excluded_reason": null,
  "no_sponsorship": false,
  "jobs_page": "https://jobs.ashbyhq.com/fireworks",
  "jobs_spec": "ashby:fireworks",
- "evidence": "2026-11-09 Ashby API (91, full): MTS New Grad (BS/MS) live, published 2026-09-08, Dec 2026 grads prioritized. 2026 PhD New Grad MTS Systems Infrastructure is PhD-titled, left out. Evals Platform MTS says 1-7 yrs across levels, unclear, left out. Other US MTS roles ask 3-6+ yrs.",
+ "evidence": "Ashby API (101, full) read 2026-11-16: the MTS New Grad (BS/MS) posting published 2026-09-08 is gone (404, not on board). Only the 2026 PhD New Grad Systems Infrastructure role remains (PhD, not counted). Other MTS roles ask 3+ yrs.",
  "confidence": "high",
- "checked": "2026-11-09",
- "jobs_spec_basis": "board confirmed: Fireworks jobs page is the Ashby board"
+ "checked": "2026-11-16"
 }

@@ -1,6 +1,7 @@
 {
  "company": "Dassault Systèmes",
  "tier": 5,
+ "checked": "2026-11-16",
  "status": "open",
  "postings": [
   {
@@ -13,7 +14,7 @@
    "grad_window": null,
    "live_verified": "browser",
    "level": "unlabeled",
-   "level_basis": "Board experience level '0 to 3 years'; requires bachelor's and '1–4 years'; $110K-$138K",
+   "level_basis": "board Experience level: 0 to 3 years; posting asks 1-4 years",
    "no_sponsorship": false
   },
   {
@@ -26,24 +27,17 @@
    "grad_window": null,
    "live_verified": "browser",
    "level": "unlabeled",
-   "level_basis": "Board experience level '0 to 3 years'; masters or PhD, no years stated; $116K-$140K",
+   "level_basis": "board Experience level: 0 to 3 years; Masters or PhD in engineering or CS",
    "no_sponsorship": false
   }
  ],
- "dropped": [
-  {
-   "url": "https://www.3ds.com/careers/jobs/ai-software-developer-550730",
-   "reason": "gone: URL now 301-redirects away instead of rendering the posting"
-  }
- ],
  "last_cycle_opened": null,
- "last_cycle_basis": "no tracker history; only a '2026 Graduate Development Program - Technical Sales' (sales track)",
+ "last_cycle_basis": "no tracker history; only a 2026 Graduate Development Program - Technical Sales (sales track)",
  "jobs_page": "https://www.3ds.com/careers/jobs",
  "jobs_spec": null,
- "jobs_spec_basis": "3ds.com/careers/jobs has no jobs.py spec; search backend /apisearch/card_search_api lists the board",
- "evidence": "Read both 3ds.com posting pages 2026-11-09 (server-rendered with Apply, via curl since the browser pane was full): Software Engineer 550016 Waltham posted 10/27 and Fluids AI Engineer 548989 Johnston posted 10/20, board level 0 to 3 years. 550730 now redirects. Did not re-page the full list.",
+ "evidence": "Browser 2026-11-16: Software Engineer 550016 (Waltham, ENOVIA, board level 0 to 3 years, asks 1-4 yrs) and Fluids AI Engineer 548989 (Johnston RI, 0 to 3 years) both live with Apply. Broomfield Spatial C++ developer is 4 to 5 years, not counted. Full US list not paged; filters not usable via URL.",
  "confidence": "medium",
- "checked": "2026-11-09",
+ "dropped": [],
  "excluded_reason": null,
  "no_sponsorship": false
 }

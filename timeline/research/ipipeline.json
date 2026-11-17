@@ -1,43 +1,39 @@
 {
- "company": "iPipeline",
- "tier": 5,
- "checked": "2026-11-10",
- "status": "open",
- "postings": [
-  {
-   "title": "Software Development Engineer (Emerging Professionals Jan 2027)",
-   "url": "https://careers-ipipeline.icims.com/jobs/1718/software-development-engineer-%28emerging-professionals-jan-2027%29/job",
-   "location": "Ft. Lauderdale, FL",
-   "opened": "2026-10-02",
-   "date_source": "tracker first seen",
-   "deadline": null,
-   "grad_window": "Jan 2027 start",
-   "live_verified": "browser",
-   "level": "new-grad title",
-   "level_basis": null,
-   "no_sponsorship": false
-  },
-  {
-   "title": "Java Software Developer (entry level)",
-   "url": "https://careers-ipipeline.icims.com/jobs/1741/java-software-developer-%28entry-level%29/job",
-   "location": "Wayne, PA",
-   "opened": "on or before 2026-11-10",
-   "date_source": "page text (no date shown)",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "browser",
-   "level": "new-grad title",
-   "level_basis": "title says 'entry level'; basic proficiency qualifications",
-   "no_sponsorship": false
-  }
- ],
- "dropped": [],
- "last_cycle_opened": null,
- "last_cycle_basis": "no tracker history found",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://careers-ipipeline.icims.com",
- "jobs_spec": null,
- "evidence": "iCIMS search list read 2026-11-10 via HTTP: SDE (Emerging Professionals Jan 2027) 1718 and Java Software Developer (entry level) 1741 both live with descriptions. Software Quality Engineer (Emerging Professional) 1730 is test, not counted.",
- "confidence": "medium"
+  "company": "iPipeline",
+  "tier": 5,
+  "status": "open",
+  "postings": [
+    {
+      "title": "Java Software Developer (entry level)",
+      "url": "https://careers-ipipeline.icims.com/jobs/1741/java-software-developer-%28entry-level%29/job",
+      "location": "Wayne, PA",
+      "opened": "on or before 2026-11-10",
+      "date_source": "page text (no date shown)",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "browser",
+      "level": "new-grad title",
+      "level_basis": "title says 'entry level'; basic proficiency qualifications, works under senior guidance",
+      "no_sponsorship": false
+    }
+  ],
+  "dropped": [
+    {
+      "url": "https://careers-ipipeline.icims.com/jobs/1718/software-development-engineer-%28emerging-professionals-jan-2027%29/job",
+      "reason": "gone: iCIMS page 2026-11-17 says 'The requested job could not be found... no longer open' and it is absent from the 18-job list"
+    },
+    {
+      "url": "https://careers-ipipeline.icims.com/jobs/1730/software-quality-engineer-%28emerging-professional%29/job",
+      "reason": "gone: same 'no longer open' error on 2026-11-17 and absent from the job list"
+    }
+  ],
+  "last_cycle_opened": null,
+  "last_cycle_basis": "no tracker history found",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://careers-ipipeline.icims.com",
+  "jobs_spec": null,
+  "evidence": "2026-11-17 iCIMS list (Page 1 of 1, 18 jobs) read over HTTP: Java Software Developer (entry level) 1741 live with apply link, basic-proficiency qualifications. SDE Emerging Professionals Jan 2027 (1718) and Software Quality Engineer (1730) return job-not-found and are absent from the list. Other tech roles are architects, consultants or senior.",
+  "confidence": "medium",
+  "checked": "2026-11-17"
 }

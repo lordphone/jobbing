@@ -1,21 +1,17 @@
 {
-  "company": "Lucid",
-  "tier": 4,
-  "status": "closed",
-  "dropped": [
-    {
-      "url": "https://lucidmotors.com/careers/search/5242854007?gh_jid=5242854007",
-      "reason": "gone: Greenhouse API 404 for job 5242854007, not on the board list"
-    }
-  ],
-  "last_cycle_opened": null,
-  "last_cycle_basis": "no Lucid Motors new-grad SWE in tracker history; the 2025-09-16 tracker hit is likely Lucid Software (a different company)",
-  "excluded_reason": null,
-  "jobs_page": "https://lucidmotors.com/careers/search",
-  "jobs_spec": "gh:lucidmotors",
-  "evidence": "gh:lucidmotors full board (461) read 2026-11-10. ADAS Behavior Planning SWE (5242854007) still 404 on API, closed. Data Infra SWE needs 3+ yrs; Perception ML ADAS needs 3+; ML Engineer GeoAI (5254390007) is MS/PhD with no years but broad ownership scope, left out as unclear; ADAS Simulation Tools needs BS+3 or MS+1 automotive yrs.",
-  "confidence": "medium",
-  "postings": [],
-  "no_sponsorship": false,
-  "checked": "2026-11-10"
+ "company": "Lucid",
+ "tier": 4,
+ "checked": "2026-11-17",
+ "status": "closed",
+ "postings": [],
+ "dropped": [],
+ "last_cycle_opened": null,
+ "last_cycle_basis": "no Lucid Motors new-grad SWE in tracker history; the 2025-09-16 tracker hit is likely Lucid Software (a different company)",
+ "excluded_reason": null,
+ "no_sponsorship": false,
+ "jobs_page": "https://lucidmotors.com/careers/search",
+ "jobs_spec": "gh:lucidmotors",
+ "jobs_spec_basis": "saved board confirmed",
+ "evidence": "Greenhouse board (483, full) read 2026-11-17. ADAS Behavior Planning SWE still gone. Data Infra SWE, Perception SWE, Perception ML and Sim Tools ask 3+ yrs; ML Engineer (GeoAI, Southfield) is a broad production-scale perception/foundation-model role with no entry wording, left out.",
+ "confidence": "medium"
 }

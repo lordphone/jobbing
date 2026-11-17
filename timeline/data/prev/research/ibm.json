@@ -1,22 +1,9 @@
 {
   "company": "IBM",
   "tier": 4,
-  "checked": "2026-11-09",
+  "checked": "2026-11-16",
   "status": "open",
   "postings": [
-    {
-      "title": "Entry Level Back End Developer - Poughkeepsie, NY - 2027",
-      "url": "https://careers.ibm.com/careers/JobDetail?jobId=130872",
-      "location": "Poughkeepsie, NY",
-      "opened": "2026-08-27",
-      "date_source": "page datePosted",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "browser",
-      "level": "new-grad title",
-      "level_basis": null,
-      "no_sponsorship": true
-    },
     {
       "title": "SW Developer | AI Center of Excellence - Austin, TX - 2027",
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=131165",
@@ -107,12 +94,38 @@
       "level": "new-grad title",
       "level_basis": null,
       "no_sponsorship": true
+    },
+    {
+      "title": "Entry Level Software Developer",
+      "url": "https://careers.ibm.com/careers/JobDetail?jobId=130369",
+      "location": "Poughkeepsie, NY; Rochester, MN; Tucson, AZ; San Jose, CA; Austin, TX",
+      "opened": "2026-08-24",
+      "date_source": "page JSON-LD datePosted (page header shows 11-Nov-2026)",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "browser",
+      "level": "new-grad title",
+      "level_basis": "IBM board labels Position type \"Entry Level\"",
+      "no_sponsorship": false
+    },
+    {
+      "title": "Entry Level Cloud Developer - Network Services",
+      "url": "https://careers.ibm.com/careers/JobDetail?jobId=139663",
+      "location": "Austin, TX",
+      "opened": "2026-11-09",
+      "date_source": "page text",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "browser",
+      "level": "new-grad title",
+      "level_basis": "IBM board labels Position type \"Entry Level\"",
+      "no_sponsorship": false
     }
   ],
   "dropped": [
     {
-      "url": "https://careers.ibm.com/careers/JobDetail?jobId=128806",
-      "reason": "gone: job page redirects to IBM closedjob page (\"this job is closed\") on 2026-11-09"
+      "url": "https://careers.ibm.com/careers/JobDetail?jobId=130872",
+      "reason": "gone: page redirects to careers.ibm.com/en_US/closedjob (\"this job is closed\") on 2026-11-11"
     }
   ],
   "last_cycle_opened": "2025-09-02",
@@ -121,6 +134,6 @@
   "no_sponsorship": true,
   "jobs_page": "https://careers.ibm.com",
   "jobs_spec": null,
-  "evidence": "IBM careers search (Avature, 2027 entry-level, 228 results, all pages) and each posting page read in browser 2026-11-09: 8 entry-level 2027 developer postings live with Apply (Poughkeepsie, Austin, Baton Rouge, SF), no sponsorship. 128806 now closed. Consulting, data, hardware, sales and intern roles left out.",
+  "evidence": "Browser 2026-11-16: all 9 saved developer postings reload without closing (datePosted matches, Entry Level / 2027 titles); 130872 Poughkeepsie remains closed. 2027 search shows only internships beyond these. Kept all.",
   "confidence": "high"
 }

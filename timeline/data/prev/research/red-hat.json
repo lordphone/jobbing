@@ -1,6 +1,7 @@
 {
  "company": "Red Hat",
  "tier": 4,
+ "checked": "2026-11-16",
  "status": "open",
  "postings": [
   {
@@ -11,9 +12,9 @@
    "date_source": "workday startDate",
    "deadline": "2027-02-01",
    "grad_window": null,
-   "live_verified": "api",
+   "live_verified": "browser",
    "level": "unlabeled",
-   "level_basis": "requires 'Java and/or Rust programming experience; professional or academic experience'; no years asked, no senior duties; $110,940-$177,280",
+   "level_basis": "requires \"Java and/or Rust programming experience; professional or academic experience\"; no years asked, no senior duties; $110,940-$177,280",
    "no_sponsorship": false
   },
   {
@@ -24,25 +25,19 @@
    "date_source": "workday startDate",
    "deadline": "2026-12-26",
    "grad_window": null,
-   "live_verified": "api",
+   "live_verified": "browser",
    "level": "unlabeled",
-   "level_basis": "requires 'Bachelor's ... and two (2) years of experience ... OR Master's degree' in CS; duties 'routine' and 'within established parameters'; $112,902-$169,640",
+   "level_basis": "requires \"Bachelor's ... and two (2) years of experience ... OR Master's degree\" in CS; $112,902-$169,640",
    "no_sponsorship": false
   }
  ],
- "dropped": [
-  {
-   "url": "https://redhat.wd5.myworkdayjobs.com/jobs/job/Raleigh/Associate-Software-Engineer_R-059573",
-   "reason": "gone: Workday job API 403 permission denied, not on full board (151)"
-  }
- ],
+ "dropped": [],
  "last_cycle_opened": "2025-09-15",
  "last_cycle_basis": "Tracker history: 'Associate Software Software Engineer' (Durham/Raleigh/Boston), first seen 2025-09-15.",
+ "excluded_reason": null,
+ "no_sponsorship": false,
  "jobs_page": "https://redhat.wd5.myworkdayjobs.com/jobs",
  "jobs_spec": "wd:redhat/wd5/jobs",
- "evidence": "Workday full board (151) 2026-11-09: new Software Engineer R-057957 (IdM PKI, Lowell/Raleigh, opened today, ends 2027-02-01) asks only academic or professional Java/Rust experience, no years. SRE R-060248 live. Associate SWE R-059573 withdrawn. R-059799 needs 3 yrs.",
- "confidence": "medium",
- "checked": "2026-11-09",
- "excluded_reason": null,
- "no_sponsorship": false
+ "evidence": "2026-11-16 browser: Workday full board (154) read via cxs API. Software Engineer R-057957 (Lowell/Raleigh, ends 2027-02-01, no years asked) and SRE R-060248 (2 yrs or master's, ends 2026-12-26) both listed and canApply. R-059799 mentors juniors, left out.",
+ "confidence": "high"
 }
