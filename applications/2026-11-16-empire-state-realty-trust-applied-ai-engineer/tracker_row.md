@@ -1,1 +1,1 @@
-| 2026-11-16 | Empire State Realty Trust | Applied AI Engineer | https://jobs.lever.co/esrtreit/9ec61f1b-1eeb-44c8-8be2-f25167b83267 | draft | — | 2026-11-16-empire-state-realty-trust-applied-ai-engineer | AI Engineer Intern | Applied AI Engineer I; New York, NY; $135–145K |
+| 2026-11-16 | Empire State Realty Trust | Applied AI Engineer | https://jobs.lever.co/esrtreit/9ec61f1b-1eeb-44c8-8be2-f25167b83267 | applied | — | 2026-11-16-empire-state-realty-trust-applied-ai-engineer | AI Engineer Intern | Applied AI Engineer I; New York, NY; $135–145K |
