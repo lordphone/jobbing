@@ -1,1 +1,1 @@
-| 2026-11-16 | Captions | Software Engineer, iOS | https://jobs.ashbyhq.com/mirage/d9805fdf-950e-45ec-b9be-be18f1cb6b5e | draft | — | 2026-11-16-captions-software-engineer-ios | iOS Engineer Intern | Mirage; in person NYC (Union Square); asks 2+ yrs; $175–275K + equity |
+| 2026-11-16 | Captions | Software Engineer, iOS | https://jobs.ashbyhq.com/mirage/d9805fdf-950e-45ec-b9be-be18f1cb6b5e | applied | — | 2026-11-16-captions-software-engineer-ios | iOS Engineer Intern | Mirage; in person NYC (Union Square); asks 2+ yrs; $175–275K + equity |

@@ -2,7 +2,14 @@
 
 Rewritten by `.agents/skills/apply-batch/scripts/queue.py`. Edit queue.json through the script, not by hand.
 
-Submitted 10 · Running 0 · Needs you 11 · Ready 20 · To build 1 · Skipped 18
+Submitted 11 · Running 0 · Needs you 15 · Ready 15 · To build 1 · Skipped 18
+
+## Needs you (4)
+
+- **American Express** — Campus Undergraduate Full-Time Engineer - 2027 Software Engineer I, Enterprise Technology Services- Toronto, Ontario, Canada (closes 2026-11-23): he types the Oracle email code and clicks VERIFY · Chrome tab "Campus Undergraduate Full-Time Engineer - 2027 Software Engineer I ... - American Express Careers" · oracle · [posting](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016677)
+- **H2O.ai** — Software Engineer: written question + reCAPTCHA, then Submit · Chrome tab "Software Engineer - h2o.ai - Career Page (Austin)" · other · [posting](https://h2oai.applytojob.com/apply/8EzSCyZJDw/Software-Engineer)
+- **H2O.ai** — Software Engineer: written question + reCAPTCHA, then Submit · Chrome tab "Software Engineer - h2o.ai - Career Page (Seattle)" · other · [posting](https://h2oai.applytojob.com/apply/n5X2LVJYN1/Software-Engineer)
+- **Fortinet** — Early Careers: Embedded Software Engineer: he types the Oracle email code and clicks VERIFY · Chrome tab "Early Careers: Embedded Software Engineer - Candidate Experience site Careers" · oracle · [posting](https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/24969)
 
 ## Sign in first (11)
 
@@ -20,13 +27,8 @@ Open the posting in Chrome, sign in or create the account, leave the tab open, a
 - **Morningstar / PitchBook (Morningstar)** — Software Engineer -Data Processing Backend: confirmed: Workday Create Account / Sign In · Chrome tab "Create Account - Morningstar" · workday · [posting](https://morningstar.wd5.myworkdayjobs.com/Morningstar/job/Toronto/Software-Engineer--Data-Processing-Backend_REQ-059027)
 - **Visa** — SW Engineer, Oracle ERP (Junior level) (closes at least 2026-11-20): same Visa Workday account as #22 · workday · [posting](https://visa.wd5.myworkdayjobs.com/Visa/job/US---Austin-TX/SW-Engineer--Oracle-ERP_REF089448W)
 
-## Ready to apply (20)
+## Ready to apply (15)
 
-- **American Express** — Campus Undergraduate Full-Time Engineer - 2027 Software Engineer I, Enterprise Technology Services- Toronto, Ontario, Canada (closes 2026-11-23): Oracle: email + emailed code, no account
-- **Captions** — Software Engineer, iOS
-- **H2O.ai** — Software Engineer
-- **H2O.ai** — Software Engineer
-- **Fortinet** — Early Careers: Embedded Software Engineer: Oracle: email + emailed code, no account
 - **Fortinet** — Early Careers: Software Engineer: Oracle: email + emailed code, no account
 - **Esri** — Software Development Engineer in Test I (SDET) - ArcGIS Enterprise
 - **Canonical** — Graduate Software Engineer, Open Source and Linux, Canonical Ubuntu
@@ -47,7 +49,7 @@ Open the posting in Chrome, sign in or create the account, leave the tab open, a
 
 - **Siemens** — AI Agentic Software Engineer: JD not fetchable without a browser; read it in Chrome then build
 
-## Submitted (10)
+## Submitted (11)
 
 - **Cisco** — Software Engineer Compiler I (Full Time) – United States (closes 2026-11-17)
 - **Dexcom** — SW Development Engineer 1 (closes 2026-11-17)
@@ -58,6 +60,7 @@ Open the posting in Chrome, sign in or create the account, leave the tab open, a
 - **Shield AI** — Software Engineer I - Internal Tools (New Grad) - R6052
 - **Twitch** — Software Engineer I, Payments
 - **Twilio / Twilio Segment** — Software Engineer, Platform Access (L2)
+- **Captions** — Software Engineer, iOS
 - **Highmark Health** — Associate Software Engineer
 
 ## Skipped (18)
