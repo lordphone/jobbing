@@ -37,8 +37,7 @@ Run `python3 $AB/queue.py targets --exclude "<companies he ruled out>" -- <recen
 
 - Run `queue.py next 5`. Start one background form agent for each entry and mark it `running`.
 - A batch of five must finish completely before the next batch starts (his rule, 2026-11-11).
-  - "Finished" means every agent in the batch has reported back.
-  - Blocked forms count as finished; their tabs wait for him.
+  - "Finished" means every form in the batch is submitted or skipped. A blocked form (code, written answer, CAPTCHA, sign-in, decision) is not finished: wait for him to clear it and for its form to be submitted or skipped before starting the next batch (his rule, 2026-11-16, replacing "blocked forms count as finished").
 - Each form agent follows `submit-application` exactly, and works only in a Chrome tab it created.
 - Give each agent the folder and form URL, plus anything already known about the form:
   - the form URL when the company page wraps a Greenhouse form
