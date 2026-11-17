@@ -1,0 +1,60 @@
+% Integrated Biosciences — Software Engineer, Robotics — Redwood City
+\documentclass[11pt, letterpaper]{article}
+\input{../../shared/preamble}
+
+\begin{document}
+
+\header{Mountain View, CA}
+
+\section{Education}
+\edu{Carnegie Mellon University}{M.S.\ in Software Engineering \ $|$ \ GPA: 4.0 / 4.0}{Expected May 2027}{}
+Selected Coursework: Machine Learning, Large Language Model Systems, Distributed Systems\\[1pt]
+\edu{University of Wisconsin--Madison}{B.S.\ in Computer Science \& B.S.\ in Computer Engineering \ $|$ \ GPA: 3.72 / 4.0}{May 2024}{}
+Selected Coursework: Computer Architecture, Operating Systems, Algorithms
+
+\section{Work Experience}
+\role{NewsBreak}{Software Engineering Intern}{May -- August 2026}{Mountain View, CA}
+\begin{itemize}
+  \item Shipped \href{https://apps.apple.com/app/id6762649287}{SportsBreak} to the App Store as primary iOS engineer and sole backend author; the app reached $\sim$6{,}000 installs and 1{,}119 peak daily active users.
+  \item Built a personalized news-alert pipeline (embeddings, LLM scoring, LLM duplicate check) as a Kubernetes CronJob, evaluated it for 11 days in production shadow on 4{,}100+ logged decisions, and shipped it with filler alerts cut from 34\% to 4\%.
+  \item Built an LLM search API with fixed RAG retrieval on the first question and a capped tool-calling agent ($\le$3 hops, 5 tools) on follow-ups; on real logged queries, 20/20 that used to return nothing now resolve.
+  \item Grew the Python FastAPI and MongoDB backend from its first commit to 89 REST endpoints, deployed as Docker images on AWS EKS, with $\sim$1{,}450 fully offline tests gating every merge in CI.
+  \item Stood up production Kubernetes (Helm, Jenkins) on day 3, then diagnosed a DNS, TLS, and admission-policy chain that blocked iOS clients on public networks and drove a public-domain fix.
+\end{itemize}
+
+\vspace{1pt}
+\role{Haddee Education}{Engineering Lead}{June -- September 2025}{San Diego, CA}
+\begin{itemize}
+  \item Led an 8-intern team through Agile sprints to take a React, Next.js, FastAPI, and Supabase web app from 0$\to$1 and ship it on GCP App Engine; designed its database schemas and REST APIs.
+\end{itemize}
+
+\vspace{1pt}
+\role{ZenAI --- MiraclePlus (Formerly YC China) F23}{Full Stack Developer}{September -- December 2023}{Beijing, China}
+\begin{itemize}
+  \item Engineered a VC-backed startup's LLM mock-interview web app from 0$\to$1 as the sole engineer (React, Next.js, Supabase, PostgreSQL), owning auth, session state, and database interactions.
+\end{itemize}
+
+\section{Research Experience}
+\role{Control \& Learning Group --- Carnegie Mellon University}{Graduate Researcher $|$ Advisor: Prof.\ Yorie Nakahira}{February -- June 2026}{}
+\begin{itemize}
+  \item Developed an Online Adaptive Probabilistic Safety Certificate (PSC) with PhD researchers that outperformed Adaptive MPC in 3-DOF vehicle simulations under environmental uncertainty, including ice.
+  \item Mapped natural-language instructions to formal safety specs with multi-turn LLMs and implemented Bayesian estimators for real-time road-friction adaptation (LuGre tire models).
+\end{itemize}
+
+\section{Skills}
+\begin{tabularx}{\textwidth}{@{}l @{\hspace{7pt}} >{\raggedright\arraybackslash}X@{}}
+  \textbf{Languages} & Python, TypeScript, JavaScript, SQL, C, Go \\[1pt]
+  \textbf{ML \& Hardware} & PyTorch, CUDA, NumPy, OpenCV, GCP Vertex AI, NVIDIA Jetson, Bayesian estimation \\[1pt]
+  \textbf{AI \& Agents} & Claude Code / AI coding tools, LLM tool calling / agents, MCP, RAG, Langfuse \\[1pt]
+  \textbf{Stack \& Cloud} & React, Next.js, FastAPI, PostgreSQL, Docker, AWS, Kubernetes (EKS), Linux, Git \\[1pt]
+  \textbf{Certifications} & AWS Certified Solutions Architect -- Associate, AWS Certified Cloud Practitioner \\
+\end{tabularx}
+
+\section{Projects}
+\begin{itemize}
+  \item \textbf{\href{https://github.com/lordphone/my-av}{my-av}:} Developed a PyTorch CNN-GRU that predicts steering angle and speed from 1\,s video; built its data pipeline over 33 hours of Comma2k19, trained on CUDA and GCP Vertex AI, and ran streaming inference.
+  \item \textbf{Wisconsin Autonomous:} Integrated wheel-speed encoders on the competition rover through voltage-to-frequency converters and streamed real-time data to the onboard NVIDIA Jetson.
+  \item \textbf{\href{https://github.com/lordphone/jobbing}{jobbing}:} Automated my job search as a Claude Code agent harness of skills and Python scripts; sub-agents track hiring at $\sim$1{,}900 companies, and a validator sends failed output back for a rerun.
+\end{itemize}
+
+\end{document}

@@ -1,0 +1,61 @@
+% BNSF Railway — Product, Platform & Enterprise Full Stack Software Engineer I/II (Remote - US) — 95574
+\documentclass[11pt, letterpaper]{article}
+\input{../../shared/preamble}
+
+\begin{document}
+
+\header{Mountain View, CA}
+
+\section{Education}
+\edu{Carnegie Mellon University}{M.S.\ in Software Engineering \ $|$ \ GPA: 4.0 / 4.0}{Expected May 2027}{}
+Selected Coursework: Distributed Systems, Foundations of Software Engineering, Machine Learning\\[1pt]
+\edu{University of Wisconsin--Madison}{B.S.\ in Computer Science \& B.S.\ in Computer Engineering \ $|$ \ GPA: 3.72 / 4.0}{May 2024}{}
+Selected Coursework: Operating Systems, Software Engineering, Algorithms
+
+\section{Work Experience}
+\role{NewsBreak}{Full-Stack Engineer Intern}{May -- August 2026}{Mountain View, CA}
+\begin{itemize}
+  \item Shipped \href{https://apps.apple.com/app/id6762649287}{SportsBreak} to the App Store as the team's primary iOS engineer and sole backend author; the app reached $\sim$6{,}000 installs and 1{,}119 peak daily active users.
+  \item Built the Python FastAPI and MongoDB backend from its first commit to 89 REST endpoints and 7 Kubernetes CronJobs on AWS EKS, with $\sim$1{,}450 offline tests gating every merge in CI (ruff, pyright, pytest).
+  \item Stood up the service on production EKS (Helm, Jenkins) on day 3 and set up Prometheus metrics and Grafana dashboards; traced why iOS clients on public networks could not connect to a DNS, TLS, and admission-policy chain and drove a public-domain fix.
+  \item Diagnosed a 5-day silent outage of a scheduled push-notification job, where a stuck image pull kept the job active and blocked every later run, and fixed it with paired job and scheduler deadlines.
+  \item Moved nine third-party integrations server-side so the iOS app ships zero API credentials, and shipped a Stripe web checkout whose only trusted fulfillment path is a signature-verified, idempotent webhook.
+  \item Built a personalized breaking-news pipeline as a Kubernetes CronJob (embeddings, LLM scoring, duplicate check); ran it in shadow on production traffic for 11 days before launch, cutting filler alerts from 34\% to 4\%.
+\end{itemize}
+
+\vspace{1pt}
+\role{Haddee Education}{Engineering Lead}{June -- September 2025}{San Diego, CA}
+\begin{itemize}
+  \item Led an 8-intern team through Agile sprints to ship a React, Next.js, and FastAPI app on GCP App Engine.
+  \item Designed the database schemas and REST APIs, broke down user stories, and led PR reviews while mentoring interns on Git workflows and testing.
+\end{itemize}
+
+\vspace{1pt}
+\role{ZenAI --- MiraclePlus (Formerly YC China) F23}{Full Stack Developer}{September -- December 2023}{Beijing, China}
+\begin{itemize}
+  \item Engineered a VC-backed startup's LLM mock-interview web app from 0$\to$1 as the sole engineer in React, Next.js, Supabase, and PostgreSQL; owned authentication, session state, and database interactions.
+  \item Demoed the product and iterated with clients until three 200--500-person companies signed contracts.
+\end{itemize}
+
+\section{Research Experience}
+\role{Control \& Learning Group --- Carnegie Mellon University}{Graduate Researcher $|$ Advisor: Prof.\ Yorie Nakahira}{February -- June 2026}{}
+\begin{itemize}
+  \item Developed an Online Adaptive Probabilistic Safety Certificate with PhD researchers; outperformed Adaptive MPC in 3-DOF vehicle simulations under environmental uncertainty.
+\end{itemize}
+
+\section{Skills}
+\begin{tabularx}{\textwidth}{@{}l @{\hspace{7pt}} >{\raggedright\arraybackslash}X@{}}
+  \textbf{Languages} & Java, TypeScript, JavaScript, Python, Go, SQL, Swift \\[1pt]
+  \textbf{Full Stack} & React, Next.js, Express, FastAPI, REST APIs, SwiftUI, MongoDB, PostgreSQL \\[1pt]
+  \textbf{Cloud \& Ops} & AWS, GCP, Kubernetes (EKS), Helm, Docker, Jenkins, GitHub Actions, Prometheus, Grafana \\[1pt]
+  \textbf{Practices} & Unit Testing, CI/CD, Agile/Scrum, Git, Jira \\[1pt]
+  \textbf{Certifications} & AWS Certified Solutions Architect -- Associate, AWS Certified Cloud Practitioner \\
+\end{tabularx}
+
+\section{Projects}
+\begin{itemize}
+  \item \textbf{\href{https://github.com/lordphone/jobbing}{jobbing}:} Automated my job search with Claude Code skills and Python scripts: Sonnet sub-agents track new-grad hiring at $\sim$1{,}900 companies, and a validator sends failed research back for a rerun.
+  \item \textbf{Operating systems (UW--Madison):} Implemented a pthread-based quicksort in C and contributed xv6 system-call entry points and a clone wrapper with pointer-argument validation.
+\end{itemize}
+
+\end{document}

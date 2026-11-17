@@ -1,0 +1,56 @@
+% DataVisor — Infrastructure Engineer, Junior / New Grad (Toronto) — Workable 14ABD92A86
+\documentclass[11pt, letterpaper]{article}
+\input{../../shared/preamble}
+\setlist*[itemize]{itemsep=1.1pt}
+
+\begin{document}
+
+\header{Toronto, ON}
+
+\section{Education}
+\edu{Carnegie Mellon University}{M.S.\ in Software Engineering \ $|$ \ GPA: 4.0 / 4.0}{Expected May 2027}{}
+Selected Coursework: Distributed Systems, Foundations of Software Engineering, Software Refactoring\\[1pt]
+\edu{University of Wisconsin--Madison}{B.S.\ in Computer Science \& B.S.\ in Computer Engineering \ $|$ \ GPA: 3.72 / 4.0}{May 2024}{}
+Selected Coursework: Operating Systems, Computer Architecture, Algorithms
+
+\section{Work Experience}
+\role{NewsBreak}{Engineering Intern}{May -- August 2026}{Mountain View, CA}
+\begin{itemize}
+  \item Stood up a new service on production AWS EKS with Helm and Jenkins on day 3, then traced why iOS clients on public networks could not connect through DNS, TLS, and an admission policy, and drove the public-domain fix; built a two-stage amd64 image after pymongo's C extension crashed with SIGILL on arm64.
+  \item Found a stale ArgoCD app pinned to \texttt{v0.1.0} with prune and self-heal on that would have wiped Jenkins deploys; added a ruff / pyright / pytest gate in GitHub Actions after two tests had sat red on \texttt{main}.
+  \item Ran 7 Kubernetes CronJobs and HPA autoscaling (2--4 pods at 70\% CPU); diagnosed a 5-day silent CronJob outage where a stuck image pull kept the Job active and its no-overlap policy skipped every later run, and fixed it with paired job and scheduler deadlines.
+  \item Set up Prometheus metrics and Grafana dashboards for the backend's EKS nodes; fixed a cache that could never hit because it was keyed per user, caught as pod memory climbed toward its 512 MiB limit, by re-keying it on content so all users share one 10.9 MB copy instead of 13.2 MB each.
+  \item Root-caused a 65\% failure rate in another team's LLM workers: a stalled Redis Streams read killed a whole asyncio batch, traces showed an unbounded reasoning loop, and a Helm env value shadowed the code default.
+  \item Built the Python FastAPI / MongoDB backend from its first commit to 89 REST endpoints as sole backend author, with $\sim$1{,}450 offline tests gating CI, including a MongoDB fake that reproduces the production cluster's version-specific query failure, which had silently killed a search leg behind HTTP 200.
+\end{itemize}
+
+\vspace{1pt}
+\role{Haddee Education}{Engineering Lead}{June -- September 2025}{San Diego, CA}
+\begin{itemize}
+  \item Led an 8-intern team through Agile sprints to take a React, Next.js, FastAPI, and Supabase web app from 0$\to$1 on GCP App Engine; designed the database schemas and REST APIs.
+  \item Led PR reviews and mentored interns on Git workflows, testing protocols, and scalable code practices.
+\end{itemize}
+
+\vspace{1pt}
+\role{ZenAI --- MiraclePlus (Formerly YC China) F23}{Full Stack Developer}{September -- December 2023}{Beijing, China}
+\begin{itemize}
+  \item Engineered a VC-backed startup's LLM mock-interview web app from 0$\to$1 as the sole engineer in React, Next.js, Supabase, and PostgreSQL; owned authentication, session state, and database interactions, and iterated the AI scoring and UI from user-testing sessions.
+\end{itemize}
+
+\section{Skills}
+\begin{tabularx}{\textwidth}{@{}l @{\hspace{7pt}} >{\raggedright\arraybackslash}X@{}}
+  \textbf{Infra \& Cloud} & Kubernetes (EKS), Helm, Docker, AWS, Terraform, Linux, NGINX, kubectl \\[1pt]
+  \textbf{CI/CD \& Monitoring} & Jenkins, GitHub Actions, ArgoCD, Prometheus, Grafana, Git \\[1pt]
+  \textbf{Languages} & Python, Go, Java, Bash, SQL, C \\[1pt]
+  \textbf{Data \& Backend} & MySQL, PostgreSQL, MongoDB, Redis Streams, asyncio, FastAPI \\[1pt]
+  \textbf{Certifications} & AWS Certified Solutions Architect -- Associate, AWS Certified Cloud Practitioner \\
+\end{tabularx}
+
+\section{Projects}
+\begin{itemize}
+  \item \textbf{\href{https://github.com/lordphone/jobbing}{jobbing}:} Built a job-search system with Claude Code agent skills and Python scripts that tracks 2027 new-grad hiring at $\sim$1{,}900 companies; a validator checks every agent's output and sends failures back for a rerun.
+  \item \textbf{Wisconsin Autonomous:} Integrated wheel-speed encoders on the competition rover with voltage-to-frequency converters and streamed real-time data to the onboard NVIDIA Jetson.
+  \item \textbf{OS coursework (UW--Madison):} Wrote a recursive pthread quicksort in C and, on a team, contributed xv6 system-call entry points and a \texttt{sys\_clone} wrapper that validates its pointer arguments.
+\end{itemize}
+
+\end{document}

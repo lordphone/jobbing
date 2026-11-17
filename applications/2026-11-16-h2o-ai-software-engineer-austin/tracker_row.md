@@ -1,0 +1,1 @@
+| 2026-11-16 | H2O.ai | Software Engineer | https://h2oai.applytojob.com/apply/8EzSCyZJDw/Software-Engineer | draft | — | 2026-11-16-h2o-ai-software-engineer-austin | Full-Stack Engineer Intern | Austin, TX listing, remote US; Predictive AI team, federal customers; clearance a plus, form asks; same JD as the Seattle posting |

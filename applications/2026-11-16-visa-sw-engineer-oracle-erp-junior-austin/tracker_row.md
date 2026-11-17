@@ -1,0 +1,1 @@
+| 2026-11-16 | Visa | SW Engineer, Oracle ERP (Junior level) | https://visa.wd5.myworkdayjobs.com/Visa/job/US---Austin-TX/SW-Engineer--Oracle-ERP_REF089448W | draft | — | 2026-11-16-visa-sw-engineer-oracle-erp-junior-austin | Full-Stack Engineer Intern | REF089448W; Austin hybrid; Corporate Finance apps, Oracle EBS R12 a plus; open until at least 2026-11-20; $86.5–134.4K |

@@ -1,0 +1,58 @@
+% Fortinet — Early Careers: Software Engineer — 24960, Sunnyvale onsite (FortiGate)
+\documentclass[11pt, letterpaper]{article}
+\input{../../shared/preamble}
+\setlist*[itemize]{itemsep=1pt}
+
+\begin{document}
+
+\header{Mountain View, CA}
+
+\section{Education}
+\edu{Carnegie Mellon University}{M.S.\ in Software Engineering \ $|$ \ GPA: 4.0 / 4.0}{Expected May 2027}{}
+Selected Coursework: Distributed Systems, Foundations of Software Engineering, Software Refactoring\\[1pt]
+\edu{University of Wisconsin--Madison}{B.S.\ in Computer Science \& B.S.\ in Computer Engineering \ $|$ \ GPA: 3.72 / 4.0}{May 2024}{}
+Selected Coursework: Operating Systems, Computer Architecture, Algorithms
+
+\section{Work Experience}
+\role{NewsBreak}{Software Engineering Intern}{May -- August 2026}{Mountain View, CA}
+\begin{itemize}
+  \item Stood up a new service on production AWS EKS (Helm, Jenkins) on day 3, then traced why iOS clients on public networks could not connect through DNS, TLS, and an admission policy, and drove the public-domain fix; built a two-stage amd64 image after pymongo's C extension crashed with SIGILL on arm64.
+  \item Found why Live Activity push-to-start had never worked: iOS silently drops a start push with no alert payload while APNs still returns HTTP 200; made the sender raise on that payload so it fails loudly.
+  \item Fixed a cache that could never hit because it was keyed per user (13.2 MB each), caught as pod memory climbed toward its 512 MiB limit; re-keyed it on content so all users share one 10.9 MB copy. Reviewed the AI-written cache code and wrote its tests.
+  \item Diagnosed a 5-day silent outage in a Kubernetes CronJob: a stuck image pull kept the Job active, so its no-overlap policy skipped every later run; fixed it with paired job and scheduler deadlines.
+  \item Root-caused a 65\% failure rate in another team's LLM workers: a stalled Redis Streams read killed a whole asyncio batch, traces showed an unbounded reasoning loop, and a Helm env value shadowed the code default.
+  \item Built the FastAPI / MongoDB backend from its first commit to 89 REST endpoints as sole backend author, with $\sim$1{,}450 offline tests gating CI, including a database fake that reproduces a production-only query failure.
+\end{itemize}
+
+\vspace{1pt}
+\role{Haddee Education}{Engineering Lead}{June -- September 2025}{San Diego, CA}
+\begin{itemize}
+  \item Led an 8-intern team through Agile sprints to take a React, Next.js, FastAPI, and Supabase web app from 0$\to$1 on GCP App Engine; designed the database schemas and REST APIs.
+  \item Led PR reviews and mentored interns on Git workflows, testing protocols, and scalable code practices.
+\end{itemize}
+
+\vspace{1pt}
+\role{ZenAI --- MiraclePlus (Formerly YC China) F23}{Full Stack Developer}{September -- December 2023}{Beijing, China}
+\begin{itemize}
+  \item Engineered a VC-backed startup's LLM mock-interview web app from 0$\to$1 as the sole engineer in React, Next.js, Supabase, and PostgreSQL; owned authentication, session state, and database interactions, and iterated the AI scoring and UI from user-testing sessions.
+\end{itemize}
+
+
+\section{Skills}
+\begin{tabularx}{\textwidth}{@{}l @{\hspace{7pt}} >{\raggedright\arraybackslash}X@{}}
+  \textbf{Languages} & C, Python, Go, SQL, Java \\[1pt]
+  \textbf{Systems \& Infra} & Linux, Bash, Docker, Kubernetes (EKS), Helm, NGINX, AWS, NVIDIA Jetson \\[1pt]
+  \textbf{Testing \& Debug} & pytest, Unit Testing, mitmproxy, GitHub Actions, Jenkins, Prometheus, Grafana, Git \\[1pt]
+  \textbf{AI Tools} & Claude Code / AI coding tools, LLM tool calling / agents, MCP (Model Context Protocol) \\[1pt]
+  \textbf{Certifications} & AWS Certified Solutions Architect -- Associate, AWS Certified Cloud Practitioner \\
+\end{tabularx}
+
+\section{Projects}
+\begin{itemize}
+  \item \textbf{OS coursework (UW--Madison):} Wrote a recursive pthread quicksort in C with mutex-protected worker counts, condition-variable completion signaling, and dynamically allocated worker arguments.
+  \item \textbf{xv6 kernel (team project):} Contributed user-space system-call entry points and a \texttt{sys\_clone} wrapper that fetches four pointer arguments with \texttt{argptr}, rejects bad arguments, and calls the kernel's \texttt{clone}.
+  \item \textbf{\href{https://github.com/lordphone/jobbing}{jobbing}:} Built a job-search system with Claude Code agent skills and Python scripts that tracks 2027 new-grad hiring at $\sim$1{,}900 companies; a validator checks every agent's output and sends failures back for a rerun.
+  \item \textbf{Wisconsin Autonomous:} Integrated wheel-speed encoders on the competition rover with voltage-to-frequency converters and streamed real-time data to the onboard NVIDIA Jetson.
+\end{itemize}
+
+\end{document}

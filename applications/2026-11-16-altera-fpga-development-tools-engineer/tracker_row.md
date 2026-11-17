@@ -1,0 +1,1 @@
+| 2026-11-16 | Altera | FPGA Development Tools Engineer | https://altera.wd1.myworkdayjobs.com/altera/job/Toronto-Ontario-Canada/FPGA-Development-Tools-Engineer_R03413 | draft | — | 2026-11-16-altera-fpga-development-tools-engineer | Software Engineering Intern | R03413; Toronto; weak fit (C/C++, RTL, EDA/FPGA); must be eligible for Canada export authorizations |

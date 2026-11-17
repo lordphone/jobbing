@@ -1,0 +1,64 @@
+% Dexcom — SW Development Engineer 1 — JR121398
+\documentclass[11pt, letterpaper]{article}
+\input{../../shared/preamble}
+\setlist*[itemize]{itemsep=2.0pt}
+
+\begin{document}
+
+\header{Mountain View, CA}
+
+\section{Education}
+\edu{Carnegie Mellon University}{M.S.\ in Software Engineering \ $|$ \ GPA: 4.0 / 4.0}{Expected May 2027}{}
+Selected Coursework: Foundations of Software Engineering, Distributed Systems, Software Refactoring\\[1pt]
+\edu{University of Wisconsin--Madison}{B.S.\ in Computer Science \& B.S.\ in Computer Engineering \ $|$ \ GPA: 3.72 / 4.0}{May 2024}{}
+Selected Coursework: Software Engineering, Algorithms, Operating Systems
+
+\section{Work Experience}
+\role{NewsBreak}{Software Engineering Intern}{May -- August 2026}{Mountain View, CA}
+\begin{itemize}
+  \item Shipped \href{https://apps.apple.com/app/id6762649287}{SportsBreak} to the App Store as the team's primary iOS engineer and sole backend author; the app reached $\sim$6{,}000 installs and 1{,}119 peak daily active users.
+  \item Built the FastAPI and MongoDB backend from its first commit to 89 REST endpoints and 7 Kubernetes CronJobs on AWS EKS, with $\sim$1{,}450 offline tests gating every merge in CI (ruff, pyright, pytest).
+  \item Designed a personalized breaking-news alert pipeline (embeddings, LLM scoring, LLM duplicate check); ran it in shadow mode on production traffic for 11 days before launch, cutting filler alerts from 34\% to 4\%.
+  \item Cut the World feed from 25--30 client requests to one backend call, and fixed a cache that never hit because it was keyed per user (13.2~MB each) by sharing one 10.9~MB copy as the pod neared its memory limit.
+  \item Diagnosed a 5-day silent Kubernetes CronJob outage where one stuck image pull blocked every later run; fixed it with paired job and scheduler deadlines.
+  \item Introduced the team's Jira backlog unprompted, wrote 34 contract-first API specs and $\sim$10{,}000 lines of engineering docs, and onboarded the team's second engineer.
+\end{itemize}
+
+\vspace{1pt}
+\role{Haddee Education}{Engineering Lead}{June -- September 2025}{San Diego, CA}
+\begin{itemize}
+  \item Led 8 interns through Agile sprints to ship a React, Next.js, FastAPI, and Supabase app on GCP App Engine.
+  \item Broke down user stories, led PR reviews, and mentored interns on Git workflows and testing protocols.
+  \item Designed the schemas and REST APIs for LangChain resume parsing, suggestions, and AI job matching.
+\end{itemize}
+
+\vspace{1pt}
+\role{ZenAI --- MiraclePlus (Formerly YC China) F23}{Full Stack Developer}{September -- December 2023}{Beijing, China}
+\begin{itemize}
+  \item Built an LLM mock-interview web app from 0$\to$1 as the startup's sole engineer (React, Next.js, PostgreSQL).
+  \item Owned auth, session state, and database interactions; iterated AI scoring and UI from user-testing sessions.
+\end{itemize}
+
+\vspace{1pt}
+\role{Control \& Learning Group, Carnegie Mellon University}{Graduate Researcher}{February -- June 2026}{}
+\begin{itemize}
+  \item Developed an Online Adaptive Probabilistic Safety Certificate with PhD researchers; outperformed Adaptive MPC in 3-DOF vehicle simulations under environmental uncertainty.
+\end{itemize}
+
+\section{Skills}
+\begin{tabularx}{\textwidth}{@{}l @{\hspace{7pt}} >{\raggedright\arraybackslash}X@{}}
+  \textbf{Languages} & TypeScript, JavaScript, Python, SQL, Java, Go, Swift \\[1pt]
+  \textbf{Web \& Data} & React, Next.js, Express, FastAPI, PostgreSQL, MongoDB, Redis Streams, REST APIs \\[1pt]
+  \textbf{Cloud \& Infra} & Kubernetes (EKS), Docker, AWS, GCP, GitHub Actions, CI/CD, Prometheus, Grafana \\[1pt]
+  \textbf{Practices} & Unit Testing, pytest, Agile/Scrum, Git, Jira, Claude Code / AI coding tools \\[1pt]
+  \textbf{Certifications} & AWS Certified Solutions Architect -- Associate, AWS Certified Cloud Practitioner \\
+\end{tabularx}
+
+\section{Projects \& Leadership}
+\begin{itemize}
+  \item \textbf{ECE Leadership \& Engagement Fellow} (CMU, Aug 2026 -- present): Own budgeting, marketing, and outreach for ECE student programs, including company-sponsored hackathons and alumni events.
+  \item \textbf{\href{https://github.com/lordphone/jobbing}{jobbing}:} Automated my job search with Claude Code skills and Python scripts: Sonnet sub-agents track new-grad hiring at $\sim$1{,}900 companies, and 130+ tailored applications are logged in a tracker.
+  \item \textbf{codingplans:} Building a site that rates LLM coding plans; bought plans from Z.AI, MiniMax, and Kimi and tested KV caching and long context to show which providers cut caching or heavily quantized their models.
+\end{itemize}
+
+\end{document}

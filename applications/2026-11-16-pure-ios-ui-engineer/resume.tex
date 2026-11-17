@@ -1,0 +1,58 @@
+% Pure — iOS / UI Engineer (New York, NY)
+\documentclass[11pt, letterpaper]{article}
+\input{../../shared/preamble}
+\setlist*[itemize]{itemsep=0.7pt}
+
+\begin{document}
+
+\header{New York, NY}
+
+\section{Education}
+\edu{Carnegie Mellon University}{M.S.\ in Software Engineering \ $|$ \ GPA: 4.0 / 4.0}{Expected May 2027}{}
+Selected Coursework: Foundations of Software Engineering, Software Refactoring, Distributed Systems\\[1pt]
+\edu{University of Wisconsin--Madison}{B.S.\ in Computer Science \& B.S.\ in Computer Engineering \ $|$ \ GPA: 3.72 / 4.0}{May 2024}{}
+Selected Coursework: Mobile Computing Laboratory, Software Engineering, Algorithms
+
+\section{Work Experience}
+\role{NewsBreak}{iOS Engineer Intern}{May -- August 2026}{Mountain View, CA}
+\begin{itemize}
+  \item Shipped \href{https://apps.apple.com/app/id6762649287}{SportsBreak} to the App Store as the team's primary iOS engineer (69\% of iOS commits) and sole backend author; the consumer sports app reached $\sim$6{,}000 installs and 1{,}119 peak daily active users.
+  \item Built 233 SwiftUI views and 196 previews in a 43{,}695-line app, including a guest-first onboarding flow with Firebase sign-in (Google, Apple, email) that upgrades the guest session in place.
+  \item Designed a server-driven UI over 27 widget types for the World feed, topics catalog, and search, so a new feed surface ships without an App Store release; unknown widget kinds drop instead of failing a page.
+  \item Added ActivityKit Live Activities and a widget extension on one shared scoreboard module, removing $\sim$380 duplicate lines; fixed push-to-start, which never worked because iOS drops a start push with no alert.
+  \item Launched a personalized LLM morning digest that reached 5{,}026 users ($\sim$81\% of the base), and fixed a cold-launch App Store rejection where SwiftUI's \texttt{.onChange} skipped the tracking prompt.
+  \item Cut the World feed from 25--30 client requests to one backend call by building the FastAPI and MongoDB service behind the app from its first commit to 89 REST endpoints on AWS.
+\end{itemize}
+
+\vspace{1pt}
+\role{Haddee Education}{Engineering Lead}{June -- September 2025}{San Diego, CA}
+\begin{itemize}
+  \item Led an 8-intern team through Agile sprints to take a React, Next.js, FastAPI, and Supabase web app from 0$\to$1 and ship it on GCP App Engine.
+  \item Broke down user stories, led PR reviews, and mentored interns on Git workflows, testing protocols, and scalable code practices.
+  \item Designed the database schemas and REST APIs for LangChain LLM features, including resume parsing, improvement suggestions, and AI job matching.
+\end{itemize}
+
+\vspace{1pt}
+\role{ZenAI --- MiraclePlus (Formerly YC China) F23}{Full Stack Developer}{September -- December 2023}{Beijing, China}
+\begin{itemize}
+  \item Engineered a VC-backed startup's LLM mock-interview web app from 0$\to$1 as the sole engineer in React, Next.js, and Supabase; owned authentication, session state, and database interactions.
+  \item Iterated the AI scoring and UI from user-testing sessions and demoed to clients until three 200--500-person companies signed contracts.
+\end{itemize}
+
+\section{Skills}
+\begin{tabularx}{\textwidth}{@{}l @{\hspace{7pt}} >{\raggedright\arraybackslash}X@{}}
+  \textbf{iOS \& UI} & Swift, SwiftUI, ActivityKit, WidgetKit, Server-driven UI, Xcode, Firebase, APNs \\[1pt]
+  \textbf{Web} & TypeScript, JavaScript, React, Next.js, Tailwind CSS, HTML, CSS \\[1pt]
+  \textbf{Backend \& Data} & Python, FastAPI, REST APIs, SQL, PostgreSQL, MongoDB, Supabase \\[1pt]
+  \textbf{Cloud \& Tools} & AWS, Docker, App Store Connect, Amplitude, Git, Claude Code / AI coding tools \\[1pt]
+  \textbf{Certifications} & AWS Certified Solutions Architect -- Associate, AWS Certified Cloud Practitioner \\
+\end{tabularx}
+
+\section{Projects}
+\begin{itemize}
+  \item \textbf{\href{https://github.com/lordphone/jobbing}{jobbing}:} Created a job-search system with Claude Code skills and Python scripts that tracks new-grad hiring at $\sim$1{,}900 companies and tailors a one-page resume per application from an experience bank.
+  \item \textbf{codingplans:} Building a website that rates LLM coding plans; bought Z.AI, MiniMax, and Kimi plans and tested KV caching, long context, and needle-in-a-haystack to expose degraded caching or heavy quantization.
+  \item \textbf{my-av:} Built a CNN-GRU model that predicts steering angle and speed from 20-frame (1s) video; processed 33 hours of Comma2k19 footage and ran streaming inference on local CUDA and GCP Vertex AI.
+\end{itemize}
+
+\end{document}

@@ -1,0 +1,57 @@
+% Auto Club Enterprises (AAA) — D & A Associate Engineer — JR202639452, Costa Mesa
+\documentclass[11pt, letterpaper]{article}
+\input{../../shared/preamble}
+\setlist*[itemize]{itemsep=0.8pt}
+
+\begin{document}
+
+\header{Mountain View, CA}
+
+\section{Education}
+\edu{Carnegie Mellon University}{M.S.\ in Software Engineering \ $|$ \ GPA: 4.0 / 4.0}{Expected May 2027}{}
+Selected Coursework: Data Science for Software Engineering, Distributed Systems, Machine Learning\\[1pt]
+\edu{University of Wisconsin--Madison}{B.S.\ in Computer Science \& B.S.\ in Computer Engineering \ $|$ \ GPA: 3.72 / 4.0}{May 2024}{}
+Selected Coursework: Software Engineering, Algorithms, Data Structure \& Programming III
+
+\section{Work Experience}
+\role{NewsBreak}{Software Engineering Intern}{May -- August 2026}{Mountain View, CA}
+\begin{itemize}
+  \item Built the FastAPI and MongoDB backend from its first commit to 89 REST endpoints as sole backend author, growing its suite from 25 to $\sim$1{,}450 offline tests that gate every merge in CI (ruff, pyright, pytest).
+  \item Wrote a MongoDB test fake that raises the same error as the production cluster, after that mismatch silently killed a search leg behind HTTP 200, so tests catch a regression.
+  \item Stood up the service on production Kubernetes (AWS EKS, Helm, Jenkins) on day 3, and added a GitHub Actions test gate after two tests had been failing on main.
+  \item Diagnosed a 5-day silent outage of a Kubernetes CronJob (a stuck image pull blocked every later run) and fixed it with paired job and scheduler deadlines.
+  \item Built a personalized news-alert pipeline that LLM-scores each article and ranks it against its topic's rolling 7-day score distribution, and ran it in shadow mode on 11 days of production data, logging 4{,}100+ decisions with the reason each alert fired or not; cut filler alerts from 34\% to 4\%.
+  \item Shipped \href{https://apps.apple.com/app/id6762649287}{SportsBreak} to the App Store as the team's primary iOS engineer; the app reached $\sim$6{,}000 installs and 1{,}119 peak daily active users.
+\end{itemize}
+
+\vspace{1pt}
+\role{Haddee Education}{Engineering Lead}{June -- September 2025}{San Diego, CA}
+\begin{itemize}
+  \item Led an 8-intern team through Agile sprints to take a React, Next.js, FastAPI, and Supabase web app from 0$\to$1 on GCP App Engine; designed its database schemas and REST APIs.
+  \item Broke down user stories, led PR reviews, and mentored interns on Git workflows, testing protocols, and scalable code practices.
+\end{itemize}
+
+\vspace{1pt}
+\role{ZenAI --- MiraclePlus (Formerly YC China) F23}{Full Stack Developer}{September -- December 2023}{Beijing, China}
+\begin{itemize}
+  \item Engineered a VC-backed startup's LLM mock-interview web app from 0$\to$1 as the sole engineer in React, Next.js, Supabase, and PostgreSQL; owned authentication, session state, and database interactions.
+  \item Iterated the AI scoring and UI from user-testing sessions and client feedback until three 200--500-person companies signed contracts.
+\end{itemize}
+
+\section{Skills}
+\begin{tabularx}{\textwidth}{@{}l @{\hspace{7pt}} >{\raggedright\arraybackslash}X@{}}
+  \textbf{Languages} & SQL, Python, Java, JavaScript, TypeScript, Go \\[1pt]
+  \textbf{Testing \& CI} & TDD, pytest, GitHub Actions, Jenkins, CI/CD, ruff, pyright, Git \\[1pt]
+  \textbf{Data \& Web} & PostgreSQL, MySQL, MongoDB, FastAPI, REST APIs, React, Next.js \\[1pt]
+  \textbf{Cloud \& DevOps} & AWS, GCP, Kubernetes (EKS), Docker, Helm, Linux, Agile/Scrum, Jira \\[1pt]
+  \textbf{Certifications} & AWS Certified Solutions Architect -- Associate, AWS Certified Cloud Practitioner \\
+\end{tabularx}
+
+\section{Projects}
+\begin{itemize}
+  \item \textbf{\href{https://github.com/lordphone/my-av}{my-av}:} Wrote a data pipeline over 33 hours of Comma2k19 driving video (shuffling, temporal windowing, 240$\times$320 frame processing) and trained a PyTorch CNN-GRU on local CUDA and GCP Vertex AI to predict steering angle and speed from 20-frame (1s) clips.
+  \item \textbf{\href{https://github.com/lordphone/jobbing}{jobbing}:} Automated my job search with Claude Code skills and Python scripts: sub-agents track new-grad hiring at $\sim$1{,}900 companies, and 130+ tailored applications are logged in a tracker.
+  \item \textbf{Wisconsin Autonomous:} Integrated wheel-speed encoders with voltage-to-frequency converters on the competition rover and streamed real-time data to the onboard NVIDIA Jetson.
+\end{itemize}
+
+\end{document}

@@ -1,0 +1,59 @@
+% Altera — FPGA Development Tools Engineer (Quartus) — R03413, Toronto
+\documentclass[11pt, letterpaper]{article}
+\input{../../shared/preamble}
+
+\begin{document}
+
+\header{Toronto, ON}
+
+\section{Education}
+\edu{Carnegie Mellon University}{M.S.\ in Software Engineering \ $|$ \ GPA: 4.0 / 4.0}{Expected May 2027}{}
+Selected Coursework: Distributed Systems, Software Refactoring, Foundations of Software Engineering\\[1pt]
+\edu{University of Wisconsin--Madison}{B.S.\ in Computer Science \& B.S.\ in Computer Engineering \ $|$ \ GPA: 3.72 / 4.0}{May 2024}{}
+Selected Coursework: Computer Architecture, Operating Systems, Algorithms
+
+\section{Work Experience}
+\role{NewsBreak}{Software Engineering Intern}{May -- August 2026}{Mountain View, CA}
+\begin{itemize}
+  \item Root-caused ad adapters missing from the iOS binary to the linker dead-stripping static archives loaded only by class name; proved the \texttt{-ObjC} fix with a +7.5\,MB binary delta and adapter symbols 0 $\to$ 2.
+  \item Traced a 65\% run-failure rate in another team's LLM pipeline (a 1{,}661-commit repo) via Langfuse to an unbounded reasoning loop at a 16{,}384-token ceiling; found a Helm env value shadowing the code default.
+  \item Fixed a cache that never hit because it was keyed per user (13.2\,MB each) by sharing one 10.9\,MB copy keyed on content, and cut a home-load copy from 9.0\,ms to 0.89\,ms with shallow copies.
+  \item Built the Python FastAPI and MongoDB backend from its first commit to 89 REST endpoints as sole backend author, with $\sim$1{,}450 fully offline tests behind a ruff, pyright, and pytest CI gate on every merge.
+  \item Diagnosed a 5-day silent outage of a scheduled Kubernetes job, where one run stuck on a bad image pull made the no-overlap policy skip every later run, and fixed it with paired job and scheduler deadlines.
+  \item Unblocked Swift Package Manager for the DramaBreak team with a 3-line fix to a lockfile that had been invalid for 6 weeks, working as a minority contributor in a mature codebase of 565 iOS and 1{,}049 backend commits.
+\end{itemize}
+
+\vspace{1pt}
+\role{Haddee Education}{Engineering Lead}{June -- September 2025}{San Diego, CA}
+\begin{itemize}
+  \item Led an 8-intern team through Agile sprints to ship a React, Next.js, FastAPI, and Supabase web app on GCP App Engine; designed its database schemas and REST APIs, led PR reviews, and mentored interns on Git workflows, testing protocols, and scalable code practices.
+\end{itemize}
+
+\vspace{1pt}
+\role{ZenAI --- MiraclePlus (Formerly YC China) F23}{Full Stack Developer}{September -- December 2023}{Beijing, China}
+\begin{itemize}
+  \item Built a VC-backed startup's LLM mock-interview web app from 0$\to$1 as its sole engineer (React, Next.js, Supabase, PostgreSQL), owning auth, session state, and database interactions.
+\end{itemize}
+
+\section{Research Experience}
+\role{Control \& Learning Group --- Carnegie Mellon University}{Graduate Researcher $|$ Advisor: Prof.\ Yorie Nakahira}{February -- June 2026}{}
+\begin{itemize}
+  \item Developed an Online Adaptive Probabilistic Safety Certificate (PSC) with PhD researchers that outperformed Adaptive MPC in 3-DOF vehicle simulations with LuGre tire models, under extreme conditions including ice.
+\end{itemize}
+
+\section{Skills}
+\begin{tabularx}{\textwidth}{@{}l @{\hspace{7pt}} >{\raggedright\arraybackslash}X@{}}
+  \textbf{Languages} & C, Python, Java, Go, SQL, Bash, Swift \\[1pt]
+  \textbf{Systems \& Tools} & Linux, Git, Jenkins, GitHub Actions, CI/CD, Docker, Swift Package Manager, CUDA \\[1pt]
+  \textbf{Cloud \& Backend} & AWS, Kubernetes (EKS), Helm, FastAPI, MongoDB, PostgreSQL, pytest, Unit Testing \\[1pt]
+  \textbf{Certifications} & AWS Certified Solutions Architect -- Associate, AWS Certified Cloud Practitioner \\
+\end{tabularx}
+
+\section{Projects}
+\begin{itemize}
+  \item \textbf{Operating systems (UW--Madison):} Implemented a pthread-based quicksort in C with mutex-protected worker counts and condition-variable completion signaling, and contributed xv6 system-call entry points and a clone wrapper with pointer-argument validation.
+  \item \textbf{Wisconsin Autonomous:} Integrated wheel-speed encoders on the competition rover through voltage-to-frequency converters and streamed real-time data to the onboard NVIDIA Jetson.
+  \item \textbf{my-av:} Trained a PyTorch CNN-GRU that predicts steering and speed from 1\,s video on 33 hours of Comma2k19, using local CUDA and GCP Vertex AI.
+\end{itemize}
+
+\end{document}

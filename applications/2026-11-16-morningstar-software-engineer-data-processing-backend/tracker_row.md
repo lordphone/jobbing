@@ -1,0 +1,1 @@
+| 2026-11-16 | Morningstar | Software Engineer -Data Processing Backend | https://morningstar.wd5.myworkdayjobs.com/Morningstar/job/Toronto/Software-Engineer--Data-Processing-Backend_REQ-059027 | draft | — | 2026-11-16-morningstar-software-engineer-data-processing-backend | Backend Engineer Intern | REQ-059027; Toronto hybrid; $73.8–108.2K; weak fit: C#/.NET, SQL Server, 2+ yrs |

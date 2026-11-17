@@ -1,0 +1,56 @@
+% Abnormal AI — Software Engineer I, Data Platforms, Remote US — Greenhouse 8196352003
+\documentclass[11pt, letterpaper]{article}
+\input{../../shared/preamble}
+
+\begin{document}
+
+\header{Mountain View, CA}
+
+\section{Education}
+\edu{Carnegie Mellon University}{M.S.\ in Software Engineering \ $|$ \ GPA: 4.0 / 4.0}{Expected May 2027}{}
+Selected Coursework: Distributed Systems, Data Science for Software Engineering, Machine Learning\\[1pt]
+\edu{University of Wisconsin--Madison}{B.S.\ in Computer Science \& B.S.\ in Computer Engineering \ $|$ \ GPA: 3.72 / 4.0}{May 2024}{}
+Selected Coursework: Operating Systems, Data Structure \& Programming III, Algorithms
+
+\section{Work Experience}
+\role{NewsBreak}{Backend Engineer Intern}{May -- August 2026}{Mountain View, CA}
+\begin{itemize}
+  \item Shipped \href{https://apps.apple.com/app/id6762649287}{SportsBreak} to the App Store as the team's sole backend author and primary iOS engineer; the app reached $\sim$6{,}000 installs and 1{,}119 peak daily active users.
+  \item Built the Python FastAPI and MongoDB backend from its first commit to 89 REST endpoints over 26 collections and 7 Kubernetes CronJobs on AWS EKS, growing the test suite from 25 to $\sim$1{,}450 fully offline tests behind a ruff, pyright, and pytest CI gate.
+  \item Cut the World feed from 25--30 client requests to one backend call, and fixed a cache that never hit because it was keyed per user (13.2~MB each) by sharing one 10.9~MB copy as the pod neared its 512~MiB memory limit.
+  \item Debugged a 65\% run-failure rate in another team's LLM pipeline: a Redis Streams read stall killed a whole async batch, and Langfuse traces showed an unbounded reasoning loop hitting a 16{,}384-token ceiling.
+  \item Stood up production EKS (Helm, Jenkins) on day 3, set up Prometheus metrics and Grafana dashboards for the backend, and caught a stale ArgoCD app that would have wiped Jenkins deploys.
+  \item Diagnosed a 5-day silent outage of a Live Activity push CronJob, where a Job stuck on a bad image pull made Forbid concurrency skip every later run, and fixed it with paired job and scheduler deadlines.
+\end{itemize}
+
+\vspace{1pt}
+\role{Haddee Education}{Engineering Lead}{June -- September 2025}{San Diego, CA}
+\begin{itemize}
+  \item Led an 8-intern team through Agile sprints to take a React, Next.js, FastAPI, and Supabase web app from 0$\to$1 and ship it on GCP App Engine.
+  \item Designed the database schemas and REST APIs for LangChain LLM features, including resume parsing, improvement suggestions, and AI job matching.
+  \item Broke down user stories, led PR reviews, and mentored interns on Git workflows, testing protocols, and scalable code practices.
+\end{itemize}
+
+\vspace{1pt}
+\role{ZenAI --- MiraclePlus (Formerly YC China) F23}{Full Stack Developer}{September -- December 2023}{Beijing, China}
+\begin{itemize}
+  \item Engineered a VC-backed startup's LLM mock-interview web app from 0$\to$1 as the sole engineer in React, Next.js, Supabase, and PostgreSQL; owned authentication, session state, and database interactions.
+  \item Iterated AI scoring and UI from user testing, worked with recruiters so scoring matched real hiring, and demoed the product until three 200--500-person companies signed contracts.
+\end{itemize}
+
+\section{Skills}
+\begin{tabularx}{\textwidth}{@{}l @{\hspace{7pt}} >{\raggedright\arraybackslash}X@{}}
+  \textbf{Languages} & Python, Go, SQL, Java, TypeScript, C, Bash \\[1pt]
+  \textbf{Data} & PostgreSQL, MongoDB, MySQL, Redis Streams, Supabase, Pydantic, asyncio, NumPy \\[1pt]
+  \textbf{Cloud \& Infra} & AWS, Kubernetes (EKS), Helm, Docker, Jenkins, GitHub Actions, Prometheus, Grafana \\[1pt]
+  \textbf{Testing \& Tools} & pytest, ruff, pyright, Langfuse, Git, Linux, Claude Code / AI coding tools \\[1pt]
+  \textbf{Certifications} & AWS Certified Solutions Architect -- Associate, AWS Certified Cloud Practitioner \\
+\end{tabularx}
+
+\section{Projects}
+\begin{itemize}
+  \item \textbf{\href{https://github.com/lordphone/jobbing}{jobbing}:} Automated my job search with Claude Code skills and Python scripts: Sonnet sub-agents track new-grad hiring at $\sim$1{,}900 companies, and a validator checks every research file and sends failures back for a rerun; each tailored resume maps every bullet to a fact bank, so no metric is invented.
+  \item \textbf{\href{https://github.com/lordphone/my-av}{my-av}:} Built a PyTorch data pipeline over 33 hours of Comma2k19 driving video (shuffling, temporal windowing, 240$\times$320 frames) and trained a CNN-GRU on it to predict steering and speed from 1s clips on GCP Vertex AI.
+\end{itemize}
+
+\end{document}

@@ -1,0 +1,61 @@
+% Cisco — Software Engineer Compiler I (Full Time) – United States — Job ID 2031593
+\documentclass[11pt, letterpaper]{article}
+\input{../../shared/preamble}
+\setlist*[itemize]{itemsep=2.0pt}
+
+\begin{document}
+
+\header{Mountain View, CA}
+
+\section{Education}
+\edu{Carnegie Mellon University}{M.S.\ in Software Engineering \ $|$ \ GPA: 4.0 / 4.0}{Expected May 2027}{}
+Selected Coursework: Distributed Systems, Foundations of Software Engineering, Large Language Model Systems\\[1pt]
+\edu{University of Wisconsin--Madison}{B.S.\ in Computer Science \& B.S.\ in Computer Engineering \ $|$ \ GPA: 3.72 / 4.0}{May 2024}{}
+Selected Coursework: Operating Systems, Computer Architecture, Algorithms, Software Engineering
+
+\section{Work Experience}
+\role{NewsBreak}{Software Engineering Intern}{May -- August 2026}{Mountain View, CA}
+\begin{itemize}
+  \item Traced missing ad-mediation adapters to the linker dead-stripping static archives whose classes load by name (\texttt{NSClassFromString}); proved the \texttt{-ObjC} fix with a +7.5~MB binary delta and 0 $\to$ 2 adapter symbols.
+  \item Stood up the service on production Kubernetes (AWS EKS) on day 3 with Helm and Jenkins, shipping a two-stage amd64 Docker image after the pymongo C extension crashed with SIGILL on arm64.
+  \item Built the FastAPI and MongoDB backend from its first commit to 89 endpoints and $\sim$1{,}450 offline tests, and added the GitHub Actions gate (ruff, pyright, pytest) after two tests had sat red on main.
+  \item Diagnosed a 5-day silent CronJob outage where one stuck image pull left a job active and blocked every later run; fixed it with paired job and scheduler deadlines.
+  \item Found why Live Activity push-to-start had never worked: iOS silently drops a start push with no \texttt{aps.alert} while APNs still returns HTTP 200; made the sender raise on it.
+  \item Shipped \href{https://apps.apple.com/app/id6762649287}{SportsBreak} to the App Store as the team's primary iOS engineer and sole backend author; the app reached $\sim$6{,}000 installs and 1{,}119 peak daily active users.
+\end{itemize}
+
+\vspace{1pt}
+\role{Haddee Education}{Engineering Lead}{June -- September 2025}{San Diego, CA}
+\begin{itemize}
+  \item Led an 8-intern team through Agile sprints to ship a React, Next.js, FastAPI, and Supabase web app on GCP App Engine; led PR reviews and mentored interns on Git workflows and testing.
+\end{itemize}
+
+\vspace{1pt}
+\role{ZenAI --- MiraclePlus (Formerly YC China) F23}{Full Stack Developer}{September -- December 2023}{Beijing, China}
+\begin{itemize}
+  \item Built an LLM mock-interview web app from 0$\to$1 as the startup's sole engineer in React, Next.js, and Supabase.
+  \item Owned auth, session state, and database interactions; iterated AI scoring and UI from user-testing sessions.
+\end{itemize}
+
+\section{Research Experience}
+\role{Control \& Learning Group --- Carnegie Mellon University}{Graduate Researcher $|$ Advisor: Prof.\ Yorie Nakahira}{February -- June 2026}{}
+\begin{itemize}
+  \item Developed an Online Adaptive Probabilistic Safety Certificate with PhD researchers; outperformed Adaptive MPC in 3-DOF vehicle simulations under environmental uncertainty.
+\end{itemize}
+
+\section{Skills}
+\begin{tabularx}{\textwidth}{@{}l @{\hspace{7pt}} >{\raggedright\arraybackslash}X@{}}
+  \textbf{Languages} & C, Python, Bash, Go, Java, SQL, Swift, TypeScript \\[1pt]
+  \textbf{Tools \& CI} & Linux, Git, GitHub Actions, Jenkins, CI/CD, pytest, Docker, Claude Code / AI coding tools \\[1pt]
+  \textbf{Cloud \& Infra} & AWS, GCP, Kubernetes (EKS), Helm, Prometheus, Grafana \\[1pt]
+  \textbf{Certifications} & AWS Certified Solutions Architect -- Associate, AWS Certified Cloud Practitioner \\
+\end{tabularx}
+
+\section{Projects}
+\begin{itemize}
+  \item \textbf{OS coursework (UW--Madison):} Implemented a pthread-based quicksort in C (recursive partitioning, mutex-protected thread counts, condition-variable completion signaling) and contributed xv6 system-call entry points and a \texttt{clone} wrapper with pointer-argument validation.
+  \item \textbf{\href{https://github.com/lordphone/jobbing}{jobbing}:} Wrote a job-search system run by AI coding agents (Claude Code skills, Python): sub-agents track new-grad hiring at $\sim$1{,}900 companies, and a validator reruns any failing output.
+  \item \textbf{Wisconsin Autonomous:} Integrated wheel-speed encoders with voltage-to-frequency converters on the competition rover and streamed real-time data to the onboard NVIDIA Jetson.
+\end{itemize}
+
+\end{document}

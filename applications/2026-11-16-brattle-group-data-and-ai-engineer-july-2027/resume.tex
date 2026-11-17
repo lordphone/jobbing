@@ -1,0 +1,61 @@
+% The Brattle Group — Data and AI Engineer - July 2027 (San Francisco, CA) — req 562
+\documentclass[11pt, letterpaper]{article}
+\input{../../shared/preamble}
+\setlist*[itemize]{itemsep=0.7pt}
+
+\begin{document}
+
+\header{Mountain View, CA}
+
+\section{Education}
+\edu{Carnegie Mellon University}{M.S.\ in Software Engineering \ $|$ \ GPA: 4.0 / 4.0}{Expected May 2027}{}
+Selected Coursework: Machine Learning, Data Science for Software Engineering, Large Language Model Systems\\[1pt]
+\edu{University of Wisconsin--Madison}{B.S.\ in Computer Science \& B.S.\ in Computer Engineering \ $|$ \ GPA: 3.72 / 4.0}{May 2024}{}
+Selected Coursework: Large Language Models in Practice, Algorithms, Software Engineering
+
+\section{Work Experience}
+\role{NewsBreak}{AI Engineer Intern}{May -- August 2026}{Mountain View, CA}
+\begin{itemize}
+  \item Built a personalized news-alert pipeline (bge embeddings, LLM scoring, LLM duplicate check) and evaluated it in shadow mode on 4{,}100+ production decisions over 11 days; alerts about non-events fell from 34\% to 4\%.
+  \item Hand-graded alerts and found non-events scored like real news, so added an event classification gate; rejected a stricter rule that caught 91\% of non-events but blocked the day's two highest-reach real alerts.
+  \item Developed an LLM search API with RAG over hybrid retrieval (substring, full-text, and vector, fused by RRF) and server-resolved citations; an entity resolver got 20/20 logged queries right that used to return nothing.
+  \item Retired my own corroboration-based detector after 19 hours of production data showed it was 15 hours too slow, keeping corroboration only as offline ground truth.
+  \item Diagnosed a 65\% failure rate in another team's LLM pipeline from Langfuse traces as an unbounded reasoning loop; a binomial model predicted 49--66\% failures, matching the observed rate.
+  \item Grew the Python (FastAPI, MongoDB) backend from its first commit to 89 REST endpoints, with $\sim$1{,}450 offline tests gating every merge in CI.
+\end{itemize}
+
+\vspace{1pt}
+\role{Haddee Education}{Engineering Lead}{June -- September 2025}{San Diego, CA}
+\begin{itemize}
+  \item Designed the database schemas and REST APIs for LangChain LLM features, including resume parsing, improvement suggestions, and AI job matching.
+  \item Led an 8-intern team through Agile sprints to ship a React, Next.js, FastAPI, and Supabase MVP on GCP App Engine; led PR reviews and mentored interns on Git workflows and testing.
+\end{itemize}
+
+\vspace{1pt}
+\role{ZenAI --- MiraclePlus (Formerly YC China) F23}{Full Stack Developer}{September -- December 2023}{Beijing, China}
+\begin{itemize}
+  \item Engineered a VC-backed startup's LLM mock-interview web app from 0$\to$1 as the sole engineer, working with recruiters so the AI scoring categories matched real hiring; three 200--500-person companies signed contracts.
+\end{itemize}
+
+\section{Research Experience}
+\role{Control \& Learning Group --- Carnegie Mellon University}{Graduate Researcher $|$ Advisor: Prof.\ Yorie Nakahira}{February -- June 2026}{}
+\begin{itemize}
+  \item Mapped natural-language instructions to formal safety specs with multi-turn LLMs and implemented Bayesian estimators for real-time road-friction adaptation (LuGre tire models).
+  \item Developed an Online Adaptive Probabilistic Safety Certificate (PSC) with PhD researchers; outperformed Adaptive MPC in 3-DOF vehicle simulations under environmental uncertainty.
+\end{itemize}
+
+\section{Skills}
+\begin{tabularx}{\textwidth}{@{}l @{\hspace{7pt}} >{\raggedright\arraybackslash}X@{}}
+  \textbf{Languages \& Data} & Python, SQL, NumPy, PyTorch, PostgreSQL, MySQL, MongoDB, Java, TypeScript \\[1pt]
+  \textbf{AI \& LLM} & RAG, bge embeddings, hybrid retrieval, LangChain, LLM tool calling / agents, Langfuse \\[1pt]
+  \textbf{Tools \& Cloud} & Git, pytest, Docker, AWS, GCP Vertex AI, Claude Code / AI coding tools \\[1pt]
+  \textbf{Certifications} & AWS Certified Solutions Architect -- Associate, AWS Certified Cloud Practitioner \\
+\end{tabularx}
+
+\section{Projects}
+\begin{itemize}
+  \item \textbf{my-av:} Trained a PyTorch CNN-GRU to predict steering angle and speed from 1s video; built the data pipeline over 33 hours of Comma2k19 footage and trained on local CUDA and GCP Vertex AI.
+  \item \textbf{\href{https://github.com/lordphone/jobbing}{jobbing}:} Automated my job search with Claude Code agent skills and Python scripts, tracking new-grad hiring at $\sim$1{,}900 companies; a validator checks every agent's output file and sends failures back for a rerun.
+\end{itemize}
+
+\end{document}

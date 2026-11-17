@@ -1,0 +1,1 @@
+| 2026-11-16 | Integrated Biosciences | Software Engineer, Robotics | https://job-boards.greenhouse.io/integratedbiosciencesinc/jobs/4507787009 | draft | — | 2026-11-16-integrated-biosciences-software-engineer-robotics | Software Engineering Intern | Redwood City onsite; weak fit (no shipped robot / ROS work); visa sponsorship available; start Jan–Feb 2027 |

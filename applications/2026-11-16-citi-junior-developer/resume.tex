@@ -1,0 +1,58 @@
+% Citi — Junior Developer (Operations Workbench) — 261007699, Mississauga
+\documentclass[11pt, letterpaper]{article}
+\input{../../shared/preamble}
+\setlist*[itemize]{itemsep=0.7pt}
+
+\begin{document}
+
+\header{Toronto, ON}
+
+\section{Education}
+\edu{Carnegie Mellon University}{M.S.\ in Software Engineering \ $|$ \ GPA: 4.0 / 4.0}{Expected May 2027}{}
+Selected Coursework: Distributed Systems, Foundations of Software Engineering, Software Refactoring\\[1pt]
+\edu{University of Wisconsin--Madison}{B.S.\ in Computer Science \& B.S.\ in Computer Engineering \ $|$ \ GPA: 3.72 / 4.0}{May 2024}{}
+Selected Coursework: Software Engineering, Algorithms, Operating Systems
+
+\section{Work Experience}
+\role{NewsBreak}{Software Engineering Intern}{May -- August 2026}{Mountain View, CA}
+\begin{itemize}
+  \item Sole backend author for \href{https://apps.apple.com/app/id6762649287}{SportsBreak} ($\sim$6{,}000 installs): built the Python FastAPI and MongoDB service from its first commit to 89 REST endpoints and 7 Kubernetes CronJobs, deployed as Docker images on AWS EKS, with $\sim$1{,}450 offline tests gating CI.
+  \item Stood up production Kubernetes (Helm, Jenkins) on day 3, caught a stale ArgoCD app that would have wiped Jenkins deploys, and added a ruff, pyright, and pytest CI gate after two tests had sat red on main.
+  \item Moved nine third-party integrations server-side so the iOS app ships zero third-party API credentials, and shipped a Stripe web checkout with a signature-verified, idempotent webhook as the only fulfillment path.
+  \item Debugged another team's LLM workers fed by Redis Streams at a 65\% run-failure rate: found one stalled read could kill a whole async batch, and traced runaway calls in Langfuse to an unbounded reasoning loop.
+  \item Diagnosed a 5-day silent outage of a scheduled Kubernetes job, where one run stuck on a bad image pull made the no-overlap policy skip every later run, and fixed it with paired job and scheduler deadlines.
+  \item Introduced the team's Jira backlog unprompted (145 issues), wrote 34 contract-first API specs, and onboarded the team's second engineer end to end.
+\end{itemize}
+
+\vspace{1pt}
+\role{Haddee Education}{Engineering Lead}{June -- September 2025}{San Diego, CA}
+\begin{itemize}
+  \item Led an 8-intern team through Agile sprints to take a React, Next.js, FastAPI, and Supabase web app from 0$\to$1 and ship it on GCP App Engine.
+  \item Designed the database schemas and REST APIs for LangChain LLM features, including resume parsing, improvement suggestions, and AI job matching.
+  \item Broke down user stories, led PR reviews, and mentored interns on Git workflows, testing protocols, and scalable code practices.
+\end{itemize}
+
+\vspace{1pt}
+\role{ZenAI --- MiraclePlus (Formerly YC China) F23}{Full Stack Developer}{September -- December 2023}{Beijing, China}
+\begin{itemize}
+  \item Engineered a VC-backed startup's LLM mock-interview web app from 0$\to$1 as the sole engineer (React, Next.js, Supabase, PostgreSQL), owning auth, session state, and database interactions.
+  \item Demoed the product and iterated quickly with clients until three 200--500-person companies signed contracts.
+\end{itemize}
+
+\section{Skills}
+\begin{tabularx}{\textwidth}{@{}l @{\hspace{7pt}} >{\raggedright\arraybackslash}X@{}}
+  \textbf{Languages} & Java, TypeScript, JavaScript, Python, SQL, Go \\[1pt]
+  \textbf{Cloud \& DevOps} & Kubernetes (EKS), Docker, Helm, Jenkins, GitHub Actions, ArgoCD, CI/CD, AWS \\[1pt]
+  \textbf{Frameworks \& Data} & React, Next.js, FastAPI, REST APIs, PostgreSQL, MySQL, MongoDB, Redis Streams \\[1pt]
+  \textbf{Practices} & Agile/Scrum, Jira, Git, Unit Testing, pytest \\[1pt]
+  \textbf{Certifications} & AWS Certified Solutions Architect -- Associate, AWS Certified Cloud Practitioner \\
+\end{tabularx}
+
+\section{Projects \& Leadership}
+\begin{itemize}
+  \item \textbf{\href{https://github.com/lordphone/jobbing}{jobbing}:} Automated my job search with Claude Code agent skills and Python scripts, tracking new-grad hiring at $\sim$1{,}900 companies; a validator checks every agent's output file and sends failures back for a rerun.
+  \item \textbf{codingplans:} Building a site that rates LLM coding plans; bought Z.AI, MiniMax, and Kimi plans and tested KV caching, long context, and needle-in-a-haystack to expose degraded caching or heavy quantization.
+  \item \textbf{ECE Leadership \& Engagement Fellow} (CMU, Aug 2026 -- present): Own budgeting, marketing, and outreach for ECE student programs, including company-sponsored hackathons and alumni events.
+\end{itemize}
+
+\end{document}

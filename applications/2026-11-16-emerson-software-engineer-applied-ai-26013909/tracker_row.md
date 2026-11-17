@@ -1,0 +1,1 @@
+| 2026-11-16 | Emerson | Software Engineer - Applied AI | https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26013909 | draft | — | 2026-11-16-emerson-software-engineer-applied-ai-26013909 | AI Engineer Intern | 26013909; Test & Measurement applied AI; Austin hybrid; no pay posted; F-1 incl. OPT and TN "not eligible for hire" |

@@ -1,0 +1,1 @@
+| 2026-11-16 | Pure | iOS / UI Engineer | https://jobs.ashbyhq.com/pureapp/86b9bbba-268a-49d0-8c07-904ee802ceb4 | draft | — | 2026-11-16-pure-ios-ui-engineer | iOS Engineer Intern | Ashby; NYC in-office full-time; $120–250K + equity; Figma / motion / React Native, Expo, Reanimated not in inventory; recent grads 2023–2026 encouraged |

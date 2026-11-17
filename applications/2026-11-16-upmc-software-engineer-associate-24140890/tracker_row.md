@@ -1,0 +1,1 @@
+| 2026-11-16 | UPMC | Software Engineer - Associate | https://careers.upmc.com/job/24140890/software-engineer-associate-remote/ | draft | — | 2026-11-16-upmc-software-engineer-associate-24140890 | Full-Stack Engineer Intern | 24140890; IMS apps in React / C# / SQL Server (no C# in inventory); remote, candidates local to PA; no pay posted; Act 34 clearance |

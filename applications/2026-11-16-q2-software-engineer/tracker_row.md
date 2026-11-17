@@ -1,0 +1,1 @@
+| 2026-11-16 | Q2 | Software Engineer | https://q2ebanking.wd5.myworkdayjobs.com/Q2/job/Austin-TX/Software-Engineer_REQ-12953 | draft | — | 2026-11-16-q2-software-engineer | Full-Stack Engineer Intern | REQ-12953; Austin hybrid, Digital Banking full stack (Vue.js); says it cannot sponsor or take over a visa |

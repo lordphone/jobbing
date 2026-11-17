@@ -1,0 +1,3 @@
+| Date | Company | Role | Link | Status | Outreach | Folder | NB title | Notes |
+|---|---|---|---|---|---|---|---|---|
+| 2026-11-16 | American Express | Campus Undergraduate Full-Time Engineer - 2027 Software Engineer I, Enterprise Technology Services- Toronto, Ontario, Canada | https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016677 | draft | — | 2026-11-16-american-express-software-engineer-i-enterprise-technology-services-toronto | Software Engineering Intern | Oracle 26016677; Toronto hybrid 3 days/week; closes 2026-11-23; "Bachelor's completed by May 2027" (he has one; campus-undergrad program); no visa sponsorship in Canada (he is a citizen) |

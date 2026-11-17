@@ -1,0 +1,62 @@
+% AbbVie — Associate Engineer, Technology II (Integration Services) — R00153547, Irvine, CA
+\documentclass[11pt, letterpaper]{article}
+\input{../../shared/preamble}
+\setlist*[itemize]{itemsep=0.7pt}
+
+\begin{document}
+
+\header{Mountain View, CA}
+
+\section{Education}
+\edu{Carnegie Mellon University}{M.S.\ in Software Engineering \ $|$ \ GPA: 4.0 / 4.0}{Expected May 2027}{}
+Selected Coursework: Distributed Systems, Foundations of Software Engineering, Software Refactoring\\[1pt]
+\edu{University of Wisconsin--Madison}{B.S.\ in Computer Science \& B.S.\ in Computer Engineering \ $|$ \ GPA: 3.72 / 4.0}{May 2024}{}
+Selected Coursework: Software Engineering, Algorithms, Operating Systems
+
+\section{Work Experience}
+\role{NewsBreak}{Backend Engineer Intern}{May -- August 2026}{Mountain View, CA}
+\begin{itemize}
+  \item Built the FastAPI and MongoDB backend for the \href{https://apps.apple.com/app/id6762649287}{SportsBreak} iOS app from its first commit to 89 REST endpoints and 129 Pydantic models, with $\sim$1{,}450 offline tests gating every merge in CI.
+  \item Moved nine third-party integrations (sports data, YouTube, search, LLM and embedding APIs, Apple push) behind the backend so the iOS app ships zero third-party API credentials.
+  \item Shipped a Stripe web-checkout integration whose signature-verified webhook is the only trusted fulfillment path, with idempotent handling that reclaims stale pending orders after 60 seconds.
+  \item Diagnosed a 5-day silent outage of a scheduled push job (a failed image pull left the job stuck, so every later run was skipped) and fixed it with job and scheduler deadlines; set up Prometheus and Grafana monitoring.
+  \item Debugged another team's LLM pipeline: added a model fallback after a provider's HTTP 402 error was swallowed by a bare \texttt{except}, then traced a 65\% failure rate in Langfuse logs to an unbounded reasoning loop.
+  \item Wrote 34 contract-first API specs and $\sim$10{,}000 lines of engineering docs, and started the team's Jira backlog.
+\end{itemize}
+
+\vspace{1pt}
+\role{Haddee Education}{Engineering Lead}{June -- September 2025}{San Diego, CA}
+\begin{itemize}
+  \item Designed the database schemas and REST APIs for LangChain LLM features, including resume parsing, improvement suggestions, and AI job matching.
+  \item Led an 8-intern team through Agile sprints to ship a React, Next.js, FastAPI, and Supabase MVP on GCP App Engine; broke down user stories, led PR reviews, and mentored interns on Git workflows and testing.
+\end{itemize}
+
+\vspace{1pt}
+\role{ZenAI --- MiraclePlus (Formerly YC China) F23}{Full Stack Developer}{September -- December 2023}{Beijing, China}
+\begin{itemize}
+  \item Engineered a VC-backed startup's LLM mock-interview web app from 0$\to$1 as the sole engineer in React, Next.js, and Supabase; owned authentication, session state, and database interactions.
+  \item Worked with recruiters so the AI scoring matched real hiring, and iterated with clients until three 200--500-person companies signed contracts.
+\end{itemize}
+
+\section{Research Experience}
+\role{Control \& Learning Group --- Carnegie Mellon University}{Graduate Researcher $|$ Advisor: Prof.\ Yorie Nakahira}{February -- June 2026}{}
+\begin{itemize}
+  \item Mapped natural-language instructions to formal safety specs with multi-turn LLMs and implemented Bayesian estimators for real-time road-friction adaptation (LuGre tire models).
+\end{itemize}
+
+\section{Skills}
+\begin{tabularx}{\textwidth}{@{}l @{\hspace{7pt}} >{\raggedright\arraybackslash}X@{}}
+  \textbf{Languages} & Python, Java, SQL, JavaScript, TypeScript, Bash \\[1pt]
+  \textbf{APIs \& Data} & REST APIs, FastAPI, Pydantic, Stripe, Redis Streams, PostgreSQL, MySQL, MongoDB \\[1pt]
+  \textbf{Cloud \& Ops} & AWS, GCP, Kubernetes (EKS), Docker, Jenkins, GitHub Actions, Prometheus, Grafana \\[1pt]
+  \textbf{Practices} & Unit Testing, pytest, Git, Agile/Scrum, Jira, CI/CD \\[1pt]
+  \textbf{Certifications} & AWS Certified Solutions Architect -- Associate, AWS Certified Cloud Practitioner \\
+\end{tabularx}
+
+\section{Projects}
+\begin{itemize}
+  \item \textbf{\href{https://github.com/lordphone/jobbing}{jobbing}:} Automated my job search with Claude Code agent skills and Python scripts, tracking new-grad hiring at $\sim$1{,}900 companies; a validator checks every agent's output file and sends failures back for a rerun.
+  \item \textbf{Wisconsin Autonomous:} Integrated wheel-speed encoders with voltage-to-frequency converters on the competition rover and streamed real-time data to the onboard NVIDIA Jetson.
+\end{itemize}
+
+\end{document}
