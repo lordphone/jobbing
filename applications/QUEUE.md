@@ -2,14 +2,16 @@
 
 Rewritten by `.agents/skills/apply-batch/scripts/queue.py`. Edit queue.json through the script, not by hand.
 
-Submitted 11 · Running 0 · Needs you 15 · Ready 15 · To build 1 · Skipped 18
+Submitted 14 · Running 0 · Needs you 17 · Ready 10 · To build 1 · Skipped 18
 
-## Needs you (4)
+## Needs you (6)
 
 - **American Express** — Campus Undergraduate Full-Time Engineer - 2027 Software Engineer I, Enterprise Technology Services- Toronto, Ontario, Canada (closes 2026-11-23): he types the Oracle email code and clicks VERIFY · Chrome tab "Campus Undergraduate Full-Time Engineer - 2027 Software Engineer I ... - American Express Careers" · oracle · [posting](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016677)
 - **H2O.ai** — Software Engineer: written question + reCAPTCHA, then Submit · Chrome tab "Software Engineer - h2o.ai - Career Page (Austin)" · other · [posting](https://h2oai.applytojob.com/apply/8EzSCyZJDw/Software-Engineer)
 - **H2O.ai** — Software Engineer: written question + reCAPTCHA, then Submit · Chrome tab "Software Engineer - h2o.ai - Career Page (Seattle)" · other · [posting](https://h2oai.applytojob.com/apply/n5X2LVJYN1/Software-Engineer)
 - **Fortinet** — Early Careers: Embedded Software Engineer: he types the Oracle email code and clicks VERIFY · Chrome tab "Early Careers: Embedded Software Engineer - Candidate Experience site Careers" · oracle · [posting](https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/24969)
+- **Fortinet** — Early Careers: Software Engineer: he types the Oracle email code and clicks VERIFY · Chrome tab "Early Careers: Software Engineer - Candidate Experience site Careers" · oracle · [posting](https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/24960)
+- **Canonical** — Graduate Software Engineer, Open Source and Linux, Canonical Ubuntu: degree-year screen answered No; he decides; 2 HS dropdowns + 4 written answers · Chrome tab "Job Application for Graduate Software Engineer, Open Source and Linux, Canonical Ubuntu at Canonical" · greenhouse · [posting](https://job-boards.greenhouse.io/canonical/jobs/8379825)
 
 ## Sign in first (11)
 
@@ -27,13 +29,8 @@ Open the posting in Chrome, sign in or create the account, leave the tab open, a
 - **Morningstar / PitchBook (Morningstar)** — Software Engineer -Data Processing Backend: confirmed: Workday Create Account / Sign In · Chrome tab "Create Account - Morningstar" · workday · [posting](https://morningstar.wd5.myworkdayjobs.com/Morningstar/job/Toronto/Software-Engineer--Data-Processing-Backend_REQ-059027)
 - **Visa** — SW Engineer, Oracle ERP (Junior level) (closes at least 2026-11-20): same Visa Workday account as #22 · workday · [posting](https://visa.wd5.myworkdayjobs.com/Visa/job/US---Austin-TX/SW-Engineer--Oracle-ERP_REF089448W)
 
-## Ready to apply (15)
+## Ready to apply (10)
 
-- **Fortinet** — Early Careers: Software Engineer: Oracle: email + emailed code, no account
-- **Esri** — Software Development Engineer in Test I (SDET) - ArcGIS Enterprise
-- **Canonical** — Graduate Software Engineer, Open Source and Linux, Canonical Ubuntu
-- **DataVisor** — Infrastructure Engineer, Junior / New Grad (Toronto)
-- **PointClickCare** — Software Engineer
 - **Integrated Biosciences** — Software Engineer, Robotics
 - **Pure** — iOS / UI Engineer
 - **Foundation Health** — Software Engineer
@@ -49,7 +46,7 @@ Open the posting in Chrome, sign in or create the account, leave the tab open, a
 
 - **Siemens** — AI Agentic Software Engineer: JD not fetchable without a browser; read it in Chrome then build
 
-## Submitted (11)
+## Submitted (14)
 
 - **Cisco** — Software Engineer Compiler I (Full Time) – United States (closes 2026-11-17)
 - **Dexcom** — SW Development Engineer 1 (closes 2026-11-17)
@@ -61,6 +58,9 @@ Open the posting in Chrome, sign in or create the account, leave the tab open, a
 - **Twitch** — Software Engineer I, Payments
 - **Twilio / Twilio Segment** — Software Engineer, Platform Access (L2)
 - **Captions** — Software Engineer, iOS
+- **Esri** — Software Development Engineer in Test I (SDET) - ArcGIS Enterprise
+- **DataVisor** — Infrastructure Engineer, Junior / New Grad (Toronto)
+- **PointClickCare** — Software Engineer
 - **Highmark Health** — Associate Software Engineer
 
 ## Skipped (18)
