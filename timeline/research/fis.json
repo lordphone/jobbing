@@ -1,43 +1,40 @@
 {
  "company": "FIS",
  "tier": 5,
- "checked": "2026-11-17",
  "status": "open",
  "postings": [
   {
    "title": "Mainframe Software Engineer I, COBOL",
-   "url": "https://fis.wd5.myworkdayjobs.com/searchjobs/job/US-GA-ATL-201-STE-900/Mainframe-Software-Engineer-I--COBOL_JR0309079",
-   "location": "Atlanta, GA; Milwaukee, WI; Jacksonville, FL",
+   "url": "https://fis.wd5.myworkdayjobs.com/searchjobs/job/US-GA-CMH-ONE-RIVERFRONT/Mainframe-Software-Engineer-I--COBOL_JR0309079",
+   "location": "Columbus, GA; Atlanta, GA; Jacksonville, FL; Milwaukee, WI",
    "opened": "on or before 2026-09-14",
-   "date_source": "workday startDate",
+   "date_source": "workday startDate (earlier file); board now shows startDate 2026-11-19",
    "deadline": null,
    "grad_window": null,
    "live_verified": "api",
    "level": "new-grad title",
    "level_basis": "Software Engineer I title; '(1 - 3 years experience) IBM z/OS Mainframe Knowledge'",
    "no_sponsorship": true
-  },
-  {
-   "title": "Mainframe Software Engineer I",
-   "url": "https://fis.wd5.myworkdayjobs.com/searchjobs/job/US-GA-CMH-ONE-RIVERFRONT/Mainframe-Software-Engineer-I_JR0310604-1",
-   "location": "Columbus, GA",
-   "opened": "2026-11-10",
-   "date_source": "workday startDate",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "new-grad title",
-   "level_basis": "Software Engineer I title; 'Typically Minimum 0-2+ Years Relevant Exp'",
-   "no_sponsorship": true
   }
  ],
- "dropped": [],
+ "dropped": [
+  {
+   "url": "https://fis.wd5.myworkdayjobs.com/searchjobs/job/US-GA-CMH-ONE-RIVERFRONT/Mainframe-Software-Engineer-I_JR0310604-1",
+   "reason": "gone: jobs.py detail says CLOSED (Workday took it down) and it is not on the board"
+  },
+  {
+   "url": "https://fis.wd5.myworkdayjobs.com/searchjobs/job/US-GA-ATL-201-STE-900/Mainframe-Software-Engineer-I--COBOL_JR0309079",
+   "reason": "reposted: same req JR0309079, board now lists it under https://fis.wd5.myworkdayjobs.com/searchjobs/job/US-GA-CMH-ONE-RIVERFRONT/Mainframe-Software-Engineer-I--COBOL_JR0309079 (kept as the posting)"
+  }
+ ],
  "last_cycle_opened": "2025-10-23",
  "last_cycle_basis": "tracker first seen 2025-10-23 (jobs.py history)",
  "excluded_reason": null,
  "no_sponsorship": false,
  "jobs_page": "https://fis.wd5.myworkdayjobs.com/searchjobs",
  "jobs_spec": "wd:fis/wd5/searchjobs",
- "evidence": "Workday CXS searches (software engineer 107, mainframe 16) read 2026-11-17: Mainframe SWE I (Columbus GA) fetched live via cxs with Apply, Mainframe SWE I COBOL (Atlanta, Milwaukee, Jacksonville) still listed in the mainframe search results; both no sponsorship. Platform Governance & Risk SWE and others not entry-labeled, left out.",
- "confidence": "high"
+ "evidence": "Workday full board (120) read 2026-11-20: Mainframe SWE I COBOL (JR0309079, 4 US cities) live, says sponsorship not available. The Columbus-only Mainframe SWE I (JR0310604-1) is CLOSED. Other engineering roles are India or senior/lead. Re-screened 2026-11-20; US unlabeled roles (AI/ML Engineers, Platform Governance, Data Engineer, Jacksonville/Atlanta) show no entry-level signal, left out.",
+ "confidence": "high",
+ "checked": "2026-11-20",
+ "jobs_spec_basis": null
 }

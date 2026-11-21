@@ -1,21 +1,21 @@
 {
-  "company": "GSK",
-  "tier": 5,
-  "status": "closed",
-  "postings": [],
-  "dropped": [
-    {
-      "url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/Cambridge-300-Technology-Square/Engineer-I---Forward-Deployed-Engineer_450885",
-      "reason": "gone: not on the Workday board (800 listed) and its page returns not found, earlier browser read showed page does not exist"
-    }
-  ],
-  "last_cycle_opened": null,
-  "last_cycle_basis": "no SWE new-grad posting found; tracker history none",
-  "excluded_reason": null,
-  "no_sponsorship": false,
-  "jobs_page": "https://gsk.wd5.myworkdayjobs.com/GSKCareers",
-  "jobs_spec": "wd:gsk/wd5/GSKCareers",
-  "evidence": "Workday board (800 read via API 2026-11-16): Engineer I FDE (450885) still gone, so closed. Engineer II FDE 450884 requires 3+ yrs. Only US software-like role is AI/ML Engineer 450418 (SF/Seattle, 2026-11-09), no years but wants an accomplished engineer with shipping record, left out as unclear. Site FDE needs 6+ yrs. US 2027 graduate programs are quality and manufacturing.",
-  "confidence": "medium",
-  "checked": "2026-11-16"
+ "company": "GSK",
+ "tier": 5,
+ "status": "closed",
+ "postings": [],
+ "dropped": [
+  {
+   "url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/Cambridge-300-Technology-Square/Engineer-I---Forward-Deployed-Engineer_450885",
+   "reason": "gone: not on the Workday board (842 listed) and its page returns not found"
+  }
+ ],
+ "last_cycle_opened": null,
+ "last_cycle_basis": "no SWE new-grad posting found; tracker history none",
+ "excluded_reason": null,
+ "no_sponsorship": false,
+ "jobs_page": "https://gsk.wd5.myworkdayjobs.com/GSKCareers",
+ "jobs_spec": "wd:gsk/wd5/GSKCareers",
+ "evidence": "Workday board (842, full) read 2026-11-17: Engineer I FDE 450885 still gone, so closed. Engineer II FDE 450884 requires 3+ yrs; Site FDE 6+ yrs. Only US software-like role is AI/ML Engineer 450418 (SF/Seattle, 2026-11-09), no years, left out as unclear. Bengaluru Engineer I roles are India. US 2027 programs are quality and manufacturing.",
+ "confidence": "medium",
+ "checked": "2026-11-17"
 }

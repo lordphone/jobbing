@@ -1,7 +1,7 @@
 {
   "company": "Safe Superintelligence (SSI)",
   "tier": 1,
-  "checked": "2026-11-16",
+  "checked": "2026-11-17",
   "status": "no_program_found",
   "postings": [],
   "dropped": [],
@@ -12,6 +12,6 @@
   "jobs_page": "https://jobs.ashbyhq.com/ssi",
   "jobs_spec": "ashby:ssi",
   "jobs_spec_basis": "ssi.inc Apply link goes to jobs.ashbyhq.com/ssi; API returns 0 jobs, board kept",
-  "evidence": "2026-11-16: Ashby API still lists 0 jobs. The unlisted Member of Technical Staff posting is a shell with no description and is not counted. No entry-level SWE found.",
+  "evidence": "2026-11-17: Ashby posting API still returns 0 jobs ({\"jobs\":[]}). The earlier unlisted Member of Technical Staff posting was a shell with no description and is not counted. No entry-level SWE found.",
   "confidence": "medium"
 }

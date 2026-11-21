@@ -1,0 +1,1 @@
+| 2026-11-20 | Corgi | Full Stack Engineer - New Product Line | https://corgi.com/careers/full-stack-engineer-new-product-line-tjhf2u | draft | — | 2026-11-20-corgi-full-stack-engineer-new-product-line | Full-Stack Engineer Intern | NYC on-site, travel; $100–160K; form asks US work auth + sponsorship |

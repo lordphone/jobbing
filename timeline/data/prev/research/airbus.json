@@ -7,11 +7,11 @@
  "jobs_page": "https://ag.wd3.myworkdayjobs.com/Airbus",
  "jobs_spec": "wd:ag/wd3/Airbus",
  "jobs_spec_basis": "careers page Apply links go to ag.wd3 Workday Airbus site; board lists and loads",
- "evidence": "Workday board (2000) read 2026-11-16 via Workday JSON API (jobs.py board got no response). The US software role counted 2026-11-11, UAS Embedded Software Engineer Bingen WA, is no longer listed. Remaining US and Canada rows are aircraft, MAP, HR AI or Mirabel digital leaders; software roles are Europe only.",
- "confidence": "medium",
+ "evidence": "Workday cxs API 2026-11-17 (software 599, graduate 414, engineer 1878 hits): US rows are Mobile AL aircraft/cabin/manufacturing engineers; software roles Europe only. Bingen UAS role stays gone.",
+ "confidence": "high",
  "postings": [],
  "dropped": [],
  "no_sponsorship": false,
  "excluded_reason": null,
- "checked": "2026-11-16"
+ "checked": "2026-11-17"
 }

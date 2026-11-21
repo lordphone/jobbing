@@ -1,39 +1,13 @@
 {
   "company": "IBM",
   "tier": 4,
-  "checked": "2026-11-17",
+  "checked": "2026-11-20",
   "status": "open",
   "postings": [
-    {
-      "title": "SW Developer | AI Center of Excellence - Austin, TX - 2027",
-      "url": "https://careers.ibm.com/careers/JobDetail?jobId=131165",
-      "location": "Austin, TX",
-      "opened": "2026-09-01",
-      "date_source": "page datePosted",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "browser",
-      "level": "new-grad title",
-      "level_basis": null,
-      "no_sponsorship": true
-    },
     {
       "title": "Associate Application Developer Oracle - 2027",
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=128773",
       "location": "Baton Rouge, LA",
-      "opened": "2026-08-14",
-      "date_source": "page datePosted",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "browser",
-      "level": "new-grad title",
-      "level_basis": null,
-      "no_sponsorship": true
-    },
-    {
-      "title": "Associate Developer \u2013 Adobe 2027",
-      "url": "https://careers.ibm.com/careers/JobDetail?jobId=128778",
-      "location": "San Francisco, CA",
       "opened": "2026-08-14",
       "date_source": "page datePosted",
       "deadline": null,
@@ -59,19 +33,6 @@
     {
       "title": "Associate Application Developer Salesforce -2027",
       "url": "https://careers.ibm.com/careers/JobDetail?jobId=128812",
-      "location": "Baton Rouge, LA",
-      "opened": "2026-08-13",
-      "date_source": "page datePosted",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "browser",
-      "level": "new-grad title",
-      "level_basis": null,
-      "no_sponsorship": true
-    },
-    {
-      "title": "Associate Application Developer - Azure and Microsoft - 2027",
-      "url": "https://careers.ibm.com/careers/JobDetail?jobId=128732",
       "location": "Baton Rouge, LA",
       "opened": "2026-08-13",
       "date_source": "page datePosted",
@@ -120,15 +81,41 @@
       "level": "new-grad title",
       "level_basis": "IBM board labels Position type \"Entry Level\"",
       "no_sponsorship": false
+    },
+    {
+      "title": "Entry Level Supply Chain Software Developer",
+      "url": "https://careers.ibm.com/careers/JobDetail?jobId=145319",
+      "location": "Research Triangle Park, NC; Durham, NC",
+      "opened": "2026-11-19",
+      "date_source": "page JSON-LD datePosted",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "browser",
+      "level": "new-grad title",
+      "level_basis": "IBM job level label 'Entry Level'; title 'Entry Level Supply Chain Software Developer'",
+      "no_sponsorship": false
     }
   ],
-  "dropped": [],
+  "dropped": [
+    {
+      "url": "https://careers.ibm.com/careers/JobDetail?jobId=131165",
+      "reason": "gone: careers.ibm.com JobDetail redirects to /en_US/closedjob (browser 2026-11-20)"
+    },
+    {
+      "url": "https://careers.ibm.com/careers/JobDetail?jobId=128778",
+      "reason": "gone: careers.ibm.com JobDetail redirects to /en_US/closedjob (browser 2026-11-20)"
+    },
+    {
+      "url": "https://careers.ibm.com/careers/JobDetail?jobId=128732",
+      "reason": "gone: careers.ibm.com JobDetail redirects to /en_US/closedjob (browser 2026-11-20)"
+    }
+  ],
   "last_cycle_opened": "2025-09-02",
   "last_cycle_basis": "tracker first-seen 'Software Developer' (Sandy Springs, GA; Poughkeepsie, NY; Lowell, MA), https://ibmglobal.avature.net/en_US/careers/JobDetail?jobId=56285",
   "excluded_reason": null,
   "no_sponsorship": true,
   "jobs_page": "https://careers.ibm.com",
   "jobs_spec": null,
-  "evidence": "Browser 2026-11-17: all 9 saved developer postings reload on careers.ibm.com with full descriptions (Entry Level / 2027 titles); earlier run found 130872 Poughkeepsie closed. Earlier 2027 search showed only internships beyond these. Kept all.",
+  "evidence": "Browser 2026-11-20 on careers.ibm.com: 6 saved developer postings still load with Apply now; 131165, 128778, 128732 redirect to closedjob. Keyword searches found one new Entry Level Supply Chain Software Developer (145319, posted 2026-11-19). Hardware, QA and non-US entry roles not counted.",
   "confidence": "high"
 }

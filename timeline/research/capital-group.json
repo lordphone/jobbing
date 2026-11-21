@@ -1,7 +1,7 @@
 {
  "company": "Capital Group",
  "tier": 5,
- "checked": "2026-11-17",
+ "checked": "2026-11-20",
  "status": "no_program_found",
  "postings": [],
  "dropped": [],
@@ -11,7 +11,7 @@
  "no_sponsorship": false,
  "jobs_page": "https://capgroup.wd1.myworkdayjobs.com/capitalgroupcareers",
  "jobs_spec": "wd:capgroup/wd1/capitalgroupcareers",
- "jobs_spec_basis": "jobs.py board gets no response; Workday cxs API read directly with curl works",
- "evidence": "Workday cxs API (searches: software, engineer, developer, graduate, early career, AI, data) read 2026-11-17: US tech roles are Platform/Infosec/Digital Workplace Engineer III/IV, AI Engineer Lead, Senior ML Engineer, AI Scientist; SDE II/III are London. Global Technology Summer Associate (2027) is an internship. No entry SWE.",
- "confidence": "medium"
+ "jobs_spec_basis": "saved board unflagged; confirmed via API",
+ "evidence": "2026-11-20 Workday board (40, full) read: US tech roles are Platform/Infosec Engineer III/Lead, AI Engineer Lead, Senior ML Engineer, AI Scientist IV; no entry-level SWE or early-career program.",
+ "confidence": "high"
 }

@@ -1,43 +1,35 @@
 {
-  "company": "Best Buy",
-  "tier": 5,
-  "status": "open",
-  "last_cycle_opened": null,
-  "last_cycle_basis": "none found; no tracker history",
-  "jobs_page": "https://jobs.bestbuy.com/bby?id=all_jobs&spa=1",
-  "jobs_spec": null,
-  "evidence": "Browser 2026-11-17: Engineer I - Vendor Funds (11-Nov) and Engineer I - Analytics Capture Platform (16-Nov) pages both live with Apply Now; kept. Keyword search results did not render today, so earlier 7-result read stands: rest Senior/Staff/Principal. Not a campus program.",
-  "confidence": "medium",
-  "checked": "2026-11-17",
-  "dropped": [],
-  "postings": [
-    {
-      "title": "Engineer I - Vendor Funds",
-      "url": "https://jobs.bestbuy.com/bby?id=job_details&req_id=1052425BR",
-      "location": "Richfield, MN",
-      "opened": "2026-11-11",
-      "date_source": "page text",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "browser",
-      "level": "new-grad title",
-      "level_basis": "Title 'Engineer I'; basic qualifications 1+ yrs with bachelor's",
-      "no_sponsorship": false
-    },
-    {
-      "title": "Engineer I - Analytics Capture Platform Team",
-      "url": "https://jobs.bestbuy.com/bby?id=job_details&req_id=1055836BR",
-      "location": "Saint Paul, MN (hybrid, on site at Richfield, MN)",
-      "opened": "2026-11-16",
-      "date_source": "page text",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "browser",
-      "level": "new-grad title",
-      "level_basis": "Title 'Engineer I'; basic qualifications 1 year of relevant experience with a bachelor's or coding bootcamp",
-      "no_sponsorship": true
-    }
-  ],
-  "no_sponsorship": false,
-  "excluded_reason": null
+ "company": "Best Buy",
+ "tier": 5,
+ "status": "open",
+ "last_cycle_opened": null,
+ "last_cycle_basis": "none found; no tracker history",
+ "jobs_page": "https://jobs.bestbuy.com/bby?id=all_jobs&spa=1",
+ "jobs_spec": null,
+ "evidence": "Browser 2026-11-20: Engineer I - Analytics Capture Platform Team (16-Nov) page live with Apply Now, 1 yr experience, hybrid MN, no sponsorship; kept. Engineer I - Vendor Funds now expired. 'Engineer I' search (19 results) shows no other entry engineer; 'Software' search did not render. Rest Senior/Staff/Principal.",
+ "confidence": "medium",
+ "checked": "2026-11-20",
+ "dropped": [
+  {
+   "url": "https://jobs.bestbuy.com/bby?id=job_details&req_id=1052425BR",
+   "reason": "gone: page says 'The job posting you are looking for has expired or the position has already been filled'"
+  }
+ ],
+ "postings": [
+  {
+   "title": "Engineer I - Analytics Capture Platform Team",
+   "url": "https://jobs.bestbuy.com/bby?id=job_details&req_id=1055836BR",
+   "location": "Saint Paul, MN (hybrid, on site at Richfield, MN)",
+   "opened": "2026-11-16",
+   "date_source": "page text",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "browser",
+   "level": "new-grad title",
+   "level_basis": "Title 'Engineer I'; basic qualifications 1 year of relevant experience with a bachelor's or coding bootcamp",
+   "no_sponsorship": true
+  }
+ ],
+ "no_sponsorship": false,
+ "excluded_reason": null
 }

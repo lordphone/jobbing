@@ -1,7 +1,7 @@
 {
  "company": "Citi",
  "tier": 5,
- "checked": "2026-11-17",
+ "checked": "2026-11-20",
  "status": "open",
  "postings": [
   {
@@ -11,20 +11,7 @@
    "opened": "2026-10-23",
    "date_source": "workday startDate",
    "deadline": null,
-   "grad_window": "Dec 2026 \u2013 Jun 2027",
-   "live_verified": "api",
-   "level": "new-grad title",
-   "level_basis": "Full-Time Analyst 2027 program; 'Graduation between Dec 2026 and June 2027'",
-   "no_sponsorship": true
-  },
-  {
-   "title": "Technology, Application Development, Full-Time Analyst, Jacksonville - USA, 2027",
-   "url": "https://citi.wd5.myworkdayjobs.com/2/job/Jacksonville-Florida-United-States/Technology--Application-Development--Full-Time-Analyst--Jacksonville---USA--2027_261004412",
-   "location": "Jacksonville, FL",
-   "opened": "2026-10-23",
-   "date_source": "workday startDate",
-   "deadline": null,
-   "grad_window": "Dec 2026 \u2013 Jun 2027",
+   "grad_window": "Dec 2026 – Jun 2027",
    "live_verified": "api",
    "level": "new-grad title",
    "level_basis": "Full-Time Analyst 2027 program; 'Graduation between Dec 2026 and June 2027'",
@@ -37,7 +24,7 @@
    "opened": "2026-10-23",
    "date_source": "workday startDate",
    "deadline": null,
-   "grad_window": "Dec 2026 \u2013 Jun 2027",
+   "grad_window": "Dec 2026 – Jun 2027",
    "live_verified": "api",
    "level": "new-grad title",
    "level_basis": "Full-Time Analyst 2027 program; 'Graduation between Dec 2026 and June 2027'",
@@ -50,24 +37,11 @@
    "opened": "2026-10-23",
    "date_source": "workday startDate",
    "deadline": null,
-   "grad_window": "Dec 2026 \u2013 Jun 2027",
+   "grad_window": "Dec 2026 – Jun 2027",
    "live_verified": "api",
    "level": "new-grad title",
    "level_basis": "Full-Time Analyst 2027 program; 'Graduation between Dec 2026 and June 2027'",
    "no_sponsorship": true
-  },
-  {
-   "title": "Technology, Application Development, Full Time Analyst, Mississauga, Canada, 2027",
-   "url": "https://citi.wd5.myworkdayjobs.com/2/job/Mississauga-Ontario-Canada/Technology--Application-Development--Full-Time-Analyst--Mississauga--Canada--2027_261003395",
-   "location": "Mississauga, ON, Canada (Greater Toronto Area)",
-   "opened": "2026-10-23",
-   "date_source": "workday startDate",
-   "deadline": null,
-   "grad_window": "Dec 2026 \u2013 Jun 2027",
-   "live_verified": "api",
-   "level": "new-grad title",
-   "level_basis": "Full-Time Analyst 2027 program; 'Graduation between Dec 2026 and June 2027'",
-   "no_sponsorship": false
   },
   {
    "title": "Junior Developer",
@@ -83,7 +57,16 @@
    "no_sponsorship": false
   }
  ],
- "dropped": [],
+ "dropped": [
+  {
+   "url": "https://citi.wd5.myworkdayjobs.com/2/job/Jacksonville-Florida-United-States/Technology--Application-Development--Full-Time-Analyst--Jacksonville---USA--2027_261004412",
+   "reason": "gone: Workday API marks it no longer taking applications"
+  },
+  {
+   "url": "https://citi.wd5.myworkdayjobs.com/2/job/Mississauga-Ontario-Canada/Technology--Application-Development--Full-Time-Analyst--Mississauga--Canada--2027_261003395",
+   "reason": "gone: Workday API marks it no longer taking applications"
+  }
+ ],
  "last_cycle_opened": "2025-11-30",
  "last_cycle_basis": "tracker history: Technology - Application Development Full Time Analyst postings first seen 2025-11-30 (Jacksonville/Tampa)",
  "excluded_reason": null,
@@ -91,6 +74,6 @@
  "jobs_page": "https://citi.wd5.myworkdayjobs.com/2",
  "jobs_spec": "wd:citi/wd5/2",
  "jobs_spec_basis": "saved board confirmed; careers links go there; jobs.py had network errors so queried Workday cxs API directly",
- "evidence": "2026-11-17 Workday CXS search in browser: five 2027 Technology Application Development Full-Time Analyst postings (NY/NJ, Jacksonville, Irving, Tampa, Mississauga) and Junior Developer Mississauga all listed live. Production Support and Cyber Security analyst roles not counted. Junior Application Developer Tampa still gone.",
+ "evidence": "2026-11-20 Workday board (140) read plus detail on each 2027 Full-Time Analyst req: NY/NJ, Irving, Tampa and Junior Developer Mississauga live; Jacksonville and Mississauga analyst reqs now CLOSED. Summer Analyst 2027 postings are internships, not counted.",
  "confidence": "high"
 }

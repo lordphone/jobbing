@@ -2,22 +2,13 @@
  "company": "Thoughtworks",
  "tier": 5,
  "status": "open",
- "dropped": [
-  {
-   "url": "https://www.thoughtworks.com/careers/jobs/8333235?gh_jid=8333235",
-   "reason": "gone: Greenhouse API returns 404; Toronto grad role now on Ashby board"
-  },
-  {
-   "url": "https://www.thoughtworks.com/careers/jobs/8333236?gh_jid=8333236",
-   "reason": "gone: Greenhouse API returns 404, not on the board"
-  }
- ],
+ "dropped": [],
  "last_cycle_opened": "2025-11-14",
  "last_cycle_basis": "tracker first seen: Consultant Graduate Developer, Chicago IL (also Graduate Developer, Toronto); repeats Feb, Mar, Apr, Jul 2026",
  "jobs_page": "https://www.thoughtworks.com/en-us/careers/jobs",
  "jobs_spec": "ashby:thoughtworks",
- "jobs_spec_basis": "company Ashby board jobs.ashbyhq.com/thoughtworks lists Toronto grad role; careers page still shows Greenhouse list",
- "evidence": "Thoughtworks Ashby board (69, full) lists Associate (Graduate) Developer, Toronto, published 2026-10-29, live via API; same date as Toronto role that 404s on Greenhouse (likely migrated). Careers page still lists Greenhouse (36), where grad roles are non-US. Chicago new-grad not found.",
+ "jobs_spec_basis": "company Ashby board lists Toronto grad role; careers page still shows Greenhouse list",
+ "evidence": "Thoughtworks Ashby board (39, full) read 2026-11-20 lists Associate (Graduate) Developer, Toronto, published 2026-10-29, live via API. Other grad role is Porto Alegre; developer roles are Asia. Chicago new-grad not found.",
  "confidence": "medium",
  "postings": [
   {
@@ -36,5 +27,5 @@
  ],
  "no_sponsorship": false,
  "excluded_reason": null,
- "checked": "2026-11-17"
+ "checked": "2026-11-20"
 }

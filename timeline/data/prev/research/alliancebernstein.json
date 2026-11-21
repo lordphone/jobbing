@@ -1,35 +1,35 @@
 {
-  "company": "AllianceBernstein",
-  "tier": 5,
-  "status": "open",
-  "postings": [
-    {
-      "title": "Software Developer",
-      "url": "https://abglobal.wd1.myworkdayjobs.com/alliancebernsteincareers/job/Nashville-Tennessee/Developer_R0019142-2",
-      "location": "Nashville, TN",
-      "opened": "on or before 2026-06-19",
-      "date_source": "workday startDate",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "unlabeled",
-      "level_basis": "Qualifications: 'Recent graduates accepted; 2+ years of professional experience is a strong plus'",
-      "no_sponsorship": false
-    }
-  ],
-  "dropped": [
-    {
-      "url": "https://abglobal.wd1.myworkdayjobs.com/abcampuscareers/job/Nashville-Tennessee/Programmer-Analyst_R0019310-4",
-      "reason": "gone: jobs.py detail says CLOSED (Workday canApply=false), absent from campus board"
-    }
-  ],
-  "last_cycle_opened": "2025-09-16",
-  "last_cycle_basis": "tracker 'Software Development Associate' Nashville first seen 2025-09-16",
-  "excluded_reason": null,
-  "no_sponsorship": false,
-  "jobs_page": "https://abglobal.wd1.myworkdayjobs.com/abcampuscareers",
-  "jobs_spec": "wd:abglobal/wd1/abcampuscareers",
-  "evidence": "Workday campus (15) and main (88) boards read 2026-11-12. Software Developer (recent graduates accepted) live via API, counted. Campus Programmer/Analyst now CLOSED per API, dropped. Main Programmer Analyst asks 3+ yrs, left out; AI roles need ML experience or are senior/India.",
-  "confidence": "medium",
-  "checked": "2026-11-12"
+ "company": "AllianceBernstein",
+ "tier": 5,
+ "checked": "2026-11-17",
+ "status": "open",
+ "postings": [
+  {
+   "title": "Software Developer",
+   "url": "https://abglobal.wd1.myworkdayjobs.com/alliancebernsteincareers/job/Nashville-Tennessee/Developer_R0019142-2",
+   "location": "Nashville, TN",
+   "opened": "on or before 2026-06-19",
+   "date_source": "workday startDate",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "browser",
+   "level": "unlabeled",
+   "level_basis": "Qualifications: 'Recent graduates accepted; 2+ years of professional experience is a strong plus'",
+   "no_sponsorship": false
+  }
+ ],
+ "dropped": [
+  {
+   "url": "https://abglobal.wd1.myworkdayjobs.com/abcampuscareers/job/Nashville-Tennessee/Programmer-Analyst_R0019310-4",
+   "reason": "gone: closed per Workday canApply=false on 2026-11-12 and absent from campus board"
+  }
+ ],
+ "last_cycle_opened": "2025-09-16",
+ "last_cycle_basis": "tracker 'Software Development Associate' Nashville first seen 2025-09-16",
+ "excluded_reason": null,
+ "no_sponsorship": false,
+ "jobs_page": "https://abglobal.wd1.myworkdayjobs.com/abcampuscareers",
+ "jobs_spec": "wd:abglobal/wd1/abcampuscareers",
+ "evidence": "Workday campus (14) and main (90) boards read in browser 2026-11-17. Software Developer (recent graduates accepted) Nashville still listed with canApply true, counted. Campus Programmer/Analyst closed earlier. Main Programmer Analyst asks 3+ yrs, left out; AI roles need ML experience, are senior or India.",
+ "confidence": "medium"
 }

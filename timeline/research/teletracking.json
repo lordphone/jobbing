@@ -1,7 +1,6 @@
 {
  "company": "TeleTracking",
  "tier": 5,
- "checked": "2026-11-16",
  "status": "open",
  "postings": [
   {
@@ -21,15 +20,16 @@
  "dropped": [
   {
    "url": "https://job-boards.greenhouse.io/teletrackingtechnologiesinc/jobs/5397299008",
-   "reason": "gone: API 404 Job not found, not in board list, page redirects to board listing"
+   "reason": "gone: detail API says NOT ON THE BOARD, not in board list; earlier run saw 404 and redirect to the board listing"
   }
  ],
  "last_cycle_opened": "2025-09-18",
  "last_cycle_basis": "tracker first seen: Software Engineer I (2025-09-18)",
- "excluded_reason": null,
- "no_sponsorship": false,
  "jobs_page": "https://job-boards.greenhouse.io/teletrackingtechnologiesinc",
  "jobs_spec": "gh:teletrackingtechnologiesinc",
- "evidence": "2026-11-16 Greenhouse full board (16) read; Software Engineer I (5425154008, Pittsburgh, 0-2 yrs, no employment-based visa sponsorship) live via detail API. Second SWE I 5397299008 is still not on the board. FDE (5+ yrs) not entry-level.",
- "confidence": "high"
+ "evidence": "2026-11-20 Greenhouse full board (14) read; Software Engineer I (5425154008, Pittsburgh, 0-2 yrs, no employment-based visa sponsorship) live via detail API. Other SWE I 5397299008 not on board. FDE asks 5+ yrs; SWE II roles not entry level.",
+ "confidence": "high",
+ "checked": "2026-11-20",
+ "excluded_reason": null,
+ "no_sponsorship": false
 }

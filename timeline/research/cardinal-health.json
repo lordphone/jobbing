@@ -1,17 +1,17 @@
 {
  "company": "Cardinal Health",
  "tier": 5,
- "checked": "2026-11-17",
  "status": "no_program_found",
  "postings": [],
- "dropped": [],
  "last_cycle_opened": null,
  "last_cycle_basis": "tracker history shows only analyst/product engineer postings, no SWE new-grad",
  "excluded_reason": null,
  "no_sponsorship": false,
  "jobs_page": "https://cardinalhealth.wd1.myworkdayjobs.com/EXT",
  "jobs_spec": "wd:cardinalhealth/wd1/EXT",
- "jobs_spec_basis": "saved board; jobs.py board failed, cxs API answered via curl",
- "evidence": "Workday cxs API searched 2026-11-17 (153 results across software, new grad, developer, entry level, early career, data engineer, graduate). Only early-career US program is Data & Analytics Embark (Dublin OH, BI/analytics, no sponsorship), not SWE. SWE, AI/ML, OutSystems and Cloud roles ask 4-8 yrs.",
- "confidence": "medium"
+ "jobs_spec_basis": "saved board confirmed: jobs.py board lists 200 (capped), Workday cxs keyword searches answered",
+ "evidence": "Workday cxs searched 2026-11-20 (software engineer 55, new grad 38, developer, early career 4). Only early-career US program is Data & Analytics Embark (Dublin OH, analytics), not SWE. AI/ML Engineer asks 4-8 yrs; SWE roles are Staff/Senior/Manager, Engineer SAP roles are mid-level.",
+ "confidence": "medium",
+ "checked": "2026-11-20",
+ "dropped": []
 }

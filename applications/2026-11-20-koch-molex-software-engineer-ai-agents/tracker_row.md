@@ -1,0 +1,1 @@
+| 2026-11-20 | Koch Inc. (Koch Industries) | Software Engineer (AI Agents) | https://koch.avature.net/en_US/careers/JobDetail/197657 | draft | — | 2026-11-20-koch-molex-software-engineer-ai-agents | AI Engineer Intern | 197657; Molex Optical Systems, Fremont; AI dev tooling for firmware; $110–120K; Avature sign-in to apply |

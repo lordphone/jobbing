@@ -1,43 +1,43 @@
 {
-  "company": "FIS",
-  "tier": 5,
-  "checked": "2026-11-16",
-  "status": "open",
-  "postings": [
-    {
-      "title": "Mainframe Software Engineer I, COBOL",
-      "url": "https://fis.wd5.myworkdayjobs.com/searchjobs/job/US-GA-ATL-201-STE-900/Mainframe-Software-Engineer-I--COBOL_JR0309079",
-      "location": "Atlanta, GA; Milwaukee, WI; Jacksonville, FL",
-      "opened": "on or before 2026-09-14",
-      "date_source": "workday startDate",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "new-grad title",
-      "level_basis": "Software Engineer I title; '(1 - 3 years experience) IBM z/OS Mainframe Knowledge'",
-      "no_sponsorship": true
-    },
-    {
-      "title": "Mainframe Software Engineer I",
-      "url": "https://fis.wd5.myworkdayjobs.com/searchjobs/job/US-GA-CMH-ONE-RIVERFRONT/Mainframe-Software-Engineer-I_JR0310604-1",
-      "location": "Columbus, GA",
-      "opened": "2026-11-10",
-      "date_source": "workday startDate",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "new-grad title",
-      "level_basis": "Software Engineer I title; 'Typically Minimum 0-2+ Years Relevant Exp'",
-      "no_sponsorship": true
-    }
-  ],
-  "dropped": [],
-  "last_cycle_opened": "2025-10-23",
-  "last_cycle_basis": "tracker first seen 2025-10-23 (jobs.py history)",
-  "excluded_reason": null,
-  "no_sponsorship": false,
-  "jobs_page": "https://fis.wd5.myworkdayjobs.com/searchjobs",
-  "jobs_spec": "wd:fis/wd5/searchjobs",
-  "evidence": "Workday CXS searches (software engineer 118, mainframe 18, developer 53) read 2026-11-16: Mainframe SWE I (Columbus GA) and Mainframe SWE I COBOL (Atlanta, Milwaukee, Jacksonville) both still listed live, both no sponsorship. Platform Governance & Risk SWE and others not entry-labeled.",
-  "confidence": "high"
+ "company": "FIS",
+ "tier": 5,
+ "checked": "2026-11-17",
+ "status": "open",
+ "postings": [
+  {
+   "title": "Mainframe Software Engineer I, COBOL",
+   "url": "https://fis.wd5.myworkdayjobs.com/searchjobs/job/US-GA-ATL-201-STE-900/Mainframe-Software-Engineer-I--COBOL_JR0309079",
+   "location": "Atlanta, GA; Milwaukee, WI; Jacksonville, FL",
+   "opened": "on or before 2026-09-14",
+   "date_source": "workday startDate",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "api",
+   "level": "new-grad title",
+   "level_basis": "Software Engineer I title; '(1 - 3 years experience) IBM z/OS Mainframe Knowledge'",
+   "no_sponsorship": true
+  },
+  {
+   "title": "Mainframe Software Engineer I",
+   "url": "https://fis.wd5.myworkdayjobs.com/searchjobs/job/US-GA-CMH-ONE-RIVERFRONT/Mainframe-Software-Engineer-I_JR0310604-1",
+   "location": "Columbus, GA",
+   "opened": "2026-11-10",
+   "date_source": "workday startDate",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "api",
+   "level": "new-grad title",
+   "level_basis": "Software Engineer I title; 'Typically Minimum 0-2+ Years Relevant Exp'",
+   "no_sponsorship": true
+  }
+ ],
+ "dropped": [],
+ "last_cycle_opened": "2025-10-23",
+ "last_cycle_basis": "tracker first seen 2025-10-23 (jobs.py history)",
+ "excluded_reason": null,
+ "no_sponsorship": false,
+ "jobs_page": "https://fis.wd5.myworkdayjobs.com/searchjobs",
+ "jobs_spec": "wd:fis/wd5/searchjobs",
+ "evidence": "Workday CXS searches (software engineer 107, mainframe 16) read 2026-11-17: Mainframe SWE I (Columbus GA) fetched live via cxs with Apply, Mainframe SWE I COBOL (Atlanta, Milwaukee, Jacksonville) still listed in the mainframe search results; both no sponsorship. Platform Governance & Risk SWE and others not entry-labeled, left out.",
+ "confidence": "high"
 }

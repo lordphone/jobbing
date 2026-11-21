@@ -13,7 +13,7 @@
    "grad_window": "Spring or Summer 2027 graduates",
    "live_verified": "api",
    "level": "new-grad title",
-   "level_basis": null,
+   "level_basis": "title carries '2027 Grads'; Bachelor's, graduating Spring or Summer 2027",
    "no_sponsorship": true
   },
   {
@@ -26,7 +26,7 @@
    "grad_window": "Spring or Summer 2027 graduates",
    "live_verified": "api",
    "level": "new-grad title",
-   "level_basis": null,
+   "level_basis": "title carries '2027 Grads'; Bachelor's, graduating Spring or Summer 2027",
    "no_sponsorship": true
   }
  ],
@@ -37,8 +37,8 @@
  "no_sponsorship": true,
  "jobs_page": "https://pg.wd5.myworkdayjobs.com/1000",
  "jobs_spec": "wd:pg/wd5/1000",
- "evidence": "Workday CXS list (881) and posting API read 2026-11-16: IT Engineering and Data & AI Engineering 2027 Grads live in Cincinnati, no end date, sponsorship not available. Data Science (Master's) 2027 Grads not counted as software.",
+ "evidence": "Workday CXS list (879, full) and posting API read 2026-11-17: IT Engineering and Data & AI Engineering 2027 Grads live in Cincinnati, canApply true, no end date; sponsorship not available per earlier read. Data Science (Master's) 2027 not counted.",
  "confidence": "high",
- "checked": "2026-11-16",
+ "checked": "2026-11-17",
  "jobs_spec_basis": "jobs.py board gave no response; direct Workday CXS pg/1000 worked and careers Apply links go there"
 }

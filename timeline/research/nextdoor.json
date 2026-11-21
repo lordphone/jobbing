@@ -1,43 +1,25 @@
 {
- "company": "Nextdoor",
- "tier": 4,
- "status": "open",
- "postings": [
-  {
-   "title": "Software Engineer - Fullstack",
-   "url": "https://about.nextdoor.com/careers-list/?gh_jid=8198165",
-   "location": "San Francisco, CA",
-   "opened": "2026-09-14",
-   "date_source": "greenhouse first_published",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "unlabeled",
-   "level_basis": "requires '2+ years of software development experience'; no lead/mentor duties; $135,000-$200,000",
-   "no_sponsorship": false
-  },
-  {
-   "title": "Software Engineer - Fullstack",
-   "url": "https://about.nextdoor.com/careers-list/?gh_jid=8198185",
-   "location": "Dallas, TX",
-   "opened": "2026-09-14",
-   "date_source": "greenhouse first_published",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "unlabeled",
-   "level_basis": "requires '2+ years of software development experience'; no lead/mentor duties; $135,000-$200,000",
-   "no_sponsorship": false
-  }
- ],
- "last_cycle_opened": "2025-09-22",
- "last_cycle_basis": "tracker first-seen for 'Software Engineer - New Grad 2026', Dallas TX at https://about.nextdoor.com/careers-list/?gh_jid=6978039",
- "jobs_page": "https://about.nextdoor.com/careers-list/",
- "jobs_spec": "gh:nextdoor",
- "evidence": "gh:nextdoor (21, full) re-read 2026-11-17: two Software Engineer - Fullstack (SF, Dallas) live, plain title, 2+ yrs required, no lead duties; counted as unlabeled but borderline mid-level. ML Engineer Ads asks 5+ yrs; Senior/Staff not counted.",
- "confidence": "medium",
- "checked": "2026-11-17",
- "dropped": [],
- "excluded_reason": null,
- "no_sponsorship": false
+  "company": "Nextdoor",
+  "tier": 4,
+  "status": "closed",
+  "postings": [],
+  "last_cycle_opened": "2025-09-22",
+  "last_cycle_basis": "tracker first-seen for 'Software Engineer - New Grad 2026', Dallas TX at https://about.nextdoor.com/careers-list/?gh_jid=6978039",
+  "jobs_page": "https://about.nextdoor.com/careers-list/",
+  "jobs_spec": "gh:nextdoor",
+  "evidence": "2026-11-20: Greenhouse board (24, full) read. Software Engineer - Fullstack SF (8198165) and Dallas (8198185), this-cycle postings opened 2026-09-14, are gone (API 404, not on board). Remaining engineering roles are Senior/Staff or ML Engineer Ads (first 2024-05-31, 5+ yrs).",
+  "confidence": "high",
+  "checked": "2026-11-20",
+  "dropped": [
+    {
+      "url": "https://about.nextdoor.com/careers-list/?gh_jid=8198165",
+      "reason": "gone: API 404 and not on the Greenhouse board"
+    },
+    {
+      "url": "https://about.nextdoor.com/careers-list/?gh_jid=8198185",
+      "reason": "gone: API 404 and not on the Greenhouse board"
+    }
+  ],
+  "excluded_reason": null,
+  "no_sponsorship": false
 }

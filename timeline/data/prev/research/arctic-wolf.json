@@ -1,16 +1,17 @@
 {
  "company": "Arctic Wolf",
  "tier": 4,
+ "checked": "2026-11-17",
  "status": "no_program_found",
- "jobs_page": "https://arcticwolf.wd1.myworkdayjobs.com/External",
- "jobs_spec": "wd:arcticwolf/wd1/External",
- "last_cycle_opened": null,
- "last_cycle_basis": "no new-grad history in trackers or board",
- "evidence": "Workday full board (102) read 2026-11-16: developer roles are Senior/Staff or India; only US dev-like role is Infrastructure Developer (Eden Prairie, IT tools, 2-4 yrs sysadmin: Entra, AD, Okta, VMware). No entry SWE.",
- "confidence": "high",
- "checked": "2026-11-16",
  "postings": [],
  "dropped": [],
+ "last_cycle_opened": null,
+ "last_cycle_basis": "no new-grad history in trackers or board",
  "excluded_reason": null,
- "no_sponsorship": false
+ "no_sponsorship": false,
+ "jobs_page": "https://arcticwolf.wd1.myworkdayjobs.com/External",
+ "jobs_spec": "wd:arcticwolf/wd1/External",
+ "jobs_spec_basis": "saved board; jobs.py board failed, cxs API answered via curl",
+ "evidence": "Workday cxs API full board (102) read 2026-11-17 via curl: developer roles are Senior/Staff/Principal or India/Canada. Only US dev-like role is Infrastructure Developer (Eden Prairie, R&D tools, 2-4 yrs sysadmin), not entry-level SWE. No new-grad program.",
+ "confidence": "medium"
 }

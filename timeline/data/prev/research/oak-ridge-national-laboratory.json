@@ -1,7 +1,7 @@
 {
   "company": "Oak Ridge National Laboratory (ORNL)",
   "tier": 4,
-  "checked": "2026-11-16",
+  "checked": "2026-11-17",
   "status": "open",
   "postings": [
     {
@@ -18,26 +18,32 @@
       "no_sponsorship": true
     },
     {
-      "title": "Data Systems Software Engineer",
-      "url": "https://jobs.ornl.gov/job/Oak-Ridge-Data-Systems-Software-Engineer-TN-37830/1413663100/",
+      "title": "Machine Learning System Engineer",
+      "url": "https://jobs.ornl.gov/job/Oak-Ridge-Machine-Learning-System-Engineer-TN-37830/1450888600/",
       "location": "Oak Ridge, TN",
-      "opened": "2026-11-03",
-      "date_source": "page text (Date: Nov 3, 2026)",
-      "deadline": "2026-11-17",
+      "opened": "2026-11-16",
+      "date_source": "page text",
+      "deadline": null,
       "grad_window": null,
       "live_verified": "browser",
       "level": "unlabeled",
-      "level_basis": "Level TP02; 'BS degree in computer science' and 'Two years of progressive systems engineering experience in a Linux environment'; duties are develop and operate data workflows, no lead or architect duties",
-      "no_sponsorship": true
+      "level_basis": "\"B.S. with 2+ years of relevant experience, or an M.S. with 1+ year\"; works with senior engineers; no lead duties",
+      "no_sponsorship": false
     }
   ],
-  "dropped": [],
+  "dropped": [
+    {
+      "url": "https://jobs.ornl.gov/job/Oak-Ridge-Data-Systems-Software-Engineer-TN-37830/1413663100/",
+      "reason": "gone: posting page says \"This posting has closed\" (checked 2026-11-17)"
+    }
+  ],
   "last_cycle_opened": null,
   "last_cycle_basis": "no tracker history found",
   "excluded_reason": null,
   "no_sponsorship": false,
   "jobs_page": "https://jobs.ornl.gov/search/?searchby=location&q=&locationsearch=&geolocation=",
   "jobs_spec": null,
-  "evidence": "2026-11-16 jobs.ornl.gov posting pages for Data Systems AI/ML Engineer (Nov 8) and Data Systems Software Engineer (Nov 3) both still show Apply now; Software Engineer page says visa sponsorship not available. Earlier check: BS+2 or MS+1 yrs, no clearance named.",
-  "confidence": "medium"
+  "evidence": "2026-11-17 jobs.ornl.gov: Data Systems AI/ML Engineer (Nov 8, BS+2 or MS+1) still shows Apply now; Data Systems Software Engineer page now says \"This posting has closed\". New Machine Learning System Engineer (Nov 16, MS+1) counted. AI Cyber Engineer (cyber ML, DOE clearance) and HPC Software Engineer (5+ yrs) left out. AI/ML Engineer says visa sponsorship not available.",
+  "confidence": "medium",
+  "jobs_spec_basis": "no API board; jobs.ornl.gov (SuccessFactors) search read directly over HTTP"
 }

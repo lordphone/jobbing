@@ -1,0 +1,55 @@
+% Twilio — Software Engineer, Platform Engineering (SDE 1), Remote US — Greenhouse 8385593
+\documentclass[11pt, letterpaper]{article}
+\input{../../shared/preamble}
+
+\begin{document}
+
+\header{Mountain View, CA}
+
+\section{Education}
+\edu{Carnegie Mellon University}{M.S.\ in Software Engineering \ $|$ \ GPA: 4.0 / 4.0}{Expected May 2027}{}
+Selected Coursework: Distributed Systems, Foundations of Software Engineering, Software Refactoring\\[1pt]
+\edu{University of Wisconsin--Madison}{B.S.\ in Computer Science \& B.S.\ in Computer Engineering \ $|$ \ GPA: 3.72 / 4.0}{May 2024}{}
+Selected Coursework: Operating Systems, Computer Architecture, Algorithms
+
+\section{Work Experience}
+\role{NewsBreak}{Engineering Intern}{May -- August 2026}{Mountain View, CA}
+\begin{itemize}
+  \item Stood up the backend on production AWS EKS (Helm, Jenkins) on day 3, then diagnosed a DNS, TLS, and admission-policy chain that blocked iOS clients on public networks and drove a public-domain fix.
+  \item Fixed a 5-day silent CronJob outage, where a Job stuck on a bad image pull made Forbid concurrency skip every later run, with paired job and scheduler deadlines.
+  \item Caught a stale ArgoCD app with prune and self-heal on that would have wiped Jenkins deploys, and built a two-stage amd64 container image after a MongoDB C extension crashed on arm64.
+  \item Ran the backend as 7 Kubernetes CronJobs plus a service autoscaled by HPA (2 to 4 pods at 70\% CPU); added a ruff, pyright, and pytest gate in GitHub Actions after two tests had been red on main, and set up Prometheus metrics and Grafana dashboards for the backend.
+  \item Root-caused a 65\% run-failure rate in another team's LLM workers through Langfuse traces and a Helm env value that shadowed the code default; sized a 2{,}048-token cap against the p95 of 1{,}197 tokens, and found one stalled Redis Streams read killed a whole asyncio batch.
+  \item Built the Python FastAPI and MongoDB backend for \href{https://apps.apple.com/app/id6762649287}{SportsBreak} ($\sim$6{,}000 installs) from its first commit to 89 REST endpoints as the team's sole backend author, and moved nine integrations server-side so the iOS app ships zero third-party API keys.
+\end{itemize}
+
+\vspace{1pt}
+\role{Haddee Education}{Engineering Lead}{June -- September 2025}{San Diego, CA}
+\begin{itemize}
+  \item Led an 8-intern team through Agile sprints to take a React, Next.js, FastAPI, and Supabase web app from 0$\to$1 and ship it on GCP App Engine.
+  \item Broke down user stories, led PR reviews, and mentored interns on Git workflows, testing protocols, and scalable code practices.
+\end{itemize}
+
+\vspace{1pt}
+\role{ZenAI --- MiraclePlus (Formerly YC China) F23}{Full Stack Developer}{September -- December 2023}{Beijing, China}
+\begin{itemize}
+  \item Engineered a VC-backed startup's LLM mock-interview web app from 0$\to$1 as the sole engineer in React, Next.js, Supabase, and PostgreSQL; owned authentication, session state, and database interactions.
+\end{itemize}
+
+\section{Skills}
+\begin{tabularx}{\textwidth}{@{}l @{\hspace{7pt}} >{\raggedright\arraybackslash}X@{}}
+  \textbf{Languages} & Go, Bash, Python, SQL, C, TypeScript \\[1pt]
+  \textbf{Kubernetes \& IaC} & Kubernetes (EKS), kubectl, Helm, Kubernetes HPA, ArgoCD, Terraform, Docker \\[1pt]
+  \textbf{Cloud \& CI/CD} & AWS, GCP, Jenkins, GitHub Actions, CI/CD, Linux, NGINX, Prometheus, Grafana \\[1pt]
+  \textbf{Dev Workflow} & Claude Code / AI coding tools, Git, Jira, pytest, ruff, pyright, FastAPI, REST APIs \\[1pt]
+  \textbf{Certifications} & AWS Certified Solutions Architect -- Associate, AWS Certified Cloud Practitioner \\
+\end{tabularx}
+
+\section{Projects}
+\begin{itemize}
+  \item \textbf{\href{https://github.com/lordphone/jobbing}{jobbing}:} Automated my job search with Claude Code skills and Python scripts: Sonnet sub-agents track new-grad hiring at $\sim$1{,}900 companies, a validator sends failed research back for a rerun, and the form-filling agent never types passwords and submits only after my explicit yes.
+  \item \textbf{Operating systems coursework (C):} Implemented a pthread-based quicksort with mutex-protected worker counts and condition-variable completion signaling, and contributed xv6 system-call entry points and a clone wrapper with pointer-argument validation.
+  \item \textbf{Wisconsin Autonomous:} Integrated wheel-speed encoders on the competition rover with voltage-to-frequency converters and streamed real-time data to the onboard NVIDIA Jetson.
+\end{itemize}
+
+\end{document}

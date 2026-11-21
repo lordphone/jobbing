@@ -1,13 +1,13 @@
 {
  "company": "Caterpillar",
  "tier": 5,
- "checked": "2026-11-17",
+ "checked": "2026-11-20",
  "status": "closed",
  "postings": [],
  "dropped": [
   {
    "url": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Chicago-Illinois/Software-Engineer_R0000392873",
-   "reason": "gone: Workday detail returns permission denied (req taken down), not in board, stated deadline 2026-11-14 passed"
+   "reason": "gone: jobs.py detail says CLOSED (Workday permission denied, req taken down)"
   }
  ],
  "last_cycle_opened": "2026-01-26",
@@ -16,7 +16,7 @@
  "no_sponsorship": false,
  "jobs_page": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers",
  "jobs_spec": "wd:cat/wd5/CaterpillarCareers",
- "evidence": "Workday board (1048, full) read 2026-11-17. Software Engineer R0000392873 (0-2 yrs) still gone. Mossville Software Development Engineer, Irving Software Engineer (Autonomy Services) and Embedded Software Test Engineer state no years or entry signal (no sponsorship, pay $97.5K+), left out as unclear. 2027 ERDP is mechanical/electrical/computer product development, not SWE.",
+ "evidence": "Workday board read 2026-11-20 (700 postings, throttled): Software Engineer R0000392873 (0-2 yrs) still CLOSED. Mossville Software Development Engineer and Embedded Software Specialist/Test roles state no years or entry signal, left out as unclear. Only entry-labeled roles are non-software.",
  "confidence": "medium",
  "jobs_spec_basis": "saved board confirmed, lists Caterpillar jobs"
 }

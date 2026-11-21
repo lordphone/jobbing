@@ -1,0 +1,57 @@
+% Bitdeer — AI & Cloud Infra Software Engineer (Fresh Grad) (Breezy 611f14be34db)
+\documentclass[11pt, letterpaper]{article}
+\input{../../shared/preamble}
+
+\begin{document}
+
+\header{Mountain View, CA}
+
+\section{Education}
+\edu{Carnegie Mellon University}{M.S.\ in Software Engineering \ $|$ \ GPA: 4.0 / 4.0}{Expected May 2027}{}
+Selected Coursework: Distributed Systems, Machine Learning, Large Language Model Systems\\[1pt]
+\edu{University of Wisconsin--Madison}{B.S.\ in Computer Science \& B.S.\ in Computer Engineering \ $|$ \ GPA: 3.72 / 4.0}{May 2024}{}
+Selected Coursework: Operating Systems, Computer Architecture, Algorithms
+
+\section{Work Experience}
+\role{NewsBreak}{Software Engineering Intern}{May -- August 2026}{Mountain View, CA}
+\begin{itemize}
+  \item Stood up the backend on production AWS EKS on day 3 with Helm and Jenkins, autoscaling 2--4 pods at 70\% CPU with 7 CronJobs; found a stale ArgoCD app with self-heal on that would have wiped Jenkins deploys.
+  \item Diagnosed why iOS clients on public networks could not reach the service by tracing DNS, TLS, and a cluster admission policy, and drove the fix of serving it on a public domain.
+  \item Traced a 5-day silent outage of a scheduled push job to a stuck image pull that kept the job active and blocked every later run, and fixed it with paired job and scheduler deadlines.
+  \item Fixed a cache that never hit because it was keyed per user (13.2~MB each) by sharing one 10.9~MB copy as the 512~MiB pod neared its limit, and cut the World feed from 25--30 client requests to one backend call.
+  \item Root-caused a 65\% failure rate in another team's LLM workers via Langfuse traces and a Helm env that shadowed the code default; scoped the token cap to the failing call path.
+  \item As \href{https://apps.apple.com/app/id6762649287}{SportsBreak}'s sole backend author, built the FastAPI and MongoDB service from its first commit to 89 REST endpoints, with $\sim$1{,}450 offline tests gating every merge in CI.
+\end{itemize}
+
+\vspace{1pt}
+\role{Haddee Education}{Engineering Lead}{June -- September 2025}{San Diego, CA}
+\begin{itemize}
+  \item Led an 8-intern team through Agile sprints to take a React, Next.js, FastAPI, and Supabase web app from 0$\to$1 and ship it on GCP App Engine.
+  \item Designed database schemas and REST APIs for LangChain LLM features, including resume parsing, improvement suggestions, and AI job matching.
+  \item Led PR reviews and mentored interns on Git workflows, testing protocols, and scalable code practices.
+\end{itemize}
+
+\vspace{1pt}
+\role{ZenAI --- MiraclePlus (Formerly YC China) F23}{Full Stack Developer}{September -- December 2023}{Beijing, China}
+\begin{itemize}
+  \item Engineered a VC-backed startup's LLM mock-interview web app from 0$\to$1 as the sole engineer in React, Next.js, Supabase, and PostgreSQL; owned authentication, session state, and database interactions.
+\end{itemize}
+
+\section{Skills}
+\begin{tabularx}{\textwidth}{@{}l @{\hspace{7pt}} >{\raggedright\arraybackslash}X@{}}
+  \textbf{Languages} & Go, Python, C, SQL, Java, Bash \\[1pt]
+  \textbf{Cloud \& Infra} & Kubernetes (EKS), Kubernetes HPA, Helm, Docker, Terraform, ArgoCD, Jenkins, Linux \\[1pt]
+  \textbf{Observability} & Prometheus, Grafana, Langfuse, kubectl, CronJobs, GitHub Actions, CI/CD \\[1pt]
+  \textbf{Backend \& AI} & FastAPI, asyncio, REST APIs, MongoDB, PostgreSQL, Redis Streams, PyTorch, CUDA \\[1pt]
+  \textbf{Certifications} & AWS Certified Solutions Architect -- Associate, AWS Certified Cloud Practitioner \\
+\end{tabularx}
+
+\section{Projects}
+\begin{itemize}
+  \item \textbf{Operating Systems (UW--Madison):} Implemented a pthread-based quicksort in C with mutex-protected worker counts and condition-variable signaling, and contributed xv6 system-call entry points and a clone wrapper with pointer-argument validation.
+  \item \textbf{Wisconsin Autonomous:} Integrated wheel-speed encoders with voltage-to-frequency converters on the competition rover and streamed real-time data to the onboard NVIDIA Jetson.
+  \item \textbf{\href{https://github.com/lordphone/my-av}{my-av}:} Built a PyTorch CNN-GRU that predicts steering angle and speed from 20-frame (1\,s) video; processed 33 hours of Comma2k19 footage, trained on local CUDA and GCP Vertex AI, and ran streaming inference.
+  \item \textbf{\href{https://github.com/lordphone/jobbing}{jobbing}:} Automated my job search with Claude Code skills and Python scripts: Sonnet sub-agents track new-grad hiring at $\sim$1{,}900 companies, and a validator sends failed research back for a rerun.
+\end{itemize}
+
+\end{document}

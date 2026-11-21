@@ -1,22 +1,22 @@
 {
- "company": "Moog",
- "tier": 5,
- "checked": "2026-11-16",
- "status": "excluded",
- "postings": [],
- "dropped": [
-  {
-   "url": "https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Buffalo-NY/Associate-Software-Engineer_R-26-21135",
-   "reason": "gone: Workday API 404 and not on the board; deadline 2026-11-13 passed; also required US security clearance"
-  }
- ],
- "last_cycle_opened": "2025-08-09",
- "last_cycle_basis": "tracker first seen 2025-08-09 (Associate Software Engineer, Torrance)",
- "excluded_reason": "clearance",
- "no_sponsorship": false,
- "jobs_page": "https://moog.wd5.myworkdayjobs.com/moog_external_career_site",
- "jobs_spec": "wd:moog/wd5/moog_external_career_site",
- "jobs_spec_basis": "saved board confirmed; queried Workday cxs API with curl since jobs.py got no response",
- "evidence": "2026-11-16 Workday board (486, API) read. Associate Software Engineer R-26-21135 (Buffalo, ended 2026-11-13) now returns 404, previously said 'Must have the ability to obtain a U.S. Security Clearance' and export-controlled access. Other software roles are senior, 3+ yrs, or say 'requires access to U.S. export-controlled information'.",
- "confidence": "medium"
+  "company": "Moog",
+  "tier": 5,
+  "checked": "2026-11-17",
+  "status": "excluded",
+  "postings": [],
+  "dropped": [
+    {
+      "url": "https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/Buffalo-NY/Associate-Software-Engineer_R-26-21135",
+      "reason": "gone: Workday API 404 and not on the board; deadline 2026-11-13 passed; also required US security clearance"
+    }
+  ],
+  "last_cycle_opened": "2025-08-09",
+  "last_cycle_basis": "tracker first seen 2025-08-09 (Associate Software Engineer, Torrance)",
+  "excluded_reason": "clearance",
+  "no_sponsorship": false,
+  "jobs_page": "https://moog.wd5.myworkdayjobs.com/moog_external_career_site",
+  "jobs_spec": "wd:moog/wd5/moog_external_career_site",
+  "jobs_spec_basis": "saved board confirmed; queried Workday cxs API with curl since jobs.py got 429",
+  "evidence": "Workday board (496) read 2026-11-17 via CXS API (curl). Associate Software Engineer R-26-21135 (Buffalo, ended 2026-11-13) is gone; it required a U.S. Security Clearance. Test Systems Software Product Engineer (3 yrs) also says 'Must have the ability to obtain a U.S. Security Clearance'. Data Engineer 3 yrs, AI Software Engineer 5 yrs. AI Developer (Buffalo) states no years but requires U.S. export-controlled access, left out.",
+  "confidence": "medium"
 }

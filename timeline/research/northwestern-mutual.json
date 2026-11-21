@@ -1,17 +1,31 @@
 {
-  "company": "Northwestern Mutual",
-  "tier": 5,
-  "checked": "2026-11-17",
-  "status": "not_yet",
-  "postings": [],
-  "dropped": [],
-  "last_cycle_opened": "2026-01-26",
-  "last_cycle_basis": "tracker first seen 2026-01-26: Systems Software Engineer 1 (Milwaukee) on the Workday board",
-  "excluded_reason": null,
-  "no_sponsorship": false,
-  "jobs_page": "https://northwesternmutual.wd5.myworkdayjobs.com/corporate-careers",
-  "jobs_spec": "wd:northwesternmutual/wd5/corporate-careers",
-  "jobs_spec_basis": "saved board confirmed: Workday board lists 90 via direct API",
-  "evidence": "Workday search (42 postings) read 2026-11-17: Software Engineer JR-46279 (Milwaukee, opened 2026-11-13) asks 2-4 yrs professional experience; Data Engineer asks 2 yrs on Spark/Scala and mentors juniors; Systems Engineer and Analytics Solutions are not entry software. No new-grad program listed.",
-  "confidence": "medium"
+ "company": "Northwestern Mutual",
+ "tier": 5,
+ "checked": "2026-11-20",
+ "status": "open",
+ "postings": [
+  {
+   "title": "Software Engineer I",
+   "url": "https://northwesternmutual.wd5.myworkdayjobs.com/corporate-careers/job/Milwaukee-WI-Corporate/Software-Engineer-I_JR-46395-1",
+   "location": "Milwaukee, WI",
+   "opened": "2026-11-18",
+   "date_source": "workday startDate",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "api",
+   "level": "new-grad title",
+   "level_basis": "Entry level title (I); bachelor's and 0-3 years of software development experience",
+   "no_sponsorship": false
+  }
+ ],
+ "dropped": [],
+ "last_cycle_opened": "2026-01-26",
+ "last_cycle_basis": "tracker first seen 2026-01-26: Systems Software Engineer 1 (Milwaukee) on the Workday board",
+ "excluded_reason": null,
+ "no_sponsorship": false,
+ "jobs_page": "https://northwesternmutual.wd5.myworkdayjobs.com/corporate-careers",
+ "jobs_spec": "wd:northwesternmutual/wd5/corporate-careers",
+ "jobs_spec_basis": "saved board confirmed: Workday board lists 90 via direct API",
+ "evidence": "Workday full board (87) read 2026-11-20: new Software Engineer I (Milwaukee, 0-3 yrs, posted 2026-11-18) counted. Software Engineer JR-46279 asks 2-4 yrs, Data Engineer 2 yrs and mentors, Systems Engineer (Franklin, ServiceNow/platform) not software; status changed from not_yet because this posting appeared.",
+ "confidence": "medium"
 }

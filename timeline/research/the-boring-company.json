@@ -1,31 +1,31 @@
 {
- "company": "The Boring Company",
- "tier": 4,
- "status": "open",
- "postings": [
-  {
-   "title": "Full Stack Web Developer (Full Stack Engineer - External Tools)",
-   "url": "https://jobs.gem.com/the-boring-company/2b319704-7d85-4f10-9cf2-f60229e0992f",
-   "location": "Las Vegas, NV",
-   "opened": "on or before 2026-11-13",
-   "date_source": "gem updated_at 2026-11-13 (first_published 2020-06-02 predates this posting)",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "unlabeled",
-   "level_basis": "'This is a junior role suited for a fresh graduate or someone at an early stage in their career'; internships or school projects suffice; starts as internship converting to full time",
-   "no_sponsorship": false
-  }
- ],
- "dropped": [],
- "last_cycle_opened": null,
- "last_cycle_basis": "evergreen associate posting listed since 2023-11 with no class year; no separate last-cycle opening",
- "jobs_page": "https://www.boringcompany.com/careers",
- "jobs_spec": null,
- "jobs_spec_basis": "no jobs.py spec; Gem public API api.gem.com/job_board/v0/the-boring-company used (jobs.gem.com board linked from careers page)",
- "evidence": "Gem API (135 posts) read 2026-11-17: Full Stack Web Developer (Las Vegas, junior role for fresh graduates, updated 2026-11-13) still listed and body re-read. Embedded and Automation Controls roles are not entry SWE; older associate posting stays gone.",
- "confidence": "medium",
- "checked": "2026-11-17",
- "excluded_reason": null,
- "no_sponsorship": false
+  "company": "The Boring Company",
+  "tier": 4,
+  "status": "open",
+  "postings": [
+    {
+      "title": "Full Stack Web Developer (Full Stack Engineer - External Tools)",
+      "url": "https://jobs.gem.com/the-boring-company/2b319704-7d85-4f10-9cf2-f60229e0992f",
+      "location": "Las Vegas, NV",
+      "opened": "on or before 2026-11-13",
+      "date_source": "gem updated_at 2026-11-13 (first_published 2020-06-02 predates this posting)",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "'This is a junior role suited for a fresh graduate or someone at an early stage in their career'; internships or school projects suffice; starts as internship converting to full time",
+      "no_sponsorship": false
+    }
+  ],
+  "dropped": [],
+  "last_cycle_opened": null,
+  "last_cycle_basis": "evergreen associate posting listed since 2023-11 with no class year; no separate last-cycle opening",
+  "jobs_page": "https://www.boringcompany.com/careers",
+  "jobs_spec": null,
+  "jobs_spec_basis": "no jobs.py spec; Gem public API api.gem.com/job_board/v0/the-boring-company used (jobs.gem.com board linked from careers page)",
+  "evidence": "2026-11-20 Gem API (138 posts) read: Full Stack Web Developer (Las Vegas, 'junior role suited for a fresh graduate', updated 2026-11-13) still listed, body re-read. Embedded, Automation Controls and other engineering roles not entry SWE.",
+  "confidence": "high",
+  "checked": "2026-11-20",
+  "excluded_reason": null,
+  "no_sponsorship": false
 }

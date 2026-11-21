@@ -1,56 +1,39 @@
 {
- "company": "American Express",
- "tier": 5,
- "status": "open",
- "postings": [
-  {
-   "title": "Campus Undergraduate Full-Time Engineer - 2027 Software Engineer I, Enterprise Technology Services- New York, NY",
-   "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26012796",
-   "location": "New York, NY",
-   "opened": "2026-11-12",
-   "date_source": "oracle posted",
-   "deadline": "2026-11-20",
-   "grad_window": "Bachelor's candidates graduating Dec 2026 - Jun 2027",
-   "live_verified": "api",
-   "level": "new-grad title",
-   "level_basis": "Title 'Campus ... Full-Time Engineer - 2027', Technology Graduate Program",
-   "no_sponsorship": true
-  },
-  {
-   "title": "Campus Graduate Masters Full-Time Engineer - 2027 Software Engineer II, Enterprise Technology Services- New York, NY",
-   "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26012940",
-   "location": "New York, NY",
-   "opened": "2026-11-12",
-   "date_source": "oracle posted",
-   "deadline": "2026-11-20",
-   "grad_window": "Master's candidates graduating Dec 2026 - Jun 2027",
-   "live_verified": "api",
-   "level": "new-grad title",
-   "level_basis": "Title 'Campus ... Full-Time Engineer - 2027', Technology Graduate Program",
-   "no_sponsorship": true
-  },
-  {
-   "title": "Campus Undergraduate Full-Time Engineer - 2027 Software Engineer I, Enterprise Technology Services- Toronto, Ontario, Canada",
-   "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016677",
-   "location": "Toronto, ON, Canada",
-   "opened": "2026-11-16",
-   "date_source": "oracle posted",
-   "deadline": "2026-11-23",
-   "grad_window": "Graduation Dec 2026 - Jun 2027",
-   "live_verified": "api",
-   "level": "new-grad title",
-   "level_basis": "Title 'Campus Undergraduate Full-Time Engineer - 2027', Technology Graduate Program",
-   "no_sponsorship": true
-  }
- ],
- "last_cycle_opened": "2025-08-21",
- "last_cycle_basis": "tracker first-seen 2025-08-21 for 2026 campus Software Engineer postings (egug.fa.us2.oraclecloud.com)",
- "no_sponsorship": true,
- "jobs_page": "https://egug.fa.us2.oraclecloud.com",
- "jobs_spec": "oracle:egug.fa.us2.oraclecloud.com/CX_1",
- "evidence": "2026-11-17: Oracle board (370, full) and detail API: 2027 campus Software Engineer I and II (New York, ends 11-20) and Software Engineer I (Toronto, ends 11-23) live. AI Engineer Sunrise asks 3-5+ yrs, other engineer roles are III/Senior/Staff, not counted. No visa sponsorship.",
- "confidence": "high",
- "checked": "2026-11-17",
- "dropped": [],
- "excluded_reason": null
+  "company": "American Express",
+  "tier": 5,
+  "checked": "2026-11-20",
+  "status": "open",
+  "postings": [
+    {
+      "title": "Campus Undergraduate Full-Time Engineer - 2027 Software Engineer I, Enterprise Technology Services- Toronto, Ontario, Canada",
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016677",
+      "location": "Toronto, ON, Canada",
+      "opened": "2026-11-16",
+      "date_source": "oracle posted",
+      "deadline": "2026-11-23",
+      "grad_window": "Graduation Dec 2026 - Jun 2027",
+      "live_verified": "api",
+      "level": "new-grad title",
+      "level_basis": "Title 'Campus Undergraduate Full-Time Engineer - 2027', Technology Graduate Program",
+      "no_sponsorship": true
+    }
+  ],
+  "dropped": [
+    {
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26012796",
+      "reason": "gone: page showed 'This job is no longer available'"
+    },
+    {
+      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26012940",
+      "reason": "gone: page showed 'This job is no longer available'"
+    }
+  ],
+  "last_cycle_opened": "2025-08-21",
+  "last_cycle_basis": "tracker first-seen 2025-08-21 for 2026 campus Software Engineer postings (egug.fa.us2.oraclecloud.com)",
+  "excluded_reason": null,
+  "no_sponsorship": true,
+  "jobs_page": "https://egug.fa.us2.oraclecloud.com",
+  "jobs_spec": "oracle:egug.fa.us2.oraclecloud.com/CX_1",
+  "evidence": "Oracle board (370, full) and detail API 2026-11-20: 2027 campus Software Engineer I Toronto (ends 2026-11-23) live, no sponsorship. NY SE I and SE II pages (26012796, 26012940) opened in browser: 'This job is no longer available'.",
+  "confidence": "high"
 }

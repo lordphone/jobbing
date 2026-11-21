@@ -1,7 +1,7 @@
 {
   "company": "iHeartMedia",
   "tier": 5,
-  "checked": "2026-11-17",
+  "checked": "2026-11-20",
   "status": "open",
   "postings": [
     {
@@ -44,13 +44,14 @@
       "no_sponsorship": false
     }
   ],
-  "evidence": "Workday board searched via API 2026-11-17: Req38905, Req38734, Req37558 still listed, each Master's + 24 months per the 2026-11-16 read, no lead duties, kept unlabeled. Left out Req39449 (5+ yrs), Full-Stack Req39448 (3+), Data Engineer (6+), NY Req38372 (5+).",
-  "confidence": "medium",
+  "dropped": [],
   "last_cycle_opened": "2026-01-26",
   "last_cycle_basis": "Tracker: Software Engineer Level 1 (NYC), https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/Virtual-NY/Software-Engineer-Level-1_Req36805-2",
-  "dropped": [],
   "excluded_reason": null,
   "no_sponsorship": false,
   "jobs_page": "https://iheartmedia.wd5.myworkdayjobs.com/External_iHM",
-  "jobs_spec": "wd:iheartmedia/wd5/External_iHM"
+  "jobs_spec": "wd:iheartmedia/wd5/External_iHM",
+  "evidence": "Workday board read in full 2026-11-20 (160); Software Engineer Req38905, Req38734, Req37558 still live via API detail, each Master's + 24 months, no lead duties, kept unlabeled. Left out Req39449 (5+ yrs), Full-Stack Req39448 (3+), Data Engineer (6+).",
+  "confidence": "medium",
+  "jobs_spec_basis": "saved board confirmed, lists iHeartMedia postings"
 }

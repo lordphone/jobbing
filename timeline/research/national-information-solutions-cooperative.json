@@ -1,21 +1,9 @@
 {
  "company": "National Information Solutions Cooperative (NISC)",
  "tier": 5,
- "checked": "2026-11-17",
+ "checked": "2026-11-20",
+ "status": "open",
  "postings": [
-  {
-   "title": "Software Developer - Financials (Full Stack, Angular)",
-   "url": "https://job-boards.greenhouse.io/nisc/jobs/8213668",
-   "location": "Mandan, ND; Lake St. Louis, MO; Cedar Rapids, IA (any NISC location, hybrid)",
-   "opened": "2026-09-18",
-   "date_source": "greenhouse first_published",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "unlabeled",
-   "level_basis": "\"Generally, requires 1+ years' experience in software development\"; no senior duties",
-   "no_sponsorship": false
-  },
   {
    "title": "Software Developer - Service/Billing Software (Full Stack, Angular)",
    "url": "https://job-boards.greenhouse.io/nisc/jobs/8300544",
@@ -43,14 +31,18 @@
    "no_sponsorship": false
   }
  ],
- "dropped": [],
+ "dropped": [
+  {
+   "url": "https://job-boards.greenhouse.io/nisc/jobs/8213668",
+   "reason": "gone: Greenhouse API 404 and page redirects to the job list; not on the board"
+  }
+ ],
  "last_cycle_opened": "2026-01-15",
  "last_cycle_basis": "tracker first seen Software Developer - Provisioning 2026-01-15; no clear new-grad label",
  "excluded_reason": null,
  "no_sponsorship": false,
  "jobs_page": "https://job-boards.greenhouse.io/nisc",
  "jobs_spec": "gh:nisc",
- "status": "open",
- "evidence": "Greenhouse full board (33) read 2026-11-17: three Software Developer postings live (Financials, Service/Billing, SmartHub), 1+ yrs, no senior duties, counted unlabeled. Provisioning and ETL Programmer ask no years, left out.",
+ "evidence": "Greenhouse full board (31) read 2026-11-20: two Software Developer postings live (Service/Billing, SmartHub), 1+ yrs, counted unlabeled. Financials posting now gone. Provisioning and ETL ask no years, left out.",
  "confidence": "medium"
 }

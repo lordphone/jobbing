@@ -1,21 +1,21 @@
 {
- "company": "Fox Corporation",
- "tier": 5,
- "checked": "2026-11-17",
- "status": "closed",
- "postings": [],
- "dropped": [
-  {
-   "url": "https://fox.wd1.myworkdayjobs.com/Domestic/job/New-York-New-York-USA/Machine-Learning-Engineer-I_R50033154",
-   "reason": "gone: cxs posting lookup returns no posting and it is not in Workday search results"
-  }
- ],
- "last_cycle_opened": "2025-09-03",
- "last_cycle_basis": "tracker first seen 2025-09-03: Software Engineer I - Android, Ohio (fox.wd1.myworkdayjobs.com/Domestic/job/Blue-Ash-Ohio-USA/Software-Engineer-I--Android_R50029814)",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://fox.wd1.myworkdayjobs.com/Domestic",
- "jobs_spec": "wd:fox/wd1/Domestic",
- "evidence": "Workday cxs searched 2026-11-17 (software, developer, engineer, graduate, engineer I). Software Developer LA mentors junior developers; Software Engineer II LA/NY says 'mid-level engineer'; India backend roles 4-8 yrs; only 2027 roles are internships. Jul 2026 ML Engineer I is gone, so closed.",
- "confidence": "medium"
+  "company": "Fox Corporation",
+  "tier": 5,
+  "checked": "2026-11-20",
+  "postings": [],
+  "dropped": [
+    {
+      "url": "https://fox.wd1.myworkdayjobs.com/Domestic/job/New-York-New-York-USA/Machine-Learning-Engineer-I_R50033154",
+      "reason": "gone: cxs search 2026-11-20 does not list it (earlier run: posting lookup returned none)"
+    }
+  ],
+  "last_cycle_opened": "2025-09-03",
+  "last_cycle_basis": "tracker first seen 2025-09-03: Software Engineer I - Android, Ohio (fox.wd1.myworkdayjobs.com/Domestic/job/Blue-Ash-Ohio-USA/Software-Engineer-I--Android_R50029814)",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://fox.wd1.myworkdayjobs.com/Domestic",
+  "jobs_spec": "wd:fox/wd1/Domestic",
+  "status": "closed",
+  "evidence": "Workday cxs searched 2026-11-20 (software, developer, engineer I, graduate). Software Developer LA needs 5 yrs Salesforce; Software Engineer II LA/NY is mid-level; Staff and Director roles senior. July 2026 ML Engineer I is gone, so closed.",
+  "confidence": "medium"
 }

@@ -1,7 +1,7 @@
 {
   "company": "Intercontinental Exchange (ICE)",
   "tier": 4,
-  "checked": "2026-11-16",
+  "checked": "2026-11-17",
   "status": "open",
   "postings": [
     {
@@ -68,21 +68,29 @@
       "level": "new-grad title",
       "level_basis": "Junior in title; trains on test automation tools (Cypress, Playwright, Selenium)",
       "no_sponsorship": false
-    }
-  ],
-  "dropped": [
+    },
     {
-      "url": "https://careers-ice.icims.com/jobs/14039/job",
-      "reason": "gone: page says The requested job could not be found (HTTP 410)"
+      "title": "Associate Software Developer",
+      "url": "https://careers-ice.icims.com/jobs/14039/associate-software-developer/job",
+      "location": "Jacksonville, FL",
+      "opened": "2026-11-17",
+      "date_source": "icims datePosted",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "browser",
+      "level": "unlabeled",
+      "level_basis": "Associate title; requires '0-2+ years of professional software development experience'",
+      "no_sponsorship": false
     }
   ],
+  "dropped": [],
   "last_cycle_opened": "2026-02-24",
   "last_cycle_basis": "tracker history: 'Software Engineer 1' Jacksonville FL first seen 2026-02-24 (careers-ice.icims.com/jobs/12331)",
   "excluded_reason": null,
   "no_sponsorship": false,
   "jobs_page": "https://careers-ice.icims.com",
   "jobs_spec": null,
-  "evidence": "iCIMS posting pages re-opened 2026-11-16 (HTTP 200 with posting): Associate Full Stack Dev 13532 (1+), Full Stack 13120, Full Stack SWE 13416, Java Dev 11195 (2+) and Junior SDET 14205 still live. Search list read (software, 3 pages): other Java and Full Stack postings need 3+ yrs, so left out. Software Developer 14039 stays gone (410).",
+  "evidence": "iCIMS pages re-opened 2026-11-17 (HTTP 200, Apply shown): 13532 (1+), 13120, 13416, 11195 (2+), 14205 still live. Associate Software Developer 14039 (0-2+ yrs, Jacksonville) is live again, posted 2026-11-17, added. Search lists (software, developer, engineer, junior, associate): other Java, Full Stack, Data and SDET roles need 3+ yrs, left out.",
   "confidence": "high",
   "jobs_spec_basis": "careers-ice.icims.com is ICE careers site; read list and posting pages via HTTP"
 }

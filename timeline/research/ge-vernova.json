@@ -1,31 +1,22 @@
 {
- "company": "GE Vernova",
- "tier": 5,
- "status": "open",
- "postings": [
-  {
-   "title": "AI Engineer",
-   "url": "https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/Greenville/AI-Engineer_R5051916-2",
-   "location": "Greenville, SC",
-   "opened": "2026-09-09",
-   "date_source": "tracker first seen 2026-09-09; workday startDate 2026-09-10 (req R5051916-2)",
-   "deadline": "2026-11-30",
-   "grad_window": "Bachelor's or Master's completed by the start date",
-   "live_verified": "api",
-   "level": "unlabeled",
-   "level_basis": "'entry-level AI Engineer'; 'designed for a recent graduate'; recent graduate, 0-1 year of related experience",
-   "no_sponsorship": false
-  }
- ],
- "last_cycle_opened": "2025-12-10",
- "last_cycle_basis": "tracker: Software Engineering Specialist (Bellevue, WA) first seen 2025-12-10; level unclear",
- "jobs_page": "https://careers.gevernova.com/jobs",
- "jobs_spec": "wd:gevernova/wd5/vernova_externalsite",
- "jobs_spec_basis": "Workday board confirmed live; careers.gevernova.com job links go to it",
- "evidence": "Workday cxs searches 2026-11-17 (jobs.py board returned no response). AI Engineer Greenville R5051916-2 still live (canApply, endDate 2026-11-30, entry-level recent graduate text). Bellevue Power Systems AI/ML SWE needs power-systems AI experience, Roanoke SWE U.S. Persons only, rest senior, intern or non-US.",
- "confidence": "high",
- "checked": "2026-11-17",
- "dropped": [],
- "excluded_reason": null,
- "no_sponsorship": false
+  "company": "GE Vernova",
+  "tier": 5,
+  "status": "closed",
+  "postings": [],
+  "last_cycle_opened": "2025-12-10",
+  "last_cycle_basis": "tracker: Software Engineering Specialist (Bellevue, WA) first seen 2025-12-10; level unclear",
+  "jobs_page": "https://careers.gevernova.com/jobs",
+  "jobs_spec": "wd:gevernova/wd5/vernova_externalsite",
+  "jobs_spec_basis": "Workday board confirmed live; careers.gevernova.com job links go to it",
+  "evidence": "2026-11-20: AI Engineer Greenville R5051916 (this cycle, opened 2026-09-09) is gone: not on the Workday board (1020, full), CXS API 404, and its page shows 'The page you are looking for doesn't exist'. Other US software roles are Staff/Principal, SRE Bellevue or Roanoke U.S.-person embedded; DTDP Hungary is non-US.",
+  "confidence": "high",
+  "checked": "2026-11-20",
+  "dropped": [
+    {
+      "url": "https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/Greenville/AI-Engineer_R5051916-2",
+      "reason": "gone: page shows 'The page you are looking for doesn't exist', not on board, API 404"
+    }
+  ],
+  "excluded_reason": null,
+  "no_sponsorship": false
 }

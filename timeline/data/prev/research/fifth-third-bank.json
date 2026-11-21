@@ -1,16 +1,30 @@
 {
  "company": "Fifth Third Bank",
  "tier": 5,
- "status": "closed",
+ "status": "open",
  "last_cycle_opened": "2025-07-07",
  "last_cycle_basis": "tracker first seen: 'Consumer IT - Data Engineer I' 2025-07-07 (Fifth Third Workday)",
  "jobs_page": "https://fifththird.wd5.myworkdayjobs.com/53careers",
  "jobs_spec": "wd:fifththird/wd5/53careers",
- "evidence": "Workday full board (993) read 2026-11-16 via Workday API: software roles are Lead, Senior, Principal or Director; AI Engineer R70497 (Cincinnati) asked 6+ yrs earlier; rest banking and 2027 internships/co-ops. Earlier IT Leadership Program 2027 still absent, so closed.",
+ "evidence": "Workday cxs searches 2026-11-17 (jobs.py board returned no response). New Data Engineer I-Regulatory Reporting R74837-1 live (canApply, endDate 2026-11-18), builds data solutions and APIs, no years: counted. Other software roles are Lead, Principal or Director. Borderline as data engineering role.",
  "confidence": "medium",
- "postings": [],
+ "postings": [
+  {
+   "title": "Data Engineer I-Regulatory Reporting",
+   "url": "https://fifththird.wd5.myworkdayjobs.com/53careers/job/Cincinnati-OH/Data-Engineer-I-Regulatory-Reporting_R74837-1",
+   "location": "Cincinnati, OH",
+   "opened": "2026-11-17",
+   "date_source": "workday postedOn",
+   "deadline": "2026-11-18",
+   "grad_window": null,
+   "live_verified": "api",
+   "level": "unlabeled",
+   "level_basis": "Level I data engineer; requires Bachelor's degree in CS/IS, no years of experience stated",
+   "no_sponsorship": false
+  }
+ ],
  "dropped": [],
  "no_sponsorship": false,
  "excluded_reason": null,
- "checked": "2026-11-16"
+ "checked": "2026-11-17"
 }

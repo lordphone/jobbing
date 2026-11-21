@@ -1,0 +1,1 @@
+| 2026-11-20 | Roblox | Software Engineer, Communication Safety | https://careers.roblox.com/jobs/8386848 | applied | — | 2026-11-20-roblox-software-engineer-communication-safety | Backend Engineer Intern | Greenhouse 8386848; San Mateo, onsite Tue–Thu; 1–3 yrs; $153.1K–$196.8K; may not employ some US visa categories or sponsor H-1B; applied 2026-11-20 |

@@ -1,7 +1,7 @@
 {
   "company": "Accenture",
   "tier": 5,
-  "checked": "2026-11-16",
+  "checked": "2026-11-17",
   "status": "open",
   "postings": [
     {
@@ -51,6 +51,7 @@
   "no_sponsorship": true,
   "jobs_page": "https://www.accenture.com/us-en/careers/jobsearch",
   "jobs_spec": "wd:accenture/wd103/AccentureCareers",
-  "evidence": "2026-11-16: Workday board search timed out under rate limits; re-opened the 3 Early Career US postings via API (MuleSoft canApply true, AI/ML and Salesforce CPQ detail live). Kept; no-sponsorship line on each. Not a full board read.",
-  "confidence": "medium"
+  "evidence": "2026-11-17: Workday cxs API opened the 3 Early Career US postings (MuleSoft Developer, Salesforce Developer CPQ, AI/ML Computational Science Engineer): all canApply true. Early Career label came from the earlier accenture.com search read. Board over 3000, keyword search only, not a full read. Each says no sponsorship.",
+  "confidence": "medium",
+  "jobs_spec_basis": "jobs.py board errored (429); read Workday cxs API directly with curl"
 }

@@ -1,0 +1,1 @@
+| 2026-11-20 | DoorDash | Software Engineer, Spark Platform | https://job-boards.greenhouse.io/doordashusa/jobs/8192190 | applied | — | 2026-11-20-doordash-software-engineer-spark-platform | Engineering Intern | Greenhouse 8192190; SF / Sunnyvale / Seattle / NYC hybrid; 2+ yrs operating Spark at scale asked (no Spark in inventory); $130.6K–$192K; applied 2026-11-20 |

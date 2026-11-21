@@ -1,7 +1,6 @@
 {
  "company": "The Boring Company",
  "tier": 4,
- "checked": "2026-11-16",
  "status": "open",
  "postings": [
   {
@@ -18,19 +17,15 @@
    "no_sponsorship": false
   }
  ],
- "dropped": [
-  {
-   "url": "https://jobs.gem.com/the-boring-company/1946fb4f-2b0a-493f-a547-477d149f461d",
-   "reason": "gone: absent from the Gem API board's 137 posts on 2026-11-12"
-  }
- ],
+ "dropped": [],
  "last_cycle_opened": null,
  "last_cycle_basis": "evergreen associate posting listed since 2023-11 with no class year; no separate last-cycle opening",
- "excluded_reason": null,
- "no_sponsorship": false,
  "jobs_page": "https://www.boringcompany.com/careers",
  "jobs_spec": null,
- "evidence": "Gem API (137 posts) read 2026-11-16: Full Stack Web Developer (Las Vegas, body 'Full Stack Engineer - External Tools', junior role for fresh grads, updated 2026-11-13) is live on the board; the older associate posting 1946fb4f stays gone. Embedded and Automation Controls roles are not entry SWE. Status changed from closed to open because this posting was found.",
+ "jobs_spec_basis": "no jobs.py spec; Gem public API api.gem.com/job_board/v0/the-boring-company used (jobs.gem.com board linked from careers page)",
+ "evidence": "Gem API (135 posts) read 2026-11-17: Full Stack Web Developer (Las Vegas, junior role for fresh graduates, updated 2026-11-13) still listed and body re-read. Embedded and Automation Controls roles are not entry SWE; older associate posting stays gone.",
  "confidence": "medium",
- "jobs_spec_basis": "no jobs.py spec; Gem public API api.gem.com/job_board/v0/the-boring-company used (jobs.gem.com board linked from careers page)"
+ "checked": "2026-11-17",
+ "excluded_reason": null,
+ "no_sponsorship": false
 }

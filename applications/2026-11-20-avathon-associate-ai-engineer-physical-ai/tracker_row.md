@@ -1,0 +1,1 @@
+| 2026-11-20 | Avathon | Associate AI Engineer, Physical AI | https://avathon.com/company/careers-job-listing/?gh_jid=4736834005 | draft | — | 2026-11-20-avathon-associate-ai-engineer-physical-ai | AI Engineer Intern | Pleasanton; asks for a bachelor's graduating 2027 (he has B.S. 2024 + M.S. 2027), undergrad GPA 3.6+ (3.72); $110–130K |

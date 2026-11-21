@@ -1,31 +1,43 @@
 {
  "company": "Kyndryl",
  "tier": 5,
+ "checked": "2026-11-20",
  "status": "open",
  "postings": [
   {
    "title": "Early Career Consult Program - Associate AI Engineer",
    "url": "https://kyndryl.wd5.myworkdayjobs.com/KyndrylEarlyCareers/job/Dallas-USDALFRI-Frisco-AI-HUB/Early-Career-Consult-Program---Associate-AI-Engineer_R-66739",
-   "location": "Frisco, TX (Dallas Frisco AI Hub)",
-   "opened": "2026-08-12",
-   "date_source": "tracker first seen (same req R-66739; Workday startDate 2026-10-02)",
+   "location": "Frisco, TX",
+   "opened": "2026-10-02",
+   "date_source": "workday startDate",
    "deadline": null,
    "grad_window": null,
    "live_verified": "api",
    "level": "new-grad title",
-   "level_basis": "Early Career Consult Program; 0-3 years of experience in software engineering, AI, machine learning, data engineering",
+   "level_basis": "Early Career program; 0-3 years of experience",
+   "no_sponsorship": true
+  },
+  {
+   "title": "Early Career Consult Program - Associate Data Engineer",
+   "url": "https://kyndryl.wd5.myworkdayjobs.com/KyndrylEarlyCareers/job/Dallas-USDALFRI-Frisco-AI-HUB/Data-Engineer_R-66870-1",
+   "location": "Frisco, TX",
+   "opened": "2026-11-09",
+   "date_source": "workday startDate",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "api",
+   "level": "new-grad title",
+   "level_basis": "Early Career Consult Program title; builds RAG data pipelines and CI/CD",
    "no_sponsorship": true
   }
  ],
  "dropped": [],
  "last_cycle_opened": null,
- "last_cycle_basis": "tracker history: first Kyndryl early-career postings seen 2026-08-12; no earlier cycle found",
+ "last_cycle_basis": "jobs.py history shows no 2025 postings; first Frisco early-career roles seen 2026-08-12",
  "excluded_reason": null,
  "no_sponsorship": false,
  "jobs_page": "https://kyndryl.wd5.myworkdayjobs.com/KyndrylEarlyCareers",
  "jobs_spec": "wd:kyndryl/wd5/KyndrylEarlyCareers",
- "jobs_spec_basis": "careers page EarlyCareers board confirmed; Workday API lists it (28 jobs) and detail shows posting live",
- "evidence": "EarlyCareers Workday cxs API board (29, full) read 2026-11-17: Associate AI Engineer (Frisco TX, R-66739) listed and live (canApply true), 0-3 yrs incl software engineering/AI/ML, no visa sponsorship. Associate Data Engineer and Entry Level Red Hat Specialist (infra) not counted; Granada, Mexico City SWE out of scope.",
- "confidence": "high",
- "checked": "2026-11-17"
+ "evidence": "EarlyCareers Workday full board (30) read 2026-11-20 with cxs detail: Associate AI Engineer and Associate Data Engineer (Frisco TX) live with Apply, no sponsorship. Associate Creative Technologist is not software. Other early-career roles are non-US or infrastructure.",
+ "confidence": "medium"
 }

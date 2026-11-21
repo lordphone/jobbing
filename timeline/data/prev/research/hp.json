@@ -1,7 +1,7 @@
 {
  "company": "HP",
  "tier": 5,
- "checked": "2026-11-16",
+ "checked": "2026-11-17",
  "status": "open",
  "postings": [
   {
@@ -70,6 +70,6 @@
  "jobs_page": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite",
  "jobs_spec": "wd:hp/wd5/ExternalCareerSite",
  "jobs_spec_basis": "saved board confirmed; board read in full this run",
- "evidence": "2026-11-16: Workday board (931, full) read via curl (jobs.py got 429). Four earlier entry postings re-checked via cxs, all live and kept (UNI4745, UNI4485, UNI4815, 3169949). C++ Engineer 3167069 (Austin) now permission denied and absent from list, dropped. Software Developer in Test (Fort Collins) and Software Systems Engineer (Spring) say typical 2-4 yrs, left out.",
+ "evidence": "2026-11-17: all four earlier entry postings re-checked via Workday cxs and live with Apply (UNI4745, UNI4485, UNI4815, 3169949). Earlier dropped C++ Engineer 3167069 still gone. Entry Product Engineer (Corvallis) is hardware product engineering, not counted. Board searches rate-limited (429) so not re-read in full.",
  "confidence": "medium"
 }

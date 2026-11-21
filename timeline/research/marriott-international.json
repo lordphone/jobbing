@@ -2,24 +2,24 @@
  "company": "Marriott International",
  "tier": 5,
  "status": "closed",
+ "postings": [],
  "dropped": [
   {
    "url": "https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26099780",
-   "reason": "gone: Oracle requisition API returns no item for this id (2026-11-16); earlier page said no longer available"
+   "reason": "gone: jobs.py detail says NOT ON THE BOARD and not in board listing (2026-11-20)"
   },
   {
    "url": "https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26099783",
-   "reason": "gone: Oracle requisition API returns no item for this id (2026-11-16)"
+   "reason": "gone: not in the Oracle board listing (2026-11-20); API returned no item 2026-11-17"
   }
  ],
  "last_cycle_opened": "2025-11-05",
  "last_cycle_basis": "tracker first-seen: Associate Software Engineer - Platform Engineering, Bethesda MD, https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25174792",
  "jobs_page": "https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/jobs",
  "jobs_spec": "oracle:ejwl.fa.us2.oraclecloud.com/CX",
- "evidence": "2026-11-17: Oracle REST detail query returns no item for the Aug 2026 Associate SWE reqs 26099780 and 26099783 while live reqs return, so both are gone. Keyword searches show hotel/international roles and Bethesda senior/director tech only. jobs.py board gave no output (timeout). No entry-level US SWE live.",
+ "evidence": "2026-11-20: Oracle board searched (6671 listed, keyword searches, not full): US tech roles are Senior, Director, Manager or FLEX senior; engineer I roles are hotel maintenance. Aug 2026 Associate SWE reqs 26099780/26099783 no longer on board, so closed.",
  "confidence": "medium",
- "checked": "2026-11-17",
- "postings": [],
+ "checked": "2026-11-20",
  "excluded_reason": null,
  "no_sponsorship": false
 }

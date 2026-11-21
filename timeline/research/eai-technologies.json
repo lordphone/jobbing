@@ -1,6 +1,7 @@
 {
  "company": "EAi Technologies",
  "tier": 5,
+ "checked": "2026-11-20",
  "status": "open",
  "postings": [
   {
@@ -43,14 +44,13 @@
    "no_sponsorship": false
   }
  ],
- "last_cycle_basis": "none found (tracker first seen 2026-08-02 only)",
- "jobs_spec": null,
- "jobs_page": "https://eaiti.applytojob.com",
- "evidence": "2026-11-17: applytojob board lists 9 jobs; three entry-level software developer postings (Vienna VA, page datePosted 2026-10-06, tracker first seen earlier) fetched over HTTP, still show Apply, no clearance or citizenship line. Software Developer is Mid Level, QA entry-level left out; rolling.",
- "confidence": "medium",
- "checked": "2026-11-17",
  "dropped": [],
  "last_cycle_opened": null,
+ "last_cycle_basis": "none found (tracker first seen 2026-08-02 only)",
  "excluded_reason": null,
- "no_sponsorship": false
+ "no_sponsorship": false,
+ "jobs_page": "https://eaiti.applytojob.com",
+ "jobs_spec": null,
+ "evidence": "applytojob board (9 jobs) read over HTTP 2026-11-20: three entry-level software developer postings (Vienna VA) still listed with Apply; no clearance or citizenship line found (one says OPT, H1B, residents and citizens welcome). Software Developer and Senior roles and QA entry role left out as unclear or non-SWE.",
+ "confidence": "medium"
 }

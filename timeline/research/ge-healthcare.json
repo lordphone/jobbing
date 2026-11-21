@@ -1,22 +1,22 @@
 {
-  "postings": [],
-  "dropped": [
-    {
-      "url": "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Waukesha/Edison-Engineering-Development-Program_R4043922-1",
-      "reason": "gone: Workday posting API returns 404 and the req is not on the board (rechecked 2026-11-17; only Beijing Edison EDP remains)"
-    }
-  ],
-  "last_cycle_opened": "2025-11-25",
-  "last_cycle_basis": "tracker: Software Engineer 1 - MIM Platform (Orange, OH) first seen 2025-11-25",
-  "excluded_reason": null,
-  "no_sponsorship": false,
-  "jobs_spec": "wd:gehc/wd5/GEHC_ExternalSite",
-  "confidence": "medium",
-  "checked": "2026-11-17",
-  "company": "GE HealthCare",
-  "tier": 5,
-  "status": "closed",
-  "jobs_page": "https://careers.gehealthcare.com/global/en/search-results",
-  "jobs_spec_basis": "saved board confirmed; careers page search results come from gehc Workday",
-  "evidence": "Workday searches (software, early career, graduate, Edison) read 2026-11-17 via the Workday JSON API. Edison EDP Waukesha (R4043922) still 404 and off the board, so closed; only Beijing Edison remains. Remaining US software roles ask 4+ yrs (Full Stack, AI Applications) or are firmware/systems."
+ "postings": [],
+ "dropped": [
+  {
+   "url": "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Waukesha/Edison-Engineering-Development-Program_R4043922-1",
+   "reason": "gone: Workday posting API 404 and req not on the board (rechecked 2026-11-20)"
+  }
+ ],
+ "last_cycle_opened": "2025-11-25",
+ "last_cycle_basis": "tracker: Software Engineer 1 - MIM Platform (Orange, OH) first seen 2025-11-25",
+ "excluded_reason": null,
+ "no_sponsorship": false,
+ "jobs_spec": "wd:gehc/wd5/GEHC_ExternalSite",
+ "confidence": "medium",
+ "checked": "2026-11-20",
+ "company": "GE HealthCare",
+ "tier": 5,
+ "status": "closed",
+ "jobs_page": "https://careers.gehealthcare.com/global/en/search-results",
+ "jobs_spec_basis": "saved board confirmed; careers page search results come from gehc Workday",
+ "evidence": "Workday cxs searches (software engineer, early career, graduate, software developer) read 2026-11-20: US software roles are Senior/Staff/Manager or firmware; entry-level SWE roles are Bengaluru/Europe. Edison EDP Waukesha R4043922 still gone, so closed."
 }

@@ -1,0 +1,62 @@
+% HPE — Systems / Software Engineer I Graduate — 1214972, Sunnyvale
+\documentclass[11pt, letterpaper]{article}
+\input{../../shared/preamble}
+\setlist*[itemize]{itemsep=0.7pt}
+
+\begin{document}
+
+\header{Mountain View, CA}
+
+\section{Education}
+\edu{Carnegie Mellon University}{M.S.\ in Software Engineering \ $|$ \ GPA: 4.0 / 4.0}{Expected May 2027}{}
+Selected Coursework: Distributed Systems, Foundations of Software Engineering, Machine Learning\\[1pt]
+\edu{University of Wisconsin--Madison}{B.S.\ in Computer Science \& B.S.\ in Computer Engineering \ $|$ \ GPA: 3.72 / 4.0}{May 2024}{}
+Selected Coursework: Operating Systems, Computer Architecture, Algorithms
+
+\section{Work Experience}
+\role{NewsBreak}{Software Engineering Intern}{May -- August 2026}{Mountain View, CA}
+\begin{itemize}
+  \item Built the Python (FastAPI) backend for \href{https://apps.apple.com/app/id6762649287}{SportsBreak} from its first commit to 89 REST endpoints as sole backend author, with $\sim$1{,}450 offline tests gating every merge in CI (ruff, pyright, pytest).
+  \item Moved nine third-party integrations, including the LLM, search, and push APIs, behind the backend, so the shipped iOS binary contains zero third-party API credentials.
+  \item Shipped a Stripe web checkout whose only trusted fulfillment path is a signature-verified webhook, made idempotent with reclaim of stale pending orders.
+  \item Spot-checked two closed security tickets against the code, found the fixes absent, and reopened both with line-level evidence; added ``a status field is not evidence of a code change'' to the team doc.
+  \item Stood up the service on production Kubernetes (EKS) on day 3, building a two-stage amd64 image after the pymongo C extension crashed with SIGILL on arm64.
+  \item Root-caused ad adapters missing from the app binary to the linker dead-stripping static archives that were loaded only by name; proved the \texttt{-ObjC} fix with a +7.5\,MB binary delta and adapter symbols going from 0 to 2.
+\end{itemize}
+
+\vspace{1pt}
+\role{Haddee Education}{Engineering Lead}{June -- September 2025}{San Diego, CA}
+\begin{itemize}
+  \item Led an 8-intern team through Agile sprints to ship a React, Next.js, FastAPI, and Supabase MVP on GCP App Engine; broke down user stories, led PR reviews, and mentored interns on Git workflows and testing.
+  \item Designed the database schemas and REST APIs for LangChain LLM features, including resume parsing, improvement suggestions, and AI job matching.
+\end{itemize}
+
+\vspace{1pt}
+\role{ZenAI --- MiraclePlus (Formerly YC China) F23}{Full Stack Developer}{September -- December 2023}{Beijing, China}
+\begin{itemize}
+  \item Built a VC-backed startup's LLM mock-interview web app from 0$\to$1 as the sole engineer in React, Next.js, and Supabase; owned authentication, session state, and database interactions.
+  \item Demoed the product and iterated quickly with clients until three 200--500-person companies signed contracts.
+\end{itemize}
+
+\section{Research Experience}
+\role{Control \& Learning Group --- Carnegie Mellon University}{Graduate Researcher $|$ Advisor: Prof.\ Yorie Nakahira}{February -- June 2026}{}
+\begin{itemize}
+  \item Developed an Online Adaptive Probabilistic Safety Certificate with PhD researchers to guarantee long-term safety for stochastic systems; outperformed Adaptive MPC in 3-DOF vehicle simulations.
+\end{itemize}
+
+\section{Skills}
+\begin{tabularx}{\textwidth}{@{}l @{\hspace{7pt}} >{\raggedright\arraybackslash}X@{}}
+  \textbf{Languages} & C, Python, Java, Swift, Go, SQL, Bash \\[1pt]
+  \textbf{Systems} & Linux, Docker, Kubernetes (EKS), Helm, NVIDIA Jetson, mitmproxy, Git \\[1pt]
+  \textbf{Testing \& CI} & pytest, Unit Testing, pyright, ruff, GitHub Actions, Jenkins, CI/CD \\[1pt]
+  \textbf{Backend \& Cloud} & FastAPI, REST APIs, PostgreSQL, MongoDB, Stripe, AWS, GCP \\[1pt]
+  \textbf{Certifications} & AWS Certified Solutions Architect -- Associate, AWS Certified Cloud Practitioner \\
+\end{tabularx}
+
+\section{Projects}
+\begin{itemize}
+  \item \textbf{Operating Systems (UW--Madison):} Contributed xv6 system-call entry points and a \texttt{clone} wrapper that validates pointer arguments at the user/kernel boundary; wrote a pthread quicksort in C.
+  \item \textbf{Wisconsin Autonomous:} Integrated wheel-speed encoders with voltage-to-frequency converters on the competition rover and streamed real-time data to the onboard NVIDIA Jetson.
+\end{itemize}
+
+\end{document}

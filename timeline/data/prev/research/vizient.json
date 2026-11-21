@@ -1,7 +1,7 @@
 {
  "company": "Vizient",
  "tier": 5,
- "checked": "2026-11-16",
+ "checked": "2026-11-17",
  "status": "open",
  "postings": [
   {
@@ -77,6 +77,7 @@
  "no_sponsorship": false,
  "jobs_page": "https://careers.vizientinc.com/careers",
  "jobs_spec": "eightfold:careers.vizientinc.com/vizientinc.com",
- "evidence": "Eightfold board (273, full US) re-read 2026-11-16: all five counted postings still listed (Associate SWE 0-2 yrs x4, Software Engineer 2 yrs required, no lead duties). Left out Quality, Data Policy, AVP roles.",
+ "jobs_spec_basis": "jobs.py eightfold board returned no response; careers.vizientinc.com pcsx search API works",
+ "evidence": "Eightfold pcsx search read 2026-11-17 (query software/engineer/developer): all five counted postings still listed (Associate SWE 0-2 yrs x4, Software Engineer 2 yrs required, no lead duties). Left out Quality, Sr/Staff, product management roles.",
  "confidence": "medium"
 }

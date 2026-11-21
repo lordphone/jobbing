@@ -1,22 +1,9 @@
 {
   "company": "Motorola Solutions",
   "tier": 5,
-  "checked": "2026-11-17",
+  "checked": "2026-11-20",
   "status": "open",
   "postings": [
-    {
-      "title": "Android Software Engineer",
-      "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/Android-Software-Engineer_R62561",
-      "location": "Plantation, FL",
-      "opened": "2026-09-10",
-      "date_source": "tracker first seen",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "new-grad title",
-      "level_basis": "Position Type New Grad; Bachelor's; '1+ years of Actual Working Android development experience'; $73,800 - $97,600",
-      "no_sponsorship": false
-    },
     {
       "title": "Jr. Software Engineer, AI Agent Platform",
       "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Ontario-Remote-Work/Jr-Software-Engineer--AI-Agent-Platform_R66300",
@@ -31,27 +18,27 @@
       "no_sponsorship": false
     },
     {
-      "title": "Software Engineer",
-      "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Software-Engineer_R69235",
-      "location": "Schaumburg, IL",
-      "opened": "2026-10-22",
+      "title": "AI Software Engineer (Proposal Tools)",
+      "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Chicago-IL/AI-Software-Engineer--Proposal-Tools-_R70918",
+      "location": "Chicago, IL; Allen, TX; Plantation, FL",
+      "opened": "2026-11-18",
       "date_source": "workday startDate",
       "deadline": null,
       "grad_window": null,
       "live_verified": "api",
       "level": "unlabeled",
-      "level_basis": "Bachelor's or Master's; '1 to 2 years of relevant embedded system software development experience'",
+      "level_basis": "requires Bachelor's Degree and '2+ years of experience in software development'; assigned-task duties, no lead or mentor duties",
       "no_sponsorship": true
     }
   ],
   "dropped": [
     {
-      "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Utah-US-Offsite/Software-Engineer--R60390-Copy-_R70008",
-      "reason": "gone: Workday posting API returns not found and the req is absent from the board and its Utah keyword searches (2026-11-17)"
+      "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/Android-Software-Engineer_R62561",
+      "reason": "gone: jobs.py detail says NOT ON THE BOARD, cxs API returns 404, absent from the 34 Android search results"
     },
     {
-      "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Allen-TX-TX139/Embedded-Software-Engineer_R68965-1",
-      "reason": "gone: Workday API returns HTTP 404 and keyword search no longer lists it"
+      "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Software-Engineer_R69235",
+      "reason": "ruled out: 'US Citizenship required'"
     }
   ],
   "last_cycle_opened": "2025-08-19",
@@ -60,7 +47,7 @@
   "no_sponsorship": false,
   "jobs_page": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers",
   "jobs_spec": "wd:motorolasolutions/wd5/Careers",
-  "evidence": "Workday board keyword searches (software engineer, new grad, Jr., entry level, developer) read 2026-11-17 via API. Android SWE Plantation, Jr SWE AI Agent Platform, Schaumburg SWE (1-2 yrs) still live. Utah SWE R70008 and Allen TX SWE gone. Silvus, Schaumburg embedded and Chicago Android roles need US citizen/person: not counted.",
-  "confidence": "high",
-  "jobs_spec_basis": "saved board confirmed; lists Motorola roles"
+  "evidence": "Workday board listing (380, capped) plus cxs keyword searches read 2026-11-20. Jr. Software Engineer, AI Agent Platform (Canada remote) still live. New: AI Software Engineer (Proposal Tools), 2+ yrs, no lead duties. Android SWE Plantation R62561 is gone (API 404, absent from Android search). Schaumburg SWE now says 'US Citizenship required'. Silvus/embedded/LA roles need US citizen/person; Salesforce Vancouver asks 3+ yrs.",
+  "confidence": "medium",
+  "jobs_spec_basis": "saved board answers; listing capped, keyword searches read"
 }

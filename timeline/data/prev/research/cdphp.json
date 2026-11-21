@@ -1,8 +1,7 @@
 {
- "checked": "2026-11-16",
- "excluded_reason": null,
- "no_sponsorship": false,
- "dropped": [],
+ "company": "CDPHP",
+ "tier": 5,
+ "checked": "2026-11-17",
  "postings": [
   {
    "title": "AI Engineer (I/II)",
@@ -31,14 +30,15 @@
    "no_sponsorship": false
   }
  ],
- "company": "CDPHP",
- "tier": 5,
- "status": "open",
+ "dropped": [],
  "last_cycle_opened": null,
  "last_cycle_basis": "no earlier CDPHP postings in tracker history",
+ "excluded_reason": null,
+ "no_sponsorship": false,
  "jobs_page": "https://careers.cdphp.com/us/en",
  "jobs_spec": "wd:lthc/wd1/CDPHPCareers",
- "jobs_spec_basis": "careers.cdphp.com is Phenom with no direct Workday link; tracker job links and board name CDPHPCareers match; 30 postings, full",
- "evidence": "Workday board lthc/CDPHPCareers (30, full) read 2026-11-16 via API. Two multi-level postings (AI Engineer I/II, Software Engineer - ETL) have a Level I needing only a degree, no years. Salesforce Developer asks 1+ yr Level I, left out. No dated new-grad program.",
- "confidence": "medium"
+ "status": "open",
+ "evidence": "Workday board lthc/CDPHPCareers (searched 2026-11-17 via API, detail lookups ok): AI Engineer I/II and Software Engineer - ETL both live; Level I needs only a degree, no years. Salesforce Developer asks 1+ yr Level I, left out. Matches tracker lead. No dated new-grad program.",
+ "confidence": "medium",
+ "jobs_spec_basis": "Careers page Apply links go to lthc.wd1 Workday CDPHPCareers."
 }

@@ -19,13 +19,14 @@
  "last_cycle_basis": "tracker shows on or before 2026-06-13 only; not a software role",
  "excluded_reason": null,
  "no_sponsorship": true,
- "checked": "2026-11-17",
+ "checked": "2026-11-20",
  "company": "Shell plc (Shell USA)",
  "tier": 5,
  "status": "open",
  "jobs_page": "https://shell.wd3.myworkdayjobs.com/ShellCareers",
  "jobs_spec": "wd:shell/wd3/ShellCareers",
  "jobs_spec_basis": "jobs.py board failed here; queried Workday cxs API directly and it answered",
- "evidence": "Workday cxs detail 2026-11-17: Graduate Program 2027 US live, canApply true, ends 2027-02-01; covers IT/digital function, software not separate. Kept as counted.",
- "confidence": "medium"
+ "evidence": "wd:shell full board (135) read 2026-11-20: Shell Graduate Program 2027 - United States still live (ends 2027-02-01, Houston/Norco/Midland/New Orleans/San Diego, covers IT/digital function). DTA Software Engineer asks 3-6 yrs. Kept as counted.",
+ "confidence": "medium",
+ "deadline": "2027-02-01"
 }

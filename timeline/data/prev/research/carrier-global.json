@@ -1,52 +1,43 @@
 {
-  "company": "Carrier Global",
-  "tier": 5,
-  "status": "open",
-  "postings": [
-    {
-      "title": "Digital Technology Leadership Program",
-      "url": "https://carrier.wd5.myworkdayjobs.com/jobs/job/CAF77-CCS---CIB-13995-Pasteur-Boulevard-Palm-Beach-Gardens-FL-33418-USA/Digital-Technology-Leadership-Program_30216139",
-      "location": "Palm Beach Gardens, FL",
-      "opened": "2026-10-30",
-      "date_source": "workday startDate",
-      "deadline": "2026-11-27",
-      "grad_window": "2026 or 2027 graduates, start June 2027",
-      "live_verified": "api",
-      "level": "new-grad title",
-      "level_basis": "Two-year program for college graduates; \"2026 or 2027 graduate\"; rotations incl. data and AI, digital products, enterprise systems",
-      "no_sponsorship": true
-    },
-    {
-      "title": "Digital Technology Leadership Program",
-      "url": "https://carrier.wd5.myworkdayjobs.com/jobs/job/CAF77-CCS---CIB-13995-Pasteur-Boulevard-Palm-Beach-Gardens-FL-33418-USA/Digital-Technology-Leadership-Program_30221405-3",
-      "location": "Palm Beach Gardens, FL",
-      "opened": "2026-10-30",
-      "date_source": "workday startDate",
-      "deadline": "2026-11-27",
-      "grad_window": "2026 or 2027 graduates, start June 2027",
-      "live_verified": "api",
-      "level": "new-grad title",
-      "level_basis": "Two-year program for college graduates; \"2026 or 2027 graduate\"; rotations incl. data and AI, digital products, enterprise systems",
-      "no_sponsorship": true
-    }
-  ],
-  "dropped": [
-    {
-      "url": "https://carrier.wd5.myworkdayjobs.com/jobs/job/CAF77-CCS---CIB-13995-Pasteur-Boulevard-Palm-Beach-Gardens-FL-33418-USA/Digital-Technology-Leadership-Program_30218706",
-      "reason": "gone: Workday job API returns 403 and the req is not on the full board 2026-11-16"
-    },
-    {
-      "url": "https://carrier.wd5.myworkdayjobs.com/jobs/job/CAF77-CCS---CIB-13995-Pasteur-Boulevard-Palm-Beach-Gardens-FL-33418-USA/Digital-Technology-Leadership-Program_30218707-1",
-      "reason": "gone: Workday job API returns 403 and the req is not on the full board 2026-11-16"
-    }
-  ],
-  "last_cycle_opened": null,
-  "last_cycle_basis": "No 2025-07..2026-01 new-grad SWE posting found; DTLP first seen 2026-08-23 is this cycle",
-  "excluded_reason": null,
-  "no_sponsorship": false,
-  "jobs_page": "https://carrier.wd5.myworkdayjobs.com/jobs",
-  "jobs_spec": "wd:carrier/wd5/jobs",
-  "evidence": "2026-11-16: Workday full board (990) read in browser. Two Digital Technology Leadership Program reqs (Palm Beach Gardens FL, 2026 or 2027 grads, June 2027 start, GPA 3.0, no sponsorship) listed, canApply true, end 2026-11-27. Reqs 30218706 and 30218707-1 now return 403 and are off the board. Borderline software track, kept.",
-  "confidence": "medium",
-  "checked": "2026-11-16"
+ "company": "Carrier Global",
+ "tier": 5,
+ "status": "open",
+ "postings": [
+  {
+   "title": "Digital Technology Leadership Program",
+   "url": "https://carrier.wd5.myworkdayjobs.com/jobs/job/CAF77-CCS---CIB-13995-Pasteur-Boulevard-Palm-Beach-Gardens-FL-33418-USA/Digital-Technology-Leadership-Program_30216139",
+   "location": "Palm Beach Gardens, FL",
+   "opened": "2026-10-30",
+   "date_source": "workday startDate",
+   "deadline": "2026-11-27",
+   "grad_window": "2026 or 2027 graduates, start June 2027",
+   "live_verified": "api",
+   "level": "new-grad title",
+   "level_basis": "Two-year program for college graduates; \"2026 or 2027 graduate\"; rotations incl. data and AI, digital products, enterprise systems",
+   "no_sponsorship": true
+  },
+  {
+   "title": "Digital Technology Leadership Program",
+   "url": "https://carrier.wd5.myworkdayjobs.com/jobs/job/CAF77-CCS---CIB-13995-Pasteur-Boulevard-Palm-Beach-Gardens-FL-33418-USA/Digital-Technology-Leadership-Program_30221405-3",
+   "location": "Palm Beach Gardens, FL",
+   "opened": "2026-10-30",
+   "date_source": "workday startDate",
+   "deadline": "2026-11-27",
+   "grad_window": "2026 or 2027 graduates, start June 2027",
+   "live_verified": "api",
+   "level": "new-grad title",
+   "level_basis": "Two-year program for college graduates; \"2026 or 2027 graduate\"; rotations incl. data and AI, digital products, enterprise systems",
+   "no_sponsorship": true
+  }
+ ],
+ "dropped": [],
+ "last_cycle_opened": null,
+ "last_cycle_basis": "No 2025-07..2026-01 new-grad SWE posting found; DTLP first seen 2026-08-23 is this cycle",
+ "excluded_reason": null,
+ "no_sponsorship": false,
+ "jobs_page": "https://carrier.wd5.myworkdayjobs.com/jobs",
+ "jobs_spec": "wd:carrier/wd5/jobs",
+ "evidence": "2026-11-17: Workday full board (987) read via CXS in browser. Two Digital Technology Leadership Program reqs (Palm Beach Gardens FL, 2026 or 2027 grads, June 2027 start, GPA 3.0, no sponsorship) live, canApply true, end 2026-11-27. Engineering Leadership Program needs an engineering degree, not counted. Borderline software track, kept.",
+ "confidence": "medium",
+ "checked": "2026-11-17"
 }

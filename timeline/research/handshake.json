@@ -1,7 +1,7 @@
 {
  "company": "Handshake",
  "tier": 4,
- "checked": "2026-11-17",
+ "checked": "2026-11-20",
  "status": "open",
  "postings": [
   {
@@ -18,19 +18,6 @@
    "no_sponsorship": false
   },
   {
-   "title": "Software Engineer I, Build Review & Test",
-   "url": "https://jobs.ashbyhq.com/handshake/b434ac30-8288-417a-96b0-29fa8dac7d58",
-   "location": "San Francisco, CA",
-   "opened": "2026-10-07",
-   "date_source": "ashby publishedAt",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "new-grad title",
-   "level_basis": "Level I title; asks about 3-5 yrs but says no dev-tools/AI background needed; $136K-$170K",
-   "no_sponsorship": false
-  },
-  {
    "title": "Machine Learning Engineer (posting text: Machine Learning Engineer I, Growth Relevance)",
    "url": "https://jobs.ashbyhq.com/handshake/42aca7f5-2f58-40ef-a6ce-19027d32a12f",
    "location": "San Francisco, CA",
@@ -44,13 +31,18 @@
    "no_sponsorship": false
   }
  ],
- "dropped": [],
+ "dropped": [
+  {
+   "url": "https://jobs.ashbyhq.com/handshake/b434ac30-8288-417a-96b0-29fa8dac7d58",
+   "reason": "gone: not on the Ashby board; posting page shows 'Job not found' (404) on 2026-11-20"
+  }
+ ],
  "last_cycle_opened": "2025-09-07",
  "last_cycle_basis": "Tracker first seen 'Fullstack Engineer I (TypeScript focused)' SF/NYC 2025-09-08, https://jobs.ashbyhq.com/handshake/cf0cac2a-75c7-4872-aa6e-0d78ed98301f",
  "excluded_reason": null,
  "no_sponsorship": false,
  "jobs_page": "https://jobs.ashbyhq.com/handshake",
  "jobs_spec": "ashby:handshake",
- "evidence": "ashby:handshake full board (71) read 2026-11-17: SWE I Promotions, SWE I Build Review & Test and ML Engineer I (all SF) live on the board; ML Engineer republished 2026-11-10, earlier opened date kept. MTS roles ask 2-10 or 3+ yrs; FDE I is India; FDE Enterprise AI customer-facing, not counted.",
+ "evidence": "ashby:handshake full board (69) read 2026-11-20: SWE I Promotions and ML Engineer I (both SF) still live; SWE I Build Review & Test now 'Job not found'. MTS roles ask 2-10 or 3+ yrs; FDE I is India; FDE Enterprise AI customer-facing, not counted.",
  "confidence": "high"
 }

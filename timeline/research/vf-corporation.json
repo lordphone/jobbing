@@ -1,17 +1,16 @@
 {
+  "checked": "2026-11-20",
+  "postings": [],
+  "dropped": [],
+  "last_cycle_opened": null,
+  "last_cycle_basis": "none found",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_spec": "wd:vfc/wd5/vfc_careers",
   "company": "VF Corporation",
   "tier": 5,
   "status": "no_program_found",
-  "last_cycle_opened": null,
-  "last_cycle_basis": "no tracker history found",
   "jobs_page": "https://vfc.wd5.myworkdayjobs.com/vfc_careers",
-  "jobs_spec": "wd:vfc/wd5/vfc_careers",
-  "evidence": "Workday CXS API read in full 2026-11-17 (1288 postings): engineer/developer titles are product/sourcing developers or Asia/EMEA; AI and data roles are Senior/Manager; only an EMEA intern. No entry-level SWE.",
-  "confidence": "medium",
-  "postings": [],
-  "dropped": [],
-  "no_sponsorship": false,
-  "excluded_reason": null,
-  "checked": "2026-11-17",
-  "jobs_spec_basis": "saved wd:vfc board read in full via Workday CXS API (jobs.py board printed no response)"
+  "evidence": "Workday CXS API read in full 2026-11-20 (1327 postings; an earlier call hit rate limits and returned a partial list, retried): engineer/developer titles are product/sourcing/costing developers and engineers, mostly Asia; US tech and AI roles are Senior, Manager or VP. No entry-level software role.",
+  "confidence": "medium"
 }

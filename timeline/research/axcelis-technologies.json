@@ -1,7 +1,7 @@
 {
  "company": "Axcelis Technologies",
  "tier": 5,
- "checked": "2026-11-17",
+ "checked": "2026-11-20",
  "status": "open",
  "postings": [
   {
@@ -12,7 +12,7 @@
    "date_source": "workday startDate (postedOn 30+ days ago)",
    "deadline": null,
    "grad_window": null,
-   "live_verified": "browser",
+   "live_verified": "api",
    "level": "unlabeled",
    "level_basis": "Position summary: 'This entry-level role develops, tests, supports, and improves custom business applications'; requires 0-2 years of software development experience; Bachelor's in CS",
    "no_sponsorship": false
@@ -25,7 +25,7 @@
  "no_sponsorship": false,
  "jobs_page": "https://axcelis.wd1.myworkdayjobs.com/axcelis",
  "jobs_spec": "wd:axcelis/wd1/axcelis",
- "jobs_spec_basis": "saved Workday site axcelis is the careers board; jobs.py board flaky, read via cxs API in browser",
- "evidence": "Workday cxs API in browser (90 postings, all read) 2026-11-17: Eng SW Applications I (Beverly MA) still listed, canApply true, entry-level, 0-2 yrs, startDate 2026-09-15. Full Stack SWE is 5+ yr; QA and senior SW roles not counted.",
+ "jobs_spec_basis": "saved Workday site axcelis is the careers board; jobs.py board gave no response, read via cxs API with curl",
+ "evidence": "Workday cxs API 2026-11-20 (software, developer, engineer searches): Eng SW Applications I (Beverly MA) still listed, canApply true, entry-level, 0-2 yrs, startDate 2026-09-15. Full Stack SWE is senior, QA and senior SW roles not counted.",
  "confidence": "medium"
 }

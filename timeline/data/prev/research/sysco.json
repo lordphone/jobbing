@@ -1,7 +1,7 @@
 {
   "company": "Sysco",
   "tier": 5,
-  "checked": "2026-11-16",
+  "checked": "2026-11-17",
   "status": "no_program_found",
   "postings": [],
   "dropped": [],
@@ -11,6 +11,7 @@
   "no_sponsorship": false,
   "jobs_page": "https://sysco.wd5.myworkdayjobs.com/syscocareers",
   "jobs_spec": "wd:sysco/wd5/syscocareers",
-  "evidence": "Workday board (over 2000 jobs, mostly operations) searched by software, engineer, developer, data, graduate, early career 2026-11-16. Only software roles: Sysco LABS Sri Lanka, and Software Engineer Sysco Canada (R275003) asking minimum 3 years IT experience, so not entry-level. No US entry SWE.",
-  "confidence": "high"
+  "evidence": "2026-11-17 Workday board (over 2000 jobs, mostly operations) searched by software, developer, engineer, early career, graduate, entry level. Software roles: Sysco LABS Sri Lanka, Sysco Canada Software Engineer (R275003, minimum 3 years IT experience), two Salesforce Software Engineers (2-5 yrs). No entry-level SWE in US or Canada.",
+  "confidence": "high",
+  "jobs_spec_basis": "jobs.py board errored; read Workday cxs API directly with curl"
 }

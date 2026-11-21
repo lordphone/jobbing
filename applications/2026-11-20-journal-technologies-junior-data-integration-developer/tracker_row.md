@@ -1,0 +1,1 @@
+| 2026-11-20 | Journal Technologies | Junior Data Integration Developer | https://ats.rippling.com/journaltech/jobs/c16c782e-f2e0-490a-b3fc-061a5df2fa8d | draft | — | 2026-11-20-journal-technologies-junior-data-integration-developer | Backend Engineer Intern | LA / Logan / Victoria BC / remote US; Canadian or US citizens or PRs only, no sponsorship; ETL, T-SQL |

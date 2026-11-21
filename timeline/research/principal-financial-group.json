@@ -1,22 +1,22 @@
 {
- "company": "Principal Financial Group",
- "tier": 5,
- "checked": "2026-11-17",
- "postings": [],
- "dropped": [
-  {
-   "url": "https://careers.principal.com/jobs/53906?lang=en-us",
-   "reason": "gone: Software Engineer I req 53906 absent from the full jobs API list and its job endpoint returns 404"
-  }
- ],
- "last_cycle_opened": null,
- "last_cycle_basis": "tracker shows ad hoc Software Engineer 1 / Software Engineer 2 - Salesforce focused first seen 2026-08-20 (Des Moines); no dated new-grad track found",
- "excluded_reason": null,
- "no_sponsorship": true,
- "jobs_page": "https://careers.principal.com/careers-home/jobs",
- "jobs_spec": null,
- "status": "closed",
- "evidence": "careers.principal.com jobs API read in full 2026-11-17 (146 jobs): Software Engineer I req 53906 (Des Moines, posted 2026-10-29) still absent, endpoint 404, so closed. Other US SWE roles are Sr; Quantitative Developer (ML & AI) 52604 needs master+2 yrs or bachelor+8, left out. No sponsorship.",
- "confidence": "high",
- "jobs_spec_basis": "No API spec; careers.principal.com/api/jobs lists all jobs (146 read)."
+  "company": "Principal Financial Group",
+  "tier": 5,
+  "checked": "2026-11-20",
+  "postings": [],
+  "dropped": [
+    {
+      "url": "https://careers.principal.com/jobs/53906?lang=en-us",
+      "reason": "gone: Software Engineer I req 53906 absent from the full jobs API list and its job endpoint returns 404"
+    }
+  ],
+  "last_cycle_opened": null,
+  "last_cycle_basis": "tracker shows ad hoc Software Engineer 1 / Software Engineer 2 - Salesforce focused first seen 2026-08-20 (Des Moines); no dated new-grad track found",
+  "excluded_reason": null,
+  "no_sponsorship": true,
+  "jobs_page": "https://careers.principal.com/careers-home/jobs",
+  "jobs_spec": null,
+  "status": "closed",
+  "evidence": "2026-11-20: careers.principal.com jobs API read (164 jobs): Software Engineer I req 53906 (Des Moines, posted 2026-10-29) still absent, so closed. Other US SWE roles are Sr; Quantitative Developer (ML & AI) 52604 needs master+2 yrs or bachelor+8, left out. No sponsorship.",
+  "confidence": "high",
+  "jobs_spec_basis": "No API spec; careers.principal.com/api/jobs lists all jobs (146 read)."
 }

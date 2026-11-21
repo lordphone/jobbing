@@ -1,5 +1,5 @@
 {
-  "checked": "2026-11-16",
+  "checked": "2026-11-17",
   "postings": [],
   "dropped": [],
   "last_cycle_opened": null,
@@ -12,6 +12,6 @@
   "jobs_page": "https://goodrx.wd1.myworkdayjobs.com/Careers",
   "jobs_spec": "wd:goodrx/wd1/Careers",
   "jobs_spec_basis": "jobs.py board failed; Workday page opened in browser and cxs API both show 0 jobs, saved board kept",
-  "evidence": "Workday board opened in browser 2026-11-16 shows '0 JOBS FOUND, There are no job openings at this time' (cxs total 0). Earlier read 2026-11-12 had 8 roles, only Senior engineers. No entry SWE now or then.",
+  "evidence": "Workday goodrx/wd1/Careers queried 2026-11-17 via API: total 0 postings. No entry SWE now.",
   "confidence": "medium"
 }

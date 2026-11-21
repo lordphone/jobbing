@@ -6,12 +6,12 @@
  "last_cycle_basis": "no US SWE new-grad history found (jobs.py history empty)",
  "jobs_page": "https://careers.hcltech.com/search/?locationsearch=United+States",
  "jobs_spec": null,
- "evidence": "2026-11-16 SuccessFactors search page renders no results without JS and RSS is global; prior 2026-11-12 RSS sweeps (276 postings) found US roles Senior/Architect/SME/Manager or non-SWE trainee. No entry SWE found.",
- "confidence": "medium",
+ "evidence": "2026-11-17 SuccessFactors search in browser: country filter and US location search return nothing, keyword search not enumerable by country (7000+ global hits). US results seen are network LAN/WAN engineers (Newton, Orleans) and Senior MATLAB Developer (Wayne); prior 2026-11-12 RSS sweeps found US roles Senior/Architect/SME/Manager or non-SWE. No entry SWE found, board not fully enumerated.",
+ "confidence": "low",
  "postings": [],
  "dropped": [],
  "no_sponsorship": false,
  "excluded_reason": null,
- "checked": "2026-11-16",
+ "checked": "2026-11-17",
  "jobs_spec_basis": "careers.hcltech.com is SuccessFactors; no API spec, read via its RSS feed"
 }

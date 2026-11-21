@@ -1,17 +1,21 @@
 {
- "company": "AutoStore",
- "tier": 5,
- "postings": [],
- "dropped": [],
- "last_cycle_opened": "2025-01-06",
- "last_cycle_basis": "tracker history: New Grad 2025 Software Engineer, Denver first seen 2025-01-06 (outside the 2025-07 to 2026-01 window); no later last-cycle SWE posting",
- "excluded_reason": null,
- "no_sponsorship": false,
- "status": "closed",
- "jobs_page": "https://autostore.wd3.myworkdayjobs.com/autostore",
- "jobs_spec": "wd:autostore/wd3/autostore",
- "jobs_spec_basis": "board confirmed: AutoStore careers Apply links go to autostore Workday",
- "evidence": "2026-11-17 Workday full board (33) read. Tracker's Entry Level Software Engineer (Atlanta, JR102691, first seen 2026-09-12) is not on the board and its Workday page is gone (403), so closed. Other entry roles are mechanical/electrical; software roles Senior; Robotics Simulation asks 3+ yrs.",
- "confidence": "medium",
- "checked": "2026-11-17"
+  "company": "AutoStore",
+  "tier": 5,
+  "status": "closed",
+  "postings": [],
+  "dropped": [
+    {
+      "url": "https://autostore.wd3.myworkdayjobs.com/autostore/job/Atlanta-GA-USA/Entry-Level-Software-Engineer_JR102691",
+      "reason": "gone: jobs.py detail says CLOSED (Workday took the req down)"
+    }
+  ],
+  "last_cycle_opened": "2025-01-06",
+  "last_cycle_basis": "tracker first seen 2025-01-06 (New Grad 2025 Software Engineer, Denver); outside the 2025-07 to 2026-01 window",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://autostore.wd3.myworkdayjobs.com/autostore",
+  "jobs_spec": "wd:autostore/wd3/autostore",
+  "evidence": "Workday full board (34) read 2026-11-20. Entry Level Software Engineer (Atlanta, JR102691, seen 2026-09-12) is CLOSED. Entry roles left are electrical; software roles Senior; Robotics Simulation Engineer asks 3+ yrs.",
+  "confidence": "high",
+  "checked": "2026-11-20"
 }

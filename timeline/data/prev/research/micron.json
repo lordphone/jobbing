@@ -1,49 +1,62 @@
 {
- "company": "Micron",
- "tier": 5,
- "checked": "2026-11-16",
- "status": "open",
- "postings": [
-  {
-   "title": "New College Grad - Computer Engineer, Central Engineering",
-   "url": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/New-College-Grad---Computer-Engineer--Central-Engineering_JR115116-1",
-   "location": "Boise, ID",
-   "opened": "2026-10-15",
-   "date_source": "workday startDate",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "new-grad title",
-   "level_basis": "EDA and Design Enablement team: develops and debugs EDA tools and automation in Linux; bachelor's in CE/CS, no years ask; software-leaning",
-   "no_sponsorship": false
-  },
-  {
-   "title": "Software Development Engineer",
-   "url": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Software-Development-Engineer_JR114339",
-   "location": "Boise, ID",
-   "opened": "2026-10-07",
-   "date_source": "workday startDate",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "unlabeled",
-   "level_basis": "\"Employer will accept a Bachelor's degree in Computer Science, Electronics Engineering or a related field\"; no years asked; duties are assist/support/maintain automation software",
-   "no_sponsorship": false
-  }
- ],
- "dropped": [
-  {
-   "url": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/New-College-Grad---Software-Engineer_JR109692",
-   "reason": "gone: Workday cxs detail answers 403 permission denied (req taken down) and it is no longer on the board"
-  }
- ],
- "last_cycle_opened": "2025-11-01",
- "last_cycle_basis": "tracker first seen: New College Grad - IT Software Engineer (Boise, ID), 2025-11-01; New College Grad - Software Development Engineer (Boise) first seen 2026-03-23",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://micron.wd1.myworkdayjobs.com/External",
- "jobs_spec": "wd:micron/wd1/External",
- "jobs_spec_basis": "careers page Apply links go to micron.wd1 External board; confirmed again",
- "evidence": "Workday External board searched via cxs API 2026-11-16. NCG Software Engineer JR109692 now taken down (403). NCG Computer Engineer EDA JR115116 and SDE JR114339 still live and kept. Full Stack AI Engineer asks 5+ yrs; other NCG roles are hardware, process or data science.",
- "confidence": "medium"
+  "company": "Micron",
+  "tier": 5,
+  "status": "open",
+  "postings": [
+    {
+      "title": "New College Grad - Computer Engineer, Central Engineering",
+      "url": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/New-College-Grad---Computer-Engineer--Central-Engineering_JR115116-1",
+      "location": "Boise, ID",
+      "opened": "2026-10-15",
+      "date_source": "workday startDate",
+      "level": "new-grad title",
+      "level_basis": "New College Grad title; requires bachelor's in CE/CS and demonstrated programming and software development experience, no years ask; EDA automation, software-leaning",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "no_sponsorship": false
+    },
+    {
+      "title": "New College Grad - Data Scientist, AI for Business Functions",
+      "url": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/New-College-Grad---Data-Scientist--AI-for-Business-Functions_JR115682",
+      "location": "Boise, ID",
+      "opened": "2026-11-10",
+      "date_source": "workday startDate",
+      "level": "new-grad title",
+      "level_basis": "New College Grad title; minimum 0-2 years via coursework/internships, bachelor's in DS/CS/AI",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "no_sponsorship": false
+    },
+    {
+      "title": "Software Development Engineer",
+      "url": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Software-Development-Engineer_JR114339",
+      "location": "Boise, ID",
+      "opened": "2026-10-07",
+      "date_source": "workday startDate",
+      "level": "unlabeled",
+      "level_basis": "\"Employer will accept a Bachelor's degree in Computer Science, Electronics Engineering or a related field\"; no years asked; assist/support automation software duties",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "no_sponsorship": false
+    }
+  ],
+  "dropped": [
+    {
+      "url": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/New-College-Grad---Software-Engineer_JR109692",
+      "reason": "gone: Workday cxs detail has no posting (taken down) and it is not on the board"
+    }
+  ],
+  "last_cycle_opened": "2025-11-01",
+  "last_cycle_basis": "tracker first seen: New College Grad - IT Software Engineer (Boise, ID), 2025-11-01; NCG Software Development Engineer first seen 2026-03-23",
+  "jobs_page": "https://micron.wd1.myworkdayjobs.com/External",
+  "jobs_spec": "wd:micron/wd1/External",
+  "jobs_spec_basis": "careers page Apply links go to micron.wd1 External board; confirmed again",
+  "evidence": "Workday cxs searched 2026-11-17 (python urllib got 429, used curl). Open: NCG Computer Engineer (Central Eng), new NCG Data Scientist (Nov 10), SDE. IT Software Engineer asks 3-5+ yrs; Full Stack AI Engineer 5+ yrs; other NCG roles are hardware/process.",
+  "confidence": "medium",
+  "checked": "2026-11-17",
+  "no_sponsorship": false,
+  "excluded_reason": null
 }

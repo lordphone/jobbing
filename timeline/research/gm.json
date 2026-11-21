@@ -4,32 +4,6 @@
  "status": "open",
  "postings": [
   {
-   "title": "Software Engineer, Data Software Engineering and Cloud Platforms, Early Careers",
-   "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Austin-Texas-United-States-of-America/Software-Engineer--Data-Software-Engineering-and-Cloud-Platforms--Early-Careers_JR-202620418",
-   "location": "Austin, TX; Warren, MI",
-   "opened": "2026-09-15",
-   "date_source": "tracker first seen",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "new-grad title",
-   "level_basis": null,
-   "no_sponsorship": true
-  },
-  {
-   "title": "Data Engineer - Data Software Engineering and Cloud Platforms, Early Career",
-   "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Austin-Texas-United-States-of-America/Data-Engineer---Data-Software-Engineering-and-Cloud-Platforms--Early-Career_JR-202620428",
-   "location": "Austin, TX; Warren, MI",
-   "opened": "2026-09-16",
-   "date_source": "tracker first seen",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "new-grad title",
-   "level_basis": null,
-   "no_sponsorship": true
-  },
-  {
    "title": "Software Engineer, AV HIL Platform",
    "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/Software-Engineer--AV-HIL-Platform_JR-202619689",
    "location": "Sunnyvale, CA",
@@ -45,8 +19,16 @@
  ],
  "dropped": [
   {
+   "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Austin-Texas-United-States-of-America/Software-Engineer--Data-Software-Engineering-and-Cloud-Platforms--Early-Careers_JR-202620418",
+   "reason": "gone: jobs.py detail says CLOSED (Workday canApply false), not in cxs search"
+  },
+  {
+   "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Austin-Texas-United-States-of-America/Data-Engineer---Data-Software-Engineering-and-Cloud-Platforms--Early-Career_JR-202620428",
+   "reason": "gone: jobs.py detail says CLOSED (Workday canApply false), not in cxs search"
+  },
+  {
    "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/ML-Systems-Engineer--Data-Labeling-Engineering---Early-Career_JR-202619939",
-   "reason": "gone: Workday job API returns no posting and a search for 'data labeling' no longer lists it (earlier end date 2026-11-13 passed)"
+   "reason": "gone: not in cxs search and earlier end date 2026-11-13 passed"
   }
  ],
  "last_cycle_opened": "2025-09-27",
@@ -55,8 +37,8 @@
  "no_sponsorship": false,
  "jobs_page": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM",
  "jobs_spec": "wd:generalmotors/wd5/Careers_GM",
- "evidence": "Workday cxs searches 2026-11-17 (jobs.py board no response): Software Engineer and Data Engineer Early Careers (Austin/Warren, 0-2 yrs, no GM sponsorship) and AV HIL Platform (2+ yrs, unlabeled, end 2026-12-02) still live with canApply. Milford Software Engineer asks 2+ yrs, Data Governance Engineer is not software; others senior or staff.",
- "confidence": "high",
- "checked": "2026-11-17",
+ "evidence": "Workday cxs searches 2026-11-20 (jobs.py board no response): Austin/Warren Early Careers SWE and Data Engineer now CLOSED. AV HIL Platform (Sunnyvale, 2+ yrs, unlabeled, end 2026-12-02) still live. Milford Software Engineer (2+ yrs controls/embedded) and Data Governance Engineer Early Careers left out as not software.",
+ "confidence": "medium",
+ "checked": "2026-11-20",
  "jobs_spec_basis": "careers Apply links go to Workday Careers_GM; board read in full via API"
 }

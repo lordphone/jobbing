@@ -1,5 +1,5 @@
 {
-  "checked": "2026-11-17",
+  "checked": "2026-11-20",
   "dropped": [],
   "excluded_reason": null,
   "no_sponsorship": false,
@@ -8,23 +8,24 @@
       "title": "Software Engineer (New Grads)",
       "url": "https://jobs.dover.com/Zingage/9f37d0af-6191-4322-9b25-4b1242a216db",
       "location": "New York, NY",
-      "opened": "on or before 2026-11-10",
-      "date_source": "tracker first seen",
+      "opened": "2025-08-21",
+      "date_source": "dover API created field",
       "deadline": null,
       "grad_window": null,
-      "live_verified": "browser",
+      "live_verified": "api",
       "level": "new-grad title",
       "level_basis": "Title '(New Grads)'; 'As an early-career engineer'; $140,000-$180,000",
       "no_sponsorship": false
     }
   ],
-  "last_cycle_opened": null,
+  "last_cycle_opened": "2025-08-21",
   "company": "Zingage",
   "tier": 4,
   "status": "open",
   "jobs_page": "https://jobs.dover.com/zingage",
   "jobs_spec": null,
-  "last_cycle_basis": "none found",
-  "evidence": "2026-11-17 browser: Software Engineer (New Grads) posting page at jobs.dover.com/Zingage loads with full description, NYC onsite, $140-180K. No page date; tracker first seen 2026-11-10. No sponsorship or citizenship line.",
-  "confidence": "high"
+  "last_cycle_basis": "Dover job record (app.dover.com/api/v1/inbound/application-portal-job/9f37d0af-6191-4322-9b25-4b1242a216db) created 2025-08-21 and still active, so the same new-grad posting was already open last cycle",
+  "evidence": "2026-11-20 Dover public API for the posting: active true, created 2025-08-21, NYC onsite, $140-180K, visa_support true, title Software Engineer (New Grads). Rolling new-grad posting, live now. Tracker first seen 2026-11-10 is later than the record creation date.",
+  "confidence": "high",
+  "jobs_spec_basis": "no jobs.py spec; Dover careers page is JS-only, posting read via Dover public API"
 }

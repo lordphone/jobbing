@@ -1,7 +1,7 @@
 {
  "company": "Morgan Stanley",
  "tier": 5,
- "checked": "2026-11-16",
+ "checked": "2026-11-17",
  "status": "open",
  "postings": [
   {
@@ -12,7 +12,7 @@
    "date_source": "workday postedOn",
    "deadline": null,
    "grad_window": null,
-   "live_verified": "api",
+   "live_verified": "browser",
    "level": "new-grad title",
    "level_basis": "Associate, Software Engineer title; posting asks 3 years in H-1B-style boilerplate, counted as last cycle's Associate Software Engineer",
    "no_sponsorship": false
@@ -25,24 +25,19 @@
    "date_source": "workday startDate",
    "deadline": null,
    "grad_window": null,
-   "live_verified": "api",
+   "live_verified": "browser",
    "level": "new-grad title",
    "level_basis": "Associate, Software Engineer title; posting asks 3 years in H-1B-style boilerplate, counted like JR042814",
    "no_sponsorship": false
   }
  ],
- "dropped": [
-  {
-   "url": "https://ms.wd5.myworkdayjobs.com/External/job/New-York-New-York-United-States-of-America/Associate--Software-Engineer_JR042832",
-   "reason": "gone: jobs.py detail says CLOSED"
-  }
- ],
+ "dropped": [],
  "last_cycle_opened": "2025-10-16",
  "last_cycle_basis": "tracker history: 'Associate Software Engineer' NYC first seen 2025-10-16",
  "excluded_reason": null,
  "no_sponsorship": false,
  "jobs_page": "https://ms.wd5.myworkdayjobs.com/External",
  "jobs_spec": "wd:ms/wd5/External",
- "evidence": "Workday board searched via cxs API 2026-11-16 (software, graduate, technology terms); both Alpharetta Associate, Software Engineer postings (JR042814, JR024846-1) still live (canApply); each asks 3 yrs in H-1B-style text, counted by Associate title as before. NYC JR042832 still gone. Other US SWE roles are VP, lead or senior.",
+ "evidence": "Workday board searched via cxs API in browser 2026-11-17 (software engineer, Associate Software Engineer, graduate, developer, entry level, early career); both Alpharetta Associate, Software Engineer postings (JR042814, JR024846-1) still live (canApply); each asks 3 yrs in H-1B-style text, counted by Associate title as before. Other US SWE/data roles need 4-10+ yrs or are VP or senior.",
  "confidence": "medium"
 }

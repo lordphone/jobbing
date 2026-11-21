@@ -43,19 +43,6 @@
       "no_sponsorship": false
     },
     {
-      "title": "Software Performance Engineer",
-      "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/Software-Performance-Engineer_JR0288983",
-      "location": "Hillsboro, OR",
-      "opened": "2026-11-06",
-      "date_source": "workday startDate",
-      "deadline": "2026-12-05",
-      "grad_window": "Master's degree expected by August 2027",
-      "live_verified": "api",
-      "level": "new-grad title",
-      "level_basis": "Workday Job Type: College Grad",
-      "no_sponsorship": false
-    },
-    {
       "title": "Compiler Engineer for AI Tile-based DSL",
       "url": "https://intel.wd1.myworkdayjobs.com/External/job/Canada-Toronto/Compiler-Engineer-for-AI-Tile-based-DSL_JR0288443",
       "location": "Toronto, ON, Canada",
@@ -71,17 +58,17 @@
   ],
   "dropped": [
     {
-      "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/CAD-EDA-Tools-Software-Engineer_JR0288234-1",
-      "reason": "gone: Workday CXS returns no posting for JR0288234 and it is not in the board search results"
+      "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/Software-Performance-Engineer_JR0288983",
+      "reason": "gone: Workday CXS job path returns 404 and keyword/req-number search no longer lists JR0288983 (2026-11-17)"
     }
   ],
   "last_cycle_opened": "2025-11-01",
   "last_cycle_basis": "tracker first seen: Software Application Development Engineer (Phoenix, AZ), intel.wd1.myworkdayjobs.com, active 2025-11-01",
   "jobs_page": "https://intel.wd1.myworkdayjobs.com/External",
   "jobs_spec": "wd:intel/wd1/External",
-  "evidence": "2026-11-16 via Workday CXS API (jobs.py was rate-limited; board search ~411 results for software plus 12 other keyword searches): five College Grad software postings still live (Compiler AI DSLs, Compiler AI Tile-based DSL Toronto, two CAD/EDA Tools Automation, Software Performance Engineer). CAD/EDA Tools Software Engineer JR0288234-1 is gone. Other software roles are Experienced Hire. Phoenix SW App Dev needs TS clearance.",
+  "evidence": "2026-11-17 Workday CXS keyword searches (college grad, new grad, 2027, software engineer entry) plus detail reads: four College Grad software postings live (Compiler AI DSLs, Compiler Tile-based DSL Toronto, two CAD/EDA Tools Automation). Software Performance Engineer JR0288983 now 404 and unlisted. Others are Experienced Hire or PhD interns.",
   "confidence": "high",
-  "checked": "2026-11-16",
+  "checked": "2026-11-17",
   "excluded_reason": null,
   "no_sponsorship": false,
   "jobs_spec_basis": "saved wd board works; searched by keyword, full board over 3000 so not fully listed"

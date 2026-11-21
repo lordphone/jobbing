@@ -2,81 +2,80 @@
 
 Rewritten by `.agents/skills/apply-batch/scripts/queue.py`. Edit queue.json through the script, not by hand.
 
-Submitted 21 · Running 0 · Needs you 11 · Ready 7 · To build 1 · Skipped 20
+Submitted 4 · Running 0 · Needs you 14 · Ready 29 · To build 0 · Skipped 12
 
-## Sign in first (11)
+## Needs you (1)
+
+- **Kira Learning** — Software Engineer (Entry Level): 3 optional written questions (why Kira, project, languages) · Chrome tab "Software Engineer (Entry Level) @ Kira" · ashby · [posting](https://jobs.ashbyhq.com/kira/d92f1ac9-1abb-448c-b039-22643d9bb8a7)
+
+## Sign in first (13)
 
 Open the posting in Chrome, sign in or create the account, leave the tab open, and tell Claude.
 
-- **PwC** — Assurance Innovation & Technology (AIT) - Software Engineering - Associate - Winter 2027 (closes 2026-11-20): sign-in needed (tab closed; reopen when ready) · workday · [posting](https://pwc.wd3.myworkdayjobs.com/US_Entry_Level_Careers/job/IL-Rosemont/Assurance-Innovation---Technology--AIT----Software-Engineering---Associate---Winter-2027_768636WD-1)
-- **Charles Schwab** — Associate Software Engineer (closes 2026-11-20): sign-in needed (tab closed; reopen when ready) · icims · [posting](https://career-schwab.icims.com/jobs/127949/associate-software-engineer/job)
-- **John Hancock (Manulife)** — Associate Machine Learning Engineer (closes 2026-11-22): sign-in needed (tab closed; reopen when ready) · workday · [posting](https://manulife.wd3.myworkdayjobs.com/MFCJH_Jobs/job/Toronto-Ontario/Associate-Machine-Learning-Engineer_JR26110418-1)
-- **Scotiabank (Bank of Nova Scotia)** — Programmer Analyst (closes 2026-12-08): sign-in needed (tab closed; reopen when ready) · other · [posting](https://jobs.scotiabank.com/job/Toronto-Programmer-Analyst-ON-M5H1H1/606828517/)
-- **Visa** — Software Engineer - SDET: sign-in needed (tab closed; reopen when ready) · workday · [posting](https://visa.wd5.myworkdayjobs.com/Visa/job/US---Austin-TX/SW-Engineer--Software-Engineering---Specialist---Associate_REF088773W)
-- **Altera** — FPGA Development Tools Engineer: sign-in needed (tab closed; reopen when ready) · workday · [posting](https://altera.wd1.myworkdayjobs.com/altera/job/Toronto-Ontario-Canada/FPGA-Development-Tools-Engineer_R03413)
-- **Citi** — Junior Developer: sign-in needed (tab closed; reopen when ready) · workday · [posting](https://citi.wd5.myworkdayjobs.com/2/job/Mississauga-Ontario-Canada/Junior-Developer_261007699-1)
-- **Q2** — Software Engineer: sign-in needed (tab closed; reopen when ready) · workday · [posting](https://q2ebanking.wd5.myworkdayjobs.com/Q2/job/Austin-TX/Software-Engineer_REQ-12953)
-- **AAA Club Alliance** — D & A Associate Engineer: sign-in needed (tab closed; reopen when ready) · workday · [posting](https://ace.wd5.myworkdayjobs.com/careers/job/Costa-Mesa-CA/Associate-Data-Engineer_JR202639452)
-- **Morningstar / PitchBook (Morningstar)** — Software Engineer -Data Processing Backend: sign-in needed (tab closed; reopen when ready) · workday · [posting](https://morningstar.wd5.myworkdayjobs.com/Morningstar/job/Toronto/Software-Engineer--Data-Processing-Backend_REQ-059027)
-- **Visa** — SW Engineer, Oracle ERP (Junior level) (closes at least 2026-11-20): sign-in needed (tab closed; reopen when ready) · workday · [posting](https://visa.wd5.myworkdayjobs.com/Visa/job/US---Austin-TX/SW-Engineer--Oracle-ERP_REF089448W)
+- **Charles Schwab** — .NET/Angular Developer (closes 2026-11-22) · icims · [posting](https://career-schwab.icims.com/jobs/127245/job)
+- **BlackRock** — Applied AI Engineer, Software Engineering – Associate (closes 2026-12-31) · workday · [posting](https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/NY7---50-Hudson-Yards-New-York/Applied-AI-Engineer--Software-Engineering---Associate_R267006)
+- **AMD** — Compiler Software Development Engineer · icims · [posting](https://careers.amd.com/careers-home/jobs/93053)
+- **Visa** — SW Engineer- Developer Systems Reliability Engineering · workday · [posting](https://visa.wd5.myworkdayjobs.com/Visa/job/US---Austin-TX/SW-Engineer--Developer-Systems-Reliability-Engineering_REF084823W-1)
+- **Fortinet** — Early Careers: Software Developer Engineer · oracle · [posting](https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/24983)
+- **Intel** — Compiler Engineer - Triton and DSLs · workday · [posting](https://intel.wd1.myworkdayjobs.com/External/job/Canada-Toronto/Compiler-Engineer---Triton-and-DSLs_JR0288432)
+- **NASA Jet Propulsion Laboratory (JPL)** — Engineering Applications Software Engineer Level 1 · workday · [posting](https://citjpl.wd5.myworkdayjobs.com/Jobs/job/JPL-Campus/Engineering-Applications-Software-Engineer-Level-1_R6266)
+- **Walmart Global Tech** — (USA) Software Engineer II · workday · [posting](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-Crossman-Respect-Building-CA-SUNNYVALE-Home-Office/XMLNAME--USA--Software-Engineer-II_R-2702168-1)
+- **HPE** — Systems / Software Engineer I Graduate · workday · [posting](https://hpe.wd5.myworkdayjobs.com/acjobsite/job/Sunnyvale-California-United-States-of-America/Systems---Software-Engineer-I-Graduate_1214972)
+- **GlobalFoundries** — AI/ML Device Modeling Engineer (2027 New College Graduate) · workday · [posting](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Austin/AI-Enabled-Device-Modeling_JR-2606083)
+- **Accenture** — Entry Level Technology Development Program - Full-Time AI Native Analyst - NAELFY27 · workday · [posting](https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/IL---Chicago/Entry-Level-Technology-Development-Program---Full-Time-AI-Native-Analyst---NAELFY27_R00372691)
+- **Koch Inc. (Koch Industries)** — Software Engineer (AI Agents) · avature · [posting](https://koch.avature.net/en_US/careers/JobDetail/197657)
+- **Micron** — New College Grad - AI Innovation Research Engineer · workday · [posting](https://micron.wd1.myworkdayjobs.com/External/job/San-Jose-CA/New-College-Grad---AI-Innovation-Research-Engineer_JR108594)
 
-## Ready to apply (7)
+## Ready to apply (29)
 
-- **American Express** — Campus Undergraduate Full-Time Engineer - 2027 Software Engineer I, Enterprise Technology Services- Toronto, Ontario, Canada (closes 2026-11-23): tabs closed 2026-11-16; start fresh
-- **H2O.ai** — Software Engineer: tabs closed 2026-11-16; start fresh
-- **H2O.ai** — Software Engineer: tabs closed 2026-11-16; start fresh
-- **Fortinet** — Early Careers: Embedded Software Engineer: tabs closed 2026-11-16; start fresh
-- **Fortinet** — Early Careers: Software Engineer: tabs closed 2026-11-16; start fresh
-- **Canonical** — Graduate Software Engineer, Open Source and Linux, Canonical Ubuntu: tabs closed 2026-11-16; start fresh
-- **Pure** — iOS / UI Engineer: tabs closed 2026-11-16; start fresh
+- **Rise Internet** — Engineer, Software I (closes 2026-11-21)
+- **edmentum** — Software Engineer I (closes 2026-12-26)
+- **Benchling** — Software Engineer, CDC
+- **Benchling** — Software Engineer, Big Data Infrastructure
+- **ServiceNow** — Software Engineer, Agentic Systems - Moveworks
+- **Twitch** — Software Engineer I, Commerce
+- **Clera** — Fullstack Engineer
+- **Eight Sleep** — New Grad - Engineering
+- **Garner Health** — Associate Applied Scientist
+- **Atoms** — AI Researcher - New Grad (BS/MS)
+- **Nutanix** — Software Engineer 2 - Kubernetes Backend and Platform Engineering
+- **Sony (Sony Electronics / Sony Corporation of America)** — Associate Software Engineer
+- **Freeform** — Software Engineer
+- **Teserac** — AI Engineer
+- **Avathon** — Associate AI Engineer, Physical AI
+- **Corgi** — Full Stack Engineer - New Product Line
+- **neurohire.ai** — Forward Deployed Engineer
+- **Mirantis** — Software Engineer, Backend (Go)
+- **Datacor** — Software Engineer
+- **RainFocus** — Jr. UI Developer (Remote)
+- **Journal Technologies** — Junior Data Integration Developer
+- **Bitdeer** — 2027 US AI Engineering – New College Graduate
+- **Bitdeer** — AI & Cloud Infra Software Engineer (Fresh Grad)
+- **L'Oréal USA** — AI Engineer / Forward Deployed Engineer
+- **ESPN** — Data Engineer I
+- **Bask Health** — Junior Design Engineer
+- **BodySpec** — Junior Developer
+- **Bags** — Junior Full Stack Engineer
+- **McMaster-Carr** — Technology, Development, & Design
 
-## Resume not built yet (1)
+## Submitted (4)
 
-- **Siemens** — AI Agentic Software Engineer: JD not fetchable without a browser; read it in Chrome then build
+- **DoorDash** — Software Engineer, ML Infrastructure (MDX)
+- **DoorDash** — Software Engineer, ML Serving Platform
+- **DoorDash** — Software Engineer, Spark Platform
+- **Roblox** — Software Engineer, Communication Safety
 
-## Submitted (21)
+## Skipped (12)
 
-- **Cisco** — Software Engineer Compiler I (Full Time) – United States (closes 2026-11-17)
-- **Dexcom** — SW Development Engineer 1 (closes 2026-11-17)
-- **Mercor** — Software Engineer, Fraud
-- **Verkada** — Backend Engineer - Connectivity
-- **ServiceNow** — Agentic Search Infrastructure Engineer - Moveworks
-- **Abnormal AI** — Software Engineer I, Data Platforms
-- **Shield AI** — Software Engineer I - Internal Tools (New Grad) - R6052
-- **Twitch** — Software Engineer I, Payments
-- **Twilio / Twilio Segment** — Software Engineer, Platform Access (L2)
-- **Captions** — Software Engineer, iOS
-- **Esri** — Software Development Engineer in Test I (SDET) - ArcGIS Enterprise
-- **DataVisor** — Infrastructure Engineer, Junior / New Grad (Toronto)
-- **PointClickCare** — Software Engineer
-- **Integrated Biosciences** — Software Engineer, Robotics
-- **Foundation Health** — Software Engineer
-- **AbbVie** — Associate Engineer, Technology II (Integration Services)
-- **Emerson Electric** — Software Developer
-- **Emerson Electric** — Software Engineer - Applied AI
-- **Highmark Health** — Associate Software Engineer
-- **Empire State Realty Trust** — Applied AI Engineer
-- **BNSF Railway** — Product, Platform & Enterprise Full Stack Software Engineer I/II (Remote - US)
-
-## Skipped (20)
-
-- **SpaceX** — New Graduate Engineer, Aerospace Software (Starfall): not new this run (he asked for the new ones only)
-- **Rubrik** — Software Engineer - Virtual Platform: not new this run (he asked for the new ones only)
-- **Twitch** — Software Engineer I, Commerce: not new this run (he asked for the new ones only)
-- **Genspark** — Software Engineer: posting gone (404, not on Ashby board)
-- **Booking Holdings** — Associate Software Developer: not new this run (he asked for the new ones only)
-- **The Brattle Group** — Data and AI Engineer - July 2027: required cover letter (form refused submit without it); tab left filled in case he writes one
-- **UPMC** — Software Engineer - Associate: he skipped it (Taleo wanted an account)
-- **Samsung Semiconductor** — EHS Software Engineer: not new this run (he asked for the new ones only)
-- **Bask Health** — Frontend Engineer, New Grad: not new this run (he asked for the new ones only)
-- **Bask Health** — Product Engineer, New Grad: not new this run (he asked for the new ones only)
-- **Bask Health** — Software Engineer, Early Career: not new this run (he asked for the new ones only)
-- **Bask Health** — Junior Backend Engineer: not new this run (he asked for the new ones only)
-- **Bask Health** — Junior Backend Engineer, Platform: not new this run (he asked for the new ones only)
-- **Bask Health** — Junior Full Stack Engineer, Merchant Tools: not new this run (he asked for the new ones only)
-- **Bask Health** — Junior Forward Deployed Engineer: not new this run (he asked for the new ones only)
-- **Bask Health** — Junior Product Engineer, Interactive Experiences: not new this run (he asked for the new ones only)
-- **BASF** — Software Developer: not new this run (he asked for the new ones only)
-- **CDK Global** — Associate Software Engineer: not new this run (he asked for the new ones only)
-- **GlobalFoundries** — Tapeout Biz Products & Engineering (2027 New College Graduate): not new this run (he asked for the new ones only)
-- **ZT Systems** — Test Software Developer: not new this run (he asked for the new ones only)
+- **TD Bank (TD Bank Group)** — Associate Software Engineer (nCino/Salesforce) (closes 2026-11-21): closed: Workday canApply false, req taken down
+- **U.S. Bank** — Software Engineer 1 - Mainframe (Cobol) (closes 2026-11-27): needs 2-3 years plus COBOL/DB2/JCL, no new-grad framing
+- **Fiserv** — Android Application Framework Developer - Device Engineering (closes 2026-12-01): excludes F-1 OPT/CPT and TN holders and anyone needing sponsorship
+- **CVS Health** — Machine Learning Engineer (closes 2026-12-27): closed: Workday 404, not on board
+- **Toast** — Data Engineer: needs 2+ years data engineering, dbt/Snowflake/Airflow
+- **Twilio / Twilio Segment** — Software Engineer - Platform Engineering (Software Development Engineer 1): remote but cannot hire in CA, CT, NJ, NY, PA or WA (his current states are PA and CA)
+- **Juniper Networks** — Systems / Software Engineer I Graduate: same posting as HPE #44 (Juniper listing on HPE's Workday, req 1214972)
+- **Kodiak AI** — Software Engineer, Controls (C++): needs 2+ years production vehicle controls C++, US-person export language
+- **neurohire.ai** — Software AI Engineer: posting gone: Workable 404, not in current job list
+- **OpenText** — AI Developer: closed: no longer accepting applications
+- **KLA** — Software Applications Engineer: closed: Workday canApply false
+- **Virtusa** — Associate Engineer (Data Engineer): filled: page says the job has been filled

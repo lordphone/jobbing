@@ -3,19 +3,15 @@
  "tier": 5,
  "status": "closed",
  "postings": [],
- "dropped": [
-  {
-   "url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/Cambridge-300-Technology-Square/Engineer-I---Forward-Deployed-Engineer_450885",
-   "reason": "gone: not on the Workday board (842 listed) and its page returns not found"
-  }
- ],
+ "dropped": [],
  "last_cycle_opened": null,
  "last_cycle_basis": "no SWE new-grad posting found; tracker history none",
  "excluded_reason": null,
  "no_sponsorship": false,
  "jobs_page": "https://gsk.wd5.myworkdayjobs.com/GSKCareers",
  "jobs_spec": "wd:gsk/wd5/GSKCareers",
- "evidence": "Workday board (842, full) read 2026-11-17: Engineer I FDE 450885 still gone, so closed. Engineer II FDE 450884 requires 3+ yrs; Site FDE 6+ yrs. Only US software-like role is AI/ML Engineer 450418 (SF/Seattle, 2026-11-09), no years, left out as unclear. Bengaluru Engineer I roles are India. US 2027 programs are quality and manufacturing.",
- "confidence": "medium",
- "checked": "2026-11-17"
+ "evidence": "2026-11-20 Workday board (740, full) read: Engineer I FDE 450885 still not listed, so closed. Engineer I roles listed are London/Bengaluru only. US software-like roles are Senior AI/ML, Staff FDE and Site FDE (6+ yrs). US 2027 programs are apprentices in manufacturing and quality.",
+ "confidence": "high",
+ "checked": "2026-11-20",
+ "jobs_spec_basis": "saved board unflagged; confirmed via API"
 }

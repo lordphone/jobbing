@@ -1,7 +1,7 @@
 {
  "company": "T. Rowe Price",
  "tier": 5,
- "status": "open",
+ "checked": "2026-11-17",
  "postings": [
   {
    "title": "Software Engineer- Multi-Asset Technology (Hybrid- Baltimore, MD)",
@@ -17,20 +17,15 @@
    "no_sponsorship": true
   }
  ],
- "dropped": [
-  {
-   "url": "https://troweprice.wd5.myworkdayjobs.com/TRowePrice/job/Owings-Mills-MD/Associate-Software-Engineer_83767-1",
-   "reason": "gone: jobs.py detail returns CLOSED (Workday took the req down), and it is absent from the board list and keyword search"
-  }
- ],
- "no_sponsorship": true,
- "excluded_reason": null,
+ "dropped": [],
  "last_cycle_opened": null,
  "last_cycle_basis": "no 2025-07 to 2026-01 SWE posting in tracker history",
+ "excluded_reason": null,
+ "no_sponsorship": true,
  "jobs_page": "https://troweprice.wd5.myworkdayjobs.com/TRowePrice",
  "jobs_spec": "wd:troweprice/wd5/TRowePrice",
+ "status": "open",
  "jobs_spec_basis": "saved board confirmed; careers Apply links go to troweprice.wd5 Workday",
- "evidence": "2026-11-16 Workday board (127) read via API: Software Engineer Multi-Asset Technology 83573 still live (BS/MS, no years stated), states no visa sponsorship. Python SWE 82209 needs 2+ yrs and mentoring juniors; Associate SWE 83767-1 gone; rest senior/lead.",
- "confidence": "high",
- "checked": "2026-11-16"
+ "evidence": "2026-11-17 Workday board (searched via API): Software Engineer Multi-Asset Technology 83573 still live (BS/MS, no years stated, start 2026-09-23), states no visa sponsorship. Python SWE 82209 needs 2+ yrs and mentoring; rest Senior/Lead.",
+ "confidence": "medium"
 }

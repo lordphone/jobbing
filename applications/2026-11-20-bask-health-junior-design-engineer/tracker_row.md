@@ -1,0 +1,1 @@
+| 2026-11-20 | Bask Health | Junior Design Engineer | https://apply.workable.com/j/E8EA53DF48 | draft | — | 2026-11-20-bask-health-junior-design-engineer | Full-Stack Engineer Intern | Workable E8EA53DF48 (account bask-health-1); remote US; posted 2026-11-12; frontend/UI engineering (React, Next.js, Figma) |

@@ -1,0 +1,1 @@
+| 2026-11-20 | Datacor | Software Engineer | https://job-boards.greenhouse.io/datacor/jobs/5257433007 | draft | — | 2026-11-20-datacor-software-engineer-flow-simulation | Software Engineering Intern | Flow Simulation team (C#/.NET desktop); remote US, Colorado Springs hybrid preferred; $65–105K |

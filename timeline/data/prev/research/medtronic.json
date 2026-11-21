@@ -1,7 +1,7 @@
 {
   "company": "Medtronic",
   "tier": 5,
-  "checked": "2026-11-16",
+  "checked": "2026-11-17",
   "status": "open",
   "postings": [
     {
@@ -31,26 +31,13 @@
       "no_sponsorship": true
     }
   ],
-  "dropped": [
-    {
-      "url": "https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Newton-Massachusetts-United-States-of-America/Software-Engineer-II---UI-UX--Qt-QML-_R65926-1",
-      "reason": "gone: jobs.py detail says CLOSED (Workday canApply false or permission denied), not on the 620-posting board; only the Senior Qt/QML R64163 is listed"
-    },
-    {
-      "url": "https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Mounds-View-Minnesota-United-States-of-America/Software-Engineer-II_R81133-1",
-      "reason": "gone: Workday job API denied earlier, not on the full board"
-    },
-    {
-      "url": "https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Mounds-View-Minnesota-United-States-of-America/Software-Engineer-II_R80941-1",
-      "reason": "gone: Workday job API returns no posting (denied), not on the board; ended 2026-11-12"
-    }
-  ],
+  "dropped": [],
   "last_cycle_opened": "2025-08-05",
   "last_cycle_basis": "tracker first seen 2025-08-05",
   "excluded_reason": null,
   "no_sponsorship": false,
   "jobs_page": "https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers",
   "jobs_spec": "wd:medtronic/wd1/MedtronicCareers",
-  "evidence": "Workday board (959, full paging) read 2026-11-16. Software Engineer II - CRM R81671 (Minneapolis, Master's with 0 yrs, ends 2026-11-18) still on board. New SDET II R77571 (Fridley, 2+ yrs OR Master's, ends 2026-11-20) added. Sponsorship only Principal and above. Earlier dropped reqs still absent.",
+  "evidence": "Workday board (~960) searched by keyword 2026-11-17. Software Engineer II - CRM R81671 (Minneapolis, Master's with 0 yrs, ends 2026-11-18) and SDET II R77571 (Fridley, 2+ yrs OR Master's, ends 2026-11-20) still live via API. Sponsorship only Principal and above.",
   "confidence": "high"
 }

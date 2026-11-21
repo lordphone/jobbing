@@ -1,7 +1,7 @@
 {
  "company": "MSG Entertainment (Madison Square Garden Entertainment)",
  "tier": 5,
- "checked": "2026-11-17",
+ "checked": "2026-11-20",
  "status": "no_program_found",
  "postings": [],
  "dropped": [],
@@ -11,7 +11,7 @@
  "no_sponsorship": false,
  "jobs_page": "https://www.msgentertainment.com/jobs/",
  "jobs_spec": null,
- "jobs_spec_basis": "site lists jobs itself (Greenhouse-backed gh_jid links); no jobs.py spec; page read over HTTP",
- "evidence": "msgentertainment.com/jobs listing (47 results, Greenhouse-backed, no API spec) read in browser 2026-11-17: tech roles are Director, VP, Senior Manager or Salesforce Marketing Cloud Analyst; rest are venue, security, F&B, finance, HR. No entry software role or university program.",
- "confidence": "high"
+ "jobs_spec_basis": "listing is Greenhouse-backed (gh_jid links) but board token unknown; no API spec",
+ "evidence": "msgentertainment.com/jobs listing (48 results, all read in browser 2026-11-20): tech roles are VP, Director, Senior Manager or Salesforce Marketing Cloud Analyst; rest are venue, hospitality and corporate. No entry SWE.",
+ "confidence": "medium"
 }

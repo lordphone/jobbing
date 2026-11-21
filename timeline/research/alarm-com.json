@@ -1,43 +1,35 @@
 {
-  "company": "Alarm.com",
-  "tier": 4,
-  "status": "open",
-  "postings": [
-    {
-      "title": "Software Rotation Program Associate",
-      "url": "https://job-boards.greenhouse.io/alarmcom/jobs/8923631002",
-      "location": "Tysons, VA",
-      "opened": "2026-11-03",
-      "date_source": "greenhouse first_published",
-      "deadline": null,
-      "grad_window": "Start June 14, 2027",
-      "live_verified": "api",
-      "level": "new-grad title",
-      "level_basis": "Rotation program for early-career engineers; 0+ years, internship counts; start June 14 2027",
-      "no_sponsorship": true
-    },
-    {
-      "title": "Software Engineer",
-      "url": "https://job-boards.greenhouse.io/alarmcom/jobs/8900284002",
-      "location": "Needham, MA",
-      "opened": "2026-10-29",
-      "date_source": "greenhouse first_published",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "unlabeled",
-      "level_basis": "Requirements list only a B.A./B.S. in CS with strong academic performance, no years of experience; full-stack feature work, no lead or mentor duties",
-      "no_sponsorship": true
-    }
-  ],
-  "last_cycle_opened": "2026-01-13",
-  "last_cycle_basis": "tracker first seen 2026-01-13 (Software Engineer, Boston)",
-  "jobs_page": "https://job-boards.greenhouse.io/alarmcom",
-  "jobs_spec": "gh:alarmcom",
-  "evidence": "Greenhouse full board (91) read 2026-11-17. Software Rotation Program Associate (Tysons VA, 2026-11-03, start June 2027, 0+ yrs) and Software Engineer (Needham MA, CS degree only) both still listed via API. Software Engineer I is Krakow; DevOps/Cloud need 3-5 yrs; Quality/Test I are not SWE.",
-  "confidence": "high",
-  "checked": "2026-11-17",
-  "dropped": [],
-  "excluded_reason": null,
-  "no_sponsorship": false
+ "company": "Alarm.com",
+ "tier": 4,
+ "checked": "2026-11-20",
+ "status": "open",
+ "postings": [
+  {
+   "title": "Software Engineer",
+   "url": "https://job-boards.greenhouse.io/alarmcom/jobs/8900284002",
+   "location": "Needham, MA",
+   "opened": "2026-10-29",
+   "date_source": "greenhouse first_published",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "api",
+   "level": "unlabeled",
+   "level_basis": "Requirements list only a B.A./B.S. in CS with strong academic performance, no years of experience; full-stack feature work, no lead or mentor duties",
+   "no_sponsorship": true
+  }
+ ],
+ "dropped": [
+  {
+   "url": "https://job-boards.greenhouse.io/alarmcom/jobs/8923631002",
+   "reason": "gone: API 404 and not on the 90-job board, posting page redirects to the board index 2026-11-20"
+  }
+ ],
+ "last_cycle_opened": "2026-01-13",
+ "last_cycle_basis": "tracker first seen 2026-01-13 (Software Engineer, Boston)",
+ "excluded_reason": null,
+ "no_sponsorship": false,
+ "jobs_page": "https://job-boards.greenhouse.io/alarmcom",
+ "jobs_spec": "gh:alarmcom",
+ "evidence": "Greenhouse full board (90) read 2026-11-20. Software Engineer (Needham MA, CS degree only, no years) still listed and live via API. Software Rotation Program Associate (8923631002) now returns 404 on the API and the page redirects to the board index: gone. Software Engineer II needs 2+ yrs, DevOps 3-5.",
+ "confidence": "medium"
 }

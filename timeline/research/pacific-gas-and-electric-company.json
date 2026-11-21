@@ -1,16 +1,16 @@
 {
  "company": "Pacific Gas and Electric Company (PG&E)",
  "tier": 5,
+ "checked": "2026-11-20",
  "status": "not_yet",
  "postings": [],
+ "dropped": [],
  "last_cycle_opened": "2025-11-12",
  "last_cycle_basis": "tracker first seen 2025-11-12: 'AI and Automation Programmer Analyst - Associate - SAP S/4HANA Implementation' (no longer active)",
  "excluded_reason": null,
  "no_sponsorship": false,
  "jobs_page": "https://jobs.pge.com/search-jobs",
  "jobs_spec": null,
- "evidence": "jobs.pge.com results endpoint (first 100 of the list) read 2026-11-16: IT engineering roles are senior data engineer/scientist (Oakland, experienced); Associate ATS Engineer is electrical, Engineering Rotational Development Program is power generation engineering. No SWE new-grad track.",
- "confidence": "medium",
- "checked": "2026-11-16",
- "dropped": []
+ "evidence": "jobs.pge.com results endpoint (first 100 plus keyword searches software, developer, programmer, data engineer, machine learning, graduate, rotational) read 2026-11-20: IT roles are senior/expert/principal (data engineer, cloud architect, SAP); Associate engineer roles are electrical/civil/transmission planning. No entry SWE live. Tracker saw an entry role 2025-11-12.",
+ "confidence": "medium"
 }

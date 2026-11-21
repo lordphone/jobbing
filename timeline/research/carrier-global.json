@@ -11,7 +11,7 @@
    "date_source": "workday startDate",
    "deadline": "2026-11-27",
    "grad_window": "2026 or 2027 graduates, start June 2027",
-   "live_verified": "api",
+   "live_verified": "browser",
    "level": "new-grad title",
    "level_basis": "Two-year program for college graduates; \"2026 or 2027 graduate\"; rotations incl. data and AI, digital products, enterprise systems",
    "no_sponsorship": true
@@ -24,20 +24,21 @@
    "date_source": "workday startDate",
    "deadline": "2026-11-27",
    "grad_window": "2026 or 2027 graduates, start June 2027",
-   "live_verified": "api",
+   "live_verified": "browser",
    "level": "new-grad title",
    "level_basis": "Two-year program for college graduates; \"2026 or 2027 graduate\"; rotations incl. data and AI, digital products, enterprise systems",
    "no_sponsorship": true
   }
  ],
- "dropped": [],
  "last_cycle_opened": null,
  "last_cycle_basis": "No 2025-07..2026-01 new-grad SWE posting found; DTLP first seen 2026-08-23 is this cycle",
  "excluded_reason": null,
  "no_sponsorship": false,
  "jobs_page": "https://carrier.wd5.myworkdayjobs.com/jobs",
  "jobs_spec": "wd:carrier/wd5/jobs",
- "evidence": "2026-11-17: Workday full board (987) read via CXS in browser. Two Digital Technology Leadership Program reqs (Palm Beach Gardens FL, 2026 or 2027 grads, June 2027 start, GPA 3.0, no sponsorship) live, canApply true, end 2026-11-27. Engineering Leadership Program needs an engineering degree, not counted. Borderline software track, kept.",
+ "jobs_spec_basis": "jobs.py API call hit a Cloudflare check from the shell; the same CXS endpoint works from the browser pane",
+ "evidence": "Workday CXS read in browser 2026-11-20 (1094 listed). Two Digital Technology Leadership Program reqs (Palm Beach Gardens FL, 2026 or 2027 grads, June 2027 start, GPA 3.0, no sponsorship) live with canApply true, end 2026-11-27 per earlier API read. Engineering Leadership Program needs an engineering degree, not counted. Borderline software track, kept. Other US roles are senior or non-software.",
  "confidence": "medium",
- "checked": "2026-11-17"
+ "checked": "2026-11-20",
+ "dropped": []
 }

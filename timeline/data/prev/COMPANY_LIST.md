@@ -1,6 +1,6 @@
 # Company List
 
-2039 companies.
+2050 companies.
 
 A company owned by another company gets its own entry if it hires under its own name, like Tinder, Slack, Twitch, X, or Hulu. Only merge entries that are the same company listed twice.
 
@@ -1061,13 +1061,17 @@ Tiers rank how much a new-grad offer is worth having: how hard it is to get, how
 - Brookhaven National Laboratory
 - National Laboratory of the Rockies (formerly NREL)
 
-## 5. Fallback (1088)
+## 5. Fallback (1099)
 
 ### AI labs & AI-first
 
 - Turing
 - Invisible Technologies
 - Collinear AI
+- Fuku
+- Teserac
+- Avathon
+- Corgi
 
 ### Late-stage / unicorns
 
@@ -1412,6 +1416,7 @@ Tiers rank how much a new-grad offer is worth having: how hard it is to get, how
 - Didero
 - ZettaSquared
 - Comscore
+- Datacor
 
 ### Chips, hardware & infrastructure
 
@@ -1517,6 +1522,7 @@ Tiers rank how much a new-grad offer is worth having: how hard it is to get, how
 - SirenOpt
 - Aerotech
 - Integrated Biosciences
+- InterDigital
 
 ### Auto, aerospace & defense
 
@@ -1575,6 +1581,7 @@ Tiers rank how much a new-grad offer is worth having: how hard it is to get, how
 - Ultra (Ultra Electronics)
 - Gentex
 - Stellar Science
+- Innovative Defense Technologies
 
 ### Consumer, media, gaming & retail tech
 
@@ -1870,6 +1877,7 @@ Tiers rank how much a new-grad offer is worth having: how hard it is to get, how
 - Techstra Solutions
 - Zensar
 - The Brattle Group
+- Hardin Design
 
 ### Traditional companies with large tech orgs
 
@@ -2180,3 +2188,6 @@ Tiers rank how much a new-grad offer is worth having: how hard it is to get, how
 - RLI
 - Empire State Realty Trust
 - CDPHP
+- McMaster-Carr
+- Prime Controls
+- 84 Lumber

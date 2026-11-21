@@ -1,7 +1,7 @@
 {
  "company": "EY",
  "tier": 5,
- "checked": "2026-11-16",
+ "checked": "2026-11-17",
  "status": "open",
  "postings": [
   {
@@ -54,19 +54,6 @@
    "live_verified": "browser",
    "level": "unlabeled",
    "level_basis": "Staff/Analyst; requires 'A minimum of 1 year of experience in technology software development'; Bachelor's in CS",
-   "no_sponsorship": false
-  },
-  {
-   "title": "Back-end .NET Developer",
-   "url": "https://careers.ey.com/ey/job/Toronto-Back-end-_net-Developer-ON-M5H-0B3/1418865833/",
-   "location": "Toronto, ON",
-   "opened": "2026-10-03",
-   "date_source": "page text (datePosted)",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "browser",
-   "level": "unlabeled",
-   "level_basis": "no years required; 'eager to learn'; university degree in CS; developer gains hands-on experience",
    "no_sponsorship": false
   },
   {
@@ -124,12 +111,8 @@
  ],
  "dropped": [
   {
-   "url": "https://careers.ey.com/ey/job/Dallas-SDC-Java-Developer-Full-Stack-or-Back-End-Analyst-Raleigh,-Dallas,-San-Antonio-TX-75270/1375772733/",
-   "reason": "gone: page shows 'The Job is no longer available.'"
-  },
-  {
-   "url": "https://careers.ey.com/ey/job/Alpharetta-Service-Delivery-Center,-Workflow-Platform-Frontend-Engineer-%20Analyst-GA-30009/1436332933/",
-   "reason": "gone: page shows 'The Job is no longer available.'"
+   "url": "https://careers.ey.com/ey/job/Toronto-Back-end-_net-Developer-ON-M5H-0B3/1418865833/",
+   "reason": "gone: page shows The Job is no longer available."
   }
  ],
  "last_cycle_opened": "2026-01-16",
@@ -138,7 +121,7 @@
  "no_sponsorship": false,
  "jobs_page": "https://careers.ey.com/ey/search/",
  "jobs_spec": null,
- "evidence": "No API board. 2026-11-16: reopened recorded postings on careers.ey.com and Yello; 8 still show Apply, 2 (SDC Java Developer, Workflow Platform Frontend) show 'no longer available' and are dropped. New SDC Full Stack Developer Analyst (1 yr, Nov 6) added. San Antonio AI Solution Developer needs clearance, left out.",
- "confidence": "medium",
- "jobs_spec_basis": "no API; careers.ey.com SuccessFactors search and Yello pages read in browser"
+ "jobs_spec_basis": "no API; careers.ey.com SuccessFactors and Yello pages read",
+ "evidence": "No API board. 2026-11-17: reopened the recorded postings on careers.ey.com and Yello via page fetch; 8 still show Apply. Toronto Back-end .NET Developer now shows The Job is no longer available (dropped). SDC roles ask 1 yr min; Yello TTT roles ask no years (predicted degree, 3.0 GPA). San Antonio AI Solution Developer needs clearance, left out. New listings not re-searched beyond these pages.",
+ "confidence": "medium"
 }

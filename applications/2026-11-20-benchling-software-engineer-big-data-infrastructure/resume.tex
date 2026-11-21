@@ -1,0 +1,56 @@
+% Benchling — Software Engineer, Big Data Infrastructure, San Francisco — Ashby 6183438d
+\documentclass[11pt, letterpaper]{article}
+\input{../../shared/preamble}
+
+\begin{document}
+
+\header{Mountain View, CA}
+
+\section{Education}
+\edu{Carnegie Mellon University}{M.S.\ in Software Engineering \ $|$ \ GPA: 4.0 / 4.0}{Expected May 2027}{}
+Selected Coursework: Distributed Systems, Data Science for Software Engineering, Machine Learning\\[1pt]
+\edu{University of Wisconsin--Madison}{B.S.\ in Computer Science \& B.S.\ in Computer Engineering \ $|$ \ GPA: 3.72 / 4.0}{May 2024}{}
+Selected Coursework: Algorithms, Operating Systems, Data Structure \& Programming III
+
+\section{Work Experience}
+\role{NewsBreak}{Engineering Intern}{May -- August 2026}{Mountain View, CA}
+\begin{itemize}
+  \item Built the Python FastAPI and MongoDB backend for \href{https://apps.apple.com/app/id6762649287}{SportsBreak} ($\sim$6{,}000 installs) from its first commit to 89 REST endpoints, with a schema of 129 Pydantic models over 26 collections with $\sim$48 indexes.
+  \item Built a personalized news-alert data pipeline (embeddings, per-article LLM scoring, LLM duplicate check) as a Kubernetes CronJob at $\sim$1{,}200 LLM calls/day; validated it on 4{,}100+ logged decisions in production shadow before launch and cut filler alerts from 34\% to 4\%.
+  \item Stood up the service on production AWS EKS (Helm, Jenkins) on day 3, and added a ruff, pyright, and pytest gate in GitHub Actions after two tests had been red on main.
+  \item Cut a feed from 25--30 client requests to one backend call, and fixed a cache that never hit because it was keyed per user (13.2\,MB each) by sharing one 10.9\,MB copy as pod memory neared its limit.
+  \item Root-caused a 65\% run-failure rate in another team's LLM workers through Langfuse traces and a Helm env value that shadowed the code default; sized a 2{,}048-token cap against the p95 of 1{,}197 tokens.
+  \item Set up Prometheus metrics and Grafana dashboards for the backend, fixed a 5-day silent CronJob outage where a Job stuck on a bad image pull made Forbid concurrency skip every later run, and caught a stale ArgoCD app that would have wiped Jenkins deploys.
+\end{itemize}
+
+\vspace{1.3pt}
+\role{Haddee Education}{Engineering Lead}{June -- September 2025}{San Diego, CA}
+\begin{itemize}
+  \item Led an 8-intern team through Agile sprints to take a React, Next.js, FastAPI, and Supabase web app from 0$\to$1 and ship it on GCP App Engine.
+  \item Designed the database schemas and REST APIs for LangChain LLM features, including resume parsing, improvement suggestions, and AI job matching.
+  \item Broke down user stories, led PR reviews, and mentored interns on Git workflows, testing protocols, and scalable code practices.
+\end{itemize}
+
+\vspace{1.3pt}
+\role{ZenAI --- MiraclePlus (Formerly YC China) F23}{Full Stack Developer}{September -- December 2023}{Beijing, China}
+\begin{itemize}
+  \item Engineered a VC-backed startup's LLM mock-interview web app from 0$\to$1 as the sole engineer in React, Next.js, Supabase, and PostgreSQL; owned authentication, session state, and database interactions.
+  \item Iterated AI scoring and UI from user testing, worked with recruiters so scoring matched real hiring, and demoed the product until three 200--500-person companies signed contracts.
+\end{itemize}
+
+\section{Skills}
+\begin{tabularx}{\textwidth}{@{}l @{\hspace{7pt}} >{\raggedright\arraybackslash}X@{}}
+  \textbf{Languages} & Python, SQL, Bash, Go, Java, TypeScript \\[1pt]
+  \textbf{Infra \& CI/CD} & Terraform, Kubernetes (EKS), Helm, Docker, AWS, GCP, Jenkins, GitHub Actions, ArgoCD \\[1pt]
+  \textbf{Data} & MongoDB, PostgreSQL, MySQL, Redis Streams, asyncio, Pydantic, FastAPI, NumPy \\[1pt]
+  \textbf{Ops \& Testing} & Prometheus, Grafana, Linux, pytest, ruff, pyright, Git, Claude Code / AI coding tools \\[1pt]
+  \textbf{Certifications} & AWS Certified Solutions Architect -- Associate, AWS Certified Cloud Practitioner \\
+\end{tabularx}
+
+\section{Projects}
+\begin{itemize}
+  \item \textbf{\href{https://github.com/lordphone/my-av}{my-av}:} Developed a data pipeline over 33 hours of Comma2k19 driving video for a PyTorch CNN-GRU that predicts steering and speed, trained on local CUDA and GCP Vertex AI.
+  \item \textbf{\href{https://github.com/lordphone/jobbing}{jobbing}:} Automated my job search with Claude Code skills and Python scripts: Sonnet sub-agents track new-grad hiring at $\sim$1{,}900 companies, and a validator sends failed research back for a rerun.
+\end{itemize}
+
+\end{document}

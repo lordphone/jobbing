@@ -1,0 +1,59 @@
+% Intel — Compiler Engineer - Triton and DSLs — Workday JR0288432, Toronto hybrid
+\documentclass[11pt, letterpaper]{article}
+\input{../../shared/preamble}
+
+\begin{document}
+
+\header{Toronto, ON}
+
+\section{Education}
+\edu{Carnegie Mellon University}{M.S.\ in Software Engineering \ $|$ \ GPA: 4.0 / 4.0}{Expected May 2027}{}
+Selected Coursework: Large Language Model Systems, Machine Learning, Distributed Systems\\[1pt]
+\edu{University of Wisconsin--Madison}{B.S.\ in Computer Science \& B.S.\ in Computer Engineering \ $|$ \ GPA: 3.72 / 4.0}{May 2024}{}
+Selected Coursework: Computer Architecture, Operating Systems, Algorithms
+
+\section{Work Experience}
+\role{NewsBreak}{Software Engineering Intern}{May -- August 2026}{Mountain View, CA}
+\begin{itemize}
+  \item Root-caused missing ad fill in \href{https://apps.apple.com/app/id6762649287}{SportsBreak} to the linker dead-stripping mediation adapters loaded only by name at runtime; proved the \texttt{-ObjC} linker fix with a +7.5 MB binary delta and 0 $\to$ 2 adapter symbols.
+  \item Cut the home-load cache copy from 9.0 ms to 0.89 ms by switching from deep to shallow copies (127~$\mu$s $\to$ 15~$\mu$s each), and replaced a per-user cache (13.2 MB each) with one shared 10.9 MB copy.
+  \item Diagnosed a 65\% failure rate in another team's LLM workers as an unbounded reasoning loop (p95 1{,}197 tokens vs.\ runaways at 16{,}384), then sized a 2{,}048-token cap that truncates none of the observed successes.
+  \item Replaced embedding lookup with deterministic span-based entity resolution after measuring both: 0.4 ms per resolve over a 206-entity catalog, and 20/20 real logged queries answered that used to return nothing.
+  \item Stood up the service on production Kubernetes (EKS) on day 3 with a two-stage amd64 container image, after pymongo's C extension crashed with SIGILL on arm64; found a stale ArgoCD app, pinned to v0.1.0 with prune and self-heal on, that would have wiped Jenkins deploys.
+  \item Built the FastAPI backend from its first commit to 89 endpoints with $\sim$1{,}450 offline tests behind a ruff, pyright, and pytest CI gate; its database fake reproduces a production-only failure as a regression guard.
+\end{itemize}
+
+\vspace{1pt}
+\role{Haddee Education}{Engineering Lead}{June -- September 2025}{San Diego, CA}
+\begin{itemize}
+  \item Led an 8-intern team to take a React, Next.js, FastAPI, and Supabase web app from 0$\to$1 on GCP App Engine; designed the database schemas and REST APIs, and led PR reviews.
+\end{itemize}
+
+\vspace{1pt}
+\role{ZenAI --- MiraclePlus (Formerly YC China) F23}{Full Stack Developer}{September -- December 2023}{Beijing, China}
+\begin{itemize}
+  \item Built a VC-backed startup's LLM mock-interview web app from 0$\to$1 as sole engineer in React and Next.js.
+\end{itemize}
+
+\section{Research Experience}
+\role{Control \& Learning Group --- Carnegie Mellon University}{Graduate Researcher $|$ Advisor: Prof.\ Yorie Nakahira}{February -- June 2026}{}
+\begin{itemize}
+  \item Developed an Online Adaptive Probabilistic Safety Certificate (PSC) with PhD researchers; outperformed Adaptive MPC in 3-DOF vehicle simulations under environmental uncertainty.
+\end{itemize}
+
+\section{Skills}
+\begin{tabularx}{\textwidth}{@{}l @{\hspace{7pt}} >{\raggedright\arraybackslash}X@{}}
+  \textbf{Languages} & Python, C, Go, Java, SQL, Bash \\[1pt]
+  \textbf{ML \& GPU} & PyTorch, CUDA, NumPy, OpenCV, GCP Vertex AI, NVIDIA Jetson \\[1pt]
+  \textbf{Systems \& Tools} & Linux, Git, Docker, Kubernetes (EKS), pytest, Claude Code / AI coding tools \\[1pt]
+  \textbf{Certifications} & AWS Certified Solutions Architect -- Associate, AWS Certified Cloud Practitioner \\
+\end{tabularx}
+
+\section{Projects}
+\begin{itemize}
+  \item \textbf{\href{https://github.com/lordphone/my-av}{my-av}:} Trained a PyTorch CNN-GRU that predicts steering angle and speed from 20-frame (1s) video; built its data pipeline (shuffling, temporal windowing, 240$\times$320 frame processing) over 33 hours of Comma2k19, trained on local CUDA and GCP Vertex AI, and ran streaming inference.
+  \item \textbf{OS coursework (UW--Madison):} Wrote a recursive pthread quicksort in C with mutex-protected worker counts and condition-variable completion signaling; on a team xv6 kernel, contributed system-call entry points and a \texttt{sys\_clone} wrapper.
+  \item \textbf{codingplans:} Building a site that rates LLM coding plans; bought Z.AI, MiniMax, and Kimi plans and tested KV caching, long context, and needle-in-a-haystack to show which providers cut caching or quantized models.
+\end{itemize}
+
+\end{document}

@@ -1,0 +1,60 @@
+% BlackRock — Applied AI Engineer, Software Engineering – Associate — R267006 (Workday)
+\documentclass[11pt, letterpaper]{article}
+\input{../../shared/preamble}
+
+\begin{document}
+
+\header{New York, NY}
+
+\section{Education}
+\edu{Carnegie Mellon University}{M.S.\ in Software Engineering \ $|$ \ GPA: 4.0 / 4.0}{Expected May 2027}{}
+Selected Coursework: Large Language Model Systems, Distributed Systems, Machine Learning\\[1pt]
+\edu{University of Wisconsin--Madison}{B.S.\ in Computer Science \& B.S.\ in Computer Engineering \ $|$ \ GPA: 3.72 / 4.0}{May 2024}{}
+Selected Coursework: Large Language Models in Practice, Software Engineering, Algorithms
+
+\section{Work Experience}
+\role{NewsBreak}{AI Engineer Intern}{May -- August 2026}{Mountain View, CA}
+\begin{itemize}
+  \item Shipped \href{https://apps.apple.com/app/id6762649287}{SportsBreak} to the App Store as the team's primary iOS engineer and sole backend author; the app reached $\sim$6{,}000 installs and 1{,}119 peak daily active users.
+  \item Built an LLM search agent behind one streaming (SSE) API: fixed RAG on the first question, a bounded loop over 5 whitelisted tools on follow-ups, and server-resolved citations so the model cannot author a URL.
+  \item Got 20/20 real logged queries right that used to return nothing by adding deterministic entity resolution as the query rewriter over hybrid retrieval (keyword and bge embeddings fused by reciprocal rank fusion).
+  \item Designed a personalized breaking-news pipeline (bge embeddings, LLM scoring, an LLM duplicate check); ran it in shadow mode on production traffic for 11 days before launch, cutting filler alerts from 34\% to 4\%.
+  \item Built the FastAPI and MongoDB backend from its first commit to 89 REST endpoints on AWS EKS with $\sim$1{,}450 offline tests, and moved nine third-party integrations server-side so the app ships zero API keys.
+  \item Diagnosed a 65\% failure rate in another team's LLM pipeline, via Langfuse traces, as an unbounded reasoning loop (p95 1{,}197 tokens vs.\ runaways at 16{,}384); sized a 2{,}048-token cap that truncates none of the observed successful reads, and checked the diagnosis with a binomial model (49--66\% predicted vs.\ 65\% observed).
+\end{itemize}
+
+\vspace{1pt}
+\role{Haddee Education}{Engineering Lead}{June -- September 2025}{San Diego, CA}
+\begin{itemize}
+  \item Led an 8-intern team through Agile sprints to take a React, Next.js, FastAPI, and Supabase web app from 0$\to$1 and ship it on GCP App Engine.
+  \item Designed the database schemas and REST APIs for LangChain LLM features: resume parsing, resume suggestions, and job matching.
+\end{itemize}
+
+\vspace{1pt}
+\role{ZenAI --- MiraclePlus (Formerly YC China) F23}{Full Stack Developer}{September -- December 2023}{Beijing, China}
+\begin{itemize}
+  \item Engineered a VC-backed startup's LLM mock-interview web app from 0$\to$1 as the sole engineer in React, Next.js, Supabase, and PostgreSQL; owned authentication, session state, and database interactions.
+\end{itemize}
+
+\section{Research Experience}
+\role{Control \& Learning Group --- Carnegie Mellon University}{Graduate Researcher $|$ Advisor: Prof.\ Yorie Nakahira}{February -- June 2026}{}
+\begin{itemize}
+  \item Mapped natural-language instructions to formal safety specs with multi-turn LLMs and implemented Bayesian estimators for real-time road-friction adaptation.
+\end{itemize}
+
+\section{Skills}
+\begin{tabularx}{\textwidth}{@{}l @{\hspace{7pt}} >{\raggedright\arraybackslash}X@{}}
+  \textbf{Languages} & TypeScript, JavaScript, Python, SQL, Go, Java \\[1pt]
+  \textbf{AI \& Agents} & LLM tool calling / agents, RAG, bge embeddings, hybrid retrieval, MCP, LangChain, Langfuse \\[1pt]
+  \textbf{Full Stack} & React, Next.js, Express, FastAPI, PostgreSQL, Supabase, MongoDB, REST APIs \\[1pt]
+  \textbf{Cloud \& Infra} & AWS, Kubernetes (EKS), Docker, Helm, GitHub Actions, Claude Code / AI coding tools \\[1pt]
+  \textbf{Certifications} & AWS Certified Solutions Architect -- Associate, AWS Certified Cloud Practitioner \\
+\end{tabularx}
+
+\section{Projects}
+\begin{itemize}
+  \item \textbf{\href{https://github.com/lordphone/jobbing}{jobbing}:} Automated my job search with Claude Code skills and Python scripts: Sonnet sub-agents track new-grad hiring at $\sim$1{,}900 companies, and a validator sends failed research back for a rerun.
+  \item \textbf{codingplans:} Building a site that rates LLM coding plans; bought Z.AI, MiniMax, and Kimi plans and tested KV caching, long context, and needle-in-a-haystack to expose cut-down caching and heavy quantization.
+\end{itemize}
+
+\end{document}

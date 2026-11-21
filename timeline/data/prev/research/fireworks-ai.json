@@ -2,20 +2,20 @@
  "company": "Fireworks AI",
  "tier": 2,
  "status": "closed",
- "postings": [],
  "dropped": [
   {
    "url": "https://jobs.ashbyhq.com/fireworks/0c78aede-7c21-4d1e-88f1-f309deb9819e",
-   "reason": "gone: not in the Ashby board list and the posting page returns 404 (2026-11-16)"
+   "reason": "gone: NOT ON THE BOARD via Ashby API, not in board list (2026-11-17)"
   }
  ],
  "last_cycle_opened": "2025-10-13",
- "last_cycle_basis": "tracker first seen: 'Software Engineer - Early Career - Cloud Infrastructure' (Greenhouse job 4036755009, now off the board)",
- "excluded_reason": null,
- "no_sponsorship": false,
+ "last_cycle_basis": "tracker first seen: 'Software Engineer - Early Career - Cloud Infrastructure' (Greenhouse job 4036755009)",
  "jobs_page": "https://jobs.ashbyhq.com/fireworks",
  "jobs_spec": "ashby:fireworks",
- "evidence": "Ashby API (101, full) read 2026-11-16: the MTS New Grad (BS/MS) posting published 2026-09-08 is gone (404, not on board). Only the 2026 PhD New Grad Systems Infrastructure role remains (PhD, not counted). Other MTS roles ask 3+ yrs.",
+ "evidence": "Ashby API (103, full) read 2026-11-17: the 2027 MTS New Grad postings (Oct-Nov 2026 tracker) are gone. Only the 2026 PhD New Grad role remains (PhD, not counted). Other MTS roles ask 3+ yrs; Evals Platform 1-7 yrs multi-level, not counted.",
  "confidence": "high",
- "checked": "2026-11-16"
+ "postings": [],
+ "checked": "2026-11-17",
+ "excluded_reason": null,
+ "no_sponsorship": false
 }

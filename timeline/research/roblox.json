@@ -1,5 +1,5 @@
 {
-  "checked": "2026-11-17",
+  "checked": "2026-11-20",
   "postings": [
     {
       "title": "[2027] Software Engineer, Early Career",
@@ -67,19 +67,6 @@
       "no_sponsorship": true
     },
     {
-      "title": "Software Engineer, Notifications",
-      "url": "https://careers.roblox.com/jobs/8261393",
-      "location": "San Mateo, CA",
-      "opened": "2026-10-23",
-      "date_source": "greenhouse first_published",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "unlabeled",
-      "level_basis": "requires 1\u20133 years of industry experience; $153K-$196K",
-      "no_sponsorship": true
-    },
-    {
       "title": "Software Engineer, Reliability",
       "url": "https://careers.roblox.com/jobs/8283707",
       "location": "San Mateo, CA",
@@ -128,7 +115,7 @@
       "grad_window": null,
       "live_verified": "api",
       "level": "unlabeled",
-      "level_basis": "requires 1\u20133 years of industry experience building web or mobile apps; $153K-$196K; IC feature work",
+      "level_basis": "requires 1–3 years of industry experience building web or mobile apps; $153K-$196K; IC feature work",
       "no_sponsorship": true
     },
     {
@@ -141,7 +128,7 @@
       "grad_window": null,
       "live_verified": "api",
       "level": "unlabeled",
-      "level_basis": "requires 1\u20133 years building software systems (internships included); $153K-$196K",
+      "level_basis": "requires 1–3 years building software systems (internships included); $153K-$196K",
       "no_sponsorship": true
     },
     {
@@ -184,7 +171,12 @@
       "no_sponsorship": true
     }
   ],
-  "dropped": [],
+  "dropped": [
+    {
+      "url": "https://careers.roblox.com/jobs/8261393",
+      "reason": "gone: Software Engineer, Notifications not on gh:roblox board and Greenhouse API returns 404 Job not found"
+    }
+  ],
   "excluded_reason": null,
   "no_sponsorship": true,
   "company": "Roblox",
@@ -194,7 +186,7 @@
   "last_cycle_basis": "Tracker: 'Software Engineer - Early Career' (San Mateo) first seen 2025-08-06.",
   "jobs_page": "https://job-boards.greenhouse.io/roblox",
   "jobs_spec": "gh:roblox",
-  "evidence": "gh:roblox (267, full) read 2026-11-17; [2027] Early Career live plus 13 unlabeled SWEs asking 1-3, 1+ or 2+ yrs, all still on board (new: Communication Safety, 2026-11-17). Account Security, Engine Infrastructure, Engine Scalability need 3+; Data Access has Lead duties. No H-1B sponsorship.",
+  "evidence": "gh:roblox (265, full) read 2026-11-20; [2027] Early Career live plus 12 unlabeled SWEs asking 1-3, 1+ or 2+ yrs, still on board. Notifications gone (API 404). Account Security, Engine Infrastructure, Engine Scalability need 3+; Data Access has lead duties. No H-1B sponsorship.",
   "confidence": "high",
   "jobs_spec_basis": "saved board confirmed; careers page job links go to gh:roblox"
 }

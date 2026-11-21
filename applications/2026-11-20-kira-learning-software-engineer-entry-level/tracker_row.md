@@ -1,0 +1,1 @@
+| 2026-11-20 | Kira Learning | Software Engineer (Entry Level) | https://jobs.ashbyhq.com/kira/d92f1ac9-1abb-448c-b039-22643d9bb8a7 | draft | — | 2026-11-20-kira-learning-software-engineer-entry-level | Software Engineering Intern | Ashby; NY or SF, 4 days in office; $115–140K; 0–2 yrs; posted 2026-11-18 |

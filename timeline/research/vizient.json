@@ -1,7 +1,7 @@
 {
  "company": "Vizient",
  "tier": 5,
- "checked": "2026-11-17",
+ "checked": "2026-11-20",
  "status": "open",
  "postings": [
   {
@@ -12,7 +12,7 @@
    "date_source": "eightfold board date",
    "deadline": null,
    "grad_window": null,
-   "live_verified": "api",
+   "live_verified": "browser",
    "level": "new-grad title",
    "level_basis": "Associate title; zero to two years of professional software engineering experience, including internships",
    "no_sponsorship": false
@@ -25,7 +25,7 @@
    "date_source": "eightfold board date",
    "deadline": null,
    "grad_window": null,
-   "live_verified": "api",
+   "live_verified": "browser",
    "level": "new-grad title",
    "level_basis": "Associate title; 0 to two years of professional software engineering experience, including internships",
    "no_sponsorship": false
@@ -38,7 +38,7 @@
    "date_source": "eightfold board date",
    "deadline": null,
    "grad_window": null,
-   "live_verified": "api",
+   "live_verified": "browser",
    "level": "new-grad title",
    "level_basis": "Associate title; 0-3 years of software engineering experience",
    "no_sponsorship": false
@@ -51,7 +51,7 @@
    "date_source": "eightfold board date",
    "deadline": null,
    "grad_window": null,
-   "live_verified": "api",
+   "live_verified": "browser",
    "level": "unlabeled",
    "level_basis": "2 years of relevant experience required; relevant degree preferred; no lead or mentoring duties",
    "no_sponsorship": false
@@ -64,7 +64,7 @@
    "date_source": "eightfold board date",
    "deadline": null,
    "grad_window": null,
-   "live_verified": "api",
+   "live_verified": "browser",
    "level": "new-grad title",
    "level_basis": "Associate title; zero to two years of professional software engineering experience, including internships",
    "no_sponsorship": false
@@ -78,6 +78,6 @@
  "jobs_page": "https://careers.vizientinc.com/careers",
  "jobs_spec": "eightfold:careers.vizientinc.com/vizientinc.com",
  "jobs_spec_basis": "jobs.py eightfold board returned no response; careers.vizientinc.com pcsx search API works",
- "evidence": "Eightfold pcsx search read 2026-11-17 (query software/engineer/developer): all five counted postings still listed (Associate SWE 0-2 yrs x4, Software Engineer 2 yrs required, no lead duties). Left out Quality, Sr/Staff, product management roles.",
+ "evidence": "Eightfold pcsx search read in browser 2026-11-20 (software engineer, associate software engineer, developer): all five counted postings still listed (Associate SWE 0-2 yrs x4, Software Engineer 2 yrs required, no lead duties). Left out Quality, Sr/Staff, product roles.",
  "confidence": "medium"
 }

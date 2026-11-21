@@ -1,7 +1,7 @@
 {
  "company": "Medpace",
  "tier": 5,
- "checked": "2026-11-17",
+ "checked": "2026-11-20",
  "status": "open",
  "postings": [
   {
@@ -81,6 +81,19 @@
    "level": "unlabeled",
    "level_basis": "Required: '>1 year post-graduate experience' implementing LLMs; Bachelor's or higher; no lead/mentor duties, no senior title",
    "no_sponsorship": false
+  },
+  {
+   "title": "Software Engineer",
+   "url": "https://careers.medpace.com/jobs/12116",
+   "location": "Denver, CO",
+   "opened": "2026-11-03",
+   "date_source": "Jibe API posted_date",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "api",
+   "level": "unlabeled",
+   "level_basis": "no years required in qualifications (Bachelor's in CS, C#/Angular); same template as the counted Cincinnati Software Engineer (2+ yrs); $70,000 - $145,000",
+   "no_sponsorship": false
   }
  ],
  "dropped": [],
@@ -90,7 +103,6 @@
  "no_sponsorship": false,
  "jobs_page": "https://careers.medpace.com/jobs",
  "jobs_spec": null,
- "evidence": "Jibe API full list (791) read 2026-11-17: all six counted Cincinnati postings (Junior SWE, Junior Data Eng, Software Engineer, SWE Medical Imaging, Data Engineer AI, AI Engineer) still listed. Left out: Data Engineer 12470 (3+ yrs), DevOps (5+ yrs), Denver SWE 12116, SDET 12282, BI roles, Shiny App Developer, QA, interns/co-ops, non-US roles.",
- "confidence": "high",
- "jobs_spec_basis": "Jibe API on careers.medpace.com read in full"
+ "evidence": "Jibe API full list (780) read 2026-11-20: all six previously counted Cincinnati postings still listed; added Denver Software Engineer 12116 (no years required). Shiny App Developer wants 3+ yrs; Junior BI Engineer, SAS/R Programmer and interns left out as not SWE or intern.",
+ "confidence": "high"
 }

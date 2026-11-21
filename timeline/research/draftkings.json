@@ -1,22 +1,9 @@
 {
   "company": "DraftKings",
   "tier": 4,
-  "checked": "2026-11-17",
+  "checked": "2026-11-20",
   "status": "open",
   "postings": [
-    {
-      "title": "Software Engineer (December 2026 Grads)",
-      "url": "https://draftkings.wd1.myworkdayjobs.com/Campus_Career_Portal/job/Boston-MA/Software-Engineer--December-2026-Grads-_JR15389",
-      "location": "Boston, MA",
-      "opened": "2026-11-11",
-      "date_source": "workday startDate",
-      "deadline": null,
-      "grad_window": "degree completed by December 2026",
-      "live_verified": "api",
-      "level": "new-grad title",
-      "level_basis": "Campus_Career_Portal; title 'December 2026 Grads'; requires degree completed by December 2026, coursework/projects experience only",
-      "no_sponsorship": false
-    },
     {
       "title": "Software Engineer (December 2026 Grads)",
       "url": "https://draftkings.wd1.myworkdayjobs.com/Campus_Career_Portal/job/Remote---Canada/Software-Engineer--December-2026-Grads-_JR15324",
@@ -46,8 +33,8 @@
   ],
   "dropped": [
     {
-      "url": "https://draftkings.wd1.myworkdayjobs.com/Campus_Career_Portal/job/Boston-MA/Data-Science-Engineer--December-2026-and-May-2027-Grads-_JR14959",
-      "reason": "gone: no longer in Campus_Career_Portal listing (14 jobs) and Workday job API returns 403 (req taken down)"
+      "url": "https://draftkings.wd1.myworkdayjobs.com/Campus_Career_Portal/job/Boston-MA/Software-Engineer--December-2026-Grads-_JR15389",
+      "reason": "gone: jobs.py detail says CLOSED and it is not in the Campus_Career_Portal board (12 postings)"
     }
   ],
   "last_cycle_opened": "2025-10-22",
@@ -56,7 +43,7 @@
   "no_sponsorship": false,
   "jobs_page": "https://careers.draftkings.com/jobs/",
   "jobs_spec": "wd:draftkings/wd1/draftkings",
-  "evidence": "2026-11-17 Workday API: Campus_Career_Portal (14) and main board software searches. Three SWE postings live (JR15389 Boston, JR15324 and Casino JR15319 Remote Canada); Data Science Engineer JR14959 now gone. New Associate Data Engineer JR15400 is data/SQL, not counted.",
+  "evidence": "2026-11-20 Workday API: Campus_Career_Portal (12) and main board (71) read in full. Boston JR15389 now CLOSED; two Remote-Canada SWE postings (JR15324, JR15319) still live via API, kept. Others are interns/co-ops, Associate Data Engineer is data.",
   "confidence": "high",
   "jobs_spec_basis": "saved board wd:draftkings/wd1/draftkings confirmed; campus postings on Campus_Career_Portal site, same tenant"
 }

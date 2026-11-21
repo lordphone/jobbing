@@ -1,0 +1,58 @@
+% BodySpec — Junior Developer (Junior Software Engineer) — Austin, TX
+\documentclass[11pt, letterpaper]{article}
+\input{../../shared/preamble}
+\setlist*[itemize]{itemsep=0.8pt}
+
+\begin{document}
+
+\header{Mountain View, CA}
+
+\section{Education}
+\edu{Carnegie Mellon University}{M.S.\ in Software Engineering \ $|$ \ GPA: 4.0 / 4.0}{Expected May 2027}{}
+Selected Coursework: Foundations of Software Engineering, Software Refactoring, Distributed Systems\\[1pt]
+\edu{University of Wisconsin--Madison}{B.S.\ in Computer Science \& B.S.\ in Computer Engineering \ $|$ \ GPA: 3.72 / 4.0}{May 2024}{}
+Selected Coursework: Software Engineering, Operating Systems, Algorithms
+
+\section{Work Experience}
+\role{NewsBreak}{Software Engineering Intern}{May -- August 2026}{Mountain View, CA}
+\begin{itemize}
+  \item Shipped \href{https://apps.apple.com/app/id6762649287}{SportsBreak} as primary iOS engineer and sole backend author ($\sim$6{,}000 installs), and ran iOS and backend alone between one engineer rolling off and the next joining, whom I onboarded.
+  \item Built the FastAPI and MongoDB backend from its first commit to 89 REST endpoints on AWS EKS, with $\sim$1{,}450 offline tests, and added a CI gate (ruff, pyright, pytest) after two tests had sat red on main.
+  \item Root-caused a 5-day silent outage of a scheduled Kubernetes job (a stuck image pull blocked every later run) and fixed the mechanism with job and scheduler deadlines.
+  \item Fixed Live Activity push-to-start, which had never worked, by tracing it to iOS silently dropping a start push with no alert while APNs still returned HTTP 200, so the logs showed no error.
+  \item Diagnosed a 65\% failure rate in another team's LLM pipeline, via Langfuse traces, as an unbounded reasoning loop hitting a 16{,}384-token ceiling, and found a Helm setting that overrode the code default.
+  \item Introduced the team's Jira backlog, wrote 34 contract-first API specs and $\sim$10{,}000 lines of engineering docs, and reopened two closed security tickets after checking the code and finding the fixes absent.
+\end{itemize}
+
+\vspace{1pt}
+\role{Haddee Education}{Engineering Lead}{June -- September 2025}{San Diego, CA}
+\begin{itemize}
+  \item Led an 8-intern team through Agile sprints to take a React, Next.js, FastAPI, and Supabase web app from 0$\to$1 and ship it on GCP App Engine.
+  \item Designed the database schemas and REST APIs for LangChain LLM features, including resume parsing, improvement suggestions, and AI job matching.
+  \item Broke down user stories, led PR reviews, and mentored interns on Git workflows, testing protocols, and scalable code practices.
+\end{itemize}
+
+\vspace{1pt}
+\role{ZenAI --- MiraclePlus (Formerly YC China) F23}{Full Stack Developer}{September -- December 2023}{Beijing, China}
+\begin{itemize}
+  \item Engineered a VC-backed startup's LLM mock-interview web app from 0$\to$1 as the sole engineer in React, Next.js, Supabase, and PostgreSQL; owned authentication, session state, and database interactions.
+  \item Iterated AI scoring and UI from user-testing sessions and client feedback, and demoed the product until three 200--500-person companies signed contracts.
+\end{itemize}
+
+\section{Skills}
+\begin{tabularx}{\textwidth}{@{}l @{\hspace{7pt}} >{\raggedright\arraybackslash}X@{}}
+  \textbf{Languages} & Python, SQL, TypeScript, JavaScript, Bash, Swift, C, HTML \\[1pt]
+  \textbf{Data \& Backend} & PostgreSQL, MySQL, MongoDB, Supabase, FastAPI, REST APIs, React, Next.js \\[1pt]
+  \textbf{Debugging \& Ops} & Linux, Kubernetes (EKS), kubectl, Docker, Grafana, Prometheus, Langfuse, AWS \\[1pt]
+  \textbf{Practices} & Git, Jira, pytest, GitHub Actions, CI/CD, Agile/Scrum, Claude Code / AI coding tools \\[1pt]
+  \textbf{Certifications} & AWS Certified Solutions Architect -- Associate, AWS Certified Cloud Practitioner \\
+\end{tabularx}
+
+\section{Projects}
+\begin{itemize}
+  \item \textbf{\href{https://github.com/lordphone/jobbing}{jobbing}:} Automated my job search with Claude Code agent skills and Python scripts, tracking new-grad hiring at $\sim$1{,}900 companies; a validator checks every agent's output file and sends failures back for a rerun.
+  \item \textbf{OS coursework (UW--Madison):} Wrote a pthread quicksort in C with mutex-protected worker counts and condition-variable completion signaling, and contributed xv6 system-call entry points and a clone wrapper.
+  \item \textbf{codingplans:} Building a website that rates LLM coding plans; bought Z.AI, MiniMax, and Kimi plans and tested KV caching, long context, and needle-in-a-haystack to show which providers cut corners.
+\end{itemize}
+
+\end{document}

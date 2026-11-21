@@ -1,56 +1,29 @@
 {
  "company": "Nvidia",
  "tier": 1,
- "checked": "2026-11-17",
- "status": "open",
- "postings": [
+ "checked": "2026-11-20",
+ "status": "leftover_2026",
+ "postings": [],
+ "dropped": [
   {
-   "title": "System Software Engineer \u2013 Data Center GPU Compute Diagnostics",
    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-NC-Durham/System-Software-Engineer---Data-Center-GPU-Compute-Diagnostics_JR2028394",
-   "location": "Durham, NC",
-   "opened": "2026-10-30",
-   "date_source": "workday startDate",
-   "deadline": "at least 2026-11-03",
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "unlabeled",
-   "level_basis": "requires '2+ years of experience in embedded software, firmware, Linux device drivers, systems software...'",
-   "no_sponsorship": false
+   "reason": "gone: Workday cxs shows canApply false (no longer taking applications)"
   },
   {
-   "title": "System Software Engineer - Robotics Simulation",
    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/System-Software-Engineer---Robotics-Simulation_JR2026819",
-   "location": "Santa Clara, CA",
-   "opened": "2026-10-30",
-   "date_source": "workday startDate",
-   "deadline": "at least 2026-11-03",
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "unlabeled",
-   "level_basis": "requires '2+ years of relevant experience in systems software engineering'; no lead or mentor duties",
-   "no_sponsorship": false
+   "reason": "gone: Workday cxs shows canApply false (no longer taking applications)"
   },
   {
-   "title": "Performance Engineer - Deep Learning",
    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Performance-Engineer---Deep-Learning_JR2026547",
-   "location": "Santa Clara, CA",
-   "opened": "2026-11-03",
-   "date_source": "workday startDate",
-   "deadline": "at least 2026-11-07",
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "unlabeled",
-   "level_basis": "requires '2+ years of experience in C++ and Python programming'",
-   "no_sponsorship": false
+   "reason": "gone: Workday cxs shows canApply false (no longer taking applications)"
   }
  ],
- "dropped": [],
  "last_cycle_opened": "2025-10-16",
  "last_cycle_basis": "tracker first-seen date for 'New Grad 2026: AI and ML Infra Software Engineer, GPU Clusters'",
  "excluded_reason": null,
  "no_sponsorship": false,
  "jobs_page": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite",
  "jobs_spec": "wd:nvidia/wd5/NVIDIAExternalCareerSite",
- "evidence": "Workday searches (new college grad, 2027, university, software engineer) read 2026-11-17 via API: 2027 NCG US titles are ASIC/hardware; SWE NCG titles say 2026 (SoC Software, DL Framework Communications, Hardware Tools: leftover, not counted). Three unlabeled US SWE reqs (2+ yrs) still live; other new US SWE reqs need 3+ to 12+ yrs.",
+ "evidence": "Workday cxs searches 2026-11-20: 2027 NCG US titles are ASIC/hardware only. Software NCG reqs (Hardware Tools and Methodology, DL Framework Communications, Applied ML for VLSI) say 2026 and are live (leftover). The three unlabeled 2+ yr SWE reqs from before are now closed (canApply false). Other US SWE reqs need 5+ yrs.",
  "confidence": "medium"
 }

@@ -1,30 +1,21 @@
 {
   "company": "Docusign",
   "tier": 4,
-  "checked": "2026-11-16",
-  "status": "open",
-  "postings": [
+  "checked": "2026-11-17",
+  "status": "closed",
+  "postings": [],
+  "dropped": [
     {
-      "title": "Software Engineer (Storage and Data Pipeline Infrastructure)",
       "url": "https://uscareers-docusign.icims.com/jobs/30536/login",
-      "location": "Seattle, WA",
-      "opened": "2026-11-09",
-      "date_source": "Docusign Jibe API posted_date",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "unlabeled",
-      "level_basis": "requires 2+ years of experience implementing and maintaining production software; individual contributor reporting to the Software Engineering Manager; plain Software Engineer title",
-      "no_sponsorship": true
+      "reason": "gone: careers.docusign.com/careers-home/jobs/30536 shows 404 'job may be no longer available' and it is absent from the 234-job API list"
     }
   ],
-  "dropped": [],
   "last_cycle_opened": "2025-10-22",
   "last_cycle_basis": "tracker first seen 2025-10-22",
   "excluded_reason": null,
   "no_sponsorship": false,
   "jobs_page": "https://careers.docusign.com/careers-home/jobs",
   "jobs_spec": null,
-  "evidence": "Docusign Jibe API (232 jobs, all pages) read 2026-11-16: plain-title Software Engineer req 30536 (Seattle, posted 2026-11-09) still listed, asks 2+ yrs, IC, counted unlabeled; posting says no current or future sponsorship. Req 30427 (Seattle) needs 3+ yrs; AI/Agentic and Cloud Ops need 5+. US University roles are internships only.",
+  "evidence": "Docusign Jibe API (234 jobs, all pages) read 2026-11-17: Software Engineer req 30536 (Seattle, posted 2026-11-09) is gone (404 page, not in list), so closed. Remaining Seattle Software Engineer 30427 needs 3+ yrs; other eng roles senior or non-US. US University roles are internships only.",
   "confidence": "medium"
 }

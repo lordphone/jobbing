@@ -20,7 +20,7 @@
   "dropped": [
     {
       "url": "https://ascensushr.wd1.myworkdayjobs.com/ascensuscareers/job/Remote-Nationwide/AI-Software-Engineer_R0021417",
-      "reason": "gone: jobs.py detail says CLOSED (Workday canApply false) and not on the board"
+      "reason": "gone: Workday API returns no posting and it is not on the board"
     }
   ],
   "last_cycle_opened": "2026-03-18",
@@ -29,8 +29,8 @@
   "no_sponsorship": true,
   "jobs_page": "https://ascensushr.wd1.myworkdayjobs.com/ascensuscareers",
   "jobs_spec": "wd:ascensushr/wd1/ascensuscareers",
-  "evidence": "Workday API 2026-11-16: Associate Software Engineer R0021231 live (canApply, up to 2 yrs, no sponsorship or OPT), kept. AI Software Engineer R0021417 stays closed and off the board. Other engineering roles are principal, senior, director or lead.",
+  "evidence": "Workday CXS API 2026-11-17 (55 postings): Associate Software Engineer R0021231 live (canApply, up to 2 yrs, no sponsorship or OPT), kept. AI Software Engineer R0021417 stays closed and off the board. Other engineering roles are principal, senior, director or lead.",
   "confidence": "high",
-  "checked": "2026-11-16",
-  "jobs_spec_basis": "saved board confirmed: careers page lists Ascensus jobs on ascensushr Workday"
+  "checked": "2026-11-17",
+  "jobs_spec_basis": "saved board confirmed: careers page lists Ascensus jobs on ascensushr Workday; read via CXS API"
 }

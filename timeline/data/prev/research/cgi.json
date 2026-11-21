@@ -11,7 +11,7 @@
    "date_source": "page text datePosted",
    "deadline": null,
    "grad_window": null,
-   "live_verified": "browser",
+   "live_verified": "no",
    "level": "new-grad title",
    "level_basis": "Employment Type: Graduate; Entry Level title",
    "no_sponsorship": true
@@ -24,7 +24,7 @@
    "date_source": "page text datePosted",
    "deadline": "2026-12-04",
    "grad_window": null,
-   "live_verified": "browser",
+   "live_verified": "no",
    "level": "new-grad title",
    "level_basis": "Entry Level title; #CGIEarlyCareers; bachelor's, coursework/internships count",
    "no_sponsorship": true
@@ -37,7 +37,7 @@
    "date_source": "page text datePosted",
    "deadline": null,
    "grad_window": null,
-   "live_verified": "browser",
+   "live_verified": "no",
    "level": "new-grad title",
    "level_basis": "Employment Type: Graduate; Entry Level title; bachelor's in CS or related",
    "no_sponsorship": true
@@ -55,7 +55,7 @@
  "no_sponsorship": true,
  "jobs_page": "https://cgi.njoyn.com/corp/xweb/xweb.asp?page=joblisting&CLID=21001&categoryID=1319&kwr=CGIEarlyCareers",
  "jobs_spec": null,
- "evidence": "2026-11-16: early-careers list (3 ids) and posting pages re-read over HTTP: Austin, Lafayette and Knoxville entry developers still live, Graduate type, no sponsorship. Reno posting now says closed. Austin validThrough 2026-12-09 and Knoxville 2027-11-24 are page defaults, not counted as deadlines.",
- "confidence": "medium",
- "checked": "2026-11-16"
+ "evidence": "browser pane unavailable: 2026-11-17 cgi.njoyn.com blocked HTTP and WebFetch with a captcha/WAF page and the browser pane refused navigation, so postings were not re-read today. Previous 2026-11-16 read kept: Austin, Lafayette and Knoxville entry developers live, Graduate type, no sponsorship.",
+ "confidence": "low",
+ "checked": "2026-11-17"
 }

@@ -1,7 +1,7 @@
 {
  "company": "Qualcomm",
  "tier": 3,
- "checked": "2026-11-16",
+ "checked": "2026-11-17",
  "status": "open",
  "postings": [
   {
@@ -421,18 +421,13 @@
    "no_sponsorship": false
   }
  ],
- "dropped": [
-  {
-   "url": "https://qualcomm.eightfold.ai/careers/job/446721477865",
-   "reason": "gone: position API returns 404 on 2026-11-16 and it is not in the Eightfold board list"
-  }
- ],
+ "dropped": [],
  "last_cycle_opened": "2025-07-05",
  "last_cycle_basis": "tracker first seen: Software Engineer - Hypervisor (San Diego, CA), careers.qualcomm.com, active 2025-07-05",
  "excluded_reason": null,
  "no_sponsorship": false,
  "jobs_page": "https://qualcomm.eightfold.ai/careers",
  "jobs_spec": "eightfold:qualcomm.eightfold.ai/qualcomm.com",
- "evidence": "2026-11-16: Eightfold board (360 US postings) listed; each of the previously counted postings re-fetched from position API, gone ones dropped. New SWE 5G/6G L2 roles (2+ yrs, own responsibilities) stay uncounted. Status unchanged.",
+ "evidence": "2026-11-17 Eightfold board (796 US postings) read; 29 of the 32 counted postings still listed, 3 (446718018413, 446718120116, 446720993760) answer 200 on the position API though not in the list, so kept. New 5G/6G L2 Software Engineer (Own responsibilities), Cellular Technologies SWE (2+ yrs min) stay uncounted. Status unchanged.",
  "confidence": "medium"
 }

@@ -1,6 +1,7 @@
 {
   "company": "Samsung Semiconductor",
   "tier": 5,
+  "checked": "2026-11-17",
   "status": "open",
   "postings": [
     {
@@ -15,29 +16,20 @@
       "level": "unlabeled",
       "level_basis": "Title level 'Engineer I'; posting says 'Applicants must have 3 years of experience' in Python/ETL (kept as counted by earlier run, entry level by title)",
       "no_sponsorship": true
-    },
-    {
-      "title": "EHS Software Engineer",
-      "url": "https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/12100-Samsung-Blvd-Austin-TX-USA/EHS-Software-Engineer_R122175",
-      "location": "Austin, TX",
-      "opened": "2026-11-12",
-      "date_source": "workday startDate (Posted Today)",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "unlabeled",
-      "level_basis": "requires 2+ years of software-development experience; $95,000 - $120,000; full-stack internal web apps, no senior duties",
-      "no_sponsorship": false
     }
   ],
-  "dropped": [],
+  "dropped": [
+    {
+      "url": "https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/12100-Samsung-Blvd-Austin-TX-USA/EHS-Software-Engineer_R122175",
+      "reason": "gone: jobs.py detail says CLOSED (Workday permission denied, req taken down) and it no longer appears in a software search"
+    }
+  ],
   "last_cycle_opened": null,
   "last_cycle_basis": "no last-cycle posting found in tracker history or board",
   "excluded_reason": null,
   "no_sponsorship": false,
   "jobs_page": "https://sec.wd3.myworkdayjobs.com/Samsung_Careers",
   "jobs_spec": "wd:sec/wd3/Samsung_Careers",
-  "evidence": "Workday full board (638) read 2026-11-16 via CXS API (script rate-limited). Engineer I Data Engineering (Plano, ends 2026-11-19, no sponsorship, 3-yr ask kept as earlier counted) and EHS Software Engineer (Austin, 2+ yrs) both still live. SEED 2027 New Grad is fab engineering.",
-  "confidence": "medium",
-  "checked": "2026-11-16"
+  "evidence": "Workday read 2026-11-17 (script rate-limited, used cxs search 'software' and detail). Engineer I Data Engineering (Plano, ends 2026-11-19, no sponsorship, 3-yr ask kept as earlier counted) still live. EHS Software Engineer (Austin) now taken down. ML Software Engineer II needs 4 yrs and mentors, not counted.",
+  "confidence": "medium"
 }

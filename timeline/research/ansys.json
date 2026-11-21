@@ -1,30 +1,22 @@
 {
- "company": "Ansys",
- "tier": 4,
- "checked": "2026-11-17",
- "status": "open",
- "postings": [
-  {
-   "title": "R&D Engineering, Engineer",
-   "url": "https://careers.synopsys.com/job/vancouver/r-and-d-engineering-engineer/44408/103099251776",
-   "location": "Vancouver, BC, Canada",
-   "opened": "2026-11-08",
-   "date_source": "page text",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "browser",
-   "level": "unlabeled",
-   "level_basis": "'You are early in your career'; C++ from school, internships or side projects; well-defined features with guidance from senior engineers; Electronics Desktop product",
-   "no_sponsorship": false
-  }
- ],
- "dropped": [],
- "last_cycle_opened": null,
- "last_cycle_basis": "no tracker or first-party new-grad posting found; HPC Software Engineer (Canonsburg) posted 2026-09-24 was a this-cycle role, now gone",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://careers.synopsys.com",
- "jobs_spec": null,
- "evidence": "2026-11-17 careers.synopsys.com (Ansys posts there): re-opened R&D Engineering, Engineer (Vancouver, posted 11/08) in browser, Apply live, early-career C++. Previous run's keyword searches found other US/Canada software roles are Architect, Principal or Staff.",
- "confidence": "medium"
+  "company": "Ansys",
+  "tier": 4,
+  "checked": "2026-11-20",
+  "status": "closed",
+  "postings": [],
+  "dropped": [
+    {
+      "url": "https://careers.synopsys.com/job/vancouver/r-and-d-engineering-engineer/44408/103099251776",
+      "reason": "gone: URL redirects to careers.synopsys.com homepage and the posting is absent from the 715 of 726 listed jobs (searched via the site results endpoint)"
+    }
+  ],
+  "last_cycle_opened": null,
+  "last_cycle_basis": "no tracker or first-party new-grad posting found; HPC Software Engineer (Canonsburg) posted 2026-09-24 was a this-cycle role, now gone",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://careers.synopsys.com",
+  "jobs_spec": null,
+  "evidence": "2026-11-20 browser pane: Vancouver R&D Engineering, Engineer (posted 2026-11-08) now redirects to the Synopsys careers homepage and is not in the job list. Listed 715 of 726 Synopsys/Ansys jobs; US/Canada engineering titles left are Staff/Principal/Sr/Manager or hardware silicon validation. Status closed.",
+  "confidence": "medium",
+  "jobs_spec_basis": "Ansys is now part of Synopsys; careers.synopsys.com is the board Ansys roles post to; no API spec."
 }

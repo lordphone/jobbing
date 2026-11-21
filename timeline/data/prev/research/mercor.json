@@ -1,7 +1,7 @@
 {
  "company": "Mercor",
  "tier": 3,
- "checked": "2026-11-16",
+ "checked": "2026-11-17",
  "status": "open",
  "postings": [
   {
@@ -14,7 +14,7 @@
    "grad_window": null,
    "live_verified": "api",
    "level": "unlabeled",
-   "level_basis": "requires '2+ years of full-stack / backend engineering'; $160K–$500K",
+   "level_basis": "requires '2+ years of full-stack / backend engineering'; $160K\u2013$500K",
    "no_sponsorship": false
   },
   {
@@ -40,11 +40,11 @@
    "grad_window": null,
    "live_verified": "api",
    "level": "unlabeled",
-   "level_basis": "requires '1–5 years in industry level software engineering'; MTS title",
+   "level_basis": "requires '1\u20135 years in industry level software engineering'; MTS title",
    "no_sponsorship": false
   },
   {
-   "title": "Software Engineer, Fraud",
+   "title": "Member of Technical Staff, Fraud",
    "url": "https://jobs.ashbyhq.com/mercor/4d817fa9-8860-4063-9da7-f484569ed1dc",
    "location": "San Francisco, CA; New York, NY",
    "opened": "2026-11-16",
@@ -53,7 +53,7 @@
    "grad_window": null,
    "live_verified": "api",
    "level": "unlabeled",
-   "level_basis": "requires '2+ years of experience in software engineering'; pay from $130K; no lead duties",
+   "level_basis": "pay from $130K; no lead duties; posting no longer states a years requirement (earlier read 2+ yrs)",
    "no_sponsorship": false
   }
  ],
@@ -64,6 +64,7 @@
  "no_sponsorship": false,
  "jobs_page": "https://jobs.ashbyhq.com/mercor",
  "jobs_spec": "ashby:mercor",
- "evidence": "Ashby full board (105) read 2026-11-16: no new-grad program (Enterprise AI Associate is consulting). Infrastructure SWE, Deeptune MTS (2+ yrs), Enterprise Evals Platform MTS (1-5 yrs) still live; new Software Engineer, Fraud (2+ yrs) added as unlabeled. Others ask 3-8 yrs or are senior.",
- "confidence": "medium"
+ "evidence": "Ashby full board (105) read 2026-11-17: no new-grad program (Enterprise AI Associate is consulting). Four earlier unlabeled postings still live (Fraud now titled MTS, Fraud). Other engineer posts ask 3-8 yrs, are senior, or state no years (left out).",
+ "confidence": "medium",
+ "jobs_spec_basis": "saved board unflagged; confirmed via API"
 }

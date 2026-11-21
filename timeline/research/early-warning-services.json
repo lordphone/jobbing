@@ -1,17 +1,31 @@
 {
   "company": "Early Warning Services (Zelle)",
   "tier": 5,
-  "checked": "2026-11-17",
-  "postings": [],
+  "checked": "2026-11-20",
+  "postings": [
+    {
+      "title": "Software Engineer - Java, Paze",
+      "url": "https://earlywarning.wd5.myworkdayjobs.com/earlywarningcareers/job/Scottsdale/Software-Engineer---Java--Paze_REQ2026933",
+      "location": "Scottsdale, AZ; Chicago, IL; San Francisco, CA",
+      "opened": "2026-11-17",
+      "date_source": "workday startDate",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "bachelor's degree; 'No previous work experience is required'",
+      "no_sponsorship": true
+    }
+  ],
   "dropped": [],
-  "excluded_reason": null,
+  "excluded_reason": "citizenship",
   "no_sponsorship": true,
-  "status": "closed",
+  "status": "excluded",
   "last_cycle_opened": "2025-11-21",
   "last_cycle_basis": "tracker first seen 2025-11-21 (no longer on board)",
   "jobs_page": "https://earlywarning.wd5.myworkdayjobs.com/earlywarningcareers",
   "jobs_spec": "wd:earlywarning/wd5/earlywarningcareers",
-  "evidence": "Workday searched via API 2026-11-17 (software, engineer; 57 unique): entry-level Software Engineer - Java, Paze (REQ2026933) is still not on the board, so closed. Remaining engineering roles are Sr/Staff/Principal/Manager/Director.",
+  "evidence": "2026-11-20: wd:earlywarning board (20) lists Software Engineer - Java, Paze REQ2026933 again (startDate 2026-11-17, entry level) but its minimum qualifications say 'Must US Citizen or US National' and 'ineligible for employment Visa sponsorship', so excluded. Other engineering roles are Sr/Staff/Principal.",
   "confidence": "high",
-  "jobs_spec_basis": "saved board confirmed, read via wday API 2026-11-16"
+  "jobs_spec_basis": "saved board confirmed via Workday API 2026-11-20"
 }

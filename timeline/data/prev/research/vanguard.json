@@ -1,7 +1,7 @@
 {
  "company": "Vanguard",
  "tier": 5,
- "checked": "2026-11-16",
+ "checked": "2026-11-17",
  "status": "open",
  "postings": [
   {
@@ -44,27 +44,14 @@
    "no_sponsorship": true
   }
  ],
- "dropped": [
-  {
-   "url": "https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/DallasFt-Worth-TX/Entry-Level-Application-Engineer---Dallas---2027-Start-Date_181853",
-   "reason": "gone: Workday job API answers permission denied (403) on 2026-11-16 and the title is no longer in board search; req taken down"
-  },
-  {
-   "url": "https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Malvern-PA/Entry-Level-Application-Engineer---2027-Start-Date---Malvern_180413-1",
-   "reason": "gone: Workday job API answers permission denied (403) on 2026-11-16 and the title is no longer in board search; req taken down"
-  },
-  {
-   "url": "https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Charlotte-NC/Entry-Level-Application-Engineer----2027-Start-Date_180412",
-   "reason": "gone: Workday job API answers permission denied (403) on 2026-11-16 and the title is no longer in board search; req taken down"
-  }
- ],
+ "dropped": [],
  "last_cycle_opened": "2025-11-14",
  "last_cycle_basis": "tracker history first seen 2025-11-14 (jobs.py history / tracker_last_cycle)",
  "excluded_reason": null,
  "no_sponsorship": true,
  "jobs_page": "https://vanguard.wd5.myworkdayjobs.com/vanguard_external",
  "jobs_spec": "wd:vanguard/wd5/vanguard_external",
- "evidence": "2026-11-16 Workday search (technology leadership, entry level, software) read: 3 Technology Leadership Program - Application Development postings (NC, PA, TX) still live via job API with canApply true; the 3 Entry Level Application Engineer 2027 Start reqs now return permission denied and are gone. No visa sponsorship. TLP risk/security, data science and analyst tracks, Specialist roles and interns not counted. Status stays open.",
+ "evidence": "2026-11-17 Workday search API (technology leadership, software engineer, graduate, entry level) read; 3 TLP Application Development postings (NC, PA, TX) still live via job API with canApply true. Other TLP tracks are security, data, operations; no other entry SWE. No visa sponsorship. Status stays open.",
  "confidence": "high",
  "jobs_spec_basis": "saved board unflagged; confirmed via API"
 }

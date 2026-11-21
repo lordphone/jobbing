@@ -1,7 +1,6 @@
 {
  "company": "Cisco",
  "tier": 4,
- "checked": "2026-11-16",
  "status": "open",
  "postings": [
   {
@@ -16,41 +15,21 @@
    "level": "new-grad title",
    "level_basis": "Level I college template: \"A Bachelor's degree with 0 years\" completed within the past 3 years or expected within the next 12 months",
    "no_sponsorship": false
-  },
-  {
-   "title": "Software Engineer Compiler I (Full Time) \u2013 United States",
-   "url": "https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/Austin-Texas-US/Software-Engineer-Compiler-I--Full-Time----United-States_2031593",
-   "location": "Austin, TX; San Jose, CA; Milpitas, CA; Dallas, TX; Research Triangle Park, NC",
-   "opened": "2026-11-13",
-   "date_source": "workday startDate",
-   "deadline": "2026-11-17",
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "new-grad title",
-   "level_basis": "Level I; minimum qualifications: Bachelor's degree with 0 years of work experience, completed within past 3 years or next 12 months",
-   "no_sponsorship": false
   }
  ],
  "dropped": [
   {
-   "url": "https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/San-Jose-California-US/Software-Engineer-Embedded-Systems-I--Full-Time----United-States_2024231-1",
-   "reason": "gone: Workday detail returns permission denied (req taken down)"
-  },
-  {
-   "url": "https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/San-Jose-California-US/Software-Engineer_2028006-1",
-   "reason": "gone: Workday detail returns permission denied (req taken down)"
-  },
-  {
-   "url": "https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/Ottawa-Ontario-Canada/Software-Developer-II--Full-Time----Canada_2029337",
-   "reason": "gone: Workday detail returns permission denied (req taken down)"
+   "url": "https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/Austin-Texas-US/Software-Engineer-Compiler-I--Full-Time----United-States_2031593",
+   "reason": "gone: Workday detail returns 403 permission denied (req taken down), not on board list"
   }
  ],
  "last_cycle_opened": "2025-08-20",
  "last_cycle_basis": "tracker first seen: Software Engineer I (San Jose, CA), jobs.cisco.com, 2025-08-20; more SWE 1 roles Nov-Dec 2025",
- "excluded_reason": null,
- "no_sponsorship": false,
  "jobs_page": "https://cisco.wd5.myworkdayjobs.com/cisco_careers",
  "jobs_spec": "wd:cisco/wd5/cisco_careers",
- "evidence": "2026-11-16 Workday searched (board 1473; new grad, graduate, entry, software engineer I and more). Full Stack/Backend I and new Compiler I (both 0 yrs, Level I) live; Embedded I, Wireless SE San Jose, Ottawa Dev II gone. Ottawa Developer I is outside Toronto/Vancouver; Software QA I is test.",
- "confidence": "high"
+ "evidence": "2026-11-17 Workday board read in full via API (1466). Full Stack/Backend I (US, 0 yrs, Level I) live, apply by 2026-11-18. Compiler I now 403, gone. Back-end/Milpitas SE need 3-5+ yrs; Ottawa Developer I outside areas; Software QA I is test.",
+ "confidence": "high",
+ "checked": "2026-11-17",
+ "excluded_reason": null,
+ "no_sponsorship": false
 }

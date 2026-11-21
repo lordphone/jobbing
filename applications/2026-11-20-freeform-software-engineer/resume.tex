@@ -1,0 +1,61 @@
+% Freeform — Software Engineer — Greenhouse 7691540003, Hawthorne (Los Angeles) on-site
+\documentclass[11pt, letterpaper]{article}
+\input{../../shared/preamble}
+
+\begin{document}
+
+\header{Mountain View, CA}
+
+\section{Education}
+\edu{Carnegie Mellon University}{M.S.\ in Software Engineering \ $|$ \ GPA: 4.0 / 4.0}{Expected May 2027}{}
+Selected Coursework: Distributed Systems, Machine Learning, Foundations of Software Engineering\\[1pt]
+\edu{University of Wisconsin--Madison}{B.S.\ in Computer Science \& B.S.\ in Computer Engineering \ $|$ \ GPA: 3.72 / 4.0}{May 2024}{}
+Selected Coursework: Computer Architecture, Operating Systems, Algorithms
+
+\section{Work Experience}
+\role{NewsBreak}{Software Engineering Intern}{May -- August 2026}{Mountain View, CA}
+\begin{itemize}
+  \item Cut a feed's first-page payload from 2.8 MB ($\sim$4.7 s) to $\sim$0.27 MB and replaced 25--30 client requests with one backend call under a 3-second per-source budget.
+  \item Cut the home-load copy from 9.0 ms to 0.89 ms by switching from deep to shallow copies, and fixed a cache keyed per user (13.2 MB each) by sharing one 10.9 MB copy as pod memory neared its 512 MiB limit.
+  \item Built the FastAPI / MongoDB backend from its first commit to 89 REST endpoints over 26 collections, with $\sim$1{,}450 offline tests gating every merge in CI.
+  \item Stood up the service on production AWS EKS on day 3 with a two-stage amd64 image after pymongo's C extension crashed with SIGILL on arm64, and set up Prometheus metrics and Grafana dashboards.
+  \item Diagnosed a 5-day silent outage in a Kubernetes CronJob: a stuck image pull kept the Job active, so its no-overlap policy skipped every later run; fixed it with paired job and scheduler deadlines.
+  \item Root-caused a 65\% failure rate in another team's LLM workers: a stalled Redis Streams read killed a whole asyncio batch, and traces showed an unbounded reasoning loop.
+\end{itemize}
+
+\vspace{1pt}
+\role{Haddee Education}{Engineering Lead}{June -- September 2025}{San Diego, CA}
+\begin{itemize}
+  \item Led an 8-intern team through Agile sprints to take a React, Next.js, FastAPI, and Supabase web app from 0$\to$1 on GCP App Engine; designed the database schemas and REST APIs.
+\end{itemize}
+
+\vspace{1pt}
+\role{ZenAI --- MiraclePlus (Formerly YC China) F23}{Full Stack Developer}{September -- December 2023}{Beijing, China}
+\begin{itemize}
+  \item Built a VC-backed startup's LLM mock-interview web app from 0$\to$1 as sole engineer in React and Next.js.
+\end{itemize}
+
+\section{Research Experience}
+\role{Control \& Learning Group --- Carnegie Mellon University}{Graduate Researcher $|$ Advisor: Prof.\ Yorie Nakahira}{February -- June 2026}{}
+\begin{itemize}
+  \item Developed an Online Adaptive Probabilistic Safety Certificate (PSC) with PhD researchers; outperformed Adaptive MPC in 3-DOF vehicle simulations with LuGre tire models, including extreme conditions such as ice.
+  \item Implemented Bayesian estimators for real-time road-friction adaptation, and mapped natural-language instructions to formal safety specs with multi-turn LLMs.
+\end{itemize}
+
+\section{Skills}
+\begin{tabularx}{\textwidth}{@{}l @{\hspace{7pt}} >{\raggedright\arraybackslash}X@{}}
+  \textbf{Languages} & C, Python, Go, Java, SQL, Bash \\[1pt]
+  \textbf{Systems \& Hardware} & Linux, NVIDIA Jetson, CUDA, Docker, Kubernetes (EKS), AWS \\[1pt]
+  \textbf{Data \& ML} & PyTorch, NumPy, OpenCV, MongoDB, PostgreSQL, Redis Streams \\[1pt]
+  \textbf{Monitoring \& CI} & Prometheus, Grafana, GitHub Actions, Jenkins, pytest, Git \\[1pt]
+  \textbf{Certifications} & AWS Certified Solutions Architect -- Associate, AWS Certified Cloud Practitioner \\
+\end{tabularx}
+
+\section{Projects}
+\begin{itemize}
+  \item \textbf{Wisconsin Autonomous:} Integrated wheel-speed encoders on the competition rover with voltage-to-frequency converters and streamed real-time data to the onboard NVIDIA Jetson.
+  \item \textbf{\href{https://github.com/lordphone/my-av}{my-av}:} Trained a PyTorch CNN-GRU that predicts steering and speed in real time from 1s video on local CUDA and GCP Vertex AI, with a data pipeline over 33 hours of Comma2k19 and streaming inference.
+  \item \textbf{OS coursework (UW--Madison):} Wrote a recursive pthread quicksort in C with mutex-protected worker counts, condition-variable completion signaling, and dynamically allocated worker arguments.
+\end{itemize}
+
+\end{document}

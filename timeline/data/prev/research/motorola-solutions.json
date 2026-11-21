@@ -1,75 +1,66 @@
 {
- "company": "Motorola Solutions",
- "tier": 5,
- "checked": "2026-11-16",
- "status": "open",
- "postings": [
-  {
-   "title": "Android Software Engineer",
-   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/Android-Software-Engineer_R62561",
-   "location": "Plantation, FL",
-   "opened": "2026-09-10",
-   "date_source": "tracker first seen",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "new-grad title",
-   "level_basis": "Position Type New Grad; Bachelor's; '1+ years of Actual Working Android development experience'; $73,800 - $97,600",
-   "no_sponsorship": false
-  },
-  {
-   "title": "Jr. Software Engineer, AI Agent Platform",
-   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Ontario-Remote-Work/Jr-Software-Engineer--AI-Agent-Platform_R66300",
-   "location": "Remote (Ontario, Canada); Remote (British Columbia, Canada)",
-   "opened": "2026-11-10",
-   "date_source": "workday startDate",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "unlabeled",
-   "level_basis": "Jr. title; Position Type New Grad; coursework and projects count",
-   "no_sponsorship": false
-  },
-  {
-   "title": "Software Engineer (.NET C# messaging microservices)",
-   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Utah-US-Offsite/Software-Engineer--R60390-Copy-_R70008",
-   "location": "Utah, US (offsite)",
-   "opened": "2026-11-09",
-   "date_source": "workday startDate",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "unlabeled",
-   "level_basis": "Required: Master's degree in CS, no years of experience asked; pay $73,800 - $97,600 matches the New Grad Android range; posting tone is for early-career graduates",
-   "no_sponsorship": false
-  },
-  {
-   "title": "Software Engineer",
-   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Software-Engineer_R69235",
-   "location": "Schaumburg, IL",
-   "opened": "2026-10-22",
-   "date_source": "workday startDate",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "unlabeled",
-   "level_basis": "Bachelor's or Master's; '1 to 2 years of relevant embedded system software development experience'",
-   "no_sponsorship": true
-  }
- ],
- "dropped": [
-  {
-   "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Allen-TX-TX139/Embedded-Software-Engineer_R68965-1",
-   "reason": "gone: Workday API returns HTTP 404 and keyword search for Embedded Software Engineer no longer lists it"
-  }
- ],
- "last_cycle_opened": "2025-08-19",
- "last_cycle_basis": "tracker history: Software Engineer, Schaumburg/Chicago IL, first seen 2025-08-19",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers",
- "jobs_spec": "wd:motorolasolutions/wd5/Careers",
- "evidence": "Workday board and keyword searches read 2026-11-16 via API. Android SWE Plantation, Jr SWE AI Agent Platform and Utah SWE still live; Allen TX Embedded SWE now 404. Added Schaumburg SWE (1-2 yrs, BS/MS). Salt Lake City SWE needs 4+ yrs.",
- "confidence": "high",
- "jobs_spec_basis": "saved board confirmed; lists Motorola roles"
+  "company": "Motorola Solutions",
+  "tier": 5,
+  "checked": "2026-11-17",
+  "status": "open",
+  "postings": [
+    {
+      "title": "Android Software Engineer",
+      "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/Android-Software-Engineer_R62561",
+      "location": "Plantation, FL",
+      "opened": "2026-09-10",
+      "date_source": "tracker first seen",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "new-grad title",
+      "level_basis": "Position Type New Grad; Bachelor's; '1+ years of Actual Working Android development experience'; $73,800 - $97,600",
+      "no_sponsorship": false
+    },
+    {
+      "title": "Jr. Software Engineer, AI Agent Platform",
+      "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Ontario-Remote-Work/Jr-Software-Engineer--AI-Agent-Platform_R66300",
+      "location": "Remote (Ontario, Canada); Remote (British Columbia, Canada)",
+      "opened": "2026-11-10",
+      "date_source": "workday startDate",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "Jr. title; Position Type New Grad; coursework and projects count",
+      "no_sponsorship": false
+    },
+    {
+      "title": "Software Engineer",
+      "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Software-Engineer_R69235",
+      "location": "Schaumburg, IL",
+      "opened": "2026-10-22",
+      "date_source": "workday startDate",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "Bachelor's or Master's; '1 to 2 years of relevant embedded system software development experience'",
+      "no_sponsorship": true
+    }
+  ],
+  "dropped": [
+    {
+      "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Utah-US-Offsite/Software-Engineer--R60390-Copy-_R70008",
+      "reason": "gone: Workday posting API returns not found and the req is absent from the board and its Utah keyword searches (2026-11-17)"
+    },
+    {
+      "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Allen-TX-TX139/Embedded-Software-Engineer_R68965-1",
+      "reason": "gone: Workday API returns HTTP 404 and keyword search no longer lists it"
+    }
+  ],
+  "last_cycle_opened": "2025-08-19",
+  "last_cycle_basis": "tracker history: Software Engineer, Schaumburg/Chicago IL, first seen 2025-08-19",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers",
+  "jobs_spec": "wd:motorolasolutions/wd5/Careers",
+  "evidence": "Workday board keyword searches (software engineer, new grad, Jr., entry level, developer) read 2026-11-17 via API. Android SWE Plantation, Jr SWE AI Agent Platform, Schaumburg SWE (1-2 yrs) still live. Utah SWE R70008 and Allen TX SWE gone. Silvus, Schaumburg embedded and Chicago Android roles need US citizen/person: not counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "saved board confirmed; lists Motorola roles"
 }

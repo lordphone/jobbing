@@ -1,7 +1,7 @@
 {
  "company": "Citi",
  "tier": 5,
- "checked": "2026-11-16",
+ "checked": "2026-11-17",
  "status": "open",
  "postings": [
   {
@@ -83,12 +83,7 @@
    "no_sponsorship": false
   }
  ],
- "dropped": [
-  {
-   "url": "https://citi.wd5.myworkdayjobs.com/2/job/Tampa-Florida-United-States/Junior-Application-Developer_261003010",
-   "reason": "gone: Workday API returns permission denied (req taken down) and it is absent from searches"
-  }
- ],
+ "dropped": [],
  "last_cycle_opened": "2025-11-30",
  "last_cycle_basis": "tracker history: Technology - Application Development Full Time Analyst postings first seen 2025-11-30 (Jacksonville/Tampa)",
  "excluded_reason": null,
@@ -96,6 +91,6 @@
  "jobs_page": "https://citi.wd5.myworkdayjobs.com/2",
  "jobs_spec": "wd:citi/wd5/2",
  "jobs_spec_basis": "saved board confirmed; careers links go there; jobs.py had network errors so queried Workday cxs API directly",
- "evidence": "2026-11-16 Workday search via API: five 2027 Technology App Dev Full-Time Analyst postings (4 US, Mississauga) re-read live, plus new Junior Developer Mississauga. Junior Application Developer Tampa now returns permission denied (taken down). US ones need no-sponsorship work authorization.",
+ "evidence": "2026-11-17 Workday CXS search in browser: five 2027 Technology Application Development Full-Time Analyst postings (NY/NJ, Jacksonville, Irving, Tampa, Mississauga) and Junior Developer Mississauga all listed live. Production Support and Cyber Security analyst roles not counted. Junior Application Developer Tampa still gone.",
  "confidence": "high"
 }

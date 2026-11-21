@@ -3,19 +3,14 @@
  "tier": 5,
  "status": "closed",
  "postings": [],
- "dropped": [
-  {
-   "url": "https://iaxmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Wingstop-GSC/job/1043",
-   "reason": "gone: not on the Oracle board (352, full) and the requisition detail API returns no item for id 1043"
-  }
- ],
  "last_cycle_opened": null,
- "last_cycle_basis": "none found; Data Engineer req 1043 posted 2026-08-19 was the only entry-level tech role",
+ "last_cycle_basis": "none found; Data Engineer req 1043 posted 2026-08-19 was the only entry-level tech role seen",
  "excluded_reason": null,
  "no_sponsorship": false,
  "jobs_page": "https://iaxmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Wingstop-GSC/jobs",
  "jobs_spec": "oracle:iaxmqy.fa.ocs.oraclecloud.com/Wingstop-GSC",
- "evidence": "Oracle full board (352) read 2026-11-17: Data Engineer req 1043 (Dallas, 1+ yrs, posted 2026-08-19) is gone: not on the board and the requisition API returns nothing. Remaining tech roles are Senior/Staff Engineer. Status open to closed.",
- "confidence": "high",
- "checked": "2026-11-17"
+ "evidence": "Oracle full board (348) read 2026-11-20: Data Engineer req 1043 (Dallas, 1+ yrs, posted 2026-08-19) is gone: not on the board and detail says NOT ON THE BOARD. Remaining tech roles are Senior/Staff Engineer. Status closed, unchanged from earlier file.",
+ "confidence": "medium",
+ "checked": "2026-11-20",
+ "dropped": []
 }

@@ -1,7 +1,7 @@
 {
  "company": "Lowe's",
  "tier": 5,
- "checked": "2026-11-16",
+ "checked": "2026-11-17",
  "status": "open",
  "postings": [
   {
@@ -44,18 +44,13 @@
    "no_sponsorship": false
   }
  ],
- "dropped": [
-  {
-   "url": "https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Lowes-Charlotte-Technology-Hub-3505/Software-Engineer_JR-02671814",
-   "reason": "gone: Workday API returns 403 permission denied (taken down) and searches no longer list it"
-  }
- ],
+ "dropped": [],
  "last_cycle_opened": "2026-03-20",
  "last_cycle_basis": "tracker first seen: Associate Software Engineer, Charlotte NC (Workday, closed); spring opening",
  "excluded_reason": null,
  "no_sponsorship": false,
  "jobs_page": "https://lowes.wd5.myworkdayjobs.com/LWS_External_CS",
  "jobs_spec": "wd:lowes/wd5/LWS_External_CS",
- "evidence": "Workday search-only board (13.0k) searched 2026-11-16: LCE and Full Stack SWE (Charlotte) re-read via detail API, still live, each requires 2 yrs, no lead duties, counted unlabeled; a second Full Stack req JR-02684821 posted today added. Frontend JR-02671814 is gone. No new-grad titled software roles.",
+ "evidence": "Workday search-only board (13k) searched 2026-11-17: LCE and two Full Stack SWE reqs (Charlotte) re-read via detail API, all live with canApply true, each requires 2 yrs, no lead duties, counted unlabeled. No new-grad titled software roles; interns are non-software.",
  "confidence": "medium"
 }

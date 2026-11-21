@@ -1,21 +1,16 @@
 {
  "company": "CIBC",
  "tier": 5,
+ "checked": "2026-11-17",
  "status": "closed",
  "postings": [],
+ "dropped": [],
  "last_cycle_opened": "2026-03-25",
  "last_cycle_basis": "tracker 'Associate Technology Graduate Rotational Program' Toronto 2026-03-25 (TGRP is for former CIBC co-ops); TGRP Toronto reposted 2026-08-05 and 2026-08-24 on the campus board; Chicago Software Engineer I 2026-04-07 and SWE Apprentice 2026-03-23 (no sponsorship)",
+ "excluded_reason": null,
+ "no_sponsorship": false,
  "jobs_page": "https://cibc.wd3.myworkdayjobs.com/search",
  "jobs_spec": "wd:cibc/wd3/search",
- "evidence": "2026-11-16 Workday API searches (jobs.py board rate-limited): TLAP Associate AI Scientist (Toronto, start Aug 2027, ended 2026-11-16) is taken down (permission denied), so closed. No other entry SWE: Consultant Full Stack Developer, Sr Consultant and Chicago Sr Software Engineer roles are mid/senior; GLDP Summer 2027 is an MBA internship needing 3 yrs.",
- "confidence": "medium",
- "checked": "2026-11-16",
- "dropped": [
-  {
-   "url": "https://cibc.wd3.myworkdayjobs.com/search/job/Toronto-ON/Associate-AI-Scientist---Technology-Leadership-Advancement-Program-TLAP-_2623088",
-   "reason": "gone: Workday returns 'permission denied' (req taken down) and it is absent from board searches; its stated end date was 2026-11-16"
-  }
- ],
- "excluded_reason": null,
- "no_sponsorship": false
+ "evidence": "2026-11-17 Workday API searches (software engineer, graduate, associate, developer, 2027): TLAP Associate AI Scientist (Toronto, ended 2026-11-16) remains taken down, so closed. No other entry SWE: Consultant Full Stack Developer, Sr Consultant and Chicago Sr Software Engineer roles are mid/senior; GLDP Summer 2027 is an MBA program.",
+ "confidence": "medium"
 }

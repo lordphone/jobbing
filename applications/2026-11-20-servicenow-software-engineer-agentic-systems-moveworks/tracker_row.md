@@ -1,0 +1,1 @@
+| 2026-11-20 | ServiceNow | Software Engineer, Agentic Systems - Moveworks | https://jobs.smartrecruiters.com/ServiceNow/744000162190099 | draft | — | 2026-11-20-servicenow-software-engineer-agentic-systems-moveworks | Backend Engineer Intern | JB0077912; Mountain View, required in office; pay not posted; 0-2+ yrs; EAR export-control clause |

@@ -1,30 +1,21 @@
 {
- "company": "JPMorgan Chase",
- "tier": 5,
- "status": "open",
- "postings": [
-  {
-   "title": "2027 Data & AI Program - Full Time - Analyst - United States",
-   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210773954",
-   "location": "New York, NY; Chicago, IL; Columbus, OH; Wilmington, DE; Plano, TX; Jersey City, NJ; Palo Alto, CA; Newark, DE",
-   "opened": "2026-08-27",
-   "date_source": "oracle posted",
-   "deadline": "2026-11-20",
-   "grad_window": "Dec 2026 - Aug 2027",
-   "live_verified": "api",
-   "level": "new-grad title",
-   "level_basis": "2027 Data & AI Program full-time analyst, graduating Dec 2026 - Aug 2027; duties build ML models, GenAI and agent systems",
-   "no_sponsorship": true
-  }
- ],
- "last_cycle_opened": "2025-08-04",
- "last_cycle_basis": "tracker history: 'Software Engineer' postings first seen 2025-08-04; 2025 Software Engineer Program first seen 2024-07-05",
- "excluded_reason": null,
- "no_sponsorship": true,
- "jobs_page": "https://jpmc.fa.oraclecloud.com",
- "jobs_spec": "oracle:jpmc.fa.oraclecloud.com/CX_1001",
- "evidence": "Oracle board (keyword-searched via API) read 2026-11-17: no US 2027 Software Engineer Program (only Buenos Aires Early Careers SWE); 2027 Data & AI Program Analyst (ML/GenAI builds) live via API, ends 2026-11-20, no sponsorship. US ReEntry Program is for returners. SWE II/III roles are experienced.",
- "confidence": "medium",
- "checked": "2026-11-17",
- "dropped": []
+  "company": "JPMorgan Chase",
+  "tier": 5,
+  "status": "closed",
+  "postings": [],
+  "last_cycle_opened": "2025-08-04",
+  "last_cycle_basis": "tracker history: 'Software Engineer' postings first seen 2025-08-04; 2025 Software Engineer Program first seen 2024-07-05",
+  "excluded_reason": null,
+  "no_sponsorship": true,
+  "jobs_page": "https://jpmc.fa.oraclecloud.com",
+  "jobs_spec": "oracle:jpmc.fa.oraclecloud.com/CX_1001",
+  "evidence": "Oracle API 2026-11-20: 2027 Data & AI Program Analyst posting is gone (ended today). No US 2027 Software Engineer Program listed; SWE II roles ask 2+ yrs with II title, ReEntry programs are for returners.",
+  "confidence": "medium",
+  "checked": "2026-11-20",
+  "dropped": [
+    {
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210773954",
+      "reason": "gone: 2027 Data & AI Program Analyst ended 2026-11-20; Oracle requisition API returns no item and keyword searches no longer list it"
+    }
+  ]
 }

@@ -1,39 +1,30 @@
 {
-  "company": "KPMG",
-  "tier": 5,
-  "checked": "2026-11-16",
-  "status": "open",
-  "postings": [
-    {
-      "title": "Associate, Forward Deployed Engineer",
-      "url": "https://www.kpmguscareers.com/jobdetail/?jobId=139560",
-      "location": "Chicago, IL",
-      "opened": "2026-10-01",
-      "date_source": "page text (JSON-LD datePosted Oct 1; reposted Nov 1)",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "browser",
-      "level": "unlabeled",
-      "level_basis": "Associate level; requires 'Minimum one years of recent experience in software engineering', Bachelor's; builds AI/RAG systems, no lead duties",
-      "no_sponsorship": true
-    }
-  ],
-  "dropped": [
-    {
-      "url": "https://www.kpmguscareers.com/jobdetail/?jobId=139768",
-      "reason": "gone: page shows Job Not Found, this job has been filled or is no longer available"
-    },
-    {
-      "url": "https://www.kpmguscareers.com/jobdetail/?jobId=134317",
-      "reason": "ruled out: duties say 'Mentor junior engineers on AI principles, code reviews, and system design' and the career level is Experienced"
-    }
-  ],
-  "last_cycle_opened": null,
-  "last_cycle_basis": "none found",
-  "excluded_reason": null,
-  "no_sponsorship": false,
-  "jobs_page": "https://www.kpmguscareers.com/job-search",
-  "jobs_spec": null,
-  "evidence": "2026-11-16 fetch: Associate FDE (Chicago, min 1 yr, Bachelor's, will not sponsor) still live with Apply Now; opened Oct 1 kept. Keyword search does not filter the ~900-job list, so no full rescan; earlier drops (139768 not found, 134317 mentors juniors) stand.",
-  "confidence": "medium"
+ "company": "KPMG",
+ "tier": 5,
+ "checked": "2026-11-17",
+ "status": "open",
+ "postings": [
+  {
+   "title": "Associate, Forward Deployed Engineer",
+   "url": "https://www.kpmguscareers.com/jobdetail/?jobId=139560",
+   "location": "Chicago, IL",
+   "opened": "2026-10-01",
+   "date_source": "page text (JSON-LD datePosted Oct 1; reposted Nov 1)",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "browser",
+   "level": "unlabeled",
+   "level_basis": "Associate level; requires 'Minimum one years of recent experience in software engineering', Bachelor's; builds AI/RAG systems, no lead duties",
+   "no_sponsorship": true
+  }
+ ],
+ "dropped": [],
+ "last_cycle_opened": null,
+ "last_cycle_basis": "none found",
+ "excluded_reason": null,
+ "no_sponsorship": false,
+ "jobs_page": "https://www.kpmguscareers.com/job-search",
+ "jobs_spec": null,
+ "evidence": "2026-11-17 fetch of jobId 139560: Associate FDE (Chicago, min 1 yr, Bachelor's, will not sponsor) live with Apply Now. Site search does not filter ~900 jobs; no full rescan. Earlier drops stand.",
+ "confidence": "medium"
 }

@@ -1,16 +1,16 @@
 {
   "company": "Chipotle Mexican Grill",
   "tier": 5,
+  "checked": "2026-11-20",
   "status": "no_program_found",
-  "jobs_page": "https://chipotle.wd5.myworkdayjobs.com/chipotleCareers",
-  "jobs_spec": "wd:chipotle/wd5/chipotleCareers",
-  "evidence": "Workday API searched 2026-11-17 (82 postings): only tech role is Engineer, Cloud (3-5 yrs, infrastructure). No entry-level SWE or new-grad program.",
-  "confidence": "medium",
-  "checked": "2026-11-17",
   "postings": [],
   "dropped": [],
   "last_cycle_opened": null,
-  "last_cycle_basis": "none found",
+  "last_cycle_basis": "no tracker history or program found",
   "excluded_reason": null,
-  "no_sponsorship": false
+  "no_sponsorship": false,
+  "jobs_page": "https://chipotle.wd5.myworkdayjobs.com/chipotleCareers",
+  "jobs_spec": "wd:chipotle/wd5/chipotleCareers",
+  "evidence": "Workday API full board (219) read 2026-11-20: only tech role is Engineer, Cloud (Newport Office), which requires 3-5 years infrastructure experience. Rest is restaurant, field, corporate non-engineering. No entry-level SWE or new-grad program.",
+  "confidence": "high"
 }

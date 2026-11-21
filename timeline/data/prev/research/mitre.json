@@ -1,31 +1,30 @@
 {
-  "company": "MITRE",
-  "tier": 4,
-  "status": "open",
-  "postings": [
-    {
-      "title": "Software Engineer",
-      "url": "https://careers.mitre.org/us/en/job/R117614/Software-Engineer",
-      "location": "McLean, VA; Bedford, MA",
-      "opened": "2026-09-24",
-      "date_source": "workday startDate / careers page postedDate",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "browser",
-      "level": "unlabeled",
-      "level_basis": "posting says 'seeking an early-career Software Engineer'; '0-2 years of relevant experience'; clearance None; $86,000-$129,000",
-      "no_sponsorship": false
-    }
-  ],
-  "dropped": [],
-  "last_cycle_opened": null,
-  "last_cycle_basis": null,
-  "excluded_reason": null,
-  "no_sponsorship": false,
-  "jobs_page": "https://careers.mitre.org/us/en",
-  "jobs_spec": null,
-  "jobs_spec_basis": "Workday list API returns 0 but detail works; careers.mitre.org Phenom search embeds all 386 jobs, which I paged through",
-  "evidence": "Posting page R117614 re-opened in browser 2026-11-16 (posted 09/24/2026, Apply Now shown): early-career Software Engineer, 0-2 yrs, clearance None, McLean VA / Bedford MA. Associate AI/GenAI roles require US citizen and Secret/TS; IC Full Stack, Digital Investigations need TS/SCI.",
-  "confidence": "medium",
-  "checked": "2026-11-16"
+ "company": "MITRE",
+ "tier": 4,
+ "checked": "2026-11-17",
+ "status": "open",
+ "postings": [
+  {
+   "title": "Software Engineer",
+   "url": "https://careers.mitre.org/us/en/job/R117614/Software-Engineer",
+   "location": "McLean, VA; Bedford, MA",
+   "opened": "2026-09-24",
+   "date_source": "careers page postedDate (2026-09-24)",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "api",
+   "level": "unlabeled",
+   "level_basis": "posting says 'seeking an early-career Software Engineer'; '0-2 years of relevant experience'; clearance None; $86,000-$129,000",
+   "no_sponsorship": false
+  }
+ ],
+ "dropped": [],
+ "last_cycle_opened": null,
+ "last_cycle_basis": null,
+ "excluded_reason": null,
+ "no_sponsorship": false,
+ "jobs_page": "https://careers.mitre.org/us/en",
+ "jobs_spec": null,
+ "evidence": "Posting R117614 page fetched 2026-11-17 (postedDate 2026-09-24, apply link present): early-career Software Engineer, 0-2 yrs, clearance None (clearance only preferred), McLean VA / Bedford MA. Associate Software Engineer R118003 (Top Secret, US citizen) and Associate Autonomous Systems Engineer (US citizen, Secret) not counted.",
+ "confidence": "medium"
 }

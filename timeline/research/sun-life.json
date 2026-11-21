@@ -1,30 +1,18 @@
 {
- "checked": "2026-11-17",
- "dropped": [],
- "excluded_reason": null,
- "no_sponsorship": false,
- "postings": [
-  {
-   "title": "ServiceNow Associate Software Engineer",
-   "url": "https://sunlife.wd3.myworkdayjobs.com/Experienced-Jobs/job/Waterloo-Ontario/ServiceNow-Associate-Software-Engineer_JR00129490",
-   "location": "Waterloo, Ontario; Toronto, Ontario",
-   "opened": "2026-11-04",
-   "date_source": "workday startDate",
-   "deadline": "2026-11-18",
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "new-grad title",
-   "level_basis": "Associate title; 'Recent graduates with 0-2 years of internship/co-op experience'",
-   "no_sponsorship": false
-  }
- ],
- "last_cycle_opened": "2025-09-12",
  "company": "Sun Life",
  "tier": 5,
- "status": "open",
+ "checked": "2026-11-20",
+ "status": "closed",
+ "postings": [],
+ "dropped": [
+  {"url": "https://sunlife.wd3.myworkdayjobs.com/Experienced-Jobs/job/Waterloo-Ontario/ServiceNow-Associate-Software-Engineer_JR00129490", "reason": "gone: jobs.py detail says CLOSED (Workday canApply false), endDate was 2026-11-18, and it is not on the board list"}
+ ],
+ "last_cycle_opened": "2025-09-12",
  "last_cycle_basis": "tracker first seen: Student - Junior Software Engineer, Toronto/Kitchener, Campus board",
+ "excluded_reason": null,
+ "no_sponsorship": false,
  "jobs_page": "https://sunlife.wd3.myworkdayjobs.com/Experienced-Jobs",
  "jobs_spec": "wd:sunlife/wd3/Experienced-Jobs",
- "evidence": "Workday board searched via own API 2026-11-17 (software/engineer/developer/graduate keywords, 123 hits); ServiceNow Associate Software Engineer re-read: live, canApply true, endDate 2026-11-18. Other tech roles senior, co-op, or outside US/Canada.",
+ "evidence": "Workday board (267, full) read 2026-11-20: ServiceNow Associate Software Engineer (Waterloo/Toronto, opened 2026-11-04) now CLOSED. Remaining tech roles are senior, co-op, or Manila/HK/Beijing.",
  "confidence": "high"
 }

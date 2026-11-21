@@ -1,0 +1,60 @@
+% Roblox — Software Engineer, Communication Safety (Greenhouse 8386848)
+\documentclass[11pt, letterpaper]{article}
+\input{../../shared/preamble}
+
+\begin{document}
+
+\header{Mountain View, CA}
+
+\section{Education}
+\edu{Carnegie Mellon University}{M.S.\ in Software Engineering \ $|$ \ GPA: 4.0 / 4.0}{Expected May 2027}{}
+Selected Coursework: Machine Learning, Large Language Model Systems, Distributed Systems\\[1pt]
+\edu{University of Wisconsin--Madison}{B.S.\ in Computer Science \& B.S.\ in Computer Engineering \ $|$ \ GPA: 3.72 / 4.0}{May 2024}{}
+Selected Coursework: Large Language Models in Practice, Operating Systems, Algorithms
+
+\section{Work Experience}
+\role{NewsBreak}{Backend Engineer Intern}{May -- August 2026}{Mountain View, CA}
+\begin{itemize}
+  \item Shipped \href{https://apps.apple.com/app/id6762649287}{SportsBreak} to the App Store as the team's sole backend author and primary iOS engineer; the app reached $\sim$6{,}000 installs and 1{,}119 peak daily active users.
+  \item Built a personalized LLM news-alert pipeline that embeds each article with bge, has an LLM classify it as happened, speculative, or no event with a 0--100 importance score, then runs an LLM same-story check; ran it in shadow mode on production traffic for 11 days before launch, cutting filler alerts from 34\% to 4\%.
+  \item Hand-graded alerts, found non-events scored a median 89 vs.\ 90 for real events, and added the categorical gate; rejected a rule that caught 91\% of filler but blocked the day's two top-reach real alerts.
+  \item Diagnosed a 65\% run-failure rate in another team's LLM pipeline from Langfuse traces as an unbounded reasoning loop (runaways at 16{,}384 tokens vs.\ a p95 of 1{,}197), then sized a 2{,}048-token cap.
+  \item Built the Python FastAPI backend from its first commit to 89 endpoints on AWS EKS with Prometheus and Grafana, and moved nine integrations, including an internal comment classifier, server-side.
+  \item Worked with legal on best practices, including removing live chat from the app because the team did not yet have monitoring tools for it.
+\end{itemize}
+
+\vspace{1pt}
+\role{Haddee Education}{Engineering Lead}{June -- September 2025}{San Diego, CA}
+\begin{itemize}
+  \item Led an 8-intern team through Agile sprints to take a React, Next.js, FastAPI, and Supabase web app from 0$\to$1 and ship it on GCP App Engine.
+  \item Designed database schemas and REST APIs for LangChain LLM features: resume parsing, improvement suggestions, and AI job matching.
+\end{itemize}
+
+\vspace{1pt}
+\role{ZenAI --- MiraclePlus (Formerly YC China) F23}{Full Stack Developer}{September -- December 2023}{Beijing, China}
+\begin{itemize}
+  \item Engineered a VC-backed startup's LLM mock-interview web app from 0$\to$1 as the sole engineer; worked with recruiters so its AI scoring categories matched real hiring, and iterated from user-testing sessions.
+\end{itemize}
+
+\section{Research Experience}
+\role{Control \& Learning Group --- Carnegie Mellon University}{Graduate Researcher $|$ Advisor: Prof.\ Yorie Nakahira}{February -- June 2026}{}
+\begin{itemize}
+  \item Mapped natural-language instructions to formal safety specs with multi-turn LLMs and implemented Bayesian estimators for real-time road-friction adaptation.
+\end{itemize}
+
+\section{Skills}
+\begin{tabularx}{\textwidth}{@{}l @{\hspace{7pt}} >{\raggedright\arraybackslash}X@{}}
+  \textbf{Languages} & Python, Java, Go, SQL, TypeScript, C \\[1pt]
+  \textbf{ML \& LLM} & PyTorch, bge embeddings, RAG, LLM tool calling / agents, DeepSeek / DeepInfra, Langfuse \\[1pt]
+  \textbf{Backend \& Data} & FastAPI, asyncio, REST APIs, MongoDB, PostgreSQL, Redis Streams \\[1pt]
+  \textbf{Cloud \& Infra} & AWS, Kubernetes (EKS), Helm, Docker, Prometheus, Grafana, GitHub Actions \\[1pt]
+  \textbf{Certifications} & AWS Certified Solutions Architect -- Associate, AWS Certified Cloud Practitioner \\
+\end{tabularx}
+
+\section{Projects}
+\begin{itemize}
+  \item \textbf{codingplans:} Building a site that rates LLM coding plans; bought Z.AI, MiniMax, and Kimi plans and tested KV caching, long context, and needle-in-a-haystack to expose cut-down caching and heavy quantization.
+  \item \textbf{my-av:} Trained a PyTorch CNN-GRU that predicts steering angle and speed from 1s video on 33 hours of Comma2k19, on local CUDA and GCP Vertex AI, and ran streaming inference.
+\end{itemize}
+
+\end{document}

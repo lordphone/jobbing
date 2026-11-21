@@ -1,17 +1,16 @@
 {
- "company": "Sutter Health",
- "tier": 5,
- "status": "no_program_found",
- "jobs_spec": null,
- "jobs_page": "https://jobs.sutterhealth.org/us/en/search-results?keywords=software%20engineer",
- "evidence": "Phenom search read in browser 2026-11-16: keyword software engineer (95 hits) shows only BI/Analytics Engineer III/IV and stationary engineers; software developer shows no active openings. No entry-level SWE.",
- "confidence": "medium",
- "checked": "2026-11-16",
- "dropped": [],
+ "checked": "2026-11-17",
  "postings": [],
+ "dropped": [],
  "last_cycle_opened": null,
  "last_cycle_basis": "none found",
  "excluded_reason": null,
  "no_sponsorship": false,
- "jobs_spec_basis": "no API; Phenom search read in browser pane"
+ "company": "Sutter Health",
+ "tier": 5,
+ "status": "no_program_found",
+ "jobs_page": "https://jobs.sutterhealth.org/us/en/search-results?keywords=software%20engineer",
+ "jobs_spec": null,
+ "evidence": "Phenom search API read in browser 2026-11-17: keywords software engineer (93 hits), software developer, developer (only Business Intelligence Developer IV) show manager, BI Engineer III/IV, data scientist and clinical roles; no entry-level SWE or new-grad program.",
+ "confidence": "high"
 }

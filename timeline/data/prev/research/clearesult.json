@@ -1,17 +1,16 @@
 {
  "company": "CLEAResult",
  "tier": 5,
+ "checked": "2026-11-17",
  "status": "no_program_found",
  "postings": [],
+ "dropped": [],
  "last_cycle_opened": null,
  "last_cycle_basis": "none found",
  "excluded_reason": null,
  "no_sponsorship": false,
  "jobs_page": "https://clearesult.wd1.myworkdayjobs.com/CLEAResult_External_Careers",
  "jobs_spec": "wd:clearesult/wd1/CLEAResult_External_Careers",
- "evidence": "Workday full board (122) read directly 2026-11-16: roles are energy engineering, program, sales and analyst; IT Product Manager and EV data analyst are not software engineering. No entry-level software role.",
- "confidence": "high",
- "checked": "2026-11-16",
- "dropped": [],
- "jobs_spec_basis": "jobs.py board gave no response; direct Workday CXS clearesult/CLEAResult_External_Careers worked"
+ "evidence": "Workday full board (123) read 2026-11-17 via cxs API: roles are energy engineering (Junior Energy Engineer is energy, not software), program, sales and analyst; IT Product Manager is not software engineering. No entry-level software role.",
+ "confidence": "high"
 }

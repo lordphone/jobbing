@@ -1,31 +1,22 @@
 {
   "company": "Genspark",
   "tier": 4,
-  "status": "open",
+  "status": "closed",
   "last_cycle_opened": null,
   "last_cycle_basis": "jobs.py history: no Genspark postings in tracker history",
   "jobs_page": "https://jobs.ashbyhq.com/genspark",
   "jobs_spec": "ashby:genspark",
-  "evidence": "Ashby full board (8) read 2026-11-16: new Software Engineer (Palo Alto, published today) requires Master's and 2 yrs, no senior duties, counted unlabeled though pay is high. Sr. Software Engineer and sales roles left out. Previous no_program_found superseded.",
+  "evidence": "Ashby full board (6) re-read 2026-11-17: only sales and partnerships roles. The Software Engineer (Palo Alto, published 2026-11-16) is gone: not on the board, page 404. This-cycle posting gone, so closed.",
   "confidence": "medium",
-  "checked": "2026-11-16",
-  "postings": [
+  "checked": "2026-11-17",
+  "postings": [],
+  "dropped": [
     {
-      "title": "Software Engineer",
       "url": "https://jobs.ashbyhq.com/genspark/d3366ade-0371-4dea-9d2b-92e5a06c7b95",
-      "location": "Palo Alto, CA",
-      "opened": "2026-11-16",
-      "date_source": "ashby publishedAt",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "unlabeled",
-      "level_basis": "\"Require two (2) years of experience in backend development and AI/ML system integration\"; Master's degree; no lead or mentor duties; $187,075–$190,000 (high pay, borderline)",
-      "no_sponsorship": false
+      "reason": "gone: Ashby board (6 jobs) no longer lists it and the posting page returns HTTP 404 (checked 2026-11-17)"
     }
   ],
-  "dropped": [],
   "excluded_reason": null,
   "no_sponsorship": false,
-  "jobs_spec_basis": "saved ashby board confirmed, lists Genspark jobs"
+  "jobs_spec_basis": "saved ashby board confirmed, lists Genspark jobs (6 now)"
 }

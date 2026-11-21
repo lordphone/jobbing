@@ -11,7 +11,7 @@
    "date_source": "eightfold t_create",
    "deadline": null,
    "grad_window": null,
-   "live_verified": "api",
+   "live_verified": "browser",
    "level": "new-grad title",
    "level_basis": null,
    "no_sponsorship": false
@@ -24,7 +24,20 @@
    "date_source": "eightfold t_create",
    "deadline": null,
    "grad_window": null,
-   "live_verified": "api",
+   "live_verified": "browser",
+   "level": "new-grad title",
+   "level_basis": null,
+   "no_sponsorship": false
+  },
+  {
+   "title": "Software Engineer - Early Career",
+   "url": "https://lockheedmartin.eightfold.ai/careers/job/996477645104",
+   "location": "Littleton, CO",
+   "opened": "2026-11-16",
+   "date_source": "eightfold board posted date",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "browser",
    "level": "new-grad title",
    "level_basis": null,
    "no_sponsorship": false
@@ -37,20 +50,17 @@
   },
   {
    "url": "https://lockheedmartin.eightfold.ai/careers/job/996477474296",
-   "reason": "ruled out: 'Must be able to obtain an maintain a Top Secret security clearance'"
-  },
-  {
-   "url": "https://lockheedmartin.eightfold.ai/careers/job/996477185662",
-   "reason": "gone: not on the Eightfold board list; earlier run saw 'No longer accepting applications'"
+   "reason": "ruled out: 'Must be a US Citizen' and 'Must be able to obtain an maintain a Top Secret security clearance'"
   }
  ],
  "last_cycle_opened": "2025-11-26",
  "last_cycle_basis": "tracker: 'Early Career: Software Engineer' Owego NY first seen 2025-11-26",
  "jobs_page": "https://lockheedmartin.eightfold.ai/careers",
  "jobs_spec": "eightfold:lockheedmartin.eightfold.ai/lockheedmartin.com",
- "evidence": "2026-11-17 Eightfold board (720) and position API: Early Career SWE reqs 20404 and 23284 (clearance None, no citizenship text) live. Early Career 17683 says 'Must be a US Citizen', 21737 needs TS, E2/E4 roles need clearance or citizenship.",
+ "evidence": "2026-11-20 Eightfold board (920) and position API read in browser: Early Career SWE reqs 409431, 644034, 645104 (clearance None, no citizenship text) live. Early Career SWE 474296, 219515, 476875 and Full Stack 875298 say 'Must be a US Citizen'; Associate SWE 200445 needs Secret; E2/E4 roles need clearance or are experienced.",
  "confidence": "medium",
- "checked": "2026-11-17",
+ "checked": "2026-11-20",
  "excluded_reason": null,
- "no_sponsorship": false
+ "no_sponsorship": false,
+ "jobs_spec_basis": "saved eightfold board confirmed (920 postings, US)"
 }

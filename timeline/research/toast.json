@@ -1,16 +1,30 @@
 {
-  "checked": "2026-11-17",
-  "excluded_reason": null,
-  "no_sponsorship": false,
-  "dropped": [],
-  "postings": [],
-  "company": "Toast",
-  "tier": 3,
-  "status": "closed",
-  "last_cycle_opened": "2026-02-11",
-  "last_cycle_basis": "tracker first seen Software Engineer 1 - Backend Remote Canada 2026-02-11 (off-cycle); Software Engineer 1 Fullstack Toronto first seen 2026-07-10",
-  "jobs_page": "https://job-boards.greenhouse.io/toast",
-  "jobs_spec": "gh:toast",
-  "evidence": "gh:toast full board (321) read 2026-11-17: no SWE I or grad title in US/Canada. Software Engineer II Backend (2+ yrs) is II-level, left out; other US SWE roles senior or higher. Last cycle SWE 1 Backend Canada opened 2026-02-11.",
-  "confidence": "high"
+ "company": "Toast",
+ "tier": 3,
+ "checked": "2026-11-20",
+ "status": "open",
+ "postings": [
+  {
+   "title": "Data Engineer",
+   "url": "https://careers.toasttab.com/jobs?gh_jid=8359240",
+   "location": "Remote (US)",
+   "opened": "2026-11-17",
+   "date_source": "greenhouse first_published",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "browser",
+   "level": "unlabeled",
+   "level_basis": "requires \"2+ years of experience\"; $83,000-$170,000 by zone; no lead/mentor duties",
+   "no_sponsorship": false
+  }
+ ],
+ "dropped": [],
+ "last_cycle_opened": "2026-02-11",
+ "last_cycle_basis": "tracker history first seen 2026-02-11",
+ "excluded_reason": null,
+ "no_sponsorship": false,
+ "jobs_page": "https://job-boards.greenhouse.io/toast",
+ "jobs_spec": "gh:toast",
+ "evidence": "gh:toast full board (328) read 2026-11-20: no SWE I or grad title in US/Canada; Software Engineer II roles gone. New Data Engineer (remote US, first published 2026-11-17) needs 2+ yrs, no leading duties: counted as unlabeled, borderline because data-engineering.",
+ "confidence": "low"
 }

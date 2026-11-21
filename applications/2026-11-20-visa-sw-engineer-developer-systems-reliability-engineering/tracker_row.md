@@ -1,0 +1,3 @@
+| Date | Company | Role | Link | Status | Outreach | Folder | NB title | Notes |
+|---|---|---|---|---|---|---|---|---|
+| 2026-11-20 | Visa | SW Engineer- Developer Systems Reliability Engineering | https://visa.wd5.myworkdayjobs.com/Visa/job/US---Austin-TX/SW-Engineer--Developer-Systems-Reliability-Engineering_REF084823W-1 | draft | — | 2026-11-20-visa-sw-engineer-developer-systems-reliability-engineering | Engineering Intern | REF084823W; Workday; Austin, 3 days in office; $88–136.9K; posted 30+ days ago; Cloud Platform SRE with 24/7 shift and weekend on-call; basic qual Bachelor's, prefers 2+ yrs SRE |

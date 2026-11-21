@@ -1,7 +1,7 @@
 {
   "company": "Apple",
   "tier": 1,
-  "checked": "2026-11-17",
+  "checked": "2026-11-20",
   "status": "open",
   "postings": [
     {
@@ -883,7 +883,7 @@
       "date_source": "page text (earlier posting 200657382, Jul 30)",
       "deadline": null,
       "grad_window": null,
-      "live_verified": "api",
+      "live_verified": "browser",
       "level": "unlabeled",
       "level_basis": "Apple level ICT3; min quals: \"0-2 years of experience in software engineering\"; reposted from 200657382",
       "no_sponsorship": false
@@ -896,7 +896,7 @@
       "date_source": "api posting date",
       "deadline": null,
       "grad_window": null,
-      "live_verified": "api",
+      "live_verified": "browser",
       "level": "unlabeled",
       "level_basis": "Apple level ICT3; min quals: \"BS CE/CS or equivalent experience\", no years asked",
       "no_sponsorship": false
@@ -909,7 +909,7 @@
       "date_source": "api posting date",
       "deadline": null,
       "grad_window": null,
-      "live_verified": "api",
+      "live_verified": "browser",
       "level": "unlabeled",
       "level_basis": "Apple level ICT3; min quals: \"2+ years of subsequent data engineering experience\"",
       "no_sponsorship": false
@@ -922,7 +922,7 @@
       "date_source": "api posting date",
       "deadline": null,
       "grad_window": null,
-      "live_verified": "api",
+      "live_verified": "browser",
       "level": "unlabeled",
       "level_basis": "Apple level ICT3; min quals: \"BS in Computer Science, Electrical Engineering, or a related field\", no years asked",
       "no_sponsorship": false
@@ -935,7 +935,7 @@
       "date_source": "jobs.apple.com API postDateInGMT",
       "deadline": null,
       "grad_window": null,
-      "live_verified": "api",
+      "live_verified": "browser",
       "level": "unlabeled",
       "level_basis": "Apple level ICT2 (Software Engineering Systems ICT2); min quals: bachelors, 1+ years Python",
       "no_sponsorship": false
@@ -948,7 +948,7 @@
       "date_source": "jobs.apple.com API postDateInGMT",
       "deadline": null,
       "grad_window": null,
-      "live_verified": "api",
+      "live_verified": "browser",
       "level": "unlabeled",
       "level_basis": "Apple level ICT2-ICT3 (Machine Learning); min quals: no years asked",
       "no_sponsorship": false
@@ -961,7 +961,7 @@
       "date_source": "jobs.apple.com postDateInGMT",
       "deadline": null,
       "grad_window": null,
-      "live_verified": "api",
+      "live_verified": "browser",
       "level": "unlabeled",
       "level_basis": "Apple level ICT3; min quals: BS and 2 years, or MS in related field",
       "no_sponsorship": false
@@ -974,7 +974,7 @@
       "date_source": "jobs.apple.com postDateInGMT",
       "deadline": null,
       "grad_window": null,
-      "live_verified": "api",
+      "live_verified": "browser",
       "level": "unlabeled",
       "level_basis": "Apple level ICT3; min quals: no years asked (production software experience, ML fundamentals)",
       "no_sponsorship": false
@@ -987,7 +987,7 @@
       "date_source": "jobs.apple.com postDateInGMT",
       "deadline": null,
       "grad_window": null,
-      "live_verified": "api",
+      "live_verified": "browser",
       "level": "unlabeled",
       "level_basis": "Apple level ICT3; min quals: no years asked (strong programming experience)",
       "no_sponsorship": false
@@ -1000,7 +1000,7 @@
       "date_source": "jobs.apple.com postDateInGMT",
       "deadline": null,
       "grad_window": null,
-      "live_verified": "api",
+      "live_verified": "browser",
       "level": "unlabeled",
       "level_basis": "Apple level ICT3; min quals: MS degree, no years asked",
       "no_sponsorship": false
@@ -1026,7 +1026,7 @@
       "date_source": "apple jobDetails postDateInGMT",
       "deadline": null,
       "grad_window": null,
-      "live_verified": "api",
+      "live_verified": "browser",
       "level": "unlabeled",
       "level_basis": "Minimum quals: Bachelor's degree or equivalent, no years of experience required",
       "no_sponsorship": false
@@ -1039,7 +1039,7 @@
       "date_source": "apple jobDetails postDateInGMT",
       "deadline": null,
       "grad_window": null,
-      "live_verified": "api",
+      "live_verified": "browser",
       "level": "unlabeled",
       "level_basis": "Minimum quals: Bachelor's in CS/EE or equivalent, no years of experience required",
       "no_sponsorship": false
@@ -1052,22 +1052,9 @@
       "date_source": "apple jobDetails postDateInGMT",
       "deadline": null,
       "grad_window": null,
-      "live_verified": "api",
-      "level": "unlabeled",
-      "level_basis": "Minimum quals: Bachelors in CS/EE or equivalent, no years of experience required",
-      "no_sponsorship": false
-    },
-    {
-      "title": "Software Engineer, Ad Platforms",
-      "url": "https://jobs.apple.com/en-us/details/200694769",
-      "location": "Cupertino, California",
-      "opened": "2026-11-12",
-      "date_source": "page text",
-      "deadline": null,
-      "grad_window": null,
       "live_verified": "browser",
       "level": "unlabeled",
-      "level_basis": "Minimum quals: experience via \"internships, co-ops, research, or large academic or personal projects\", no years asked; Software and Services team",
+      "level_basis": "Minimum quals: Bachelors in CS/EE or equivalent, no years of experience required",
       "no_sponsorship": false
     },
     {
@@ -1084,13 +1071,18 @@
       "no_sponsorship": false
     }
   ],
-  "dropped": [],
+  "dropped": [
+    {
+      "url": "https://jobs.apple.com/en-us/details/200694769",
+      "reason": "gone: detail page says \"Page not found. Sorry, this role does not exist or is no longer available.\""
+    }
+  ],
   "last_cycle_opened": "2025-07-05",
   "last_cycle_basis": "tracker first-seen 2025-07-05 (jobs.py history; Apple posts unlabeled entry roles year-round)",
   "excluded_reason": null,
   "no_sponsorship": false,
   "jobs_page": "https://jobs.apple.com/en-us/search?location=united-states-USA",
   "jobs_spec": null,
-  "evidence": "2026-11-17 browser pane: all 83 counted Apple postings re-fetched from their detail pages (full description and Submit Resume present; a known-gone req returned a visibly shorter page), so all stay live. Spot-checked newest search results: Vision Products SDE (3+ yrs, or MS+2) and RF Data AI/ML (7+ yrs) left out. Full search not rescanned for other new reqs.",
+  "evidence": "2026-11-20 browser pane: re-fetched all 83 Apple detail pages from jobs.apple.com; 82 show full description and posting date, one (200694769) is 'Page not found' and was dropped. Remaining 82 stay counted (ICT2-ICT3 unlabeled entry roles, at most 2 yrs required). Search list not re-scanned for new reqs.",
   "confidence": "medium"
 }

@@ -1,0 +1,61 @@
+% Garner Health — Associate Applied Scientist, New York, NY — Greenhouse 6174213004
+\documentclass[11pt, letterpaper]{article}
+\input{../../shared/preamble}
+
+\begin{document}
+
+\header{New York, NY}
+
+\section{Education}
+\edu{Carnegie Mellon University}{M.S.\ in Software Engineering \ $|$ \ GPA: 4.0 / 4.0}{Expected May 2027}{}
+Selected Coursework: Machine Learning, Data Science for Software Engineering, Large Language Model Systems\\[1pt]
+\edu{University of Wisconsin--Madison}{B.S.\ in Computer Science \& B.S.\ in Computer Engineering \ $|$ \ GPA: 3.72 / 4.0}{May 2024}{}
+Selected Coursework: Algorithms, Large Language Models in Practice, Data Structure \& Programming III
+
+\section{Work Experience}
+\role{NewsBreak}{AI Engineer Intern}{May -- August 2026}{Mountain View, CA}
+\begin{itemize}
+  \item Designed and shipped a personalized breaking-news alert system that LLM-scores each article and selects against its topic's rolling 7-day score percentile, with caps of 2 alerts/day and 1/topic per user.
+  \item Validated it in production shadow for 11 days on 4{,}100+ decisions; hand-graded alerts showed filler and real events scored alike (89 vs.\ 90 median), so I added a categorical gate that cut filler from 34\% to 4\%.
+  \item Rejected a rule that caught 91\% of filler because it also killed the day's two highest-reach real alerts (218 and 123 devices) to remove $\sim$40 devices of filler.
+  \item Retired my own corroboration-based detector after 19 hours of production data showed it was 15 hours too slow (901 min median from a story's first article vs.\ 1.8 min pipeline latency).
+  \item Got 20/20 real logged search queries right that used to return nothing with deterministic entity resolution over a 206-entity catalog, evaluated against the real catalog after measurements ruled out embeddings.
+  \item Diagnosed a 65\% failure rate in another team's LLM pipeline as an unbounded reasoning loop, matched it with a binomial model (49--66\% predicted), and sized a 2{,}048-token cap against p95 output of 1{,}197 tokens.
+\end{itemize}
+
+\vspace{1pt}
+\role{Haddee Education}{Engineering Lead}{June -- September 2025}{San Diego, CA}
+\begin{itemize}
+  \item Led an 8-intern team through Agile sprints to take a React, Next.js, FastAPI, and Supabase web app from 0$\to$1 and ship it on GCP App Engine.
+  \item Designed the schemas and REST APIs for LangChain resume parsing, resume suggestions, and job matching.
+\end{itemize}
+
+\vspace{1pt}
+\role{ZenAI --- MiraclePlus (Formerly YC China) F23}{Full Stack Developer}{September -- December 2023}{Beijing, China}
+\begin{itemize}
+  \item Built a VC-backed startup's LLM mock-interview app from 0$\to$1 as the sole engineer; tuned its AI scoring with recruiters to match real hiring, and demoed it until three 200--500-person companies signed contracts.
+\end{itemize}
+
+\section{Research Experience}
+\role{Control \& Learning Group --- Carnegie Mellon University}{Graduate Researcher $|$ Advisor: Prof.\ Yorie Nakahira}{February -- June 2026}{}
+\begin{itemize}
+  \item Developed an Online Adaptive Probabilistic Safety Certificate (PSC) with PhD researchers; outperformed Adaptive MPC in 3-DOF vehicle simulations under environmental uncertainty.
+  \item Implemented Bayesian estimators for real-time road-friction adaptation, and mapped natural-language instructions to formal safety specs with multi-turn LLMs.
+\end{itemize}
+
+\section{Skills}
+\begin{tabularx}{\textwidth}{@{}l @{\hspace{7pt}} >{\raggedright\arraybackslash}X@{}}
+  \textbf{Languages} & Python, SQL, Go, TypeScript, C \\[1pt]
+  \textbf{ML \& Statistics} & PyTorch, NumPy, CUDA, Bayesian estimation, bge embeddings, LLM tool calling / agents \\[1pt]
+  \textbf{Data \& Tools} & PostgreSQL, MongoDB, MySQL, FastAPI, Langfuse, pytest, Git \\[1pt]
+  \textbf{Cloud} & AWS, GCP Vertex AI, Kubernetes (EKS), Docker \\[1pt]
+  \textbf{Certifications} & AWS Certified Solutions Architect -- Associate, AWS Certified Cloud Practitioner \\
+\end{tabularx}
+
+\section{Projects}
+\begin{itemize}
+  \item \textbf{\href{https://github.com/lordphone/my-av}{my-av}:} Trained a PyTorch CNN-GRU that predicts steering angle and speed from 1\,s video on local CUDA and GCP Vertex AI, with a data pipeline over 33 hours of Comma2k19 and streaming inference.
+  \item \textbf{codingplans:} Building a site that rates LLM coding plans; bought Z.AI, MiniMax, and Kimi plans and tested KV caching, long context, and needle-in-a-haystack to expose cut-down caching and heavy quantization.
+\end{itemize}
+
+\end{document}

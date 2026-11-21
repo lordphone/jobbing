@@ -1,22 +1,22 @@
 {
-  "company": "Teledyne",
-  "tier": 5,
-  "status": "excluded",
-  "postings": [],
-  "last_cycle_basis": "jobs.py history: only Junior Modeling and Simulation Developer Huntsville (2026-03), not a clear new-grad SWE window",
-  "excluded_reason": "clearance",
-  "jobs_page": "https://flir.wd1.myworkdayjobs.com/flircareers",
-  "jobs_spec": "wd:flir/wd1/flircareers",
-  "jobs_spec_basis": "saved board confirmed, searched via wday API 2026-11-16",
-  "evidence": "Workday flircareers board searched via API 2026-11-16 (software, associate software, entry, engineer I, new grad; ~440 roles). Huntsville Associate SWE REQ36189 is gone (403). Remaining US software roles quote 'CITIZENSHIP / PERMANENT RESIDENCY REQUIRED' (Billerica Full Stack, 5+ yrs) or 'US Citizenship Required'; Richmond BC SWE 5+ yrs.",
-  "confidence": "high",
-  "checked": "2026-11-16",
-  "dropped": [
-    {
-      "url": "https://flir.wd1.myworkdayjobs.com/flircareers/job/US---Huntsville-AL/Associate-Software-Engineer_REQ36189",
-      "reason": "gone: Associate Software Engineer REQ36189 Huntsville is off the board and its API answers 403 permission denied (taken down); it also quoted U.S. citizens required with Secret clearance"
-    }
-  ],
-  "last_cycle_opened": null,
-  "no_sponsorship": false
+ "company": "Teledyne",
+ "tier": 5,
+ "postings": [],
+ "dropped": [
+  {
+   "url": "https://flir.wd1.myworkdayjobs.com/flircareers/job/US---Huntsville-AL/Associate-Software-Engineer_REQ36189",
+   "reason": "gone: Associate Software Engineer REQ36189 Huntsville is off the board and not found; it also quoted U.S. citizens required with Secret clearance"
+  }
+ ],
+ "last_cycle_opened": null,
+ "last_cycle_basis": "jobs.py history: only Junior Modeling and Simulation Developer Huntsville (2026-03), not a clear new-grad SWE window",
+ "excluded_reason": "green card",
+ "no_sponsorship": false,
+ "status": "excluded",
+ "jobs_page": "https://flir.wd1.myworkdayjobs.com/flircareers",
+ "jobs_spec": "wd:flir/wd1/flircareers",
+ "jobs_spec_basis": "saved board confirmed, searched via wday API 2026-11-17",
+ "evidence": "Workday flircareers board searched via API 2026-11-17 (8 keyword searches, 771 roles). US software roles quote 'Applicants must be U.S. citizens or lawful permanent residents' (Goleta Calibration SWE 2+ yrs, Imaging SWE, Embedded 3+ yrs), Billerica Full Stack 5+ yrs citizenship/PR required, Chestnut Ridge 2+ yrs. Huntsville Associate SWE gone.",
+ "confidence": "high",
+ "checked": "2026-11-17"
 }

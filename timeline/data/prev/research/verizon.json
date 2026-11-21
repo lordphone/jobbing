@@ -1,22 +1,17 @@
 {
-  "company": "Verizon",
-  "tier": 5,
-  "checked": "2026-11-16",
-  "status": "closed",
-  "postings": [],
-  "dropped": [
-    {
-      "url": "https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Basking-Ridge-New-Jersey/Engineer---Full-Stack_R-1103369-1",
-      "reason": "gone: Workday API answers permission denied (req taken down) and board list (1234, full) no longer has it on 2026-11-16"
-    }
-  ],
-  "last_cycle_opened": null,
-  "last_cycle_basis": "unknown; tracker history shows only Engineer 1 - Systems Engineering (Tampa, 2026-07-22), not SWE",
-  "excluded_reason": null,
-  "no_sponsorship": false,
-  "jobs_page": "https://verizon.wd12.myworkdayjobs.com/verizon-careers",
-  "jobs_spec": "wd:verizon/wd12/verizon-careers",
-  "jobs_spec_basis": "saved board confirmed; lists full",
-  "evidence": "Workday full board (1234) read 2026-11-16: Engineer - Full Stack R-1103369 (counted 2026-11-12, ended 11-22) is off the board and its API says permission denied, so closed. Java Full Stack, AI Engineer, FDE roles need 4+ yrs; rest senior, network, facilities or India.",
-  "confidence": "medium"
+ "company": "Verizon",
+ "tier": 5,
+ "checked": "2026-11-17",
+ "status": "closed",
+ "postings": [],
+ "dropped": [],
+ "last_cycle_opened": null,
+ "last_cycle_basis": "unknown; tracker history shows only Engineer 1 - Systems Engineering (Tampa, 2026-07-22), not SWE",
+ "excluded_reason": null,
+ "no_sponsorship": false,
+ "jobs_page": "https://verizon.wd12.myworkdayjobs.com/verizon-careers",
+ "jobs_spec": "wd:verizon/wd12/verizon-careers",
+ "jobs_spec_basis": "saved board; jobs.py board failed but cxs API answered via curl",
+ "evidence": "Workday cxs API searched 2026-11-17 (new grad, software engineer, early career, graduate, entry level, associate engineer): Java Full Stack Developer and Forward Deployed AI Engineer need 4+ yrs, rest senior, sales or India. Earlier counted Engineer - Full Stack R-1103369 still returns permission denied (taken down), so closed.",
+ "confidence": "medium"
 }

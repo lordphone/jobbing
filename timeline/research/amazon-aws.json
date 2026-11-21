@@ -1,7 +1,7 @@
 {
  "company": "Amazon/AWS",
  "tier": 2,
- "checked": "2026-11-17",
+ "checked": "2026-11-20",
  "status": "open",
  "postings": [
   {
@@ -64,19 +64,6 @@
    "date_source": "amazon board listing date",
    "deadline": null,
    "grad_window": "final graduation date May 2027 or later",
-   "live_verified": "api",
-   "level": "new-grad title",
-   "level_basis": null,
-   "no_sponsorship": false
-  },
-  {
-   "title": "Software Development Engineer, Early Career (Audible)",
-   "url": "https://www.amazon.jobs/en/jobs/10530257/software-development-engineer-early-career",
-   "location": "Cambridge, Massachusetts",
-   "opened": "2026-09-04",
-   "date_source": "amazon board listing date",
-   "deadline": null,
-   "grad_window": null,
    "live_verified": "api",
    "level": "new-grad title",
    "level_basis": null,
@@ -185,12 +172,55 @@
    "level": "new-grad title",
    "level_basis": "SDE I; basic qualifications: currently has or is obtaining a Bachelor's degree or above",
    "no_sponsorship": false
+  },
+  {
+   "title": "Software Development Engineer, ROBOTICS - 2027",
+   "url": "https://www.amazon.jobs/en/jobs/10607764/software-development-engineer-robotics-2027",
+   "location": "Austin, TX; Westborough, MA; North Reading, MA",
+   "opened": "2026-11-18",
+   "date_source": "amazon.jobs search posted_date",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "api",
+   "level": "new-grad title",
+   "level_basis": "2027 title; basic quals: currently has or is obtaining a bachelor's degree",
+   "no_sponsorship": false
+  },
+  {
+   "title": "Software Engineer I",
+   "url": "https://www.amazon.jobs/en/jobs/10608848/software-engineer-i",
+   "location": "San Francisco, CA",
+   "opened": "2026-11-18",
+   "date_source": "amazon.jobs search posted_date",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "api",
+   "level": "unlabeled",
+   "level_basis": "Twitch; Software Engineer I; requires 1+ years non-internship software experience",
+   "no_sponsorship": false
+  },
+  {
+   "title": "Software Engineer I, Commerce",
+   "url": "https://www.amazon.jobs/en/jobs/10607758/software-engineer-i-commerce",
+   "location": "Seattle, WA; San Francisco, CA",
+   "opened": "2026-11-19",
+   "date_source": "amazon.jobs search posted_date",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "api",
+   "level": "unlabeled",
+   "level_basis": "Twitch; Software Engineer I; requires 1+ years non-internship software experience",
+   "no_sponsorship": false
   }
  ],
  "dropped": [
   {
    "url": "https://www.amazon.jobs/en/jobs/10575985/system-development-engineer-i-enterprise-productivity",
    "reason": "gone: posting page says the job isn't available and it is not in the amazon.jobs search"
+  },
+  {
+   "url": "https://www.amazon.jobs/en/jobs/10530257/software-development-engineer-early-career",
+   "reason": "gone: page says 'the job you're looking for isn't available' and it is not in the amazon.jobs search"
   }
  ],
  "last_cycle_opened": "2025-07-05",
@@ -199,7 +229,7 @@
  "no_sponsorship": false,
  "jobs_page": "https://www.amazon.jobs",
  "jobs_spec": "amazon:",
- "evidence": "amazon.jobs search API (board over 3000, searched not full) read 2026-11-17: all 14 kept postings still live with qualifications read, none ask over 1-2 yrs. Leo 2027 (US, embedded) require US citizen; Dedicated Cloud 2027 requires TS/SCI; Herndon SysDE I needs TS/SCI: excluded. 2026-titled, ASIC/hardware, IT support left out.",
+ "evidence": "amazon.jobs search (3229, searched not full) and posting pages read 2026-11-20. Added Robotics 2027 (Austin) and two Twitch Software Engineer I reqs; Audible SDE early career is gone. Vancouver SDE 2027 still live. Leo, Dedicated Cloud, Herndon excluded (citizenship/TS/SCI); 2026 titles, ASIC, IT support, data engineer I left out.",
  "confidence": "high",
  "jobs_spec_basis": "amazon: spec confirmed; board lists these postings"
 }

@@ -1,6 +1,6 @@
 # Company List
 
-2050 companies.
+2069 companies.
 
 A company owned by another company gets its own entry if it hires under its own name, like Tinder, Slack, Twitch, X, or Hulu. Only merge entries that are the same company listed twice.
 
@@ -1061,7 +1061,7 @@ Tiers rank how much a new-grad offer is worth having: how hard it is to get, how
 - Brookhaven National Laboratory
 - National Laboratory of the Rockies (formerly NREL)
 
-## 5. Fallback (1099)
+## 5. Fallback (1118)
 
 ### AI labs & AI-first
 
@@ -1072,6 +1072,7 @@ Tiers rank how much a new-grad offer is worth having: how hard it is to get, how
 - Teserac
 - Avathon
 - Corgi
+- neurohire.ai
 
 ### Late-stage / unicorns
 
@@ -1249,6 +1250,7 @@ Tiers rank how much a new-grad offer is worth having: how hard it is to get, how
 - Old Republic Title
 - Brown & Brown Insurance
 - Built Technologies
+- Supernova Technology
 
 ### Enterprise software & security
 
@@ -1417,6 +1419,11 @@ Tiers rank how much a new-grad offer is worth having: how hard it is to get, how
 - ZettaSquared
 - Comscore
 - Datacor
+- Digital.ai
+- RainFocus
+- Journal Technologies
+- Takt
+- Miraterra
 
 ### Chips, hardware & infrastructure
 
@@ -1523,6 +1530,10 @@ Tiers rank how much a new-grad offer is worth having: how hard it is to get, how
 - Aerotech
 - Integrated Biosciences
 - InterDigital
+- Bitdeer
+- Forge Nano
+- DEKA
+- AlphaOne Robotics
 
 ### Auto, aerospace & defense
 
@@ -1774,6 +1785,10 @@ Tiers rank how much a new-grad offer is worth having: how hard it is to get, how
 - Bask Health
 - Pure
 - Foundation Health
+- Kira Learning
+- edmentum
+- BodySpec
+- Bags
 
 ### Consulting & IT services
 
@@ -2191,3 +2206,7 @@ Tiers rank how much a new-grad offer is worth having: how hard it is to get, how
 - McMaster-Carr
 - Prime Controls
 - 84 Lumber
+- Laborie Medical Technologies
+- Zepto Life Technology
+- Empower Pharmacy
+- Rise Internet

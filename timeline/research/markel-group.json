@@ -1,24 +1,15 @@
 {
  "company": "Markel Group",
  "tier": 5,
- "checked": "2026-11-17",
- "status": "open",
- "postings": [
+ "checked": "2026-11-20",
+ "status": "closed",
+ "postings": [],
+ "dropped": [
   {
-   "title": "Software Engineer",
    "url": "https://markelcorp.wd5.myworkdayjobs.com/GlobalCareers/job/Richmond-VA/Software-Engineer_R0023877",
-   "location": "Richmond, VA",
-   "opened": "2026-09-16",
-   "date_source": "workday startDate",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "browser",
-   "level": "unlabeled",
-   "level_basis": "Requires '2+ years in software engineering, data engineering, or business intelligence development'; no lead/mentor duties; $74,320 - $127,710; Power BI/DAX/SQL focus",
-   "no_sponsorship": true
+   "reason": "gone: jobs.py detail 2026-11-20 says CLOSED (Workday canApply false / taken down) and it is not in the full board list"
   }
  ],
- "dropped": [],
  "last_cycle_opened": null,
  "last_cycle_basis": "no SWE new-grad history found",
  "excluded_reason": null,
@@ -26,6 +17,6 @@
  "jobs_page": "https://markelcorp.wd5.myworkdayjobs.com/GlobalCareers",
  "jobs_spec": "wd:markelcorp/wd5/GlobalCareers",
  "jobs_spec_basis": "saved board confirmed; careers page job links go to this Workday site",
- "evidence": "Workday searches in browser 2026-11-17 (software, engineer, machine learning, graduate): Software Engineer Richmond R0023877 still listed and canApply, kept as an earlier run counted it (2+ yrs, Power BI focus, no sponsorship). 2027 grad programme is Rotterdam; no US entry SWE otherwise.",
+ "evidence": "Workday board (131, full) read 2026-11-20: Software Engineer R0023877 (Richmond, counted earlier at 2+ yrs) is now CLOSED and absent from the board. No other entry SWE; only Sr. Infrastructure Engineer. Status changed from open to closed because that req is gone.",
  "confidence": "medium"
 }

@@ -1,19 +1,19 @@
 {
   "company": "NASA Jet Propulsion Laboratory (JPL)",
   "tier": 4,
-  "checked": "2026-11-17",
+  "checked": "2026-11-20",
   "postings": [
     {
-      "title": "Flight Software Engineer I",
-      "url": "https://citjpl.wd5.myworkdayjobs.com/Jobs/job/JPL-Campus/Flight-Software-Engineer-I_R6254",
+      "title": "Engineering Applications Software Engineer Level 1",
+      "url": "https://citjpl.wd5.myworkdayjobs.com/Jobs/job/JPL-Campus/Engineering-Applications-Software-Engineer-Level-1_R6266",
       "location": "Pasadena, CA (JPL Campus)",
-      "opened": "2026-11-05",
+      "opened": "2026-11-18",
       "date_source": "workday startDate",
       "deadline": null,
       "grad_window": null,
       "live_verified": "api",
       "level": "new-grad title",
-      "level_basis": "Level I; BS+1 yr or MS with 0 yrs; $96,616-$117,104",
+      "level_basis": "Level 1; BS+1 yr or MS with 0 yrs",
       "no_sponsorship": false
     },
     {
@@ -43,7 +43,12 @@
       "no_sponsorship": false
     }
   ],
-  "dropped": [],
+  "dropped": [
+    {
+      "url": "https://citjpl.wd5.myworkdayjobs.com/Jobs/job/JPL-Campus/Flight-Software-Engineer-I_R6254",
+      "reason": "gone: Workday board returns canApply=false/CLOSED and it is not on the board list"
+    }
+  ],
   "last_cycle_opened": null,
   "last_cycle_basis": "none found in tracker history (JPL entries are postdocs only)",
   "excluded_reason": null,
@@ -51,7 +56,7 @@
   "jobs_page": "https://citjpl.wd5.myworkdayjobs.com/Jobs",
   "jobs_spec": "wd:citjpl/wd5/Jobs",
   "status": "open",
-  "evidence": "Workday board read via direct cxs API 2026-11-17 (jobs.py timed out); Flight Software Engineer I, Engineering Applications Software Engineer I, Robotics Systems Engineer I still live (canApply true). Only NASA designated-country rule, not citizenship or clearance. Level I rolling.",
+  "evidence": "Workday API board (134 postings, full) read 2026-11-20: three Level I software/robotics roles live, new Level 1 posting added 11-18; Flight Software Engineer I closed. Only NASA designated-country rule, not citizenship or clearance.",
   "confidence": "medium",
-  "jobs_spec_basis": "saved board confirmed; wd:citjpl lists 136 postings, full coverage"
+  "jobs_spec_basis": "saved board confirmed; wd:citjpl lists 134 postings, full coverage"
 }

@@ -1,7 +1,7 @@
 {
   "company": "M&T Bank",
   "tier": 5,
-  "checked": "2026-11-17",
+  "checked": "2026-11-20",
   "status": "open",
   "postings": [
     {
@@ -77,7 +77,7 @@
   "no_sponsorship": true,
   "jobs_page": "https://mtb.wd5.myworkdayjobs.com/Campus",
   "jobs_spec": "wd:mtb/wd5/Campus",
-  "evidence": "2026-11-17 mtb Campus Workday full board (76) read; the five 2027 TDP Software Engineering postings (Buffalo) are live via the Workday detail API (canApply true), each says visa sponsorship not offered. Cybersecurity, OS, Cloud Storage, Infrastructure Automation, Observability, Capacity TDPs and apprentices not counted.",
+  "evidence": "2026-11-20 mtb Campus Workday full board (60) read; five 2027 TDP Software Engineering postings (Buffalo) live via Workday detail API, each says visa sponsorship not offered. Cybersecurity, OS, Cloud Storage, Infrastructure Automation, Observability, Capacity TDPs and apprentices not counted.",
   "confidence": "high",
-  "jobs_spec_basis": "jobs.py board errored; read Workday cxs API directly with curl, 76 postings"
+  "jobs_spec_basis": "jobs.py board works on wd:mtb/wd5/Campus (60 postings, full)"
 }

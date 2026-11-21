@@ -1,31 +1,30 @@
 {
- "company": "Millennium",
- "tier": 3,
- "checked": "2026-11-17",
- "status": "open",
- "postings": [
-  {
-   "title": "Software Engineer - Learning Engineering and Data (LEaD) Program",
-   "url": "https://mlp.eightfold.ai/careers/job/755953879362",
-   "location": "Miami, FL",
-   "opened": "2026-01-14",
-   "date_source": "eightfold t_create",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "unlabeled",
-   "level_basis": "training program ('comprehensive training ... alongside technology mentors'); requires '2-5 years of experience working with C++, Python, or Java'; no lead duties. Borderline on years.",
-   "no_sponsorship": false
-  }
- ],
- "dropped": [],
- "last_cycle_opened": null,
- "last_cycle_basis": "none found; tracker history has no Millennium new-grad SWE posting",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://career.mlp.com/careers?domain=mlp.com",
- "jobs_spec": null,
- "evidence": "2026-11-17: career.mlp.com and mlp.eightfold.ai returned HTTP 403 (CloudFront) to curl and the browser pane, so the board could not be re-read today. Kept 2026-11-16 reading: LEaD Program SWE (Miami, 2-5 yrs, borderline) live via API then; left out Software Engineer Miami (6+ yrs), C++ Trade Capture NY (5+), Digital Assets Trading NY (3+), Quant Developer NY (3+).",
- "confidence": "low",
- "jobs_spec_basis": "Eightfold has no jobs.py spec that responds; read via mlp.eightfold.ai/api/apply/v2/jobs?domain=mlp.com"
+  "company": "Millennium",
+  "tier": 3,
+  "checked": "2026-11-20",
+  "status": "open",
+  "postings": [
+    {
+      "title": "Software Engineer - Learning Engineering and Data (LEaD) Program",
+      "url": "https://mlp.eightfold.ai/careers/job/755953879362",
+      "location": "Miami, FL",
+      "opened": "2026-01-14",
+      "date_source": "eightfold t_create",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "training program ('comprehensive training ... alongside technology mentors'); requires '2-5 years of experience working with C++, Python, or Java'; no lead duties. Borderline on years.",
+      "no_sponsorship": false
+    }
+  ],
+  "dropped": [],
+  "last_cycle_opened": null,
+  "last_cycle_basis": "none found; tracker history has no Millennium new-grad SWE posting",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://career.mlp.com/careers?domain=mlp.com",
+  "jobs_spec": null,
+  "evidence": "2026-11-20 career.mlp.com Eightfold API read in browser (241 jobs): LEaD Program SWE (Miami) still listed and live, 2-5 yrs, training program, kept. Other US SWE roles ask 3-6+ yrs and are left out (Miami SWE 6+, Trade Capture NY, Digital Assets NY, Quant Dev NY).",
+  "confidence": "medium"
 }

@@ -1,7 +1,7 @@
 {
   "company": "BMO (Bank of Montreal)",
   "tier": 5,
-  "checked": "2026-11-17",
+  "checked": "2026-11-20",
   "status": "open",
   "postings": [
     {
@@ -9,8 +9,21 @@
       "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Software-Developer_R260028581",
       "location": "Toronto, ON, Canada",
       "opened": "2026-11-09",
-      "date_source": "workday postedOn",
+      "date_source": "workday startDate",
       "deadline": "2026-11-21",
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "new-grad title",
+      "level_basis": "Title says New or Recent Graduate; posting asks typically 1-3 years",
+      "no_sponsorship": false
+    },
+    {
+      "title": "Software Developer (New or Recent Graduate)",
+      "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Berkeley-Heights-NJ-USA/Software-Developer_R260023733",
+      "location": "Berkeley Heights, NJ",
+      "opened": "2026-11-17",
+      "date_source": "workday startDate",
+      "deadline": "2026-11-28",
       "grad_window": null,
       "live_verified": "api",
       "level": "new-grad title",
@@ -25,7 +38,7 @@
   "no_sponsorship": false,
   "jobs_page": "https://bmo.wd3.myworkdayjobs.com/External",
   "jobs_spec": "wd:bmo/wd3/External",
-  "evidence": "Workday External board (1029, full) read via CXS 2026-11-17: Toronto Software Developer (New or Recent Graduate) live with Apply, 1-3 yrs, closes about 2026-11-21/22. Other developer roles ask 2-7+ yrs or are senior.",
+  "evidence": "2026-11-20: Workday board (1042, full) read and 18 candidates screened. Two Software Developer (New or Recent Graduate) postings live via detail: Toronto (deadline 2026-11-21) and Berkeley Heights NJ (deadline 2026-11-28, new). Other developer roles ask 2-8 yrs or are VP level.",
   "confidence": "high",
   "jobs_spec_basis": "saved wd:bmo board re-read in full 2026-11-16 via direct API"
 }

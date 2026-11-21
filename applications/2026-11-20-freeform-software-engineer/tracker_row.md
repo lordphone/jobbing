@@ -1,0 +1,1 @@
+| 2026-11-20 | Freeform | Software Engineer | https://job-boards.greenhouse.io/freeformfuturecorp/jobs/7691540003 | draft | — | 2026-11-20-freeform-software-engineer | Software Engineering Intern | Greenhouse 7691540003; Hawthorne (LA) on-site 5 days; $125–150K; metal 3D-printing factory software; asks C/C++ or Rust proficiency (C coursework only); posted Apr 2026 |

@@ -1,16 +1,17 @@
 {
  "company": "Bayer",
  "tier": 5,
- "status": "no_program_found",
- "last_cycle_opened": null,
- "last_cycle_basis": "no tracker history",
- "jobs_page": "https://talent.bayer.com/careers?domain=bayer.com",
- "jobs_spec": null,
- "evidence": "2026-11-16 talent.bayer.com Eightfold jobs API read over HTTP (US and Canada; software, developer, graduate, entry level, early career, data, ML, AI, associate, engineer queries; 43 distinct hits): only co-ops/interns (Radiology Software Verification Co-Op), field service, process and manufacturing roles. No entry-level SWE.",
- "confidence": "medium",
- "checked": "2026-11-16",
+ "checked": "2026-11-17",
+ "status": "unknown",
  "postings": [],
  "dropped": [],
+ "last_cycle_opened": null,
+ "last_cycle_basis": "none found",
  "excluded_reason": null,
- "no_sponsorship": false
+ "no_sponsorship": false,
+ "jobs_page": "https://talent.bayer.com/careers?domain=bayer.com",
+ "jobs_spec": null,
+ "jobs_spec_basis": "careers page job search links to talent.bayer.com Eightfold; jobs API reachable but 0 jobs today, no spec",
+ "evidence": "talent.bayer.com (Eightfold) returned 0 jobs for every query on 2026-11-17, including the unfiltered list, and a posting URL gave 404, so the board looks down or empty today. 2026-11-16 read found 43 hits and only co-ops, interns and non-software roles. Web search shows Engineer II (Digital Farming, 2+ yrs, II level) not counted. Retry.",
+ "confidence": "low"
 }

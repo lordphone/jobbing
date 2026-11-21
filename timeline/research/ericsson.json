@@ -1,17 +1,31 @@
 {
  "company": "Ericsson",
  "tier": 5,
- "status": "no_program_found",
+ "status": "open",
  "last_cycle_opened": null,
  "last_cycle_basis": "jobs.py history: no entries",
  "jobs_page": "https://jobs.ericsson.com/careers",
  "jobs_spec": "eightfold:jobs.ericsson.com/ericsson.com",
- "jobs_spec_basis": "saved board confirmed; careers page job links go to jobs.ericsson.com Eightfold",
- "evidence": "Eightfold US board (110, full) read 2026-11-17. Early Career Plano roles are RF, RAN and network integration (cloud deployment), not SWE; AI & Cloud Integration needs 3+ yrs; Cloud/Application Engineer are support/ops; Austin roles senior or silicon. No entry SWE. Postings say Ericsson does not sponsor.",
+ "jobs_spec_basis": "Eightfold US board read in full via jobs.py; confirmed",
+ "evidence": "Eightfold US board (115, full) read 2026-11-20. New Software Development Engineer-1 (Boise, Junior Platform Engineer, 0-2 yrs, posted 2026-11-19) counted; posting says Ericsson does NOT sponsor. Early Career Plano roles are RF, RAN and network integration, not SWE; AI & Cloud Integration needs 3+ yrs; Austin roles senior or silicon.",
  "confidence": "medium",
- "checked": "2026-11-17",
+ "checked": "2026-11-20",
  "dropped": [],
- "postings": [],
+ "postings": [
+  {
+   "title": "Software Development Engineer-1",
+   "url": "https://jobs.ericsson.com/careers/job/563121777588433",
+   "location": "Boise, ID",
+   "opened": "2026-11-19",
+   "date_source": "eightfold board listing date",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "api",
+   "level": "unlabeled",
+   "level_basis": "Junior Platform Engineer; 'Experience: 0\u20132 years of experience in software engineering, DevOps, cloud infrastructure, or systems administration (including relevant internships, co-ops, or substantial personal projects)'; level 1 title",
+   "no_sponsorship": true
+  }
+ ],
  "excluded_reason": null,
  "no_sponsorship": false
 }

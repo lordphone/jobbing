@@ -1,7 +1,7 @@
 {
   "company": "IBM",
   "tier": 4,
-  "checked": "2026-11-16",
+  "checked": "2026-11-17",
   "status": "open",
   "postings": [
     {
@@ -122,18 +122,13 @@
       "no_sponsorship": false
     }
   ],
-  "dropped": [
-    {
-      "url": "https://careers.ibm.com/careers/JobDetail?jobId=130872",
-      "reason": "gone: page redirects to careers.ibm.com/en_US/closedjob (\"this job is closed\") on 2026-11-11"
-    }
-  ],
+  "dropped": [],
   "last_cycle_opened": "2025-09-02",
   "last_cycle_basis": "tracker first-seen 'Software Developer' (Sandy Springs, GA; Poughkeepsie, NY; Lowell, MA), https://ibmglobal.avature.net/en_US/careers/JobDetail?jobId=56285",
   "excluded_reason": null,
   "no_sponsorship": true,
   "jobs_page": "https://careers.ibm.com",
   "jobs_spec": null,
-  "evidence": "Browser 2026-11-16: all 9 saved developer postings reload without closing (datePosted matches, Entry Level / 2027 titles); 130872 Poughkeepsie remains closed. 2027 search shows only internships beyond these. Kept all.",
+  "evidence": "Browser 2026-11-17: all 9 saved developer postings reload on careers.ibm.com with full descriptions (Entry Level / 2027 titles); earlier run found 130872 Poughkeepsie closed. Earlier 2027 search showed only internships beyond these. Kept all.",
   "confidence": "high"
 }

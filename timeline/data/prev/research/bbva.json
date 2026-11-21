@@ -1,8 +1,7 @@
 {
  "company": "BBVA",
  "tier": 5,
- "checked": "2026-11-16",
- "status": "no_program_found",
+ "checked": "2026-11-17",
  "postings": [],
  "dropped": [],
  "last_cycle_opened": null,
@@ -11,7 +10,7 @@
  "no_sponsorship": false,
  "jobs_page": "https://bbva.wd3.myworkdayjobs.com/bbva",
  "jobs_spec": "wd:bbva/wd3/bbva",
- "evidence": "Workday full board (557) read 2026-11-16 via API: entry software/data roles are Mexico, Colombia, Peru, Spain only. US roles (New York, Houston) are banking, risk and management; AI Solutions & Analytics Associate asks 10+ yrs.",
- "confidence": "high",
- "jobs_spec_basis": "saved wd:bbva board is the careers page's job list; jobs.py board failed on rate limit, read directly via Workday API"
+ "status": "no_program_found",
+ "evidence": "Workday board (561) searched 2026-11-17 via API (software, developer, graduate, engineer, data, New York, Houston). Entry software/data roles are in Mexico, Colombia, Peru, Spain, Argentina only. US roles (New York, Houston) are banking, risk, compliance, AI strategy VP; none entry SWE.",
+ "confidence": "medium"
 }

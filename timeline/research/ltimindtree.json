@@ -1,6 +1,7 @@
 {
  "company": "LTIMindtree",
  "tier": 5,
+ "checked": "2026-11-20",
  "status": "open",
  "postings": [
   {
@@ -8,29 +9,22 @@
    "url": "https://ltimindtree.ripplehire.com/candidate/?token=nP1GISU2A024qt3otg3V&lang=en&source=CAREERSITE#detail/job/903878",
    "location": "Bellevue, WA",
    "opened": "2026-10-22",
-   "date_source": "page text (RippleHire open date)",
+   "date_source": "page text (RippleHire open date, kept from 2026-11-17 run)",
    "deadline": null,
    "grad_window": null,
    "live_verified": "browser",
    "level": "unlabeled",
-   "level_basis": "\"AI Engineer Fresher ... Opportunity for recent graduates\"; 1 - 3 Years",
+   "level_basis": "\"AI Engineer Fresher ... Opportunity for recent graduates to start a career in AI/ML\"; board lists 1 - 3 Years",
    "no_sponsorship": false
   }
  ],
- "dropped": [
-  {
-   "url": "https://ltimindtree.ripplehire.com/candidate/?token=nP1GISU2A024qt3otg3V&lang=en&source=CAREERSITE#detail/job/905166",
-   "reason": "gone: 2026-11-17 browser page says \"This job opportunity is no longer available\", no Apply button, absent from the 504-job US/Canada list"
-  }
- ],
+ "dropped": [],
  "last_cycle_opened": null,
  "last_cycle_basis": "no tracker history or university-recruiting page found",
  "excluded_reason": null,
  "no_sponsorship": false,
  "jobs_page": "https://ltimindtree.ripplehire.com/candidate/?token=nP1GISU2A024qt3otg3V&lang=en&source=CAREERSITE#list/geo=Canada%2CUnited%20States",
  "jobs_spec": null,
- "jobs_spec_basis": "saved RippleHire careers-site link kept; its candidatejobsearch API lists all 512 US/Canada jobs",
- "evidence": "2026-11-17 browser: RippleHire list (504 US/Canada jobs) read in full. 903878 AI Engineer Fresher (recent graduates, 1-3 yrs) still listed with Apply Now. 905166 Software Engineer Python SDK now closed. All other dev roles ask 5+ yrs.",
- "confidence": "medium",
- "checked": "2026-11-17"
+ "evidence": "Read RippleHire list in browser 2026-11-20 (493 US/Canada jobs, all loaded). Only 903878 AI Engineer Fresher (recent graduates, 1-3 yrs, Bellevue) is entry-level; its page shows Apply Now. All others ask 2-5+ yrs minimum or are senior/support.",
+ "confidence": "medium"
 }

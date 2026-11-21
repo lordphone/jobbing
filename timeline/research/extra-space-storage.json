@@ -1,22 +1,16 @@
 {
-  "company": "Extra Space Storage",
-  "tier": 5,
-  "status": "closed",
-  "postings": [],
-  "last_cycle_opened": "2025-09-07",
-  "last_cycle_basis": "tracker first seen 2025-09-07 (Associate Software Engineer, Salt Lake City)",
-  "jobs_page": "https://careers.extraspace.com/search-jobs",
-  "jobs_spec": "wd:extraspace/wd5/ESS_External",
-  "jobs_spec_basis": "careers.extraspace.com job API applyUrls go to extraspace.wd5 ESS_External",
-  "evidence": "2026-11-17 Workday API searches (software, engineer, developer, associate, graduate): only Sr. Software Engineer and Software Engineer Internal Applications (3+ yrs). Associate Software Engineer R-82836 still gone (job API refused, absent from list).",
-  "confidence": "high",
-  "checked": "2026-11-17",
-  "dropped": [
-    {
-      "url": "https://extraspace.wd5.myworkdayjobs.com/ESS_External/job/Salt-Lake-City-UT-United-States/Associate-Software-Engineer_R-82836",
-      "reason": "gone: Workday API returns permission denied (req taken down) and board omits it"
-    }
-  ],
-  "excluded_reason": null,
-  "no_sponsorship": false
+ "company": "Extra Space Storage",
+ "tier": 5,
+ "checked": "2026-11-20",
+ "status": "closed",
+ "postings": [],
+ "dropped": [],
+ "last_cycle_opened": "2025-09-07",
+ "last_cycle_basis": "tracker first seen 2025-09-07 (Associate Software Engineer, Salt Lake City)",
+ "excluded_reason": null,
+ "no_sponsorship": false,
+ "jobs_page": "https://careers.extraspace.com/search-jobs",
+ "jobs_spec": "wd:extraspace/wd5/ESS_External",
+ "evidence": "2026-11-20 wd full board (465): only Sr. Software Engineer and Software Engineer Internal Applications (3+ yrs required). Associate Software Engineer R-82836 from earlier this cycle still absent.",
+ "confidence": "medium"
 }

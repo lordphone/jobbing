@@ -1,0 +1,60 @@
+% Teserac — AI Engineer — Santa Clara (hybrid)
+\documentclass[11pt, letterpaper]{article}
+\input{../../shared/preamble}
+
+\begin{document}
+
+\header{Mountain View, CA}
+
+\section{Education}
+\edu{Carnegie Mellon University}{M.S.\ in Software Engineering \ $|$ \ GPA: 4.0 / 4.0}{Expected May 2027}{}
+Selected Coursework: Large Language Model Systems, Machine Learning, Distributed Systems\\[1pt]
+\edu{University of Wisconsin--Madison}{B.S.\ in Computer Science \& B.S.\ in Computer Engineering \ $|$ \ GPA: 3.72 / 4.0}{May 2024}{}
+Selected Coursework: Large Language Models in Practice, Algorithms, Operating Systems
+
+\section{Work Experience}
+\role{NewsBreak}{AI Engineer Intern}{May -- August 2026}{Mountain View, CA}
+\begin{itemize}
+  \item Designed a personalized LLM alert pipeline (bge embeddings, LLM scoring, LLM same-story check) as a Kubernetes job and ran it in shadow mode on production traffic for 11 days; after hand-grading showed non-events scored like real news, added an event gate that cut non-event alerts from 34\% to 4\%.
+  \item Developed an LLM search API with fixed RAG retrieval on the first question and a capped tool-calling agent on follow-ups (at most 3 hops, 5 tools), over hybrid text and vector retrieval fused by reciprocal rank fusion.
+  \item Got 20/20 real logged queries right that used to return nothing with deterministic entity resolution as the query rewriter, after measurements ruled out embeddings.
+  \item Diagnosed a 65\% failure rate in another team's LLM pipeline, via Langfuse traces, as an unbounded reasoning loop hitting a 16{,}384-token ceiling, and sized a 2{,}048-token cap against p95 output of 1{,}197 tokens.
+  \item Built the Python FastAPI and MongoDB backend from its first commit to 89 REST endpoints on AWS EKS for \href{https://apps.apple.com/app/id6762649287}{SportsBreak} ($\sim$6{,}000 installs), with $\sim$1{,}450 offline tests gating every merge in CI (ruff, pyright, pytest).
+  \item Set up Prometheus metrics and Grafana dashboards for the backend on EKS, and fixed a 5-day silent outage of a scheduled Kubernetes job with job and scheduler deadlines.
+\end{itemize}
+
+\vspace{1pt}
+\role{Haddee Education}{Engineering Lead}{June -- September 2025}{San Diego, CA}
+\begin{itemize}
+  \item Designed the database schemas and REST APIs for LangChain LLM features, including resume parsing, improvement suggestions, and AI job matching.
+  \item Led an 8-intern team through Agile sprints to ship a React, Next.js, FastAPI, and Supabase MVP on GCP App Engine; led PR reviews and mentored interns on Git workflows and testing.
+\end{itemize}
+
+\vspace{1pt}
+\role{ZenAI --- MiraclePlus (Formerly YC China) F23}{Full Stack Developer}{September -- December 2023}{Beijing, China}
+\begin{itemize}
+  \item Built a VC-backed startup's LLM mock-interview web app from 0$\to$1 as the sole engineer, iterating the AI scoring with recruiters and clients until three 200--500-person companies signed contracts.
+\end{itemize}
+
+\section{Research Experience}
+\role{Control \& Learning Group --- Carnegie Mellon University}{Graduate Researcher $|$ Advisor: Prof.\ Yorie Nakahira}{February -- June 2026}{}
+\begin{itemize}
+  \item Mapped natural-language instructions to formal safety specs with multi-turn LLMs and implemented Bayesian estimators for real-time road-friction adaptation.
+\end{itemize}
+
+\section{Skills}
+\begin{tabularx}{\textwidth}{@{}l @{\hspace{7pt}} >{\raggedright\arraybackslash}X@{}}
+  \textbf{Languages} & Python, SQL, TypeScript, Go, Java, C \\[1pt]
+  \textbf{AI \& LLM} & LLM tool calling / agents, MCP, RAG, LangChain, Langfuse, PyTorch, Claude Code \\[1pt]
+  \textbf{Backend \& Data} & FastAPI, asyncio, Pydantic, MongoDB, PostgreSQL, Redis Streams, pytest \\[1pt]
+  \textbf{Cloud \& DevOps} & GCP Vertex AI, AWS, Kubernetes (EKS), Docker, CI/CD, Prometheus, Grafana \\[1pt]
+  \textbf{Certifications} & AWS Certified Solutions Architect -- Associate, AWS Certified Cloud Practitioner \\
+\end{tabularx}
+
+\section{Projects}
+\begin{itemize}
+  \item \textbf{codingplans:} Building a site that rates LLM coding plans; bought Z.AI, MiniMax, and Kimi plans and ran KV-caching, long-context, and needle-in-a-haystack tests to expose degraded caching or heavy quantization.
+  \item \textbf{\href{https://github.com/lordphone/jobbing}{jobbing}:} Automated my job search with Claude Code skills and Python scripts: Sonnet sub-agents track new-grad hiring at $\sim$1{,}900 companies, and a validator sends failed research back for a rerun.
+\end{itemize}
+
+\end{document}

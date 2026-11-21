@@ -1,22 +1,22 @@
 {
  "company": "Unity Technologies",
  "tier": 4,
- "checked": "2026-11-17",
- "postings": [],
+ "status": "closed",
  "dropped": [
   {
    "url": "https://unitytech.wd1.myworkdayjobs.com/Unity/job/Bellevue-WA-USA/Software-Engineer--XR_JOBREQ-2616415",
-   "reason": "gone: Workday API returns permission denied (req taken down) and it is not in board search"
+   "reason": "gone: jobs.py detail 2026-11-20 says CLOSED (Workday permission denied, req taken down) and it is not in the board list"
   }
  ],
  "excluded_reason": null,
  "no_sponsorship": false,
- "status": "closed",
  "last_cycle_opened": "2026-06-16",
  "last_cycle_basis": "tracker: MLE New Grad (Next-Generation Recommendation) first seen 2026-06-16, now gone",
  "jobs_page": "https://unity.com/careers/positions",
  "jobs_spec": "wd:unitytech/wd1/Unity",
  "jobs_spec_basis": "saved board confirmed: full read returned Unity postings",
- "evidence": "2026-11-17: Workday (131 total) searched; Software Engineer, XR (Bellevue) now returns 403 permission denied from the Workday API (a live req returns data) and is absent from search, so taken down. Other US eng roles are Senior/Staff; entry roles are Vilnius or Montreal.",
- "confidence": "medium"
+ "evidence": "2026-11-20 Workday full board (127) read and screened. Software Engineer, XR (Bellevue) still CLOSED. Remaining US eng roles are Senior/Staff; Developer Support Engineer SF asks 2-4 yrs. Junior SWE is Vilnius, Montreal developer reqs show no entry signal.",
+ "confidence": "medium",
+ "checked": "2026-11-20",
+ "postings": []
 }

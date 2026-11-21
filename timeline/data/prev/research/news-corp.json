@@ -1,7 +1,7 @@
 {
   "company": "News Corp",
   "tier": 5,
-  "checked": "2026-11-16",
+  "checked": "2026-11-17",
   "status": "open",
   "postings": [
     {
@@ -19,12 +19,13 @@
     }
   ],
   "jobs_page": "https://dowjones.wd1.myworkdayjobs.com/Dow_Jones_Career",
-  "evidence": "Dow Jones Workday board re-read 2026-11-16 (195 of about 243 listed returned by API): Software Engineer - Data Architecture & Platform Engineering (NYC, posted 30+ days ago) still listed; 1-2 yrs required, no lead duties. Other tech roles are Senior, Staff, II, Lead or non-US.",
+  "evidence": "2026-11-17 Dow Jones Workday full board (198) read via cxs API: Software Engineer - Data Architecture & Platform Engineering (NYC, startDate 2026-10-06, canApply true) live; requires 1-2 yrs, no lead duties. Other tech roles are Senior, Staff, Lead or non-US.",
   "confidence": "medium",
   "last_cycle_opened": null,
   "last_cycle_basis": "tracker history: Dow Jones Software Engineer 1 AI & ML Foundation (NYC) first seen 2026-05-20, outside the window; not on the board now",
   "dropped": [],
   "excluded_reason": null,
   "no_sponsorship": false,
-  "jobs_spec": "wd:dowjones/wd1/Dow_Jones_Career"
+  "jobs_spec": "wd:dowjones/wd1/Dow_Jones_Career",
+  "jobs_spec_basis": "jobs.py board errored; read Workday cxs API directly with curl, 198 postings"
 }

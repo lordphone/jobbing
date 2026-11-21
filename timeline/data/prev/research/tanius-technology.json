@@ -1,7 +1,7 @@
 {
  "company": "Tanius Technology",
  "tier": 4,
- "status": "no_program_found",
+ "checked": "2026-11-17",
  "postings": [],
  "dropped": [],
  "last_cycle_opened": null,
@@ -9,9 +9,9 @@
  "excluded_reason": null,
  "no_sponsorship": false,
  "jobs_page": "https://www.tanius.com/jobs",
- "jobs_spec": null,
- "evidence": "2026-11-16: tanius.com/jobs opened in the browser pane shows only the heading 'Latest job opportunities' and no postings or ATS link. Unlinked gh:tanius (8) has only trader/quant/software developer roles first seen 2019-2025 (Alamo CA), none this cycle.",
+ "jobs_spec": "gh:tanius",
+ "status": "no_program_found",
+ "evidence": "tanius.com/jobs embeds Greenhouse board gh:tanius (8, full) read 2026-11-17: Software Developer roles (Alamo, CA) ask 0-5 yrs professional plus 5 yrs programming, evergreen since 2019/2024, unclear entry level so left out. Rest trader and quant roles.",
  "confidence": "medium",
- "jobs_spec_basis": "tanius.com/jobs shows no postings and links to no ATS; gh:tanius exists (8, stale) but is not linked from the careers page, so not used as the board",
- "checked": "2026-11-16"
+ "jobs_spec_basis": "Jobs page iframe loads boards.greenhouse.io/tanius, so gh:tanius is the company's own board."
 }

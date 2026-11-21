@@ -1,7 +1,7 @@
 {
   "company": "United Airlines",
   "tier": 5,
-  "checked": "2026-11-17",
+  "checked": "2026-11-20",
   "status": "open",
   "postings": [
     {
@@ -15,19 +15,6 @@
       "live_verified": "api",
       "level": "unlabeled",
       "level_basis": "requires 2+ years software development or United DT Early Career Digital Leadership Program; $89,965-$117,212",
-      "no_sponsorship": true
-    },
-    {
-      "title": "Associate Developer - Information Technology",
-      "url": "https://careers.united.com/us/en/job/HSC00001092",
-      "location": "Houston, TX",
-      "opened": "2026-11-10",
-      "date_source": "careers.united.com search JSON postedDate",
-      "deadline": "2026-11-17",
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "unlabeled",
-      "level_basis": "Associate title; minimum 1+ years experience in similar role; $73,150-$95,224; HTML/CSS/JS/React web and email development",
       "no_sponsorship": true
     },
     {
@@ -46,8 +33,8 @@
   ],
   "dropped": [
     {
-      "url": "https://careers.united.com/us/en/job/WHQ00026982/Developer-Information-Technology",
-      "reason": "ruled out: req WHQ00026982 now reads Senior Procurement Technology Engineer, asks 2+ yrs and mentoring engineers"
+      "url": "https://careers.united.com/us/en/job/HSC00001092",
+      "reason": "gone: page returns 410 and the posting is absent from the careers.united.com search index (deadline was 2026-11-17)"
     }
   ],
   "last_cycle_opened": null,
@@ -56,6 +43,6 @@
   "no_sponsorship": false,
   "jobs_page": "https://careers.united.com/us/en/search-results",
   "jobs_spec": null,
-  "evidence": "2026-11-17 careers.united.com search data and job pages: .NET Developer Houston (2+ yrs or ECDLP), Associate Developer IT Houston (1+ yrs, ends 2026-11-17) and Developer Java Spring Boot Chicago (2+ yrs or ECDLP) live. Data Engineer (2+ yrs) not counted. Req WHQ00026982 became a Senior role. No sponsorship.",
+  "evidence": "2026-11-20 careers.united.com search JSON and job pages: .NET Developer Houston (2+ yrs or ECDLP, closes 2026-12-02) and Developer Java Spring Boot Chicago (2+ yrs or ECDLP, closes 2026-11-20) still listed. Associate Developer IT is gone. Developer IT WHQ00026982 is senior (leads reviews, owns initiatives); FDE needs 3-5+ yrs.",
   "confidence": "medium"
 }

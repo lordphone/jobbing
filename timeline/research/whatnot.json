@@ -1,18 +1,18 @@
 {
  "company": "Whatnot",
  "tier": 3,
- "checked": "2026-11-17",
+ "checked": "2026-11-20",
  "status": "open",
  "postings": [
   {
    "title": "Software Engineer, 2027 New Grad",
    "url": "https://jobs.ashbyhq.com/whatnot/29bad846-de60-4be7-a222-69b97e044930",
-   "location": "New York, NY; San Francisco, CA; Los Angeles, CA; Seattle, WA",
+   "location": "New York, NY; Los Angeles, CA; San Francisco, CA; Seattle, WA",
    "opened": "2026-08-31",
    "date_source": "ashby publishedDate (hosted-page API)",
    "deadline": null,
    "grad_window": "Graduated by Summer 2027",
-   "live_verified": "api",
+   "live_verified": "browser",
    "level": "new-grad title",
    "level_basis": "Title 'Software Engineer, 2027 New Grad'; 'join us post grad in 2027'",
    "no_sponsorship": false
@@ -25,7 +25,7 @@
  "no_sponsorship": false,
  "jobs_page": "https://jobs.ashbyhq.com/whatnot",
  "jobs_spec": null,
- "jobs_spec_basis": "Ashby hosted-page GraphQL board (135 postings) lists the posting; jobs.py ashby spec returns not found",
- "evidence": "2026-11-17: Ashby hosted-page GraphQL board (135 postings) still lists Software Engineer, 2027 New Grad (published 2026-08-31, grads by Summer 2027; board shows New York, NY, other cities from earlier read). Other SWE roles are experienced; 2027 intern not counted.",
+ "jobs_spec_basis": "Ashby hosted jobs page lists 133 postings including the 2027 New Grad SWE; jobs.py ashby spec not usable",
+ "evidence": "2026-11-20: Ashby hosted board read in browser (133 postings). Software Engineer, 2027 New Grad still listed under Engineering New Grads (New York, Los Angeles, San Francisco, Seattle; hybrid), published 2026-08-31. Other SWE roles are Senior/Staff or unlabeled with no entry signal; Software Engineer Intern Summer 2027 not counted.",
  "confidence": "high"
 }

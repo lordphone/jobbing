@@ -1,17 +1,17 @@
 {
   "company": "Shutterstock (merging with Getty Images)",
   "tier": 5,
+  "checked": "2026-11-20",
   "status": "no_program_found",
-  "last_cycle_opened": null,
-  "last_cycle_basis": "no tracker history found",
-  "jobs_page": "https://shutterstock.wd1.myworkdayjobs.com/shutterstockcareers",
-  "jobs_spec": "wd:shutterstock/wd1/shutterstockcareers",
-  "jobs_spec_basis": "Shutterstock-named Workday tenant; jobs.py board gave no response but the CXS API directly returned the same 4 postings",
-  "evidence": "Workday CXS API read 2026-11-17: 4 postings (Dublin Director of Engineering, ANZ/Japan/Singapore sales); no US/Toronto/Vancouver engineering.",
-  "confidence": "high",
-  "checked": "2026-11-17",
   "postings": [],
   "dropped": [],
+  "last_cycle_opened": null,
+  "last_cycle_basis": "no tracker history of new-grad SWE postings (jobs.py history shutterstock|getty)",
   "excluded_reason": null,
-  "no_sponsorship": false
+  "no_sponsorship": false,
+  "jobs_page": "https://shutterstock.wd1.myworkdayjobs.com/shutterstockcareers",
+  "jobs_spec": "wd:shutterstock/wd1/shutterstockcareers",
+  "jobs_spec_basis": "Shutterstock-named Workday tenant; jobs.py board returned full coverage, 3 postings.",
+  "evidence": "jobs.py board 2026-11-20 (Coverage full): 3 postings (Dublin Director of Engineering, Singapore and Japan sales); no US, Toronto or Vancouver engineering, no entry-level roles.",
+  "confidence": "high"
 }

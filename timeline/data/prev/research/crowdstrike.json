@@ -21,10 +21,11 @@
  "last_cycle_basis": "tracker: Engineer 1 - Sensor - SSP (Toronto) first seen 2026-02-17; Engineer 1 New Grad - Agentic AI (Sunnyvale) 2026-06-11, closed; none Jul 2025-Jan 2026",
  "jobs_page": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers",
  "jobs_spec": "wd:crowdstrike/wd5/crowdstrikecareers",
- "evidence": "Workday full board (379) read 2026-11-16 via CXS in browser. Sensor Performance and Stability SWE (Redmond/Sunnyvale) still live, says 'hiring an entry-level engineer'. Other Engineer II roles need 3-5+ yrs or US citizenship/green card.",
+ "jobs_spec_basis": "jobs.py board returned no response (rate limit); CXS API read directly with curl",
+ "evidence": "Workday CXS searched 2026-11-17 (engineer 315, software 185, entry, graduate): Sensor Performance and Stability SWE (R29874) still live with Apply, says 'hiring an entry-level engineer'. Other roles are Engineer II/III security, Sr, Manager or interns.",
  "confidence": "high",
+ "checked": "2026-11-17",
  "dropped": [],
- "no_sponsorship": false,
  "excluded_reason": null,
- "checked": "2026-11-16"
+ "no_sponsorship": false
 }

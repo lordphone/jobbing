@@ -1,7 +1,7 @@
 {
  "company": "Epsilon",
  "tier": 5,
- "checked": "2026-11-17",
+ "checked": "2026-11-20",
  "status": "open",
  "postings": [
   {
@@ -15,19 +15,6 @@
    "live_verified": "api",
    "level": "new-grad title",
    "level_basis": "Description: 'participate in our New Grad Program'; $73,000",
-   "no_sponsorship": false
-  },
-  {
-   "title": "Big Data Engineer (listed 2026-09-09 as Software Engineer (Entry level, Data Practice))",
-   "url": "https://careers.publicisgroupe.com/jobs/166907",
-   "location": "Westminster, CO",
-   "opened": "2026-09-09",
-   "date_source": "earlier run first-party check; api shows reposted 2026-11-03 (same req id)",
-   "deadline": "2026-12-24",
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "unlabeled",
-   "level_basis": "Requires 1-3 years; BS; earlier title said Entry level; $73,500-$136,500",
    "no_sponsorship": false
   },
   {
@@ -57,13 +44,18 @@
    "no_sponsorship": false
   }
  ],
- "dropped": [],
+ "dropped": [
+  {
+   "url": "https://careers.publicisgroupe.com/jobs/166907",
+   "reason": "gone: Publicis Jibe API listing of all 3279 jobs on 2026-11-20 no longer includes req 166907"
+  }
+ ],
  "last_cycle_opened": "2025-08-22",
  "last_cycle_basis": "GitHub tracker first seen 2025-08-22",
  "excluded_reason": null,
  "no_sponsorship": false,
  "jobs_page": "https://careers.publicisgroupe.com/jobs?brand=Epsilon",
  "jobs_spec": null,
- "evidence": "Publicis Jibe API read 2026-11-17: four entry-level US SWE postings still live (174428, 166907, 174433, 180183), deadlines from posting text ('anticipates the application deadline'). Interns, Business Systems Analyst new-grad and Publisher Integration Engineer (2+ yrs ad tech) are not SWE; 174433 asks 2-3 yrs Java, borderline, kept from earlier run.",
+ "evidence": "Publicis Jibe API paged through all jobs 2026-11-20: 174428, 174433, 180183 still live; 166907 no longer listed. New Chicago Software Engineer 178132 requires 3+ years, not counted. Deadlines from posting text. 174433 asks 2-3 yrs Java, borderline, kept.",
  "confidence": "medium"
 }

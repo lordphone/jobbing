@@ -1,0 +1,55 @@
+% Sony Pictures Imageworks — Associate Software Engineer (Infrastructure: Web / APPS / API) — Greenhouse 8207482003, Vancouver
+\documentclass[11pt, letterpaper]{article}
+\input{../../shared/preamble}
+
+\begin{document}
+
+\header{Toronto, ON}
+
+\section{Education}
+\edu{Carnegie Mellon University}{M.S.\ in Software Engineering \ $|$ \ GPA: 4.0 / 4.0}{Expected May 2027}{}
+Selected Coursework: Foundations of Software Engineering, Software Refactoring, Distributed Systems\\[1pt]
+\edu{University of Wisconsin--Madison}{B.S.\ in Computer Science \& B.S.\ in Computer Engineering \ $|$ \ GPA: 3.72 / 4.0}{May 2024}{}
+Selected Coursework: Software Engineering, Operating Systems, Algorithms
+
+\section{Work Experience}
+\role{NewsBreak}{Software Engineering Intern}{May -- August 2026}{Mountain View, CA}
+\begin{itemize}
+  \item Shipped \href{https://apps.apple.com/app/id6762649287}{SportsBreak} to the App Store about 20 days into the internship as the team's primary iOS engineer and sole backend author; the app reached $\sim$6{,}000 installs and 1{,}119 peak daily active users. Got a later release through three trademark rejections, with guidance from legal, by cutting the hero World Cup feature.
+  \item Wrote the Python FastAPI / MongoDB backend from its first commit to 89 REST endpoints, with $\sim$1{,}450 offline tests gating every merge in CI (ruff, pyright, pytest on GitHub Actions); moved nine third-party integrations server-side so the app ships no API keys.
+  \item Shipped a manual segment-broadcast tool the team used live during the World Cup; its notifications beat other sports apps and arrived a minute before FOX broadcast the goal.
+  \item Designed server-driven UI over 27 widget types so a new feed surface ships without an App Store release, and unknown widget kinds are dropped instead of failing the page.
+  \item Introduced the team's Jira backlog unprompted, wrote 34 contract-first API specs and $\sim$10{,}000 lines of engineering docs, and onboarded the team's second engineer end to end.
+  \item Diagnosed a 5-day silent outage in a Kubernetes CronJob: a stuck image pull kept the Job active, so its no-overlap policy skipped every later run; fixed the mechanism with paired job and scheduler deadlines.
+\end{itemize}
+
+\vspace{1pt}
+\role{Haddee Education}{Engineering Lead}{June -- September 2025}{San Diego, CA}
+\begin{itemize}
+  \item Led an 8-intern team through Agile sprints to take a React, Next.js, FastAPI, and Supabase web app from 0$\to$1 on GCP App Engine; broke down user stories, led PR reviews, and mentored interns on Git workflows, testing protocols, and scalable code practices.
+  \item Designed the database schemas and REST APIs for LangChain LLM features (resume parsing, improvement suggestions, and AI job matching), and built and reviewed the API structure.
+\end{itemize}
+
+\vspace{1pt}
+\role{ZenAI --- MiraclePlus (Formerly YC China) F23}{Full Stack Developer}{September -- December 2023}{Beijing, China}
+\begin{itemize}
+  \item Built a VC-backed startup's LLM mock-interview web app from 0$\to$1 as the sole engineer in React, Next.js, Supabase, and PostgreSQL; owned authentication, session state, and database interactions.
+  \item Worked with recruiters so scoring categories matched real hiring, and iterated the AI scoring and UI from user-testing sessions until three 200--500-person companies signed contracts.
+\end{itemize}
+
+\section{Skills}
+\begin{tabularx}{\textwidth}{@{}l @{\hspace{7pt}} >{\raggedright\arraybackslash}X@{}}
+  \textbf{Languages} & Python, TypeScript, JavaScript, SQL, Go, Java, C \\[1pt]
+  \textbf{Web \& Backend} & FastAPI, React, Next.js, REST APIs, PostgreSQL, MongoDB, Supabase \\[1pt]
+  \textbf{Infra \& Tools} & Linux, Git, Docker, Kubernetes (EKS), CI/CD, GitHub Actions, Jira, Claude Code / AI coding tools, LLM tool calling / agents \\[1pt]
+  \textbf{Certifications} & AWS Certified Solutions Architect -- Associate, AWS Certified Cloud Practitioner \\
+\end{tabularx}
+
+\section{Projects}
+\begin{itemize}
+  \item \textbf{\href{https://github.com/lordphone/jobbing}{jobbing}:} Built a job-search system with Claude Code agent skills and Python scripts that tracks 2027 new-grad hiring at $\sim$1{,}900 companies; a validator checks every agent's output and sends failures back for a rerun.
+  \item \textbf{\href{https://github.com/lordphone/my-av}{my-av}:} Trained a PyTorch CNN-GRU that predicts steering angle and speed from 20-frame (1s) video on 33 hours of Comma2k19, on local CUDA and GCP Vertex AI.
+  \item \textbf{codingplans:} Building a site that rates LLM coding plans; bought Z.AI, MiniMax, and Kimi plans and tested KV caching, long context, and needle-in-a-haystack to show which providers cut caching or quantized models.
+\end{itemize}
+
+\end{document}

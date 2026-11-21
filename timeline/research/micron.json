@@ -4,6 +4,19 @@
   "status": "open",
   "postings": [
     {
+      "title": "New College Grad - Software Engineer",
+      "url": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/New-College-Grad---Software-Engineer_JR109692",
+      "location": "Boise, ID",
+      "opened": "2026-11-17",
+      "date_source": "workday startDate",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "new-grad title",
+      "level_basis": "New College Grad title; requires bachelor's or master's in CS, data structures, OOP (C#/Python), SQL; no years asked; enterprise apps, APIs, GenAI",
+      "no_sponsorship": false
+    },
+    {
       "title": "New College Grad - Computer Engineer, Central Engineering",
       "url": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/New-College-Grad---Computer-Engineer--Central-Engineering_JR115116-1",
       "location": "Boise, ID",
@@ -30,6 +43,19 @@
       "no_sponsorship": false
     },
     {
+      "title": "New College Grad - AI Innovation Research Engineer",
+      "url": "https://micron.wd1.myworkdayjobs.com/External/job/San-Jose-CA/New-College-Grad---AI-Innovation-Research-Engineer_JR108594",
+      "location": "San Jose, CA",
+      "opened": "2026-11-19",
+      "date_source": "workday startDate",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "new-grad title",
+      "level_basis": "New College Grad title; 'Recent Master's or PhD' in CS/AI/ML, Python, GenAI/LLM agents proof-of-concept builds; open to MS; $113,000+",
+      "no_sponsorship": false
+    },
+    {
       "title": "Software Development Engineer",
       "url": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Software-Development-Engineer_JR114339",
       "location": "Boise, ID",
@@ -43,20 +69,15 @@
       "no_sponsorship": false
     }
   ],
-  "dropped": [
-    {
-      "url": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/New-College-Grad---Software-Engineer_JR109692",
-      "reason": "gone: Workday cxs detail has no posting (taken down) and it is not on the board"
-    }
-  ],
+  "dropped": [],
   "last_cycle_opened": "2025-11-01",
   "last_cycle_basis": "tracker first seen: New College Grad - IT Software Engineer (Boise, ID), 2025-11-01; NCG Software Development Engineer first seen 2026-03-23",
   "jobs_page": "https://micron.wd1.myworkdayjobs.com/External",
   "jobs_spec": "wd:micron/wd1/External",
   "jobs_spec_basis": "careers page Apply links go to micron.wd1 External board; confirmed again",
-  "evidence": "Workday cxs searched 2026-11-17 (python urllib got 429, used curl). Open: NCG Computer Engineer (Central Eng), new NCG Data Scientist (Nov 10), SDE. IT Software Engineer asks 3-5+ yrs; Full Stack AI Engineer 5+ yrs; other NCG roles are hardware/process.",
+  "evidence": "Micron Workday cxs searched via in-page fetch 2026-11-20 (software, college grad all 67, entry level, data scientist, ML, developer). NCG Software Engineer (Boise, JR109692) is live again (startDate 2026-11-17), plus new NCG AI Innovation Research Engineer (San Jose), NCG Computer Engineer, NCG Data Scientist, SDE all live. Other NCG roles are hardware/process.",
   "confidence": "medium",
-  "checked": "2026-11-17",
+  "checked": "2026-11-20",
   "no_sponsorship": false,
   "excluded_reason": null
 }

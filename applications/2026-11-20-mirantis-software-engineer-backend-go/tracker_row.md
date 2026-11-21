@@ -1,0 +1,1 @@
+| 2026-11-20 | Mirantis | Software Engineer, Backend (Go) | https://jobs.smartrecruiters.com/Mirantis/744000162186029 | draft | — | 2026-11-20-mirantis-software-engineer-backend-go | Backend Engineer Intern | SmartRecruiters 744000162186029; Raleigh NC / Remote US; k0rdent AI; must have US work authorization; no Go work in inventory |

@@ -1,21 +1,8 @@
 {
  "company": "Fidelity Investments",
  "tier": 5,
- "checked": "2026-11-16",
+ "checked": "2026-11-17",
  "postings": [
-  {
-   "title": "January 2027 - Leap Software Engineer",
-   "url": "https://fmr.wd1.myworkdayjobs.com/targeted/job/Westlake-TX/January-2027---Leap-Software-Engineer_2133859",
-   "location": "Westlake, TX; Boston, MA; Durham, NC; Merrimack, NH",
-   "opened": "2026-09-26",
-   "date_source": "workday startDate (earlier recorded run)",
-   "deadline": null,
-   "grad_window": "Bachelor's earned or on track by the 2027 start date",
-   "live_verified": "api",
-   "level": "new-grad title",
-   "level_basis": null,
-   "no_sponsorship": true
-  },
   {
    "title": "April 2027 - Leap Software Engineer",
    "url": "https://fmr.wd1.myworkdayjobs.com/targeted/job/Westlake-TX/April-2027---Leap-Software-Engineer_2133870",
@@ -54,9 +41,27 @@
    "level": "new-grad title",
    "level_basis": null,
    "no_sponsorship": true
+  },
+  {
+   "title": "Full Stack Engineer (backend API, AWS)",
+   "url": "https://fmr.wd1.myworkdayjobs.com/targeted/job/Durham-NC/Full-Stack-Engineer--backend-API--AWS-_2137360",
+   "location": "Durham, NC",
+   "opened": "2026-11-13",
+   "date_source": "workday startDate",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "api",
+   "level": "unlabeled",
+   "level_basis": "requires 1 plus years programming experience; no senior or lead duties; foundational CS fundamentals",
+   "no_sponsorship": true
   }
  ],
- "dropped": [],
+ "dropped": [
+  {
+   "url": "https://fmr.wd1.myworkdayjobs.com/targeted/job/Westlake-TX/January-2027---Leap-Software-Engineer_2133859",
+   "reason": "gone: Workday API returns 403 permission denied for the req and it is not on the full board listing (2026-11-17)"
+  }
+ ],
  "last_cycle_opened": "2025-08-27",
  "last_cycle_basis": "tracker history: 2026 Undergraduate LEAP Software Engineer (Westlake TX/Merrimack NH) first seen 2025-08-27",
  "excluded_reason": null,
@@ -64,7 +69,7 @@
  "jobs_page": "https://fmr.wd1.myworkdayjobs.com/targeted",
  "jobs_spec": "wd:fmr/wd1/targeted",
  "status": "open",
- "evidence": "Workday board (164, full) read 2026-11-16: Jan, Apr, Jul, Oct 2027 Leap Software Engineer live (canApply true, Westlake/Boston/Durham/Merrimack), each says no immigration sponsorship. 2026 Leap Jersey City is a last-cycle leftover. Galway/Dublin roles are Ireland.",
+ "evidence": "Workday board (158, full) read 2026-11-17 via the site's own API: Apr, Jul, Oct 2027 Leap Software Engineer live (canApply true, Westlake/Boston/Durham/Merrimack), no sponsorship. Jan 2027 Leap req now gone (403, off board). New Full Stack Engineer (Go, Durham, 1+ yrs) counted. Software Engineer Python (2-4 yrs) and Platform Engineer (2+ yrs Go) left out. 2026 Leap Jersey City is last-cycle leftover.",
  "confidence": "high",
  "jobs_spec_basis": "board unflagged; saved wd:fmr/wd1/targeted lists the Leap postings"
 }

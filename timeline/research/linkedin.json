@@ -1,7 +1,7 @@
 {
   "company": "LinkedIn",
   "tier": 2,
-  "checked": "2026-11-17",
+  "checked": "2026-11-20",
   "status": "open",
   "postings": [
     {
@@ -16,12 +16,25 @@
       "level": "unlabeled",
       "level_basis": "basic qualifications 1+ years; preferred 2+ yrs; $120,000 - $195,000",
       "no_sponsorship": false
+    },
+    {
+      "title": "Software Engineer, Systems and Infrastructure",
+      "url": "https://jobs.smartrecruiters.com/LinkedIn3/744000162178160",
+      "location": "Bellevue, WA",
+      "opened": "2026-11-17",
+      "date_source": "smartrecruiters releasedDate",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "basic qualifications 1+ years; preferred 2+ yrs; $120,000 - $195,000",
+      "no_sponsorship": false
     }
   ],
   "dropped": [
     {
       "url": "https://jobs.smartrecruiters.com/LinkedIn3/744000158161003",
-      "reason": "gone: SmartRecruiters API active=false, detail says CLOSED"
+      "reason": "reposted: https://jobs.smartrecruiters.com/LinkedIn3/744000162178160 (old id now resolves to the Bellevue posting released 2026-11-17)"
     }
   ],
   "last_cycle_opened": "2025-09-02",
@@ -30,6 +43,6 @@
   "no_sponsorship": false,
   "jobs_page": "https://linkedin.com/jobs",
   "jobs_spec": "sr:LinkedIn3",
-  "evidence": "sr:LinkedIn3 full board (203) read 2026-11-17: no new-grad SWE title. Mountain View SWE Systems and Infrastructure live via API (1+ yrs basic, 120-195K), reposted 2026-11-12, opened date kept. Other engineer roles are senior or India.",
+  "evidence": "sr:LinkedIn3 full board (210) read 2026-11-20: no new-grad SWE title. Two SWE Systems and Infrastructure postings live via API (Mountain View, Bellevue; 1+ yrs basic, 120-195K); MV opened date kept, Bellevue new 2026-11-17. Other engineer roles are senior or India.",
   "confidence": "medium"
 }

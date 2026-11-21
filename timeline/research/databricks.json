@@ -1,44 +1,26 @@
 {
- "company": "Databricks",
- "tier": 1,
- "status": "open",
- "postings": [
-  {
-   "title": "Software Engineer - New Grad (2027 Start)",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=6865698002",
-   "location": "Bellevue, WA; Mountain View, CA; San Francisco, CA; Vancouver, Canada",
-   "opened": "on or before 2026-10-26",
-   "date_source": "tracker first seen 2026-10-26 (greenhouse first_published 2023-08-04 is a reused req)",
-   "deadline": null,
-   "grad_window": "Fall 2026 - Spring 2027",
-   "live_verified": "api",
-   "level": "new-grad title",
-   "level_basis": "New Grad title; 'You will graduate in fall 2026 or spring 2027'",
-   "no_sponsorship": false
-  },
-  {
-   "title": "Software Engineer - New Grad, Distributed Data Systems (2027 Start)",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=6865704002",
-   "location": "Bellevue, WA; Mountain View, CA",
-   "opened": "on or before 2026-10-26",
-   "date_source": "tracker first seen 2026-10-26 (greenhouse first_published 2023-08-04 is a reused req)",
-   "deadline": null,
-   "grad_window": "Fall 2026 - Spring 2027",
-   "live_verified": "api",
-   "level": "new-grad title",
-   "level_basis": "New Grad title; 'You will graduate in Fall 2026 or Spring 2027'",
-   "no_sponsorship": false
-  }
- ],
- "dropped": [],
- "last_cycle_opened": "2025-08-08",
- "last_cycle_basis": "jobs.py history: New Grad 2026: Software Engineer first seen 2025-08-08 (Bellevue, Mountain View, San Francisco)",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://job-boards.greenhouse.io/databricks",
- "jobs_spec": "gh:databricks",
- "evidence": "gh:databricks full board (901) re-read 2026-11-17; both US/Vancouver Software Engineer New Grad (2027 Start) postings live via API. Req ids reused from 2023 so first_published is old; tracker first seen 2026-10-26. Infrastructure (3+ yrs) and Web Products (4+ yrs) not entry-level; London/EU new-grad roles non-US.",
- "confidence": "high",
- "checked": "2026-11-17",
- "jobs_spec_basis": "saved board confirmed; careers page Apply links go to gh:databricks"
+  "company": "Databricks",
+  "tier": 1,
+  "status": "closed",
+  "postings": [],
+  "dropped": [
+    {
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=6865698002",
+      "reason": "gone: gh API 404 and the careers page redirects to the open-positions list (browser 2026-11-20)"
+    },
+    {
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=6865704002",
+      "reason": "gone: gh API 404, not in the 898-job board, careers page redirects to the open-positions list"
+    }
+  ],
+  "last_cycle_opened": "2025-08-08",
+  "last_cycle_basis": "jobs.py history: New Grad 2026: Software Engineer first seen 2025-08-08 (Bellevue, Mountain View, San Francisco)",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://job-boards.greenhouse.io/databricks",
+  "jobs_spec": "gh:databricks",
+  "evidence": "gh:databricks full board (898) read 2026-11-20: the US/Vancouver Software Engineer New Grad (2027 Start) reqs 6865698002 and 6865704002 seen live 2026-11-17 are gone (API 404, careers page redirects to list). Only EU new-grad SWE (Aarhus, Amsterdam, Berlin, London) and US Product Design New Grad remain; Infrastructure and Web Products SWE need 3+ yrs.",
+  "confidence": "high",
+  "checked": "2026-11-20",
+  "jobs_spec_basis": "saved board confirmed; careers page job links are Greenhouse gh_jid"
 }

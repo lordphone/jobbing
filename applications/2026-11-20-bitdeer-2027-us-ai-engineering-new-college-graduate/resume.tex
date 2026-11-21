@@ -1,0 +1,60 @@
+% Bitdeer — 2027 US AI Engineering – New College Graduate (Breezy 826249d5dbdc)
+\documentclass[11pt, letterpaper]{article}
+\input{../../shared/preamble}
+
+\begin{document}
+
+\header{Mountain View, CA}
+
+\section{Education}
+\edu{Carnegie Mellon University}{M.S.\ in Software Engineering \ $|$ \ GPA: 4.0 / 4.0}{Expected May 2027}{}
+Selected Coursework: Distributed Systems, Large Language Model Systems, Machine Learning\\[1pt]
+\edu{University of Wisconsin--Madison}{B.S.\ in Computer Science \& B.S.\ in Computer Engineering \ $|$ \ GPA: 3.72 / 4.0}{May 2024}{}
+Selected Coursework: Operating Systems, Large Language Models in Practice, Algorithms
+
+\section{Work Experience}
+\role{NewsBreak}{AI Engineer Intern}{May -- August 2026}{Mountain View, CA}
+\begin{itemize}
+  \item Built a personalized breaking-news pipeline as a Kubernetes CronJob ($\sim$1{,}200 LLM calls/day) that embeds each article with bge, LLM-scores it, and runs an LLM same-story check; ran it in shadow mode on production traffic for 11 days before launch, cutting filler alerts from 34\% to 4\%.
+  \item Designed an LLM search API with fixed RAG retrieval on the first question and a bounded tool-calling agent on follow-ups ($\le$3 hops, 5 tools), streamed over SSE with server-resolved citations.
+  \item Diagnosed a 65\% failure rate in another team's LLM pipeline, via Langfuse traces, as an unbounded reasoning loop hitting a 16{,}384-token ceiling; sized a 2{,}048-token cap against p95 output of 1{,}197 tokens.
+  \item Stood up the backend on production AWS EKS on day 3 with Helm and Jenkins, autoscaling 2--4 pods at 70\% CPU with 7 CronJobs, and set up Prometheus metrics and Grafana dashboards.
+  \item As \href{https://apps.apple.com/app/id6762649287}{SportsBreak}'s sole backend author, built the FastAPI and MongoDB service from its first commit to 89 REST endpoints, with $\sim$1{,}450 offline tests gating every merge in CI; the app reached $\sim$6{,}000 installs.
+  \item Traced a 5-day silent outage of a scheduled push job to a stuck image pull that kept the job active and blocked every later run, and fixed it with paired job and scheduler deadlines.
+\end{itemize}
+
+\vspace{1pt}
+\role{Haddee Education}{Engineering Lead}{June -- September 2025}{San Diego, CA}
+\begin{itemize}
+  \item Led an 8-intern team through Agile sprints to take a React, Next.js, FastAPI, and Supabase web app from 0$\to$1 and ship it on GCP App Engine.
+  \item Designed database schemas and REST APIs for LangChain LLM features, including resume parsing, improvement suggestions, and AI job matching.
+\end{itemize}
+
+\vspace{1pt}
+\role{ZenAI --- MiraclePlus (Formerly YC China) F23}{Full Stack Developer}{September -- December 2023}{Beijing, China}
+\begin{itemize}
+  \item Engineered a VC-backed startup's LLM mock-interview web app from 0$\to$1 as the sole engineer in React, Next.js, Supabase, and PostgreSQL; owned authentication, session state, and database interactions.
+\end{itemize}
+
+\section{Research Experience}
+\role{Control \& Learning Group --- Carnegie Mellon University}{Graduate Researcher $|$ Advisor: Prof.\ Yorie Nakahira}{February -- June 2026}{}
+\begin{itemize}
+  \item Mapped natural-language instructions to formal safety specs with multi-turn LLMs and implemented Bayesian estimators for real-time road-friction adaptation.
+\end{itemize}
+
+\section{Skills}
+\begin{tabularx}{\textwidth}{@{}l @{\hspace{7pt}} >{\raggedright\arraybackslash}X@{}}
+  \textbf{Languages} & Python, Go, C, Java, SQL, TypeScript \\[1pt]
+  \textbf{Cloud Native} & Kubernetes (EKS), Helm, Docker, Terraform, Prometheus, Grafana, ArgoCD, Jenkins \\[1pt]
+  \textbf{AI \& Agents} & LLM tool calling / agents, RAG, MCP, Langfuse, PyTorch, CUDA, GCP Vertex AI \\[1pt]
+  \textbf{Backend \& Data} & FastAPI, REST APIs, Server-Sent Events (SSE), PostgreSQL, MongoDB, Redis Streams \\[1pt]
+  \textbf{Certifications} & AWS Certified Solutions Architect -- Associate, AWS Certified Cloud Practitioner \\
+\end{tabularx}
+
+\section{Projects}
+\begin{itemize}
+  \item \textbf{\href{https://github.com/lordphone/my-av}{my-av}:} Built a PyTorch CNN-GRU that predicts steering angle and speed from 20-frame (1\,s) video; processed 33 hours of Comma2k19 footage, trained on local CUDA and GCP Vertex AI, and ran streaming inference.
+  \item \textbf{\href{https://github.com/lordphone/jobbing}{jobbing}:} Automated my job search with Claude Code skills and Python scripts: Sonnet sub-agents track new-grad hiring at $\sim$1{,}900 companies, and a validator sends failed research back for a rerun.
+\end{itemize}
+
+\end{document}

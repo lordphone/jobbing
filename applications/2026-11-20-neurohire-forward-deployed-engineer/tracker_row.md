@@ -1,0 +1,1 @@
+| 2026-11-20 | neurohire.ai | Forward Deployed Engineer | https://apply.workable.com/neurohire-dot-a-i/j/59974A3466/ | draft | — | 2026-11-20-neurohire-forward-deployed-engineer | Software Engineering Intern | Workable 59974A3466; Remote US; Master's required, 0–1 yr |

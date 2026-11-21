@@ -1,21 +1,21 @@
 {
-  "company": "Mutual of Omaha",
-  "tier": 5,
-  "checked": "2026-11-16",
-  "status": "closed",
-  "postings": [],
-  "dropped": [
-    {
-      "url": "https://www.mutualofomaha.com/careers/jobs/detail/505274",
-      "reason": "gone: 2026-11-11 page says \"That job doesn't exist\" and it is absent from the search list"
-    }
-  ],
-  "last_cycle_opened": null,
-  "last_cycle_basis": "",
-  "excluded_reason": null,
-  "no_sponsorship": true,
-  "jobs_page": "https://www.mutualofomaha.com/careers/jobs/search",
-  "jobs_spec": null,
-  "evidence": "Search pages 1-6 read 2026-11-16 (74 jobs). Engineer I/II 505274 not listed. Full Stack Engineer 505401 needs 7+ yrs, 505396 needs 5+, 505394/505395/505387 and Java Engineer 505356 need 4-7+ yrs; AWS platform roles need 5-8+ yrs. All say no sponsorship. No entry SWE open.",
-  "confidence": "medium"
+ "company": "Mutual of Omaha",
+ "tier": 5,
+ "checked": "2026-11-17",
+ "postings": [],
+ "dropped": [
+  {
+   "url": "https://www.mutualofomaha.com/careers/jobs/detail/505274",
+   "reason": "gone: 2026-11-11 page says \"That job doesn't exist\" and it is absent from the search list"
+  }
+ ],
+ "last_cycle_opened": null,
+ "last_cycle_basis": "",
+ "excluded_reason": null,
+ "no_sponsorship": true,
+ "status": "closed",
+ "jobs_page": "https://www.mutualofomaha.com/careers/jobs/search",
+ "jobs_spec": null,
+ "evidence": "Search pages 1-7 read over HTTP 2026-11-17. Engineer I/II 505274 still gone. Full Stack Engineers need 4-7+ yrs, AWS platform roles 5-8+ yrs. Financial Data Products Developer 505228 is a BI/data role for an experienced hire, not SWE. All say no sponsorship. No entry SWE open.",
+ "confidence": "medium"
 }

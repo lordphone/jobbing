@@ -1,7 +1,7 @@
 {
  "company": "HPE",
  "tier": 5,
- "checked": "2026-11-17",
+ "checked": "2026-11-20",
  "status": "open",
  "postings": [
   {
@@ -70,26 +70,45 @@
    "no_sponsorship": false
   },
   {
-   "title": "AI Automation Engineer Graduate",
-   "url": "https://hpe.wd5.myworkdayjobs.com/acjobsite/job/Spring-Texas-United-States-of-America/AI-Automation-Engineer-Graduate_1213068",
-   "location": "Spring, TX",
-   "opened": "2026-11-17",
-   "date_source": "workday postedOn (Posted Today)",
+   "title": "Systems / Software Engineer I Graduate",
+   "url": "https://hpe.wd5.myworkdayjobs.com/acjobsite/job/Sunnyvale-California-United-States-of-America/Systems---Software-Engineer-I-Graduate_1214972",
+   "location": "Sunnyvale, CA",
+   "opened": "2026-11-19",
+   "date_source": "workday startDate",
    "deadline": null,
    "grad_window": null,
    "live_verified": "api",
    "level": "new-grad title",
-   "level_basis": "Graduate in title; HPE graduate-program posting",
+   "level_basis": "Graduate in title; Engineer I",
+   "no_sponsorship": false
+  },
+  {
+   "title": "Linux Software engineer",
+   "url": "https://hpe.wd5.myworkdayjobs.com/acjobsite/job/Roseville-California-United-States-of-America/Linux-Software-engineer_1217876",
+   "location": "Roseville, CA",
+   "opened": "2026-11-18",
+   "date_source": "workday startDate",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "api",
+   "level": "new-grad title",
+   "level_basis": "'seeking a motivated new college graduate'; 'Recent graduate or candidate graduating soon'",
    "no_sponsorship": false
   }
  ],
- "dropped": [],
+ "dropped": [
+  {
+   "url": "https://hpe.wd5.myworkdayjobs.com/acjobsite/job/Spring-Texas-United-States-of-America/AI-Automation-Engineer-Graduate_1213068",
+   "reason": "gone: jobs.py detail says CLOSED (Workday canApply=false)"
+  }
+ ],
  "last_cycle_opened": "2025-08-15",
  "last_cycle_basis": "tracker last-cycle first seen 2025-08-15 (Systems/Software Engineer I, Spring/San Jose)",
  "excluded_reason": null,
  "no_sponsorship": false,
  "jobs_page": "https://hpe.wd5.myworkdayjobs.com/acjobsite",
  "jobs_spec": "wd:hpe/wd5/acjobsite",
- "evidence": "Workday acjobsite searched 2026-11-17 via in-page API (software, graduate, engineer I, new grad, early career, associate, developer, machine learning; 760 unique) and 5 kept postings re-read live (0-2 yrs, canApply true); added AI Automation Engineer Graduate (Spring TX, posted 2026-11-17). Not counted: OEM Systems SWE I (2-4 yrs), test, hardware, consulting, finance graduates.",
- "confidence": "high"
+ "evidence": "Workday acjobsite re-read 2026-11-20 (board 760, plus detail checks on each URL). Kept Software/Cloud Engineer Graduate, Aguadilla grad roles and Systems/Software Engineer I (live, canApply). Added Systems / Software Engineer I Graduate (Sunnyvale, 11-19) and Linux Software engineer (Roseville, new college grad). AI Automation Engineer Graduate now CLOSED. Not counted: Cloud Developer 5-10 yrs, Storage SWE 4-6 yrs, customer/finance graduates.",
+ "confidence": "high",
+ "jobs_spec_basis": "saved board confirmed; wd:hpe/wd5/acjobsite"
 }

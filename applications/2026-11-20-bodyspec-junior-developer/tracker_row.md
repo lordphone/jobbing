@@ -1,0 +1,1 @@
+| 2026-11-20 | BodySpec | Junior Developer | https://bodyspec.applytojob.com/apply/YsrsS9yEg7/Junior-Developer | draft | — | 2026-11-20-bodyspec-junior-developer | Software Engineering Intern | JazzHR; Austin in person 5 days; support-heavy junior SWE with weekend rotation; $62K base (up to $70.2K cash); form asks SAT/ACT score |

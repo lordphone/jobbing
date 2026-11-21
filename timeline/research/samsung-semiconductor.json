@@ -1,27 +1,13 @@
 {
   "company": "Samsung Semiconductor",
   "tier": 5,
-  "checked": "2026-11-17",
-  "status": "open",
-  "postings": [
-    {
-      "title": "Engineer I, Data Engineering",
-      "url": "https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/6625-Excellence-Way-Plano-TX-USA/Engineer-I--Data-Engineering_R121061",
-      "location": "Plano, TX",
-      "opened": "on or before 2026-09-30",
-      "date_source": "workday startDate (postedOn 30+ days ago)",
-      "deadline": "2026-11-19",
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "unlabeled",
-      "level_basis": "Title level 'Engineer I'; posting says 'Applicants must have 3 years of experience' in Python/ETL (kept as counted by earlier run, entry level by title)",
-      "no_sponsorship": true
-    }
-  ],
+  "checked": "2026-11-20",
+  "status": "closed",
+  "postings": [],
   "dropped": [
     {
-      "url": "https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/12100-Samsung-Blvd-Austin-TX-USA/EHS-Software-Engineer_R122175",
-      "reason": "gone: jobs.py detail says CLOSED (Workday permission denied, req taken down) and it no longer appears in a software search"
+      "url": "https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/6625-Excellence-Way-Plano-TX-USA/Engineer-I--Data-Engineering_R121061",
+      "reason": "gone: jobs.py detail says CLOSED (canApply false, endDate 2026-11-19) and it is absent from the full board listing"
     }
   ],
   "last_cycle_opened": null,
@@ -30,6 +16,7 @@
   "no_sponsorship": false,
   "jobs_page": "https://sec.wd3.myworkdayjobs.com/Samsung_Careers",
   "jobs_spec": "wd:sec/wd3/Samsung_Careers",
-  "evidence": "Workday read 2026-11-17 (script rate-limited, used cxs search 'software' and detail). Engineer I Data Engineering (Plano, ends 2026-11-19, no sponsorship, 3-yr ask kept as earlier counted) still live. EHS Software Engineer (Austin) now taken down. ML Software Engineer II needs 4 yrs and mentors, not counted.",
-  "confidence": "medium"
+  "evidence": "wd:sec/wd3/Samsung_Careers full board (616) read 2026-11-20. Engineer I, Data Engineering (Plano) now CLOSED per jobs.py detail (ended 2026-11-19). SEED 2027 New Grad program (Taylor) targets EE/ME/Chem fab roles, not SWE. Remaining engineer roles are fab/process or need 2-8+ yrs. Status changed from open.",
+  "confidence": "high",
+  "jobs_spec_basis": "board read in full, 616 postings"
 }

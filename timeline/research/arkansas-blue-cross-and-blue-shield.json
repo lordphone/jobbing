@@ -1,7 +1,7 @@
 {
  "company": "Arkansas Blue Cross and Blue Shield",
  "tier": 5,
- "checked": "2026-11-17",
+ "checked": "2026-11-20",
  "status": "not_yet",
  "postings": [],
  "dropped": [],
@@ -10,7 +10,8 @@
  "excluded_reason": null,
  "no_sponsorship": false,
  "jobs_page": "https://arkbluecross.wd1.myworkdayjobs.com/ABCBS_External_Careers",
- "jobs_spec": "wd:arkbluecross/wd1/abcbs_external_careers",
- "evidence": "Workday board (19) read 2026-11-17 via CXS: no developer or software roles, only analysts and non-tech. Developer Associate (first seen 2026-05-14) is gone. Company has had an entry developer role; none live now.",
- "confidence": "medium"
+ "jobs_spec": "wd:arkbluecross/wd1/ABCBS_External_Careers",
+ "evidence": "Workday ABCBS_External_Careers full board (20) read 2026-11-20: no developer or software roles, only analysts, clinical and retail. Developer Associate (seen 2026-05-14) gone. Company has had an entry developer role.",
+ "confidence": "medium",
+ "jobs_spec_basis": "Saved spec had lowercase site name that failed; cased ABCBS_External_Careers returns the board"
 }

@@ -1,0 +1,56 @@
+% Twitch — Software Engineer I, Commerce (Memberships), Seattle or San Francisco — Greenhouse 8949388002 (TW9323)
+\documentclass[11pt, letterpaper]{article}
+\input{../../shared/preamble}
+
+\begin{document}
+
+\header{Mountain View, CA}
+
+\section{Education}
+\edu{Carnegie Mellon University}{M.S.\ in Software Engineering \ $|$ \ GPA: 4.0 / 4.0}{Expected May 2027}{}
+Selected Coursework: Distributed Systems, Foundations of Software Engineering, Software Refactoring\\[1pt]
+\edu{University of Wisconsin--Madison}{B.S.\ in Computer Science \& B.S.\ in Computer Engineering \ $|$ \ GPA: 3.72 / 4.0}{May 2024}{}
+Selected Coursework: Mobile Computing Laboratory, Algorithms, Data Structure \& Programming III
+
+\section{Work Experience}
+\role{NewsBreak}{Full-Stack Engineer Intern}{May -- August 2026}{Mountain View, CA}
+\begin{itemize}
+  \item Shipped the \href{https://apps.apple.com/app/id6762649287}{SportsBreak} consumer app to the App Store about 20 days into the internship as the team's primary iOS engineer (SwiftUI) and sole backend author; it reached $\sim$6{,}000 installs and 1{,}119 peak daily active users, and I onboarded the team's second engineer.
+  \item Shipped a personalized morning digest that reached 5{,}026 users ($\sim$81\% of the user base), plus ActivityKit Live Activities and a scoreboard widget shared between the app and its widget extension.
+  \item Added a Stripe web-checkout path to \href{https://apps.apple.com/app/id6758861738}{DramaBreak}, with a signature-verified webhook as the only trusted fulfillment signal, idempotent processing, and promo-code redemption with an atomic use limit.
+  \item Built the Python FastAPI and MongoDB backend from its first commit to 89 REST endpoints on AWS EKS, with $\sim$1{,}450 offline tests gating every merge in CI, and cut the World feed from 25--30 client requests to one backend call with a 3-second budget per source.
+  \item Built server-driven UI over 27 widget types so a new catalog surface ships without an App Store release, and shipped Firebase auth (Google, Apple, email) with guest sessions upgraded in place.
+  \item Diagnosed a 5-day silent Live Activity CronJob outage, where a Job stuck on a bad image pull made Forbid concurrency skip every later run, and fixed it with paired job and scheduler deadlines.
+\end{itemize}
+
+\vspace{1pt}
+\role{Haddee Education}{Engineering Lead}{June -- September 2025}{San Diego, CA}
+\begin{itemize}
+  \item Led an 8-intern team through Agile sprints to take a React, Next.js, FastAPI, and Supabase web app from 0$\to$1 and ship it on GCP App Engine.
+  \item Designed the database schemas and REST APIs for LangChain LLM features, including resume parsing, improvement suggestions, and AI job matching.
+  \item Broke down user stories, led PR reviews, and mentored interns on Git workflows, testing protocols, and scalable code practices.
+\end{itemize}
+
+\vspace{1pt}
+\role{ZenAI --- MiraclePlus (Formerly YC China) F23}{Full Stack Developer}{September -- December 2023}{Beijing, China}
+\begin{itemize}
+  \item Engineered a VC-backed startup's LLM mock-interview web app from 0$\to$1 as the sole engineer in React, Next.js, Supabase, and PostgreSQL; owned authentication, session state, and database interactions.
+  \item Iterated AI scoring and UI from user testing, worked with recruiters so scoring matched real hiring, and demoed the product until three 200--500-person companies signed contracts.
+\end{itemize}
+
+\section{Skills}
+\begin{tabularx}{\textwidth}{@{}l @{\hspace{7pt}} >{\raggedright\arraybackslash}X@{}}
+  \textbf{Languages} & Go, TypeScript, Swift, Python, JavaScript, Java, SQL \\[1pt]
+  \textbf{Frameworks} & React, Next.js, SwiftUI, ActivityKit, WidgetKit, FastAPI, Stripe, Firebase \\[1pt]
+  \textbf{Cloud \& Data} & AWS, Kubernetes (EKS), Docker, GitHub Actions, MongoDB, PostgreSQL, Supabase \\[1pt]
+  \textbf{Tools} & Xcode, Amplitude, pytest, Git, Jira, Claude Code / AI coding tools \\[1pt]
+  \textbf{Certifications} & AWS Certified Solutions Architect -- Associate, AWS Certified Cloud Practitioner \\
+\end{tabularx}
+
+\section{Projects}
+\begin{itemize}
+  \item \textbf{\href{https://github.com/lordphone/jobbing}{jobbing}:} Automated my job search with Claude Code skills and Python scripts: Sonnet sub-agents track new-grad hiring at $\sim$1{,}900 companies, and a validator sends failed research back for a rerun.
+  \item \textbf{codingplans:} Building a site that rates LLM coding plans; ran KV-cache, long-context, and needle-in-a-haystack tests on plans I bought out of pocket from Z.AI, MiniMax, and Kimi to show which providers weakened caching or heavily quantized their models.
+\end{itemize}
+
+\end{document}

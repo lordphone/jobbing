@@ -1,10 +1,22 @@
 {
  "company": "Parsons Corporation",
  "tier": 5,
- "checked": "2026-11-16",
+ "checked": "2026-11-17",
  "status": "open",
  "postings": [
-  {"title": "Applied AI Engineer", "url": "https://parsons.wd5.myworkdayjobs.com/search/job/US---CO-Westminster/Applied-AI-Engineer_R187096", "location": "Westminster, CO", "opened": "2026-10-12", "date_source": "page text", "deadline": null, "grad_window": null, "live_verified": "api", "level": "unlabeled", "level_basis": "requires 2+ years Python, bachelor's degree; no clearance listed; $74,800 - $130,900", "no_sponsorship": false}
+  {
+   "title": "Applied AI Engineer",
+   "url": "https://parsons.wd5.myworkdayjobs.com/search/job/US---CO-Westminster/Applied-AI-Engineer_R187096",
+   "location": "Westminster, CO",
+   "opened": "2026-10-12",
+   "date_source": "page text",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "api",
+   "level": "unlabeled",
+   "level_basis": "requires 2+ years Python, bachelor's degree; no clearance listed; $74,800 - $130,900",
+   "no_sponsorship": false
+  }
  ],
  "dropped": [],
  "last_cycle_opened": "2025-11-03",
@@ -13,7 +25,7 @@
  "no_sponsorship": false,
  "jobs_page": "https://parsons.wd5.myworkdayjobs.com/search",
  "jobs_spec": "wd:parsons/wd5/search",
- "jobs_spec_basis": "jobs.py board failed here; queried the Workday cxs API for this board directly and it answered",
- "evidence": "Workday cxs API searched (software, AI, ML, developer, entry level, graduate). Applied AI Engineer Westminster is live, 2+ yrs, no clearance. Other software roles need TS/SCI, Secret or citizenship (Software Engineer I is Top Secret; Las Cruces says must be a U.S. citizen) or 5+ years.",
+ "jobs_spec_basis": "jobs.py board failed (rate limit); queried the Workday cxs API for this board directly and it answered",
+ "evidence": "Workday cxs API searched 2026-11-17 (software engineer, entry level, graduate, AI, developer, ML, full stack). Applied AI Engineer Westminster is live, 2+ yrs, no clearance. Other software roles need TS/SCI, Secret or US citizenship (Huntsville Software Developer, Las Cruces) or 5+ years.",
  "confidence": "medium"
 }

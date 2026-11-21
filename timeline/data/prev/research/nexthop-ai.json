@@ -1,12 +1,13 @@
 {
  "company": "Nexthop.ai",
  "tier": 4,
+ "checked": "2026-11-17",
  "status": "closed",
  "postings": [],
  "dropped": [
   {
    "url": "https://nexthopai.bamboohr.com/careers/62",
-   "reason": "gone: BambooHR /careers/62/detail returns 404 and the id is absent from the /careers/list JSON (40 jobs) 2026-11-12; it was open 2026-11-11"
+   "reason": "gone: BambooHR /careers/62/detail returns 404 and the id is absent from the /careers/list JSON (41 jobs) 2026-11-17"
   }
  ],
  "last_cycle_opened": null,
@@ -16,7 +17,6 @@
  "jobs_page": "https://nexthopai.bamboohr.com/careers",
  "jobs_spec": null,
  "jobs_spec_basis": "a16z job board Apply links go to nexthopai.bamboohr.com/careers/<id>; list read via /careers/list JSON",
- "evidence": "2026-11-16: BambooHR list JSON (41 jobs) still lacks id 62 (Software Engineer - New Grad 2027, Burnaby BC, posted 2025-12-05); detail 404 so closed. Santa Clara/Burnaby Software Engineer reqs (26, 27) say all experience levels with architect/ownership duties, not counted.",
- "confidence": "medium",
- "checked": "2026-11-16"
+ "evidence": "2026-11-17: BambooHR list JSON (41 jobs) still lacks id 62 (Software Engineer - New Grad 2027, Burnaby BC, posted 2025-12-05); detail 404 so closed. Santa Clara/Burnaby Software Engineer reqs (26, 27) say all experience levels with architect/ownership duties, not counted.",
+ "confidence": "medium"
 }

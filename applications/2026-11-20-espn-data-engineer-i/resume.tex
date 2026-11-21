@@ -1,0 +1,60 @@
+% Disney Entertainment & ESPN Product & Technology — Data Engineer I (10163612)
+\documentclass[11pt, letterpaper]{article}
+\input{../../shared/preamble}
+
+\begin{document}
+
+\header{Mountain View, CA}
+
+\section{Education}
+\edu{Carnegie Mellon University}{M.S.\ in Software Engineering \ $|$ \ GPA: 4.0 / 4.0}{Expected May 2027}{}
+Selected Coursework: Data Science for Software Engineering, Distributed Systems, Machine Learning\\[1pt]
+\edu{University of Wisconsin--Madison}{B.S.\ in Computer Science \& B.S.\ in Computer Engineering \ $|$ \ GPA: 3.72 / 4.0}{May 2024}{}
+Selected Coursework: Algorithms, Data Structure \& Programming III, Software Engineering
+
+\section{Work Experience}
+\role{NewsBreak}{Backend Engineer Intern}{May -- August 2026}{Mountain View, CA}
+\begin{itemize}
+  \item Developed a news data pipeline as a Kubernetes CronJob that ingests, embeds, and LLM-scores each article and logs one decision row per item with why it did or did not send; ran it in shadow on production traffic for 11 days (4{,}100+ rows) before launch, cutting filler alerts from 34\% to 4\%.
+  \item Built the Python FastAPI and MongoDB backend for \href{https://apps.apple.com/app/id6762649287}{SportsBreak} ($\sim$6{,}000 installs) from its first commit to 89 REST endpoints over 26 collections and $\sim$48 indexes, with $\sim$1{,}450 offline tests gating every merge in CI.
+  \item Defined the app's Amplitude analytics catalog of 72 events behind typed emit methods and a server-side allowlist, and ran an A/B test on \href{https://apps.apple.com/app/id6758861738}{DramaBreak} menu options measured by click-through rate.
+  \item Diagnosed a 5-day silent outage of a scheduled push-notification job, where a stuck image pull kept the job active and blocked every later run, and fixed it with paired job and scheduler deadlines.
+  \item Fixed a cache that never hit because it was keyed per user (13.2~MB each) by sharing one 10.9~MB copy as the pod neared its memory limit, and cut the World feed from 25--30 client requests to one backend call.
+  \item Introduced the team's Jira backlog unprompted, wrote 34 contract-first API specs and $\sim$10{,}000 lines of engineering docs, and set up Prometheus metrics and Grafana dashboards for the backend.
+\end{itemize}
+
+\vspace{1pt}
+\role{Haddee Education}{Engineering Lead}{June -- September 2025}{San Diego, CA}
+\begin{itemize}
+  \item Designed database schemas and REST APIs for LangChain LLM features, including resume parsing, improvement suggestions, and AI job matching.
+  \item Led an 8-intern team through Agile sprints to take a React, Next.js, FastAPI, and Supabase web app from 0$\to$1 and ship it on GCP App Engine.
+\end{itemize}
+
+\vspace{1pt}
+\role{ZenAI --- MiraclePlus (Formerly YC China) F23}{Full Stack Developer}{September -- December 2023}{Beijing, China}
+\begin{itemize}
+  \item Engineered a VC-backed startup's LLM mock-interview web app from 0$\to$1 as the sole engineer in React, Next.js, Supabase, and PostgreSQL; owned authentication, session state, and database interactions.
+\end{itemize}
+
+\section{Research Experience}
+\role{Control \& Learning Group --- Carnegie Mellon University}{Graduate Researcher $|$ Advisor: Prof.\ Yorie Nakahira}{February -- June 2026}{}
+\begin{itemize}
+  \item Mapped natural-language instructions to formal safety specs with multi-turn LLMs and implemented Bayesian estimators for real-time road-friction adaptation.
+\end{itemize}
+
+\section{Skills}
+\begin{tabularx}{\textwidth}{@{}l @{\hspace{7pt}} >{\raggedright\arraybackslash}X@{}}
+  \textbf{Languages} & Python, SQL, Go, Java, TypeScript, Bash \\[1pt]
+  \textbf{Data} & MongoDB, PostgreSQL, MySQL, Redis Streams, NumPy, Amplitude, Pydantic, pytest \\[1pt]
+  \textbf{Infra} & AWS, Kubernetes (EKS), CronJobs, Docker, Prometheus, Grafana, GitHub Actions, CI/CD \\[1pt]
+  \textbf{Practices} & Agile/Scrum, Jira, REST APIs, Unit Testing, Git, FastAPI \\[1pt]
+  \textbf{Certifications} & AWS Certified Solutions Architect -- Associate, AWS Certified Cloud Practitioner \\
+\end{tabularx}
+
+\section{Projects}
+\begin{itemize}
+  \item \textbf{\href{https://github.com/lordphone/jobbing}{jobbing}:} Created a job-search data system in Python and Claude Code that tracks new-grad hiring at $\sim$1{,}900 companies; a validator checks each research file and sends missing or stale ones back for a rerun.
+  \item \textbf{\href{https://github.com/lordphone/my-av}{my-av}:} Wrote a data pipeline over 33 hours of Comma2k19 driving video (shuffling, temporal windowing, 240$\times$320 frames) to train a PyTorch CNN-GRU that predicts steering angle and speed.
+\end{itemize}
+
+\end{document}

@@ -1,6 +1,7 @@
 {
  "company": "Cadence",
  "tier": 3,
+ "checked": "2026-11-20",
  "status": "open",
  "postings": [
   {
@@ -13,7 +14,7 @@
    "grad_window": null,
    "live_verified": "api",
    "level": "unlabeled",
-   "level_basis": "Posted on Univ_Careers board; minimum Master's in CS/EE with no years (borderline entry)",
+   "level_basis": "Minimum qualification: MS in CS/EE/CE, no years required; posted on Cadence university careers site",
    "no_sponsorship": false
   },
   {
@@ -26,7 +27,7 @@
    "grad_window": null,
    "live_verified": "api",
    "level": "unlabeled",
-   "level_basis": "Posted on Univ_Careers board; minimum Master's in CS/EE with no years (borderline entry)",
+   "level_basis": "Minimum qualification: MS in CS/EE/CE, no years required; posted on Cadence university careers site",
    "no_sponsorship": false
   },
   {
@@ -39,18 +40,17 @@
    "grad_window": null,
    "live_verified": "api",
    "level": "unlabeled",
-   "level_basis": "Minimum Qualifications: Bachelor's and at least 2 years of experience or Master's degree in Computer Science, Electrical Engineering, Computer Engineering",
+   "level_basis": "Minimum: Bachelor's and at least 2 years of experience or Master's degree in CS/EE/CE",
    "no_sponsorship": false
   }
  ],
+ "dropped": [],
  "last_cycle_opened": "2025-12-09",
  "last_cycle_basis": "jobs.py history: Software Development Engineer (new college grad) Burlington MA first seen 2025-12-09",
+ "excluded_reason": null,
+ "no_sponsorship": false,
  "jobs_page": "https://cadence.wd1.myworkdayjobs.com/External_Careers",
  "jobs_spec": "wd:cadence/wd1/External_Careers",
- "evidence": "Workday cxs read 2026-11-17 (Univ_Careers 20, External searches): three San Jose Software Engineer II postings (MS or BS+2 yrs) still live with Apply. Dec 2026 new-college-grad SWE (R55738) is a 2026 leftover, not counted. jobs.py board failed (429), used curl.",
- "confidence": "medium",
- "checked": "2026-11-17",
- "dropped": [],
- "excluded_reason": null,
- "no_sponsorship": false
+ "evidence": "Read External_Careers (40) and Univ_Careers (20) boards 2026-11-20 plus cxs detail: three San Jose SWE II postings live, Apply enabled (R56541 not in External list but live with description). Dec 2026 new-grad SWE R55738 is a 2026 leftover, not counted.",
+ "confidence": "medium"
 }

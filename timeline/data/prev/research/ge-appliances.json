@@ -5,12 +5,13 @@
   "last_cycle_basis": "tracker first seen 2025-12-13 (Digital Leadership Development Program, Louisville KY)",
   "excluded_reason": null,
   "no_sponsorship": false,
-  "checked": "2026-11-16",
+  "checked": "2026-11-17",
   "company": "GE Appliances (a Haier company)",
   "tier": 5,
   "status": "not_yet",
   "jobs_page": "https://haier.wd3.myworkdayjobs.com/ge_appliances",
   "jobs_spec": "wd:haier/wd3/ge_appliances",
-  "evidence": "Workday board (163, full, read via API 2026-11-16): US engineering roles are manufacturing, quality, electrical and mechanical; software roles are Louisville Software Engineering Co-ops (Spring and Fall 2027) only. Digital Leadership Development Program Associate is Bangalore.",
-  "confidence": "high"
+  "evidence": "2026-11-17 Workday board (162, full, read via cxs API): US engineering roles are manufacturing, quality, electrical and mechanical; software roles are Louisville Software Engineering Co-ops (Spring and Fall 2027) only. Digital Leadership Development Program Associate is Bangalore/Hyderabad only (last cycle's Louisville DLDP not yet posted). Not open.",
+  "confidence": "high",
+  "jobs_spec_basis": "jobs.py board errored; read Workday cxs API directly with curl, 162 postings"
 }
