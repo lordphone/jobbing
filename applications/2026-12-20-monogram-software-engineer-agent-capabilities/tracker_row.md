@@ -1,0 +1,1 @@
+| 2026-12-20 | Monogram | Software Engineer, Agent Capabilities | https://jobs.ashbyhq.com/monogram/83fe2f22-953f-4848-b09c-fc9d78c655d1 | draft | — | 2026-12-20-monogram-software-engineer-agent-capabilities | AI Engineer Intern | San Carlos on site; no salary listed; posted 2025-12-18 (a year old, still listed); early-career role |

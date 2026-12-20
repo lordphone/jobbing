@@ -91,3 +91,27 @@ Sources: inventory/skills.md, inventory/newsbreak.md stack, inventory/profile.md
 9. PyTorch
 10. Java, C, Go
 ```
+
+---
+
+- question: Please briefly describe your experience developing applications or tools using Python. You may include examples from work, internships, coursework or personal projects.
+- company: Evio (Associate AI Software Engineer)
+- date: 2026-12-20
+- author: Claude (not yet reviewed)
+- story: inventory `nb-fastapi-backend`, `nb-llm-pipeline`
+
+```text
+Python is what I use most. At NewsBreak I wrote the FastAPI backend for a sports news app from the first commit and grew it to 89 endpoints, with about 1,450 tests that run fully offline and a ruff, pyright and pytest check on every change. I also built the Python pipeline that scores news with an LLM and decides who gets a push alert, which cut filler alerts from 34% to 4% before it went live.
+```
+
+---
+
+- question: Please briefly describe your experience using SQL, including writing queries, joining tables and validating data.
+- company: Evio (Associate AI Software Engineer)
+- date: 2026-12-20
+- author: Claude (not yet reviewed)
+- story: inventory `china-unicom`, `zenai`
+
+```text
+At China Unicom I used SQL to dig through large traffic datasets from ride-share apps and roadside cameras and pull out bike-share and car traffic patterns for each district. At ZenAI I built a mock-interview web app on PostgreSQL through Supabase and owned the database side of it, including auth and session data.
+```

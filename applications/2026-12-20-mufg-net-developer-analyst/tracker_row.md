@@ -1,0 +1,1 @@
+| 2026-12-20 | MUFG | .NET Developer, Analyst | https://mufgub.wd3.myworkdayjobs.com/mufg-careers/job/New-York-NY/XMLNAME-NET-Developer--Analyst_10079740-WD-1 | draft | — | 2026-12-20-mufg-net-developer-analyst | Full-Stack Engineer Intern | 10079740-WD; New York, 4 days on-site; $89–141K; weak fit: requires 2+ yrs .NET Core and Angular (not in inventory) |

@@ -1,0 +1,57 @@
+% Cyngn — Software Engineer, Autonomy - Calibration, Mapping & Localization (Mountain View)
+\documentclass[11pt, letterpaper]{article}
+\input{../../shared/preamble}
+
+\begin{document}
+
+\header{Mountain View, CA}
+
+\section{Education}
+\edu{Carnegie Mellon University}{M.S.\ in Software Engineering \ $|$ \ GPA: 4.0 / 4.0}{Expected May 2027}{}
+Selected Coursework: Machine Learning, Distributed Systems, Foundations of Software Engineering\\[1.5pt]
+\edu{University of Wisconsin--Madison}{B.S.\ in Computer Science \& B.S.\ in Computer Engineering \ $|$ \ GPA: 3.72 / 4.0}{May 2024}{}
+Selected Coursework: Computer Architecture, Algorithms, Operating Systems
+
+\section{Research}
+\role{Control \& Learning Group, Carnegie Mellon University}{Graduate Researcher (Prof.\ Yorie Nakahira)}{February -- June 2026}{}
+\begin{itemize}
+  \item Developed an online adaptive probabilistic safety certificate with PhD researchers for long-term safety of stochastic systems under environmental uncertainty; outperformed Adaptive MPC in 3-DOF vehicle simulations with LuGre tire models, including icy roads.
+  \item Implemented Bayesian estimators for real-time road-friction adaptation, and used multi-turn LLMs to map natural-language instructions to formal safety specifications and estimator priors.
+\end{itemize}
+
+\section{Work Experience}
+\role{NewsBreak}{Software Engineering Intern}{May -- August 2026}{Mountain View, CA}
+\begin{itemize}
+  \item Developed the Python backend for \href{https://apps.apple.com/app/id6762649287}{SportsBreak} ($\sim$6{,}000 installs) from its first commit to 89 REST endpoints, with $\sim$1{,}450 offline unit tests gating every merge through code review and CI (ruff, pyright, pytest).
+  \item Built a personalized news-alert pipeline that scores each article against its topic's rolling 7-day score distribution, and tuned its thresholds in shadow mode on 4{,}100+ logged production decisions, cutting low-value alerts from 34\% to 4\%.
+  \item Built an evaluation harness for search entity resolution that runs against the real catalog, not a fixture; the new deterministic resolver got 20/20 logged queries right that used to return nothing, at 0.4 ms per lookup.
+  \item Diagnosed a 65\% failure rate in another team's LLM pipeline from Langfuse traces as an unbounded reasoning loop, and checked the cause with a binomial model that predicted 49--66\% against the observed 65\%.
+  \item Fixed a 5-day silent outage in which one failed image pull blocked every later scheduled Kubernetes job, using paired job and scheduler deadlines.
+\end{itemize}
+
+\role{Haddee Education}{Engineering Lead}{June -- September 2025}{San Diego, CA}
+\begin{itemize}
+  \item Led an 8-intern team through Agile sprints to ship a React, Next.js, FastAPI, and Supabase MVP on GCP App Engine, breaking down user stories, reviewing pull requests, and mentoring interns on testing.
+\end{itemize}
+
+\role{ZenAI --- MiraclePlus (Formerly YC China) F23}{Full Stack Developer}{September -- December 2023}{Beijing, China}
+\begin{itemize}
+  \item Engineered a VC-backed startup's LLM mock-interview web app from 0$\to$1 as the sole engineer, and iterated its AI scoring with recruiters and user testing until three 200--500-person companies signed contracts.
+\end{itemize}
+
+\section{Projects}
+\begin{itemize}
+  \item \textbf{\href{https://github.com/lordphone/my-av}{my-av}:} Trained a PyTorch CNN-GRU that predicts steering and speed from 1-second driving video over 33 hours of Comma2k19 footage, on local CUDA and GCP Vertex AI, with streaming inference.
+  \item \textbf{Wisconsin Autonomous:} Integrated wheel-speed encoders with voltage-to-frequency converters on the competition rover and streamed real-time data to the onboard NVIDIA Jetson.
+  \item \textbf{Operating Systems (UW--Madison):} Implemented a pthread-based quicksort in C with mutex and condition-variable synchronization, and contributed xv6 system-call entry points and a clone wrapper.
+\end{itemize}
+
+\section{Skills}
+\begin{tabularx}{\textwidth}{@{}l @{\hspace{7pt}} >{\raggedright\arraybackslash}X@{}}
+  \textbf{Languages} & Python, C, SQL, Go, Bash \\[1.5pt]
+  \textbf{Robotics \& ML} & Bayesian Estimation, PyTorch, CUDA, NumPy, OpenCV, NVIDIA Jetson \\[1.5pt]
+  \textbf{Tools} & Git, Jira, Linux, pytest, GitHub Actions, Docker, Kubernetes (EKS), AWS, GCP \\[1.5pt]
+  \textbf{Certifications} & AWS Certified Solutions Architect -- Associate, AWS Certified Cloud Practitioner \\
+\end{tabularx}
+
+\end{document}

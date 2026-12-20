@@ -1,0 +1,54 @@
+% Charles Schwab — Software Development Engineer (React/.NET) — Job ID 2026-124933
+\documentclass[11pt, letterpaper]{article}
+\input{../../shared/preamble}
+
+\begin{document}
+
+\header{Mountain View, CA}
+
+\section{Education}
+\edu{Carnegie Mellon University}{M.S.\ in Software Engineering \ $|$ \ GPA: 4.0 / 4.0}{Expected May 2027}{}
+Selected Coursework: Foundations of Software Engineering, Software Refactoring, Distributed Systems\\[1pt]
+\edu{University of Wisconsin--Madison}{B.S.\ in Computer Science \& B.S.\ in Computer Engineering \ $|$ \ GPA: 3.72 / 4.0}{May 2024}{}
+Selected Coursework: Software Engineering, Data Structure \& Programming III, Algorithms
+
+\section{Work Experience}
+\role{NewsBreak}{Full-Stack Engineer Intern}{May -- August 2026}{Mountain View, CA}
+\begin{itemize}
+  \item Shipped \href{https://apps.apple.com/app/id6762649287}{SportsBreak} to the App Store about 20 days into the internship as the primary SwiftUI engineer and sole backend author; the app reached $\sim$6{,}000 installs and 1{,}119 peak daily active users.
+  \item Built the FastAPI and MongoDB backend from its first commit to 89 REST endpoints and 7 scheduled Kubernetes jobs, with $\sim$1{,}450 offline tests gating every merge in GitHub Actions CI.
+  \item Cut the World news feed from 25--30 client requests to one backend call, and built server-driven UI over 27 widget types so a new screen ships without an App Store release.
+  \item Implemented Firebase sign-in (Google, Apple, email) with guest sessions upgraded in place, plus a Stripe web checkout on \href{https://apps.apple.com/app/id6758861738}{DramaBreak} fulfilled only by a signature-verified, idempotent webhook; moved nine third-party integrations behind the backend so the app ships zero API credentials.
+  \item Created an internal tool that sends push notifications to targeted user segments, used live during the World Cup, where alerts arrived a minute before FOX broadcast the goal.
+  \item Deployed the service to production on AWS EKS on day 3 with Docker, Helm, and Jenkins; started the team's Jira backlog and wrote 34 contract-first API specs.
+\end{itemize}
+
+\role{Haddee Education}{Engineering Lead}{June -- September 2025}{San Diego, CA}
+\begin{itemize}
+  \item Led an 8-intern team through Agile sprints to ship a React, Next.js, FastAPI, and Supabase web app on GCP App Engine, breaking down user stories, leading pull request reviews, and mentoring interns on Git and testing.
+  \item Designed the database schemas and REST APIs behind LangChain features for resume parsing, improvement suggestions, and AI job matching.
+\end{itemize}
+
+\role{ZenAI --- MiraclePlus (Formerly YC China) F23}{Full Stack Developer}{September -- December 2023}{Beijing, China}
+\begin{itemize}
+  \item Engineered a VC-backed startup's LLM mock-interview web app from 0$\to$1 as the sole engineer in React, Next.js, Supabase, and PostgreSQL; owned authentication, session state, and database interactions.
+  \item Iterated the scoring and UI with recruiters and user testing, and demoed the product until three 200--500-person companies signed contracts.
+\end{itemize}
+
+\section{Projects \& Research}
+\begin{itemize}
+  \item \textbf{\href{https://github.com/lordphone/jobbing}{jobbing}:} Developed a job-search tool with Claude Code agents and Python scripts that tracks new-grad hiring at $\sim$1{,}900 companies, sends any failed research file back for a rerun, and has tailored a one-page resume for each of 130+ logged applications.
+  \item \textbf{Control \& Learning Group} (CMU, Feb -- June 2026): Mapped natural-language instructions to formal safety specifications with multi-turn LLMs, and implemented Bayesian estimators for real-time road friction.
+  \item \textbf{\href{https://github.com/lordphone/my-av}{my-av}:} Trained a PyTorch CNN-GRU that predicts steering angle and speed from 1-second video clips, with a data pipeline over 33 hours of driving footage and training on CUDA and GCP Vertex AI.
+\end{itemize}
+
+\section{Skills}
+\begin{tabularx}{\textwidth}{@{}l @{\hspace{7pt}} >{\raggedright\arraybackslash}X@{}}
+  \textbf{Languages} & TypeScript, JavaScript, Java, Python, SQL, HTML, CSS, Swift, Bash \\[1pt]
+  \textbf{Web \& APIs} & React, Next.js, Tailwind CSS, FastAPI, REST APIs, Firebase Auth, Supabase, Stripe \\[1pt]
+  \textbf{Data \& DevOps} & PostgreSQL, MySQL, MongoDB, Git, GitHub Actions, Jenkins, CI/CD, Docker, Kubernetes (EKS), Helm, AWS \\[1pt]
+  \textbf{Practices} & Agile/Scrum, Jira, pytest, TDD, Claude Code \\[1pt]
+  \textbf{Certifications} & AWS Certified Solutions Architect -- Associate, AWS Certified Cloud Practitioner \\
+\end{tabularx}
+
+\end{document}

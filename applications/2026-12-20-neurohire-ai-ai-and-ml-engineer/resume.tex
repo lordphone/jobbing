@@ -1,0 +1,55 @@
+% neurohire.ai — AI & ML Engineer (Remote, United States)
+\documentclass[11pt, letterpaper]{article}
+\input{../../shared/preamble}
+
+\begin{document}
+
+\header{Mountain View, CA}
+
+\section{Education}
+\edu{Carnegie Mellon University}{M.S.\ in Software Engineering \ $|$ \ GPA: 4.0 / 4.0}{Expected May 2027}{}
+Selected Coursework: Machine Learning, Large Language Model Systems, Data Science for Software Engineering\\[1pt]
+\edu{University of Wisconsin--Madison}{B.S.\ in Computer Science \& B.S.\ in Computer Engineering \ $|$ \ GPA: 3.72 / 4.0}{May 2024}{}
+Selected Coursework: Large Language Models in Practice, Algorithms, Data Structure \& Programming III
+
+\section{Work Experience}
+\role{NewsBreak}{AI Engineer Intern}{May -- August 2026}{Mountain View, CA}
+\begin{itemize}
+  \item Designed a personalized news-alert pipeline with bge embeddings, LLM importance scoring, and an LLM duplicate check; validated it on hand-graded alerts, a prompt ablation, and 11 days of shadow runs on production traffic, cutting low-value alerts from 34\% to 4\%.
+  \item Built an LLM search API with hybrid keyword, full-text, and vector retrieval plus a capped tool-calling agent; new entity resolution got 20/20 real logged queries right that previously returned nothing.
+  \item Retired my own breaking-news detector after 19 hours of production data showed it lagged 15 hours behind a story's first article, and kept its signal as offline ground truth for evaluation.
+  \item Traced a 65\% failure rate in another team's LLM pipeline to an unbounded reasoning loop using Langfuse traces, and sized a 2{,}048-token cap against a 1{,}197-token p95 for successful calls.
+  \item Developed the FastAPI and MongoDB backend behind these features in \href{https://apps.apple.com/app/id6762649287}{SportsBreak} ($\sim$6{,}000 installs), growing it from its first commit to 89 REST endpoints with $\sim$1{,}450 offline tests in CI.
+  \item Deployed the service to production on AWS EKS on day 3 with Docker, Helm, and Jenkins, and set up Prometheus and Grafana monitoring.
+\end{itemize}
+
+\role{Haddee Education}{Engineering Lead}{June -- September 2025}{San Diego, CA}
+\begin{itemize}
+  \item Designed the database schemas and REST APIs behind LangChain features for resume parsing, improvement suggestions, and AI job matching.
+  \item Led an 8-intern team through Agile sprints to ship a React, Next.js, FastAPI, and Supabase MVP on GCP App Engine, breaking down user stories and leading code reviews.
+\end{itemize}
+
+\role{ZenAI --- MiraclePlus (Formerly YC China) F23}{Full Stack Developer}{September -- December 2023}{Beijing, China}
+\begin{itemize}
+  \item Engineered a VC-backed startup's LLM mock-interview web app from 0$\to$1 as the sole engineer in React, Next.js, Supabase, and PostgreSQL; iterated AI scoring with recruiters so its categories matched real hiring.
+  \item Demoed the product and iterated with clients until three 200--500-person companies signed contracts.
+\end{itemize}
+
+\section{Projects \& Research}
+\begin{itemize}
+  \item \textbf{\href{https://github.com/lordphone/my-av}{my-av}:} Developed a PyTorch CNN-GRU for real-time steering-angle and speed prediction from 20-frame (1s) video; built a data pipeline over 33 hours of Comma2k19 with shuffling and temporal windowing.
+  \item \textbf{my-av (training):} Trained locally on CUDA and on GCP Vertex AI, and implemented streaming inference for autonomous driving.
+  \item \textbf{Control \& Learning Group} (CMU, Feb -- June 2026): Mapped natural-language instructions to formal safety specifications with multi-turn LLMs, and implemented Bayesian estimators for real-time road friction.
+  \item \textbf{Control \& Learning Group:} Co-developed an online adaptive probabilistic safety certificate with PhD researchers that outperformed adaptive MPC in 3-DOF vehicle simulations under environmental uncertainty.
+\end{itemize}
+
+\section{Skills}
+\begin{tabularx}{\textwidth}{@{}l @{\hspace{7pt}} >{\raggedright\arraybackslash}X@{}}
+  \textbf{Languages} & Python, SQL, Java, TypeScript, JavaScript, C, Go \\[1pt]
+  \textbf{ML \& AI} & PyTorch, NumPy, CUDA, OpenCV, Bayesian Estimation, RAG, Hybrid Retrieval, Embeddings (bge), LLM Agents, LangChain, Langfuse \\[1pt]
+  \textbf{Data \& Backend} & PostgreSQL, MySQL, MongoDB, FastAPI, Pydantic, REST APIs, pytest \\[1pt]
+  \textbf{Cloud \& Tools} & AWS, GCP (Vertex AI), Docker, Kubernetes (EKS), Git, GitHub Actions, Jenkins \\[1pt]
+  \textbf{Certifications} & AWS Certified Solutions Architect -- Associate, AWS Certified Cloud Practitioner \\
+\end{tabularx}
+
+\end{document}

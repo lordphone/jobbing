@@ -1,0 +1,1 @@
+| 2026-12-20 | Amplitude | Software Engineer I, Session Replay - Infrastructure | https://jobs.ashbyhq.com/amplitude/6188144e-15cc-4044-aba8-6f5e9e33291f | draft | — | 2026-12-20-amplitude-software-engineer-i-session-replay-infrastructure | Backend Engineer Intern | Ashby; Vancouver; no pay range posted; sibling of the Session Replay Product Engineering posting |

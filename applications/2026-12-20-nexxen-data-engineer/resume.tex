@@ -1,0 +1,55 @@
+% Nexxen — Data Engineer — Bellevue, WA
+\documentclass[11pt, letterpaper]{article}
+\input{../../shared/preamble}
+
+\begin{document}
+
+\header{Mountain View, CA}
+
+\section{Education}
+\edu{Carnegie Mellon University}{M.S.\ in Software Engineering \ $|$ \ GPA: 4.0 / 4.0}{Expected May 2027}{}
+Selected Coursework: Distributed Systems, Data Science for Software Engineering, Machine Learning\\[1pt]
+\edu{University of Wisconsin--Madison}{B.S.\ in Computer Science \& B.S.\ in Computer Engineering \ $|$ \ GPA: 3.72 / 4.0}{May 2024}{}
+Selected Coursework: Algorithms, Operating Systems, Large Language Models in Practice
+
+\section{Work Experience}
+\role{NewsBreak}{Software Engineering Intern}{May -- August 2026}{Mountain View, CA}
+\begin{itemize}
+  \item Designed a Python pipeline in a Kubernetes job that ingests news, embeds it, and scores and deduplicates it with an LLM ($\sim$1{,}200 calls/day), logging why each item fired or not; validated it on 4{,}100+ logged decisions in shadow mode, cutting low-value alerts from 34\% to 4\%.
+  \item Built a search API over hybrid retrieval (keyword, MongoDB full-text, vector) that falls back to the surviving sources when one fails; entity resolution got 20/20 logged queries right that used to return nothing.
+  \item Developed the FastAPI and MongoDB backend from its first commit to 89 REST endpoints, 26 collections, and 7 scheduled Kubernetes jobs, with $\sim$1{,}450 offline tests gating every merge in CI.
+  \item Fixed a cache that never hit because it stored 13.2 MB per user by sharing one 10.9 MB copy as the service neared its memory limit, and cut the World feed from 25--30 client requests to one backend call.
+  \item Traced a 65\% failure rate in another team's LLM pipeline to an unbounded reasoning loop using Langfuse, and fixed a silent 5-day outage in which one failed image pull blocked every later scheduled run.
+  \item Deployed the service to production on AWS EKS on day 3 with Docker, Helm, and Jenkins; set up Prometheus and Grafana monitoring and a 72-event Amplitude catalog for self-serve product analytics.
+\end{itemize}
+
+\role{Haddee Education}{Engineering Lead}{June -- September 2025}{San Diego, CA}
+\begin{itemize}
+  \item Designed the database schemas and REST APIs behind LangChain features for resume parsing, improvement suggestions, and AI job matching.
+  \item Led an 8-intern team through Agile sprints to ship a React, Next.js, FastAPI, and Supabase web app from 0$\to$1 on GCP App Engine, leading pull request reviews.
+\end{itemize}
+
+\role{ZenAI --- MiraclePlus (Formerly YC China) F23}{Full Stack Developer}{September -- December 2023}{Beijing, China}
+\begin{itemize}
+  \item Engineered a VC-backed startup's LLM mock-interview web app from 0$\to$1 as the sole engineer in React, Next.js, Supabase, and PostgreSQL; owned authentication, session state, and database interactions.
+  \item Iterated the AI scoring with recruiters and user testing so categories matched real hiring, and demoed the product until three 200--500-person companies signed contracts.
+\end{itemize}
+
+\section{Projects \& Research}
+\begin{itemize}
+  \item \textbf{\href{https://github.com/lordphone/jobbing}{jobbing}:} Built a job-search system with Claude Code agent skills and Python scripts: sub-agents research new-grad hiring at $\sim$1{,}900 companies, and validators send any failed research file back for a rerun.
+  \item \textbf{\href{https://github.com/lordphone/my-av}{my-av}:} Trained a PyTorch CNN-GRU that predicts steering angle and speed from 1-second video, with a data pipeline over 33 hours of driving footage, training on CUDA and GCP Vertex AI, and streaming inference.
+  \item \textbf{codingplans:} Building a site that rates paid LLM coding plans (Z.AI, MiniMax, Kimi) with KV-cache, long-context, and needle-in-a-haystack tests to show which providers cut caching or heavily quantized models.
+  \item \textbf{Control \& Learning Group} (CMU, Feb -- June 2026): Mapped natural-language instructions to formal safety specifications with multi-turn LLMs, and implemented Bayesian estimators for real-time road friction.
+\end{itemize}
+
+\section{Skills}
+\begin{tabularx}{\textwidth}{@{}l @{\hspace{7pt}} >{\raggedright\arraybackslash}X@{}}
+  \textbf{Languages} & Python, Java, SQL, Go, Bash, TypeScript \\[1pt]
+  \textbf{Data \& ML} & MongoDB, PostgreSQL, MySQL, Redis Streams, PyTorch, RAG, Embeddings (bge), Langfuse \\[1pt]
+  \textbf{AI Tools} & Claude Code, MCP, LLM Agents \& Tool Calling, LangChain \\[1pt]
+  \textbf{Infra} & Linux, Docker, Kubernetes (EKS), AWS, Git, GitHub Actions, Jenkins, Prometheus, Grafana \\[1pt]
+  \textbf{Certifications} & AWS Certified Solutions Architect -- Associate, AWS Certified Cloud Practitioner \\
+\end{tabularx}
+
+\end{document}

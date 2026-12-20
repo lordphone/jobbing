@@ -1,0 +1,1 @@
+| 2026-12-20 | Vermeer | IT Software Engineer I | https://vermeer.wd5.myworkdayjobs.com/externalcareersite/job/USA---Remote/IT-Software-Engineer_REQ-22659 | draft | — | 2026-12-20-vermeer-it-software-engineer | Software Engineering Intern | REQ-22659; remote US; JD prefers C#/.NET, Angular, Azure |

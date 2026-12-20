@@ -1,0 +1,1 @@
+| 2026-12-20 | Capgemini | Junior AI-Native Software Engineer | https://careers.capgemini.com/job/New-York-Junior-AI-Native-Software-Engineer/1466031033/ | draft | — | 2026-12-20-capgemini-junior-ai-native-software-engineer | Full-Stack Engineer Intern | Ref. 613057; New York / Atlanta; $60–65K; relocation required |

@@ -1,0 +1,1 @@
+| 2026-12-20 | neurohire.ai | Software Engineering | https://apply.workable.com/neurohire-dot-a-i/j/631557F101/ | draft | — | 2026-12-20-neurohire-ai-software-engineering | Software Engineering Intern | Workable 631557F101; remote, Workable lists Canada (queue said US); asks for a master's; no pay posted |

@@ -1,0 +1,1 @@
+| 2026-12-20 | Deloitte | Applied AI Engineer I | https://apply.deloitte.com/en_US/careers/JobDetail/Applied-AI-Engineer-I/367407 | draft | — | 2026-12-20-deloitte-applied-ai-engineer-i | AI Engineer Intern | 367407; Dallas / Nashville / Hermitage / Jersey City / Morristown / NYC / Tampa; $85.5–142.6K; ~10% travel; limited sponsorship may be available |

@@ -1,0 +1,1 @@
+| 2026-12-20 | Hedge (Hedge Specialty) | Software Engineer, New Grad | https://jobs.ashbyhq.com/hedge/de6b724a-38f4-42cb-aeef-6ebe9c03f5cc | applied | — | 2026-12-20-hedge-software-engineer-new-grad | Software Engineering Intern | SF in office, team works 6 days/week together; $150–180K + equity; Ashby posted 2026-12-18 |

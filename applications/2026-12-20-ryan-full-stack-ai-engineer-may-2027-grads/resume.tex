@@ -1,0 +1,54 @@
+% Ryan — Full Stack AI Engineer - May 2027 Grads — R0019979
+\documentclass[11pt, letterpaper]{article}
+\input{../../shared/preamble}
+
+\begin{document}
+
+\header{Mountain View, CA}
+
+\section{Education}
+\edu{Carnegie Mellon University}{M.S.\ in Software Engineering \ $|$ \ GPA: 4.0 / 4.0}{Expected May 2027}{}
+Selected Coursework: Large Language Model Systems, Machine Learning, Distributed Systems\\[1pt]
+\edu{University of Wisconsin--Madison}{B.S.\ in Computer Science \& B.S.\ in Computer Engineering \ $|$ \ GPA: 3.72 / 4.0}{May 2024}{}
+Selected Coursework: Large Language Models in Practice, Software Engineering, Algorithms
+
+\section{Work Experience}
+\role{NewsBreak}{Full-Stack Engineer Intern}{May -- August 2026}{Mountain View, CA}
+\begin{itemize}
+  \item Shipped \href{https://apps.apple.com/app/id6762649287}{SportsBreak} to the App Store as the primary iOS engineer and sole backend author; the app reached $\sim$6{,}000 installs and 1{,}119 peak daily active users.
+  \item Built an LLM search API with RAG over keyword, full-text, and vector retrieval, plus a capped tool-calling agent for follow-ups; new entity resolution got 20/20 logged queries right that used to return nothing.
+  \item Designed a personalized news-alert pipeline that embeds articles and uses an LLM to score and deduplicate them; an 11-day shadow run on production traffic before launch cut low-value alerts from 34\% to 4\%.
+  \item Developed the FastAPI and MongoDB backend from its first commit to 89 REST endpoints and 7 scheduled Kubernetes jobs on AWS EKS, with $\sim$1{,}450 offline tests gating every merge in CI.
+  \item Shipped a personalized LLM morning digest to 5{,}026 users ($\sim$81\% of the user base), and built server-driven UI over 27 widget types so a new feed surface ships without an App Store release.
+  \item Moved nine third-party integrations, including LLM and embedding APIs, behind the backend so the iOS app ships with zero third-party API credentials.
+\end{itemize}
+
+\role{Haddee Education}{Engineering Lead}{June -- September 2025}{San Diego, CA}
+\begin{itemize}
+  \item Led an 8-intern team through Agile sprints to ship a React, Next.js, FastAPI, and Supabase web app from 0$\to$1 on GCP App Engine, breaking down user stories, leading pull-request reviews, and mentoring interns on Git workflows and testing.
+  \item Designed the database schemas and REST APIs behind LangChain features for resume parsing, improvement suggestions, and AI job matching.
+\end{itemize}
+
+\role{ZenAI --- MiraclePlus (Formerly YC China) F23}{Full Stack Developer}{September -- December 2023}{Beijing, China}
+\begin{itemize}
+  \item Engineered a VC-backed startup's LLM mock-interview web app from 0$\to$1 as the sole engineer in React, Next.js, Supabase, and PostgreSQL; owned authentication, session state, and database interactions.
+  \item Demoed the product and iterated with clients and recruiters on AI scoring until three 200--500-person companies signed contracts.
+\end{itemize}
+
+\section{Projects \& Research}
+\begin{itemize}
+  \item \textbf{\href{https://github.com/lordphone/jobbing}{jobbing}:} Built an agentic job-search system with Claude Code skills, Sonnet sub-agents that research $\sim$1{,}900 companies, and Python validators that send failed research back for a rerun.
+  \item \textbf{Control \& Learning Group} (CMU, Feb -- June 2026): Mapped natural-language instructions to formal safety specifications with multi-turn LLMs, and implemented Bayesian estimators for real-time road friction.
+  \item \textbf{\href{https://github.com/lordphone/my-av}{my-av}:} Trained a PyTorch CNN-GRU that predicts steering angle and speed from 1-second video clips over 33 hours of driving footage, on CUDA and GCP Vertex AI.
+\end{itemize}
+
+\section{Skills}
+\begin{tabularx}{\textwidth}{@{}l @{\hspace{7pt}} >{\raggedright\arraybackslash}X@{}}
+  \textbf{Languages} & Python, TypeScript, JavaScript, SQL, Swift, Java, Go, HTML, CSS \\[1pt]
+  \textbf{AI \& LLM} & LLM Agents \& Tool Calling, RAG, Hybrid Retrieval, Embeddings (bge), LangChain, Langfuse, MCP, Claude Code \\[1pt]
+  \textbf{Full Stack} & React, Next.js, FastAPI, Pydantic, REST APIs, Server-Sent Events, MongoDB, PostgreSQL, Supabase, Firebase \\[1pt]
+  \textbf{Cloud \& Tools} & AWS, GCP, Kubernetes (EKS), Docker, GitHub Actions, CI/CD, pytest, Git \\[1pt]
+  \textbf{Certifications} & AWS Certified Solutions Architect -- Associate, AWS Certified Cloud Practitioner \\
+\end{tabularx}
+
+\end{document}

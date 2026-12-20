@@ -1,0 +1,1 @@
+| 2026-12-20 | Chubb | Associate Developer | https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/37058 | draft | — | 2026-12-20-chubb-associate-developer | Full-Stack Engineer Intern | Req 37058; JD asks 3–5 yrs, Angular |

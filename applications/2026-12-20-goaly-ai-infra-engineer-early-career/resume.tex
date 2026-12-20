@@ -1,0 +1,54 @@
+% Goaly — AI Infra Engineer -- Early Career — Ashby 22f06817-02e4-4e0a-b824-9ac9f6f47265
+\documentclass[11pt, letterpaper]{article}
+\input{../../shared/preamble}
+
+\begin{document}
+
+\header{Mountain View, CA}
+
+\section{Education}
+\edu{Carnegie Mellon University}{M.S.\ in Software Engineering \ $|$ \ GPA: 4.0 / 4.0}{Expected May 2027}{}
+Selected Coursework: Distributed Systems, Large Language Model Systems, Machine Learning\\[1pt]
+\edu{University of Wisconsin--Madison}{B.S.\ in Computer Science \& B.S.\ in Computer Engineering \ $|$ \ GPA: 3.72 / 4.0}{May 2024}{}
+Selected Coursework: Operating Systems, Computer Architecture, Algorithms
+
+\section{Work Experience}
+\role{NewsBreak}{Engineering Intern}{May -- August 2026}{Mountain View, CA}
+\begin{itemize}
+  \item Diagnosed a 65\% failure rate in another team's LLM pipeline from Langfuse traces as an unbounded reasoning loop hitting a 16{,}384-token ceiling, sized a 2{,}048-token cap against p95 1{,}197 tokens on successful reads, and modeled a 49--66\% failure rate against the observed 65\%.
+  \item Fixed a cache that never hit because it was keyed per user (13.2 MB each) by sharing one 10.9 MB copy as the pod neared its 512 MiB limit, and cut the feed's first-page payload from 2.8 MB to 0.27 MB.
+  \item Built a personalized LLM alert pipeline as a Kubernetes CronJob (embeddings, LLM scoring, LLM duplicate check, $\sim$2 minutes from ingest to decision); calibrated it in production shadow for 11 days, cutting low-value alerts from 34\% to 4\%.
+  \item Stood up the FastAPI service on production AWS EKS on day 3 with Docker, Helm, Jenkins, and autoscaling, building amd64 images because a C extension in the MongoDB driver crashed on arm64.
+  \item Fixed a silent 5-day CronJob outage in which a non-terminal image-pull failure plus Forbid concurrency skipped every later run, using paired job and scheduler deadlines; set up Prometheus and Grafana monitoring.
+  \item Root-caused missing ad-mediation adapters in the iOS app to the linker dead-stripping classes loaded by name, and proved the fix with a +7.5 MB binary delta and adapter symbols going from 0 to 2.
+\end{itemize}
+
+\role{Haddee Education}{Engineering Lead}{June -- September 2025}{San Diego, CA}
+\begin{itemize}
+  \item Led an 8-intern team through Agile sprints to ship a React, Next.js, FastAPI, and Supabase MVP on GCP App Engine, reviewing pull requests and mentoring interns on Git workflows and testing.
+  \item Designed the database schemas and REST APIs behind LangChain features for resume parsing, improvement suggestions, and AI job matching.
+\end{itemize}
+
+\role{ZenAI --- MiraclePlus (Formerly YC China) F23}{Full Stack Developer}{September -- December 2023}{Beijing, China}
+\begin{itemize}
+  \item Engineered a VC-backed startup's LLM mock-interview web app from 0$\to$1 as the sole engineer (React, Next.js, Supabase, PostgreSQL); three 200--500-person companies signed contracts.
+\end{itemize}
+
+\section{Projects \& Research}
+\begin{itemize}
+  \item \textbf{\href{https://github.com/lordphone/my-av}{my-av}:} Developed a PyTorch CNN-GRU for real-time steering-angle and speed prediction from 20-frame (1s) video, with a data pipeline over 33 hours of Comma2k19 (shuffling, temporal windowing, 240$\times$320 frames); trained on local CUDA and GCP Vertex AI with streaming inference.
+  \item \textbf{UW--Madison Operating Systems:} Implemented a pthread-based quicksort in C (mutexes, condition variables) and contributed xv6 system-call entry points and a clone wrapper.
+  \item \textbf{\href{https://github.com/lordphone/jobbing}{jobbing}:} Orchestrates Claude Code sub-agents, 20 companies each, to research new-grad hiring at $\sim$1{,}900 companies, with Python validators that check every research file and send failures back for a rerun.
+  \item \textbf{Control \& Learning Group} (CMU, Feb -- June 2026): Mapped natural-language instructions to formal safety specifications with multi-turn LLMs, and implemented Bayesian estimators for real-time road friction.
+\end{itemize}
+
+\section{Skills}
+\begin{tabularx}{\textwidth}{@{}l @{\hspace{7pt}} >{\raggedright\arraybackslash}X@{}}
+  \textbf{Languages} & Python, Go, C, Bash, SQL, Java, TypeScript \\[1pt]
+  \textbf{ML \& LLM} & PyTorch, CUDA, NumPy, OpenCV, Vertex AI, Langfuse, Embeddings, LLM Agents \\[1pt]
+  \textbf{Infra} & Kubernetes (EKS, HPA), Docker, Helm, ArgoCD, Jenkins, GitHub Actions, AWS, Linux \\[1pt]
+  \textbf{Ops \& Backend} & Prometheus, Grafana, asyncio, Redis Streams, FastAPI, MongoDB, pytest \\[1pt]
+  \textbf{Certifications} & AWS Certified Solutions Architect -- Associate, AWS Certified Cloud Practitioner \\
+\end{tabularx}
+
+\end{document}

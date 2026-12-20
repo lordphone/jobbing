@@ -1,0 +1,1 @@
+| 2026-12-20 | Gauntlet | Software Engineer (Early Career) | https://jobs.lever.co/gauntlet/2e8b0930-3890-444d-8bce-ff30228f9565 | draft | — | 2026-12-20-gauntlet-software-engineer-early-career | Software Engineering Intern | Lever; NYC / SF / LA / Remote (US & Canada); $120–150K + OTE + equity; asks for crypto / DeFi interest, not in inventory |

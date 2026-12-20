@@ -1,0 +1,1 @@
+| 2026-12-20 | EXL | Junior Developer | https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/23855 | draft | — | 2026-12-20-exl-junior-developer | Software Engineering Intern | 23855; remote US with 2-week on-site training in Indianapolis; $50–60K; wants C# or COBOL (not in inventory) |

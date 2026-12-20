@@ -1,0 +1,54 @@
+% Triumph Labs — Data Engineer (San Francisco HQ)
+\documentclass[11pt, letterpaper]{article}
+\input{../../shared/preamble}
+
+\begin{document}
+
+\header{Mountain View, CA}
+
+\section{Education}
+\edu{Carnegie Mellon University}{M.S.\ in Software Engineering \ $|$ \ GPA: 4.0 / 4.0}{Expected May 2027}{}
+Selected Coursework: Data Science for Software Engineering, Distributed Systems, Machine Learning\\[1pt]
+\edu{University of Wisconsin--Madison}{B.S.\ in Computer Science \& B.S.\ in Computer Engineering \ $|$ \ GPA: 3.72 / 4.0}{May 2024}{}
+Selected Coursework: Algorithms, Data Structure \& Programming III, Operating Systems
+
+\section{Work Experience}
+\role{NewsBreak}{Software Engineering Intern}{May -- August 2026}{Mountain View, CA}
+\begin{itemize}
+  \item Designed a Python data pipeline that embeds news, then scores and deduplicates it with an LLM for personalized alerts; ran it in shadow on live traffic for 11 days, cutting low-value alerts from 34\% to 4\%.
+  \item Built the FastAPI and MongoDB backend for \href{https://apps.apple.com/app/id6762649287}{SportsBreak} ($\sim$6{,}000 installs) from its first commit to 26 collections, $\sim$48 indexes, 89 REST endpoints, and 7 scheduled Kubernetes jobs, with $\sim$1{,}450 offline tests and ruff and pyright checks gating every merge in CI.
+  \item Cut the World news feed from 25--30 client requests to one backend call, and fixed a cache that never hit because it stored 13.2 MB per user by sharing one 10.9 MB copy as the service neared its memory limit.
+  \item Developed an LLM search API with RAG over keyword, full-text, and vector retrieval fused into one ranking; new entity resolution got 20/20 logged queries right that used to return nothing.
+  \item Traced a 65\% failure rate in another team's LLM pipeline to an unbounded reasoning loop using Langfuse traces, and fixed a silent 5-day job outage in which one failed image pull blocked every later scheduled run.
+  \item Deployed the service to production on AWS EKS on day 3 with Docker, Helm, and Jenkins; set up Prometheus and Grafana monitoring and a 72-event Amplitude catalog for product analytics.
+\end{itemize}
+
+\role{Haddee Education}{Engineering Lead}{June -- September 2025}{San Diego, CA}
+\begin{itemize}
+  \item Led an 8-intern team through Agile sprints to ship a React, Next.js, FastAPI, and Supabase MVP on GCP App Engine, breaking down user stories, reviewing pull requests, and mentoring interns on testing.
+  \item Designed the database schemas and REST APIs behind LangChain features for resume parsing, improvement suggestions, and AI job matching.
+\end{itemize}
+
+\role{ZenAI --- MiraclePlus (Formerly YC China) F23}{Full Stack Developer}{September -- December 2023}{Beijing, China}
+\begin{itemize}
+  \item Engineered a VC-backed startup's LLM mock-interview web app from 0$\to$1 as the sole engineer in React, Next.js, Supabase, and PostgreSQL; owned authentication, session state, and database interactions.
+  \item Refined AI scoring with recruiters and user testing so categories matched real hiring, and demoed the product until three 200--500-person companies signed contracts.
+\end{itemize}
+
+\section{Projects \& Research}
+\begin{itemize}
+  \item \textbf{\href{https://github.com/lordphone/my-av}{my-av}:} Built a data pipeline over 33 hours of driving footage (shuffling, temporal windowing, frame processing) to train a PyTorch CNN-GRU that predicts steering angle and speed, on CUDA and GCP Vertex AI.
+  \item \textbf{Control \& Learning Group} (CMU, Feb -- June 2026): Mapped natural-language instructions to formal safety specifications with multi-turn LLMs, and implemented Bayesian estimators for real-time road friction.
+  \item \textbf{\href{https://github.com/lordphone/jobbing}{jobbing}:} Automated new-grad hiring research across $\sim$1{,}900 companies with Claude Code sub-agents and Python validators that send any failed research file back for a rerun.
+\end{itemize}
+
+\section{Skills}
+\begin{tabularx}{\textwidth}{@{}l @{\hspace{7pt}} >{\raggedright\arraybackslash}X@{}}
+  \textbf{Languages} & Python, SQL, Java, Go, TypeScript, JavaScript, C, Bash \\[1pt]
+  \textbf{Data \& Backend} & PostgreSQL, MySQL, MongoDB, Redis Streams, FastAPI, Pydantic, REST APIs, pytest \\[1pt]
+  \textbf{Cloud \& Infra} & AWS, GCP (Vertex AI), Kubernetes (EKS), Docker, Helm, Terraform, Jenkins, GitHub Actions, Prometheus, Grafana \\[1pt]
+  \textbf{AI \& ML} & PyTorch, NumPy, RAG, Hybrid Retrieval, Embeddings (bge), LLM Agents, LangChain, Langfuse, Claude Code \\[1pt]
+  \textbf{Certifications} & AWS Certified Solutions Architect -- Associate, AWS Certified Cloud Practitioner \\
+\end{tabularx}
+
+\end{document}

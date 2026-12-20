@@ -1,0 +1,55 @@
+% Chubb — Associate Developer — Req 37058 — Stamford, CT
+\documentclass[11pt, letterpaper]{article}
+\input{../../shared/preamble}
+
+\begin{document}
+
+\header{Mountain View, CA}
+
+\section{Education}
+\edu{Carnegie Mellon University}{M.S.\ in Software Engineering \ $|$ \ GPA: 4.0 / 4.0}{Expected May 2027}{}
+Selected Coursework: Foundations of Software Engineering, Software Refactoring, Distributed Systems\\[1pt]
+\edu{University of Wisconsin--Madison}{B.S.\ in Computer Science \& B.S.\ in Computer Engineering \ $|$ \ GPA: 3.72 / 4.0}{May 2024}{}
+Selected Coursework: Software Engineering, Data Structure \& Programming III, Algorithms
+
+\section{Work Experience}
+\role{NewsBreak}{Full-Stack Engineer Intern}{May -- August 2026}{Mountain View, CA}
+\begin{itemize}
+  \item Developed the Python FastAPI and MongoDB backend from its first commit to 89 REST endpoints and 7 scheduled Kubernetes jobs, with $\sim$1{,}450 offline tests gating every merge in CI.
+  \item Shipped the \href{https://apps.apple.com/app/id6762649287}{SportsBreak} iOS app ($\sim$6{,}000 installs) as its primary engineer in SwiftUI, with Firebase sign-in (Google, Apple, email) and a 72-event analytics catalog.
+  \item Built a server-driven UI over 27 widget types so new feed sections ship without an App Store release, and unknown widget types are dropped instead of failing the page.
+  \item Cut the World news feed from 25--30 client requests to one backend call, and fixed a cache that never hit because it stored 13.2 MB per user by sharing one 10.9 MB copy as the service neared its memory limit.
+  \item Fixed a silent 5-day outage in which one failed image pull left a scheduled job stuck and blocked every later run, by adding deadlines to both the job and its scheduler.
+  \item Deployed the service to production on AWS EKS on day 3 with Docker, Helm, and Jenkins, and added a GitHub Actions test gate after finding two tests that had been failing on the main branch.
+\end{itemize}
+
+\role{Haddee Education}{Engineering Lead}{June -- September 2025}{San Diego, CA}
+\begin{itemize}
+  \item Led an 8-intern team through Agile sprints to ship a React, Next.js, FastAPI, and Supabase MVP on GCP App Engine from 0$\to$1.
+  \item Broke down user stories, led pull-request reviews, and mentored interns on Git workflows, testing protocols, and scalable code practices.
+  \item Designed the database schemas and REST APIs behind LangChain features for resume parsing, improvement suggestions, and job matching.
+\end{itemize}
+
+\role{ZenAI --- MiraclePlus (Formerly YC China) F23}{Full Stack Developer}{September -- December 2023}{Beijing, China}
+\begin{itemize}
+  \item Engineered a VC-backed startup's LLM mock-interview web app from 0$\to$1 as the sole engineer in React, Next.js, Supabase, and PostgreSQL; owned authentication, session state, and database interactions.
+  \item Iterated on the AI scoring and UI from user-testing sessions and with recruiters so scores matched real hiring, and demoed the product until three 200--500-person companies signed contracts.
+\end{itemize}
+
+\section{Projects \& Research}
+\begin{itemize}
+  \item \textbf{\href{https://github.com/lordphone/jobbing}{jobbing}:} Built a job-search automation system in Python with Claude Code; it tracks hiring at $\sim$1{,}900 companies, validators send any failed research file back for a rerun, and each tailored one-page LaTeX resume passes a page-fill check on PDF text bounding boxes.
+  \item \textbf{\href{https://github.com/lordphone/my-av}{my-av}:} Trained a PyTorch CNN-GRU on CUDA and GCP Vertex AI that predicts steering angle and speed from 1-second video clips, with a data pipeline over 33 hours of driving footage.
+  \item \textbf{Control \& Learning Group} (CMU, Feb -- June 2026): Mapped natural-language instructions to formal safety specifications with multi-turn LLMs, and implemented Bayesian estimators for real-time road friction.
+\end{itemize}
+
+\section{Skills}
+\begin{tabularx}{\textwidth}{@{}l @{\hspace{7pt}} >{\raggedright\arraybackslash}X@{}}
+  \textbf{Languages} & Python, Java, JavaScript, TypeScript, HTML, CSS, SQL, Swift \\[1pt]
+  \textbf{Frameworks} & React, Next.js, Express, FastAPI, Pydantic, SwiftUI, Firebase, Supabase \\[1pt]
+  \textbf{Data \& Testing} & PostgreSQL, MySQL, MongoDB, REST APIs, pytest, Unit Testing, TDD \\[1pt]
+  \textbf{DevOps} & Git, CI/CD, GitHub Actions, Jenkins, Docker, Kubernetes (EKS), AWS, Agile/Scrum \\[1pt]
+  \textbf{Certifications} & AWS Certified Solutions Architect -- Associate, AWS Certified Cloud Practitioner \\
+\end{tabularx}
+
+\end{document}

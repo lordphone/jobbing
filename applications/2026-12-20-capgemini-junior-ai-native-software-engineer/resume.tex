@@ -1,0 +1,54 @@
+% Capgemini — Junior AI-Native Software Engineer — Ref. 613057
+\documentclass[11pt, letterpaper]{article}
+\input{../../shared/preamble}
+
+\begin{document}
+
+\header{Mountain View, CA}
+
+\section{Education}
+\edu{Carnegie Mellon University}{M.S.\ in Software Engineering \ $|$ \ GPA: 4.0 / 4.0}{Expected May 2027}{}
+Selected Coursework: Foundations of Software Engineering, Large Language Model Systems, Software Refactoring\\[1pt]
+\edu{University of Wisconsin--Madison}{B.S.\ in Computer Science \& B.S.\ in Computer Engineering \ $|$ \ GPA: 3.72 / 4.0}{May 2024}{}
+Selected Coursework: Software Engineering, Large Language Models in Practice, Algorithms
+
+\section{Work Experience}
+\role{NewsBreak}{Full-Stack Engineer Intern}{May -- August 2026}{Mountain View, CA}
+\begin{itemize}
+  \item Developed the FastAPI and MongoDB backend from its first commit to 89 REST endpoints and 7 scheduled Kubernetes jobs, with $\sim$1{,}450 offline tests gating every merge in CI (ruff, pyright, pytest).
+  \item Shipped \href{https://apps.apple.com/app/id6762649287}{SportsBreak} ($\sim$6{,}000 installs) to the App Store as primary iOS engineer, with SwiftUI, Firebase sign-in (Google, Apple, email), and server-driven UI that ships new screens without a release.
+  \item Built an LLM search API with RAG over keyword, full-text, and vector retrieval, a capped tool-calling agent, and citations resolved by the server so the model cannot invent a link; entity resolution got 20/20 logged queries right that used to return nothing.
+  \item Designed a personalized news-alert pipeline (embeddings, LLM scoring, LLM duplicate check); tested it in shadow mode on production traffic for 11 days before launch, cutting low-value alerts from 34\% to 4\%.
+  \item Fixed an AI-agent-written cache that never hit because it stored 13.2 MB per user, sharing one 10.9 MB copy as the service neared its memory limit, and cut the World feed from 25--30 client requests to one backend call.
+  \item Moved nine third-party integrations, including LLM and embedding APIs, server-side so the iOS app ships zero third-party API credentials; deployed the service to AWS EKS with Docker, Helm, and Jenkins.
+\end{itemize}
+
+\role{Haddee Education}{Engineering Lead}{June -- September 2025}{San Diego, CA}
+\begin{itemize}
+  \item Led an 8-intern team through Agile sprints to ship a React, Next.js, FastAPI, and Supabase MVP on GCP App Engine, breaking down user stories, reviewing pull requests, and mentoring interns on Git workflows, testing protocols, and scalable code practices.
+  \item Designed the database schemas and REST APIs behind LangChain LLM features for resume parsing, improvement suggestions, and AI job matching.
+\end{itemize}
+
+\role{ZenAI --- MiraclePlus (Formerly YC China) F23}{Full Stack Developer}{September -- December 2023}{Beijing, China}
+\begin{itemize}
+  \item Engineered a VC-backed startup's LLM mock-interview web app from 0$\to$1 as the sole engineer in React, Next.js, Supabase, and PostgreSQL; owned authentication, session state, and database interactions.
+  \item Refined AI scoring with recruiters and user testing so categories matched real hiring, and demoed the product until three 200--500-person companies signed contracts.
+\end{itemize}
+
+\section{Projects \& Research}
+\begin{itemize}
+  \item \textbf{\href{https://github.com/lordphone/jobbing}{jobbing}:} Built a job-search system with Claude Code in which sub-agents research new-grad hiring at $\sim$1{,}900 companies, and Python validators send any failed research file back for a rerun; it also tailors one-page LaTeX resumes under a rule never to invent a metric.
+  \item \textbf{Control \& Learning Group} (CMU, Feb -- June 2026): Mapped natural-language instructions to formal safety specifications with multi-turn LLMs, and implemented Bayesian estimators for real-time road friction.
+  \item \textbf{\href{https://github.com/lordphone/my-av}{my-av}:} Trained a PyTorch CNN-GRU that predicts steering angle and speed from 1-second video, using 33 hours of driving footage on local CUDA and GCP Vertex AI.
+\end{itemize}
+
+\section{Skills}
+\begin{tabularx}{\textwidth}{@{}l @{\hspace{7pt}} >{\raggedright\arraybackslash}X@{}}
+  \textbf{Languages} & Python, Java, TypeScript, JavaScript, HTML, CSS, SQL, Swift \\[1pt]
+  \textbf{Web \& APIs} & React, Next.js, Tailwind CSS, FastAPI, Pydantic, REST APIs, Supabase, Firebase \\[1pt]
+  \textbf{Data \& AI} & PostgreSQL, MongoDB, RAG, Embeddings, LLM Agents, LangChain, Claude Code \\[1pt]
+  \textbf{Tools \& Cloud} & Git, pytest, Docker, GitHub Actions, CI/CD, AWS, GCP, Kubernetes (EKS), Agile/Scrum \\[1pt]
+  \textbf{Certifications} & AWS Certified Solutions Architect -- Associate, AWS Certified Cloud Practitioner \\
+\end{tabularx}
+
+\end{document}

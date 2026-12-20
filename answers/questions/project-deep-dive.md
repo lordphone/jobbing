@@ -115,3 +115,15 @@ I built this for SportsBreak, a sports news app I worked on during my internship
 
 It's also a big part of why this role appeals to me. A CMS-driven site like cohere.com runs on the same idea, where editors change a page by changing content, not code.
 ```
+
+---
+
+- question: What is the strongest evidence that you would be exceptional in this role? Be specific and quantify the result.
+- company: Hedge (Software Engineer, New Grad)
+- date: 2026-12-20
+- author: Claude (he asked for "chill slightly quirky"; not yet reviewed)
+- story: inventory `nb-llm-pipeline`, `nb-fastapi-backend`
+
+```text
+I built a breaking-news alert system at NewsBreak that people actually got on their phones. The first version scored every article from 0 to 100 and sent the top ones, and it kept sending junk. So I hand-graded a pile of alerts and found that stories where nothing had happened scored a median of 89, and confirmed events scored 90. A better threshold was never going to fix that. I added a step where the model first says whether the event happened, is speculation, or isn't an event at all, then ran the whole thing in shadow on production traffic for 11 days with a logged reason for every decision. Filler went from 34% of alerts to 4%, and then it went live. I was also the only backend author on that app from the first commit, and it reached about 6,000 installs.
+```

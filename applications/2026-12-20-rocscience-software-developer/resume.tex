@@ -1,0 +1,58 @@
+% Rocscience — Software Developer (Mining team) — Toronto, ON
+\documentclass[11pt, letterpaper]{article}
+\input{../../shared/preamble}
+
+\begin{document}
+
+\header{Toronto, ON}
+
+\section{Education}
+\edu{Carnegie Mellon University}{M.S.\ in Software Engineering \ $|$ \ GPA: 4.0 / 4.0}{Expected May 2027}{}
+Selected Coursework: Machine Learning, Distributed Systems, Foundations of Software Engineering\\[1pt]
+\edu{University of Wisconsin--Madison}{B.S.\ in Computer Science \& B.S.\ in Computer Engineering \ $|$ \ GPA: 3.72 / 4.0}{May 2024}{}
+Selected Coursework: Algorithms, Data Structure \& Programming III, Computer Architecture
+
+\section{Work Experience}
+\role{NewsBreak}{Software Engineering Intern}{May -- August 2026}{Mountain View, CA}
+\begin{itemize}
+  \item Shipped \href{https://apps.apple.com/app/id6762649287}{SportsBreak} to the App Store as the primary iOS engineer and sole backend author; the app reached $\sim$6{,}000 installs and 1{,}119 peak daily active users.
+  \item Designed a span-matching entity resolver over a 206-entity catalog (0.4~ms per lookup), chosen over embeddings that returned one blurry match; it got 20/20 logged queries right that used to return nothing.
+  \item Built a news-alert scoring pipeline that ranks each item against its topic's rolling 7-day score distribution, then validated it on 11 days of production traffic before launch, cutting low-value alerts from 34\% to 4\%.
+  \item Fixed a cache that never hit because it stored 13.2 MB per user by sharing one 10.9 MB copy, and swapped deep for shallow copies to cut the home-feed copy from 9.0~ms to 0.89~ms.
+  \item Traced why Live Activity push-to-start had never worked to iOS silently dropping start pushes with no alert while Apple's push service returned HTTP 200, and fixed it by raising an error on the sender.
+  \item Grew the Python backend to 89 REST endpoints with $\sim$1{,}450 offline tests gating every merge, and wrote 34 API specifications and $\sim$10{,}000 lines of engineering documentation.
+\end{itemize}
+
+\role{Haddee Education}{Engineering Lead}{June -- September 2025}{San Diego, CA}
+\begin{itemize}
+  \item Led an 8-intern team through Agile sprints to ship a React, Next.js, FastAPI, and Supabase web app from 0$\to$1 on GCP App Engine, breaking down user stories and leading pull request reviews.
+\end{itemize}
+
+\role{ZenAI --- MiraclePlus (Formerly YC China) F23}{Full Stack Developer}{September -- December 2023}{Beijing, China}
+\begin{itemize}
+  \item Engineered a VC-backed startup's LLM mock-interview web app from 0$\to$1 as the sole engineer, and iterated its scoring with recruiters and user testing until three 200--500-person companies signed contracts.
+\end{itemize}
+
+\section{Research}
+\role{Control \& Learning Group --- Carnegie Mellon University}{Graduate Researcher $|$ Advisor: Prof.\ Yorie Nakahira}{February -- June 2026}{}
+\begin{itemize}
+  \item Developed an Online Adaptive Probabilistic Safety Certificate (PSC) with PhD researchers; outperformed Adaptive MPC in 3-DOF vehicle simulations with LuGre tire models under extreme conditions, including ice.
+  \item Implemented Bayesian estimators for real-time road-friction adaptation, and mapped natural-language instructions to formal safety specifications with multi-turn LLMs.
+\end{itemize}
+
+\section{Projects}
+\begin{itemize}
+  \item \textbf{\href{https://github.com/lordphone/my-av}{my-av}:} Trained a PyTorch CNN-GRU that predicts steering angle and speed from 20-frame (1-second) video, with temporal windowing and 240$\times$320 frame processing over 33 hours of driving footage.
+  \item \textbf{Operating Systems (C):} Implemented a pthread-based quicksort for UW--Madison coursework and contributed xv6 system-call entry points and a clone wrapper with pointer-argument validation.
+  \item \textbf{\href{https://github.com/lordphone/jobbing}{jobbing}:} Built a job-search system with Claude Code agent skills and Python scripts that tracks new-grad hiring at $\sim$1{,}900 companies and validates every research file.
+\end{itemize}
+
+\section{Skills}
+\begin{tabularx}{\textwidth}{@{}l @{\hspace{7pt}} >{\raggedright\arraybackslash}X@{}}
+  \textbf{Languages} & Java, C, Python, Swift, TypeScript, SQL \\[1pt]
+  \textbf{Math \& ML} & NumPy, PyTorch, CUDA, OpenCV, Bayesian Estimation \\[1pt]
+  \textbf{Tools} & Claude Code / AI Coding Tools, Git, Linux, Docker, pytest, Unit Testing, Bash \\[1pt]
+  \textbf{Certifications} & AWS Certified Solutions Architect -- Associate, AWS Certified Cloud Practitioner \\
+\end{tabularx}
+
+\end{document}

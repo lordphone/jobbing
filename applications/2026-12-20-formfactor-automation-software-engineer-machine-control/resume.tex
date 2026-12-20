@@ -1,0 +1,55 @@
+% FormFactor — Automation Software Engineer (Machine Control) — JR101342
+\documentclass[11pt, letterpaper]{article}
+\input{../../shared/preamble}
+
+\begin{document}
+
+\header{Mountain View, CA}
+
+\section{Education}
+\edu{Carnegie Mellon University}{M.S.\ in Software Engineering \ $|$ \ GPA: 4.0 / 4.0}{Expected May 2027}{}
+Selected Coursework: Foundations of Software Engineering, Distributed Systems, Machine Learning\\[1pt]
+\edu{University of Wisconsin--Madison}{B.S.\ in Computer Science \& B.S.\ in Computer Engineering \ $|$ \ GPA: 3.72 / 4.0}{May 2024}{}
+Selected Coursework: Operating Systems, Computer Architecture, Data Structure \& Programming III, Algorithms, Software Engineering
+
+\section{Work Experience}
+\role{NewsBreak}{Software Engineering Intern}{May -- August 2026}{Mountain View, CA}
+\begin{itemize}
+  \item Developed the Python backend for \href{https://apps.apple.com/app/id6762649287}{SportsBreak} ($\sim$6{,}000 installs) from its first commit to 89 REST endpoints and 7 scheduled Kubernetes jobs, with $\sim$1{,}450 offline tests gating every merge in CI.
+  \item Validated a news-alert pipeline in shadow mode on production traffic for 11 days, reviewing its decision log daily before launch, and cut low-value alerts from 34\% to 4\%.
+  \item Traced a 65\% failure rate in another team's LLM pipeline to an unbounded reasoning loop using Langfuse traces, and sized a 2{,}048-token cap that truncated none of the observed successful runs.
+  \item Fixed a silent 5-day outage in which one failed image pull left a scheduled job stuck and blocked every later run, by adding deadlines to both the job and its scheduler.
+  \item Fixed a cache that never hit because it stored 13.2 MB per user by sharing one 10.9 MB copy as the service neared its memory limit, and cut the World news feed from 25--30 client requests to one call.
+  \item Deployed the service to production on AWS EKS on day 3 with Docker, Helm, and Jenkins, and set up Prometheus metrics and Grafana dashboards to monitor it.
+\end{itemize}
+
+\role{Haddee Education}{Engineering Lead}{June -- September 2025}{San Diego, CA}
+\begin{itemize}
+  \item Led an 8-intern team through Agile sprints to ship a React, Next.js, FastAPI, and Supabase MVP on GCP App Engine, breaking down user stories, leading code reviews, and mentoring interns on Git workflows and testing.
+  \item Designed the database schemas and REST APIs behind LangChain features for resume parsing, improvement suggestions, and job matching.
+\end{itemize}
+
+\role{ZenAI --- MiraclePlus (Formerly YC China) F23}{Full Stack Developer}{September -- December 2023}{Beijing, China}
+\begin{itemize}
+  \item Built a VC-backed startup's LLM mock-interview web app from 0$\to$1 as its sole engineer (React, Next.js, PostgreSQL), iterating with clients until three 200--500-person companies signed contracts.
+  \item Owned authentication, session state, and database interactions, and refined the AI scoring with recruiters and user-testing sessions so its categories matched real hiring.
+\end{itemize}
+
+\section{Projects \& Research}
+\begin{itemize}
+  \item \textbf{Wisconsin Autonomous} (Vehicle Integration): Integrated wheel-speed encoders with voltage-to-frequency converters on the competition rover and streamed real-time sensor data to the onboard NVIDIA Jetson.
+  \item \textbf{\href{https://github.com/lordphone/my-av}{my-av}:} Trained a PyTorch CNN-GRU on CUDA and GCP Vertex AI that predicts steering angle and speed from 20-frame (1s) video, with a data pipeline over 33 hours of driving footage and streaming inference.
+  \item \textbf{Control \& Learning Group} (CMU, Feb -- June 2026): Developed an adaptive probabilistic safety certificate with PhD researchers that outperformed Adaptive MPC in 3-DOF vehicle simulations, including icy roads.
+  \item \textbf{Operating Systems} (UW--Madison): Implemented a pthread-based quicksort in C with mutexes and condition variables, and contributed xv6 system-call entry points and a clone wrapper.
+\end{itemize}
+
+\section{Skills}
+\begin{tabularx}{\textwidth}{@{}l @{\hspace{7pt}} >{\raggedright\arraybackslash}X@{}}
+  \textbf{Languages} & Python, C, Java, Go, SQL, TypeScript, JavaScript, Bash \\[1pt]
+  \textbf{Vision \& Systems} & OpenCV, NumPy, PyTorch, CUDA, NVIDIA Jetson, Linux, Bayesian Estimation \\[1pt]
+  \textbf{Backend \& Testing} & FastAPI, MongoDB, PostgreSQL, REST APIs, pytest, Unit Testing, Git, Agile/Scrum \\[1pt]
+  \textbf{Cloud \& Infra} & AWS, GCP, Kubernetes (EKS), Docker, Helm, Jenkins, Prometheus, Grafana \\[1pt]
+  \textbf{Certifications} & AWS Certified Solutions Architect -- Associate, AWS Certified Cloud Practitioner \\
+\end{tabularx}
+
+\end{document}

@@ -1,0 +1,1 @@
+| 2026-12-20 | Senseye | AI Engineer | https://apply.workable.com/j/56F6BB2046 | applied | 2026-12-20 | 2026-12-20-senseye-ai-engineer | AI Engineer Intern | Workable 56F6BB2046; Austin on-site; asks for MS/PhD or equivalent ML experience |

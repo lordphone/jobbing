@@ -57,3 +57,15 @@ As AI plans get more expensive by the day (OpenAI dropped a $500 plan yesterday)
 ```text
 Lordphone is a CMU master's student in Software Engineering (4.0 GPA, graduating May 2027) with three software internships, most recently at NewsBreak, where he was the main backend engineer and only iOS engineer on a sports app that reached about 6,000 installs. He built its Python/FastAPI backend from the first commit and ran it on Kubernetes, set up the app's 72-event analytics tracking, and as a Canadian citizen on an F-1 visa he can work in the U.S. on either OPT or TN.
 ```
+
+---
+
+- question: Summary
+- company: Senseye (AI Engineer)
+- date: 2026-12-20
+- author: Claude (not yet reviewed)
+- story: inventory `pj-my-av`, `nb-llm-pipeline`
+
+```text
+I'm finishing an M.S. in Software Engineering at Carnegie Mellon (May 2027). On my own I built a PyTorch CNN-GRU that predicts steering and speed from one second of driving video, trained on 33 hours of Comma2k19 locally and on Vertex AI. At NewsBreak I built an LLM scoring pipeline, ran it in shadow on production traffic for 11 days, and cut filler alerts from 34% to 4% before launch.
+```

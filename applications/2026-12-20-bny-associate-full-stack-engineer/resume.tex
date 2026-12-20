@@ -1,0 +1,54 @@
+% BNY — Associate, Full-Stack Engineer — Req 84367 — Jersey City, NJ
+\documentclass[11pt, letterpaper]{article}
+\input{../../shared/preamble}
+
+\begin{document}
+
+\header{Mountain View, CA}
+
+\section{Education}
+\edu{Carnegie Mellon University}{M.S.\ in Software Engineering \ $|$ \ GPA: 4.0 / 4.0}{Expected May 2027}{}
+Selected Coursework: Foundations of Software Engineering, Distributed Systems, Software Refactoring\\[1pt]
+\edu{University of Wisconsin--Madison}{B.S.\ in Computer Science \& B.S.\ in Computer Engineering \ $|$ \ GPA: 3.72 / 4.0}{May 2024}{}
+Selected Coursework: Software Engineering, Algorithms, Data Structure \& Programming III, Operating Systems
+
+\section{Work Experience}
+\role{NewsBreak}{Full-Stack Engineer Intern}{May -- August 2026}{Mountain View, CA}
+\begin{itemize}
+  \item Shipped \href{https://apps.apple.com/app/id6762649287}{SportsBreak} to the App Store as the primary iOS engineer and sole backend author; the app reached $\sim$6{,}000 installs and 1{,}119 peak daily active users, with Firebase sign-in (Google, Apple, email) and a 72-event Amplitude analytics catalog.
+  \item Built the Python FastAPI and MongoDB backend from its first commit to 89 REST endpoints, with $\sim$1{,}450 offline tests and a ruff, pyright, and pytest gate that blocks every merge in CI.
+  \item Developed server-driven UI over 27 widget types so a new feed surface ships without an App Store release, cut the World news feed from 25--30 client requests to one backend call, and fixed a cache that never hit because it stored 13.2 MB per user by sharing one 10.9 MB copy.
+  \item Moved nine third-party integrations server-side so the iOS app ships zero third-party API credentials, reopened two closed security tickets after checking the code and finding the fixes absent, and shipped \href{https://apps.apple.com/app/id6758861738}{DramaBreak}'s Stripe web checkout with a signature-verified webhook as the only trusted fulfillment path.
+  \item Deployed the service to production on AWS Kubernetes (EKS) on day 3 with Docker, Helm, and Jenkins, then fixed a silent 5-day outage in which one failed image pull blocked every later scheduled job.
+  \item Wrote 34 contract-first API specs and $\sim$10{,}000 lines of engineering documentation, started the team's Jira backlog, and onboarded the team's second engineer end to end.
+\end{itemize}
+
+\role{Haddee Education}{Engineering Lead}{June -- September 2025}{San Diego, CA}
+\begin{itemize}
+  \item Led an 8-intern team through Agile sprints to ship a React, Next.js, FastAPI, and Supabase web app from 0$\to$1 on GCP App Engine, breaking down user stories and leading pull request reviews.
+  \item Designed the database schemas and REST APIs behind LangChain resume parsing, improvement suggestions, and AI job matching, and mentored interns on Git workflows, testing, and scalable code.
+\end{itemize}
+
+\role{ZenAI --- MiraclePlus (Formerly YC China) F23}{Full Stack Developer}{September -- December 2023}{Beijing, China}
+\begin{itemize}
+  \item Engineered a VC-backed startup's LLM mock-interview web app from 0$\to$1 as the sole engineer in React, Next.js, Supabase, and PostgreSQL; owned authentication, session state, and database interactions.
+  \item Iterated the scoring and UI with recruiters and user testing so categories matched real hiring, and demoed the product until three 200--500-person companies signed contracts.
+\end{itemize}
+
+\section{Projects \& Leadership}
+\begin{itemize}
+  \item \textbf{\href{https://github.com/lordphone/jobbing}{jobbing}:} Built a personal job-search system with Claude Code agent skills and Python scripts that tracks new-grad hiring at $\sim$1{,}900 companies and validates every research file, sending failures back for a rerun.
+  \item \textbf{\href{https://github.com/lordphone/my-av}{my-av}:} Trained a PyTorch CNN-GRU that predicts steering angle and speed from 1-second video, with a data pipeline over 33 hours of driving footage and streaming inference on GCP Vertex AI.
+  \item \textbf{ECE Leadership \& Engagement Fellow} (CMU, Aug 2026 -- present): Own budgeting, marketing, and outreach for ECE student programs, including company-sponsored hackathons and alumni events.
+\end{itemize}
+
+\section{Skills}
+\begin{tabularx}{\textwidth}{@{}l @{\hspace{7pt}} >{\raggedright\arraybackslash}X@{}}
+  \textbf{Languages} & Java, JavaScript, TypeScript, HTML, CSS, Python, SQL, Swift, C \\[1pt]
+  \textbf{Frameworks} & React, Next.js, Express, FastAPI, Pydantic, SwiftUI, Firebase, Supabase, Stripe \\[1pt]
+  \textbf{Data \& Testing} & PostgreSQL, MongoDB, MySQL, REST APIs, pytest, Unit Testing, ruff, pyright \\[1pt]
+  \textbf{Cloud \& DevOps} & Docker, Kubernetes (EKS), AWS, GCP, Helm, Jenkins, GitHub Actions, Git, Agile/Scrum \\[1pt]
+  \textbf{Certifications} & AWS Certified Solutions Architect -- Associate, AWS Certified Cloud Practitioner \\
+\end{tabularx}
+
+\end{document}

@@ -190,3 +190,37 @@ The Applied AI team's work also looks a lot like the part of my internship I enj
 ```text
 Ever since becoming a heavy LLM user alongside multiple AI-powered tools, I've been battling with the tradeoff between cost, speed, and reliability. I've also been fascinated by how providers are able to provide these services at a low cost, which is something I always imagined I would work on, and it's exactly what FlexAI is building. Back when I was on the lookout for a token plan for my coding tasks, I even bought coding plans from Z.AI, MiniMax, and Kimi out of pocket and tested their caching and long context to see which providers were cutting corners.
 ```
+
+---
+
+- question: Why Hedge, and why is this the right role for you right now?
+- company: Hedge (Software Engineer, New Grad)
+- date: 2026-12-20
+- author: Claude (he asked for "chill slightly quirky"; not yet reviewed)
+- story: inventory `nb-llm-pipeline`
+
+```text
+Your example about a broker fixing a detail in a follow-up email is pretty much the problem I spent last summer on, just with sports news instead of insurance. At NewsBreak I built the pipeline that decides whether a story is worth a push notification, and every decision left a row saying why it fired or why it didn't. When someone asked why they got an alert, or why they didn't, I could point at the exact reason. I don't know insurance yet, but your posting says I can learn it there, so I'm taking you at your word. I graduate in May 2027, which lines up nicely with a new grad role.
+```
+
+---
+
+- question: Cover letter
+- company: Senseye (AI Engineer)
+- date: 2026-12-20
+- author: Claude (not yet reviewed)
+- story: inventory `pj-my-av`, `nb-retired-detector`, `nb-llm-pipeline`
+
+```text
+Hi Senseye team,
+
+Your models learn from video, and the ML project I've put the most time into is a video model. I built a PyTorch CNN-GRU that predicts steering angle and speed from 20 frames of driving footage. Most of the work was the data pipeline: 33 hours of Comma2k19, temporal windowing and frame processing, then training on a local GPU and on Vertex AI, with streaming inference at the end.
+
+Your posting asks for negative results to get written up, which I've done in production. At NewsBreak my first breaking-news detector counted how many publishers covered a story. After 19 hours of shadow data it turned out to be about 15 hours too slow to ever be useful, so I deleted it two days after writing it and kept the idea only as an offline check.
+
+What replaced it was an LLM scoring pipeline. When I hand-graded its alerts, stories where nothing happened scored 89 and real events scored 90, so I added a step that asks the model whether the event actually happened. After 11 days in shadow on production traffic, filler dropped from 34% of alerts to 4%, and then it went live.
+
+I'm finishing my M.S. in Software Engineering at Carnegie Mellon in May 2027.
+
+Lordphone Wen
+```

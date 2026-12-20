@@ -1,0 +1,1 @@
+| 2026-12-20 | Impiricus | Software Engineer | https://job-boards.greenhouse.io/impiricus/jobs/5511994008 | draft | — | 2026-12-20-impiricus-software-engineer | Full-Stack Engineer Intern | 5511994008; Atlanta / New York / Remote US; $100–115K; healthcare (HCP engagement) |

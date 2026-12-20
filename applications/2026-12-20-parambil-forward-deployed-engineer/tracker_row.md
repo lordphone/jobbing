@@ -1,0 +1,1 @@
+| 2026-12-20 | Parambil | Forward Deployed Engineer | https://jobs.ashbyhq.com/parambil/24abfa21-0acf-42c6-8e4d-644a70eba9cd | applied | — | 2026-12-20-parambil-forward-deployed-engineer | AI Engineer Intern | NYC on site 5 days/week; $140–180K + equity; customer travel 1–3x/quarter; new grads welcome |

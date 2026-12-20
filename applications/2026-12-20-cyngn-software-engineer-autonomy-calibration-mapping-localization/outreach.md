@@ -1,0 +1,17 @@
+# Outreach — Cyngn, Software Engineer, Autonomy - Calibration, Mapping & Localization
+
+**Search:**
+- [Cyngn Carnegie Mellon](https://www.linkedin.com/search/results/people/?keywords=Cyngn%20Carnegie%20Mellon)
+- [Cyngn University of Wisconsin](https://www.linkedin.com/search/results/people/?keywords=Cyngn%20University%20of%20Wisconsin)
+- [Cyngn localization mapping](https://www.linkedin.com/search/results/people/?keywords=Cyngn%20localization%20mapping)
+
+## Note (290 chars, [Name] counted as 10)
+
+```text
+Hi [Name]! I'm at CMU for my master's and applying for Cyngn's SWE, Mapping & Localization role. Would you be open to taking a look at my resume, and referring me if it seems like a fit? Kept it short out of respect for your time, but I'd love to chat more if you're open to it. Thanks!
+```
+
+## Contacts
+
+| Name | Link | Type | Sent | Status | Notes |
+|------|------|------|------|--------|-------|
