@@ -224,3 +224,51 @@ I'm finishing my M.S. in Software Engineering at Carnegie Mellon in May 2027.
 
 Lordphone Wen
 ```
+
+---
+
+- question: What specifically about Monogram caught your attention?
+- company: Monogram (Software Engineer, Agent Capabilities)
+- date: 2026-12-20
+- author: Claude (written by a form agent during the 2026-12-20 batch; he has not reviewed it)
+- story: inventory `pj-jobbing`, `nb-morning-digest`
+
+```text
+I already let an agent run a part of my daily life. My job search runs on a system I built with Claude Code: sub-agents track new-grad hiring at about 1,900 companies, a script checks every result and sends bad ones back for a rerun, and it fills in application forms in the browser, this one included. It isn't allowed to type passwords or solve CAPTCHAs, so it stops and hands those to me. Monogram is building that kind of agent for everyone's daily life, and figuring out what an agent should do on its own and when it should ask is the part I want to work on. The "thinks ahead for you" line also caught my eye, since at NewsBreak I shipped a personalized LLM morning digest that about 81% of our users ended up viewing.
+```
+
+---
+
+- question: Why are you interested in joining InstaLily?
+- company: InstaLILY (Software Engineer I, General - Toronto)
+- date: 2026-12-20
+- author: Claude (written by a form agent during the 2026-12-20 batch; he has not reviewed it)
+- story: inventory `za-demos-contracts`, `nb-llm-pipeline`
+
+```text
+InstaLILY's engineers work directly with the customers whose work the software changes, inside companies like distributors and equipment rental firms, and that's the setup where I've done my best work. At ZenAI I was the only engineer on an LLM mock-interview app. I demoed it to clients and recruiters and kept changing the AI scoring until it matched how they actually hire, and three companies with 200 to 500 employees signed contracts. I also like that Lily stays after the software ships and keeps it working. At NewsBreak I ran my LLM alert pipeline on real production traffic for 11 days before it sent a single notification, and once it was live it cut low-value alerts from 34% to 4%.
+```
+
+---
+
+- question: Why Goaly
+- company: Goaly (AI Infra Engineer -- Early Career)
+- date: 2026-12-20
+- author: Claude (written by a form agent during the 2026-12-20 batch; he has not reviewed it)
+- story: inventory `nb-llm-failure` (inventory/newsbreak.md); CMU coursework (inventory/education.md)
+
+```text
+Your posting says a slow training job could come from anywhere in the stack, and the part of my internship I liked most was exactly that kind of hunt. At NewsBreak I helped debug another team's LLM pipeline where about 65% of runs failed. The Langfuse traces showed the model stuck in a reasoning loop with no token limit, so a run would go all the way to 16,384 tokens and come back with empty JSON. I sized a 2,048-token cap from the lengths of the successful reads, and a simple binomial model predicted 49 to 66% failures against the 65% we actually saw. I haven't written GPU kernels or worked on distributed training. I've taken Distributed Systems and Large Language Model Systems at CMU, and I want to learn the rest on real training and rollout workloads.
+```
+
+---
+
+- question: Why do you want to work at Gauntlet?
+- company: Gauntlet (Software Engineer (Early Career))
+- date: 2026-12-20
+- author: Claude (written by a form agent during the 2026-12-20 batch; he has not reviewed it)
+- story: inventory `nb-llm-pipeline`, `nb-cronjob-outage` (inventory/newsbreak.md); `pj-jobbing` (inventory/projects.md). No crypto / DeFi in inventory, so the answer says so.
+
+```text
+Gauntlet runs systems that manage real client money in markets that never close, and the part of my internship I liked most was keeping a production system honest. At NewsBreak I ran my LLM alert pipeline on live traffic for 11 days before it sent a single notification. When one of my scheduled jobs silently stopped for 5 days, I traced it to an image pull that never failed outright and added deadlines so it couldn't hang that way again. I'll be upfront that I haven't built anything onchain, so crypto and DeFi would be new to me and I'd be learning that side on the job. I do already build the way your posting describes. My job search runs on a system I built with Claude Code, where sub-agents research about 1,900 companies and a script checks every result and sends bad ones back for a rerun, because I don't trust agent output I haven't checked.
+```

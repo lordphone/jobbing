@@ -115,3 +115,15 @@ Python is what I use most. At NewsBreak I wrote the FastAPI backend for a sports
 ```text
 At China Unicom I used SQL to dig through large traffic datasets from ride-share apps and roadside cameras and pull out bike-share and car traffic patterns for each district. At ZenAI I built a mock-interview web app on PostgreSQL through Supabase and owned the database side of it, including auth and session data.
 ```
+
+---
+
+- question: What will you bring to InstaLily?
+- company: InstaLILY (Software Engineer I, General - Toronto)
+- date: 2026-12-20
+- author: Claude (written by a form agent during the 2026-12-20 batch; he has not reviewed it)
+- story: inventory `nb-ownership`, `nb-fastapi-backend`, `nb-agentic-search`, `hd-lead-mvp`; profile.md personal (directs and reviews AI coding agents)
+
+```text
+I've shipped LLM features to real users and owned the backend behind them. This summer at NewsBreak I was the primary iOS engineer and the only backend author on SportsBreak, a sports news app that reached about 6,000 installs. I wrote its Python FastAPI backend from the first commit to 89 endpoints on AWS Kubernetes, with about 1,450 offline tests that had to pass in CI before any merge. I also built its LLM search. The first question runs a fixed RAG lookup, follow-ups go to a tool-calling agent with a cap on calls, and the model only picks a source number while the server fills in the link, so it can't make up a citation. Before that I led a team of 8 interns at Haddee Education through sprints to ship a React, FastAPI and Supabase MVP, reviewing their pull requests. Most of my coding now is directing and reviewing AI coding agents: I talk through the design with the agent first, then review the code it writes.
+```

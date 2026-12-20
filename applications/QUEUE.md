@@ -2,11 +2,12 @@
 
 Rewritten by `.agents/skills/apply-batch/scripts/queue.py`. Edit queue.json through the script, not by hand.
 
-Submitted 6 · Running 5 · Needs you 13 · Ready 23 · To build 0 · Skipped 3
+Submitted 18 · Running 4 · Needs you 14 · Ready 11 · To build 0 · Skipped 3
 
-## Needs you (2)
+## Needs you (3)
 
 - **Charles Schwab** — Software Development Engineer (React/.NET) (closes 2026-12-23): career-schwab.icims.com does not resolve (iCIMS outage); retry before Dec 23 · other · [posting](https://www.schwabjobs.com/job/austin/software-development-engineer-react-net/33727/99110008384)
+- **BlueCross BlueShield of Tennessee** — Associate Software Engineer II (closes 2026-12-26): SSN last 4 required (his to enter); then steps 4-7 · workday · [posting](https://bcbst.wd1.myworkdayjobs.com/External/job/USA-TN-Chattanooga-Remote/Associate-Software-Engineer-II_R-52243)
 - **Charles Schwab** — Junior Full Stack Java Engineer (closes 2026-12-27): career-schwab.icims.com does not resolve (iCIMS outage); retry before Dec 27 · other · [posting](https://www.schwabjobs.com/job/austin/junior-full-stack-java-engineer/33727/103791841792)
 
 ## Sign in first (11)
@@ -25,31 +26,18 @@ Open the posting in Chrome, sign in or create the account, leave the tab open, a
 - **Highmark Health** — Associate Technical Engineer · workday · [posting](https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/PA-Working-at-Home---Pennsylvania/Associate-Technical-Engineer_J292841)
 - **Highmark Health** — Associate Technical Engineer · workday · [posting](https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/PA-Working-at-Home---Pennsylvania/Associate-Technical-Engineer_J288320)
 
-## Running (5)
+## Running (4)
 
-- **BlueCross BlueShield of Tennessee** — Associate Software Engineer II (closes 2026-12-26)
-- **Monogram** — Software Engineer, Agent Capabilities
-- **Orbital** — AI Ops Engineer (GTM)
-- **Fortinet** — Early Careers: Software Engineer – Cloud Platform (FortiSIEM) · Chrome tab "Confirm Your Identity"
-- **Nintendo** — Assoc Engineer (NTD)
-
-## Ready to apply (23)
-
-- **Cyngn** — Software Engineer, Autonomy - Calibration, Mapping & Localization
-- **InstaLILY** — Software Engineer I, General - Toronto
-- **Goaly** — AI Infra Engineer -- Early Career
-- **Impiricus** — Software Engineer
-- **Gauntlet Networks** — Software Engineer (Early Career)
-- **Amplitude** — Software Engineer I, Session Replay - Infrastructure
-- **Amplitude** — Software Engineer I, Session Replay - Product Engineering
-- **Esri** — DevSecOps Engineer I
-- **Triumph Labs** — Data Engineer
 - **Commure** — Forward Deployed Engineer
 - **neurohire.ai** — Software Engineering
-- **eClerx** — AI Engineer: Oracle: no account needed, email then an emailed code (checked Fortinet 2026-12-20)
+- **eClerx** — AI Engineer
+- **neurohire.ai** — AI & ML Engineer
+
+## Ready to apply (11)
+
+- **Cyngn** — Software Engineer, Autonomy - Calibration, Mapping & Localization
 - **eClerx** — Software Engineer: Oracle: no account needed, email then an emailed code (checked Fortinet 2026-12-20)
 - **Chubb** — Associate Developer: Oracle: no account needed, email then an emailed code (checked Fortinet 2026-12-20)
-- **neurohire.ai** — AI & ML Engineer
 - **BNY** — Associate, Full-Stack Engineer: Oracle: no account needed, email then an emailed code (checked Fortinet 2026-12-20)
 - **Rocscience** — Software Developer
 - **Supermicro** — Software Engineer
@@ -59,14 +47,26 @@ Open the posting in Chrome, sign in or create the account, leave the tab open, a
 - **Lumen Technologies** — AI Technologist - Data Engineer
 - **MUFG** — .NET Developer, Analyst: tab closed to stay at 5; Workday saved steps 1-2; redo step 3 (family/state-owned: No), EEO, Review
 
-## Submitted (6)
+## Submitted (18)
 
 - **Republic Services** — Full Stack Engineer I (closes 2026-12-22)
 - **Evio** — Associate AI Software Engineer (closes 2027-01-04)
 - **Parambil** — Forward Deployed Engineer
+- **Monogram** — Software Engineer, Agent Capabilities
+- **Orbital** — AI Ops Engineer (GTM)
 - **Senseye** — AI Engineer
 - **Hedge (Hedge Specialty)** — Software Engineer, New Grad
+- **Fortinet** — Early Careers: Software Engineer – Cloud Platform (FortiSIEM)
 - **Esri** — Spatial Data Engineer I
+- **Nintendo** — Assoc Engineer (NTD)
+- **InstaLILY** — Software Engineer I, General - Toronto
+- **Goaly** — AI Infra Engineer -- Early Career
+- **Impiricus** — Software Engineer
+- **Gauntlet Networks** — Software Engineer (Early Career)
+- **Amplitude** — Software Engineer I, Session Replay - Infrastructure
+- **Amplitude** — Software Engineer I, Session Replay - Product Engineering
+- **Esri** — DevSecOps Engineer I
+- **Triumph Labs** — Data Engineer
 
 ## Skipped (3)
 

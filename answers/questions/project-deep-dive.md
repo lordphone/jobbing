@@ -127,3 +127,19 @@ It's also a big part of why this role appeals to me. A CMS-driven site like cohe
 ```text
 I built a breaking-news alert system at NewsBreak that people actually got on their phones. The first version scored every article from 0 to 100 and sent the top ones, and it kept sending junk. So I hand-graded a pile of alerts and found that stories where nothing had happened scored a median of 89, and confirmed events scored 90. A better threshold was never going to fix that. I added a step where the model first says whether the event happened, is speculation, or isn't an event at all, then ran the whole thing in shadow on production traffic for 11 days with a logged reason for every decision. Filler went from 34% of alerts to 4%, and then it went live. I was also the only backend author on that app from the first commit, and it reached about 6,000 installs.
 ```
+
+---
+
+- question: What's a project you've worked on that you're proud of?
+- company: Monogram (Software Engineer, Agent Capabilities)
+- date: 2026-12-20
+- author: Claude (written by a form agent during the 2026-12-20 batch; he has not reviewed it)
+- story: inventory `nb-agentic-search`
+
+```text
+The project I'm proudest of is the AI search I built for SportsBreak, the sports news app I worked on during my NewsBreak internship (https://apps.apple.com/app/id6762649287). You ask it something like "how did the Dodgers do last night" and it streams back an answer with sources.
+
+The decision I spent the most time on was how much freedom to give the model. On the first question, my code does the retrieval and the model only writes the answer, so it's fast and predictable. On follow-ups the model can call five tools, things like scores and standings, with a cap on hops and time so it can't loop forever. It also can't write a link. It cites a source by number and the server fills in the real URL, so every citation points to an article that exists.
+
+Search itself was the hardest part. If you searched the Dodgers question as typed, you got WNBA and Godzilla articles. I tried embeddings to work out which team the question meant, and they kept landing on one blurry match. So I switched to plain rules that swap the names in the question for the exact team names the app uses. That got 20 of 20 real logged queries right that used to return nothing.
+```

@@ -1,1 +1,1 @@
-| 2026-12-20 | Nintendo | Assoc Engineer (NTD) | https://careers.nintendo.com/?gh_jid=4557423009 | draft | — | 2026-12-20-nintendo-assoc-engineer-ntd | Software Engineering Intern | Greenhouse 4557423009; Redmond onsite; $108–174K; wants C/C++/C#; no visa sponsorship |
+| 2026-12-20 | Nintendo | Assoc Engineer (NTD) | https://careers.nintendo.com/?gh_jid=4557423009 | applied | 2026-12-20 | 2026-12-20-nintendo-assoc-engineer-ntd | Software Engineering Intern | Greenhouse 4557423009; Redmond onsite; $108–174K; wants C/C++/C#; no visa sponsorship |
