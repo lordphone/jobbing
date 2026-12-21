@@ -2,27 +2,20 @@
 
 Rewritten by `.agents/skills/apply-batch/scripts/queue.py`. Edit queue.json through the script, not by hand.
 
-Submitted 36 · Running 2 · Needs you 5 · Ready 0 · To build 0 · Skipped 7
+Submitted 38 · Running 2 · Needs you 3 · Ready 0 · To build 0 · Skipped 7
 
-## Needs you (2)
+## Needs you (3)
 
 - **Charles Schwab** — Software Development Engineer (React/.NET) (closes 2026-12-23): career-schwab.icims.com does not resolve (iCIMS outage); retry before Dec 23 · other · [posting](https://www.schwabjobs.com/job/austin/software-development-engineer-react-net/33727/99110008384)
 - **Charles Schwab** — Junior Full Stack Java Engineer (closes 2026-12-27): career-schwab.icims.com does not resolve (iCIMS outage); retry before Dec 27 · other · [posting](https://www.schwabjobs.com/job/austin/junior-full-stack-java-engineer/33727/103791841792)
-
-## Sign in first (3)
-
-Open the posting in Chrome, sign in or create the account, leave the tab open, and tell Claude.
-
-- **Deloitte** — Applied AI Engineer I: Deloitte careers site needs a login (resume agent) · Chrome tab "Login | Deloitte US" · other · [posting](https://apply.deloitte.com/en_US/careers/JobDetail/Applied-AI-Engineer-I/367407)
-- **Ryan** — Full Stack AI Engineer - May 2027 Grads · Chrome tab "Create Account" · workday · [posting](https://ryan.wd1.myworkdayjobs.com/RyanCareers/job/Plano/Full-Stack-AI-Engineer_R0019979-1)
-- **Highmark Health** — Associate Technical Engineer · Chrome tab "Create Account" · workday · [posting](https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/PA-Working-at-Home---Pennsylvania/Associate-Technical-Engineer_J288320)
+- **Deloitte** — Applied AI Engineer I: Deloitte: clicks/keys not reaching tab (window focus); personal info filled unsaved; education school must become CMU; work history + acknowledgements left · Chrome tab "Login | Deloitte US" · other · [posting](https://apply.deloitte.com/en_US/careers/JobDetail/Applied-AI-Engineer-I/367407)
 
 ## Running (2)
 
 - **FormFactor** — Automation Software Engineer (Machine Control) · Chrome tab "Careers at FormFactor"
-- **Gartner** — Full stack Software Engineer - Gartner Conferences & Marketing · Chrome tab "Full stack Software Engineer - Gartner Conferences & Marketing"
+- **Ryan** — Full Stack AI Engineer - May 2027 Grads · Chrome tab "Full Stack AI Engineer - May 2027 Grads"
 
-## Submitted (36)
+## Submitted (38)
 
 - **Republic Services** — Full Stack Engineer I (closes 2026-12-22)
 - **BlueCross BlueShield of Tennessee** — Associate Software Engineer II (closes 2026-12-26)
@@ -57,8 +50,10 @@ Open the posting in Chrome, sign in or create the account, leave the tab open, a
 - **Supermicro** — Software Engineer
 - **Nexxen** — Data Engineer
 - **Capgemini** — Junior AI-Native Software Engineer
+- **Gartner** — Full stack Software Engineer - Gartner Conferences & Marketing
 - **EXL** — Junior Developer
 - **Lumen Technologies** — AI Technologist - Data Engineer
+- **Highmark Health** — Associate Technical Engineer
 - **MUFG** — .NET Developer, Analyst
 
 ## Skipped (7)
