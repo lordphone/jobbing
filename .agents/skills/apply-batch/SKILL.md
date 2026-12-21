@@ -45,6 +45,7 @@ Run `python3 $AB/queue.py targets --exclude "<companies he ruled out>" -- <recen
   - the form URL when the company page wraps a Greenhouse form
   - a stale tab from an earlier attempt
 - **Blank Workday form after sign-in** (seen 2026-12-21: Gartner, Snap, Cadence). The header shows him signed in but the form body is empty. A plain reload often stays blank. Fix it yourself before anything else: open the job posting URL (without `/apply`) in the same tab, click Apply, then Apply Manually. The form then renders. Never make this his step.
+- **Prefilled fields are not trusted** (his rule, 2026-12-21). Every form agent prompt says: re-check every field, including ones the portal or an old profile filled or marked "complete" (address, city, phone, LinkedIn, education, majors, dates, work history), and correct anything that differs from inventory. Replace any attached resume with the folder's PDF and report which file ended up attached. Before answering "applied here before?", check TRACKER.md and the portal's own application list.
 - When a sign-in portal is ready, it takes the next free slot. That happens when he says he has signed in and left the tab open. Its agent works in that existing tab and never touches the login fields.
 
 ## 4. When an agent reports back

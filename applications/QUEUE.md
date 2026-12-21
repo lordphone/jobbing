@@ -2,29 +2,25 @@
 
 Rewritten by `.agents/skills/apply-batch/scripts/queue.py`. Edit queue.json through the script, not by hand.
 
-Submitted 50 · Running 0 · Needs you 5 · Ready 4 · To build 0 · Skipped 10
+Submitted 52 · Running 2 · Needs you 2 · Ready 3 · To build 0 · Skipped 10
 
 ## Needs you (2)
 
 - **Charles Schwab** — Software Development Engineer (React/.NET) (closes 2026-12-23): career-schwab.icims.com does not resolve (iCIMS outage); retry before Dec 23 · other · [posting](https://www.schwabjobs.com/job/austin/software-development-engineer-react-net/33727/99110008384)
 - **Charles Schwab** — Junior Full Stack Java Engineer (closes 2026-12-27): career-schwab.icims.com does not resolve (iCIMS outage); retry before Dec 27 · other · [posting](https://www.schwabjobs.com/job/austin/junior-full-stack-java-engineer/33727/103791841792)
 
-## Sign in first (3)
+## Running (2)
 
-Open the posting in Chrome, sign in or create the account, leave the tab open, and tell Claude.
+- **Amazon/AWS** — Forward Deployed Engineer, AWS SDE Early Career (US) 2027 · Chrome tab "Amazon A to Z"
+- **Microsoft** — Software Engineer II
 
-- **Amazon/AWS** — Systems Development Engineer, Early Career – 2027 (US) · Chrome tab "Log in | Amazon A to Z" · other · [posting](https://www.amazon.jobs/en/jobs/10627336/systems-development-engineer-early-career-2027-us)
-- **Amazon/AWS** — Forward Deployed Engineer, AWS SDE Early Career (US) 2027 · other · [posting](https://www.amazon.jobs/en/jobs/10624863/forward-deployed-engineer-aws-sde-early-career-us-2027)
-- **Microsoft** — Software Engineer II - Backend · Chrome tab "Software Engineer II - Backend | Microsoft Careers" · other · [posting](https://apply.careers.microsoft.com/careers/job/1970393557112994)
-
-## Ready to apply (4)
+## Ready to apply (3)
 
 - **Robinhood** — Software Engineer: PERM-style ad (degree + 1 yr), Robinhood caps 3 apps/90 days — paused for his call
 - **Robinhood** — Software Engineer, Credit Cards & Banking Platform: PERM-style ad (degree + 2 yrs) — paused for his call
-- **Microsoft** — Software Engineer II
 - **Microsoft** — Software Engineer II - Full Stack
 
-## Submitted (50)
+## Submitted (52)
 
 - **Republic Services** — Full Stack Engineer I (closes 2026-12-22)
 - **BlueCross BlueShield of Tennessee** — Associate Software Engineer II (closes 2026-12-26)
@@ -76,6 +72,8 @@ Open the posting in Chrome, sign in or create the account, leave the tab open, a
 - **Cadence** — AI Engineer
 - **Twitch** — Software Engineer I, Creator Monetization
 - **Amazon/AWS** — Software Engineer I, Ads
+- **Amazon/AWS** — Systems Development Engineer, Early Career – 2027 (US)
+- **Microsoft** — Software Engineer II - Backend · Chrome tab "Submit application for Software Engineer II - Backend"
 
 ## Skipped (10)
 
