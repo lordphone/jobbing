@@ -1,1 +1,1 @@
-| 2026-12-20 | neurohire.ai | AI & ML Engineer | https://apply.workable.com/neurohire-dot-a-i/j/05C3F4EF3F/ | draft | — | 2026-12-20-neurohire-ai-ai-and-ml-engineer | AI Engineer Intern | Workable 05C3F4EF3F; remote US; asks for a master's; no pay posted |
+| 2026-12-20 | neurohire.ai | AI & ML Engineer | https://apply.workable.com/neurohire-dot-a-i/j/05C3F4EF3F/ | applied | 2026-12-21 | 2026-12-20-neurohire-ai-ai-and-ml-engineer | AI Engineer Intern | Workable 05C3F4EF3F; remote US; asks for a master's; no pay posted |

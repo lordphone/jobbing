@@ -1,1 +1,1 @@
-| 2026-12-20 | eClerx | AI Engineer | https://fa-ewji-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/86124 | draft | — | 2026-12-20-eclerx-ai-engineer | AI Engineer Intern | Req 86124; NY hybrid |
+| 2026-12-21 | eClerx | AI Engineer | https://fa-ewji-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/86124 | applied | — | 2026-12-20-eclerx-ai-engineer | AI Engineer Intern | Req 86124; NY hybrid |
