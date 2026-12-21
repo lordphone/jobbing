@@ -2,7 +2,7 @@
 
 Rewritten by `.agents/skills/apply-batch/scripts/queue.py`. Edit queue.json through the script, not by hand.
 
-Submitted 47 · Running 1 · Needs you 3 · Ready 0 · To build 0 · Skipped 10
+Submitted 48 · Running 0 · Needs you 3 · Ready 0 · To build 0 · Skipped 10
 
 ## Needs you (2)
 
@@ -15,11 +15,7 @@ Open the posting in Chrome, sign in or create the account, leave the tab open, a
 
 - **Intuit** — Software Developer 1, TurboTax Canada · Chrome tab "Applying to Software Developer 1, TurboTax Canada | Intuit Inc." · avature · [posting](https://jobs.intuit.com/job/toronto/software-developer-1-turbotax-canada/27595/104435986688)
 
-## Running (1)
-
-- **Twitch** — Software Engineer I, Creator Monetization
-
-## Submitted (47)
+## Submitted (48)
 
 - **Republic Services** — Full Stack Engineer I (closes 2026-12-22)
 - **BlueCross BlueShield of Tennessee** — Associate Software Engineer II (closes 2026-12-26)
@@ -68,6 +64,7 @@ Open the posting in Chrome, sign in or create the account, leave the tab open, a
 - **Snap** — Software Engineer, Augmented Reality, Level 3
 - **Weights & Biases** — Software Engineer, Weave - W&B
 - **Cadence** — AI Engineer
+- **Twitch** — Software Engineer I, Creator Monetization
 
 ## Skipped (10)
 
