@@ -2,25 +2,29 @@
 
 Rewritten by `.agents/skills/apply-batch/scripts/queue.py`. Edit queue.json through the script, not by hand.
 
-Submitted 52 · Running 3 · Needs you 2 · Ready 2 · To build 0 · Skipped 10
+Submitted 53 · Running 1 · Needs you 3 · Ready 2 · To build 0 · Skipped 10
 
 ## Needs you (2)
 
 - **Charles Schwab** — Software Development Engineer (React/.NET) (closes 2026-12-23): career-schwab.icims.com does not resolve (iCIMS outage); retry before Dec 23 · other · [posting](https://www.schwabjobs.com/job/austin/software-development-engineer-react-net/33727/99110008384)
 - **Charles Schwab** — Junior Full Stack Java Engineer (closes 2026-12-27): career-schwab.icims.com does not resolve (iCIMS outage); retry before Dec 27 · other · [posting](https://www.schwabjobs.com/job/austin/junior-full-stack-java-engineer/33727/103791841792)
 
-## Running (3)
+## Sign in first (1)
 
-- **Amazon/AWS** — Forward Deployed Engineer, AWS SDE Early Career (US) 2027 · Chrome tab "Amazon A to Z"
+Open the posting in Chrome, sign in or create the account, leave the tab open, and tell Claude.
+
+- **Amazon/AWS** — Forward Deployed Engineer, AWS SDE Early Career (US) 2027: Identity verification asks DOB + SSN; he types them, then Review & submit · Chrome tab "Amazon A to Z" · other · [posting](https://www.amazon.jobs/en/jobs/10624863/forward-deployed-engineer-aws-sde-early-career-us-2027)
+
+## Running (1)
+
 - **Microsoft** — Software Engineer II
-- **Microsoft** — Software Engineer II - Full Stack
 
 ## Ready to apply (2)
 
 - **Robinhood** — Software Engineer: PERM-style ad (degree + 1 yr), Robinhood caps 3 apps/90 days — paused for his call
 - **Robinhood** — Software Engineer, Credit Cards & Banking Platform: PERM-style ad (degree + 2 yrs) — paused for his call
 
-## Submitted (52)
+## Submitted (53)
 
 - **Republic Services** — Full Stack Engineer I (closes 2026-12-22)
 - **BlueCross BlueShield of Tennessee** — Associate Software Engineer II (closes 2026-12-26)
@@ -74,6 +78,7 @@ Submitted 52 · Running 3 · Needs you 2 · Ready 2 · To build 0 · Skipped 10
 - **Amazon/AWS** — Software Engineer I, Ads
 - **Amazon/AWS** — Systems Development Engineer, Early Career – 2027 (US)
 - **Microsoft** — Software Engineer II - Backend
+- **Microsoft** — Software Engineer II - Full Stack
 
 ## Skipped (10)
 
