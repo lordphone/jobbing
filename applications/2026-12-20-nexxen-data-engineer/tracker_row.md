@@ -1,1 +1,1 @@
-| 2026-12-20 | Nexxen | Data Engineer | https://jobs.ashbyhq.com/nexxen/5b8a2db7-00e6-4b33-bcdc-8e39da64990f | draft | — | 2026-12-20-nexxen-data-engineer | Software Engineering Intern | Bellevue hybrid; $110–150K; asks 2+ yrs DE, Spark/Kafka/Vertica (not in inventory) |
+| 2026-12-20 | Nexxen | Data Engineer | https://jobs.ashbyhq.com/nexxen/5b8a2db7-00e6-4b33-bcdc-8e39da64990f | applied | 2026-12-20 | 2026-12-20-nexxen-data-engineer | Software Engineering Intern | Bellevue hybrid; $110–150K; asks 2+ yrs DE, Spark/Kafka/Vertica (not in inventory) |
