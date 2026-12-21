@@ -1,0 +1,55 @@
+% Twitch — Software Engineer I, Product Engineering - Discovery & Recommendations — TW9364
+\documentclass[11pt, letterpaper]{article}
+\input{../../shared/preamble}
+
+\begin{document}
+
+\header{Mountain View, CA}
+
+\section{Education}
+\edu{Carnegie Mellon University}{M.S.\ in Software Engineering \ $|$ \ GPA: 4.0 / 4.0}{Expected May 2027}{}
+Selected Coursework: Machine Learning, Distributed Systems, Data Science for Software Engineering\\[1pt]
+\edu{University of Wisconsin--Madison}{B.S.\ in Computer Science \& B.S.\ in Computer Engineering \ $|$ \ GPA: 3.72 / 4.0}{May 2024}{}
+Selected Coursework: Algorithms, Data Structure \& Programming III, Mobile Computing Laboratory
+
+\section{Work Experience}
+\role{NewsBreak}{Full-Stack Engineer Intern}{May -- August 2026}{Mountain View, CA}
+\begin{itemize}
+  \item Shipped \href{https://apps.apple.com/app/id6762649287}{SportsBreak} to the App Store as the primary iOS engineer and sole backend author; the app reached $\sim$6{,}000 installs and 1{,}119 peak daily active users; also shipped its ActivityKit Live Activities and a scoreboard widget that shares one module with the app.
+  \item Built a search API over hybrid retrieval (keyword, full-text, and bge vector legs fused by reciprocal rank fusion with a recency decay), plus entity resolution that got 20/20 logged queries right that used to return nothing.
+  \item Designed a personalized news-alert pipeline that embeds articles, LLM-scores them, and ranks each against its topic's rolling 7-day score distribution; ran it in production shadow for 11 days, cutting low-value alerts from 34\% to 4\%, and rejected a filter that caught 91\% of them but blocked the day's two highest-reach real alerts.
+  \item Cut the World feed from 25--30 client requests to one backend call and its first page from 2.8\,MB to $\sim$0.27\,MB, and built server-driven UI over 27 widget types so a new feed surface ships without an App Store release.
+  \item Developed the FastAPI and MongoDB backend from its first commit to 89 REST endpoints on AWS EKS, with $\sim$1{,}450 offline tests gating every merge in CI; shipped a personalized morning digest to 5{,}026 users.
+  \item Instrumented a 72-event Amplitude analytics catalog with typed emit methods, and ran an A/B test on DramaBreak menu options, reading click-through rate in Amplitude.
+\end{itemize}
+
+\role{Haddee Education}{Engineering Lead}{June -- September 2025}{San Diego, CA}
+\begin{itemize}
+  \item Led an 8-intern team through Agile sprints to take a React, Next.js, FastAPI, and Supabase web app from 0$\to$1 and ship it on GCP App Engine, breaking down user stories and leading pull-request reviews.
+  \item Designed the database schemas and REST APIs behind LangChain features for resume parsing, improvement suggestions, and AI job matching.
+\end{itemize}
+
+\role{ZenAI --- MiraclePlus (Formerly YC China) F23}{Full Stack Developer}{September -- December 2023}{Beijing, China}
+\begin{itemize}
+  \item Engineered a VC-backed startup's LLM mock-interview web app from 0$\to$1 as the sole engineer in React, Next.js, Supabase, and PostgreSQL, and iterated AI scoring and UI from user-testing sessions.
+  \item Demoed the product and iterated with clients until three 200--500-person companies signed contracts.
+\end{itemize}
+
+\section{Projects, Research \& Leadership}
+\begin{itemize}
+  \item \textbf{\href{https://github.com/lordphone/my-av}{my-av}:} Trained a PyTorch CNN-GRU that predicts steering angle and speed from 1-second video clips over 33 hours of driving footage, and ran streaming inference on CUDA and GCP Vertex AI.
+  \item \textbf{\href{https://github.com/lordphone/jobbing}{jobbing}:} Built an agentic job-search system with Claude Code skills, Sonnet sub-agents that research $\sim$1{,}900 companies, and Python validators that send failed research back for a rerun.
+  \item \textbf{Control \& Learning Group} (CMU, Feb -- June 2026): Mapped natural-language instructions to formal safety specifications with multi-turn LLMs, and implemented Bayesian estimators for real-time road friction.
+  \item \textbf{ECE Leadership \& Engagement Fellow} (CMU, Aug 2026 -- present): Own budgeting, marketing, and outreach for ECE student programs, including company-sponsored hackathons and alumni events.
+\end{itemize}
+
+\section{Skills}
+\begin{tabularx}{\textwidth}{@{}l @{\hspace{7pt}} >{\raggedright\arraybackslash}X@{}}
+  \textbf{Languages} & Python, Go, Java, TypeScript, JavaScript, Swift, SQL, HTML, CSS \\[1pt]
+  \textbf{Full Stack} & React, Next.js, SwiftUI, FastAPI, REST APIs, Server-Driven UI, MongoDB, PostgreSQL \\[1pt]
+  \textbf{Search \& ML} & Hybrid Retrieval, RRF, Embeddings (bge), RAG, PyTorch, Amplitude, Claude Code \\[1pt]
+  \textbf{Cloud \& Tools} & AWS, Kubernetes (EKS), Docker, GitHub Actions, CI/CD, Prometheus, Grafana, pytest, Git \\[1pt]
+  \textbf{Certifications} & AWS Certified Solutions Architect -- Associate, AWS Certified Cloud Practitioner \\
+\end{tabularx}
+
+\end{document}

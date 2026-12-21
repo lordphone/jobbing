@@ -1,0 +1,53 @@
+% Adobe — 2027 University Graduate - Research Scientist/Engineer (R173582)
+\documentclass[11pt, letterpaper]{article}
+\input{../../shared/preamble}
+
+\begin{document}
+
+\header{Mountain View, CA}
+
+\section{Education}
+\edu{Carnegie Mellon University}{M.S.\ in Software Engineering \ $|$ \ GPA: 4.0 / 4.0}{Expected May 2027}{}
+Selected Coursework: Machine Learning, Large Language Model Systems, Distributed Systems\\[1pt]
+\edu{University of Wisconsin--Madison}{B.S.\ in Computer Science \& B.S.\ in Computer Engineering \ $|$ \ GPA: 3.72 / 4.0}{May 2024}{}
+Selected Coursework: Large Language Models in Practice, Computer Architecture, Algorithms
+
+\section{Research \& Work Experience}
+\role{Control \& Learning Group --- Carnegie Mellon University}{Graduate Researcher $|$ Advisor: Prof.\ Yorie Nakahira}{February -- June 2026}{}
+\begin{itemize}
+  \item Developed an Online Adaptive Probabilistic Safety Certificate (PSC) with PhD researchers for long-term safety of stochastic systems; outperformed Adaptive MPC in 3-DOF vehicle simulations under environmental uncertainty, including icy roads.
+  \item Mapped natural-language instructions to formal safety specifications with multi-turn LLMs, and implemented Bayesian estimators for real-time road-friction adaptation on LuGre tire models.
+\end{itemize}
+
+\role{NewsBreak}{AI Engineer Intern}{May -- August 2026}{Mountain View, CA}
+\begin{itemize}
+  \item Designed a personalized news alert pipeline (bge embeddings, LLM scoring, LLM duplicate check) and evaluated it in production shadow mode for 11 days before launch, cutting low-value alerts from 34\% to 4\%.
+  \item Ran prompt ablations and a 127-alert holdout on the LLM scorer; rejected a rule that caught 91\% of filler because it also blocked the day's two highest-reach real alerts.
+  \item Traced a 65\% failure rate in another team's LLM pipeline to an unbounded reasoning loop (runaways at 16{,}384 tokens vs.\ a p95 of 1{,}197 on successful runs) and sized a 2{,}048-token cap from that distribution.
+  \item Built an LLM search agent with hybrid retrieval (keyword, full-text and vector search fused by RRF); new entity resolution got 20/20 real logged queries right that used to return nothing, at 0.4\,ms per lookup.
+  \item Fixed a cache that never hit because it was keyed per user (13.2\,MB each) by sharing one 10.9\,MB copy as the pod neared its 512\,MiB memory limit, and cut the home-load copy from 9.0\,ms to 0.89\,ms with shallow copies.
+  \item Built the FastAPI and MongoDB backend from its first commit to 89 REST endpoints on AWS EKS for \href{https://apps.apple.com/app/id6762649287}{SportsBreak}, which reached $\sim$6{,}000 installs and 1{,}119 peak daily active users.
+\end{itemize}
+
+\role{ZenAI --- MiraclePlus (Formerly YC China) F23}{Full Stack Developer}{September -- December 2023}{Beijing, China}
+\begin{itemize}
+  \item Engineered a VC-backed startup's LLM mock-interview web app from 0$\to$1 as the sole engineer in React, Next.js, Supabase, and PostgreSQL; refined AI scoring with recruiters and user testing, and demoed it until three 200--500-person companies signed contracts.
+\end{itemize}
+
+\section{Projects}
+\begin{itemize}
+  \item \textbf{\href{https://github.com/lordphone/my-av}{my-av}:} Developed a PyTorch CNN-GRU that predicts steering angle and speed from 20-frame (1\,s) video; built a data pipeline over 33 hours of Comma2k19 with shuffling, temporal windowing, and 240$\times$320 frames.
+  \item Trained my-av on local CUDA and on GCP Vertex AI, and implemented streaming inference so it predicts steering and speed in real time as video arrives.
+  \item \textbf{Operating systems (UW--Madison):} Implemented a pthread-based quicksort in C with mutex-protected thread counts and condition-variable completion signaling, and contributed xv6 system-call entry points and a clone wrapper with pointer-argument validation.
+  \item \textbf{codingplans:} Building a website that rates LLM coding plans; bought plans from Z.AI, MiniMax, and Kimi and ran KV-cache, long-context, and needle-in-a-haystack tests to show which providers cut caching or heavily quantized their models.
+\end{itemize}
+
+\section{Skills}
+\begin{tabularx}{\textwidth}{@{}l @{\hspace{7pt}} >{\raggedright\arraybackslash}X@{}}
+  \textbf{Languages} & Python, C, SQL, TypeScript, Swift, Java \\[1pt]
+  \textbf{ML \& AI} & PyTorch, CUDA, NumPy, OpenCV, GCP Vertex AI, Bayesian Estimation, RAG, Langfuse \\[1pt]
+  \textbf{Systems} & FastAPI, MongoDB, PostgreSQL, Docker, Kubernetes (EKS), AWS, GCP, Linux \\[1pt]
+  \textbf{Certifications} & AWS Certified Solutions Architect -- Associate, AWS Certified Cloud Practitioner \\
+\end{tabularx}
+
+\end{document}

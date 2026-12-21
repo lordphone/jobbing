@@ -1,0 +1,1 @@
+| 2026-12-21 | Intuit | Software Developer 1, TurboTax Canada | https://jobs.intuit.com/job/toronto/software-developer-1-turbotax-canada/27595/104435986688 | draft | — | 2026-12-21-intuit-software-developer-1-turbotax-canada | Full-Stack Engineer Intern | Job ID 25541; Toronto; CAD $94–127K; Java/Spring and React/Redux asked, Spring and Redux not in inventory |

@@ -96,3 +96,22 @@ For resumes, the rule is the agent can't make anything up. Every bullet has to t
 
 I've started having it fill out application forms too. It can't type passwords, and it can't submit anything until I say yes.
 ```
+
+---
+
+## What AI tools you use today and how (with Perplexity)
+
+- question: What AI tools are you currently using today and how are you using them?
+- company: Benchling (Software Engineer, Data Platform)
+- date: 2026-12-21
+- author: Claude
+- story: profile.md personal (Claude Code, Perplexity, NewsBreak agent use); `pj-badminton-courts`
+- used with: Benchling
+
+```text
+I use Claude Code heavily, for almost anything I do on my computer, across school, work and personal projects. I also use Perplexity, which has replaced my habit of Googling.
+
+At NewsBreak, much of my code was written with AI agents, so my job shifted toward directing and reviewing them. In every planning session with the agent, I discuss the design and review for clean code that scales.
+
+I also use AI to build small tools for my own life. I host a group of CMU badminton players every weekend, and I built a tool that manages everyone's court-booking accounts so we always have courts to play on.
+```

@@ -1,0 +1,1 @@
+| 2026-12-21 | Cadence | AI Engineer | https://cadence.wd1.myworkdayjobs.com/Univ_Careers/job/SAN-JOSE/AI-Engineer_R57457-2 | draft | — | 2026-12-21-cadence-ai-engineer | AI Engineer Intern | R57457; Virtuoso place and route; San Jose; $105–195K; C++ valued and analog/VLSI preferred, neither in inventory |

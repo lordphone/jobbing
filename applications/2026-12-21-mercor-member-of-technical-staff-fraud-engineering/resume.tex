@@ -1,0 +1,54 @@
+% Mercor — Member of Technical Staff, Fraud Engineering
+\documentclass[11pt, letterpaper]{article}
+\input{../../shared/preamble}
+
+\begin{document}
+
+\header{New York, NY}
+
+\section{Education}
+\edu{Carnegie Mellon University}{M.S.\ in Software Engineering \ $|$ \ GPA: 4.0 / 4.0}{Expected May 2027}{}
+Selected Coursework: Machine Learning, Data Science for Software Engineering, Large Language Model Systems\\[1pt]
+\edu{University of Wisconsin--Madison}{B.S.\ in Computer Science \& B.S.\ in Computer Engineering \ $|$ \ GPA: 3.72 / 4.0}{May 2024}{}
+Selected Coursework: Algorithms, Large Language Models in Practice, Operating Systems
+
+\section{Work Experience}
+\role{NewsBreak}{Backend Engineer Intern}{May -- August 2026}{Mountain View, CA}
+\begin{itemize}
+  \item Designed a personalized LLM news-alert pipeline that logs why each item fired or not; ran it in shadow mode on production traffic for 11 days (4{,}100+ decisions) before launch, cutting low-value alerts from 34\% to 4\%.
+  \item Hand-graded alerts, found that non-events scored like real news (median 89 vs.\ 90), and added a categorical event gate; rejected a rule that caught 91\% of filler because it blocked the day's two highest-reach real alerts.
+  \item Retired my own first detector after 19 hours of production data showed it fired a median 15 hours after a story broke, versus under 2 minutes for the pipeline, and kept it only as offline ground truth.
+  \item Built the Python FastAPI and MongoDB backend from its first commit to 89 REST endpoints and 7 Kubernetes CronJobs on AWS EKS, with $\sim$1{,}450 offline tests gating every merge in CI (ruff, pyright, pytest).
+  \item Moved nine third-party integrations behind the backend so the iOS app ships zero third-party API credentials, and shipped a Stripe checkout where only a signature-verified webhook can fulfill an order, idempotently.
+  \item Shipped \href{https://apps.apple.com/app/id6762649287}{SportsBreak} to the App Store as the primary iOS engineer and sole backend author; the app reached $\sim$6{,}000 installs and 1{,}119 peak daily active users.
+\end{itemize}
+
+\role{Haddee Education}{Engineering Lead}{June -- September 2025}{San Diego, CA}
+\begin{itemize}
+  \item Led an 8-intern team through Agile sprints to take a React, Next.js, FastAPI, and Supabase web app from 0$\to$1 and ship it on GCP App Engine, breaking down user stories and leading pull-request reviews.
+  \item Designed the database schemas and REST APIs behind LangChain features for resume parsing, improvement suggestions, and AI job matching.
+\end{itemize}
+
+\role{ZenAI --- MiraclePlus (Formerly YC China) F23}{Full Stack Developer}{September -- December 2023}{Beijing, China}
+\begin{itemize}
+  \item Engineered a VC-backed startup's LLM mock-interview web app from 0$\to$1 as the sole engineer in React, Next.js, Supabase, and PostgreSQL; owned authentication, session state, and database interactions.
+  \item Worked with recruiters so AI scoring matched real hiring criteria, and demoed and iterated with clients until three 200--500-person companies signed contracts.
+\end{itemize}
+
+\section{Projects \& Research}
+\begin{itemize}
+  \item \textbf{Control \& Learning Group} (CMU, Feb -- June 2026): Developed an online adaptive probabilistic safety certificate with PhD researchers that outperformed Adaptive MPC in 3-DOF vehicle simulations under uncertainty; implemented Bayesian estimators for real-time road friction and mapped natural-language instructions to formal safety specs with multi-turn LLMs.
+  \item \textbf{\href{https://github.com/lordphone/my-av}{my-av}:} Trained a PyTorch CNN-GRU that predicts steering angle and speed from 1-second video; built the data pipeline over 33 hours of driving footage and ran training on CUDA and GCP Vertex AI.
+  \item \textbf{\href{https://github.com/lordphone/jobbing}{jobbing}:} Built an agentic job-search system with Claude Code skills, Sonnet sub-agents that research $\sim$1{,}900 companies, and Python validators that send failed research back for a rerun.
+\end{itemize}
+
+\section{Skills}
+\begin{tabularx}{\textwidth}{@{}l @{\hspace{7pt}} >{\raggedright\arraybackslash}X@{}}
+  \textbf{Languages} & Python, SQL, Go, Java, TypeScript, JavaScript, Swift, C \\[1pt]
+  \textbf{ML \& AI} & PyTorch, CUDA, NumPy, LLM Agents \& Tool Calling, RAG, Embeddings (bge), Langfuse, Bayesian Estimation \\[1pt]
+  \textbf{Backend \& Data} & FastAPI, Pydantic, asyncio, REST APIs, MongoDB, PostgreSQL, MySQL, Redis Streams \\[1pt]
+  \textbf{Cloud \& Tools} & AWS, GCP, Kubernetes (EKS), Docker, Helm, GitHub Actions, CI/CD, pytest, Git \\[1pt]
+  \textbf{Certifications} & AWS Certified Solutions Architect -- Associate, AWS Certified Cloud Practitioner \\
+\end{tabularx}
+
+\end{document}

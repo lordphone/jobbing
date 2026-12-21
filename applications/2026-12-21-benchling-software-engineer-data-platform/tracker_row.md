@@ -1,0 +1,1 @@
+| 2026-12-21 | Benchling | Software Engineer, Data Platform | https://jobs.ashbyhq.com/benchling/d82e6d15-38c5-401c-b5fb-62eee2567005 | applied | — | 2026-12-21-benchling-software-engineer-data-platform | Backend Engineer Intern | Ashby; San Francisco hybrid 3 days; $136–166K + equity; asks 1+ yrs professional experience plus a prior internship |

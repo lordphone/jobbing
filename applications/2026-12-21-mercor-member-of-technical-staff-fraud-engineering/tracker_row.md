@@ -1,0 +1,1 @@
+| 2026-12-21 | Mercor | Member of Technical Staff, Fraud Engineering | https://jobs.ashbyhq.com/mercor/da3f6d36-022d-4b64-a2cc-bbf1a424cc70 | applied | — | 2026-12-21-mercor-member-of-technical-staff-fraud-engineering | Backend Engineer Intern | Ashby; New York City on-site 5 days; $200–500K + equity; no years requirement; applied to Mercor SWE Fraud 2026-11-16 |

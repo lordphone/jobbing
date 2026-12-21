@@ -1,0 +1,1 @@
+| 2026-12-21 | Weights & Biases (CoreWeave) | Software Engineer, Weave - W&B | https://coreweave.com/careers/job?4718129006&board=coreweave&gh_jid=4718129006 | applied | — | 2026-12-21-weights-and-biases-software-engineer-weave | AI Engineer Intern | SF / Bellevue; $120–160K; asks 2+ yrs; export-control screening |

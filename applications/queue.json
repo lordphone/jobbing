@@ -432,12 +432,12 @@
   "location": "Livermore, CA",
   "deadline": "",
   "ats": "workday",
-  "state": "blocked",
+  "state": "skipped",
   "slug": "2026-12-20-formfactor-automation-software-engineer-machine-control",
-  "note": "FormFactor form page hangs on load; he reloads it in the foreground or skips",
+  "note": "skipped: form page never loaded; tab closed by him (2026-12-21)",
   "id": 30,
-  "tab": "550631591",
-  "tab_title": "Careers at FormFactor"
+  "tab": "",
+  "tab_title": ""
  },
  {
   "company": "eClerx",
@@ -741,12 +741,12 @@
   "location": "San Francisco, CA; Chicago, IL; New York, NY",
   "deadline": "2027-01-01",
   "ats": "workday",
-  "state": "signin",
-  "slug": "",
-  "note": "",
+  "state": "skipped",
+  "slug": "2026-12-21-salesforce-ai-builder-emerging-talent",
+  "note": "skipped by him: Salesforce caps applicants at 3 roles per 12 months and he's at 3 (2026-12-21)",
   "id": 51,
-  "tab": "550631629",
-  "tab_title": "Sign In"
+  "tab": "",
+  "tab_title": ""
  },
  {
   "company": "Mercor",
@@ -756,8 +756,8 @@
   "location": "New York, NY",
   "deadline": "",
   "ats": "ashby",
-  "state": "new",
-  "slug": "",
+  "state": "submitted",
+  "slug": "2026-12-21-mercor-member-of-technical-staff-fraud-engineering",
   "note": "",
   "id": 52
  },
@@ -769,8 +769,8 @@
   "location": "San Francisco, CA",
   "deadline": "",
   "ats": "ashby",
-  "state": "new",
-  "slug": "",
+  "state": "submitted",
+  "slug": "2026-12-21-benchling-software-engineer-data-platform",
   "note": "",
   "id": 53
  },
@@ -782,8 +782,8 @@
   "location": "San Francisco, CA",
   "deadline": "",
   "ats": "greenhouse",
-  "state": "new",
-  "slug": "",
+  "state": "running",
+  "slug": "2026-12-21-twitch-software-engineer-i-discovery-recommendations",
   "note": "",
   "id": 54
  },
@@ -795,12 +795,12 @@
   "location": "Seattle, WA",
   "deadline": "",
   "ats": "workday",
-  "state": "new",
-  "slug": "",
-  "note": "Adobe form opens without sign-in (guest My Information); tab ready",
+  "state": "submitted",
+  "slug": "2026-12-21-adobe-2027-university-graduate-research-scientist-engineer",
+  "note": "",
   "id": 55,
-  "tab": "550631632",
-  "tab_title": "2027 University Graduate - Research Scientist/Engineer"
+  "tab": "",
+  "tab_title": ""
  },
  {
   "company": "Snap",
@@ -810,12 +810,12 @@
   "location": "Los Angeles, CA; San Francisco, CA; Sunnyvale, CA",
   "deadline": "",
   "ats": "workday",
-  "state": "signin",
-  "slug": "",
-  "note": "Snap Workday sign-in (existing account)",
+  "state": "running",
+  "slug": "2026-12-21-snap-software-engineer-augmented-reality-level-3",
+  "note": "",
   "id": 56,
   "tab": "550631635",
-  "tab_title": "Sign In"
+  "tab_title": "Software Engineer, Augmented Reality, Level 3"
  },
  {
   "company": "Confluent",
@@ -825,9 +825,9 @@
   "location": "Toronto, ON, Canada",
   "deadline": "",
   "ats": "other",
-  "state": "new",
+  "state": "skipped",
   "slug": "",
-  "note": "",
+  "note": "Confluent posting gone from IBM careers index; page bot-blocked (2026-12-21)",
   "id": 57
  },
  {
@@ -838,8 +838,8 @@
   "location": "San Francisco, CA; Bellevue, WA",
   "deadline": "",
   "ats": "greenhouse",
-  "state": "new",
-  "slug": "",
+  "state": "submitted",
+  "slug": "2026-12-21-weights-and-biases-software-engineer-weave",
   "note": "",
   "id": 58
  },
@@ -852,9 +852,11 @@
   "deadline": "",
   "ats": "avature",
   "state": "signin",
-  "slug": "2026-11-10-intuit-software-developer-1-dgx",
+  "slug": "2026-12-21-intuit-software-developer-1-turbotax-canada",
   "note": "",
-  "id": 59
+  "id": 59,
+  "tab": "550631662",
+  "tab_title": "Applying to Software Developer 1, TurboTax Canada | Intuit Inc."
  },
  {
   "company": "Cadence",
@@ -864,10 +866,12 @@
   "location": "San Jose, CA",
   "deadline": "",
   "ats": "workday",
-  "state": "new",
-  "slug": "",
+  "state": "running",
+  "slug": "2026-12-21-cadence-ai-engineer",
   "note": "",
-  "id": 60
+  "id": 60,
+  "tab": "550631639",
+  "tab_title": "AI Engineer"
  },
  {
   "company": "Twitch",
@@ -877,8 +881,8 @@
   "location": "San Francisco, CA",
   "deadline": "",
   "ats": "greenhouse",
-  "state": "new",
-  "slug": "",
+  "state": "running",
+  "slug": "2026-12-21-twitch-software-engineer-i-creator-monetization",
   "note": "",
   "id": 61
  }
