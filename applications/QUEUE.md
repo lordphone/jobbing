@@ -2,20 +2,25 @@
 
 Rewritten by `.agents/skills/apply-batch/scripts/queue.py`. Edit queue.json through the script, not by hand.
 
-Submitted 48 · Running 0 · Needs you 3 · Ready 0 · To build 0 · Skipped 10
+Submitted 49 · Running 0 · Needs you 2 · Ready 0 · To build 8 · Skipped 10
 
 ## Needs you (2)
 
 - **Charles Schwab** — Software Development Engineer (React/.NET) (closes 2026-12-23): career-schwab.icims.com does not resolve (iCIMS outage); retry before Dec 23 · other · [posting](https://www.schwabjobs.com/job/austin/software-development-engineer-react-net/33727/99110008384)
 - **Charles Schwab** — Junior Full Stack Java Engineer (closes 2026-12-27): career-schwab.icims.com does not resolve (iCIMS outage); retry before Dec 27 · other · [posting](https://www.schwabjobs.com/job/austin/junior-full-stack-java-engineer/33727/103791841792)
 
-## Sign in first (1)
+## Resume not built yet (8)
 
-Open the posting in Chrome, sign in or create the account, leave the tab open, and tell Claude.
+- **Amazon/AWS** — Software Engineer I, Ads
+- **Amazon/AWS** — Systems Development Engineer, Early Career – 2027 (US)
+- **Robinhood** — Software Engineer
+- **Robinhood** — Software Engineer, Credit Cards & Banking Platform
+- **Amazon/AWS** — Forward Deployed Engineer, AWS SDE Early Career (US) 2027
+- **Microsoft** — Software Engineer II
+- **Microsoft** — Software Engineer II - Backend
+- **Microsoft** — Software Engineer II - Full Stack
 
-- **Intuit** — Software Developer 1, TurboTax Canada · Chrome tab "Applying to Software Developer 1, TurboTax Canada | Intuit Inc." · avature · [posting](https://jobs.intuit.com/job/toronto/software-developer-1-turbotax-canada/27595/104435986688)
-
-## Submitted (48)
+## Submitted (49)
 
 - **Republic Services** — Full Stack Engineer I (closes 2026-12-22)
 - **BlueCross BlueShield of Tennessee** — Associate Software Engineer II (closes 2026-12-26)
@@ -63,6 +68,7 @@ Open the posting in Chrome, sign in or create the account, leave the tab open, a
 - **Adobe** — 2027 University Graduate - Research Scientist/Engineer
 - **Snap** — Software Engineer, Augmented Reality, Level 3
 - **Weights & Biases** — Software Engineer, Weave - W&B
+- **Intuit** — Software Developer 1, TurboTax Canada
 - **Cadence** — AI Engineer
 - **Twitch** — Software Engineer I, Creator Monetization
 
