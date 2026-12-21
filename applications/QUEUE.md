@@ -2,20 +2,19 @@
 
 Rewritten by `.agents/skills/apply-batch/scripts/queue.py`. Edit queue.json through the script, not by hand.
 
-Submitted 38 · Running 2 · Needs you 3 · Ready 0 · To build 0 · Skipped 7
+Submitted 39 · Running 2 · Needs you 2 · Ready 0 · To build 0 · Skipped 7
 
-## Needs you (3)
+## Needs you (2)
 
 - **Charles Schwab** — Software Development Engineer (React/.NET) (closes 2026-12-23): career-schwab.icims.com does not resolve (iCIMS outage); retry before Dec 23 · other · [posting](https://www.schwabjobs.com/job/austin/software-development-engineer-react-net/33727/99110008384)
 - **Charles Schwab** — Junior Full Stack Java Engineer (closes 2026-12-27): career-schwab.icims.com does not resolve (iCIMS outage); retry before Dec 27 · other · [posting](https://www.schwabjobs.com/job/austin/junior-full-stack-java-engineer/33727/103791841792)
-- **Deloitte** — Applied AI Engineer I: Deloitte: clicks/keys not reaching tab (window focus); personal info filled unsaved; education school must become CMU; work history + acknowledgements left · Chrome tab "Login | Deloitte US" · other · [posting](https://apply.deloitte.com/en_US/careers/JobDetail/Applied-AI-Engineer-I/367407)
 
 ## Running (2)
 
 - **FormFactor** — Automation Software Engineer (Machine Control) · Chrome tab "Careers at FormFactor"
-- **Ryan** — Full Stack AI Engineer - May 2027 Grads · Chrome tab "Full Stack AI Engineer - May 2027 Grads"
+- **Deloitte** — Applied AI Engineer I · Chrome tab "Login | Deloitte US"
 
-## Submitted (38)
+## Submitted (39)
 
 - **Republic Services** — Full Stack Engineer I (closes 2026-12-22)
 - **BlueCross BlueShield of Tennessee** — Associate Software Engineer II (closes 2026-12-26)
@@ -52,6 +51,7 @@ Submitted 38 · Running 2 · Needs you 3 · Ready 0 · To build 0 · Skipped 7
 - **Capgemini** — Junior AI-Native Software Engineer
 - **Gartner** — Full stack Software Engineer - Gartner Conferences & Marketing
 - **EXL** — Junior Developer
+- **Ryan** — Full Stack AI Engineer - May 2027 Grads: submitted; sponsorship answered No but Ryan's site counts OPT/TN as sponsorship (flagged to him)
 - **Lumen Technologies** — AI Technologist - Data Engineer
 - **Highmark Health** — Associate Technical Engineer
 - **MUFG** — .NET Developer, Analyst
