@@ -1,1 +1,1 @@
-| 2026-12-20 | Supermicro | Software Engineer | https://jobs.supermicro.com/job/San-Jose-Software-Engineer-Cali/1458633100/ | draft | — | 2026-12-20-supermicro-software-engineer | AI Engineer Intern | Req 30629; San Jose; $90–110K; asks LLM fine-tuning (not in inventory) |
+| 2026-12-21 | Supermicro | Software Engineer | https://jobs.supermicro.com/job/San-Jose-Software-Engineer-Cali/1458633100/ | applied | — | 2026-12-20-supermicro-software-engineer | AI Engineer Intern | Req 30629; San Jose; $90–110K; asks LLM fine-tuning (not in inventory) |
