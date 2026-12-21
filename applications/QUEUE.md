@@ -2,7 +2,7 @@
 
 Rewritten by `.agents/skills/apply-batch/scripts/queue.py`. Edit queue.json through the script, not by hand.
 
-Submitted 53 · Running 1 · Needs you 3 · Ready 2 · To build 0 · Skipped 10
+Submitted 54 · Running 0 · Needs you 3 · Ready 2 · To build 0 · Skipped 10
 
 ## Needs you (2)
 
@@ -15,16 +15,12 @@ Open the posting in Chrome, sign in or create the account, leave the tab open, a
 
 - **Amazon/AWS** — Forward Deployed Engineer, AWS SDE Early Career (US) 2027: Identity verification asks DOB + SSN; he types them, then Review & submit · Chrome tab "Amazon A to Z" · other · [posting](https://www.amazon.jobs/en/jobs/10624863/forward-deployed-engineer-aws-sde-early-career-us-2027)
 
-## Running (1)
-
-- **Microsoft** — Software Engineer II
-
 ## Ready to apply (2)
 
 - **Robinhood** — Software Engineer: PERM-style ad (degree + 1 yr), Robinhood caps 3 apps/90 days — paused for his call
 - **Robinhood** — Software Engineer, Credit Cards & Banking Platform: PERM-style ad (degree + 2 yrs) — paused for his call
 
-## Submitted (53)
+## Submitted (54)
 
 - **Republic Services** — Full Stack Engineer I (closes 2026-12-22)
 - **BlueCross BlueShield of Tennessee** — Associate Software Engineer II (closes 2026-12-26)
@@ -77,6 +73,7 @@ Open the posting in Chrome, sign in or create the account, leave the tab open, a
 - **Twitch** — Software Engineer I, Creator Monetization
 - **Amazon/AWS** — Software Engineer I, Ads
 - **Amazon/AWS** — Systems Development Engineer, Early Career – 2027 (US)
+- **Microsoft** — Software Engineer II
 - **Microsoft** — Software Engineer II - Backend
 - **Microsoft** — Software Engineer II - Full Stack
 
