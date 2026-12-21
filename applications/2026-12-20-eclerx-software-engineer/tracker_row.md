@@ -1,1 +1,1 @@
-| 2026-12-20 | eClerx | Software Engineer | https://fa-ewji-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/85560 | applied | 2026-12-21 | 2026-12-20-eclerx-software-engineer | Software Engineering Intern | Req 85560; NY hybrid; same JD as AI Engineer 86124 |
+| 2026-12-21 | eClerx | Software Engineer | https://fa-ewji-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/85560 | applied | — | 2026-12-20-eclerx-software-engineer | Software Engineering Intern | Req 85560; NY hybrid; same JD as AI Engineer 86124 |

@@ -1,1 +1,1 @@
-| 2026-12-20 | Rocscience | Software Developer | https://rocscience.bamboohr.com/careers/146 | draft | — | 2026-12-20-rocscience-software-developer | Software Engineering Intern | Toronto, Mining team; CAD 85–95K; asks C++/C# (not in inventory) |
+| 2026-12-21 | Rocscience | Software Developer | https://rocscience.bamboohr.com/careers/146 | applied | — | 2026-12-20-rocscience-software-developer | Software Engineering Intern | Toronto, Mining team; CAD 85–95K; asks C++/C# (not in inventory) |
