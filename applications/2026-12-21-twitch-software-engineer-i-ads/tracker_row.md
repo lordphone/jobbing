@@ -1,0 +1,1 @@
+| 2026-12-21 | Twitch | Software Engineer I, Ads | https://job-boards.greenhouse.io/twitch/jobs/8971865002 | applied | — | 2026-12-21-twitch-software-engineer-i-ads | Backend Engineer Intern | TW9352 (amazon.jobs 10621279); San Francisco; $127.1–185K; asks 2+ yrs professional experience; apply via Twitch Greenhouse |

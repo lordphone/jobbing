@@ -1,0 +1,55 @@
+% Amazon — Systems Development Engineer, Early Career – 2027 (US) — 10627336
+\documentclass[11pt, letterpaper]{article}
+\input{../../shared/preamble}
+
+\begin{document}
+
+\header{Mountain View, CA}
+
+\section{Education}
+\edu{Carnegie Mellon University}{M.S.\ in Software Engineering \ $|$ \ GPA: 4.0 / 4.0}{Expected May 2027}{}
+Selected Coursework: Distributed Systems, Foundations of Software Engineering, Machine Learning\\[1pt]
+\edu{University of Wisconsin--Madison}{B.S.\ in Computer Science \& B.S.\ in Computer Engineering \ $|$ \ GPA: 3.72 / 4.0}{May 2024}{}
+Selected Coursework: Operating Systems, Computer Architecture, Data Structure \& Programming III
+
+\section{Work Experience}
+\role{NewsBreak}{Engineering Intern}{May -- August 2026}{Mountain View, CA}
+\begin{itemize}
+  \item Stood up the backend on production AWS EKS (Helm, Jenkins) on day 3, then diagnosed a DNS, TLS, and admission-policy chain that blocked iOS clients on public networks and drove the public-domain fix.
+  \item Built the Python FastAPI and MongoDB backend from its first commit to 89 REST endpoints and 7 Kubernetes CronJobs, and added a GitHub Actions gate (ruff, pyright, pytest) over $\sim$1{,}450 offline tests after Jenkins had only built the image.
+  \item Diagnosed a 5-day silent outage of a Kubernetes CronJob (a stuck image pull plus a no-overlap rule skipped every later run) and fixed it with paired job and scheduler deadlines.
+  \item Root-caused a 65\% failure rate in another team's LLM workers via Langfuse traces and a Helm environment variable shadowing the code default; scoped a token cap to the failing call path.
+  \item Cut the World feed from 25--30 client requests to one backend call, then fixed a cache that never hit because it was keyed per user (13.2\,MB each) by sharing one 10.9\,MB copy as the pod neared its memory limit.
+  \item Shipped \href{https://apps.apple.com/app/id6762649287}{SportsBreak} to the App Store as primary iOS engineer and sole backend author ($\sim$6{,}000 installs, 1{,}119 peak daily active users), and set up Prometheus and Grafana monitoring for its backend on EKS.
+\end{itemize}
+
+\role{Haddee Education}{Engineering Lead}{June -- September 2025}{San Diego, CA}
+\begin{itemize}
+  \item Led an 8-intern team through Agile sprints to take a React, Next.js, FastAPI, and Supabase web app from 0$\to$1 and ship it on GCP App Engine, breaking down user stories and leading pull-request reviews.
+  \item Mentored interns on Git workflows, testing protocols, and scalable code practices, and designed the schemas and REST APIs behind LangChain resume parsing and job matching.
+\end{itemize}
+
+\role{ZenAI --- MiraclePlus (Formerly YC China) F23}{Full Stack Developer}{September -- December 2023}{Beijing, China}
+\begin{itemize}
+  \item Engineered a VC-backed startup's LLM mock-interview web app from 0$\to$1 as the sole engineer in React, Next.js, Supabase, and PostgreSQL; owned authentication, session state, and database interactions.
+  \item Demoed the product and iterated with clients until three 200--500-person companies signed contracts.
+\end{itemize}
+
+\section{Projects \& Research}
+\begin{itemize}
+  \item \textbf{Operating Systems} (UW--Madison): Implemented a pthread-based quicksort in C, and contributed xv6 system-call entry points and a clone wrapper with pointer-argument validation in a team kernel project.
+  \item \textbf{Wisconsin Autonomous:} Integrated wheel-speed encoders with voltage-to-frequency converters on the competition rover and streamed real-time data to the onboard NVIDIA Jetson.
+  \item \textbf{\href{https://github.com/lordphone/jobbing}{jobbing}:} Automated a job search with Claude Code skills, Sonnet sub-agents that research $\sim$1{,}900 companies, Python validators that send failed research back for a rerun, and a PDF bounding-box page-fill check.
+  \item \textbf{\href{https://github.com/lordphone/my-av}{my-av}:} Trained a PyTorch CNN-GRU that predicts steering angle and speed from 1-second video clips over 33 hours of driving footage, on CUDA and GCP Vertex AI.
+  \item \textbf{Control \& Learning Group} (CMU, Feb -- June 2026): Developed an online adaptive probabilistic safety certificate that outperformed Adaptive MPC in 3-DOF vehicle simulations under environmental uncertainty.
+\end{itemize}
+
+\section{Skills}
+\begin{tabularx}{\textwidth}{@{}l @{\hspace{7pt}} >{\raggedright\arraybackslash}X@{}}
+  \textbf{Languages} & Python, C, Bash, Go, Java, SQL, TypeScript, Swift \\[1pt]
+  \textbf{Infra \& Ops} & Linux, AWS, Kubernetes (EKS), Docker, Jenkins, GitHub Actions, Prometheus, Grafana \\[1pt]
+  \textbf{Backend \& Tools} & FastAPI, REST APIs, MongoDB, PostgreSQL, Redis Streams, pytest, Git, NVIDIA Jetson \\[1pt]
+  \textbf{Certifications} & AWS Certified Solutions Architect -- Associate, AWS Certified Cloud Practitioner \\
+\end{tabularx}
+
+\end{document}

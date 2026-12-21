@@ -1,0 +1,1 @@
+| 2026-12-21 | Robinhood | Software Engineer | https://job-boards.greenhouse.io/robinhood/jobs/8477132 | draft | — | 2026-12-21-robinhood-software-engineer | Backend Engineer Intern | job code 12261777; Menlo Park (3 days/wk); $137.1–157.7K; PERM-style ad (degree + 1 yr in the occupation, "Telecommuting permitted"); max 3 Robinhood applications per 90 days |

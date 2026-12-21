@@ -1,0 +1,55 @@
+% Robinhood — Software Engineer, Credit Cards & Banking Platform — job code 12260345 (Greenhouse 8469448)
+\documentclass[11pt, letterpaper]{article}
+\input{../../shared/preamble}
+
+\begin{document}
+
+\header{Mountain View, CA}
+
+\section{Education}
+\edu{Carnegie Mellon University}{M.S.\ in Software Engineering \ $|$ \ GPA: 4.0 / 4.0}{Expected May 2027}{}
+Selected Coursework: Distributed Systems, Data Science for Software Engineering, Software Refactoring\\[1pt]
+\edu{University of Wisconsin--Madison}{B.S.\ in Computer Science \& B.S.\ in Computer Engineering \ $|$ \ GPA: 3.72 / 4.0}{May 2024}{}
+Selected Coursework: Algorithms, Operating Systems, Software Engineering
+
+\section{Work Experience}
+\role{NewsBreak}{Backend Engineer Intern}{May -- August 2026}{Mountain View, CA}
+\begin{itemize}
+  \item Shipped \href{https://apps.apple.com/app/id6762649287}{SportsBreak} to the App Store as the primary iOS engineer and sole backend author; the app reached $\sim$6{,}000 installs and 1{,}119 peak daily active users.
+  \item Built the Python FastAPI and MongoDB backend from its first commit to 89 REST endpoints and 7 Kubernetes CronJobs on AWS EKS, with $\sim$1{,}450 offline tests gating every merge in CI (ruff, pyright, pytest).
+  \item Shipped a Stripe web checkout on \href{https://apps.apple.com/app/id6758861738}{DramaBreak} where only a signature-verified webhook can fulfill an order, with idempotent fulfillment that reclaims orders left pending for 60 seconds, plus promo-code redemption that enforces its use limit atomically.
+  \item Stood up the service on production EKS on day 3 with Helm, Jenkins, a two-stage Docker image, and autoscaling from 2 to 4 pods at 70\% CPU, then diagnosed a DNS, TLS, and admission-policy chain that blocked iOS clients on public networks.
+  \item Designed a personalized LLM alert pipeline, calibrated it in production shadow mode on 4{,}100+ logged decisions, then shipped it live at 1.8 median sends a day (capped at 2 per user); cut filler alerts from 34\% to 4\%.
+  \item Cut the World feed from 25--30 client requests to one backend call, then fixed a cache that never hit because it was keyed per user (13.2\,MB each) by sharing one 10.9\,MB copy as the pod neared its memory limit.
+\end{itemize}
+
+\role{Haddee Education}{Engineering Lead}{June -- September 2025}{San Diego, CA}
+\begin{itemize}
+  \item Led an 8-intern team through Agile sprints to take a React, Next.js, FastAPI, and Supabase web app from 0$\to$1 and ship it on GCP App Engine, breaking down user stories and leading pull-request reviews.
+  \item Designed the database schemas and REST APIs behind LangChain features for resume parsing, improvement suggestions, and AI job matching.
+\end{itemize}
+
+\role{ZenAI --- MiraclePlus (Formerly YC China) F23}{Full Stack Developer}{September -- December 2023}{Beijing, China}
+\begin{itemize}
+  \item Engineered a VC-backed startup's LLM mock-interview web app from 0$\to$1 as the sole engineer in React, Next.js, Supabase, and PostgreSQL; owned authentication, session state, and database interactions.
+  \item Demoed the product and iterated with clients until three 200--500-person companies signed contracts.
+\end{itemize}
+
+\section{Projects \& Research}
+\begin{itemize}
+  \item \textbf{\href{https://github.com/lordphone/jobbing}{jobbing}:} Built an agentic job-search system with Claude Code skills, Sonnet sub-agents that research $\sim$1{,}900 companies, and Python validators that send failed research back for a rerun.
+  \item \textbf{Operating Systems} (UW--Madison): Implemented a pthread-based quicksort in C with mutex-protected worker counts and condition-variable signaling, and contributed xv6 system-call entry points.
+  \item \textbf{\href{https://github.com/lordphone/my-av}{my-av}:} Trained a PyTorch CNN-GRU that predicts steering angle and speed from 1-second video clips over 33 hours of driving footage, on CUDA and GCP Vertex AI.
+  \item \textbf{Control \& Learning Group} (CMU, Feb -- June 2026): Mapped natural-language instructions to formal safety specifications with multi-turn LLMs, and implemented Bayesian estimators for real-time road friction.
+\end{itemize}
+
+\section{Skills}
+\begin{tabularx}{\textwidth}{@{}l @{\hspace{7pt}} >{\raggedright\arraybackslash}X@{}}
+  \textbf{Languages} & Python, Java, Go, SQL, TypeScript, JavaScript, Swift, C \\[1pt]
+  \textbf{Data \& Backend} & PostgreSQL, MongoDB, MySQL, Redis Streams, FastAPI, REST APIs, Stripe, asyncio \\[1pt]
+  \textbf{Cloud \& DevOps} & AWS, Kubernetes (EKS), Kubernetes HPA, Docker, Helm, Jenkins, GitHub Actions, CI/CD \\[1pt]
+  \textbf{Practices} & Agile/Scrum, Git, Jira, pytest, Prometheus, Grafana \\[1pt]
+  \textbf{Certifications} & AWS Certified Solutions Architect -- Associate, AWS Certified Cloud Practitioner \\
+\end{tabularx}
+
+\end{document}

@@ -1,0 +1,54 @@
+% Microsoft — Software Engineer II - Full Stack, Consumer Commerce (CELS) — 200068480
+\documentclass[11pt, letterpaper]{article}
+\input{../../shared/preamble}
+
+\begin{document}
+
+\header{Mountain View, CA}
+
+\section{Education}
+\edu{Carnegie Mellon University}{M.S.\ in Software Engineering \ $|$ \ GPA: 4.0 / 4.0}{Expected May 2027}{}
+Selected Coursework: Distributed Systems, Foundations of Software Engineering, Large Language Model Systems\\[1pt]
+\edu{University of Wisconsin--Madison}{B.S.\ in Computer Science \& B.S.\ in Computer Engineering \ $|$ \ GPA: 3.72 / 4.0}{May 2024}{}
+Selected Coursework: Algorithms, Operating Systems, Software Engineering
+
+\section{Work Experience}
+\role{NewsBreak}{Full-Stack Engineer Intern}{May -- August 2026}{Mountain View, CA}
+\begin{itemize}
+  \item Shipped \href{https://apps.apple.com/app/id6762649287}{SportsBreak} to the App Store as the primary iOS engineer and sole backend author; the consumer app reached $\sim$6{,}000 installs and 1{,}119 peak daily active users.
+  \item Built the Python FastAPI and MongoDB backend from its first commit to 89 REST endpoints and 7 Kubernetes CronJobs on AWS EKS, with $\sim$1{,}450 offline tests gating every merge in CI (ruff, pyright, pytest).
+  \item Implemented content-access paths for \href{https://apps.apple.com/app/id6758861738}{DramaBreak}: per-drama unlock rules (ad-supported, paid, or both), Stripe web checkout fulfilled only by a signature-verified, idempotent webhook, and promo-code redemption with an atomic usage limit.
+  \item Set up Prometheus metrics and Grafana dashboards, and diagnosed a 5-day silent CronJob outage (a non-terminal ImagePullBackOff held the job active, so Forbid concurrency skipped every later run); fixed it with paired job and scheduler deadlines.
+  \item Cut the World feed from 25--30 client requests to one backend call, then fixed a cache that never hit because it was keyed per user (13.2\,MB each) by sharing one 10.9\,MB copy as the pod neared its memory limit.
+  \item Shipped a personalized LLM alert pipeline behind a dry-run flag and a hashed rollout cohort after 11 days of production shadow on 4{,}100+ logged decisions, cutting filler alerts from 34\% to 4\%.
+\end{itemize}
+
+\role{Haddee Education}{Engineering Lead}{June -- September 2025}{San Diego, CA}
+\begin{itemize}
+  \item Led an 8-intern team through Agile sprints to ship a React, Next.js, FastAPI, and Supabase MVP on GCP App Engine, breaking down user stories, leading pull-request reviews, and mentoring interns on testing protocols.
+  \item Designed the database schemas and REST APIs behind LangChain features for resume parsing, improvement suggestions, and AI job matching.
+\end{itemize}
+
+\role{ZenAI --- MiraclePlus (Formerly YC China) F23}{Full Stack Developer}{September -- December 2023}{Beijing, China}
+\begin{itemize}
+  \item Engineered a VC-backed startup's LLM mock-interview web app from 0$\to$1 as the sole engineer in React, Next.js, Supabase, and PostgreSQL; owned authentication, session state, and database interactions.
+  \item Iterated AI scoring and UI from user-testing sessions, then demoed the product and iterated with clients until three 200--500-person companies signed contracts.
+\end{itemize}
+
+\section{Projects \& Research}
+\begin{itemize}
+  \item \textbf{\href{https://github.com/lordphone/jobbing}{jobbing}:} Built an agentic job-search system with Claude Code skills, Sonnet sub-agents that research $\sim$1{,}900 companies, and Python validators that send failed or stale research back for a rerun.
+  \item \textbf{Operating Systems} (UW--Madison): Implemented a pthread-based quicksort in C, and contributed xv6 system-call entry points and a clone wrapper in a team kernel project.
+  \item \textbf{\href{https://github.com/lordphone/my-av}{my-av}:} Trained a PyTorch CNN-GRU that predicts steering angle and speed from 1-second video clips over 33 hours of driving footage, on CUDA and GCP Vertex AI.
+\end{itemize}
+
+\section{Skills}
+\begin{tabularx}{\textwidth}{@{}l @{\hspace{7pt}} >{\raggedright\arraybackslash}X@{}}
+  \textbf{Languages} & Python, JavaScript, TypeScript, Java, SQL, Swift, Go, C \\[1pt]
+  \textbf{Backend \& Data} & FastAPI, REST APIs, asyncio, Stripe, MongoDB, PostgreSQL, Redis Streams \\[1pt]
+  \textbf{Frontend} & React, Next.js, SwiftUI, Firebase Auth / Sign in with Apple, Supabase \\[1pt]
+  \textbf{Cloud \& Ops} & AWS, Kubernetes (EKS), Docker, Helm, GitHub Actions, CI/CD, Prometheus, Grafana, Claude Code / AI coding tools \\[1pt]
+  \textbf{Certifications} & AWS Certified Solutions Architect -- Associate, AWS Certified Cloud Practitioner \\
+\end{tabularx}
+
+\end{document}

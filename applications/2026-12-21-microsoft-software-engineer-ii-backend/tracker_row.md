@@ -1,0 +1,1 @@
+| 2026-12-21 | Microsoft | Software Engineer II - Backend | https://apply.careers.microsoft.com/careers/job/1970393557112994 | draft | — | 2026-12-21-microsoft-software-engineer-ii-backend | Backend Engineer Intern | 200069480; Redmond; Xbox Retail Federation, on-call; IC3 $102.1–202.2K; Microsoft Cloud background check; BS+2y asked; C#/Azure not in inventory |
