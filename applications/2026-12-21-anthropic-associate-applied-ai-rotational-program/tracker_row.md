@@ -1,0 +1,1 @@
+| 2026-12-21 | Anthropic | Associate Applied AI, Rotational Program | https://job-boards.greenhouse.io/anthropic/jobs/5446014008 | applied | — | 2026-12-21-anthropic-associate-applied-ai-rotational-program | AI Engineer Intern | 5446014008; San Francisco; $190K; deadline 2027-01-04; 6-month rotation; Claude API/SDK not in inventory |

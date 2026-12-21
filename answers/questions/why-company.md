@@ -272,3 +272,17 @@ Your posting says a slow training job could come from anywhere in the stack, and
 ```text
 Gauntlet runs systems that manage real client money in markets that never close, and the part of my internship I liked most was keeping a production system honest. At NewsBreak I ran my LLM alert pipeline on live traffic for 11 days before it sent a single notification. When one of my scheduled jobs silently stopped for 5 days, I traced it to an image pull that never failed outright and added deadlines so it couldn't hang that way again. I'll be upfront that I haven't built anything onchain, so crypto and DeFi would be new to me and I'd be learning that side on the job. I do already build the way your posting describes. My job search runs on a system I built with Claude Code, where sub-agents research about 1,900 companies and a script checks every result and sends bad ones back for a rerun, because I don't trust agent output I haven't checked.
 ```
+
+---
+
+- question: Why Anthropic? (Why do you want to work at Anthropic?)
+- company: Anthropic (Associate Applied AI, Rotational Program)
+- date: 2026-12-21
+- author: him, edited by Claude (first paragraph is his, unchanged; Claude wrote the last paragraph and he kept it)
+- story: none
+
+```text
+As a heavy AI user, LLMs have transformed my life in almost every aspect, whether I'm on my computer (Heavily every day) or even in social situations. While I genuinely use it as much as I can for my personal gain, optimizing aspects of my life here and there. However, with the recent release of skydive, I am as equally impressed by how magical it feels, and scared shitless with all the possibilities this tool enables people to do harm, especially if replicated with open source models with broken guardrails.
+
+That's why I want to work at Anthropic. AI is already this useful and this easy to trust too much, and I want to help people build with it and still catch what it gets wrong.
+```
