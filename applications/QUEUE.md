@@ -2,7 +2,7 @@
 
 Rewritten by `.agents/skills/apply-batch/scripts/queue.py`. Edit queue.json through the script, not by hand.
 
-Submitted 32 · Running 2 · Needs you 11 · Ready 0 · To build 0 · Skipped 5
+Submitted 34 · Running 0 · Needs you 11 · Ready 0 · To build 0 · Skipped 5
 
 ## Needs you (3)
 
@@ -16,19 +16,14 @@ Open the posting in Chrome, sign in or create the account, leave the tab open, a
 
 - **FormFactor** — Automation Software Engineer (Machine Control): FormFactor: account created, verification email sent; he clicks the link, then signs in · Chrome tab "Sign In" · workday · [posting](https://formfactor.wd1.myworkdayjobs.com/FFI-Careers/job/Livermore-CA/Automation-Software-Engineer--Machine-Control-_JR101342)
 - **Supermicro** — Software Engineer: SuccessFactors account needed · Chrome tab "Career Opportunities: Sign In" · other · [posting](https://jobs.supermicro.com/job/San-Jose-Software-Engineer-Cali/1458633100/)
-- **Lattice Semiconductor** — Software Development Engineer · workday · [posting](https://latticesemi.wd5.myworkdayjobs.com/latticesemiconductorscareers/job/San-Jose-CA/Software-Development-Engineer_R-103886)
+- **Lattice Semiconductor** — Software Development Engineer · Chrome tab "Create Account" · workday · [posting](https://latticesemi.wd5.myworkdayjobs.com/latticesemiconductorscareers/job/San-Jose-CA/Software-Development-Engineer_R-103886)
 - **Deloitte** — Applied AI Engineer I: Deloitte careers site needs a login (resume agent) · other · [posting](https://apply.deloitte.com/en_US/careers/JobDetail/Applied-AI-Engineer-I/367407)
-- **Gartner** — Full stack Software Engineer - Gartner Conferences & Marketing · workday · [posting](https://gartner.wd5.myworkdayjobs.com/EXT/job/Irving-TX/Full-stack-Software-Engineer---Gartner-Conferences---Marketing_116798)
+- **Gartner** — Full stack Software Engineer - Gartner Conferences & Marketing · Chrome tab "Create Account - Gartner" · workday · [posting](https://gartner.wd5.myworkdayjobs.com/EXT/job/Irving-TX/Full-stack-Software-Engineer---Gartner-Conferences---Marketing_116798)
 - **Ryan** — Full Stack AI Engineer - May 2027 Grads · workday · [posting](https://ryan.wd1.myworkdayjobs.com/RyanCareers/job/Plano/Full-Stack-AI-Engineer_R0019979-1)
 - **Highmark Health** — Associate Technical Engineer · workday · [posting](https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/PA-Working-at-Home---Pennsylvania/Associate-Technical-Engineer_J292841)
 - **Highmark Health** — Associate Technical Engineer · workday · [posting](https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/PA-Working-at-Home---Pennsylvania/Associate-Technical-Engineer_J288320)
 
-## Running (2)
-
-- **AssetMark** — Junior Calculations Software Engineer · Chrome tab "Junior Calculations Software Engineer"
-- **Vermeer** — IT Software Engineer · Chrome tab "IT Software Engineer"
-
-## Submitted (32)
+## Submitted (34)
 
 - **Republic Services** — Full Stack Engineer I (closes 2026-12-22)
 - **Evio** — Associate AI Software Engineer (closes 2027-01-04)
@@ -52,8 +47,10 @@ Open the posting in Chrome, sign in or create the account, leave the tab open, a
 - **Triumph Labs** — Data Engineer
 - **Commure** — Forward Deployed Engineer
 - **neurohire.ai** — Software Engineering
+- **AssetMark** — Junior Calculations Software Engineer
 - **eClerx** — AI Engineer
 - **eClerx** — Software Engineer
+- **Vermeer** — IT Software Engineer
 - **neurohire.ai** — AI & ML Engineer
 - **BNY** — Associate, Full-Stack Engineer
 - **Rocscience** — Software Developer
