@@ -1,0 +1,56 @@
+% Mercor — Expert profile (general, no JD)
+\documentclass[11pt, letterpaper]{article}
+\input{../../shared/preamble}
+
+\begin{document}
+
+\header{Mountain View, CA}
+
+\section{Education}
+\edu{Carnegie Mellon University}{M.S.\ in Software Engineering \ $|$ \ GPA: 4.0 / 4.0}{Expected May 2027}{}
+Selected Coursework: Large Language Model Systems, Machine Learning, Distributed Systems\\[1pt]
+\edu{University of Wisconsin--Madison}{B.S.\ in Computer Science \& B.S.\ in Computer Engineering \ $|$ \ GPA: 3.72 / 4.0}{May 2024}{}
+Selected Coursework: Large Language Models in Practice, Algorithms, Operating Systems
+
+\section{Work Experience}
+\role{NewsBreak}{AI Engineer Intern}{May -- August 2026}{Mountain View, CA}
+\begin{itemize}
+  \item Built a personalized breaking-news alert pipeline (embeddings, LLM scoring, LLM duplicate check) and ran it in shadow mode on production traffic for 11 days before launch, cutting low-value alerts from 34\% to 4\%.
+  \item Hand-graded LLM-scored alerts and found that non-events scored as high as confirmed news (median 89 vs.\ 90), then added a categorical event check that held up on a separate 127-alert test set.
+  \item Shipped an LLM search API with fixed RAG retrieval on the first question, a capped tool-calling agent on follow-ups, and server-checked citations; it got 20/20 logged queries right that used to return nothing.
+  \item Diagnosed a 65\% failure rate in another team's LLM pipeline from Langfuse traces: an unbounded reasoning loop was hitting a 16{,}384-token ceiling, so I sized a 2{,}048-token cap against successful runs.
+  \item Grew the FastAPI and MongoDB backend from its first commit to 89 REST endpoints and 7 Kubernetes CronJobs on AWS EKS, with $\sim$1{,}450 offline tests gating every merge in CI.
+  \item Released \href{https://apps.apple.com/app/id6762649287}{SportsBreak} on the App Store as the primary iOS engineer (SwiftUI), with server-driven UI that adds new content sections without an app update; it reached 1{,}119 peak daily active users.
+\end{itemize}
+
+\role{Haddee Education}{Engineering Lead}{June -- September 2025}{San Diego, CA}
+\begin{itemize}
+  \item Led an 8-intern team through Agile sprints to take a React, Next.js, FastAPI, and Supabase web app from 0$\to$1 and ship it on GCP App Engine; reviewed pull requests and mentored interns on Git, testing, and scalable code.
+  \item Designed the database schemas and REST APIs behind LangChain features for resume parsing, improvement suggestions, and AI job matching.
+\end{itemize}
+
+\role{ZenAI --- MiraclePlus (Formerly YC China) F23}{Full Stack Developer}{September -- December 2023}{Beijing, China}
+\begin{itemize}
+  \item Single-handedly engineered a VC-backed startup's LLM mock-interview web app in React, Next.js, and Supabase; worked with recruiters so its AI scoring categories matched real-life hiring.
+  \item Demoed the product and iterated with clients until three 200--500-person companies signed contracts.
+\end{itemize}
+
+\section{Projects \& Research}
+\begin{itemize}
+  \item \textbf{codingplans:} Building a website that rates LLM coding plans; tested Z.AI, MiniMax, and Kimi on KV caching and long context to show which providers cut caching or quantized heavily.
+  \item \textbf{\href{https://github.com/lordphone/jobbing}{jobbing}:} Built an agentic job-search system with Claude Code skills, sub-agents that research $\sim$1{,}900 companies, and a Python validator that checks every agent's output and sends failures back for a rerun.
+  \item \textbf{Control \& Learning Group} (CMU, Feb -- June 2026): Mapped natural-language instructions to formal safety specs with multi-turn LLMs; developed an online adaptive safety certificate that outperformed Adaptive MPC in 3-DOF vehicle simulations.
+  \item \textbf{\href{https://github.com/lordphone/my-av}{my-av}:} Trained a PyTorch CNN-GRU that predicts steering angle and speed from 1-second video, on 33 hours of driving footage.
+\end{itemize}
+
+\section{Skills}
+\begin{tabularx}{\textwidth}{@{}l @{\hspace{7pt}} >{\raggedright\arraybackslash}X@{}}
+  \textbf{Programming} & Python, TypeScript, JavaScript, SQL, Go, Java, Swift, C \\[1pt]
+  \textbf{AI \& Evals} & LLM Tool Calling / Agents, RAG, Langfuse, MCP, LangChain, Claude Code, PyTorch \\[1pt]
+  \textbf{Web \& Backend} & React, Next.js, FastAPI, Pydantic, REST APIs, PostgreSQL, MongoDB, Supabase \\[1pt]
+  \textbf{Cloud \& Tools} & AWS, GCP, Kubernetes (EKS), Docker, Helm, GitHub Actions, CI/CD, pytest, Git \\[1pt]
+  \textbf{Certifications} & AWS Certified Solutions Architect -- Associate, AWS Certified Cloud Practitioner \\[1pt]
+  \textbf{Spoken} & Mandarin (fluent) \\
+\end{tabularx}
+
+\end{document}

@@ -1,0 +1,36 @@
+# Selection — Mercor, Expert profile
+
+No JD: a general talent-marketplace profile. Aimed for breadth across LLM evaluation, agents, backend and full-stack.
+
+## NewsBreak title
+**AI Engineer Intern** — the marketplace is centered on AI training and evaluation, and the strongest bullets are LLM work. Heading plain "NewsBreak".
+
+## Header
+Mountain View, CA — no location given.
+
+## Items used
+- NewsBreak 1–2 — nb-llm-pipeline: shadow mode 11 days, 34% → 4%; hand grading, median 89 vs 90, categorical gate, 127-alert holdout.
+- NewsBreak 3 — nb-agentic-search: RAG, capped tool-calling agent, server-resolved citations, 20/20.
+- NewsBreak 4 — nb-llm-failure: 65%, Langfuse, 16,384 ceiling, 2,048 cap. No claim that the failure rate fell.
+- NewsBreak 5 — nb-fastapi-backend (believable).
+- NewsBreak 6 — nb-swiftui-app + nb-server-driven-ui: primary iOS engineer, peak DAU 1,119.
+- Haddee — hd-lead-mvp + hd-mentor-process; hd-langchain-apis. ZenAI — za-mock-interview; za-demos-contracts.
+- Projects — pj-codingplans, pj-jobbing, cm-nl-safety + cm-psc, pj-my-av.
+- Skills — Mandarin added as its own row, useful for language-based expert work.
+
+## Items skipped
+- nb-retired-detector, nb-catalog-cache, nb-cronjob-outage, nb-eks-standup, nb-observability, nb-third-party-proxy: narrower than the lines kept.
+- Ads items, nb-jira-process, ld-ece-fellow, pj-wisconsin-autonomous, pj-cs537-os: less relevant or no space.
+- china-unicom: never on the resume. Entered in the form's work history.
+
+## Critique pass
+- Trimmed coursework to three per school, because the fourth wrapped alone onto a new line.
+- Shortened codingplans and used the space for my-av (model training).
+- Weakest line: ZenAI contracts. Kept as the only client-facing evidence.
+
+## Page-fill check
+- Pages: 1
+- Bottom margin: 25.92 pt; page height 792 pt
+- Last content yMax: 764.06 pt
+- Unused height: 2.02 pt (within 0–12)
+- Visual check: rendered at 110 dpi; no empty strip, clipping, overlap or cramped text.
