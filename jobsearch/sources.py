@@ -1,0 +1,160 @@
+"""Everything that touches the network, behind two calls, so the rest can be tested without it."""
+import collections
+import csv
+import json
+import os
+import re
+
+from . import paths
+import boardread
+import common
+import sweep as old
+from sweep_apply import owner
+
+from . import websites
+
+Board = collections.namedtuple('Board', 'spec company tier names', defaults=((),))
+
+# Every customer of these sits behind one shared limit: one refusal speaks for all of them.
+SHARED = {'eightfold': 1, 'avt': 1, 'wd': 6, 'gh': 6, 'ashby': 6, 'lever': 6, 'sr': 6, 'oracle': 8}
+WORKERS = {'gh': 4, 'ashby': 4, 'lever': 4, 'sr': 3, 'wk': 1, 'rip': 2, 'gem': 2, 'eightfold': 1, 'avt': 1, 'wd': 8, 'oracle': 8}
+
+
+def kind(spec):
+    return spec.partition(':')[0]
+
+
+def key(url):
+    """One key per posting, whichever link shows it. The old search's keys, except where they merged different postings."""
+    m = re.search(r'//(?:www\.)?([^/]+)/[^?#]*\?(?:[^#]*&)?(?:job_id|selectedPosition)=(\w+)', url or '')
+    if m:  # Valve and Renaissance tell jobs apart after the question mark
+        return f'{m[1].lower()}:{m[2]}'
+    m = re.search(r'//([\w-]+)\.wd\d+\.myworkdayjobs\.com/[^?#]*_([A-Za-z]{0,4}-?\d{2,4}_[^/_?#]*\d[^/_?#]*)', url or '')
+    if m:  # R25_0000003306 and R26_0000003306 are two jobs
+        return f'wd:{m[1]}:{m[2].upper()}'
+    m = re.search(r'//([^/]+)/hcmUI/CandidateExperience/[^?#]*/job/(\w+)', url or '')
+    if m:  # 190000FL and 190000GX too
+        return f'{m[1].lower()}:{m[2]}'
+    m = re.search(r'//(?:www\.atlassian\.com/company/careers/details|[\w-]*atlassian\.icims\.com/jobs|campus-americas\.icims\.com/jobs)/(\d+)', url or '')
+    if m:  # Atlassian's own page and its hiring system number a job alike
+        return f'atlassian:{m[1]}'
+    m = re.search(r'//jobs\.jobvite\.com/(?:[^/]+/)+job/(\w+)', url or '')
+    if m:  # Jobvite's ids differ by case alone
+        return f'jobvite:{m[1]}'
+    return old.pkey(url)
+
+
+def boards():
+    """Every board a script can read, with its company and tier."""
+    tier = {c['name']: c['tier'] for c in common.load_companies()}
+    out = []
+    for s, cs in old.specs().items():
+        if s in REPLACED:
+            continue
+        c = owner(s, cs)  # a board several companies share belongs to the one it is named after
+        out.append(Board(s, c, tier.get(c, 5), tuple(cs)))
+    out += [Board(s, c, tier.get(c, 5), (c,)) for s, c in own_boards()]
+    return out
+
+
+# These refuse scripts but open for a person, so an agent reads them in the browser and saves them with `seen`.
+PAGES_NEED_BROWSER = ('ibm:',)  # the list reads fine by script, but every posting's page is a bot check
+BROWSER = {'browser:citadel': ('Citadel', 'https://www.citadel.com/careers/open-opportunities/'),
+           'browser:citadelsecurities': ('Citadel Securities', 'https://www.citadelsecurities.com/careers/open-opportunities/'),
+           'browser:meta': ('Meta', 'https://www.metacareers.com/jobsearch?q=University%20Grad'),
+           'browser:tesla': ('Tesla', 'https://www.tesla.com/careers/search/?site=US')}
+
+
+REPLACED = {'ashby:magic.dev'}  # gone; web:magic reads the company's own page
+
+
+def own_boards():
+    """Boards only this search reads: companies' own pages, and shared systems the old search had no address for."""
+    return [(f'web:{n}', c) for n, (c, _) in websites.SITES.items()] + [('ashby:whatnot', 'Whatnot')] + [(s, c) for s, (c, _) in BROWSER.items()]
+
+
+def unscripted():
+    """Companies with a careers page and no board a script can read: (company, tier, page)."""
+    have = {c for b in boards() for c in b.names}
+    with open(os.path.join(paths.TIMELINE, 'sources.csv')) as f:
+        return [(r['Company'], int(r['Tier']), r['Jobs page']) for r in csv.DictReader(f) if r['Company'] not in have]
+
+
+def classify(err):
+    """blocked (refuses scripts), throttled, missing (no such board) or failed."""
+    s = str(err)
+    if '429' in s or '406' in s:
+        return 'throttled'
+    if isinstance(err, boardread.Blocked):
+        return 'blocked'
+    return 'missing' if re.search('no such board', s, re.I) else 'failed'
+
+
+def read_board(spec):
+    """(outcome, jobs, note). Outcome is full, partial, or one of classify()'s. Never raises for a site's fault."""
+    try:
+        if kind(spec) == 'web':
+            return ('full', *websites.read(spec.partition(':')[2]))
+        r = boardread.read(spec)
+    except boardread.Failed as e:
+        return classify(e), [], str(e)[:200]
+    return ('full' if r.full else 'partial'), r.jobs, r.note
+
+
+def ashby_page(url):
+    """(text, extra) from the public page of an Ashby posting, or None when the page shows no posting."""
+    m = re.search(r'window\.__appData\s*=\s*(\{.*?\});', boardread.fetch(url) or '', re.S)
+    p = m and json.loads(m[1]).get('posting')
+    if not p or not p.get('descriptionHtml'):
+        return None
+    places = [p.get('locationName') or '', *(p.get('secondaryLocationNames') or [])] + (['Remote'] if p.get('workplaceType') == 'Remote' else [])
+    return boardread.text(p['descriptionHtml']), {'loc': '; '.join(x for x in places if x), 'ends': boardread.day(p.get('applicationDeadline'))}
+
+
+GONE = re.compile(r'no longer (?:available|accepting|open|active)|(?:position|job|role) (?:has been |is )(?:filled|closed)|job not found', re.I)
+
+
+def plain_page(url, title):
+    """A posting's words from any page that shows its title and enough text; 'closed' when the page says so; else ''."""
+    t = boardread.fetch(url)
+    if t is None:
+        return 'closed'
+    if not t.strip():
+        raise boardread.Failed('an empty page, usually a bot check: it needs a browser')
+    return judge_page(websites.visible(t), title)
+
+
+def judge_page(body, title):
+    """The page's words when they are this job's posting, 'closed' when it says so, else ''."""
+    if GONE.search(body[:300]):  # a closed job's page often no longer names it
+        return 'closed'
+    words = {w for w in re.findall(r'\w{3,}', title.lower())}
+    if not words or sum(w in body.lower() for w in words) < 0.8 * len(words):
+        return ''
+    if GONE.search(body[:1500]):
+        return 'closed'
+    # themes and settings that some sites print as text are not a description
+    return body if len(body) >= 700 and body.count('{') + body.count('"') < len(body) / 60 else ''
+
+
+def read_posting(url, spec, title=''):
+    """(outcome, text, extra). Outcome is ok, closed or failed."""
+    try:
+        text, extra = (websites.posting(url), {}) if kind(spec) == 'web' else old.text_of({'url': url, 'spec': spec})
+    except Exception as e:  # one odd page must not stop a run; the reason is logged with the job
+        return 'failed', '', {'error': f'{type(e).__name__}: {str(e)[:150]}'}
+    if text in ('closed', 'missing'):
+        shown = ashby_page(url) if kind(spec) == 'ashby' else None  # a company with its API off looks closed there
+        if not shown:
+            return 'closed', '', {}
+        text, extra = shown
+    if not text or len(text) < 80:
+        try:
+            text, extra = plain_page(url, title), {}
+        except boardread.Failed as e:
+            return 'failed', '', {'error': str(e)[:150]}
+        if text == 'closed':
+            return 'closed', '', {}
+        if not text:
+            return 'failed', '', {'error': 'no description on the page'}
+    return 'ok', text, extra

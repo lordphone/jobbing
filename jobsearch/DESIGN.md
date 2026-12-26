@@ -1,0 +1,69 @@
+# Job search: design
+
+Finds software jobs Lordphone can apply to, says why each one is or isn't on the list, and measures whether it works.
+It is built beside the old search (`.agents/skills/new-grad-timeline`, `full-search`) and replaces nothing until he says so.
+
+## Principles
+
+1. **Reading is separate from deciding.** An agent reads a description once and saves facts with quotes. Preferences
+   (`inventory/job-rules.md`) turn facts into a list. Changing a preference costs no agents.
+2. **A failure never changes what is known.** Not reading something is recorded as not reading it: never as "closed" or "no".
+3. **Nothing is rejected silently.** Every verdict has a reason, and dropped titles are sampled so misses can be counted.
+4. **History is only added to.** The `events` table refuses updates and deletes.
+5. **"Working" is a number.** `health` compares each measure with a target; no data is reported as no data, never as a pass.
+
+## Flow
+
+| Step | Command | Who | Uses Claude |
+|---|---|---|---|
+| Read boards, drop the plainly irrelevant | `collect` | script | no |
+| Fetch descriptions | `describe` | script | no |
+| Sort doubtful titles, read descriptions | `export`, workflow `read-jobs.js`, `import` | agents | yes |
+| Decide and write the list | `publish` | script | no |
+| Report and measure | `report`, `health`, `why <url>` | script | no |
+
+## Data (`jobsearch/var/jobs.db`, SQLite, not in git; a dated copy is kept for the last 7 days with a run)
+
+| Table | Holds |
+|---|---|
+| `runs` | every run: command, start, end, outcome, statistics |
+| `events` | append-only history: board reads, jobs found / closed / reopened / edited, facts, labels, decisions that changed |
+| `boards` | each board's last good read, failures in a row, when to try again |
+| `jobs` | one row per posting |
+| `descriptions` | full text, stored once per distinct text; kept so a better model can read it again |
+| `facts` | what a reader found, with quotes, reader and prompt version; never overwritten |
+| `titles` | verdict per distinct doubtful title |
+| `labels` | his own judgment of a posting: the answer key |
+| `decisions` | the current decision per job, so each change can be recorded |
+
+## When something fails
+
+| What | Response |
+|---|---|
+| Posting edited while an agent reads it | the answer is refused and the new text is read |
+| Page or board doesn't load | second, slower try at the end of the run; then wait 1 h, 4 h, 12 h, 24 h. Known jobs stay, with the date last seen |
+| A shared job system throttles | a circuit breaker stops that system for this run; other systems go on |
+| Script can't read or is refused | the board is listed for a browser agent (`export` prints them, tiers 1-3 first) |
+| Browser is stopped too (CAPTCHA, block page, sign-in) | stop; it is listed under "needs you". Never worked around |
+| Board suddenly far smaller | `suspicious`: nothing closes until a second read at least 6 h later agrees |
+| Job missing from a board | closed only after two full reads in a row without it |
+| Agent skips a job, or its quote isn't in the posting | the answer is refused and the job stays unread |
+| Crash or sleep | every board commits on its own; the next run marks the dead run `crashed` and goes on |
+| List would lose over 20% of its jobs | `publish` stops and says why; `--force` publishes |
+
+## Is it working? (`health`)
+
+| Measure | Target |
+|---|---|
+| Tier 1-3 boards read in full in the last 2 days | 95% |
+| Jobs with a description | 100%; `undescribed` names the rest and why |
+| Agent answers accepted (complete, quotes real) | 97% |
+| Two readers reach the same decision | 90% |
+| Found among jobs he labelled good | 95% |
+| Listed jobs he agrees with | 85% |
+| Open jobs on the public new-grad lists that we also have | 90% |
+| Days from posting to discovery (median) | 1 |
+
+`drops` shows sampled title drops and `judge-drop` records whether each was right; `label` and `sheet` build the answer key.
+
+Small samples are shown with their 95% range.

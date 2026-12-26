@@ -24,12 +24,11 @@ NEWGRAD = re.compile(r'new grad|new college|college grad|university|graduate|ear
 ROLE = re.compile(r'software|engineer|developer|\ba?mts\b|\bsde\b|\bswe\b|machine learning|\bml\b|\bai\b|full.?stack|back.?end|'
                   r'platform|technolog|programmer|member of technical', re.I)
 SKIP = re.compile(r'\bintern\b|internship|co-?op|senior|\bsr\b|\b[slp]mts\b|(?<!technical )staff|principal|\blead\b|manager|director', re.I)
-# engineering roles a new grad could hold; titles at a higher level (II, III, 2, 3) or hardware-side roles are left out
+# engineering roles a new grad could hold; titles at a higher level (III, 3) or hardware-side roles are left out
 # MTS ladder: AMTS and MTS are entry / early level; SMTS, LMTS and PMTS are senior (SKIP)
 ENGROLE = re.compile(r'engineer|developer|\bsde\b|\bswe\b|programmer|member of technical|\ba?mts\b|scientist', re.I)
-HIGHER = re.compile(r'\b(ii|iii|iv|v|2|3|4|5)\b(?![-–]\d)|\bl[4-9]\b|\b(?:architect|vp|vice president|head of|distinguished|fellow)\b|'
-                    r'hardware|electrical|mechanical|asic|fpga|rtl|analog|firmware|physical design|sales engineer|'
-                    r'solutions engineer|field (service|application)', re.I)
+HIGHER = re.compile(r'\b(iii|iv|v|3|4|5)\b(?![-–]\d)|\bl[4-9]\b|\b(?:architect|vp|vice president|head of|distinguished|fellow)\b|'
+                    r'hardware|electrical|mechanical|asic|fpga|rtl|analog|firmware|physical design|field service', re.I)
 YEARS = re.compile(r'[^.;]{0,90}\b\d{1,2}\s*(?:\+|(?:-|–|to)\s*\d{1,2}\+?)?\s*\+?\s*years?\b[^.;]{0,90}', re.I)
 LEVEL = re.compile(r'[^.;]{0,90}(new grad|recent grad|recent college|early.career|entry.level|junior|university grad|'
                    r'graduat(?:e|ing) (?:in|by|between)|class of 202|level (?:i|1)\b|0-\d years)[^.;]{0,90}', re.I)
@@ -259,17 +258,25 @@ def tag(title):
     return 'other'
 
 
+def full_read(spec):
+    """(jobs, coverage line) through boardread.py, the one reader every script and agent uses."""
+    import boardread
+    try:
+        r = boardread.read(spec)
+    except boardread.Failed as e:
+        print(f'{spec}: {type(e).__name__}: {e}')
+        return None, ''
+    return [(j['title'], j['loc'], j['date'], j['url']) for j in r.jobs], ('full: ' if r.full else 'PARTIAL, NOT THE FULL BOARD: ') + r.note
+
+
 ORDER = ('new-grad title', 'unlabeled eng', 'senior/intern?', 'other')
 
 
 def board(spec, show_all=True):
-    kind, _, rest = spec.partition(':')
-    COVERAGE.clear()
-    jobs = BOARDS[kind](rest)
+    jobs, cov = full_read(spec)
     if jobs is None:
         print(f'{spec}: not found / no response')
         return None
-    cov = COVERAGE.get(kind, 'full')
     counts = {t: sum(1 for j in jobs if tag(j[0]) == t) for t in ORDER}
     print(f'{spec}: {len(jobs)} postings. Coverage: {cov}')
     print('Every posting is listed. Tags are hints from the title only; judge each yourself. '
@@ -286,8 +293,7 @@ def screen(target):
     if target and target[0].startswith('http'):
         picks = [(u, '', '', u) for u in target]
     else:
-        kind, _, rest = target[0].partition(':')
-        jobs = BOARDS[kind](rest)
+        jobs, _ = full_read(target[0])
         if jobs is None:
             print(f'{target[0]}: not found / no response')
             return
@@ -373,7 +379,7 @@ def posting(url):
         dates = f"first_published={j.get('first_published')} updated={j.get('updated_at')}"
         locs = [(j.get('location') or {}).get('name', '')] + [o.get('name', '') for o in j.get('offices') or []]
     elif 'myworkdayjobs.com' in u.netloc:
-        tenant = u.netloc.split('.')[0]
+        tenant = u.netloc.split('.')[0].replace('-', '_')  # osv-rubicon's API name is osv_rubicon
         parts = [p for p in u.path.split('/') if p]
         if re.match(r'[a-z]{2}-[A-Z]{2}$', parts[0]):
             parts = parts[1:]

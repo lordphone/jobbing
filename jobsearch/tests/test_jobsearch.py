@@ -1,0 +1,750 @@
+"""python3 -m unittest discover -s jobsearch/tests -t .   No network, no real data."""
+import json
+import os
+import random
+import sqlite3
+import tempfile
+import time
+import unittest
+from unittest import mock
+
+from jobsearch import collect as C, db, decide as D, listing as L, measure as M, reading as R, sources, titles
+from jobsearch.sources import Board
+
+PREFS = {**D.DEFAULTS, 'show_areas': ['New York', 'Remote']}
+BOARD = Board('gh:acme', 'Acme', 1)
+TEXT = ('We build payment software. Requirements: 1+ years of experience with Python. New grads welcome. '
+        'Must be able to obtain a security clearance. ' + 'More about the team and the product. ' * 5)
+
+
+def posting(n, title='Software Engineer', loc='New York, NY', **k):
+    return {'title': title, 'loc': loc, 'date': '2026-12-20', 'url': f'https://boards.greenhouse.io/acme/jobs/{1000 + n}', **k}
+
+
+def key(n):
+    return f'gh:{1000 + n}'
+
+
+def facts(**k):
+    return {'role': 'software', 'level': 'unclear', 'min_years': None, 'new_grad': False, 'class_years': [], 'internship': False, 'phd_only': False,
+            'citizenship': 'none', 'clearance': 'none', 'sponsorship': 'unstated', 'skills': ['Python'], 'work': 'Builds payments.', 'deadline': None, 'quotes': {}, **k}
+
+
+class Case(unittest.TestCase):
+    def setUp(self):
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        self.dir = tmp.name
+        p = mock.patch('jobsearch.paths.VAR', self.dir)
+        p.start()
+        self.addCleanup(p.stop)
+        self.s = db.Store(os.path.join(self.dir, 'jobs.db'))
+        self.addCleanup(self.s.close)
+
+    def read(self, outcome, jobs, hours_ago=0, board=BOARD):
+        """One run that reads one board, as if it happened hours_ago."""
+        with self.s.run('collect'):
+            C.sync_boards(self.s, [board])
+            got = C.save_read(self.s, board, outcome, jobs, 'note', 1, C.Samples())
+        if hours_ago:
+            self.s.do('UPDATE boards SET last_full = CASE WHEN last_full IS NULL THEN NULL ELSE ? END, '
+                      'miss_at = CASE WHEN miss_at IS NULL THEN NULL ELSE ? END, '
+                      'suspect_at = CASE WHEN suspect_at IS NULL THEN NULL ELSE ? END', *[db.later(-hours_ago)] * 3)
+        return got
+
+    def job(self, n):
+        return self.s.one('SELECT * FROM jobs WHERE key = ?', key(n))
+
+    def events(self, kind):
+        return self.s.all('SELECT * FROM events WHERE kind = ?', kind)
+
+
+class Failures(Case):
+    def test_failed_read_changes_no_job(self):
+        self.read('full', [posting(n) for n in range(5)], 24)
+        for outcome in ('failed', 'blocked', 'throttled', 'missing', 'partial'):
+            self.read(outcome, [], 24)
+        self.assertEqual(self.s.one('SELECT COUNT(*) FROM jobs WHERE closed IS NULL AND misses = 0')[0], 5)
+
+    def test_job_closes_only_after_two_full_reads_without_it(self):
+        self.read('full', [posting(1), posting(2)], 24)
+        self.read('full', [posting(1)], 24)
+        self.assertIsNone(self.job(2)['closed'])
+        self.read('full', [posting(1)], 24)
+        self.assertIsNotNone(self.job(2)['closed'])
+        self.assertIsNone(self.job(1)['closed'])
+
+    def test_two_reads_minutes_apart_count_once(self):
+        self.read('full', [posting(1), posting(2)], 24)
+        for _ in range(4):
+            self.read('full', [posting(1)])
+        self.assertIsNone(self.job(2)['closed'])
+
+    def test_frequent_reads_still_close_a_job(self):
+        self.read('full', [posting(1), posting(2)])
+        clock = [0]
+        with mock.patch.object(C, 'now', lambda: db.later(clock[0])), mock.patch.object(C, 'later', lambda h: db.later(clock[0] + h)):
+            for _ in range(5):
+                clock[0] += 50 / 60
+                self.read('full', [posting(1)])
+        self.assertIsNotNone(self.job(2)['closed'])
+
+    def test_seen_again_reopens(self):
+        self.read('full', [posting(1), posting(2)], 24)
+        self.read('full', [posting(1)], 24)
+        self.read('full', [posting(1)], 24)
+        self.read('full', [posting(1), posting(2)], 24)
+        self.assertIsNone(self.job(2)['closed'])
+        self.assertEqual(len(self.events('job.reopened')), 1)
+
+    def test_shrunken_board_is_suspicious_until_a_later_read_agrees(self):
+        self.read('full', [posting(n) for n in range(150)], 24)
+        self.assertEqual(self.read('full', []), 'suspicious')
+        self.assertEqual(self.read('full', []), 'suspicious', 'a second read minutes later proves nothing')
+        self.s.do('UPDATE boards SET suspect_at = ?', db.later(-7))
+        self.assertEqual(self.read('full', []), 'full')
+        self.assertEqual(self.s.one('SELECT COUNT(*) FROM jobs WHERE closed IS NOT NULL')[0], 0)
+
+    def test_backoff_grows_and_success_resets_it(self):
+        waits = []
+        for _ in range(5):
+            self.read('failed', [])
+            waits.append(self.s.one('SELECT next_try FROM boards')[0])
+        self.assertEqual([w[:13] for w in waits], [db.later(h)[:13] for h in (1, 4, 12, 24, 24)])
+        self.read('full', [posting(1)])
+        self.assertEqual(tuple(self.s.one('SELECT fails, next_try FROM boards')), (0, None))
+
+    def collect(self, boards, read, **k):
+        with self.s.run('collect'):
+            C.collect(self.s, boards, read=read, pause=0, log=lambda *_: None, **k)
+            return dict(self.s.stats)
+
+    def test_second_try_recovers(self):
+        calls = []
+
+        def read(spec):
+            calls.append(spec)
+            return ('failed', [], 'timeout') if len(calls) == 1 else ('full', [posting(1)], 'read all 1')
+        stats = self.collect([BOARD], read)
+        self.assertEqual((stats['boards full'], stats['boards recovered on the second try']), (1, 1))
+        self.assertEqual(len(self.events('board.retry')), 1)
+
+    def test_one_company_saying_no_does_not_stop_its_job_system(self):
+        boards = [Board(f'eightfold:{n}', f'E{n}', 1) for n in range(3)]
+        stats = self.collect(boards, lambda s: ('blocked', [], 'HTTP 403') if s == 'eightfold:0' else ('full', [posting(int(s[-1]))], ''))
+        self.assertEqual((stats['boards full'], stats['boards blocked']), (2, 1))
+
+    def test_seen_command_reads_a_file(self):
+        from jobsearch import __main__ as cli
+        path = os.path.join(self.dir, 'x.json') if hasattr(self, 'dir') else os.path.join(os.path.dirname(R.folder('out')), 'x.json')
+        with open(path, 'w') as f:
+            json.dump([{'title': 'Software Engineer', 'loc': 'New York', 'url': 'https://www.citadel.com/careers/details/x/'}], f)
+        a = cli.parser().parse_args(['seen', 'browser:citadel', path, '--full'])
+        with self.s.run('seen'):
+            cli.run(self.s, a)
+        self.assertEqual(self.s.one("SELECT last_outcome FROM boards WHERE spec = 'browser:citadel'")[0], 'full')
+
+    def test_countries_and_the_towns_named_after_them(self):
+        for loc, ok in (('Nepal', False), ('Kathmandu, Nepal', False), ('Nepal; India', False), ('Nepal; New York, NY', True), ('Lebanon, NH', True),
+                        ('Jamaica, NY', True), ('Panama City, FL', True), ('', True), ('Remote', True)):
+            self.assertEqual(titles.in_range(loc), ok, loc)
+
+    def test_pages_are_copied_from_an_agents_log(self):
+        self.collect([BOARD], lambda _: ('full', [posting(1), posting(2), posting(3)], ''))
+        self.s.do('UPDATE jobs SET desc_hash = NULL, sig = NULL')
+        url = [posting(n)['url'] for n in range(4)]
+        title = self.job(1)['title']
+        def shown(opened, at, body):
+            return [f'[navigate] navigated to {opened}\n\nTab Context:\n- x', f'[get_page_text] Title: t\nURL: {at}\nSource element: <main>\n---\n{body}\n\nTab Context:\n- x']
+        texts = (shown(url[1], url[1], f'{title} {TEXT * 9}') + shown(url[2], 'https://x.com/moved', f'{self.job(2)["title"]} {TEXT * 9}')
+                 + shown(url[3], url[3], 'Verify you are human') + shown('https://x.com/a', 'https://x.com/a', TEXT * 9))
+        log = os.path.join(self.dir, 'log.jsonl')
+        with open(log, 'w') as f:
+            f.write('not json\n' + json.dumps({'message': {'content': [{'type': 'tool_result', 'content': [{'type': 'text', 'text': t} for t in texts]}]}}) + '\n')
+        with self.s.run('pages'):
+            C.pages(self.s, [log])
+        self.assertEqual([bool(self.job(n)['desc_hash']) for n in (1, 2, 3)], [True, True, False])
+        self.assertEqual(len(self.events('description.refused')), 1)
+
+    def test_long_results_kept_in_their_own_file_are_followed(self):
+        kept = os.path.join(self.dir, 'tool-results', 'x.json')
+        os.makedirs(os.path.dirname(kept))
+        with open(kept, 'w') as f:
+            json.dump([{'type': 'text', 'text': 'one'}, {'type': 'text', 'text': 'two'}], f)
+        o = {'content': [{'type': 'tool_result', 'content': f'<persisted-output>\nOutput too large (52KB). Full output saved to: {kept}\n\nPreview: one'}]}
+        self.assertEqual(list(C.tool_texts(o)), ['one', 'two'])
+
+    def test_one_companys_failing_pages_stop_only_that_company(self):
+        many = [posting(n) for n in range(40)]
+        self.collect([BOARD], lambda _: ('full', many, ''))
+        self.s.do('UPDATE jobs SET desc_hash = NULL, sig = NULL, desc_at = NULL')
+        asked = []
+        def read(url, spec, title):
+            asked.append(url)
+            return 'failed', '', {'error': 'an empty page'}
+        with self.s.run('describe'):
+            C.describe(self.s, read=read, log=lambda *_: None)
+        self.assertLess(len(asked), 25)
+        self.assertEqual([e['subject'] for e in self.events('system.stopped')], [BOARD[0]])
+
+    def test_browser_texts_are_saved_and_short_ones_refused(self):
+        self.collect([BOARD], lambda _: ('full', [posting(1), posting(2), posting(3)], ''))
+        self.s.do('UPDATE jobs SET desc_hash = NULL, sig = NULL')
+        with self.s.run('texts') as _:
+            C.texts(self.s, {posting(1)['url']: TEXT * 9, posting(2)['url']: 'CLOSED', posting(3)['url']: 'Loading', 'https://x.com/jobs/12345': TEXT * 9})
+        self.assertIsNotNone(self.job(1)['desc_hash'])
+        self.assertIsNotNone(self.job(2)['closed'])
+        self.assertIsNone(self.job(3)['desc_hash'])
+        self.assertEqual(len(self.events('description.refused')), 2)
+
+    def test_eightfold_is_asked_at_a_steady_pace(self):
+        b = sources.boardread
+        with mock.patch.dict(b.PACE, eightfold=0.05), mock.patch.dict(b._next, clear=True):
+            start = time.monotonic()
+            for _ in range(4):
+                b.pace('eightfold')
+        self.assertGreaterEqual(time.monotonic() - start, 0.15)
+
+    def test_best_companies_first_where_we_may_be_cut_off(self):
+        asked = []
+        boards = [Board(f'eightfold:{t}', f'E{t}', t) for t in (5, 1, 3)]
+        self.collect(boards, lambda s: asked.append(s) or ('full', [posting(1)], ''))
+        self.assertEqual(asked, ['eightfold:1', 'eightfold:3', 'eightfold:5'])
+
+    def test_browser_boards_are_saved_but_never_fetched(self):
+        spec, asked = 'browser:citadel', []
+        boards = [Board(spec, 'Citadel', 1)]
+        self.collect(boards, lambda s: asked.append(s))
+        job = {'title': 'Software Engineer', 'loc': 'New York', 'url': 'https://www.citadel.com/careers/details/software-engineer/'}
+        with self.s.run('seen'):
+            C.seen(self.s, boards, spec, [job], True)
+        self.assertEqual(self.s.one('SELECT company FROM jobs')[0], 'Citadel')
+        with self.s.run('describe'):
+            C.describe(self.s, read=lambda *a: asked.append(a), log=lambda *_: None)
+        self.assertEqual(asked, [])
+        for bad in ([{**job, 'title': ''}], [job, job], [{**job, 'url': 'citadel'}]):
+            self.assertRaises(ValueError, C.seen, self.s, boards, spec, bad, True)
+
+    def test_ashby_posting_with_the_api_off_is_not_closed(self):
+        page = 'window.__appData = {"posting": {"descriptionHtml": "<p>' + TEXT * 3 + '</p>", "locationName": "Austin, TX"}};'
+        with mock.patch.object(sources.old, 'text_of', return_value=('closed', {})):
+            with mock.patch.object(sources.boardread, 'fetch', return_value=page):
+                self.assertEqual(sources.read_posting('https://jobs.ashbyhq.com/x/1', 'ashby:x')[0], 'ok')
+            with mock.patch.object(sources.boardread, 'fetch', return_value='window.__appData = {"posting": null};'):
+                self.assertEqual(sources.read_posting('https://jobs.ashbyhq.com/x/1', 'ashby:x')[0], 'closed')
+
+    def test_plain_page_needs_the_title_and_real_text(self):
+        long = 'Conception de logiciels embarques avec toute une equipe. ' * 20
+        for page, want in ((f'<h1>Data Engineer</h1><p>{long}</p>', 'ok'), (f'<h1>Other Job</h1><p>{long}</p>', 'failed'), ('<h1>Data Engineer</h1>', 'failed'),
+                           ('Data Engineer {"a": "b", "c": "d"}' * 40, 'failed'), (f'Data Engineer is no longer accepting applications. {long}', 'closed'), (None, 'closed')):
+            with mock.patch.object(sources.old, 'text_of', return_value=(None, {})), mock.patch.object(sources.boardread, 'fetch', return_value=page):
+                self.assertEqual(sources.read_posting('https://x.com/job/1', 'sf:x.com', 'Data Engineer')[0], want, str(page)[:40])
+
+    def test_changed_careers_page_is_a_failure_not_an_empty_board(self):
+        with mock.patch.object(sources.boardread, 'fetch', return_value='<html>new design</html>'):
+            for name in sources.websites.SITES:
+                self.assertEqual(sources.read_board(f'web:{name}')[0], 'failed', name)
+
+    def test_shuffling_board_is_read_until_complete(self):
+        import random
+        rows = [{'url': f'u{n}'} for n in range(60)]
+
+        def page(off, n):
+            random.Random(calls.append(n) or len(calls)).shuffle(rows)
+            return rows[off:off + 10], 60
+        calls = []
+        with mock.patch.object(sources.boardread.cf, 'ThreadPoolExecutor', lambda n, e=C.cf.ThreadPoolExecutor: e(1)):
+            got, total, _ = sources.boardread.paged(page, 10)
+        self.assertGreaterEqual(len({j['url'] for j in got}), 58)
+
+    def test_breaker_stops_a_refusing_system_and_spares_others(self):
+        boards = [Board(f'eightfold:{n}', f'E{n}', 1) for n in range(6)] + [BOARD]
+        calls = []
+
+        def read(spec):
+            calls.append(spec)
+            return ('full', [posting(1)], '') if spec == 'gh:acme' else ('throttled', [], 'HTTP 429')
+        stats = self.collect(boards, read)
+        self.assertEqual(sum(c.startswith('eightfold') for c in calls), 1)
+        self.assertEqual((stats['boards not tried'], stats['boards full']), (5, 1))
+        self.assertEqual(len(self.events('board.skipped')), 6, 'five never tried, and one second try')
+
+    def test_failure_is_recorded_when_no_second_try_happens(self):
+        self.collect([Board('avt:x', 'X', 1)], lambda _: ('throttled', [], 'HTTP 406'))
+        b = self.s.one('SELECT * FROM boards')
+        self.assertEqual((b['last_outcome'], b['fails']), ('throttled', 1))
+        self.assertGreater(b['next_try'], db.now())
+
+    def test_board_deadline_is_kept_and_system_limits_hold(self):
+        self.read('full', [posting(1)])
+        with self.s.run('describe'):
+            C.describe(self.s, read=lambda *_: ('ok', TEXT, {'ends': '2026-12-28'}), log=lambda *_: None)
+        self.assertEqual(self.job(1)['ends'], '2026-12-28')
+        with mock.patch.object(C.cf, 'ThreadPoolExecutor', wraps=C.cf.ThreadPoolExecutor) as pool:
+            list(C.fan_out([1], lambda _: 'eightfold', lambda _: ('ok',), C.Breaker(), time.monotonic() + 9, workers=4))
+        pool.assert_called_once_with(1)
+
+    def test_board_waiting_after_failure_is_left_alone(self):
+        self.read('failed', [])
+        read = mock.Mock(return_value=('full', [], ''))
+        self.collect([BOARD], read)
+        read.assert_not_called()
+        self.collect([BOARD], read, force=True)
+        read.assert_called_once()
+
+    def test_everything_the_rules_drop_is_kept(self):
+        today = db.now()[:10]
+        rows = [{**posting(1), 'title': 'Registered Nurse', 'date': today, 'text': TEXT}, {**posting(2), 'loc': 'Berlin, Germany', 'date': '2020-01-01', 'text': TEXT},
+                {**posting(3), 'title': 'Deployment Strategist', 'date': ''}]
+        for _ in range(2):
+            self.read('full', rows)
+        got = {r['title']: r for r in self.s.all('SELECT * FROM dropped')}
+        self.assertEqual(len(got), 3)
+        self.assertTrue(got['Registered Nurse']['body'])
+        self.assertEqual([bool(r['body']) for r in got.values() if r['loc'].startswith('Berlin')], [False])
+        self.assertEqual(self.s.one('SELECT COUNT(*) FROM jobs')[0], 0)
+
+    def test_dropped_postings_get_their_text_and_stay_dropped(self):
+        rows = [{**posting(n), 'title': 'Registered Nurse', 'loc': loc, 'date': day, 'text': ''} for n, loc, day in
+                ((1, 'New York, NY', '2026-12-20'), (2, 'New York, NY', '2026-12-20'), (3, 'New York, NY', '2026-12-01'), (4, 'Denver, CO', '2026-12-20'))]
+        self.read('full', rows)
+        asked = []
+        for _ in range(2):
+            with self.s.run('describe-dropped'):
+                C.describe_dropped(self.s, '2026-12-18', read=lambda url, *_: asked.append(url) or (('ok', TEXT, {}) if url == rows[0]['url'] else ('closed', '', {})), log=lambda *_: None)
+        self.assertEqual(sorted(asked), sorted(r['url'] for r in rows[:2]))
+        self.assertEqual(self.s.one('SELECT COUNT(body) FROM dropped')[0], 1)
+        self.assertEqual(self.s.one('SELECT COUNT(*) FROM jobs')[0], 0)
+
+    def test_vague_place_never_replaces_a_specific_one(self):
+        for have, new, want in (('Toronto, ON, Canada', 'Canada', 'Toronto, ON, Canada'), ('San Jose, CA', 'United States', 'San Jose, CA'),
+                                ('Austin, TX', 'Southlake, Texas, United States', 'Southlake, Texas, United States'), ('Canada', 'Toronto, ON', 'Toronto, ON'),
+                                ('New York, NY', '3 Locations', 'New York, NY'), ('', 'Canada', 'Canada'), ('Seattle, WA', None, 'Seattle, WA')):
+            self.assertEqual(C.better_place(have, new), want)
+
+    def test_listed_jobs_are_opened_every_run_and_agents_get_what_scripts_cannot(self):
+        self.read('full', [posting(1), posting(2)])
+        self.s.do("UPDATE jobs SET desc_at = ?, loc = 'New York, NY'", db.later(-24))
+        for n, verdict in ((1, 'yes'), (2, 'no')):
+            self.s.do('INSERT OR REPLACE INTO decisions (job_key, verdict, why, basis, at) VALUES (?, ?, ?, ?, ?)', self.job(n)['key'], verdict, '', '', db.now())
+        asked = []
+        for _ in range(2):  # a failure doesn't make the next run skip it
+            with self.s.run('describe'):
+                C.describe(self.s, read=lambda url, *_: asked.append(url) or ('failed', '', {'error': 'HTTP 500'}), log=lambda *_: None)
+        self.assertEqual(asked, [posting(1)['url']] * 2)
+        with mock.patch.object(C.paths, 'VAR', self.dir), self.s.run('to-open'):
+            made = C.to_open(self.s)
+        with open(made[0]) as f:
+            self.assertEqual([x['url'] for x in json.load(f)], [posting(1)['url']])
+        with self.s.run('describe'):
+            C.describe(self.s, read=lambda *_: ('closed', '', {}), log=lambda *_: None)
+        self.assertIsNotNone(self.job(1)['closed'])
+        self.assertIsNone(self.job(2)['closed'])
+
+    def test_unread_description_keeps_the_job_and_its_verdict(self):
+        self.read('full', [posting(1)])
+        with self.s.run('describe'):
+            C.describe(self.s, read=lambda *_: ('failed', '', {'error': 'HTTP 429'}), log=lambda *_: None)
+        self.assertEqual((self.job(1)['closed'], self.job(1)['desc_fails']), (None, 1))
+        self.assertGreater(self.job(1)['desc_next'], db.now())
+
+
+class Runs(Case):
+    def test_failed_run_is_recorded(self):
+        with self.assertRaises(ValueError), self.s.run('x'):
+            raise ValueError('boom')
+        r = self.s.one('SELECT * FROM runs')
+        self.assertEqual(r['outcome'], 'failed')
+        self.assertIn('boom', r['error'])
+
+    def test_dead_run_is_marked_crashed(self):
+        self.s.do("INSERT INTO runs (command, pid, started) VALUES ('x', 1, '2026-01-01 00:00:00')")
+        with self.s.run('y'):
+            pass
+        self.assertEqual([r['outcome'] for r in self.s.all('SELECT outcome FROM runs ORDER BY id')], ['crashed', 'ok'])
+
+    def test_two_runs_cannot_overlap(self):
+        other = db.Store(self.s.path)
+        self.addCleanup(other.close)
+        with self.s.run('a'), self.assertRaises(db.Busy), other.run('b'):
+            pass
+
+    def test_crash_inside_a_board_saves_none_of_it(self):
+        with self.assertRaises(KeyError), self.s.run('collect'):
+            C.sync_boards(self.s, [BOARD])
+            C.save_read(self.s, BOARD, 'full', [posting(1), {'title': 'Software Engineer', 'url': posting(2)['url']}], '', 1, C.Samples())
+        self.assertIsNone(self.job(1))
+
+    def test_history_cannot_be_changed(self):
+        self.s.event('x', 'y')
+        for sql in ('UPDATE events SET kind = 1', 'DELETE FROM events'):
+            with self.assertRaises(sqlite3.IntegrityError):
+                self.s.do(sql)
+
+    def test_backup_opens(self):
+        for _ in range(2):
+            with self.s.run('x'):
+                pass
+        files = os.listdir(os.path.join(self.dir, 'backups'))
+        self.assertEqual(len(files), 1)
+        copy = sqlite3.connect(os.path.join(self.dir, 'backups', files[0]))
+        self.assertEqual(copy.execute('SELECT COUNT(*) FROM runs').fetchone()[0], 1)
+        copy.close()
+
+
+class Titles(unittest.TestCase):
+    def test_first_cut(self):
+        for title, want in {
+                'Member of Technical Staff (New Grad)': 'pass', 'Software Engineer II': 'pass', 'Solutions Engineer': 'pass', 'QA Engineer': 'pass',
+                'Member of Data Staff (Data Scientist)': 'unsure', 'Member of Data Staff (Analytics Engineer)': 'unsure', 'Member of Data Staff, Data Scientist': 'unsure',
+                'Staff Software Engineer': 'drop', 'Senior Software Engineer': 'drop', 'Registered Nurse': 'drop', 'Software Engineer Intern': 'drop',
+                'Staff Accountant': 'drop', 'Mammography Technologist': 'drop', 'Security Officer': 'drop', 'Account Executive': 'drop'}.items():
+            self.assertEqual(titles.first_cut(title)[0], want, title)
+
+    def test_no_known_good_title_is_dropped(self):
+        """good_titles.txt: titles he applied to, the old search counted, or the public new-grad lists carry."""
+        right = {'#Wireless Firmware Engineer', 'CPU Verification ML Tool Engineer', 'Contract Student Worker - Software Engineer - 40hrs/wk', 'Marketing Engineer I',
+                 'Software Engineer - AI/Machine Learning - PhD', 'Software Engineer - Android - Level 4', 'Software Engineer - Backend - Level 4',
+                 'USA - Tax - Tax Technology and Transformation (TTT) - Artificial Intelligence - Analyst'}
+        with open(os.path.join(os.path.dirname(__file__), 'good_titles.txt')) as f:
+            good = f.read().splitlines()
+        self.assertGreater(len(good), 2000)
+        self.assertEqual({t for t in good if titles.first_cut(t)[0] == 'drop'} - right, set())
+
+    def test_same_title_is_sorted_once(self):
+        self.assertEqual(titles.clean('Data Analyst (R-123456) 12/11/'), titles.clean('Data Analyst'))
+
+
+class Reading(Case):
+    def setUp(self):
+        super().setUp()
+        self.read('full', [posting(1, text=TEXT)])
+
+    def answer(self, *answers, kind='jobs'):
+        with self.s.run('export'):
+            made = R.export_titles(self.s) if kind == 'titles' else R.export_jobs(self.s, R.waiting(self.s), kind)
+        with open(os.path.join(R.folder('out'), f'{made[0]}.json'), 'w') as f:
+            json.dump(answers, f)
+        with self.s.run('import'):
+            R.import_batches(self.s, 'test')
+            return dict(self.s.stats)
+
+    def test_part_of_a_year_rounds_up(self):
+        for years, ok in ((3, True), (2, False)):
+            a = facts(min_years=years, quotes={'min_years': '2.5+ years of experience'})
+            self.assertEqual(R.problem(a, '2.5+ years of experience in testing') == '', ok)
+
+    def test_good_answer_is_stored(self):
+        self.answer({'id': key(1), **facts(min_years=1, quotes={'min_years': '1+ years of experience'})})
+        self.assertEqual(R.facts_of(self.s, key(1))['min_years'], 1)
+        self.assertEqual(R.waiting(self.s), [])
+
+    def test_bad_answers_are_refused_and_the_job_stays_unread(self):
+        for bad in (facts(min_years=1, quotes={'min_years': '1+ years of Java'}),           # invented words
+                    facts(min_years=3, quotes={'min_years': '1+ years of experience'}),     # the quote says something else
+                    facts(clearance='required'),                                            # no quote
+                    facts(role='engineer'), {'role': 'software'}, facts(new_grad='yes'), facts(deadline='soon'), {'unreadable': 'garbled'}):
+            stats = self.answer({'id': key(1), **bad})
+            self.assertEqual(stats['answers refused'], 1, bad)
+            self.assertIsNone(R.facts_of(self.s, key(1)))
+        self.assertEqual(len(R.waiting(self.s)), 1)
+
+    def test_skipped_job_goes_back_in_the_queue(self):
+        self.assertEqual(self.answer()['answers missing'], 1)
+        self.assertEqual(len(R.waiting(self.s)), 1)
+
+    def test_work_in_flight_is_not_handed_out_twice(self):
+        with self.s.run('export'):
+            self.assertEqual(len(R.export_jobs(self.s, R.waiting(self.s))), 1)
+            self.assertEqual(R.export_jobs(self.s, R.waiting(self.s)), [])
+            self.s.do('UPDATE batches SET made = ?', db.later(-13))
+            self.assertEqual(len(R.export_jobs(self.s, R.waiting(self.s))), 1, 'work never returned is handed out again')
+
+    def test_changed_requirements_are_read_again_and_other_edits_are_not(self):
+        self.answer({'id': key(1), **facts()})
+        self.read('full', [posting(1, text=TEXT + ' Our office has a new coffee machine.')])
+        self.assertEqual(R.waiting(self.s), [])
+        self.read('full', [posting(1, text=TEXT.replace('1+ years', '5+ years'))])
+        self.assertEqual(len(R.waiting(self.s)), 1)
+        self.assertIsNone(R.facts_of(self.s, key(1)), 'facts about the old wording no longer count')
+
+    def test_sponsorship_edit_is_noticed_and_the_new_text_kept(self):
+        self.answer({'id': key(1), **facts()})
+        self.read('full', [posting(1, text=TEXT + ' We are unable to sponsor visas.')])
+        self.assertEqual(len(R.waiting(self.s)), 1)
+        self.assertIn('sponsor visas', R.body(self.s, self.job(1)))
+
+    def test_answer_about_old_text_is_refused(self):
+        with self.s.run('export'):
+            n = R.export_jobs(self.s, R.waiting(self.s))[0]
+        self.read('full', [posting(1, text=TEXT + ' You must be a U.S. citizen.')])
+        with open(os.path.join(R.folder('out'), f'{n}.json'), 'w') as f:
+            json.dump([{'id': key(1), **facts()}], f)
+        with self.s.run('import'):
+            R.import_batches(self.s, 'test')
+        self.assertIsNone(R.facts_of(self.s, key(1)))
+        self.assertEqual(len(R.waiting(self.s)), 1)
+
+    def test_old_verdict_falls_when_the_requirements_change(self):
+        self.s.do("UPDATE jobs SET old_verdict = 'yes'")
+        self.read('full', [posting(1, text=TEXT + ' Our office moved.')])
+        self.assertEqual(self.job(1)['old_verdict'], 'yes')
+        self.read('full', [posting(1, text=TEXT.replace('1+ years', '8+ years'))])
+        self.assertIsNone(self.job(1)['old_verdict'])
+        self.assertEqual(len(R.waiting(self.s)), 1)
+
+    def test_short_list_location_keeps_the_fuller_one(self):
+        def read(loc):
+            self.read('full', [dict(posting(1), loc=loc)])
+            return self.job(1)['loc']
+        self.s.do("UPDATE jobs SET loc = 'Eden Prairie, MN; Remote', list_loc = NULL")  # brought over from the old search
+        self.assertEqual(read('Eden Prairie, MN'), 'Eden Prairie, MN; Remote')
+        self.assertEqual(read('Eden Prairie, MN'), 'Eden Prairie, MN; Remote')
+        self.assertEqual(read('Austin, TX'), 'Austin, TX')
+
+    def test_old_database_is_upgraded(self):
+        self.assertEqual(self.s.one('PRAGMA user_version')[0], len(db.MIGRATIONS))
+        self.assertIn('list_loc', self.job(1).keys())
+
+    def test_each_kind_of_fact_changes_the_signature(self):
+        base = C.signature('Engineer', TEXT)
+        self.assertEqual(base, C.signature('Engineer', TEXT + ' Our office moved.'))
+        for line in ('Applications close on January 5, 2027.', 'We do not sponsor visas.', 'You will mentor junior engineers.', 'Must be a U.S. citizen.'):
+            self.assertNotEqual(base, C.signature('Engineer', TEXT + ' ' + line), line)
+
+    def test_title_punctuation_keeps_the_old_verdict(self):
+        self.read('full', [posting(1, 'Software Engineer - Tools')])
+        self.s.do("UPDATE jobs SET old_verdict = 'yes'")
+        self.read('full', [posting(1, 'Software Engineer, Tools')])
+        self.assertEqual(self.job(1)['old_verdict'], 'yes')
+        self.read('full', [posting(1, 'Software Engineer, Payments')])
+        self.assertIsNone(self.job(1)['old_verdict'])
+
+    def test_agent_can_check_its_own_file(self):
+        with self.s.run('export'):
+            n = R.export_jobs(self.s, R.waiting(self.s))[0]
+        self.assertEqual(len(R.check_file(n)), 1)
+        for quotes, problems in (([], 1), ({}, 0)):  # a list of quotes is what half the pilot's answers had
+            with open(os.path.join(R.folder('out'), f'{n}.json'), 'w') as f:
+                json.dump([{'id': key(1), **facts(quotes=quotes)}], f)
+            self.assertEqual(len(R.check_file(n)), problems)
+
+    def test_late_eligibility_line_reaches_the_reader(self):
+        self.assertIn('You must be a U.S. citizen.', R.shorten('We build things together. ' * 500 + 'You must be a U.S. citizen.'))
+
+    def test_quotes_survive_typography(self):
+        self.assertTrue(R.found('You’ll need 1–2 years', "you'll need 1-2  years of work"))
+        self.assertTrue(R.found('We need ... Python', 'We need strong Python'))
+        self.assertFalse(R.found('Python ... we need', 'We need strong Python'))
+        self.assertFalse(R.found(' ... ', 'anything'))
+
+    def test_sorted_title_opens_every_job_with_it(self):
+        self.read('full', [posting(n, 'Member of Data Staff') for n in (2, 3)])
+        self.assertIsNone(self.job(2)['title_ok'])
+        self.answer({'id': 0, 'ok': True, 'why': 'level-less'}, kind='titles')
+        self.assertEqual((self.job(2)['title_ok'], self.job(3)['title_ok']), (1, 1))
+
+
+class Decide(unittest.TestCase):
+    JOB = {'title_ok': 1, 'loc': 'New York, NY', 'old_verdict': None, 'old_why': None}
+
+    def verdict(self, prefs=PREFS, job=None, **k):
+        return D.decide(job or self.JOB, facts(**k), prefs)[0]
+
+    def test_rules(self):
+        for want, k in (('yes', {'new_grad': True}), ('yes', {'new_grad': True, 'min_years': 5}), ('yes', {'min_years': 2}), ('no', {'min_years': 3}),
+                        ('no', {'min_years': 1, 'level': 'senior'}), ('no', {'new_grad': True, 'level': 'senior'}), ('yes', {'level': 'junior'}), ('unclear', {}), ('yes', {'role': 'adjacent', 'min_years': 0}),
+                        ('no', {'role': 'hardware', 'new_grad': True}), ('no', {'clearance': 'required', 'new_grad': True}),
+                        ('yes', {'clearance': 'preferred', 'new_grad': True}), ('no', {'citizenship': 'required', 'new_grad': True}),
+                        ('yes', {'sponsorship': 'no', 'new_grad': True}), ('no', {'class_years': [2026], 'new_grad': True}),
+                        ('yes', {'class_years': [2026, 2027], 'new_grad': True}), ('yes', {'class_years': [2026, 2028], 'new_grad': True}),
+                        ('no', {'class_years': [2028], 'new_grad': True}), ('no', {'internship': True, 'new_grad': True}), ('no', {'phd_only': True})):
+            self.assertEqual(self.verdict(**k), want, k)
+
+    def test_changing_a_preference_needs_no_reader(self):
+        self.assertEqual(self.verdict({**PREFS, 'max_required_years': 3}, min_years=3), 'yes')
+
+    def test_unread_is_never_no(self):
+        self.assertEqual(D.decide(self.JOB, None, PREFS)[0], 'unread')
+
+    def test_real_rules_file_parses(self):
+        self.assertIn('show_areas', D.preferences())
+
+
+class Listing(Case):
+    def setUp(self):
+        super().setUp()
+        self.out, self.tracker = os.path.join(self.dir, 'LIST.md'), os.path.join(self.dir, 'TRACKER.md')
+        with open(self.tracker, 'w') as f:
+            f.write(f'| 2026-12-01 | Acme | Engineer | {posting(0)["url"]} | applied | — |\n')
+        self.read('full', [posting(n) for n in range(40)])
+        self.s.do("UPDATE jobs SET old_verdict = 'yes'")
+
+    def publish(self, prefs=PREFS, **k):
+        with self.s.run('publish'):
+            return L.publish(self.s, prefs, out=self.out, tracker=self.tracker, **k)
+
+    def text(self):
+        with open(self.out) as f:
+            return f.read()
+
+    def test_leaves_out_jobs_he_applied_to(self):
+        self.assertEqual(self.publish(), 39)
+        with open(self.out) as f:
+            self.assertNotIn('/1000)', f.read())
+
+    def test_applied_by_id_or_title_under_another_link(self):
+        with open(self.tracker, 'a') as f:
+            f.write('| 2026-12-01 | Acme | Platform Engineer | https://elsewhere.com/x | applied | — | | | |\n'
+                    '| 2026-12-01 | Parent of Acme | Other | https://elsewhere.com/y | rejected | — | | | 87654321; note |\n')
+        self.s.do("UPDATE jobs SET title = 'Platform Engineer' WHERE key = ?", key(5))
+        self.s.do("UPDATE jobs SET url = 'https://acme.com/jobs/87654321' WHERE key = ?", key(6))
+        self.assertEqual(self.publish(), 37)
+
+    def test_marks_and_order(self):
+        self.s.do("UPDATE jobs SET title = 'Software Engineer, New Grad' WHERE key = ?", key(9))
+        self.s.do("UPDATE jobs SET no_sponsor = 1, last_seen = '2026-12-01 00:00:00', ends = '2027-01-05' WHERE key = ?", key(9))
+        self.publish()
+        first = next(x for x in self.text().splitlines() if '](http' in x)
+        self.assertIn('New Grad](https://boards.greenhouse.io/acme/jobs/1009) (no sponsorship, last seen Dec 1)', first)
+        self.assertIn('| Jan 5 |', first)
+
+    def test_a_better_filter_reaches_saved_jobs(self):
+        self.s.do("UPDATE jobs SET title_ok = 0, old_verdict = NULL WHERE key = ?", key(3))
+        self.s.do("UPDATE jobs SET title = 'Registered Nurse', old_verdict = NULL WHERE key = ?", key(4))
+        with self.s.run('x'):
+            titles.refilter(self.s)
+        self.assertEqual((self.job(3)['title_ok'], self.job(4)['title_ok']), (1, 0))
+        self.s.do("UPDATE jobs SET title_ok = 0 WHERE key = ?", key(3))
+        self.publish()
+        self.assertEqual(self.job(3)['title_ok'], 1, 'publish applies the filter')
+
+    def test_renamed_job_is_not_a_loss(self):
+        self.publish()
+        with self.s.run('x'), self.s.tx():
+            self.s.do('PRAGMA defer_foreign_keys = ON')
+            for table, col in (('facts', 'job_key'), ('decisions', 'job_key'), ('jobs', 'key')):
+                self.s.do(f"UPDATE {table} SET {col} = 'new' WHERE {col} = ?", key(5))
+            self.s.event('job.rekeyed', 'new', was=key(5))
+        before = len(self.text().splitlines())
+        self.publish()
+        self.assertEqual(len(self.text().splitlines()), before)
+
+    def test_mass_loss_is_held(self):
+        self.publish()
+        before = self.text()
+        self.s.do("UPDATE jobs SET old_verdict = 'no'")
+        with self.assertRaises(L.Held):
+            self.publish()
+        self.assertEqual(self.text(), before)
+        self.assertEqual(len(self.events('list.held')), 1)
+        self.assertEqual(self.publish(force=True), 0)
+
+    def test_closed_jobs_do_not_hold_the_list(self):
+        self.publish()
+        self.s.do("UPDATE jobs SET closed = '2026-12-23 00:00:00'")
+        self.assertEqual(self.publish(), 0)
+
+    def test_every_flip_is_in_the_history(self):
+        self.publish()
+        self.s.do("UPDATE jobs SET old_verdict = 'no' WHERE key = ?", key(1))
+        self.publish()
+        self.assertIn('verdict=no', M.why(self.s, posting(1)['url']))
+
+
+class Measures(Case):
+    def test_no_data_and_small_samples_never_pass(self):
+        self.assertEqual(M.share('x', 0, 0, 0.9).state, 'no data')
+        self.assertEqual(M.share('x', 5, 5, 0.9).state, 'too few')
+        self.assertEqual(M.share('x', 95, 100, 0.9).state, 'pass')
+        self.assertEqual(M.share('x', 80, 100, 0.9).state, 'FAIL')
+
+    def test_wilson_matches_a_known_value(self):
+        lo, hi = M.wilson(8, 10)
+        self.assertAlmostEqual(lo, 0.490, 3)
+        self.assertAlmostEqual(hi, 0.943, 3)
+
+    def test_labels_catch_a_miss_and_a_wrong_listing(self):
+        self.read('full', [posting(n, text=TEXT + str(n)) for n in range(4)])
+        for n, y in enumerate((1, 9, 1, 9)):
+            h = self.job(n)['desc_hash']
+            self.s.do("INSERT INTO facts (job_key, sig, desc_hash, reader, prompt, at, data) VALUES (?, ?, ?, 't', 1, '', ?)",
+                      key(n), self.job(n)['sig'], h, json.dumps(facts(min_years=y)))
+        for n, good in enumerate((True, True, False, False)):
+            M.label(self.s, posting(n)['url'], good)
+        got = M.against_labels(self.s, PREFS, 'him')
+        self.assertEqual([got[a, b] for a in (True, False) for b in (True, False)], [1, 1, 1, 1])
+
+    def test_good_jobs_we_never_saved_or_dropped_are_misses(self):
+        self.read('full', [posting(1)])
+        self.s.do('UPDATE jobs SET title_ok = 0')
+        self.assertTrue(M.label(self.s, posting(1)['url'], True))
+        self.assertFalse(M.label(self.s, posting(99)['url'], True))
+        self.assertEqual(M.against_labels(self.s, PREFS, 'him')[True, False], 2)
+
+    def test_jobs_without_a_description_are_named_with_the_reason(self):
+        self.read('full', [posting(1), posting(2)])
+        self.s.do('UPDATE jobs SET desc_hash = NULL')
+        with self.s.run('x'):
+            self.s.do('UPDATE jobs SET desc_fails = 1 WHERE key = ?', key(1))
+            self.s.event('description.failed', key(1), why='HTTP 500')
+        self.assertEqual(sorted(w for _, w in M.undescribed(self.s)), ['failed 1 times: HTTP 500', 'not tried yet'])
+        with mock.patch.object(M, 'public_lists', return_value=[]):
+            m = next(m for m in M.health(self.s, PREFS) if m.name == 'Open jobs with a description')
+        self.assertNotEqual(m.state, 'pass')
+
+    def test_sampled_drops_can_be_judged(self):
+        with self.s.run('collect'):
+            C.sync_boards(self.s, [BOARD])
+            samples = C.Samples()
+            C.save_read(self.s, BOARD, 'full', [posting(1, 'Registered Nurse')], '', 1, samples)
+            samples.save(self.s)
+        n = self.s.one('SELECT id FROM dropped_samples')[0]
+        M.judge_drop(self.s, n, True)
+        with mock.patch.object(M, 'public_lists', return_value=[]):
+            self.assertIn('too few', [m.state for m in M.health(self.s, PREFS)])
+        self.assertRaises(KeyError, M.judge_drop, self.s, 999, True)
+
+    def test_health_runs_on_an_empty_database(self):
+        with mock.patch.object(M, 'public_lists', return_value=[]):
+            self.assertEqual({m.state for m in M.health(self.s, PREFS)}, {'no data'})
+
+    def test_samples_are_random_and_bounded(self):
+        s = C.Samples(5, random.Random(1))
+        for n in range(1000):
+            s.offer('a', n)
+        self.assertEqual(len(s.kept['a']), 5)
+        self.assertGreater(max(s.kept['a']), 100)
+
+
+class Queue(unittest.TestCase):
+    def test_deadline_stops_new_work(self):
+        got = list(C.fan_out([1, 2], lambda _: 'gh', lambda _: ('full',), C.Breaker(), time.monotonic() - 1))
+        self.assertEqual([r for _, r in got], [None, None])
+
+    def test_different_postings_keep_different_keys(self):
+        for a, b in (('https://www.valvesoftware.com/en/jobs?job_id=14', 'https://www.valvesoftware.com/en/jobs?job_id=85'),
+                     ('https://x.wd1.myworkdayjobs.com/careers/job/NY/A_R25_0000003306', 'https://x.wd1.myworkdayjobs.com/careers/job/NY/B_R26_0000003306'),
+                     ('https://jobs.jobvite.com/t/job/oXAPAfwG', 'https://jobs.jobvite.com/t/job/oxAPAfwg'),
+                     ('https://e.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/190000FL', 'https://e.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/190000GX')):
+            self.assertNotEqual(sources.key(a), sources.key(b))
+        self.assertEqual(sources.key('https://x.wd1.myworkdayjobs.com/careers/job/NY/A_JR123'), sources.key('https://x.wd1.myworkdayjobs.com/en-US/careers/job/LA/Renamed_JR123?src=1'))
+
+    def test_atlassian_job_is_one_job_on_both_sites(self):
+        self.assertEqual(sources.key('https://www.atlassian.com/company/careers/details/25813'),
+                         sources.key('https://campus-americas.icims.com/jobs/25813/software-engineer%2c-2027-graduate-u.s./job'))
+
+    def test_shared_board_goes_to_the_company_it_is_named_after(self):
+        with mock.patch.object(sources.old, 'specs', return_value={'gh:spacex': ['SpaceXAI (xAI)', 'SpaceX']}):
+            b = sources.boards()[0]
+        self.assertEqual((b.company, b.names), ('SpaceX', ('SpaceXAI (xAI)', 'SpaceX')))
+
+    def test_errors_are_classified(self):
+        self.assertEqual(sources.classify(sources.boardread.Blocked('HTTP 403')), 'blocked')
+        self.assertEqual(sources.classify(sources.boardread.Failed('HTTP 429')), 'throttled')
+        self.assertEqual(sources.classify(sources.boardread.Failed('no such board')), 'missing')
+        self.assertEqual(sources.classify(sources.boardread.Failed('timed out')), 'failed')
+
+
+if __name__ == '__main__':
+    unittest.main()

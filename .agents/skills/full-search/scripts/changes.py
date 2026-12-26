@@ -158,9 +158,17 @@ def tracker(r, label='in TRACKER.md'):
     return f" · **{label}: {r['Applied']}**" if r['Applied'] else ''
 
 
+# A posting can be new to this list without being new: posted since the last run, posted earlier and only found now
+# (a miss, worth knowing about), or seen by an earlier run and back again.
+last_run = max((date_of(r.get('Discovered')) for r in old_p.values()), default='')
+today = max((date_of(r.get('Discovered')) for r in new_p.values()), default='')
+kind = lambda r: 'back' if date_of(r.get('Discovered')) < today else 'late' if r.get('Posted') and date_of(r['Posted']) < last_run else 'posted'
+fresh_kind = {k: [r for r in fresh.values() if kind(r) == k] for k in ('posted', 'late', 'back')}
 if had_postings:
     posting_sections = [
-        ('New postings', [post(r, tracker(r)) for r in sorted(fresh.values(), key=by_company)]),
+        ('New postings: posted since the last run, or no date shown', [post(r, tracker(r)) for r in sorted(fresh_kind['posted'], key=by_company)]),
+        ('Found late: posted before the last run, first counted now', [post(r, tracker(r)) for r in sorted(fresh_kind['late'], key=by_company)]),
+        ('Back again: seen by an earlier run, dropped, and live now', [post(r, tracker(r)) for r in sorted(fresh_kind['back'], key=by_company)]),
         ('Removed postings: gone from the board', [post(r, f" · {reason[r['Link']][:100]}" + tracker(r))
                                                    for r in sorted(gone_closed.values(), key=by_company)]),
         ('Removed postings: still live, no longer counted', [post(r, f" · {reason[r['Link']][:120]}" + tracker(r))
@@ -175,7 +183,8 @@ if had_postings:
                                              + tracker(o, 'old one in TRACKER.md'))
                                      for o, n in sorted(maybe, key=lambda x: by_company(x[1]))]),
     ]
-    posting_counts = (f'{len(fresh)} new, {len(gone)} removed ({len(gone_closed)} gone, {len(gone_ruled)} still live '
+    posting_counts = (f"{len(fresh)} new ({len(fresh_kind['posted'])} newly posted, {len(fresh_kind['late'])} found late, {len(fresh_kind['back'])} back), "
+                      f'{len(gone)} removed ({len(gone_closed)} gone, {len(gone_ruled)} still live '
                       f'but no longer counted, {len(gone_none)} no reason), {len(changed)} changed, {len(reposts)} '
                       f'reposted, {len(maybe)} possible reposts, {sum(map(len, restored.values()))} put back')
 else:
@@ -188,6 +197,15 @@ out = [f'# Changes — {dt.date.today()} ({RUN})', '',
 if carried:
     out += [f'{len(carried)} companies were carried forward without an agent: their whole job board is the same as '
             'when it was last read (timeline/data/carried.json).', '']
+cov = json.load(open(f'{T}/data/coverage.json')) if since(f'{T}/data/coverage.json') else {}
+if cov:
+    src = {}
+    for r in csv.DictReader(open(f'{T}/sources.csv')):
+        src.setdefault(r['jobs.py spec'], []).append(r['Company'])
+    part = {s: c for s, c in cov.items() if s in src and not c.get('full')}
+    out += [f"Boards read by script: {sum(1 for s, c in cov.items() if s in src and c.get('full'))} in full, {len(part)} in part or not at all.", '']
+    if part:
+        out += ['## Boards not read in full', ''] + [f"- **{', '.join(src[s])[:80]}** · `{s}` · {c.get('note', '')[:120]}" for s, c in sorted(part.items(), key=lambda x: src[x[0]])] + ['']
 for title, items in [('Newly open', newly_open), ('No longer open', closed), ('Other status changes', other)] + \
         posting_sections + [('Added to the company list', [f'- {n}' for n in added]),
                             ('Removed from the company list', [f'- {n}' for n in removed])]:

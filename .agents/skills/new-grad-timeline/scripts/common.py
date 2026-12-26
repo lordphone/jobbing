@@ -115,16 +115,16 @@ def match(idx, name):
     return None
 
 
-ROLE = re.compile(r'software|\bswe\b|\bsde\b|back.?end|full.?stack|front.?end|machine learning|\bml\b|\bai\b|'
+ROLE = re.compile(r'software|embedded|robotic|\bqa\b|quality assurance|\btest(?:ing)?\b|\bsdet\b|(?:sales|solutions?|support|customer|implementation|applications?) (?:\w+ )?engineer|\bswe\b|\bsde\b|back.?end|full.?stack|front.?end|machine learning|\bml\b|\bai\b|'
                   r'developer|platform|infrastructure|forward.?deployed|applied|cloud|devops|site reliab|'
                   r'\bsre\b|mobile|ios|android|web|data engineer|systems engineer|programmer|quant(itative)? dev|'
                   r'research engineer|member of technical|\ba?mts\b', re.I)
-ENG = re.compile(r'engineer|developer|\bsde\b|\bswe\b|programmer|technical staff|\ba?mts\b|technologist', re.I)
+ENG = re.compile(r'engineer|\bsdet\b|developer|\bsde\b|\bswe\b|programmer|technical staff|\ba?mts\b|technologist', re.I)
 SENIOR = re.compile(r'\b(senior|sr\.?|[slp]mts|(?<!technical )staff|principal|lead|manager|director|head of|intern|internship|co-?op|'
-                    r'ii|iii|iv|2|3)\b', re.I)
+                    r'iii|iv|3)\b', re.I)
 EXCL_ROLE = re.compile(r'hardware|electrical|mechanical|analog|asic|fpga|rtl|verification|manufactur|'
-                       r'civil|chemical|process engineer|field service|sales engineer|solutions engineer|'
-                       r'test technician|physical design|circuit|firmware|embedded|rf ', re.I)
+                       r'civil|chemical|process engineer|field service|'
+                       r'test technician|physical design|circuit|firmware|rf ', re.I)
 NEWGRAD = re.compile(r'new grad|new college|university|graduate|early career|entry|campus|2026|2027|'
                      r'associate|junior|\bi\b|\b1\b|rotational|residency|fellow|emerging talent|class of|'
                      r'college grad|\bamts\b', re.I)
@@ -151,17 +151,84 @@ def is_us(locs):
     return False
 
 
-AREAS = json.load(open(os.path.join(S, 'areas.json')))['areas']
+# The rules he sets live in inventory/job-rules.md; its json block holds the ones scripts read.
+RULES = json.loads(re.search(r'```json\n(.*?)```', open(os.path.join(REPO, 'inventory', 'job-rules.md')).read(), re.S)[1])
+
+# Metro areas, not just the city: the New York area takes in New Jersey, Long Island, Westchester and Fairfield County
+# CT; Seattle the Puget Sound (Bellevue, Redmond, Bothell...); LA the whole region (Orange County, Ventura County, the
+# Inland Empire); Austin its suburbs (Round Rock, Cedar Park...). Vancouver is BC, not Vancouver, WA; Quebec is the
+# whole province. Any remote role counts, US or Canada or anywhere. Names other states share need the state code.
+AREAS = {
+    'New York': (r'new york|\bnyc\b|brooklyn|manhattan|queens|bronx|staten island|long island|westchester|white plains|'
+           r'new jersey|\bnj\b|stamford|greenwich|norwalk|rowayton|westport|darien|danbury|bridgeport|'
+           r'(melville|hauppauge|garden city|purchase|armonk|yonkers|tarrytown),? ny\b'),
+    'Bay Area': (r'san francisco|\bsf\b|bay area|silicon valley|san mateo|mountain view|sunnyvale|cupertino|san jose|'
+                 r'palo alto|menlo park|redwood city|redwood shores|santa clara|oakland|fremont|milpitas|foster city|'
+                 r'berkeley|emeryville|burlingame|san carlos|los gatos|pleasanton|san bruno|san ramon|walnut creek|'
+                 r'livermore|hayward|(belmont|campbell|newark|dublin|union city|alameda|richmond|concord),? ca\b'),
+    'Seattle': (r'seattle|bellevue|redmond|kirkland|bothell|issaquah|renton|tukwila|lynnwood|sammamish|woodinville|'
+                r'mercer island|tacoma|bremerton|puyallup|federal way|(everett|kent|auburn|kenmore|shoreline),? wa\b'),
+    'LA': (r'los angeles|(?<!, )\bla\b|santa monica|culver city|playa vista|el segundo|burbank|pasadena|glendale|hawthorne|'
+           r'torrance|long beach|venice|marina del rey|west hollywood|beverly hills|manhattan beach|redondo beach|'
+           r'inglewood|calabasas|woodland hills|van nuys|northridge|santa clarita|valencia|thousand oaks|'
+           r'westlake village|simi valley|camarillo|oxnard|ventura|irvine|costa mesa|santa ana|anaheim|newport beach|'
+           r'huntington beach|aliso viejo|mission viejo|lake forest|tustin|fullerton|riverside|san bernardino|'
+           r'rancho cucamonga|redlands|(carson|downey|cerritos|orange|brea|ontario|lakewood|san pedro|el monte|torrance),? ca\b'),
+    'Austin': (r'austin|round rock|cedar park|pflugerville|san marcos|bee cave|lakeway|'
+               r'(georgetown|leander|kyle|buda|hutto|manor|dripping springs),? tx\b'),
+    'Boston': (r'boston|somerville|waltham|woburn|needham|framingham|natick|westford|chelmsford|billerica|'
+               r'(cambridge|burlington|lexington|bedford|quincy|andover|marlborough|newton|watertown|medford|lowell),? ma\b'),
+    'Chicago': (r'chicago|evanston|naperville|oak brook|schaumburg|northbrook|rosemont|itasca|downers grove|skokie|'
+                r'(aurora|deerfield|lake forest|lincolnshire|lisle|lombard),? il\b'),
+    'Toronto': r'toronto|mississauga|markham|vaughan|richmond hill|oakville|brampton',
+    'Vancouver': r'vancouver(?!,? wa)|burnaby|(richmond|surrey),? (?:bc|british columbia)',
+    'Quebec': r'qu[eé]bec|\bqc\b|montr[eé]al|\blaval\b',
+    'Remote': r'remote|virtual|work from home|anywhere',
+}
+# A city name is only that area's city in the right state: "Brooklyn Park, MN" (Target) is not New York and
+# "Lafayette, LA" is Louisiana, not Los Angeles. Each '; '-separated place is judged on its own, and one that names
+# a US state outside the area's is not a match. A place with no state ("San Francisco", "Toronto") still matches.
+IN = {'New York': {'NY', 'NJ', 'CT'}, 'Bay Area': {'CA'}, 'Seattle': {'WA'}, 'LA': {'CA'}, 'Austin': {'TX'},
+      'Boston': {'MA'}, 'Chicago': {'IL'}, 'Toronto': set(), 'Vancouver': set(), 'Quebec': set(),
+      'Remote': None}
+STATE_CODE = {'alabama': 'AL', 'alaska': 'AK', 'arizona': 'AZ', 'arkansas': 'AR', 'california': 'CA', 'colorado': 'CO',
+          'connecticut': 'CT', 'delaware': 'DE', 'florida': 'FL', 'georgia': 'GA', 'hawaii': 'HI', 'idaho': 'ID',
+          'illinois': 'IL', 'indiana': 'IN', 'iowa': 'IA', 'kansas': 'KS', 'kentucky': 'KY', 'louisiana': 'LA',
+          'maine': 'ME', 'maryland': 'MD', 'massachusetts': 'MA', 'michigan': 'MI', 'minnesota': 'MN',
+          'mississippi': 'MS', 'missouri': 'MO', 'montana': 'MT', 'nebraska': 'NE', 'nevada': 'NV',
+          'new hampshire': 'NH', 'new jersey': 'NJ', 'new mexico': 'NM', 'new york': 'NY', 'north carolina': 'NC',
+          'north dakota': 'ND', 'ohio': 'OH', 'oklahoma': 'OK', 'oregon': 'OR', 'pennsylvania': 'PA',
+          'rhode island': 'RI', 'south carolina': 'SC', 'south dakota': 'SD', 'tennessee': 'TN', 'texas': 'TX',
+          'utah': 'UT', 'vermont': 'VT', 'virginia': 'VA', 'washington': 'WA', 'west virginia': 'WV',
+          'wisconsin': 'WI', 'wyoming': 'WY', 'district of columbia': 'DC'}
+CODES = set(STATE_CODE.values())
+STATE_NAME = re.compile(r'\b(' + '|'.join(sorted(STATE_CODE, key=len, reverse=True)) + r')\b', re.I)
+
+
+# "Toronto, ON, CA" ends in Canada's country code, not California's
+CANADIAN = re.compile(r'canada|, ?can\b|\b(?:on|bc|qc|ab|mb|sk|ns|nb),? ?ca\b|toronto|vancouver(?!,? wa)|montr[eé]al|qu[eé]bec|mississauga|markham|burnaby', re.I)
+FOREIGN_REMOTE = re.compile(r'\bapac\b|europe|\bemea\b|\bindia\b|\blatam\b|\buk\b|(?<!new )mexico|brazil', re.I)
+HOME = re.compile(r'\bu\.?s\.?a?\b|united states|canada', re.I)
+
+
+def states(part):
+    """US states a place names: codes after a comma or at the start ("Irving, TX", "US, CA, Santa Clara"), and full
+    names after a comma ("Austin, Texas"), so the city of New York or Washington isn't read as its state."""
+    found = {c for c in re.findall(r'(?:^|,)\s*([A-Z]{2})\b', part) if c in CODES}
+    if CANADIAN.search(part):
+        found.discard('CA')
+    return found | {STATE_CODE[m.lower()] for m in re.findall(r',\s*' + STATE_NAME.pattern, part, re.I)}
 
 
 def areas_of(location):
-    """His target areas a posting location falls in (areas.json), e.g. ['Bay Area', 'Remote']."""
+    """The shown areas (show_areas in inventory/job-rules.md) a posting's location falls in, e.g. ['Bay Area', 'Remote']."""
     out = []
-    for part in re.split(r';|\s/\s|\bor\b', location or '', flags=re.I):
-        for a in AREAS:
-            if re.search(a['place'], part, re.I) and (not a.get('need') or re.search(a['need'], part, re.I)) \
-                    and not (a.get('not') and re.search(a['not'], part, re.I)):
-                out.append(a['area'])
+    for part in re.split(r'\s*;\s*|\s/\s|\bor\b', location or ''):
+        st = states(part)
+        for area in RULES['show_areas']:
+            if re.search(AREAS[area], part, re.I) and (IN[area] is None or not st or st & IN[area]) \
+                    and not (area == 'Remote' and FOREIGN_REMOTE.search(part) and not HOME.search(part)):
+                out.append(area)
     return list(dict.fromkeys(out))
 
 

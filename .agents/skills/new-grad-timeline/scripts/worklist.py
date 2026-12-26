@@ -17,6 +17,11 @@ first appeared; the file is at most CARRY_DAYS old, so every company still gets 
 names the same board; its status isn't unknown; its board isn't flagged; its evidence doesn't say the browser pane was
 unavailable; and the last check found no error in it. --names always researches the companies named.
 
+--skip-swept (the full search passes it) leaves out every company whose board sweep.py read today (in full, over 90% of it, or
+by searching a very large one for software words): its postings
+are already in the ledger with a verdict each, so an agent would only repeat the read. Agents get the rest: boards that
+need a browser, refuse scripts, or were read in part.
+
 --source picks by where the current answer came from: first-pass (first-pass agents), tracker (tracker only),
 api (job-board API check), research (timeline/research files; implies --redo), none.
 
@@ -114,6 +119,12 @@ if '--skip-unchanged' in sys.argv and not names:
     json.dump({'date': TODAY.isoformat(), 'companies': carried}, open(f'{DATA}/carried.json', 'w'), indent=1)
     print(f'{len(carried)} companies carried forward without an agent (board unchanged since their last check) '
           f'-> timeline/data/carried.json')
+if '--skip-swept' in sys.argv and not names:
+    cov = json.load(open(f'{DATA}/coverage.json')) if os.path.exists(f'{DATA}/coverage.json') else {}
+    swept = {r['Company'] for r in pick if (c := cov.get(src.get(r['Company'], {}).get('jobs.py spec'), {})).get('date') == TODAY.isoformat()
+             and (c.get('full') or c.get('note', '').startswith('searched only') or (c.get('read') or 0) >= 0.9 * (c.get('total') or 1e9))}
+    pick = [r for r in pick if r['Company'] not in swept]
+    print(f'{len(swept)} companies left out: sweep.py read their board today')
 pick = pick[:limit]
 # A rerun inside one run: validate.py's errors for the company, and the postings its file had before the run
 # (the snapshot). Without them a rerun only sees the first pass's file, so it could never fix "a posting from the

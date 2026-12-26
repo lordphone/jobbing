@@ -22,8 +22,8 @@ from common import *
 STATUSES = {'open', 'not_yet', 'closed', 'leftover_2026', 'no_program_found', 'excluded', 'unknown'}
 DATE = r'\d{4}-\d{2}-\d{2}'
 # a title naming a level above entry ("Software Engineer II", "Senior Associate") with no entry-level word beside it;
-# "Member of Technical Staff" and MTS are entry level (What counts), so Staff after Technical / Assistant is fine
-HIGHER = re.compile(r'\b(II|III|IV|Senior|Sr\.?|Lead|Principal|Manager)\b|(?<!Technical )(?<!Assistant )\bStaff\b(?!/Analyst)')
+# "Member of Technical Staff" and MTS are entry level (inventory/job-rules.md), so Staff after Technical / Assistant is fine
+HIGHER = re.compile(r'\b(III|IV|Senior|Sr\.?|Lead|Principal|Manager)\b|(?<!Technical )(?<!Assistant )\bStaff\b(?!/Analyst)')
 ENTRY = re.compile(r'\b(I|1|Entry|Junior|Jr\.?|New Grad|Graduate|Grad|Campus|Early Career|University|Associate|20\d\d)\b(?![- ]?Senior)', re.I)
 # the words agents write when the shared browser pane had no free tab (the workflow prompt asks for the first form)
 NO_PANE = re.compile(r'tab cap|no free tab|(browser pane|browser|pane) (was |is |were )?(unavailable|not available)', re.I)

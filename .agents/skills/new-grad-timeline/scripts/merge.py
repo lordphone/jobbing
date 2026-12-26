@@ -378,7 +378,7 @@ L += ['### Elsewhere', ''] + table(others(asap), ['Company', 'Tier', 'Role', 'De
 L += ['## 1. Apply now', '',
       'One row per open posting you haven\'t applied to, by tier and company, oldest first. Level "unlabeled" means the '
       'title has no level but the posting reads entry-level (see the research file\'s level_basis); blank means not recorded yet. '
-      '"Your areas" are set in `.agents/skills/new-grad-timeline/scripts/areas.json`; '
+      '"Your areas" are `show_areas` in `inventory/job-rules.md`; '
       'every company is still researched, and the rest are listed under Elsewhere.', '']
 L += ['### In your areas', ''] + table(mine(apply_now), ['Company', 'Tier', 'Role', 'Level', 'Location', 'Areas', 'Posted', 'Discovered',
                                                         'Deadline', 'Confidence', 'Sponsorship', 'Notes']) + ['']
@@ -443,7 +443,8 @@ def page_of(spec, raw=''):
     return (m.group(0) if m.group(0).startswith('http') else 'https://' + m.group(0)) if m else ''
 
 
-VALID_SPEC = re.compile(r'(gh|lever|levereu|ashby|sr|amazon|pinpoint):[\w.%-]*$|wd:[\w-]+/wd\d+/[\w-]+$|'
+VALID_SPEC = re.compile(r'(gh|lever|levereu|ashby|sr|amazon|pinpoint|wk|rip|gem|bamboo|breezy|recruitee|atj|jv|tb|sf|apple|google|ibm|tiktok):[\w.%-]*$|'
+                        r'(avt|hd|ph|comeet):[\w./%-]+$|wd:[\w-]+/wd\d+/[\w-]+$|'
                         r'oracle:[\w.-]+/[\w-]+$|eightfold:[\w.-]+/[\w.-]+$')
 
 
@@ -459,6 +460,8 @@ def spec_from_url(u):
     return ''
 
 
+# boards found by find_reader.py for companies whose research names no spec
+READER = {c: x['spec'] for c, x in (json.load(open(f'{DATA}/reader_specs.json')) if os.path.exists(f'{DATA}/reader_specs.json') else {}).items()}
 KSHORT = {'greenhouse': 'gh', 'lever': 'lever', 'ashby': 'ashby', 'workday': 'wd'}
 ATSNAME = {'gh': 'greenhouse', 'wd': 'workday', 'sr': 'smartrecruiters', 'levereu': 'lever (EU)'}
 src_rows = []
@@ -480,6 +483,8 @@ for c in companies:
     elif boards and boards[0]['kind'] in ('greenhouse', 'workday'):
         spec, by = f"{KSHORT[boards[0]['kind']]}:{boards[0]['slug']}", 'slug guess (name-checked)'
     raw = a.get('ats') or ''
+    if not spec and c['name'] in READER:
+        spec, by = READER[c['name']], 'find_reader.py'
     if not page:
         page = page_of(spec, raw if raw.lower() not in ('none', 'unknown', 'null') else '')
         if page and not by:
