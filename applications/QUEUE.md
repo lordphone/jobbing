@@ -2,9 +2,9 @@
 
 Rewritten by `.agents/skills/apply-batch/scripts/queue.py`. Edit queue.json through the script, not by hand.
 
-Submitted 11 · Running 0 · Needs you 15 · Ready 4 · To build 1 · Skipped 2
+Submitted 21 · Running 0 · Needs you 16 · Ready 4 · To build 1 · Skipped 2
 
-## Needs you (6)
+## Needs you (7)
 
 - **Charles Schwab** — Software Development Engineer (React/.NET) (closes 2026-12-23): career-schwab.icims.com does not resolve (iCIMS outage); retry before Dec 23 · other · [posting](https://www.schwabjobs.com/job/austin/software-development-engineer-react-net/33727/99110008384)
 - **Charles Schwab** — Junior Full Stack Java Engineer (closes 2026-12-27): career-schwab.icims.com does not resolve (iCIMS outage); retry before Dec 27 · other · [posting](https://www.schwabjobs.com/job/austin/junior-full-stack-java-engineer/33727/103791841792)
@@ -12,6 +12,7 @@ Submitted 11 · Running 0 · Needs you 15 · Ready 4 · To build 1 · Skipped 2
 - **Mercor** — Member of Technical Staff, Enterprise Evals Platform: Mercor allows one engineering application per 6 months; he applied 2026-12-21: hold for his call · ashby · [posting](https://jobs.ashbyhq.com/mercor/505df33d-4051-41b7-baa1-82723f3c1229)
 - **Solace** — Associate Software Engineer (College Grad 2027) (closes 2026-12-31): Needs his video link (<1 min) and two answers in his own words; rest filled · ashby · [posting](https://jobs.ashbyhq.com/Solace/db008474-d93e-41a7-939e-8d5825eb0d0f)
 - **Hudson River Trading** — Software Engineer (C++ or Python) – 2027 Grads (closes 2026-12-31): LIMIT: "We do not allow multiple applications", 0 used this cycle (2026 internship application rejected 2025-11-14): needs his OK · greenhouse · [posting](https://www.hudsonrivertrading.com/careers/job/?gh_jid=8052122)
+- **Amazon/AWS** — Software Development Engineer, AWS Data Services, Early Career - 2027 (US) (closes 2027-01-23): Log in on the tab "Log in | Amazon A to Z" with the account used on amazon.jobs · Chrome tab "Log in | Amazon A to Z" · other · [posting](https://www.amazon.jobs/en/jobs/10636036/software-development-engineer-aws-data-services-early-career-2027-us)
 
 ## Sign in first (9)
 
@@ -38,7 +39,7 @@ Open the posting in Chrome, sign in or create the account, leave the tab open, a
 
 - **MUFG** — Forward Deployed Engineer, Scaled Agentic Quality Platform (SAQP), Analyst (Evergreen): paused until he picks jobs
 
-## Submitted (11)
+## Submitted (21)
 
 - **Nvidia** — System Software Engineer - New College Grad 2027 (closes 2026-12-25): confirmed on page and by email 2026-12-22
 - **Cerebras** — Compute Technologies Software Engineer (closes 2026-12-31): Handshake: Applied on December 27, 2026
@@ -51,6 +52,16 @@ Open the posting in Chrome, sign in or create the account, leave the tab open, a
 - **IXL Learning** — Software Engineer, New Grad (closes 2027-01-15): Greenhouse: Your application has been received
 - **Infinity Loop** — Junior Product Engineer (closes 2027-01-16): Handshake: Applied on December 27, 2026
 - **Nectar Social** — Member of Technical Staff, Early Career (Summer 2027) (closes 2027-02-28): Ashby: Your application was successfully submitted
+- **HypeLab** — Software Engineer, Ad Tech (closes 2026-12-29): Handshake: Applied on December 27, 2026
+- **Cosmic Labs Technologies** — Member of Technical Staff, Full-Stack Engineer (closes 2027-01-01): Handshake: Applied on December 27, 2026
+- **Oversight Systems** — Software Engineer I (closes 2027-01-02): Handshake: Applied on December 27, 2026
+- **LiveReach Media** — Product Engineer, Web and Mobile (closes 2027-01-08): Handshake: Applied on December 27, 2026
+- **Machina** — Software / Infrastructure Engineer (closes 2027-01-08): Page: Application received
+- **Silna Health** — Applied AI Engineer (closes 2027-01-10): Ashby: Your application was successfully submitted
+- **neosigma** — Member of Technical Staff - AI Engineer (closes 2027-01-15): Rippling: You have successfully applied
+- **Charta Health** — Software Engineer (closes 2027-01-17): Ashby: Your application was successfully submitted
+- **Nowadays** — Forward Deployed Engineer (Enterprise) (closes 2027-01-21): Ashby: Your application was successfully submitted
+- **Nowadays** — Software Engineer (closes 2027-01-21): Ashby: Your application was successfully submitted
 
 ## Skipped (2)
 

@@ -310,3 +310,57 @@ Perplexity. It replaced Googling for me, and that was a hard habit to break. At 
 ```text
 IXL's engineers own their projects from start to end across the back end and the UI, and that's how I worked at NewsBreak this summer. I wrote the whole backend for SportsBreak, a sports app that reached about 6,000 installs, and I was also its main iOS engineer. I've worked at an education company before too. In summer 2025 I led 8 interns at Haddee Education, where we built a web app from scratch and shipped it, and I reviewed their pull requests and mentored them on Git and testing along the way. I'd like to do that kind of start-to-end work on something students and teachers use, like IXL or Rosetta Stone.
 ```
+
+---
+
+- question: Why Nowadays?
+- company: Nowadays (Forward Deployed Engineer (Enterprise))
+- date: 2026-12-27
+- author: Claude (written by a form agent during the 2026-12-27 batch; he has not reviewed it)
+- story: inventory `ld-ece-fellow` (inventory/projects.md); `za-demos-contracts` (inventory/zenai.md)
+
+```text
+I already do a small version of event planning. As an ECE Leadership & Engagement Fellow at CMU, I handle the budget, marketing and outreach for student programs, including company-sponsored hackathons and alumni events. Nowadays has AI contact the venues and go back and forth on price, and I'd like to work on that with people who run much bigger events than mine. I've also worked directly with clients before. At ZenAI I was the only engineer on an LLM mock-interview app, so I demoed it, took the feedback and made the changes myself. Three companies with 200 to 500 employees signed contracts. I haven't filled out an enterprise RFP, so that part would be new to me.
+```
+
+---
+
+- question: Why Nowadays?
+- company: Nowadays (Software Engineer)
+- date: 2026-12-27
+- author: Claude (written by a form agent during the 2026-12-27 batch; he has not reviewed it)
+- story: inventory `nb-third-party-proxy`, `nb-dramabreak-stripe`, `nb-cronjob-outage` (inventory/newsbreak.md); `ld-ece-fellow` (inventory/projects.md)
+
+```text
+Nowadays has to keep hotels, attendees and payments matching between its own system and its clients' tools, and I worked on similar problems last summer. At NewsBreak I moved nine outside integrations, like sports data and YouTube, onto a backend I wrote. I also built a Stripe checkout where a repeated payment event doesn't get fulfilled twice. One of my scheduled jobs silently stopped for 5 days because an image pull kept hanging and blocked every later run. I added deadlines so a stuck run gets cut off and the next one can start, but I didn't add an alert for missed runs. I also handle the budget, marketing and outreach for ECE student programs at CMU, including hackathons and alumni events, so I already do a small version of event planning.
+```
+
+---
+
+## Machina
+
+- question: What interests you in Machina?
+- company: Machina (Software / Infrastructure Engineer)
+- date: 2026-12-27
+- author: Claude (written by a form agent during the 2026-12-27 batch; he has not reviewed it)
+- story: `cm-psc` (inventory/cmu-research.md); `nb-llm-pipeline`; Machina manifesto page
+
+```text
+Your manifesto says AI can't design a jet engine yet because nobody has a good way to check the design. I've worked on two small pieces of that problem. At CMU I worked with PhD researchers on a safety method for vehicles that have to handle uncertain conditions, and we tested it in simulations with tire models and icy roads. At NewsBreak I had an LLM scoring news stories for alerts, and when I graded its picks by hand, stories where nothing had happened scored about the same as real events. I had to build a separate check before I could trust it. I'd like to work on the software and infrastructure behind your simulations. I finish my master's in May 2027 and can start May 15, 2027.
+```
+
+---
+
+## NeoSigma
+
+- question: Why do you want to join NeoSigma?
+- company: NeoSigma (Member of Technical Staff - AI Engineer)
+- date: 2026-12-27
+- author: Claude (written by a form agent during the 2026-12-27 batch; he has not reviewed it)
+- story: `nb-llm-failure`, `nb-llm-pipeline`; `za-demos-contracts` (inventory/zenai.md)
+
+```text
+You're building the thing I was doing by hand this summer. Another team at NewsBreak had an LLM pipeline where about 65% of runs failed, and I helped debug it by reading through Langfuse traces. Some calls were stuck reasoning until they hit a 16,384-token ceiling, and the longest successful one I saw used 1,197. I sized a token cap from that, but my internship ended before I could confirm what it did to the failure rate. On my own alert system I graded outputs by hand to find out why it was sending junk, and changed the pipeline based on what I found.
+
+I want to work on turning production traces into fixes without someone having to read them one at a time. I also like that engineers there work directly with customers. At ZenAI I was the only engineer, and I demoed the product and kept changing it with clients until three companies signed contracts.
+```

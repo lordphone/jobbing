@@ -127,3 +127,37 @@ At China Unicom I used SQL to dig through large traffic datasets from ride-share
 ```text
 I've shipped LLM features to real users and owned the backend behind them. This summer at NewsBreak I was the primary iOS engineer and the only backend author on SportsBreak, a sports news app that reached about 6,000 installs. I wrote its Python FastAPI backend from the first commit to 89 endpoints on AWS Kubernetes, with about 1,450 offline tests that had to pass in CI before any merge. I also built its LLM search. The first question runs a fixed RAG lookup, follow-ups go to a tool-calling agent with a cap on calls, and the model only picks a source number while the server fills in the link, so it can't make up a citation. Before that I led a team of 8 interns at Haddee Education through sprints to ship a React, FastAPI and Supabase MVP, reviewing their pull requests. Most of my coding now is directing and reviewing AI coding agents: I talk through the design with the agent first, then review the code it writes.
 ```
+
+---
+
+## Core technical strengths and key projects (NeoSigma)
+
+- question: Whats your core technical strengths and key projects or things you've built in the past
+- company: NeoSigma (Member of Technical Staff - AI Engineer)
+- date: 2026-12-27
+- author: Claude (written by a form agent during the 2026-12-27 batch; he has not reviewed it)
+- story: `nb-fastapi-backend`, `nb-llm-pipeline`, `nb-agentic-search`; `pj-my-av`
+
+```text
+I'm strongest at building backends and getting LLM features to work on real traffic. At NewsBreak I was the only backend author on SportsBreak, a sports news iOS app that reached 1,119 daily users at its peak (https://apps.apple.com/app/id6762649287). I took the FastAPI and MongoDB service from its first commit to 89 endpoints on Kubernetes.
+
+The project I'd point to first is its breaking-news alerts. An LLM scores each article as it arrives, and I ran the whole thing silently on production traffic for 11 days with a logged reason for every decision. When I graded alerts by hand, stories where nothing had happened had a median score of 89 out of 100, and confirmed events had 90. So I added a step that asks the model whether the event happened at all, then checked it on 127 alerts I hadn't tuned on. It blocked 36% of them, compared with 37% on the day I tuned it. Junk alerts went from 34% to 4%.
+
+I also built the app's AI search. My code does the retrieval for the first question, and on follow-ups the model picks from five tools with a cap on steps and time. Searching "how did the dodgers do last night" used to return WNBA and Godzilla articles. I swapped the names in the question for the exact names the app uses, and 20 of 20 real logged queries that used to return nothing came back right.
+
+I haven't done post-training work on an LLM yet. The closest I've come is training a PyTorch model on 33 hours of driving video to predict steering and speed.
+```
+
+---
+
+## Tech stack (NeoSigma)
+
+- question: Please tell us tech stack you have worked with in the past/most comfortable with
+- company: NeoSigma (Member of Technical Staff - AI Engineer)
+- date: 2026-12-27
+- author: Claude (written by a form agent during the 2026-12-27 batch; he has not reviewed it)
+- story: inventory/skills.md
+
+```text
+I'm most comfortable with Python, FastAPI, Pydantic and MongoDB, running on Kubernetes (AWS EKS) with Docker, Helm, Jenkins and GitHub Actions. That was my stack at NewsBreak, along with Prometheus and Grafana for monitoring and Langfuse for reading LLM traces. For LLM work I've used tool calling, RAG with hybrid retrieval, and LangChain. I've also built web apps with TypeScript, React, Next.js, Supabase and PostgreSQL, an iOS app in SwiftUI, and a driving model in PyTorch.
+```

@@ -115,3 +115,19 @@ At NewsBreak, much of my code was written with AI agents, so my job shifted towa
 
 I also use AI to build small tools for my own life. I host a group of CMU badminton players every weekend, and I built a tool that manages everyone's court-booking accounts so we always have courts to play on.
 ```
+
+---
+
+## How you use AI agents in your workflows (Machina)
+
+- question: How do you currently use AI agents in your workflows?
+- company: Machina (Software / Infrastructure Engineer)
+- date: 2026-12-27
+- author: Claude (written by a form agent during the 2026-12-27 batch; he has not reviewed it)
+- story: [agent-cache](../stories.md#agent-cache); `pj-jobbing`; profile.md personal
+
+```text
+I use Claude Code for almost anything I do on my computer. At NewsBreak I mostly directed and reviewed coding agents. Before they wrote code I'd go through the design with them, and afterward I reviewed what they built. One agent wrote a cache that looked clean and passed my tests, but it stored a separate 13 MB copy for every user, so now I also check what agent code will cost under real traffic.
+
+Outside work I built a job search system with Claude Code (https://github.com/lordphone/jobbing). Agents check the career pages of about 1,900 companies, 20 companies per agent, and a Python script checks every result file. If one is missing or a posting disappeared without a reason, that company gets rerun.
+```

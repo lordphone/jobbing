@@ -175,3 +175,21 @@ The hard part was getting it to know what's worth buzzing someone's phone for. M
 
 The second version had the LLM score articles from 0 to 100. I graded alerts by hand and found that stories where nothing had happened scored a median of 89, and confirmed events scored 90. No cutoff could separate those. So I had the model also say whether the event happened, was speculation or wasn't an event at all, and used that as a filter. I ran it silently for 11 days with a logged reason for every decision, then turned it on for real users. Filler went from 34% of alerts to 4%. The filter has a cost, since it also blocked 13% of the good alerts.
 ```
+
+---
+
+## Most technically difficult thing built (Machina)
+
+- question: What is the most technically difficult thing you have built, and what made it hard?
+- company: Machina (Software / Infrastructure Engineer)
+- date: 2026-12-27
+- author: Claude (written by a form agent during the 2026-12-27 batch; he has not reviewed it)
+- story: [retired-detector](../stories.md#retired-detector); inventory `nb-llm-pipeline`, `nb-retired-detector`
+
+```text
+The breaking-news alerts for SportsBreak, a sports app I worked on during my NewsBreak internship. When something big happened to a team you follow, your phone was supposed to buzz within minutes, and it had to stay silent for everything else.
+
+My first version waited for several publishers to cover a story. I ran it on production traffic without sending anything, and after 19 hours I could see it was typically 15 hours behind the first article. I deleted it and started over. The new version has an LLM score each article as it arrives, compares that score with the past week for the same topic, and checks whether you already got an alert about the same event.
+
+The scores were the hard part. I graded alerts by hand and found that stories where nothing had happened had a median score of 89 out of 100, and confirmed events had 90, so no cutoff could separate them. I added a step where the model has to say whether the event happened, is speculation, or isn't an event at all. I also tried a rule that caught 91% of the filler, but it would have killed the two real alerts that reached the most people that day, so I dropped it. After 11 days of silent runs with a logged reason for every decision, filler was down from 34% of alerts to 4%, and it went live.
+```

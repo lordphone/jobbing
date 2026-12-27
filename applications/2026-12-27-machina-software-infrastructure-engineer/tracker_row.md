@@ -1,0 +1,1 @@
+| 2026-12-27 | Machina | Software / Infrastructure Engineer | https://www.machina.how/hiring | applied | — | 2026-12-27-machina-software-infrastructure-engineer | Software Engineering Intern | Handshake 12163215, apply on machina.how; onsite SF; $200–400K; Handshake says visa sponsorship and OPT/CPT open; closes 2027-01-08; Handshake prefers graduation by January 2027 |

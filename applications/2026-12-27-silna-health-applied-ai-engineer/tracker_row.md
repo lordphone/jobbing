@@ -1,0 +1,1 @@
+| 2026-12-27 | Silna Health | Applied AI Engineer | https://app.joinhandshake.com/jobs/12193769 | applied | — | 2026-12-27-silna-health-applied-ai-engineer | AI Engineer Intern | Handshake 12193769; onsite NYC; $130–215K; US work authorization required, sponsorship not mentioned; closes 2027-01-10; Flask, ECS and voice agents not in inventory |

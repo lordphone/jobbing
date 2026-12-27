@@ -10,7 +10,7 @@ Agent-built cache that could never hit.
 
 - inventory: `nb-catalog-cache`
 - types: working with AI tools, reviewing code, performance, production issue, lesson learned
-- used with: (company not recorded, 2026-09-23); Quora (Full Stack SWE New Grad, 2026-10-20, written); Cursor (SWE New Grad 2027, 2026-11-11, written, project you're proud of); Netic (SWE Product New Grad, 2026-12-27, written, most impressive thing built)
+- used with: (company not recorded, 2026-09-23); Quora (Full Stack SWE New Grad, 2026-10-20, written); Cursor (SWE New Grad 2027, 2026-11-11, written, project you're proud of); Netic (SWE Product New Grad, 2026-12-27, written, most impressive thing built); Machina (2026-12-27, written, AI agent use)
 
 **STAR**
 - S: NewsBreak, SportsBreak app. An agent wrote the catalog cache for the main content page; clean code, I wrote tests.
@@ -60,7 +60,7 @@ Deleted my own breaking-news detector after 19 hours of production data.
 
 - inventory: `nb-retired-detector`, `nb-llm-pipeline`
 - types: failure / mistake, data-driven decision, story that represents you, lesson learned
-- used with: (company not recorded, 2026-09-30); Formlabs (2026-10-23, most complex project); Pika (2026-11-10, why company); Netic (FDE New Grad, 2026-12-27, written, most impressive thing built)
+- used with: (company not recorded, 2026-09-30); Formlabs (2026-10-23, most complex project); Pika (2026-11-10, why company); Netic (FDE New Grad, 2026-12-27, written, most impressive thing built); Machina (2026-12-27, written, most difficult thing built)
 
 **STAR**
 - S: NewsBreak, SportsBreak breaking-news push alerts. First detector used corroboration (how many publishers covered a story).

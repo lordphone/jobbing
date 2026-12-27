@@ -1,0 +1,1 @@
+| 2026-12-27 | NeoSigma | Member of Technical Staff - AI Engineer | https://app.joinhandshake.com/jobs/12220133 | applied | — | 2026-12-27-neosigma-member-of-technical-staff-ai-engineer | AI Engineer Intern | Handshake 12220133; SF hybrid or onsite; $150–230K; visa sponsorship offered; closes 2027-01-15; post-training not in inventory |

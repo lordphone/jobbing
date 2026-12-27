@@ -1,0 +1,55 @@
+% HypeLab --- Software Engineer, Ad Tech
+\documentclass[11pt, letterpaper]{article}
+\input{../../shared/preamble}
+
+\begin{document}
+
+\header{Mountain View, CA}
+
+\section{Education}
+\edu{Carnegie Mellon University}{M.S.\ in Software Engineering \ $|$ \ GPA: 4.0 / 4.0}{Expected May 2027}{}
+Selected Coursework: Machine Learning, Data Science for Software Engineering, Distributed Systems\\[1pt]
+\edu{University of Wisconsin--Madison}{B.S.\ in Computer Science \& B.S.\ in Computer Engineering \ $|$ \ GPA: 3.72 / 4.0}{May 2024}{}
+Selected Coursework: Algorithms, Software Engineering, Large Language Models in Practice, Operating Systems
+
+\section{Work Experience}
+\role{NewsBreak}{Software Engineering Intern}{May -- August 2026}{Mountain View, CA}
+\begin{itemize}
+  \item Shipped \href{https://apps.apple.com/app/id6762649287}{SportsBreak} to the App Store as the primary iOS engineer and sole backend author; the app reached $\sim$6{,}000 installs and 1{,}119 peak daily active users.
+  \item Traced three days of silently discarded ad bids to an incomplete app-ads.txt, the public list of authorized ad sellers, and expanded it from 62 to 1{,}332 records.
+  \item Migrated two iOS apps to AppLovin MAX ad mediation, found that the linker was stripping out two ad networks' adapters, and preloaded rewarded ads in \href{https://apps.apple.com/app/id6758861738}{DramaBreak} to remove a $\sim$10-second auction wait.
+  \item Built the Python FastAPI and MongoDB backend from its first commit to 89 REST endpoints on AWS EKS, with $\sim$1{,}450 offline tests that gate every merge in CI.
+  \item Replaced my own breaking-news detector after 19 hours of production data showed it ran a median of 15 hours behind, then built an LLM-scored one and cut its low-value alerts from 34\% to 4\% before launch.
+  \item Defined a 72-event analytics catalog for SportsBreak and ran an A/B test of menu options in DramaBreak, comparing click-through rates in Amplitude.
+\end{itemize}
+
+\role{Haddee Education}{Engineering Lead}{June -- September 2025}{San Diego, CA}
+\begin{itemize}
+  \item Led an 8-intern team through Agile sprints to take a React, Next.js, FastAPI, and Supabase web app from 0$\to$1 and ship it on GCP App Engine, breaking down user stories and leading pull-request reviews.
+  \item Designed the database schemas and REST APIs behind LangChain features for resume parsing, improvement suggestions, and AI job matching.
+\end{itemize}
+
+\role{ZenAI --- MiraclePlus (Formerly YC China) F23}{Full Stack Developer}{September -- December 2023}{Beijing, China}
+\begin{itemize}
+  \item Built a VC-backed startup's LLM mock-interview web app from 0$\to$1 as the sole engineer in React, Next.js, Supabase, and PostgreSQL, owning authentication, session state, and database interactions, and worked with recruiters so its scoring categories matched real hiring.
+  \item Demoed the product and iterated with clients until three 200--500-person companies signed contracts.
+\end{itemize}
+
+\section{Projects \& Research}
+\begin{itemize}
+  \item \textbf{\href{https://github.com/lordphone/jobbing}{jobbing}:} Created an agentic job-search system with Claude Code skills, sub-agents that research $\sim$1{,}900 companies, and a Python validator that sends failed research back for a rerun.
+  \item \textbf{codingplans:} Building a website that rates LLM coding plans, using paid plans from Z.AI, MiniMax, and Kimi to test caching and long-context recall and to flag providers that heavily quantize their models.
+  \item \textbf{\href{https://github.com/lordphone/my-av}{my-av}:} Trained a PyTorch CNN-GRU model that predicts steering angle and speed from 1-second video clips, using 33 hours of driving footage on local CUDA and GCP Vertex AI.
+  \item \textbf{Control \& Learning Group} (CMU, Feb -- June 2026): Mapped natural-language instructions to formal safety specifications with multi-turn LLMs, and implemented Bayesian estimators for real-time road friction.
+\end{itemize}
+
+\section{Skills}
+\begin{tabularx}{\textwidth}{@{}l @{\hspace{7pt}} >{\raggedright\arraybackslash}X@{}}
+  \textbf{Languages} & TypeScript, Python, JavaScript, SQL, Java, Go, Swift, HTML, CSS \\[1pt]
+  \textbf{Web \& Data} & React, Next.js, FastAPI, REST APIs, PostgreSQL, MongoDB, Redis Streams, Supabase \\[1pt]
+  \textbf{Ads \& Analytics} & AppLovin MAX, Liftoff / Mintegral, ATT / SKAdNetwork, Adjust, Amplitude \\[1pt]
+  \textbf{AI \& Cloud} & Claude Code, LLM tool calling / agents, RAG, PyTorch, Docker, AWS, Kubernetes (EKS), CI/CD, GitHub Actions, Git, Prometheus, Grafana, Langfuse \\[1pt]
+  \textbf{Certifications} & AWS Certified Solutions Architect -- Associate, AWS Certified Cloud Practitioner \\
+\end{tabularx}
+
+\end{document}
