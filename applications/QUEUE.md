@@ -2,9 +2,9 @@
 
 Rewritten by `.agents/skills/apply-batch/scripts/queue.py`. Edit queue.json through the script, not by hand.
 
-Submitted 7 · Running 0 · Needs you 20 · Ready 4 · To build 1 · Skipped 1
+Submitted 11 · Running 0 · Needs you 16 · Ready 4 · To build 1 · Skipped 1
 
-## Needs you (10)
+## Needs you (6)
 
 - **Charles Schwab** — Software Development Engineer (React/.NET) (closes 2026-12-23): career-schwab.icims.com does not resolve (iCIMS outage); retry before Dec 23 · other · [posting](https://www.schwabjobs.com/job/austin/software-development-engineer-react-net/33727/99110008384)
 - **Charles Schwab** — Junior Full Stack Java Engineer (closes 2026-12-27): career-schwab.icims.com does not resolve (iCIMS outage); retry before Dec 27 · other · [posting](https://www.schwabjobs.com/job/austin/junior-full-stack-java-engineer/33727/103791841792)
@@ -12,10 +12,6 @@ Submitted 7 · Running 0 · Needs you 20 · Ready 4 · To build 1 · Skipped 1
 - **Mercor** — Member of Technical Staff, Enterprise Evals Platform: Mercor allows one engineering application per 6 months; he applied 2026-12-21: hold for his call · ashby · [posting](https://jobs.ashbyhq.com/mercor/505df33d-4051-41b7-baa1-82723f3c1229)
 - **Solace** — Associate Software Engineer (College Grad 2027) (closes 2026-12-31): Needs his video link (<1 min) and two answers in his own words; rest filled · Chrome tab "Associate Software Engineer (College Grad 2027) @ Solace" · ashby · [posting](https://jobs.ashbyhq.com/Solace/db008474-d93e-41a7-939e-8d5825eb0d0f)
 - **Hudson River Trading** — Software Engineer (C++ or Python) – 2027 Grads (closes 2026-12-31): LIMIT: "We do not allow multiple applications", 0 used this cycle (2026 internship application rejected 2025-11-14): needs his OK · greenhouse · [posting](https://www.hudsonrivertrading.com/careers/job/?gh_jid=8052122)
-- **Asymptote Capital** — Software Engineer — New Graduate (closes 2027-01-07): Handshake Quick apply, not pressed: may send his old public resume; needs his OK to update · other · [posting](https://app.joinhandshake.com/jobs/12156342)
-- **Asymptote Capital** — AI Agent Engineer New Graduate (closes 2027-01-07): Handshake Quick apply, not pressed: may send his old public resume; needs his OK to update · other · [posting](https://app.joinhandshake.com/jobs/12157369)
-- **Replit** — Software Engineer - New Grad (2027) (closes 2027-01-09): Handshake sends his profile / public resume, not the tailored PDF; profile lacks NewsBreak; needs his OK to update · other · [posting](https://app.joinhandshake.com/jobs/12183594)
-- **Infinity Loop** — Junior Product Engineer (closes 2027-01-16): Handshake Quick apply, not pressed: may send his old public resume; needs his OK to update · other · [posting](https://app.joinhandshake.com/jobs/12244405)
 
 ## Sign in first (10)
 
@@ -43,14 +39,18 @@ Open the posting in Chrome, sign in or create the account, leave the tab open, a
 
 - **MUFG** — Forward Deployed Engineer, Scaled Agentic Quality Platform (SAQP), Analyst (Evergreen): paused until he picks jobs
 
-## Submitted (7)
+## Submitted (11)
 
 - **Nvidia** — System Software Engineer - New College Grad 2027 (closes 2026-12-25): confirmed on page and by email 2026-12-22
 - **Cerebras** — Compute Technologies Software Engineer (closes 2026-12-31): Handshake: Applied on December 27, 2026
 - **Atoms** — Software Engineer - New Grad (closes 2026-12-31): Handshake: Applied on December 27, 2026
+- **Asymptote Capital** — Software Engineer — New Graduate (closes 2027-01-07): Handshake: Applied on December 27, 2026
+- **Asymptote Capital** — AI Agent Engineer New Graduate (closes 2027-01-07): Handshake: Applied on December 27, 2026
+- **Replit** — Software Engineer - New Grad (2027) (closes 2027-01-09): Handshake: Applied on December 27, 2026
 - **Netic** — Software Engineer, Product (New Grad) (closes 2027-01-10): Ashby: Your application was successfully submitted
 - **Netic** — Forward Deployed Engineer (New Grad) (closes 2027-01-10): Ashby: Your application was successfully submitted
 - **IXL Learning** — Software Engineer, New Grad (closes 2027-01-15): Greenhouse: Your application has been received
+- **Infinity Loop** — Junior Product Engineer (closes 2027-01-16): Handshake: Applied on December 27, 2026
 - **Nectar Social** — Member of Technical Staff, Early Career (Summer 2027) (closes 2027-02-28): Ashby: Your application was successfully submitted
 
 ## Skipped (1)
