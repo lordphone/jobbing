@@ -1,0 +1,56 @@
+% Solace --- Associate Software Engineer (College Grad 2027)
+\documentclass[11pt, letterpaper]{article}
+\input{../../shared/preamble}
+
+\begin{document}
+
+\header{Mountain View, CA}
+
+\section{Education}
+\edu{Carnegie Mellon University}{M.S.\ in Software Engineering \ $|$ \ GPA: 4.0 / 4.0}{Expected May 2027}{}
+Selected Coursework: Foundations of Software Engineering, Software Refactoring, Distributed Systems\\[1pt]
+\edu{University of Wisconsin--Madison}{B.S.\ in Computer Science \& B.S.\ in Computer Engineering \ $|$ \ GPA: 3.72 / 4.0}{May 2024}{}
+Selected Coursework: Algorithms, Data Structure \& Programming III, Software Engineering
+
+\section{Work Experience}
+\role{NewsBreak}{Full-Stack Engineer Intern}{May -- August 2026}{Mountain View, CA}
+\begin{itemize}
+  \item Shipped \href{https://apps.apple.com/app/id6762649287}{SportsBreak} to the App Store about 20 days into the internship as the primary iOS engineer and sole backend author; the app reached $\sim$6{,}000 installs and 1{,}119 peak daily active users.
+  \item Built the FastAPI and MongoDB backend from its first commit to 89 REST endpoints on AWS EKS, with $\sim$1{,}450 offline tests gating every merge.
+  \item Launched a personalized LLM-written morning news digest that links its bullet points back to source stories and reached 5{,}026 users.
+  \item Cut the World news feed from 25--30 client requests to one backend call, and fixed a cache that never hit because it was keyed per user (13.2\,MB each) by sharing one 10.9\,MB copy.
+  \item Diagnosed a silent 5-day outage in which one stuck image pull blocked every later run of a scheduled job, and fixed it with paired job and scheduler deadlines.
+  \item Added Stripe web checkout to \href{https://apps.apple.com/app/id6758861738}{DramaBreak}, a second app, with a signature-verified webhook as the only trusted trigger for fulfillment and idempotent handling of repeated events.
+\end{itemize}
+
+\role{Haddee Education}{Engineering Lead}{June -- September 2025}{San Diego, CA}
+\begin{itemize}
+  \item Led an 8-intern team through Agile sprints to ship a React, Next.js, FastAPI, and Supabase web app on GCP App Engine, breaking down user stories, leading pull request reviews, and mentoring interns on Git and testing.
+  \item Designed the database schemas and REST APIs behind LangChain features for resume parsing, improvement suggestions, and AI job matching.
+\end{itemize}
+
+\role{ZenAI --- MiraclePlus (Formerly YC China) F23}{Full Stack Developer}{September -- December 2023}{Beijing, China}
+\begin{itemize}
+  \item Engineered a VC-backed startup's LLM mock-interview web app from 0$\to$1 as the sole engineer in React, Next.js, Supabase, and PostgreSQL; owned authentication, session state, and database interactions.
+  \item Worked with recruiters to match the scoring categories to real hiring, and iterated on the scoring and UI based on what came up in user-testing sessions.
+  \item Demoed the product and iterated with clients until three 200--500-person companies signed contracts.
+\end{itemize}
+
+\section{Skills}
+\begin{tabularx}{\textwidth}{@{}l @{\hspace{7pt}} >{\raggedright\arraybackslash}X@{}}
+  \textbf{Languages} & TypeScript, JavaScript, Python, Java, SQL, HTML, CSS, Swift, Go \\[1pt]
+  \textbf{Frontend} & React, Next.js, Tailwind CSS, SwiftUI, Server-driven UI \\[1pt]
+  \textbf{Backend \& Data} & PostgreSQL, Express, REST APIs, Redis Streams, FastAPI, MongoDB, Supabase, Stripe \\[1pt]
+  \textbf{Cloud \& Tools} & AWS, Docker, Kubernetes (EKS), GitHub Actions, Git, Claude Code / AI coding tools \\[1pt]
+  \textbf{Certifications} & AWS Certified Solutions Architect -- Associate, AWS Certified Cloud Practitioner \\
+\end{tabularx}
+
+\section{Projects}
+\begin{itemize}
+  \item \textbf{\href{https://github.com/lordphone/jobbing}{jobbing}:} Automated a job search with Claude Code agents and Python scripts that track new-grad hiring at $\sim$1{,}900 companies, validate every research file, and send failures back for a rerun.
+  \item \textbf{codingplans:} Building a website that rates paid LLM coding plans, based on KV-cache, long-context, and needle-in-a-haystack tests run against plans bought from Z.AI, MiniMax, and Kimi.
+  \item \textbf{Operating Systems} (UW--Madison): Implemented a pthread-based quicksort in C with mutexes and condition variables, and contributed system-call entry points and a clone wrapper to a team xv6 project.
+  \item \textbf{\href{https://github.com/lordphone/my-av}{my-av}:} Trained a PyTorch CNN-GRU that predicts steering angle and speed from 1-second video clips, over 33 hours of driving footage.
+\end{itemize}
+
+\end{document}

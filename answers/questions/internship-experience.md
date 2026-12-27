@@ -15,3 +15,17 @@ On the iOS side I took the app through App Store review and launch. It reached a
 It was a fast-moving team, so I also talked with legal when we got stuck in App Store review, set up our Jira backlog, and helped onboard the next engineer who joined.
 
 Sources: nb-ownership, nb-fastapi-backend, nb-eks-standup, nb-observability, nb-cronjob-outage, nb-swiftui-app, nb-server-driven-ui, nb-live-activities, nb-llm-pipeline, nb-llm-failure, nb-cross-dept, nb-jira-process.
+
+---
+
+- question: Do you have any prior internship experience? If so, where?
+- company: Nectar Social (Member of Technical Staff, Early Career (Summer 2027))
+- date: 2026-12-27
+- author: Claude (written by a form agent during the 2026-12-27 batch; he has not reviewed it)
+- story: inventory `nb-ownership`, `cu-traffic-data`, `za-mock-interview`, `hd-lead-mvp`
+
+```text
+Yes. This past summer I was a Full-Stack Engineer Intern at NewsBreak in Mountain View, on a small team that builds new apps. I was the primary iOS engineer and the only backend author on SportsBreak, a sports app that reached about 6,000 installs. In summer 2023 I was a data intern at China Unicom in Guangzhou, where I used SQL to pull bike-share and car traffic patterns out of ride-share app and roadside camera data.
+
+Outside of internships, I was the only engineer on an LLM mock-interview web app at ZenAI, a VC-backed startup, and I led an 8-intern team at Haddee Education that took a web app from nothing to launch.
+```

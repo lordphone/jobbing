@@ -2,85 +2,57 @@
 
 Rewritten by `.agents/skills/apply-batch/scripts/queue.py`. Edit queue.json through the script, not by hand.
 
-Submitted 55 · Running 0 · Needs you 2 · Ready 2 · To build 0 · Skipped 10
+Submitted 7 · Running 0 · Needs you 20 · Ready 4 · To build 1 · Skipped 1
 
-## Needs you (2)
+## Needs you (10)
 
 - **Charles Schwab** — Software Development Engineer (React/.NET) (closes 2026-12-23): career-schwab.icims.com does not resolve (iCIMS outage); retry before Dec 23 · other · [posting](https://www.schwabjobs.com/job/austin/software-development-engineer-react-net/33727/99110008384)
 - **Charles Schwab** — Junior Full Stack Java Engineer (closes 2026-12-27): career-schwab.icims.com does not resolve (iCIMS outage); retry before Dec 27 · other · [posting](https://www.schwabjobs.com/job/austin/junior-full-stack-java-engineer/33727/103791841792)
+- **Intermountain Health** — Software Engineer (closes 2026-12-28): JD excludes candidates who reside or plan to reside in CA (and 12 other states); he lives in Mountain View, CA: his decision · workday · [posting](https://imh.wd108.myworkdayjobs.com/IntermountainCareers/job/Lake-Park-Building/Software-Engineer_R192623)
+- **Mercor** — Member of Technical Staff, Enterprise Evals Platform: Mercor allows one engineering application per 6 months; he applied 2026-12-21: hold for his call · ashby · [posting](https://jobs.ashbyhq.com/mercor/505df33d-4051-41b7-baa1-82723f3c1229)
+- **Solace** — Associate Software Engineer (College Grad 2027) (closes 2026-12-31): Needs his video link (<1 min) and two answers in his own words; rest filled · Chrome tab "Associate Software Engineer (College Grad 2027) @ Solace" · ashby · [posting](https://jobs.ashbyhq.com/Solace/db008474-d93e-41a7-939e-8d5825eb0d0f)
+- **Hudson River Trading** — Software Engineer (C++ or Python) – 2027 Grads (closes 2026-12-31): LIMIT: "We do not allow multiple applications", 0 used this cycle (2026 internship application rejected 2025-11-14): needs his OK · greenhouse · [posting](https://www.hudsonrivertrading.com/careers/job/?gh_jid=8052122)
+- **Asymptote Capital** — Software Engineer — New Graduate (closes 2027-01-07): Handshake Quick apply, not pressed: may send his old public resume; needs his OK to update · other · [posting](https://app.joinhandshake.com/jobs/12156342)
+- **Asymptote Capital** — AI Agent Engineer New Graduate (closes 2027-01-07): Handshake Quick apply, not pressed: may send his old public resume; needs his OK to update · other · [posting](https://app.joinhandshake.com/jobs/12157369)
+- **Replit** — Software Engineer - New Grad (2027) (closes 2027-01-09): Handshake sends his profile / public resume, not the tailored PDF; profile lacks NewsBreak; needs his OK to update · other · [posting](https://app.joinhandshake.com/jobs/12183594)
+- **Infinity Loop** — Junior Product Engineer (closes 2027-01-16): Handshake Quick apply, not pressed: may send his old public resume; needs his OK to update · other · [posting](https://app.joinhandshake.com/jobs/12244405)
 
-## Ready to apply (2)
+## Sign in first (10)
+
+Open the posting in Chrome, sign in or create the account, leave the tab open, and tell Claude.
+
+- **CIBC** — Java Application Developer (closes 2026-12-25) · workday · [posting](https://cibc.wd3.myworkdayjobs.com/search/job/Toronto-ON/Java-Application-Developer_2625655)
+- **CIBC** — Java Application Developer (closes 2026-12-25) · workday · [posting](https://cibc.wd3.myworkdayjobs.com/search/job/Toronto-ON/Java-Application-Developer_2625656)
+- **Apple** — Software Development Engineer - iOS for Keyboard: Apple Account sign-in · other · [posting](https://jobs.apple.com/en-us/details/200701727/software-development-engineer-ios-for-keyboard)
+- **Apple** — Machine Learning Research Engineer, Siri Agent Modeling: Apple Account sign-in · other · [posting](https://jobs.apple.com/en-us/details/200701048/machine-learning-research-engineer-siri-agent-modeling)
+- **Apple** — Localization Software Engineer: Apple Account sign-in · other · [posting](https://jobs.apple.com/en-us/details/200698326/localization-software-engineer)
+- **Apple** — Embedded Software Infrastructure Engineer: Apple Account sign-in · other · [posting](https://jobs.apple.com/en-us/details/200700583/embedded-software-infrastructure-engineer)
+- **Apple** — Software Engineer (Forward Deployed Engineer), IS&T - SAP Cloud Platform: Apple Account sign-in · other · [posting](https://jobs.apple.com/en-us/details/200700325/software-engineer-forward-deployed-engineer-is-t-sap-cloud-platform)
+- **Amazon/AWS** — System Development Engineer I, Central Infrastructure Analytics Team (CIAT): Amazon.jobs login page open in Chrome · other · [posting](https://www.amazon.jobs/en/jobs/10634707/system-development-engineer-i-central-infrastructure-analytics-team-ciat)
+- **Elliott Davis** — Associate Data Engineer: Workday demands an account (checked 2026-12-22) · workday · [posting](https://elliottdavis.wd5.myworkdayjobs.com/ED/job/Greenville-SC/Associate-Data-Engineer_R1237)
+- **Amazon/AWS** — Front-End Engineer – 2027 (US) (closes 2027-01-07): Amazon A to Z login page open in Chrome · Chrome tab "Log in | Amazon A to Z" · other · [posting](https://www.amazon.jobs/en/jobs/10610793/front-end-engineer-2027-us)
+
+## Ready to apply (4)
 
 - **Robinhood** — Software Engineer: PERM-style ad (degree + 1 yr), Robinhood caps 3 apps/90 days — paused for his call
 - **Robinhood** — Software Engineer, Credit Cards & Banking Platform: PERM-style ad (degree + 2 yrs) — paused for his call
+- **Lambda** — Software Engineer – Identity & Access Management
+- **Clera** — Founding Member of Technical Staff, Research Engineer (Pre-training): paused: he hasn't picked this one
 
-## Submitted (55)
+## Resume not built yet (1)
 
-- **Republic Services** — Full Stack Engineer I (closes 2026-12-22)
-- **BlueCross BlueShield of Tennessee** — Associate Software Engineer II (closes 2026-12-26)
-- **Evio** — Associate AI Software Engineer (closes 2027-01-04)
-- **Parambil** — Forward Deployed Engineer
-- **Monogram** — Software Engineer, Agent Capabilities
-- **Orbital** — AI Ops Engineer (GTM)
-- **Senseye** — AI Engineer
-- **Hedge (Hedge Specialty)** — Software Engineer, New Grad
-- **Fortinet** — Early Careers: Software Engineer – Cloud Platform (FortiSIEM)
-- **Esri** — Spatial Data Engineer I
-- **Cyngn** — Software Engineer, Autonomy - Calibration, Mapping & Localization
-- **Nintendo** — Assoc Engineer (NTD)
-- **InstaLILY** — Software Engineer I, General - Toronto
-- **Goaly** — AI Infra Engineer -- Early Career
-- **Impiricus** — Software Engineer
-- **Gauntlet Networks** — Software Engineer (Early Career)
-- **Amplitude** — Software Engineer I, Session Replay - Infrastructure
-- **Amplitude** — Software Engineer I, Session Replay - Product Engineering
-- **Esri** — DevSecOps Engineer I
-- **NASA Jet Propulsion Laboratory (JPL)** — Scientific Applications Software Engineer I
-- **Triumph Labs** — Data Engineer
-- **Commure** — Forward Deployed Engineer
-- **neurohire.ai** — Software Engineering
-- **AssetMark** — Junior Calculations Software Engineer
-- **eClerx** — AI Engineer
-- **eClerx** — Software Engineer
-- **Vermeer** — IT Software Engineer
-- **neurohire.ai** — AI & ML Engineer
-- **BNY** — Associate, Full-Stack Engineer
-- **Rocscience** — Software Developer
-- **Supermicro** — Software Engineer
-- **Nexxen** — Data Engineer
-- **Deloitte** — Applied AI Engineer I
-- **Capgemini** — Junior AI-Native Software Engineer
-- **Gartner** — Full stack Software Engineer - Gartner Conferences & Marketing
-- **EXL** — Junior Developer
-- **Ryan** — Full Stack AI Engineer - May 2027 Grads: submitted; sponsorship answered No but Ryan's site counts OPT/TN as sponsorship (flagged to him)
-- **Lumen Technologies** — AI Technologist - Data Engineer
-- **Highmark Health** — Associate Technical Engineer
-- **MUFG** — .NET Developer, Analyst
-- **Mercor** — Member of Technical Staff, Fraud Engineering
-- **Benchling** — Software Engineer, Data Platform
-- **Twitch** — Software Engineer I, Product Engineering - Discovery & Recommendations
-- **Adobe** — 2027 University Graduate - Research Scientist/Engineer
-- **Snap** — Software Engineer, Augmented Reality, Level 3
-- **Weights & Biases** — Software Engineer, Weave - W&B
-- **Intuit** — Software Developer 1, TurboTax Canada
-- **Cadence** — AI Engineer
-- **Twitch** — Software Engineer I, Creator Monetization
-- **Amazon/AWS** — Software Engineer I, Ads
-- **Amazon/AWS** — Systems Development Engineer, Early Career – 2027 (US)
-- **Amazon/AWS** — Forward Deployed Engineer, AWS SDE Early Career (US) 2027
-- **Microsoft** — Software Engineer II
-- **Microsoft** — Software Engineer II - Backend
-- **Microsoft** — Software Engineer II - Full Stack
+- **MUFG** — Forward Deployed Engineer, Scaled Agentic Quality Platform (SAQP), Analyst (Evergreen): paused until he picks jobs
 
-## Skipped (10)
+## Submitted (7)
 
-- **Cisco** — Software Engineer Data & AI I (Full Time) – United States (closes 2026-12-31): he said skip the Cisco jobs (2026-12-20)
-- **CGI** — Software Developer - AI Forward Team - Entry Level (closes 2027-01-31): CGI njoyn page blocked by a firewall (WAF error), JD unreadable
-- **eBay** — Full Stack Engineer - Traffic: posting closed (Workday CLOSED in the 2026-12-21 full search)
-- **FormFactor** — Automation Software Engineer (Machine Control): skipped: form page never loaded; tab closed by him (2026-12-21)
-- **Chubb** — Associate Developer: posting closed (This job is no longer available), 2026-12-21
-- **Lattice Semiconductor** — Software Development Engineer: skipped by him: Lattice Workday create-account not responding (2026-12-21)
-- **KPMG** — Engineer, Development Tax Technology / Winter 2027: graduation window Nov 2025-Dec 2026 (he graduates May 2027); no sponsorship incl. TN and OPT
-- **Highmark Health** — Associate Technical Engineer: posting closed: Workday says page doesn't exist (2026-12-21)
-- **Salesforce** — AI Builder, Emerging Talent (closes 2027-01-01): skipped by him: Salesforce caps applicants at 3 roles per 12 months and he's at 3 (2026-12-21)
-- **Confluent** — Confluent Entry Level Software Engineer: Confluent posting gone from IBM careers index; page bot-blocked (2026-12-21)
+- **Nvidia** — System Software Engineer - New College Grad 2027 (closes 2026-12-25): confirmed on page and by email 2026-12-22
+- **Cerebras** — Compute Technologies Software Engineer (closes 2026-12-31): Handshake: Applied on December 27, 2026
+- **Atoms** — Software Engineer - New Grad (closes 2026-12-31): Handshake: Applied on December 27, 2026
+- **Netic** — Software Engineer, Product (New Grad) (closes 2027-01-10): Ashby: Your application was successfully submitted
+- **Netic** — Forward Deployed Engineer (New Grad) (closes 2027-01-10): Ashby: Your application was successfully submitted
+- **IXL Learning** — Software Engineer, New Grad (closes 2027-01-15): Greenhouse: Your application has been received
+- **Nectar Social** — Member of Technical Staff, Early Career (Summer 2027) (closes 2027-02-28): Ashby: Your application was successfully submitted
+
+## Skipped (1)
+
+- **Cognizant** — Full Stack Software Developer: posting gone: Cognizant page returns 404

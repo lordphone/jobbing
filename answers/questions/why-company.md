@@ -286,3 +286,27 @@ As a heavy AI user, LLMs have transformed my life in almost every aspect, whethe
 
 That's why I want to work at Anthropic. AI is already this useful and this easy to trust too much, and I want to help people build with it and still catch what it gets wrong.
 ```
+
+---
+
+- question: What is your dream brand to work with?
+- company: Nectar Social (Member of Technical Staff, Early Career (Summer 2027))
+- date: 2026-12-27
+- author: Claude (written by a form agent during the 2026-12-27 batch; he has not reviewed it)
+- story: profile.md personal (uses Perplexity instead of Googling); `nb-agentic-search` (inventory/newsbreak.md)
+
+```text
+Perplexity. It replaced Googling for me, and that was a hard habit to break. At NewsBreak I built an LLM search feature for a sports app that answers questions and cites its sources, so I'd like to see what people say about Perplexity's answers on social and help the team reply to them.
+```
+
+---
+
+- question: In a few sentences, please tell us why you are interested in this Software Engineer position at IXL.
+- company: IXL Learning (Software Engineer, New Grad)
+- date: 2026-12-27
+- author: Claude (written by a form agent during the 2026-12-27 batch; he has not reviewed it)
+- story: inventory `nb-ownership` (inventory/newsbreak.md); `hd-lead-mvp`, `hd-mentor-process` (inventory/haddee.md)
+
+```text
+IXL's engineers own their projects from start to end across the back end and the UI, and that's how I worked at NewsBreak this summer. I wrote the whole backend for SportsBreak, a sports app that reached about 6,000 installs, and I was also its main iOS engineer. I've worked at an education company before too. In summer 2025 I led 8 interns at Haddee Education, where we built a web app from scratch and shipped it, and I reviewed their pull requests and mentored them on Git and testing along the way. I'd like to do that kind of start-to-end work on something students and teachers use, like IXL or Rosetta Stone.
+```

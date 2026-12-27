@@ -143,3 +143,35 @@ The decision I spent the most time on was how much freedom to give the model. On
 
 Search itself was the hardest part. If you searched the Dodgers question as typed, you got WNBA and Godzilla articles. I tried embeddings to work out which team the question meant, and they kept landing on one blurry match. So I switched to plain rules that swap the names in the question for the exact team names the app uses. That got 20 of 20 real logged queries right that used to return nothing.
 ```
+
+---
+
+- question: What's the most impressive thing you've built? Tell us what it does, your role, and what was hard about it.
+- company: Netic (Software Engineer, Product, New Grad)
+- date: 2026-12-27
+- author: Claude (written by a form agent during the 2026-12-27 batch; he has not reviewed it)
+- story: [agent-cache](../stories.md#agent-cache); inventory `nb-ownership`, `nb-app-store`, `nb-server-driven-ui`, `nb-catalog-cache`
+
+```text
+SportsBreak, a sports news iOS app I worked on during my internship at NewsBreak (https://apps.apple.com/app/id6762649287). I was the primary iOS engineer and the only backend author, so I worked on everything from the SwiftUI screens to the FastAPI service behind them. It went live about 20 days into my internship and reached about 6,000 installs.
+
+The hard part was the landing page, which shows you news for the sports and teams you care about. The app was making 25 to 30 requests just to load it, and every layout change had to wait for App Store review. I moved that work to the backend, so the app makes one call and the response also describes the layout. After that we could add new sections without an app update. If the app gets a section type it doesn't know, it skips it and the rest of the page still loads.
+
+Then the server's memory started climbing toward its limit as more people joined. The page's cache was keyed by user, so everyone had their own 13 MB copy of nearly the same data. A coding agent had written that cache and my tests passed, so I didn't catch it until it was in production. I changed the key to the content itself, and now everyone shares one 11 MB copy.
+```
+
+---
+
+- question: What's the most impressive thing you've built? Tell us what it does, your role, and what was hard about it.
+- company: Netic (Forward Deployed Engineer, New Grad)
+- date: 2026-12-27
+- author: Claude (written by a form agent during the 2026-12-27 batch; he has not reviewed it)
+- story: [retired-detector](../stories.md#retired-detector); inventory `nb-llm-pipeline`, `nb-retired-detector`
+
+```text
+The breaking-news alerts in SportsBreak, a sports news app I worked on during my internship at NewsBreak. When something big happens to a team you follow, you get a push. An LLM scores each new article, my code compares that score to what's normal for the topic, and a last LLM check keeps you from getting two alerts about the same event. I designed and built the whole pipeline.
+
+The hard part was getting it to know what's worth buzzing someone's phone for. My first version went by how many publishers had covered a story. I ran it on production traffic without sending anything, and after 19 hours, 20 of the 26 alerts it would have sent were more than 6 hours old. I deleted it two days after writing it.
+
+The second version had the LLM score articles from 0 to 100. I graded alerts by hand and found that stories where nothing had happened scored a median of 89, and confirmed events scored 90. No cutoff could separate those. So I had the model also say whether the event happened, was speculation or wasn't an event at all, and used that as a filter. I ran it silently for 11 days with a logged reason for every decision, then turned it on for real users. Filler went from 34% of alerts to 4%. The filter has a cost, since it also blocked 13% of the good alerts.
+```
