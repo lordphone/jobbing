@@ -2,7 +2,7 @@
 
 Rewritten by `.agents/skills/apply-batch/scripts/queue.py`. Edit queue.json through the script, not by hand.
 
-Submitted 11 · Running 0 · Needs you 16 · Ready 4 · To build 1 · Skipped 1
+Submitted 11 · Running 0 · Needs you 15 · Ready 4 · To build 1 · Skipped 2
 
 ## Needs you (6)
 
@@ -10,10 +10,10 @@ Submitted 11 · Running 0 · Needs you 16 · Ready 4 · To build 1 · Skipped 1
 - **Charles Schwab** — Junior Full Stack Java Engineer (closes 2026-12-27): career-schwab.icims.com does not resolve (iCIMS outage); retry before Dec 27 · other · [posting](https://www.schwabjobs.com/job/austin/junior-full-stack-java-engineer/33727/103791841792)
 - **Intermountain Health** — Software Engineer (closes 2026-12-28): JD excludes candidates who reside or plan to reside in CA (and 12 other states); he lives in Mountain View, CA: his decision · workday · [posting](https://imh.wd108.myworkdayjobs.com/IntermountainCareers/job/Lake-Park-Building/Software-Engineer_R192623)
 - **Mercor** — Member of Technical Staff, Enterprise Evals Platform: Mercor allows one engineering application per 6 months; he applied 2026-12-21: hold for his call · ashby · [posting](https://jobs.ashbyhq.com/mercor/505df33d-4051-41b7-baa1-82723f3c1229)
-- **Solace** — Associate Software Engineer (College Grad 2027) (closes 2026-12-31): Needs his video link (<1 min) and two answers in his own words; rest filled · Chrome tab "Associate Software Engineer (College Grad 2027) @ Solace" · ashby · [posting](https://jobs.ashbyhq.com/Solace/db008474-d93e-41a7-939e-8d5825eb0d0f)
+- **Solace** — Associate Software Engineer (College Grad 2027) (closes 2026-12-31): Needs his video link (<1 min) and two answers in his own words; rest filled · ashby · [posting](https://jobs.ashbyhq.com/Solace/db008474-d93e-41a7-939e-8d5825eb0d0f)
 - **Hudson River Trading** — Software Engineer (C++ or Python) – 2027 Grads (closes 2026-12-31): LIMIT: "We do not allow multiple applications", 0 used this cycle (2026 internship application rejected 2025-11-14): needs his OK · greenhouse · [posting](https://www.hudsonrivertrading.com/careers/job/?gh_jid=8052122)
 
-## Sign in first (10)
+## Sign in first (9)
 
 Open the posting in Chrome, sign in or create the account, leave the tab open, and tell Claude.
 
@@ -26,7 +26,6 @@ Open the posting in Chrome, sign in or create the account, leave the tab open, a
 - **Apple** — Software Engineer (Forward Deployed Engineer), IS&T - SAP Cloud Platform: Apple Account sign-in · other · [posting](https://jobs.apple.com/en-us/details/200700325/software-engineer-forward-deployed-engineer-is-t-sap-cloud-platform)
 - **Amazon/AWS** — System Development Engineer I, Central Infrastructure Analytics Team (CIAT): Amazon.jobs login page open in Chrome · other · [posting](https://www.amazon.jobs/en/jobs/10634707/system-development-engineer-i-central-infrastructure-analytics-team-ciat)
 - **Elliott Davis** — Associate Data Engineer: Workday demands an account (checked 2026-12-22) · workday · [posting](https://elliottdavis.wd5.myworkdayjobs.com/ED/job/Greenville-SC/Associate-Data-Engineer_R1237)
-- **Amazon/AWS** — Front-End Engineer – 2027 (US) (closes 2027-01-07): Amazon A to Z login page open in Chrome · Chrome tab "Log in | Amazon A to Z" · other · [posting](https://www.amazon.jobs/en/jobs/10610793/front-end-engineer-2027-us)
 
 ## Ready to apply (4)
 
@@ -53,6 +52,7 @@ Open the posting in Chrome, sign in or create the account, leave the tab open, a
 - **Infinity Loop** — Junior Product Engineer (closes 2027-01-16): Handshake: Applied on December 27, 2026
 - **Nectar Social** — Member of Technical Staff, Early Career (Summer 2027) (closes 2027-02-28): Ashby: Your application was successfully submitted
 
-## Skipped (1)
+## Skipped (2)
 
 - **Cognizant** — Full Stack Software Developer: posting gone: Cognizant page returns 404
+- **Amazon/AWS** — Front-End Engineer – 2027 (US) (closes 2027-01-07): He chose to skip it, 2026-12-27
