@@ -1,11 +1,11 @@
 export const meta = {
   name: 'read-jobs',
-  description: 'Agents read job postings and save facts with quotes, or sort doubtful titles',
-  whenToUse: 'After python3 -m jobsearch export. args = { approval, repo, kind: "jobs" | "titles", batches: [id, ...], model?, data?, prompt? }',
+  description: 'Agents read job postings and save facts with quotes, or sort doubtful titles or locations',
+  whenToUse: 'After python3 -m jobsearch export. args = { approval, repo, kind: "jobs" | "titles" | "places", batches: [id, ...], model?, data?, prompt? }',
   phases: [{ title: 'Read', detail: 'one batch per agent' }],
 }
-if (!args || !args.repo || !args.approval || !['jobs', 'titles'].includes(args.kind) || !Array.isArray(args.batches)) {
-  throw new Error('args: { approval, repo, kind: "jobs" | "titles", batches: [id, ...], model?, data?, prompt? }')
+if (!args || !args.repo || !args.approval || !['jobs', 'titles', 'places'].includes(args.kind) || !Array.isArray(args.batches)) {
+  throw new Error('args: { approval, repo, kind: "jobs" | "titles" | "places", batches: [id, ...], model?, data?, prompt? }')
 }
 const SCHEMA = { type: 'object', properties: { answered: { type: 'number' } }, required: ['answered'] }
 phase('Read')

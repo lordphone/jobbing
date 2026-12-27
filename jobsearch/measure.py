@@ -6,10 +6,10 @@ import math
 import random
 import statistics
 
-from . import sources
+from . import places, sources
 from .db import later, now
-from .decide import decide
-from .listing import areas, public_lists
+from .decide import LISTED, decide
+from .listing import public_lists
 from .reading import facts_of
 
 Measure = collections.namedtuple('Measure', 'name state value target n note')
@@ -54,7 +54,7 @@ def newest_labels(store, source):
 
 def verdict_now(store, key, prefs):
     j = store.one('SELECT * FROM jobs WHERE key = ?', key)
-    return decide(j, facts_of(store, key), prefs) if j else ('missing', 'never collected', 'none')
+    return decide(j, facts_of(store, key), prefs, places.in_range(store, j['loc'])) if j else ('missing', 'never collected', 'none')
 
 
 def against_labels(store, prefs, source):
@@ -64,7 +64,7 @@ def against_labels(store, prefs, source):
     for key, good in newest_labels(store, source).items():
         verdict, _, basis = verdict_now(store, key, prefs)
         if basis in ('facts', 'title', 'place') or verdict == 'missing':
-            out[good, verdict == 'yes'] += 1
+            out[good, verdict in LISTED] += 1
         else:
             out['unread'] += 1
     return out
@@ -92,7 +92,9 @@ def health(store, prefs):
     out.append(share('Tier 1-3 boards read in full, last 2 days', b['k'] or 0, b['n'], 0.95))
     d = store.one('SELECT COUNT(*) n, COUNT(desc_hash) k FROM jobs WHERE closed IS NULL AND title_ok = 1')
     out.append(share('Open jobs with a description', d['k'], d['n'], 1.0, 'see `undescribed` for the rest' if d['k'] < d['n'] else ''))
-    a = store.one("SELECT SUM(accepted) k, SUM(accepted + refused + missing) n FROM batches WHERE kind != 'titles' AND done > ?", later(-24 * 30))
+    w = [places.known(store, j['loc']) for j in store.all("SELECT j.loc FROM jobs j JOIN decisions d ON d.job_key = j.key WHERE j.closed IS NULL AND d.verdict IN ('yes', 'stretch')")]
+    out.append(share('Listed jobs whose location an agent sorted', sum(x is not None for x in w), len(w), 0.99))
+    a = store.one("SELECT SUM(accepted) k, SUM(accepted + refused + missing) n FROM batches WHERE kind IN ('jobs', 'second') AND done > ?", later(-24 * 30))
     out.append(share('Agent answers accepted, last 30 days', a['k'] or 0, a['n'] or 0, 0.97))
     same = total = 0
     for r in store.all("SELECT DISTINCT job_key FROM facts WHERE role = 'second'"):
@@ -141,8 +143,8 @@ def sheet(store, prefs, n=20, rng=None):
     rng = rng or random.Random()
     done = set(newest_labels(store, 'him'))
     rows = [r for r in store.all("SELECT j.*, d.verdict FROM jobs j JOIN decisions d ON d.job_key = j.key WHERE d.basis = 'facts' AND j.closed IS NULL")
-            if r['key'] not in done and areas(r['loc'])]
-    yes, no = [r for r in rows if r['verdict'] == 'yes'], [r for r in rows if r['verdict'] != 'yes']
+            if r['key'] not in done and places.areas(store, r['loc'])]
+    yes, no = [r for r in rows if r['verdict'] in LISTED], [r for r in rows if r['verdict'] not in LISTED]
     picked = rng.sample(yes, min(len(yes), n - n // 2)) + rng.sample(no, min(len(no), n // 2))
     rng.shuffle(picked)  # and the sheet doesn't say which is which
     return picked
@@ -184,6 +186,20 @@ def report(store, run_id=None):
             lines.append(f'  {head}: {e["subject"]} {e["data"]}')
     odd = [e for e in store.all("SELECT * FROM events WHERE run_id = ? AND kind = 'board.read'", r['id']) if json.loads(e['data'])['outcome'] == 'suspicious']
     lines += [f'  Suspicious board: {e["subject"]}: {json.loads(e["data"])["note"]}' for e in odd]
+    return '\n'.join(lines)
+
+
+def summary(store):
+    """Everything since the last time the boards were read, added up: what the skill tells him."""
+    first = store.one("SELECT MAX(id) id FROM runs WHERE command = 'collect'")['id'] or 0
+    runs, total = store.all('SELECT * FROM runs WHERE id >= ? ORDER BY id', first), collections.Counter()
+    for r in runs:
+        total.update({k: v for k, v in json.loads(r['stats']).items() if isinstance(v, (int, float)) and not k.startswith(('listed', 'open jobs:'))})
+    lines = [f'Since {runs[0]["started"]}: ' + ', '.join(f'{r["command"]}{"" if r["outcome"] == "ok" else " " + r["outcome"].upper()}' for r in runs)] if runs else ['no runs yet']
+    lines += [f'  {k}: {v:,}' for k, v in sorted(total.items()) if v]
+    last = store.one("SELECT stats FROM runs WHERE id >= ? AND command = 'publish' AND outcome = 'ok' ORDER BY id DESC LIMIT 1", first)
+    lines += [f'  {k}: {v:,}' for k, v in json.loads(last['stats']).items() if k.startswith('listed')] if last else ['  THE LIST WAS NOT UPDATED']
+    lines += [f'  board not read in 2 days: tier {b["tier"]} {b["company"]}: {b["last_outcome"]}, {b["last_note"]}' for b in needs_him(store)]
     return '\n'.join(lines)
 
 

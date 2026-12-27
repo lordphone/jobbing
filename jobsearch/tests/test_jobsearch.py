@@ -8,7 +8,7 @@ import time
 import unittest
 from unittest import mock
 
-from jobsearch import collect as C, db, decide as D, listing as L, measure as M, reading as R, sources, titles
+from jobsearch import collect as C, db, decide as D, listing as L, measure as M, places as P, reading as R, sources, titles
 from jobsearch.sources import Board
 
 PREFS = {**D.DEFAULTS, 'show_areas': ['New York', 'Remote']}
@@ -38,8 +38,14 @@ class Case(unittest.TestCase):
         p = mock.patch('jobsearch.paths.VAR', self.dir)
         p.start()
         self.addCleanup(p.stop)
+        self.judge_by('rules')
         self.s = db.Store(os.path.join(self.dir, 'jobs.db'))
         self.addCleanup(self.s.close)
+
+    def judge_by(self, way):
+        p = mock.patch('jobsearch.paths.settings', lambda: {'judging': way, 'since': '', 'undated_since': ''})
+        p.start()
+        self.addCleanup(p.stop)
 
     def read(self, outcome, jobs, hours_ago=0, board=BOARD):
         """One run that reads one board, as if it happened hours_ago."""
@@ -744,6 +750,161 @@ class Queue(unittest.TestCase):
         self.assertEqual(sources.classify(sources.boardread.Failed('HTTP 429')), 'throttled')
         self.assertEqual(sources.classify(sources.boardread.Failed('no such board')), 'missing')
         self.assertEqual(sources.classify(sources.boardread.Failed('timed out')), 'failed')
+
+
+FIT = {**PREFS, 'judging': 'fit', 'since': '2026-12-18', 'undated_since': '2026-12-26'}
+
+
+class Judging(Case):
+    """The agent's own judgment, beside the fixed rules."""
+    JOB = {'title_ok': 1, 'loc': 'New York, NY', 'old_verdict': None, 'old_why': None}
+
+    def setUp(self):
+        super().setUp()
+        self.judge_by('fit')
+
+    def test_judgment_decides_except_for_three_hard_rules(self):
+        for f, verdict in ((facts(fit='good', fit_why='x', min_years=5, internship=True), 'yes'), (facts(fit='stretch', fit_why='x', class_years=[2026]), 'stretch'),
+                           (facts(fit='no', fit_why='x', new_grad=True), 'no'), (facts(fit='good', fit_why='x', citizenship='required'), 'no'),
+                           (facts(fit='good', fit_why='x', clearance='required'), 'no'), (facts(fit='good', fit_why='x', phd_only=True), 'no'),
+                           (facts(fit='good', fit_why='x', clearance='preferred'), 'yes'), (facts(min_years=5), 'no')):
+            self.assertEqual(D.decide(self.JOB, f, FIT)[0], verdict, f)
+
+    def test_switching_back_needs_no_new_reading(self):
+        f = facts(fit='stretch', fit_why='Asks 3 years', min_years=3)
+        self.assertEqual((D.decide(self.JOB, f, FIT)[0], D.decide(self.JOB, f, PREFS)[0]), ('stretch', 'no'))
+
+    def test_an_answer_without_a_judgment_is_refused(self):
+        self.assertIn('fit', R.problem(facts(), TEXT, judged=True))
+        self.assertIn('fit_why', R.problem(facts(fit='good', fit_why=' '), TEXT, judged=True))
+        self.assertEqual(R.problem(facts(fit='good', fit_why='Open to new grads'), TEXT, judged=True), '')
+
+    def test_internships_are_sorted_by_the_work(self):
+        for title, cut in (('Software Engineer Intern, Summer 2027', 'pass'), ('Software Engineering Co-op', 'pass'), ('Marketing Intern', 'unsure'), ('AI Engineer, Master’s/PhD New Grad (2027)', 'pass'),
+                           ('Senior Manager, Intern Programs', 'drop'), ('2027 Summer Internship Program', 'unsure'), ('Software Engineer, New Grad 2026', 'pass'),
+                           ('PhD Research Intern', 'drop'), ('Senior Software Engineer', 'drop'), ('Mechanical Engineering Intern', 'unsure'), ('Data Science Intern', 'unsure')):
+            self.assertEqual(titles.first_cut(title, students=True)[0], cut, (title, titles.first_cut(title, students=True)))
+            if 'Intern' in title or 'Co-op' in title or 'PhD' in title:
+                self.assertEqual(titles.first_cut(title)[0], 'drop', title)
+
+    def test_list_has_its_sections_and_both_answers(self):
+        self.read('full', [posting(n, text=TEXT) for n in (1, 2, 3)] + [posting(4, loc='', text=TEXT)])
+        with self.s.run('import'):
+            P.save(self.s, 'New York, NY', {'where': 'in', 'areas': ['New York']}, 'x', db.now())
+            for n, fit in ((1, 'good'), (2, 'stretch'), (3, 'no'), (4, 'good')):
+                j = self.job(n)
+                self.s.do('INSERT INTO facts (job_key, sig, desc_hash, reader, prompt, at, data) VALUES (?, ?, ?, ?, 4, ?, ?)', j['key'], j['sig'], j['desc_hash'],
+                          'x', db.now(), json.dumps(facts(fit=fit, fit_why=f'why {n}', min_years=4)))
+        tracker, out = os.path.join(self.dir, 't.md'), os.path.join(self.dir, 'LIST.md')
+        open(tracker, 'w').close()
+        with self.s.run('publish'):
+            self.assertEqual(L.publish(self.s, FIT, out=out, tracker=tracker), 3)
+        text = open(out).read()
+        good, stretch, unknown = (text.index(h) for h in ('## Good fits (1)', '## Stretches (1)', '## Location unknown (1)'))
+        self.assertTrue(good < text.index('why 1') < stretch < text.index('why 2') < unknown < text.index('why 4'))
+        self.assertNotIn('why 3', text)
+        self.assertEqual({r['rules_verdict'] for r in self.s.all('SELECT * FROM decisions')}, {'no'})
+
+
+class Places(Case):
+    def sort(self, answers):
+        """One round of location sorting, as the workflow does it."""
+        with self.s.run('export'):
+            made = R.export_places(self.s, FIT)
+        for n in made:
+            items = json.load(open(os.path.join(R.folder('in'), f'{n}.json')))
+            json.dump([{'id': x['id'], **answers[x['location']]} for x in items if x['location'] in answers], open(os.path.join(R.folder('out'), f'{n}.json'), 'w'))
+        with self.s.run('import'):
+            R.import_batches(self.s, 'x')
+            C.reconsider(self.s, FIT)
+        return made
+
+    def test_agent_answer_beats_the_patterns(self):
+        self.assertTrue(P.areas(self.s, 'Guatemala (Virtual)'))
+        P.save(self.s, 'Guatemala (Virtual)', {'where': 'out', 'areas': []}, 'x', db.now())
+        self.assertEqual((P.areas(self.s, 'Guatemala  (Virtual)'), P.in_range(self.s, 'Guatemala (Virtual)')), ((), False))
+
+    def test_a_job_that_looked_abroad_comes_back(self):
+        self.read('full', [posting(1, loc='London, ON; Toronto House, India St', text=TEXT), posting(2, loc='Pune, India', text=TEXT), posting(3, loc='Boise, ID')])
+        self.assertIsNone(self.job(2))
+        first = self.s.one('SELECT MIN(first_seen) FROM dropped')[0]
+        self.sort({'London, ON; Toronto House, India St': {'where': 'in', 'areas': ['Toronto']}, 'Pune, India': {'where': 'out', 'areas': []}, 'Boise, ID': {'where': 'in', 'areas': []}})
+        self.assertEqual((self.job(1)['first_seen'], bool(self.job(1)['desc_hash'])), (first, True))
+        self.assertIsNone(self.job(2))
+        self.assertEqual(self.sort({}), [], 'each text is asked about once')
+
+    def test_only_recent_titles_that_may_fit_are_asked_about(self):
+        self.read('full', [posting(1, title='Nurse', loc='Pune, India'), {**posting(2, loc='Oslo, Norway'), 'date': '2026-11-01'}, {**posting(3, loc='Berlin, Germany'), 'date': ''}])
+        self.assertLessEqual(set(R.waiting_places(self.s, {**FIT, 'undated_since': '2999-01-01'})), set())
+
+    def test_wrong_answers_are_refused(self):
+        for a, ok in (({'where': 'in', 'areas': ['Remote']}, True), ({'where': 'here', 'areas': []}, False), ({'where': 'in', 'areas': ['Texas']}, False),
+                      ({'where': 'out', 'areas': ['Remote']}, False), ({'where': 'in'}, False)):
+            self.assertEqual(not P.problem(a), ok, a)
+
+    def test_a_vague_place_is_found_in_the_posting(self):
+        self.judge_by('fit')
+        text = TEXT + ' This role is based in Austin, TX.'
+        self.read('full', [posting(1, loc='2 Locations', text=text)])
+        self.assertIn('place', R.problem(facts(fit='good', fit_why='x'), text, True, True))
+        self.assertIn('place', R.problem(facts(fit='good', fit_why='x', place='Chicago, IL'), text, True, True))
+        P.save(self.s, '2 Locations', {'where': 'unknown', 'areas': []}, 'x', db.now())
+        with self.s.run('export'):
+            [n] = R.export_jobs(self.s, R.waiting(self.s, prefs=FIT))
+        [item] = json.load(open(os.path.join(R.folder('in'), f'{n}.json')))
+        self.assertTrue(item['location_unknown'])
+        json.dump([{'id': item['id'], **facts(fit='good', fit_why='x', place='Austin, TX')}], open(os.path.join(R.folder('out'), f'{n}.json'), 'w'))
+        self.assertEqual(R.check_file(n), [])
+        with self.s.run('import'):
+            R.import_batches(self.s, 'x')
+            L.redecide(self.s, FIT)
+        self.assertEqual(self.job(1)['loc'], 'Austin, TX')
+        self.assertEqual(R.waiting_places(self.s, FIT), ['Austin, TX'], 'the new place is sorted like any other')
+        self.read('full', [posting(1, loc='2 Locations', text=text)])
+        self.assertEqual(self.job(1)['loc'], 'Austin, TX', 'the board repeating itself does not undo it')
+
+
+class TwoTexts(Case):
+    """A board's list and the job's own page word one posting differently. That is not an edit."""
+    PAGE = 'Skip to main content. Software Engineer. Apply now. ' + TEXT + ' Pay: $100,000. 401k. Bachelor degree required.' + ' Benefits and perks for all. ' * 20
+    LONG = TEXT + ' Our team ships every week and learns together. ' * 20
+
+    def save(self, text, source):
+        with self.s.run('describe'):
+            C.save_description(self.s, key(1), text, source)
+        return R.body(self.s, self.job(1))
+
+    def setUp(self):
+        super().setUp()
+        self.read('full', [posting(1, text=self.LONG)])
+        self.s.do("UPDATE jobs SET old_verdict = 'yes'")
+
+    def test_the_other_source_is_not_an_edit(self):
+        for text, source in ((self.PAGE, 'page'), (self.LONG, 'list'), (self.PAGE, 'page')):
+            self.assertEqual(self.save(text, source), self.LONG)
+        self.assertEqual((self.events('job.edited'), self.job(1)['old_verdict']), ([], 'yes'))
+
+    def test_a_real_edit_on_either_source_counts(self):
+        self.save(self.PAGE, 'page')
+        new = self.PAGE.replace('1+ years', '6+ years')
+        self.assertEqual(self.save(new, 'page'), new)
+        self.assertEqual((len(self.events('job.edited')), self.job(1)['old_verdict']), (1, None))
+
+    def test_a_summary_never_replaces_the_posting(self):
+        self.save(self.PAGE, 'page')
+        self.assertEqual(self.save('We need 1+ years of experience. We build payment software for shops and banks all over the world.', 'page'), self.LONG)
+        self.assertEqual((self.job(1)['old_verdict'], len(self.events('description.shorter'))), ('yes', 1))
+
+    def test_a_first_short_text_gives_way_to_the_full_one(self):
+        self.read('full', [posting(2, text=TEXT[:200])])
+        with self.s.run('describe'):
+            C.save_description(self.s, key(2), self.LONG, 'page')
+        self.assertEqual(R.body(self.s, self.job(2)), self.LONG)
+
+    def test_other_jobs_under_a_posting_do_not_change_it(self):
+        self.save(self.PAGE + ' Related Jobs Software Engineer, 2+ years of experience required.', 'page')
+        self.save(self.PAGE + ' Related Jobs Data Engineer, 5+ years of experience required.', 'page')
+        self.assertEqual(self.events('job.edited'), [])
 
 
 if __name__ == '__main__':

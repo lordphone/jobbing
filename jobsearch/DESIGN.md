@@ -5,8 +5,10 @@ It is built beside the old search (`.agents/skills/new-grad-timeline`, `full-sea
 
 ## Principles
 
-1. **Reading is separate from deciding.** An agent reads a description once and saves facts with quotes. Preferences
-   (`inventory/job-rules.md`) turn facts into a list. Changing a preference costs no agents.
+1. **Two ways of judging, one reading.** An agent reads a description once, saves facts with quotes, and says whether he could
+   realistically get the job. `judging` in `settings.json` picks what decides: `fit` (the agent's answer, except that a required
+   clearance, citizenship or PhD always rules a job out) or `rules` (the fixed rules in `inventory/job-rules.md` applied to the same facts).
+   Every job keeps both answers, so switching costs no agents. A changed `fit` prompt applies only to postings read after it.
 2. **A failure never changes what is known.** Not reading something is recorded as not reading it: never as "closed" or "no".
 3. **Nothing is rejected silently.** Every verdict has a reason, and dropped titles are sampled so misses can be counted.
 4. **History is only added to.** The `events` table refuses updates and deletes.
@@ -17,10 +19,14 @@ It is built beside the old search (`.agents/skills/new-grad-timeline`, `full-sea
 | Step | Command | Who | Uses Claude |
 |---|---|---|---|
 | Read boards, drop the plainly irrelevant | `collect` | script | no |
-| Fetch descriptions | `describe` | script | no |
-| Sort doubtful titles, read descriptions | `export`, workflow `read-jobs.js`, `import` | agents | yes |
+| Sort locations, then doubtful titles | `export places` / `titles`, workflow `read-jobs.js`, `import` | agents | yes |
+| Fetch descriptions, reopen listed jobs | `describe` | script | no |
+| Read and judge postings | `export jobs`, workflow, `import` | agents | yes |
 | Decide and write the list | `publish` | script | no |
-| Report and measure | `report`, `health`, `why <url>` | script | no |
+| Report and measure | `summary`, `report`, `health`, `why <url>` | script | no |
+
+The skill `.agents/skills/job-search` runs all of it. Agents read postings from `since` in `settings.json` onward, in his areas or with
+an unclear location.
 
 ## Data (`jobsearch/var/jobs.db`, SQLite, not in git; a dated copy is kept for the last 7 days with a run)
 
@@ -33,13 +39,16 @@ It is built beside the old search (`.agents/skills/new-grad-timeline`, `full-sea
 | `descriptions` | full text, stored once per distinct text; kept so a better model can read it again |
 | `facts` | what a reader found, with quotes, reader and prompt version; never overwritten |
 | `titles` | verdict per distinct doubtful title |
+| `places` | where each distinct location text is: in, out or unknown, and which areas. Until an agent has sorted a text, the script's patterns stand in |
+| `dropped` | postings the title or place rules turned away; one comes back when a new filter or an agent's answer lets it through |
 | `labels` | his own judgment of a posting: the answer key |
-| `decisions` | the current decision per job, so each change can be recorded |
+| `decisions` | the current decision per job, and what the fixed rules would say |
 
 ## When something fails
 
 | What | Response |
 |---|---|
+| A posting's page words it differently from the board's list | each source is compared only with what it said before; a much shorter text never replaces the full one |
 | Posting edited while an agent reads it | the answer is refused and the new text is read |
 | Page or board doesn't load | second, slower try at the end of the run; then wait 1 h, 4 h, 12 h, 24 h. Known jobs stay, with the date last seen |
 | A shared job system throttles | a circuit breaker stops that system for this run; other systems go on |

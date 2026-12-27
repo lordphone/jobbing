@@ -1,12 +1,11 @@
 """Turn facts into decisions, record every decision that changes, and write the list."""
 import csv
 import datetime as dt
-import functools
 import json
 import os
 import re
 
-from . import paths, sources, titles
+from . import paths, places, sources, titles
 from .db import later, now
 
 import common
@@ -18,11 +17,6 @@ MAX_LOSS, MIN_LOSS = 0.2, 20  # publishing stops when more than this share, and 
 
 class Held(Exception):
     """The new list looks wrong; the old one stays."""
-
-
-@functools.lru_cache(100_000)
-def areas(loc):
-    return tuple(common.areas_of(loc))
 
 
 class Applications:
@@ -77,30 +71,33 @@ def plain(title):
 
 def redecide(store, prefs):
     """Decide every open job again. Free, so it runs whenever facts or preferences change."""
-    from .decide import decide
+    from .decide import by_rules, decide
     facts = {r['job_key']: json.loads(r['data']) for r in store.all(
         "SELECT f.job_key, f.data FROM facts f JOIN jobs j ON j.key = f.job_key AND j.sig = f.sig WHERE f.role = 'main' ORDER BY f.id")}
     before = {r['job_key']: r for r in store.all('SELECT * FROM decisions')}
     with store.tx():
         for j in store.all('SELECT * FROM jobs WHERE closed IS NULL'):
-            verdict, why, basis = decide(j, facts.get(j['key']), prefs)
+            f = facts.get(j['key'])
+            verdict, why, basis = decide(j, f, prefs, places.in_range(store, j['loc']))
+            rules = by_rules(f, prefs)[:2] if f else (None, None)
             store.count(f'open jobs: {verdict}')
             old = before.get(j['key'])
-            if old and (old['verdict'], old['why'], old['basis']) == (verdict, why, basis):
+            if old and (old['verdict'], old['why'], old['basis'], old['rules_verdict'], old['rules_why']) == (verdict, why, basis, *rules):
                 continue
             if old and old['verdict'] != verdict:
                 store.count(f'decisions changed: {old["verdict"]} to {verdict}')
             if not old or old['verdict'] != verdict:
                 store.event('job.decided', j['key'], was=old['verdict'] if old else None, verdict=verdict, why=why, basis=basis)
-            store.do('INSERT OR REPLACE INTO decisions (job_key, verdict, why, basis, at) VALUES (?, ?, ?, ?, ?)', j['key'], verdict, why, basis, now())
+            store.do('INSERT OR REPLACE INTO decisions (job_key, verdict, why, basis, at, rules_verdict, rules_why) VALUES (?, ?, ?, ?, ?, ?, ?)',
+                     j['key'], verdict, why, basis, now(), *rules)
 
 
 def listed(store, prefs, applied, any_area=False):
-    rows = store.all('''SELECT j.*, d.why, d.basis FROM jobs j JOIN decisions d ON d.job_key = j.key
-                        WHERE j.closed IS NULL AND d.verdict = 'yes' ''')
+    rows = store.all('''SELECT j.*, d.verdict, d.why, d.basis FROM jobs j JOIN decisions d ON d.job_key = j.key
+                        WHERE j.closed IS NULL AND d.verdict IN ('yes', 'stretch') ''')
     out = []
     for r in rows:
-        if not any_area and not areas(r['loc']):
+        if not any_area and not places.areas(store, r['loc']) and not places.unknown(store, r['loc']):
             continue
         done = applied.status(r)
         if done:
@@ -112,11 +109,12 @@ def listed(store, prefs, applied, any_area=False):
     return sorted(out, key=lambda r: r['tier'])
 
 
-def status_line(store):
+def status_line(store, prefs):
+    from .reading import waiting
     n = store.one("""SELECT COUNT(*) total, SUM(last_full > ?) complete, SUM(last_outcome = 'blocked') blocked FROM boards WHERE active = 1""", later(-48))
-    unread = store.one("SELECT COUNT(*) n FROM decisions d JOIN jobs j ON j.key = d.job_key WHERE d.verdict = 'unread' AND j.closed IS NULL")['n']
+    unread = len(waiting(store, prefs=prefs))
     failing = [r['company'] for r in store.all('SELECT company FROM boards WHERE active = 1 AND tier = 1 AND fails >= 2 ORDER BY company')]
-    return (f'{n["complete"] or 0:,} of {n["total"]:,} boards read in full in the last 2 days, {n["blocked"] or 0} refuse scripts. {unread:,} open jobs not read yet.'
+    return (f'{n["complete"] or 0:,} of {n["total"]:,} boards read in full in the last 2 days, {n["blocked"] or 0} refuse scripts. {unread:,} recent jobs not read yet.'
             + (f' **Tier 1 boards failing: {", ".join(failing)}.**' if failing else ''))
 
 
@@ -131,17 +129,30 @@ def day(v):
     return ('≤ ' if v.startswith('on or') else '') + f'{d:%b} {d.day}'
 
 
-def row(store, r, new):
-    from .reading import facts_of
-    f = facts_of(store, r['key']) or {}
-    notes = []
+def section(store, r, f):
+    """Which part of the list a job belongs in. A job whose place nobody could find is never mixed with the ones in his areas."""
+    if places.unknown(store, r['loc']):
+        return 'unknown'
+    if r['verdict'] == 'stretch':
+        return 'stretch'
+    return 'good' if 'fit' in f else 'earlier'
+
+
+SECTIONS = (('good', 'Good fits', 'An agent read the posting and judged it realistic.'),
+            ('stretch', 'Stretches', 'Worth a shot, but something does not match.'),
+            ('unknown', 'Location unknown', 'Good fits and stretches whose posting never says where the job is.'),
+            ('earlier', 'From the earlier search', 'Judged by the earlier, fixed rules and still open.'))
+
+
+def row(store, r, new, f, why=False):
+    notes = ['internship'] * bool(f.get('internship'))
     if f.get('sponsorship', 'no' if r['no_sponsor'] else '') == 'no':
         notes.append('no sponsorship')
     if r['last_seen'] < later(-24 * STALE_DAYS):
         notes.append(f'last seen {day(r["last_seen"][:10])}')
     return (f'| {day(r["posted"])} | {day(r["first_seen"][:10])}{" **new**" if new else ""} | {cell(r["company"])} | '
             f'[{cell(r["title"])}]({r["url"]}){" (" + ", ".join(notes) + ")" if notes else ""} | {r["tier"]} | {cell(r["loc"])} | '
-            f'{day(f.get("deadline") or r["ends"])} |')
+            f'{day(f.get("deadline") or r["ends"])} |' + (f' {cell(f.get("fit_why") or r["why"])} |' if why else ''))
 
 
 def publish(store, prefs, out=OUT, tracker=None, force=False):
@@ -165,12 +176,23 @@ def publish(store, prefs, out=OUT, tracker=None, force=False):
         store.event('list.held', 'list', lost=len(lost), of=len(before))
         raise Held(f'{len(lost)} of {len(before)} listed jobs would vanish though they are still open. The old list stays. '
                    'See `report` for what changed; `publish --force` publishes anyway.')
-    lines = [f'# Open and not applied to, {dt.date.today()}', '', status_line(store), '',
-             f'{len(rows)} jobs in {", ".join(prefs["show_areas"])}, by tier and then newest posted.' + (f' {len(new)} new since the last list.' if last else ''), '',
-             '| Posted | Discovered | Company | Role | Tier | Location | Deadline |', '|---|---|---|---|---|---|---|']
-    lines += [row(store, r, r['key'] in new) for r in rows]
+    from .reading import facts_of
+    parts, judged = {}, prefs['judging'] == 'fit'
+    for r in rows:
+        f = facts_of(store, r['key']) or {}
+        f = f if judged else {k: v for k, v in f.items() if k != 'fit'}
+        name = section(store, r, f)
+        parts.setdefault(name, []).append(row(store, r, r['key'] in new, f, judged and name != 'earlier'))
+    lines = [f'# Open and not applied to, {dt.date.today()}', '', status_line(store, prefs), '',
+             f'{len(rows)} jobs in {", ".join(prefs["show_areas"])}, by tier and then newest posted.' + (f' {len(new)} new since the last list.' if last else ''), '']
+    for name, head, what in SECTIONS:
+        if name in parts:
+            why = judged and name != 'earlier'
+            lines += [f'## {head} ({len(parts[name])})', '', what, '', '| Posted | Discovered | Company | Role | Tier | Location | Deadline |' + ' Why |' * why,
+                      '|---|---|---|---|---|---|---|' + '---|' * why, *parts[name], '']
+        store.stats[f'listed: {head.lower()}'] = len(parts.get(name, []))
     with open(out + '.tmp', 'w') as f:
-        f.write('\n'.join(lines) + '\n')
+        f.write('\n'.join(lines).rstrip() + '\n')
     os.replace(out + '.tmp', out)
     store.do('INSERT INTO published (run_id, at, keys) VALUES (?, ?, ?)', store.run_id, now(), json.dumps(keys))
     store.event('list.published', 'list', jobs=len(keys), new=len(new), lost=len(lost))

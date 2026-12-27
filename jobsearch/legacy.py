@@ -47,7 +47,7 @@ def bring_over(store, boards, data=None):
             store.count('jobs brought over')
             text = (sources.old.load(sources.old.tcache(old_key), None) or {}).get('text') or ''
             if len(text) >= 80:
-                save_description(store, key, text)
+                save_description(store, key, text, 'legacy')
                 store.count('descriptions brought over')
         for key, status in Applications().keys.items():
             if status not in ('draft', 'skipped') and store.one('SELECT 1 FROM jobs WHERE key = ?', key):

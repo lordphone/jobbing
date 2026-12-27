@@ -4,9 +4,12 @@ import json
 import random
 import sys
 
-from . import collect, legacy, listing, measure, reading, sources, titles
+from . import collect, legacy, listing, measure, paths, places, reading, sources, titles
 from .db import Busy, Store
 from .decide import preferences
+
+
+TOKENS = 4200  # what reading one posting cost on average in the December 25 trial
 
 
 def tiers(s):
@@ -43,9 +46,10 @@ def parser():
     dd.add_argument('--seconds', type=int, default=10800)
     dd.add_argument('--limit', type=int)
     e = add('export', 'write batches for agents')
-    e.add_argument('kind', choices=('titles', 'jobs', 'second'))
+    e.add_argument('kind', choices=('places', 'titles', 'jobs', 'second'))
     e.add_argument('--limit', type=int, required=True, help='most items to hand out; there is no default because agents cost money')
     e.add_argument('--catch-up', action='store_true', help='include jobs only the old search judged')
+    e.add_argument('--everything', action='store_true', help='ignore the first day in settings.json and his areas')
     e.add_argument('--applied', action='store_true', help='read the jobs he applied to, to test the readers')
     i = add('import', 'check and store what agents returned')
     i.add_argument('--reader', required=True, help='the model that read them')
@@ -53,6 +57,7 @@ def parser():
     pb.add_argument('--force', action='store_true')
     r = add('report', 'what a run did')
     r.add_argument('run', nargs='?', type=int)
+    add('summary', 'what happened since the boards were last read, added up')
     add('health', 'is it working? exits 1 when a measure fails')
     add('queue', 'what is waiting for agents, and boards that need a browser')
     w = add('why', 'the full history of one posting')
@@ -81,6 +86,7 @@ def run(store, a):
     """Commands that change something: recorded, one at a time."""
     if a.command == 'collect':
         collect.collect(store, sources.boards(), tiers=a.tier, only=set(a.only.split('|')) if a.only else None, force=a.force, seconds=a.seconds)
+        collect.reconsider(store, preferences())
     elif a.command == 'seen':
         with open(a.file) as f:
             collect.seen(store, sources.boards(), a.spec, json.load(f), a.full)
@@ -96,8 +102,11 @@ def run(store, a):
     elif a.command == 'describe-dropped':
         collect.describe_dropped(store, a.since, seconds=a.seconds, limit=a.limit)
     elif a.command == 'export':
-        if a.kind == 'titles':
-            made = reading.export_titles(store, a.limit)
+        prefs = None if a.everything else preferences()
+        if a.kind == 'places':
+            made = reading.export_places(store, preferences(), a.limit)
+        elif a.kind == 'titles':
+            made = reading.export_titles(store, a.limit, prefs)
         elif a.kind == 'second':
             rows = store.all("SELECT * FROM jobs j WHERE closed IS NULL AND EXISTS (SELECT 1 FROM facts f WHERE f.job_key = j.key AND f.sig = j.sig "
                              "AND f.role = 'main') AND NOT EXISTS (SELECT 1 FROM facts f WHERE f.job_key = j.key AND f.role = 'second')")
@@ -106,10 +115,13 @@ def run(store, a):
             made = reading.export_jobs(store, store.all("SELECT * FROM jobs WHERE desc_hash IS NOT NULL AND key IN (SELECT job_key FROM labels WHERE source = 'applied') "
                                                         "AND key NOT IN (SELECT job_key FROM facts)"), limit=a.limit)
         else:
-            made = reading.export_jobs(store, reading.waiting(store, a.catch_up), limit=a.limit)
-        print('batches:', made)
+            made = reading.export_jobs(store, reading.waiting(store, a.catch_up, prefs), limit=a.limit)
+        kind = 'jobs' if a.kind == 'second' else a.kind
+        name = kind if kind == 'places' or not reading.judging() else f'{kind}-fit'
+        print('workflow args:', json.dumps({'kind': kind, 'batches': made, 'prompt': f'{paths.REPO}/jobsearch/prompts/{name}.md'}))
     elif a.command == 'import':
         left = reading.import_batches(store, a.reader)
+        collect.reconsider(store, preferences())
         if left:
             print('not returned yet:', left)
     elif a.command == 'publish':
@@ -128,10 +140,12 @@ def show(store, a):
     """Commands that only look. Returns the exit code."""
     if a.command == 'report':
         print(measure.report(store, a.run))
+    elif a.command == 'summary':
+        print(measure.summary(store))
     elif a.command == 'why':
         print(measure.why(store, a.url))
     elif a.command == 'title':
-        print(*titles.first_cut(' '.join(a.words)), sep=': ')
+        print(*titles.first_cut(' '.join(a.words), students=reading.judging()), sep=': ')
     elif a.command == 'health':
         got = measure.health(store, preferences())
         for m in got:
@@ -153,11 +167,16 @@ def show(store, a):
         for r in measure.sheet(store, preferences(), a.n):
             print(f'- [{r["company"]}: {r["title"]}]({r["url"]}) {r["loc"]}')
     elif a.command == 'queue':
-        fresh, every = reading.waiting(store), reading.waiting(store, True)
-        for name, rows in (('never read', fresh), ('judged only by the old search', [r for r in every if r['old_verdict']])):
-            shown = [r for r in rows if listing.areas(r['loc'])]
-            print(f'{name}: {len(rows):,}; in his areas {len(shown):,}; and tier 1-3 {sum(r["tier"] <= 3 for r in shown):,}')
-        print(f'titles to sort: {len(reading.waiting_titles(store)):,}')
+        prefs = preferences()
+        todo = reading.waiting(store, prefs=prefs)
+        read = len({(r['company'], r['title'].lower(), r['desc_hash']) for r in todo})
+        where, names = len(reading.waiting_places(store, prefs)), len(reading.waiting_titles(store, prefs))
+        blank = sum(places.worth_reading(store, r['loc']) for r in store.db.execute(
+            f'SELECT loc FROM jobs WHERE closed IS NULL AND title_ok = 1 AND desc_hash IS NULL {reading.in_window(prefs)}', collect.window(prefs)))
+        print(f'waiting, posted since {prefs["since"]}:')
+        print(f'  locations to sort: {where:,}\n  titles to sort: {names:,}\n  descriptions to fetch: {blank:,}')
+        print(f'  postings to read: {read:,}, about {read * TOKENS / 1e6:.1f} million tokens')
+        print(f'older or outside his areas, not read unless he asks: {len(reading.waiting(store)) - len(todo):,}')
         for r in measure.needs_him(store):
             print(f'  needs a browser: tier {r["tier"]} {r["company"]} ({r["spec"]}): {r["last_outcome"]}, {r["last_note"]}')
         by = {}
@@ -171,7 +190,7 @@ def main(argv=None):
     a = parser().parse_args(argv)
     store = Store()
     try:
-        if a.command in ('report', 'why', 'title', 'health', 'sheet', 'queue', 'drops', 'check', 'undescribed'):
+        if a.command in ('report', 'summary', 'why', 'title', 'health', 'sheet', 'queue', 'drops', 'check', 'undescribed'):
             return show(store, a)
         with store.run(a.command, **{k: v for k, v in vars(a).items() if k != 'command' and v not in (None, False)}) as s:
             run(s, a)

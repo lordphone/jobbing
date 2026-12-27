@@ -1,6 +1,7 @@
 """Read job boards and save what they show. A failed read never changes a job."""
 import collections
 import concurrent.futures as cf
+import functools
 import hashlib
 import json
 import os
@@ -9,7 +10,8 @@ import re
 import threading
 import time
 
-from . import paths, sources, titles
+from . import paths, places, sources, titles
+from .decide import LISTED
 from .db import later, now, pack, unpack
 
 BACKOFF = (1, 4, 12, 24)        # hours to wait after 1, 2, 3, 4+ failures in a row
@@ -116,19 +118,39 @@ def better_place(have, new):
     return have if less else new
 
 
-def save_description(store, key, text):
-    """Always keep the newest text. The job is read again only when a line that matters changed."""
-    h, row = hashlib.sha256(text.encode()).hexdigest(), store.one('SELECT title, desc_hash, sig FROM jobs WHERE key = ?', key)
-    sig = signature(row['title'], text)
+RELATED = re.compile(r'\b(?:related|similar|recommended|other open) (?:jobs|positions|openings|roles)\b', re.I)
+SHORTER = 0.5  # a new text under this share of the one we have is a summary, not an edit
+
+
+def own_signature(title, text):
+    """The signature without the other jobs a page shows under this one: those come and go."""
+    cut = RELATED.search(text, len(text) // 2)
+    return signature(title, text[:cut.start()] if cut else text)
+
+
+def save_description(store, key, text, source):
+    """Keep the newest text, unless it only looks new. source is 'list' (sent with the board) or 'page' (the job's own page): the two
+    word one posting differently, so a change counts only against what the same source said before."""
+    row = store.one('SELECT title, desc_hash, sig, desc_sigs FROM jobs WHERE key = ?', key)
+    h, sig = hashlib.sha256(text.encode()).hexdigest(), signature(row['title'], text)
+    seen, own = json.loads(row['desc_sigs']), own_signature(row['title'], text)
+    before = unpack(store.one('SELECT body FROM descriptions WHERE hash = ?', row['desc_hash'])['body']) if row['desc_hash'] else ''
+    same = seen.get(source) in (None, own) and row['sig'] != sig  # nothing new from this source, and the text we have is the other one's
+    summary = len(text) < SHORTER * len(before)
+    store.do('UPDATE jobs SET desc_sigs = ?, desc_at = ?, desc_fails = 0, desc_next = NULL WHERE key = ?', json.dumps({**seen, source: own}), now(), key)
+    if before and (summary or same and len(before) >= 700):
+        if summary and not same:
+            store.event('description.shorter', key, had=len(before), got=len(text), source=source)
+            store.count('descriptions kept: the new one was only a summary')
+        return
     if h != row['desc_hash']:
         store.do('INSERT OR IGNORE INTO descriptions (hash, body, added) VALUES (?, ?, ?)', h, pack(text), now())
         if row['sig'] and row['sig'] != sig:
-            store.event('job.edited', key, field='description', before=row['desc_hash'], after=h)
+            store.event('job.edited', key, field='description', before=row['desc_hash'], after=h, source=source)
             store.count('descriptions changed')
-            before = unpack(store.one('SELECT body FROM descriptions WHERE hash = ?', row['desc_hash'])['body'])
             if sources.old.req_hash(row['title'], before) != sources.old.req_hash(row['title'], text):
                 forget_old_verdict(store, key)
-    store.do('UPDATE jobs SET desc_hash = ?, sig = ?, desc_at = ?, desc_fails = 0, desc_next = NULL WHERE key = ?', h, sig, now(), key)
+    store.do('UPDATE jobs SET desc_hash = ?, sig = ? WHERE key = ?', h, sig, key)
 
 
 def words(title):
@@ -175,13 +197,14 @@ def save_job(store, board, j, samples):
     row = store.one('SELECT * FROM jobs WHERE key = ?', key)
     if row is None:
         ok, why = titles.state(store, j['title'], j.get('label', ''))
-        if not titles.in_range(j['loc']):
-            store.count('dropped: outside the US and Canada areas')
-            keep_dropped(store, board, j, key, 'place: outside the US and Canada areas', text)
-            return key
         if ok == 0:
             store.count(f'dropped: {why}')
             samples.offer('no technical word' if 'no technical' in why else 'technical', (j['title'], board.company, j['url'], why))
+            keep_dropped(store, board, j, key, why, text)
+            return key
+        if not places.in_range(store, j['loc']):
+            why = 'place: an agent put it outside the US and Canada areas' if places.known(store, j['loc']) else 'place: looks abroad, an agent has to sort it'
+            store.count(f'dropped: {why[7:]}')
             keep_dropped(store, board, j, key, why, text)
             return key
         store.do('INSERT INTO jobs (key, company, tier, spec, title, loc, url, label, posted, first_seen, last_seen, title_ok, list_loc) '
@@ -209,8 +232,36 @@ def save_job(store, board, j, samples):
                  j['title'], ok, loc, j['loc'] or row['list_loc'], j['url'], j.get('label') or row['label'],
                  row['posted'] or j['date'], t, key)
     if text and len(text) >= 80:
-        save_description(store, key, text)
+        save_description(store, key, text, 'list')
     return key
+
+
+RECENT = """(substr(posted, -10) >= :since OR posted = '' AND first_seen >= :undated_since)"""  # in the window agents read
+
+
+def window(prefs):
+    return {'since': prefs['since'], 'undated_since': prefs['undated_since'] or prefs['since']}
+
+
+def dropped_lately(store, prefs):
+    """Postings in the window, still on their board, that the rules turned away though the title may be fine."""
+    rows = store.db.execute(f"""SELECT * FROM dropped WHERE {RECENT} AND last_seen > :seen AND COALESCE(note, '') != 'closed'""",
+                            {**window(prefs), 'seen': later(-24 * DROPPED_TEXT_DAYS)}).fetchall()
+    return [r for r in rows if titles.state(store, r['title'], r['label'])[0] != 0]
+
+
+def reconsider(store, prefs):
+    """Take back dropped postings that today's title filter or an agent's answer about the place lets through."""
+    samples = Samples()
+    with store.tx():
+        for r in dropped_lately(store, prefs):
+            if not places.in_range(store, r['loc']):
+                continue
+            save_job(store, sources.Board(r['spec'], r['company'], r['tier']),
+                     {'title': r['title'], 'loc': r['loc'], 'url': r['url'], 'label': r['label'], 'date': r['posted'], 'text': unpack(r['body']) if r['body'] else ''}, samples)
+            store.do('UPDATE jobs SET first_seen = ?, last_seen = ? WHERE key = ?', r['first_seen'], r['last_seen'], r['key'])
+            store.do('DELETE FROM dropped WHERE key = ?', r['key'])
+            store.count('dropped postings taken back')
 
 
 def judge_read(prev, outcome, n):
@@ -343,18 +394,18 @@ def texts(store, found):
             if text == 'CLOSED':
                 close(store, row['key'], "the posting's own page says it is closed")
             else:
-                save_description(store, row['key'], text)
+                save_description(store, row['key'], text, 'page')
             store.count('descriptions closed' if text == 'CLOSED' else 'descriptions ok')
 
 
 def to_open(store, size=40, limit=None):
     """Write lists of the pages an agent has to open: listed jobs whose page a script just couldn't check, then jobs without a
     description on sites that refuse scripts or that a script tried and couldn't read."""
-    from .listing import areas
+    areas = functools.partial(places.areas, store)
     rows = store.all("""SELECT * FROM jobs WHERE closed IS NULL AND title_ok = 1 AND desc_hash IS NULL AND (spec LIKE 'browser:%' OR spec = 'ibm:' OR desc_fails > 0
                         OR spec IN (SELECT subject FROM events WHERE kind = 'system.stopped' AND ts > ?))""", later(-24))
     check = [r for r in store.all("""SELECT j.* FROM jobs j JOIN decisions d ON d.job_key = j.key LEFT JOIN boards b ON b.spec = j.spec
-        WHERE j.closed IS NULL AND d.verdict = 'yes' AND j.desc_hash IS NOT NULL AND j.desc_at < ? AND j.spec NOT LIKE 'browser:%'
+        WHERE j.closed IS NULL AND d.verdict IN ('yes', 'stretch') AND j.desc_hash IS NOT NULL AND j.desc_at < ? AND j.spec NOT LIKE 'browser:%'
           AND (j.desc_fails > 0 OR b.last_outcome IN ('blocked', 'throttled', 'missing')
                OR j.spec IN (SELECT subject FROM events WHERE kind = 'system.stopped' AND ts > ?))""", later(-LISTED_HOURS), later(-24))
              if areas(r['loc']) and r['spec'] not in sources.PAGES_NEED_BROWSER]
@@ -423,7 +474,7 @@ def pages(store, logs):
                             if got == 'closed':
                                 close(store, row['key'], "the posting's own page says it is closed")
                             elif got:
-                                save_description(store, row['key'], got)
+                                save_description(store, row['key'], got, 'page')
                             else:
                                 store.event('description.refused', row['key'], why='the page does not show this job')
                             store.count('pages closed' if got == 'closed' else 'pages saved' if got else 'pages refused')
@@ -431,7 +482,7 @@ def pages(store, logs):
 
 def describe_dropped(store, since, read=sources.read_posting, seconds=10800, limit=None, log=print):
     """Fetch the text of postings the rules dropped, posted since a day and in his areas, to measure what the rules lose."""
-    from .listing import areas
+    areas = functools.partial(places.areas, store)
     rows = [dict(r) for r in store.all("""SELECT key, url, spec, title, loc FROM dropped WHERE body IS NULL AND COALESCE(note, '') != 'closed'
             AND why NOT LIKE 'place:%' AND substr(posted, -10) >= ?""", since) if areas(r['loc'])]
     random.Random(1).shuffle(rows)  # no company gets a long run of requests in a row
@@ -461,17 +512,17 @@ def describe_dropped(store, since, read=sources.read_posting, seconds=10800, lim
 
 
 def describe(store, read=sources.read_posting, seconds=1800, limit=None, log=print):
-    from .listing import areas
+    areas = functools.partial(places.areas, store)
     t = now()
     # a listed job's page is opened on every run, so a closed one leaves the list; the rest every 6 weeks, to notice edits
     rows = store.all('''SELECT j.*, d.verdict FROM jobs j LEFT JOIN decisions d ON d.job_key = j.key LEFT JOIN boards b ON b.spec = j.spec
-        WHERE j.closed IS NULL AND j.title_ok = 1 AND (d.verdict = 'yes' OR j.desc_next IS NULL OR j.desc_next <= ?)
-          AND (j.desc_at IS NULL OR j.desc_at < CASE WHEN d.verdict = 'yes' THEN ? ELSE ? END)
+        WHERE j.closed IS NULL AND j.title_ok = 1 AND (d.verdict IN ('yes', 'stretch') OR j.desc_next IS NULL OR j.desc_next <= ?)
+          AND (j.desc_at IS NULL OR j.desc_at < CASE WHEN d.verdict IN ('yes', 'stretch') THEN ? ELSE ? END)
           AND j.spec NOT LIKE 'browser:%'
           AND COALESCE(b.last_outcome, '') NOT IN ('blocked', 'throttled', 'missing')''', t, later(-LISTED_HOURS), later(-24 * 42))
     old = later(-24 * 42)
-    rows = [r for r in rows if r['spec'] not in sources.PAGES_NEED_BROWSER and (areas(r['loc']) or not r['desc_at'] or r['desc_at'] < old)]
-    rows.sort(key=lambda r: (r['verdict'] != 'yes' or not areas(r['loc']), r['desc_at'] is not None, not areas(r['loc']), r['tier'], r['key']))
+    rows = [r for r in rows if r['spec'] not in sources.PAGES_NEED_BROWSER and (places.worth_reading(store, r['loc']) or not r['desc_at'] or r['desc_at'] < old)]
+    rows.sort(key=lambda r: (r['verdict'] not in LISTED or not areas(r['loc']), r['desc_at'] is not None, not areas(r['loc']), r['tier'], r['key']))
     breaker = Breaker(dict.fromkeys(sources.WORKERS, 2 * POSTING_FAILS), bad=('failed',))  # more than one company can use up alone
     boards = Breaker(collections.defaultdict(lambda: POSTING_FAILS), bad=('failed',))  # one company's pages can fail while its job system is fine
     deadline = time.monotonic() + seconds
@@ -503,7 +554,7 @@ def describe(store, read=sources.read_posting, seconds=1800, limit=None, log=pri
                     store.event('job.edited', r['key'], field='loc', before=r['loc'], after=loc)
                 store.do('UPDATE jobs SET loc = ?, ends = ?, posted = ? WHERE key = ?', loc, extra.get('ends') or r['ends'],
                          extra.get('posted') if extra.get('posted') and (not r['posted'] or r['posted'].startswith('on or')) else r['posted'], r['key'])
-                save_description(store, r['key'], text)
+                save_description(store, r['key'], text, 'page')
             elif outcome == 'closed':
                 close(store, r['key'], "the posting's own page says it is closed")
             else:

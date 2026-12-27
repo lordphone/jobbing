@@ -4,18 +4,18 @@ import json
 import os
 import re
 
-from . import paths, sources, titles
+from . import collect, paths, places, sources, titles
 from .db import later, now, unpack
-from .listing import areas
 
-PROMPT = 3            # raise it when a file in prompts/ changes what a field means
-SIZES = {'jobs': 30, 'second': 30, 'titles': 400}
+PROMPT = 4            # raise it when a file in prompts/ changes what a field means
+SIZES = {'jobs': 30, 'second': 30, 'titles': 400, 'places': 200}
 EXPIRES = 12          # hours before work an agent never returned is handed out again
 TEXT = 7000           # characters of a posting always sent; requirement lines after that are added
 ENUMS = {'role': ('software', 'adjacent', 'hardware', 'other'), 'level': ('senior', 'junior', 'unclear'),
          'citizenship': ('required', 'preferred', 'none'), 'clearance': ('required', 'preferred', 'none'),
          'sponsorship': ('yes', 'no', 'unstated')}
 SILENT = {'level': 'unclear', 'citizenship': 'none', 'clearance': 'none', 'sponsorship': 'unstated'}
+FITS = ('good', 'stretch', 'no')
 WORDS = 'zero one two three four five six seven eight nine ten eleven twelve'.split()
 
 
@@ -40,24 +40,40 @@ def in_flight(store):
     return {k for r in rows for x in json.loads(r['items']).values() for k in x['keys']}
 
 
-def rank(job):
-    return (not areas(job['loc']), job['tier'], [-ord(c) for c in (job['posted'] or job['first_seen'])[-10:]], job['key'])
+def rank(store, job):
+    return (not places.areas(store, job['loc']), job['tier'], [-ord(c) for c in (job['posted'] or job['first_seen'])[-10:]], job['key'])
 
 
-def waiting(store, catch_up=False):
-    """Open jobs with a description no reader has seen. catch_up adds those only the old search judged."""
-    rows = store.all(f'''SELECT * FROM jobs j WHERE closed IS NULL AND title_ok = 1 AND desc_hash IS NOT NULL
-        {'' if catch_up else 'AND old_verdict IS NULL'}
-        AND NOT EXISTS (SELECT 1 FROM facts f WHERE f.job_key = j.key AND f.role = 'main' AND f.sig = j.sig)''')
-    return sorted((r for r in rows if titles.in_range(r['loc'])), key=rank)
+def in_window(prefs):
+    """The part of a query that keeps postings agents read: recent ones, when the settings name a first day."""
+    return f'AND {collect.RECENT}' if prefs and prefs['since'] else ''
 
 
-def waiting_titles(store):
-    out = {}
-    for r in sorted(store.all('SELECT * FROM jobs WHERE closed IS NULL AND title_ok IS NULL'), key=rank):
-        if titles.in_range(r['loc']):
+def waiting(store, catch_up=False, prefs=None):
+    """Open jobs with a description no reader has seen. catch_up adds those only the old search judged. With prefs, only recent
+    ones in his areas or whose place nobody knows yet."""
+    rows = store.db.execute(f'''SELECT * FROM jobs j WHERE closed IS NULL AND title_ok = 1 AND desc_hash IS NOT NULL
+        {'' if catch_up else 'AND old_verdict IS NULL'} {in_window(prefs)}
+        AND NOT EXISTS (SELECT 1 FROM facts f WHERE f.job_key = j.key AND f.role = 'main' AND f.sig = j.sig)''', collect.window(prefs) if prefs else {}).fetchall()
+    ok = places.worth_reading if prefs else places.in_range
+    return sorted((r for r in rows if ok(store, r['loc'])), key=lambda r: rank(store, r))
+
+
+def waiting_titles(store, prefs=None):
+    out, ok = {}, places.worth_reading if prefs else places.in_range
+    rows = store.db.execute(f'SELECT * FROM jobs WHERE closed IS NULL AND title_ok IS NULL {in_window(prefs)}', collect.window(prefs) if prefs else {}).fetchall()
+    for r in sorted(rows, key=lambda r: rank(store, r)):
+        if ok(store, r['loc']):
             out.setdefault(titles.clean(r['title']), r)
     return out
+
+
+def waiting_places(store, prefs):
+    """Location texts no agent has sorted, listed jobs first: of listed jobs, of recent jobs, and of recent ones dropped as abroad."""
+    rows = store.all("SELECT j.loc FROM jobs j JOIN decisions d ON d.job_key = j.key WHERE j.closed IS NULL AND d.verdict IN ('yes', 'stretch')")
+    rows += store.db.execute(f'SELECT loc FROM jobs WHERE closed IS NULL AND COALESCE(title_ok, 1) = 1 {in_window(prefs)}', collect.window(prefs)).fetchall()
+    rows += collect.dropped_lately(store, prefs)
+    return [t for t in dict.fromkeys(places.clean(r['loc']) for r in rows) if t and places.known(store, t) is None]
 
 
 def body(store, job):
@@ -82,15 +98,27 @@ def export_jobs(store, rows, kind='jobs', limit=None):
     for i in range(0, len(chosen), SIZES[kind]):
         part = chosen[i:i + SIZES[kind]]
         payload = [{'id': g[0]['key'], 'company': g[0]['company'], 'title': g[0]['title'], 'location': g[0]['loc'][:200],
-                    **({'label': g[0]['label']} if g[0]['label'] else {}), 'text': shorten(body(store, g[0]))} for g in part]
-        made.append(make_batch(store, kind, payload, {g[0]['key']: {'keys': [r['key'] for r in g], 'hash': g[0]['desc_hash']} for g in part}))
+                    **({'label': g[0]['label']} if g[0]['label'] else {}),
+                    **({'location_unknown': True} if any(places.unknown(store, r['loc']) for r in g) else {}), 'text': shorten(body(store, g[0]))} for g in part]
+        made.append(make_batch(store, kind, payload, {g[0]['key']: {'keys': [r['key'] for r in g], 'hash': g[0]['desc_hash'],
+                                                                      'unplaced': any(places.unknown(store, r['loc']) for r in g)} for g in part}))
     store.count('postings handed out', len(chosen))
     return made
 
 
-def export_titles(store, limit=None):
+def export_places(store, prefs, limit=None):
     busy = in_flight(store)
-    todo = [(t, r) for t, r in waiting_titles(store).items() if t not in busy][:limit]
+    todo, made = [t for t in waiting_places(store, prefs) if t not in busy][:limit], []
+    for i in range(0, len(todo), SIZES['places']):
+        part = todo[i:i + SIZES['places']]
+        made.append(make_batch(store, 'places', [{'id': n, 'location': t[:3000]} for n, t in enumerate(part)], {str(n): {'keys': [t]} for n, t in enumerate(part)}))
+    store.count('locations handed out', len(todo))
+    return made
+
+
+def export_titles(store, limit=None, prefs=None):
+    busy = in_flight(store)
+    todo = [(t, r) for t, r in waiting_titles(store, prefs).items() if t not in busy][:limit]
     made = []
     for i in range(0, len(todo), SIZES['titles']):
         part = todo[i:i + SIZES['titles']]
@@ -121,8 +149,14 @@ def found(quote, source):
     return bool(parts)
 
 
-def problem(a, source):
-    """Why an answer can't be accepted, or ''."""
+def problem(a, source, judged=False, unplaced=False):
+    """Why an answer can't be accepted, or ''. judged: it must give its own judgment. unplaced: it must say where the job is."""
+    if judged and (a.get('fit') not in FITS or not str(a.get('fit_why') or '').strip()):
+        return f'fit is {a.get("fit")!r}' if a.get('fit') not in FITS else 'fit_why is missing'
+    if unplaced and 'place' not in a:
+        return 'place is missing: give the words, or null'
+    if unplaced and a['place'] is not None and not (isinstance(a['place'], str) and 0 < len(a['place'].split()) <= 20 and found(a['place'], source)):
+        return 'place is not in the posting'
     for name, allowed in ENUMS.items():
         if a.get(name) not in allowed:
             return f'{name} is {a.get(name)!r}'
@@ -178,11 +212,27 @@ def check_file(number):
         a = got.get(str(x['id']))
         if a is None:
             out.append(f'{x["id"]}: no answer')
+        elif 'text' not in x and 'location' in x:
+            out += [f'{x["id"]}: {why}'] * bool(why := places.problem(a))
         elif 'text' not in x:
             out += [f'{x["id"]}: ok is not true or false'] * (not isinstance(a.get('ok'), bool))
-        elif not a.get('unreadable') and (why := problem(a, ' '.join((x['title'], x.get('label', ''), x['text'])))):
+        elif not a.get('unreadable') and (why := problem(a, ' '.join((x['title'], x.get('label', ''), x['text'])), judging(), bool(x.get('location_unknown')))):
             out.append(f'{x["id"]}: {why}')
     return out
+
+
+def judging():
+    return paths.settings()['judging'] == 'fit'
+
+
+def accept_place(store, loc, a, reader):
+    why = places.problem(a)
+    if why:
+        store.event('answer.refused', f'place:{loc}', why=why, reader=reader)
+        return 'refused'
+    places.save(store, loc, a, reader, now())
+    store.event('place.sorted', f'place:{loc}', where=a['where'], areas=a['areas'], reader=reader)
+    return 'accepted'
 
 
 def import_batches(store, reader):
@@ -199,6 +249,8 @@ def import_batches(store, reader):
                 a = got.get(i)
                 if a is None:
                     result = 'missing'
+                elif b['kind'] == 'places':
+                    result = accept_place(store, item['keys'][0], a, reader)
                 elif b['kind'] == 'titles':
                     result = accept_title(store, item['keys'][0], a, reader)
                 else:
@@ -237,7 +289,7 @@ def accept_job(store, item, a, reader, role):
     if a.get('unreadable'):
         why = str(a['unreadable'])[:200]
     else:
-        why = problem(a, ' '.join((rows[0]['title'], rows[0]['label'], body(store, rows[0]))))
+        why = problem(a, ' '.join((rows[0]['title'], rows[0]['label'], body(store, rows[0]))), judging(), item.get('unplaced', False))
     for r in rows:
         if why:
             store.event('answer.refused', r['key'], why=why, reader=reader)
@@ -246,6 +298,10 @@ def accept_job(store, item, a, reader, role):
         store.do('INSERT INTO facts (job_key, sig, desc_hash, reader, prompt, role, at, data) VALUES (?, ?, ?, ?, ?, ?, ?, ?)',
                  r['key'], r['sig'], r['desc_hash'], reader, PROMPT, role, now(), data)
         store.event('job.read', r['key'], reader=reader, role=role)
+        if a.get('place') and places.unknown(store, r['loc']):  # the posting's own words; an agent sorts them next, like any location
+            store.do('UPDATE jobs SET loc = ? WHERE key = ?', a['place'].strip(), r['key'])
+            store.event('job.edited', r['key'], field='loc', before=r['loc'], after=a['place'].strip(), why='the posting says where')
+            store.count('locations found in the posting')
     return 'refused' if why else 'accepted'
 
 

@@ -6,7 +6,7 @@
 """
 import re
 
-from . import paths  # noqa: F401  (puts the shared scripts on the path)
+from . import paths  # also puts the shared scripts on the path
 import sweep as old
 
 PLAIN_SENIOR = re.compile(r'\b(?:senior|sr|principal|director|manager|mgr|vp|vice president|head of|chief|supervisor|president|distinguished)\b', re.I)
@@ -35,12 +35,32 @@ def clean(title):
     return re.sub(r'\s+', ' ', t).strip(' -–—,|').lower()
 
 
-def first_cut(title, label=''):
-    """(answer, why)"""
+STUDENT = re.compile(r'\b(?:(?:under)?graduate |phd |summer |fall |winter |spring |student )*(?:intern(?:s|ship|ships)?|co-?op|stagiaire|stage|student|summer (?:analyst|associate))\b', re.I)
+YEAR = re.compile(r'\b(?:summer|fall|winter|spring)?\s*20[12]\d\b', re.I)
+
+
+def without_student(title):
+    """The title without the words that make it an internship or tie it to a class year: what kind of work is left?"""
+    return re.sub(r'\s+', ' ', YEAR.sub(' ', STUDENT.sub(' ', title))).strip(' -–—,|/():')
+
+
+def first_cut(title, label='', students=False):
+    """(answer, why). students: internships and past class years are judged by the kind of work, like any other title."""
     t = clean(title)
     why = old.title_verdict(re.sub(r'\b(?:early|late|growth)[- ]stage\b', ' ', title, flags=re.I))  # "stage" alone is a French internship
     if not why:
         return 'pass', 'names a software job'
+    if students and why.startswith(('intern', 'a past class')):
+        rest = without_student(title)
+        if re.search(r'\bph\.?d\b', t):
+            if not re.search(r'\bms\b|\bbs\b|\bma?sc?\b|master|bachelor|graduate', t):
+                return 'drop', 'PhD-only title'
+            rest = re.sub(r'(?:\bms|master\S*)?\W*\bph\.?d\b', ' ', rest, flags=re.I)  # "MS/PhD": a master's is enough
+        if not re.search(r'[a-z]{3}', re.sub(r'\b(?:program|programme|university|campus|early careers?|the|and|for)\b', ' ', rest.lower())):
+            return 'unsure', 'a program that does not name the work'
+        cut, why = first_cut(rest, label)
+        # internship titles are vague and few: an agent sorts the ones a keyword would drop for their field
+        return ('unsure', why) if why in ('no technical word in the title', 'title names another field') else (cut, why)
     if why.startswith(('intern', 'a past class', 'title asks for a clearance')):
         return 'drop', why
     if GRADS.search(t) and not OTHER_FIELD.search(t):
@@ -60,7 +80,7 @@ def first_cut(title, label=''):
 
 def state(store, title, label=''):
     """(1 read it / 0 no / None an agent has to sort it, why)"""
-    cut, why = first_cut(title, label)
+    cut, why = first_cut(title, label, paths.settings()['judging'] == 'fit')
     if cut != 'unsure':
         return int(cut == 'pass'), why
     known = store.one('SELECT ok, why FROM titles WHERE title = ?', clean(title))

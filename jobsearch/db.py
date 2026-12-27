@@ -68,6 +68,22 @@ CREATE INDEX dropped_posted ON dropped(posted);
 """, """
 -- why a dropped posting has no text: 'closed', or the error of the last try
 ALTER TABLE dropped ADD COLUMN note TEXT;
+""", """
+-- where each distinct location text is, as an agent sorted it
+CREATE TABLE places (loc TEXT PRIMARY KEY, place TEXT NOT NULL CHECK (place IN ('in', 'out', 'unknown')), areas TEXT NOT NULL,
+  reader TEXT NOT NULL, at TEXT NOT NULL);
+CREATE TABLE batches_new (
+  id INTEGER PRIMARY KEY, run_id INTEGER NOT NULL, kind TEXT NOT NULL CHECK (kind IN ('titles', 'jobs', 'second', 'places')),
+  items TEXT NOT NULL, made TEXT NOT NULL, done TEXT, accepted INTEGER, refused INTEGER, missing INTEGER);
+INSERT INTO batches_new SELECT id, run_id, kind, items, made, done, accepted, refused, missing FROM batches;
+DROP TABLE batches;
+ALTER TABLE batches_new RENAME TO batches;
+-- what the fixed rules say about the same facts, kept beside the agent's own judgment so the two can be compared or switched
+ALTER TABLE decisions ADD COLUMN rules_verdict TEXT;
+ALTER TABLE decisions ADD COLUMN rules_why TEXT;
+""", """
+-- {source: signature}: the same posting reads differently in the board's list and on its page, so each is compared only with itself
+ALTER TABLE jobs ADD COLUMN desc_sigs TEXT NOT NULL DEFAULT '{}';
 """]
 
 
@@ -102,6 +118,7 @@ class Store:
         self.db.execute('PRAGMA foreign_keys = ON')
         self.run_id = None
         self.stats = {}
+        self.places = None  # places.py fills it
         self._migrate()
 
     def _migrate(self):
