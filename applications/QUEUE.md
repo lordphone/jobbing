@@ -2,7 +2,7 @@
 
 Rewritten by `.agents/skills/apply-batch/scripts/queue.py`. Edit queue.json through the script, not by hand.
 
-Submitted 24 · Running 1 · Needs you 20 · Ready 4 · To build 1 · Skipped 3
+Submitted 25 · Running 0 · Needs you 20 · Ready 4 · To build 1 · Skipped 3
 
 ## Needs you (11)
 
@@ -32,10 +32,6 @@ Open the posting in Chrome, sign in or create the account, leave the tab open, a
 - **Amazon/AWS** — System Development Engineer I, Central Infrastructure Analytics Team (CIAT): Amazon.jobs login page open in Chrome · other · [posting](https://www.amazon.jobs/en/jobs/10634707/system-development-engineer-i-central-infrastructure-analytics-team-ciat)
 - **Elliott Davis** — Associate Data Engineer: Workday demands an account (checked 2026-12-22) · workday · [posting](https://elliottdavis.wd5.myworkdayjobs.com/ED/job/Greenville-SC/Associate-Data-Engineer_R1237)
 
-## Running (1)
-
-- **Aspen AI** — Founding Software Engineer (closes 2027-01-21): form agent
-
 ## Ready to apply (4)
 
 - **Robinhood** — Software Engineer: PERM-style ad (degree + 1 yr), Robinhood caps 3 apps/90 days — paused for his call
@@ -47,7 +43,7 @@ Open the posting in Chrome, sign in or create the account, leave the tab open, a
 
 - **MUFG** — Forward Deployed Engineer, Scaled Agentic Quality Platform (SAQP), Analyst (Evergreen): paused until he picks jobs
 
-## Submitted (24)
+## Submitted (25)
 
 - **Nvidia** — System Software Engineer - New College Grad 2027 (closes 2026-12-25): confirmed on page and by email 2026-12-22
 - **Cerebras** — Compute Technologies Software Engineer (closes 2026-12-31): Handshake: Applied on December 27, 2026
@@ -73,6 +69,7 @@ Open the posting in Chrome, sign in or create the account, leave the tab open, a
 - **Piris Labs** — Founding AI Infrastructure Engineer (closes 2027-01-06): Handshake: Applied on December 27, 2026
 - **Verc** — Founding Engineer (closes 2027-01-07): Chosen HQ: Application submitted successfully! (posted there as Founding AI Product Engineer)
 - **Nowadays** — Product Engineer (closes 2027-01-20): Ashby: Your application was successfully submitted
+- **Aspen AI** — Founding Software Engineer (closes 2027-01-21): Greenhouse: Thanks for applying to Aspen AI!
 
 ## Skipped (3)
 
