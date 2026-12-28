@@ -1,0 +1,27 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{hyperref}
+\hypersetup{hidelinks,pdfauthor={Lordphone Wen},pdftitle={Lordphone Wen - Cover Letter}}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{10pt}
+\begin{document}
+{\Large\bfseries Lordphone Wen}\\
+lordphonewen@gmail.com \textperiodcentered{} (608) 217-8920 \textperiodcentered{} linkedin.com/in/lordphone-wen \textperiodcentered{} github.com/lordphone
+
+December 27, 2026
+
+Dear Piris Labs team,
+
+I got interested in inference from the customer's side. I'm building a site that rates LLM coding plans, so I bought plans from Z.AI, MiniMax and Kimi with my own money and ran tests on them, including whether KV caching actually works and how well they handle long context. Some providers had cut back caching or heavily quantized their models. Your posting puts distributed KV-cache management on the list of things to build, and I'd like to work on that problem from the inside.
+
+My infrastructure work so far is on Kubernetes. At NewsBreak this summer I wrote the backend for an iOS app and had it running in production on AWS EKS by the third day. The bug I remember best was a scheduled job that had been down for 5 days without anyone being told. An image pull kept failing but never counted as finished, so Kubernetes thought the job was still running and skipped every run after it. I fixed it by giving both the job and the scheduler a deadline.
+
+I haven't built an LLM serving system or managed a GPU cluster. In C, I've written a multithreaded quicksort and worked on system calls for a team xv6 kernel in my operating systems course. You wrote that you care more about how fast someone learns than their years of experience, and that is the case I'd be making.
+
+I finish my master's in software engineering at Carnegie Mellon in May 2027 and can start on May 15.
+
+Lordphone Wen
+\end{document}

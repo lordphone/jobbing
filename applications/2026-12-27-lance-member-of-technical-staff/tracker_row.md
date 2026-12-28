@@ -1,0 +1,1 @@
+| 2026-12-27 | Lance | Member of Technical Staff | https://jobs.ashbyhq.com/Lance/0f86cbc1-f89e-49e7-bf31-c112b223c87d | draft | — | 2026-12-27-lance-member-of-technical-staff | Software Engineering Intern | Handshake 11904257; SF onsite, 996 schedule; $160–260K on Handshake, $160–300K in posting; closes 2027-01-13 |

@@ -2,9 +2,9 @@
 
 Rewritten by `.agents/skills/apply-batch/scripts/queue.py`. Edit queue.json through the script, not by hand.
 
-Submitted 21 · Running 0 · Needs you 16 · Ready 4 · To build 1 · Skipped 2
+Submitted 24 · Running 1 · Needs you 20 · Ready 4 · To build 1 · Skipped 3
 
-## Needs you (7)
+## Needs you (11)
 
 - **Charles Schwab** — Software Development Engineer (React/.NET) (closes 2026-12-23): career-schwab.icims.com does not resolve (iCIMS outage); retry before Dec 23 · other · [posting](https://www.schwabjobs.com/job/austin/software-development-engineer-react-net/33727/99110008384)
 - **Charles Schwab** — Junior Full Stack Java Engineer (closes 2026-12-27): career-schwab.icims.com does not resolve (iCIMS outage); retry before Dec 27 · other · [posting](https://www.schwabjobs.com/job/austin/junior-full-stack-java-engineer/33727/103791841792)
@@ -13,6 +13,10 @@ Submitted 21 · Running 0 · Needs you 16 · Ready 4 · To build 1 · Skipped 2
 - **Solace** — Associate Software Engineer (College Grad 2027) (closes 2026-12-31): Needs his video link (<1 min) and two answers in his own words; rest filled · ashby · [posting](https://jobs.ashbyhq.com/Solace/db008474-d93e-41a7-939e-8d5825eb0d0f)
 - **Hudson River Trading** — Software Engineer (C++ or Python) – 2027 Grads (closes 2026-12-31): LIMIT: "We do not allow multiple applications", 0 used this cycle (2026 internship application rejected 2025-11-14): needs his OK · greenhouse · [posting](https://www.hudsonrivertrading.com/careers/job/?gh_jid=8052122)
 - **Amazon/AWS** — Software Development Engineer, AWS Data Services, Early Career - 2027 (US) (closes 2027-01-23): Log in on the tab "Log in | Amazon A to Z" with the account used on amazon.jobs · Chrome tab "Log in | Amazon A to Z" · other · [posting](https://www.amazon.jobs/en/jobs/10636036/software-development-engineer-aws-data-services-early-career-2027-us)
+- **SonarSource** — Associate Solutions Engineer (closes 2027-01-06): Decision: external posting is Sales Solutions Engineer asking 5+ years. Form filled, submit only if he says yes · Chrome tab "Sonar - Sales Solutions Engineer" · other · [posting](https://app.joinhandshake.com/jobs/12154202)
+- **Canonical** — Junior Ubuntu Software Engineer (closes 2027-01-06): Canonical bans AI-written answers: he writes the form answers himself. Resume is built · greenhouse · [posting](https://job-boards.greenhouse.io/canonical/jobs/6707669)
+- **Lance** — Member of Technical Staff (closes 2027-01-12): He reviews, ticks 'I confirm I have read the above' (certifies he personally completed it) and clicks Submit · Chrome tab "Member of Technical Staff @ Lance" · ashby · [posting](https://jobs.ashbyhq.com/Lance/0f86cbc1-f89e-49e7-bf31-c112b223c87d)
+- **Corelayer** — Founding Engineer (closes 2027-01-14): hCaptcha: review the answers, tick 'I am human', click Submit · Chrome tab "Founding Engineer at Corelayer | Y Combinator" · other · [posting](https://www.corelayer.com/careers/founding-engineer)
 
 ## Sign in first (9)
 
@@ -28,6 +32,10 @@ Open the posting in Chrome, sign in or create the account, leave the tab open, a
 - **Amazon/AWS** — System Development Engineer I, Central Infrastructure Analytics Team (CIAT): Amazon.jobs login page open in Chrome · other · [posting](https://www.amazon.jobs/en/jobs/10634707/system-development-engineer-i-central-infrastructure-analytics-team-ciat)
 - **Elliott Davis** — Associate Data Engineer: Workday demands an account (checked 2026-12-22) · workday · [posting](https://elliottdavis.wd5.myworkdayjobs.com/ED/job/Greenville-SC/Associate-Data-Engineer_R1237)
 
+## Running (1)
+
+- **Aspen AI** — Founding Software Engineer (closes 2027-01-21): form agent
+
 ## Ready to apply (4)
 
 - **Robinhood** — Software Engineer: PERM-style ad (degree + 1 yr), Robinhood caps 3 apps/90 days — paused for his call
@@ -39,7 +47,7 @@ Open the posting in Chrome, sign in or create the account, leave the tab open, a
 
 - **MUFG** — Forward Deployed Engineer, Scaled Agentic Quality Platform (SAQP), Analyst (Evergreen): paused until he picks jobs
 
-## Submitted (21)
+## Submitted (24)
 
 - **Nvidia** — System Software Engineer - New College Grad 2027 (closes 2026-12-25): confirmed on page and by email 2026-12-22
 - **Cerebras** — Compute Technologies Software Engineer (closes 2026-12-31): Handshake: Applied on December 27, 2026
@@ -62,8 +70,12 @@ Open the posting in Chrome, sign in or create the account, leave the tab open, a
 - **Charta Health** — Software Engineer (closes 2027-01-17): Ashby: Your application was successfully submitted
 - **Nowadays** — Forward Deployed Engineer (Enterprise) (closes 2027-01-21): Ashby: Your application was successfully submitted
 - **Nowadays** — Software Engineer (closes 2027-01-21): Ashby: Your application was successfully submitted
+- **Piris Labs** — Founding AI Infrastructure Engineer (closes 2027-01-06): Handshake: Applied on December 27, 2026
+- **Verc** — Founding Engineer (closes 2027-01-07): Chosen HQ: Application submitted successfully! (posted there as Founding AI Product Engineer)
+- **Nowadays** — Product Engineer (closes 2027-01-20): Ashby: Your application was successfully submitted
 
-## Skipped (2)
+## Skipped (3)
 
 - **Cognizant** — Full Stack Software Developer: posting gone: Cognizant page returns 404
 - **Amazon/AWS** — Front-End Engineer – 2027 (US) (closes 2027-01-07): He chose to skip it, 2026-12-27
+- **Clerkie** — Full-Stack Engineer (closes 2027-01-14): Closed on Clerkie's own site (Greenhouse job 5327775007 gone). Handshake shows 'Application submitted' from the external click only

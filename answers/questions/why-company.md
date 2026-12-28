@@ -364,3 +364,42 @@ You're building the thing I was doing by hand this summer. Another team at NewsB
 
 I want to work on turning production traces into fixes without someone having to read them one at a time. I also like that engineers there work directly with customers. At ZenAI I was the only engineer, and I demoed the product and kept changing it with clients until three companies signed contracts.
 ```
+
+---
+
+## Piris Labs
+
+- question: Attach your cover letter
+- company: Piris Labs (Founding AI Infrastructure Engineer)
+- date: 2026-12-27
+- story: `pj-codingplans`, `pj-cs537-os` (inventory/projects.md); `nb-eks-standup`, `nb-cronjob-outage` (inventory/newsbreak.md)
+- author: Claude
+- sent as: Lordphone_Wen_Cover_Letter.pdf in the application folder
+
+```text
+Dear Piris Labs team,
+
+I got interested in inference from the customer's side. I'm building a site that rates LLM coding plans, so I bought plans from Z.AI, MiniMax and Kimi with my own money and ran tests on them, including whether KV caching actually works and how well they handle long context. Some providers had cut back caching or heavily quantized their models. Your posting puts distributed KV-cache management on the list of things to build, and I'd like to work on that problem from the inside.
+
+My infrastructure work so far is on Kubernetes. At NewsBreak this summer I wrote the backend for an iOS app and had it running in production on AWS EKS by the third day. The bug I remember best was a scheduled job that had been down for 5 days without anyone being told. An image pull kept failing but never counted as finished, so Kubernetes thought the job was still running and skipped every run after it. I fixed it by giving both the job and the scheduler a deadline.
+
+I haven't built an LLM serving system or managed a GPU cluster. In C, I've written a multithreaded quicksort and worked on system calls for a team xv6 kernel in my operating systems course. You wrote that you care more about how fast someone learns than their years of experience, and that is the case I'd be making.
+
+I finish my master's in software engineering at Carnegie Mellon in May 2027 and can start on May 15.
+
+Lordphone Wen
+```
+
+---
+
+## Nowadays (Product Engineer)
+
+- question: Why Nowadays?
+- company: Nowadays (Product Engineer)
+- date: 2026-12-27
+- story: `nb-agentic-search`, `nb-llm-pipeline`, `nb-swiftui-app` (inventory/newsbreak.md)
+- author: Claude
+
+```text
+I'd like to work on event planning software where the person building it also talks to the planners and checks the data afterward. I did part of that last summer on SportsBreak, a sports news app. Some searches people had typed were coming back with nothing, so I matched the names in each question to the names the app uses, and all 20 logged searches I tested then got the right result. I also graded our breaking-news alerts by hand and found that stories where nothing had happened scored as high as real events. I added a check for that, and low-value alerts dropped from 34% to 4% in a trial before launch. I tracked usage in Amplitude, so PostHog would be new to me.
+```

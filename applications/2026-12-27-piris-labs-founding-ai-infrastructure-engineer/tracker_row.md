@@ -1,0 +1,1 @@
+| 2026-12-27 | Piris Labs | Founding AI Infrastructure Engineer | https://app.joinhandshake.com/jobs/12154951 | applied | — | 2026-12-27-piris-labs-founding-ai-infrastructure-engineer | Engineering Intern | Handshake 12154951; SF onsite; $100–200K; open to OPT; closes 2027-01-07; no LLM serving or GPU cluster work in inventory |

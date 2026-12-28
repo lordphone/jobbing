@@ -1,0 +1,1 @@
+| 2026-12-27 | SonarSource | Associate Solutions Engineer | https://app.joinhandshake.com/jobs/12154202 | draft | — | 2026-12-27-sonarsource-associate-solutions-engineer | Software Engineering Intern | Handshake 12154202; hybrid Austin, TX; no salary posted; Handshake says US work authorization required; graduates by July 2027; closes 2027-01-07 |

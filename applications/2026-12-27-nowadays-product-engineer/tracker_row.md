@@ -1,0 +1,1 @@
+| 2026-12-27 | Nowadays | Product Engineer | https://jobs.ashbyhq.com/nowadays/3b0f3c06-bcd1-49ba-a2cd-a86c79a16ea0 | applied | — | 2026-12-27-nowadays-product-engineer | Software Engineering Intern | Handshake 12268172; on-site San Francisco; $130–170K; new grads welcome; Handshake says US work authorization not required; closes 2027-01-21; third Nowadays role |

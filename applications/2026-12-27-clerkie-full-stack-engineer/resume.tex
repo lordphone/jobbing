@@ -1,0 +1,55 @@
+% Clerkie --- Full-Stack Engineer
+\documentclass[11pt, letterpaper]{article}
+\input{../../shared/preamble}
+
+\begin{document}
+
+\header{Mountain View, CA}
+
+\section{Education}
+\edu{Carnegie Mellon University}{M.S.\ in Software Engineering \ $|$ \ GPA: 4.0 / 4.0}{Expected May 2027}{}
+Selected Coursework: Distributed Systems, Foundations of Software Engineering, Software Refactoring\\[1pt]
+\edu{University of Wisconsin--Madison}{B.S.\ in Computer Science \& B.S.\ in Computer Engineering \ $|$ \ GPA: 3.72 / 4.0}{May 2024}{}
+Selected Coursework: Software Engineering, Algorithms, Operating Systems, Mobile Computing Laboratory
+
+\section{Work Experience}
+\role{NewsBreak}{Full-Stack Engineer Intern}{May -- August 2026}{Mountain View, CA}
+\begin{itemize}
+  \item Shipped \href{https://apps.apple.com/app/id6762649287}{SportsBreak} to the App Store as the primary iOS engineer and sole backend author, taking its FastAPI and MongoDB backend from the first commit to 89 REST endpoints with $\sim$1{,}450 offline tests.
+  \item Cut a content feed from 25--30 client requests to one backend call, and fixed a cache that never hit because each user had a separate 13.2 MB copy by sharing one 10.9 MB copy across all users.
+  \item Added Stripe web checkout to \href{https://apps.apple.com/app/id6758861738}{DramaBreak} across its iOS app and backend, fulfilling purchases only from signature-verified webhooks and handling repeated events without duplicate fulfillment.
+  \item Deployed the SportsBreak backend to production on AWS EKS by day 3 with Helm and Jenkins, and set up its Prometheus metrics and Grafana dashboards.
+  \item Diagnosed a 5-day silent outage of a Kubernetes CronJob, where an image-pull failure that never terminated blocked every later run, and fixed it with paired job and scheduler deadlines.
+  \item Wrote 34 API specifications ahead of implementation, started the team's Jira backlog without being asked, and onboarded its second engineer.
+\end{itemize}
+
+\role{Haddee Education}{Engineering Lead}{June -- September 2025}{San Diego, CA}
+\begin{itemize}
+  \item Led an 8-intern team through Agile sprints to take a React, Next.js, FastAPI, and Supabase web app from 0$\to$1 and ship it on GCP App Engine, breaking down user stories and leading pull-request reviews.
+  \item Designed the database schemas and REST APIs behind LangChain features for resume parsing, improvement suggestions, and AI job matching.
+\end{itemize}
+
+\role{ZenAI --- MiraclePlus (Formerly YC China) F23}{Full Stack Developer}{September -- December 2023}{Beijing, China}
+\begin{itemize}
+  \item Built a VC-backed startup's LLM mock-interview web app from 0$\to$1 as the sole engineer in React, Next.js, Supabase, and PostgreSQL, owning authentication, session state, and database interactions.
+  \item Worked with recruiters so the AI scoring categories matched real hiring, and refined the scoring and UI based on feedback from user-testing sessions.
+  \item Demoed the product and iterated with clients until three 200--500-person companies signed contracts.
+\end{itemize}
+
+\section{Projects}
+\begin{itemize}
+  \item \textbf{\href{https://github.com/lordphone/jobbing}{jobbing}:} Created an agentic job-search system with Claude Code skills, sub-agents that research $\sim$1{,}900 companies, and a Python validator that sends failed research back for a rerun.
+  \item \textbf{codingplans:} Building a website that rates LLM coding plans, using paid plans from Z.AI, MiniMax, and Kimi to test caching and long-context recall and to flag providers that heavily quantize their models.
+  \item \textbf{Operating systems coursework} (UW--Madison): Implemented a pthread-based quicksort in C with mutexes and condition variables, and contributed system-call entry points and a clone wrapper to a team xv6 kernel.
+\end{itemize}
+
+\section{Skills}
+\begin{tabularx}{\textwidth}{@{}l @{\hspace{7pt}} >{\raggedright\arraybackslash}X@{}}
+  \textbf{Languages} & TypeScript, JavaScript, Python, SQL, Go, Java, Swift, HTML, CSS \\[1pt]
+  \textbf{Web \& Data} & React, Next.js, Express, Tailwind CSS, FastAPI, REST APIs, Stripe, MongoDB, PostgreSQL, MySQL, Supabase \\[1pt]
+  \textbf{Cloud \& DevOps} & AWS, GCP, Docker, Kubernetes (EKS), Helm, Terraform, Jenkins, GitHub Actions, Prometheus, Grafana \\[1pt]
+  \textbf{AI \& Agents} & LLM tool calling / agents, RAG, LangChain, MCP, Langfuse, Claude Code \\[1pt]
+  \textbf{Certifications} & AWS Certified Solutions Architect -- Associate, AWS Certified Cloud Practitioner \\
+\end{tabularx}
+
+\end{document}
