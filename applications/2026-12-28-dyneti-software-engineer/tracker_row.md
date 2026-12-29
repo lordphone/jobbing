@@ -1,0 +1,1 @@
+| 2026-12-28 | Dyneti Technologies | Software Engineer | https://jobs.ashbyhq.com/dyneti/b7c7a01c-cc55-431c-87cc-6bcf2581ebae | applied | — | 2026-12-28-dyneti-software-engineer | Software Engineering Intern | Handshake 11286800; hybrid San Mateo; about $130K (posting shows "$130K/hr"); US work authorization required; no experience level stated; closes 2026-12-31 |

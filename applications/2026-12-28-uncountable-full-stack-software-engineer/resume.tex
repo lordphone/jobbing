@@ -1,0 +1,59 @@
+% Uncountable --- Full-Stack Software Engineer
+\documentclass[11pt, letterpaper]{article}
+\input{../../shared/preamble}
+
+\begin{document}
+
+\header{New York, NY}
+
+\section{Education}
+\edu{Carnegie Mellon University}{M.S.\ in Software Engineering \ $|$ \ GPA: 4.0 / 4.0}{Expected May 2027}{}
+Selected Coursework: Data Science for Software Engineering, Machine Learning, Software Refactoring\\[1pt]
+\edu{University of Wisconsin--Madison}{B.S.\ in Computer Science \& B.S.\ in Computer Engineering \ $|$ \ GPA: 3.72 / 4.0}{May 2024}{}
+Selected Coursework: Software Engineering, Algorithms, Data Structure \& Programming III, Operating Systems
+
+\section{Work Experience}
+\role{NewsBreak}{Full-Stack Engineer Intern}{May -- August 2026}{Mountain View, CA}
+\begin{itemize}
+  \item Shipped \href{https://apps.apple.com/app/id6762649287}{SportsBreak} to the App Store about 20 days into the internship, as the primary iOS engineer and sole backend author; the app reached $\sim$6{,}000 installs and 1{,}119 peak daily active users.
+  \item Grew the Python (FastAPI) and MongoDB backend from its first commit to 89 REST endpoints on AWS EKS, with $\sim$1{,}450 offline tests and type checks gating merges in CI.
+  \item Cut the main feed from 25--30 client requests to one backend call, and fixed a cache that stored a separate 13.2\,MB copy for every user by sharing a single 10.9\,MB copy across all of them.
+  \item Fixed searches that returned nothing by adding entity resolution, which got 20/20 logged user queries right, and built an LLM search API that streams cited answers and suggests follow-up questions.
+  \item Created a server-driven UI with 27 widget types, so new content sections reach users without an App Store release and an unrecognized section is skipped instead of breaking the page.
+  \item Instrumented the app with a 72-event analytics catalog, using a typed method for each event and a server-side allowlist, and set up Prometheus metrics and Grafana dashboards for the backend.
+\end{itemize}
+
+\role{Control \& Learning Group --- Carnegie Mellon University}{Graduate Researcher}{February -- June 2026}{}
+\begin{itemize}
+  \item Developed an online adaptive safety method with PhD researchers that outperformed Adaptive MPC in vehicle simulations under environmental uncertainty, including extreme conditions such as ice.
+\end{itemize}
+
+\role{Haddee Education}{Engineering Lead}{June -- September 2025}{San Diego, CA}
+\begin{itemize}
+  \item Led an 8-intern team through Agile sprints to take a React, Next.js, FastAPI, and Supabase web app from 0$\to$1 and ship it on GCP App Engine, breaking down user stories and leading pull-request reviews.
+  \item Designed the database schemas and REST APIs behind LangChain features for resume parsing, improvement suggestions, and AI job matching.
+\end{itemize}
+
+\role{ZenAI --- MiraclePlus (Formerly YC China) F23}{Full Stack Developer}{September -- December 2023}{Beijing, China}
+\begin{itemize}
+  \item Built a VC-backed startup's LLM mock-interview web app from 0$\to$1 as the sole engineer in React, Next.js, Supabase, and PostgreSQL, owning authentication, session state, and database interactions.
+  \item Refined the interface and AI scoring from user-testing sessions, and worked with recruiters so the scoring categories matched real hiring.
+  \item Demoed the product and iterated with clients until three companies (200--500 employees each) signed contracts.
+\end{itemize}
+
+\section{Projects}
+\begin{itemize}
+  \item \textbf{\href{https://github.com/lordphone/jobbing}{jobbing}:} Created an agentic job-search system with Claude Code skills, sub-agents that research $\sim$1{,}900 companies, and a Python validator that sends failed research back for a rerun.
+  \item \textbf{codingplans:} Building a website that rates LLM coding plans, using paid plans from Z.AI, MiniMax, and Kimi to test caching and long-context recall and to flag providers that heavily quantize their models.
+\end{itemize}
+
+\section{Skills}
+\begin{tabularx}{\textwidth}{@{}l @{\hspace{7pt}} >{\raggedright\arraybackslash}X@{}}
+  \textbf{Languages} & TypeScript, JavaScript, Python, SQL, HTML, CSS, Java, Swift \\[1pt]
+  \textbf{Web \& Data} & React, Next.js, Tailwind CSS, FastAPI, REST APIs, PostgreSQL, MongoDB, Supabase \\[1pt]
+  \textbf{AI \& Agents} & Claude Code, LLM tool calling / agents, MCP, RAG, hybrid retrieval, LangChain, Langfuse \\[1pt]
+  \textbf{Cloud \& Tools} & AWS, GCP, Kubernetes (EKS), Docker, GitHub Actions, CI/CD, pytest, Amplitude, Git \\[1pt]
+  \textbf{Certifications} & AWS Certified Solutions Architect -- Associate, AWS Certified Cloud Practitioner \\
+\end{tabularx}
+
+\end{document}
