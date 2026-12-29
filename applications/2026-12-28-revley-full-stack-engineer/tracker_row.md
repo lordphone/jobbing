@@ -1,0 +1,1 @@
+| 2026-12-28 | Revley.ai | Full Stack Engineer | https://app.joinhandshake.com/jobs/11332554 | draft | — | 2026-12-28-revley-full-stack-engineer | Full-Stack Engineer Intern | Handshake 11332554; New York or remote; Handshake says $95–225K, JD says $120–175K CAD; OPT/CPT accepted; JD asks for NestJS (not in inventory) and for an email to careers@revley.io; closes 2026-12-31 |
