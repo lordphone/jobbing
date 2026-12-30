@@ -55,14 +55,16 @@
 }
 
 % Contact header; values come from inventory/profile.md. #1 = printed city.
+% Email and phone are in shared/contact.tex, which stays out of git. The path depends on the folder tectonic runs in.
+\IfFileExists{shared/contact.tex}{\input{shared/contact}}{\input{../../shared/contact}}
 \newcommand{\header}[1]{%
   \noindent
   {\LARGE\bfseries Lordphone Wen}%
   \hfill
   \raisebox{0.65ex}{\large #1}\\[5pt]
   {\centering
-    \href{mailto:lordphonewen@gmail.com}{lordphonewen@gmail.com} \ $\cdot$ \
-    (608) 217-8920 \ $\cdot$ \
+    \href{mailto:\contactemail}{\contactemail} \ $\cdot$ \
+    \contactphone{} \ $\cdot$ \
     \href{https://www.linkedin.com/in/lordphone-wen}{linkedin.com/in/lordphone-wen} \ $\cdot$ \
     \href{https://github.com/lordphone}{github.com/lordphone}\par
   }%
