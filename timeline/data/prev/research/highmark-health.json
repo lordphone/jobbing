@@ -1,36 +1,44 @@
 {
+  "company": "Highmark Health",
+  "tier": 5,
+  "checked": "2026-12-23",
+  "status": "open",
   "postings": [
     {
-      "title": "Associate Technical Engineer",
-      "url": "https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/PA-Working-at-Home---Pennsylvania/Associate-Technical-Engineer_J291538",
-      "location": "Remote (US): work-at-home in PA; MD; WA; NC; LA; KY; KS; IN; IL; GA; IA; FL; CO; CA; DE; CT; AR; AZ; AL; AK; NV; VT; TN; ID; OK; HI; MS; UT; NH; NM; WY; ND; SD; RI; WV; MT; TX; DC; OH; NJ; OR; SC; MO; VA; MA; NE; MN; MI; WI; NY; ME",
-      "opened": "2026-11-16",
-      "date_source": "workday startDate",
-      "deadline": "2026-11-19",
+      "title": "Associate Software Engineer",
+      "url": "https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/PA-Working-at-Home---Pennsylvania/Associate-Software-Engineer_J291822",
+      "location": "PA, Working at Home - Pennsylvania; MD, Working at Home - Maryland; WA, Working at Home - Washington; NC, Working at Home - N Carolina; LA, Working at Home - Louisiana; KY, Working at Home - Kentucky; KS, Working at Home - Kansas; IN, Working at Home - Indiana; IL, Working at Home - Illinois; GA, Working at Home - Georgia; IA, Working at Home - Iowa; FL, Working at Home - Florida; CO, Working at Home - Colorado; CA, Working at Home - California; DE, Working at Home - Delaware; CT, Working at Home - Conneticut; AR, Working at Home -  Arkansas; AZ, Working at Home - Arizona; AL, Working at Home - Alabama; AK, Working at Home - Alaska; NV, Working at Home - Nevada; VT, Working at Home - Vermont; TN, Working at Home -Tennessee; ID, Working at Home - Idaho; OK, Working at Home - Oklahoma; HI, Working at Home - Hawaii; MS, Working at Home - Mississippi; UT, Working at Home - Utah; NH, Working at Home - New Hampshire; NM, Working at Home - New Mexico; WY, Working at Home - Wyoming; ND, Working at Home - North Dakota; SD, Working at Home-South Dakota; RI, Working at Home - Rhode Island; WV, Working at Home - W Virginia; MO, Working at Home - Montana; TX, Working at Home - Texas; DC, Working at Home - Dist of Col; OH, Working at Home - Ohio; NJ, Working at Home - New Jersey; OR, Working at Home - Oregon; SC, Working at Home-South Carolina; MO, Working at Home - Missouri; VA, Working at Home - Virginia; MA, Working at Home -Massachusetts; NE, Working at Home - Nebraska; MN, Working at Home - Minnesota; MI, Working at Home - Michigan; WI, Working at Home - Wisconsin; NY, Working at Home - New York; ME, Working at Home - Maine",
+      "opened": "2026-12-21",
+      "date_source": "job board",
+      "deadline": null,
       "grad_window": null,
       "live_verified": "api",
-      "level": "unlabeled",
-      "level_basis": "Associate level; required 1 year of experience in coding, testing and implementing technical solutions; no senior duties",
+      "level": "new-grad title",
+      "level_basis": null,
+      "no_sponsorship": false
+    },
+    {
+      "title": "Associate Technical Engineer",
+      "url": "https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/PA-Working-at-Home---Pennsylvania/Associate-Technical-Engineer_J288320",
+      "location": "PA, Working at Home - Pennsylvania",
+      "opened": "2026-12-17",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "new-grad title",
+      "level_basis": null,
       "no_sponsorship": false
     }
   ],
-  "dropped": [
-    {
-      "url": "https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/PA-Working-at-Home---Pennsylvania/Associate-Software-Engineer_J290145",
-      "reason": "gone: Workday detail API answers 403 permission denied (S22, taken down) and the board no longer lists it"
-    }
-  ],
+  "dropped": [],
   "last_cycle_opened": "2025-12-03",
-  "last_cycle_basis": "tracker first seen: Associate Software Engineer (2025-12-03)",
+  "last_cycle_basis": "tracker first seen 2025-12-03",
   "excluded_reason": null,
   "no_sponsorship": false,
-  "checked": "2026-11-17",
-  "company": "Highmark Health",
-  "tier": 5,
-  "status": "open",
   "jobs_page": "https://highmarkhealth.wd1.myworkdayjobs.com/highmark",
   "jobs_spec": "wd:highmarkhealth/wd1/highmark",
-  "evidence": "Workday full board (1881) read 2026-11-17: Associate Software Engineer J290145 is off the board (403 S22). Associate Technical Engineer J291538 is live (Associate, 1 yr required, coding and testing, endDate 2026-11-19), counted as unlabeled. J288021-1 says US citizen required, left out. Software Engineer roles ask 3+ yrs; enGen interns not counted.",
-  "confidence": "medium",
-  "jobs_spec_basis": "saved board unflagged; confirmed via API"
+  "evidence": "2026-12-23 sweep of wd:highmarkhealth/wd1/highmark: read all 1785. 47 possible software jobs, 2 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "wd:highmarkhealth/wd1/highmark is the board its careers page uses"
 }

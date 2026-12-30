@@ -1,30 +1,31 @@
 {
- "company": "Edgehog Trading",
- "tier": 4,
- "checked": "2026-11-20",
- "status": "open",
- "postings": [
-  {
-   "title": "Graduate Software Engineer",
-   "url": "https://ats.rippling.com/edgehog-trading/jobs/0d6b0e5c-be84-4324-8ee3-b875504e01d8",
-   "location": "Chicago, IL",
-   "opened": "2026-09-02",
-   "date_source": "page data createdOn 2026-09-02",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "browser",
-   "level": "new-grad title",
-   "level_basis": "\"Graduate\" title; final year of study toward BA/BS/MS/PhD; base $140,000",
-   "no_sponsorship": false
-  }
- ],
- "dropped": [],
- "last_cycle_opened": "2025-08-18",
- "last_cycle_basis": "jobs.py history tracker first seen 2025-08-18",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://ats.rippling.com/edgehog-trading/jobs",
- "jobs_spec": null,
- "evidence": "Rippling board (13 jobs) and the Graduate Software Engineer page read over HTTP 2026-11-20: Chicago, final year of study, listed on the board with description and apply form, no deadline. Full Stack Developer needs 3+ yrs; other roles senior or trading.",
- "confidence": "medium"
+  "company": "Edgehog Trading",
+  "tier": 4,
+  "status": "open",
+  "postings": [
+    {
+      "title": "Graduate Software Engineer",
+      "url": "https://ats.rippling.com/edgehog-trading/jobs/0d6b0e5c-be84-4324-8ee3-b875504e01d8",
+      "location": "Chicago, IL",
+      "opened": "2026-09-02",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": "final year of study",
+      "live_verified": "api",
+      "level": "new-grad title",
+      "level_basis": null,
+      "no_sponsorship": false
+    }
+  ],
+  "dropped": [],
+  "last_cycle_opened": "2025-08-18",
+  "last_cycle_basis": "jobs.py history tracker first seen 2025-08-18",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://ats.rippling.com/edgehog-trading/jobs",
+  "jobs_spec": "rip:edgehog-trading",
+  "evidence": "2026-12-27 sweep of rip:edgehog-trading: read all 12. 2 possible software jobs, 1 counted.",
+  "confidence": "high",
+  "checked": "2026-12-27",
+  "jobs_spec_basis": "Rippling public board API (api.rippling.com) for edgehog-trading; no jobs.py spec"
 }

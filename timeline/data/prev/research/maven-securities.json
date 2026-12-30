@@ -1,16 +1,22 @@
 {
   "company": "Maven Securities",
   "tier": 4,
+  "checked": "2026-12-23",
   "status": "closed",
   "postings": [],
+  "dropped": [
+    {
+      "url": "https://job-boards.greenhouse.io/mavensecuritiesholdingltd/jobs/8048802",
+      "reason": "gone: NOT ON THE BOARD and absent from full gh board; earlier page showed no longer open"
+    }
+  ],
   "last_cycle_opened": "2025-11-13",
-  "last_cycle_basis": "tracker: Graduate Developer Programme (Chicago) first seen 2025-11-13",
+  "last_cycle_basis": "tracker last cycle 2025-11-13",
   "excluded_reason": null,
   "no_sponsorship": false,
   "jobs_page": "https://job-boards.greenhouse.io/mavensecuritiesholdingltd",
   "jobs_spec": "gh:mavensecuritiesholdingltd",
-  "evidence": "Greenhouse full board (36) read 2026-11-11: Graduate Developer Chicago 8048802 (first seen 2026-08-03) is not on the board and the API returns 404, so closed. Chicago Trading Systems, UI and C++ roles state no level or years (left out). 2027 programs are trader or London spring weeks.",
-  "confidence": "medium",
-  "checked": "2026-11-11",
-  "dropped": []
+  "evidence": "2026-12-23 sweep of gh:mavensecuritiesholdingltd: read all 35. 5 possible software jobs, 0 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "gh:mavensecuritiesholdingltd is the board its careers page uses"
 }

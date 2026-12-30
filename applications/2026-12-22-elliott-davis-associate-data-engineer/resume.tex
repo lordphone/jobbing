@@ -1,0 +1,55 @@
+% Elliott Davis — Associate Data Engineer — R1237
+\documentclass[11pt, letterpaper]{article}
+\input{../../shared/preamble}
+
+\begin{document}
+
+\header{Mountain View, CA}
+
+\section{Education}
+\edu{Carnegie Mellon University}{M.S.\ in Software Engineering \ $|$ \ GPA: 4.0 / 4.0}{Expected May 2027}{}
+Selected Coursework: Data Science for Software Engineering, Distributed Systems, Machine Learning\\[1pt]
+\edu{University of Wisconsin--Madison}{B.S.\ in Computer Science \& B.S.\ in Computer Engineering \ $|$ \ GPA: 3.72 / 4.0}{May 2024}{}
+Selected Coursework: Algorithms, Software Engineering, Data Structure \& Programming III
+
+\section{Work Experience}
+\role{NewsBreak}{Software Engineering Intern}{May -- August 2026}{Mountain View, CA}
+\begin{itemize}
+  \item Built a Python pipeline that ingests, scores, and deduplicates news articles on a schedule and records why each one was sent or dropped; validated it on 4{,}100+ logged decisions in shadow mode on live traffic before launch, cutting low-value alerts from 34\% to 4\%.
+  \item Integrated nine third-party data and service APIs, including sports statistics and video, into one FastAPI and MongoDB backend, which grew from its first commit to 89 REST endpoints and 26 collections.
+  \item Raised data and code reliability with $\sim$1{,}450 offline tests gating every merge, including a database stand-in that reproduces a production query failure that had silently returned incomplete results.
+  \item Diagnosed a 5-day silent outage of a scheduled job and fixed it with paired deadlines, and traced a 65\% failure rate in another team's LLM pipeline to an unbounded reasoning loop.
+  \item Instrumented \href{https://apps.apple.com/app/id6762649287}{SportsBreak} ($\sim$6{,}000 installs) with a 72-event analytics catalog in Amplitude, and set up Prometheus and Grafana dashboards for its backend on AWS EKS.
+  \item Introduced the team's Jira backlog unprompted, wrote 34 API specs and $\sim$10{,}000 lines of engineering docs, and onboarded the second engineer.
+\end{itemize}
+
+\role{Haddee Education}{Engineering Lead}{June -- September 2025}{San Diego, CA}
+\begin{itemize}
+  \item Designed the database schemas and REST APIs behind LangChain features for resume parsing, improvement suggestions, and AI job matching.
+  \item Led an 8-intern team through Agile sprints to ship a React, Next.js, FastAPI, and Supabase web app from 0$\to$1 on GCP App Engine, breaking down user stories and leading pull-request reviews.
+\end{itemize}
+
+\role{ZenAI --- MiraclePlus (Formerly YC China) F23}{Full Stack Developer}{September -- December 2023}{Beijing, China}
+\begin{itemize}
+  \item Engineered a VC-backed startup's LLM mock-interview web app from 0$\to$1 as the sole engineer in React, Next.js, Supabase, and PostgreSQL; owned authentication, session state, and database interactions.
+  \item Worked with recruiters on scoring requirements, demoed the product, and iterated with clients until three 200--500-person companies signed contracts.
+\end{itemize}
+
+\section{Projects \& Research}
+\begin{itemize}
+  \item \textbf{\href{https://github.com/lordphone/jobbing}{jobbing}:} Created a job-search system with Claude Code and Python that collects hiring data on $\sim$1{,}900 companies from their own job boards; validation scripts reject stale or malformed files.
+  \item \textbf{\href{https://github.com/lordphone/my-av}{my-av}:} Developed a data pipeline over 33 hours of driving video and trained a PyTorch CNN-GRU on it to predict steering angle and speed, on local CUDA and GCP Vertex AI.
+  \item \textbf{codingplans:} Building a website that rates LLM coding plans; bought Z.AI, MiniMax, and Kimi plans and tested KV caching, long context, and needle-in-a-haystack to show which cut caching or quantized heavily.
+  \item \textbf{ECE Leadership \& Engagement Fellow} (CMU, Aug 2026 -- present): Own budgeting, marketing, and outreach for ECE student programs, including company-sponsored hackathons and alumni events.
+\end{itemize}
+
+\section{Skills}
+\begin{tabularx}{\textwidth}{@{}l @{\hspace{7pt}} >{\raggedright\arraybackslash}X@{}}
+  \textbf{Languages} & SQL, Python, Java, TypeScript, JavaScript, Go, Bash \\[1pt]
+  \textbf{Data \& ML} & PostgreSQL, MySQL, MongoDB, Supabase, Redis Streams, NumPy, PyTorch, Amplitude \\[1pt]
+  \textbf{Cloud \& Tools} & AWS, GCP, Docker, Kubernetes (EKS), Terraform, Git, GitHub Actions, REST APIs, Jira \\[1pt]
+  \textbf{AI Tools} & Claude Code / AI coding tools, MCP, LLM tool calling / agents, RAG, LangChain, Langfuse \\[1pt]
+  \textbf{Certifications} & AWS Certified Solutions Architect -- Associate, AWS Certified Cloud Practitioner \\
+\end{tabularx}
+
+\end{document}

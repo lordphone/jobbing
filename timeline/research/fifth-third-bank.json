@@ -1,21 +1,31 @@
 {
   "company": "Fifth Third Bank",
   "tier": 5,
-  "checked": "2026-11-20",
-  "status": "closed",
-  "postings": [],
-  "dropped": [
+  "checked": "2026-12-27",
+  "status": "open",
+  "postings": [
     {
-      "url": "https://fifththird.wd5.myworkdayjobs.com/53careers/job/Cincinnati-OH/Data-Engineer-I-Regulatory-Reporting_R74837-1",
-      "reason": "gone: Workday detail API says CLOSED (canApply false) and not on the board"
+      "title": "Platform Engineer I",
+      "url": "https://fifththird.wd5.myworkdayjobs.com/53careers/job/Cincinnati-OH/Platform-Engineer-I_R75932-1",
+      "location": "Cincinnati, OH; Detroit, MI",
+      "opened": "2026-12-15",
+      "date_source": "job board",
+      "deadline": "2027-01-02",
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "new-grad title",
+      "level_basis": null,
+      "no_sponsorship": true
     }
   ],
+  "dropped": [],
   "last_cycle_opened": "2025-07-07",
   "last_cycle_basis": "tracker first seen: 'Consumer IT - Data Engineer I' 2025-07-07 (Fifth Third Workday)",
   "excluded_reason": null,
   "no_sponsorship": false,
   "jobs_page": "https://fifththird.wd5.myworkdayjobs.com/53careers",
   "jobs_spec": "wd:fifththird/wd5/53careers",
-  "evidence": "Workday board (120) read 2026-11-20: Data Engineer I R74837-1 now CLOSED/not on board (ended 2026-11-18). Only other engineer role AI Engineer R70497 asks 6+ yrs; Director is senior.",
-  "confidence": "medium"
+  "evidence": "2026-12-27 sweep of wd:fifththird/wd5/53careers: read all 1003. 3 possible software jobs, 1 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "saved board confirmed; jobs.py board read in full"
 }

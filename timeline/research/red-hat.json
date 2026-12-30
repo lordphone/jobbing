@@ -1,33 +1,30 @@
 {
-  "company": "Red Hat",
-  "tier": 4,
-  "checked": "2026-11-20",
-  "status": "open",
+  "checked": "2026-12-27",
   "postings": [
     {
       "title": "Software Engineer",
       "url": "https://redhat.wd5.myworkdayjobs.com/jobs/job/Lowell/Software-Engineer_R-057957-1",
-      "location": "Lowell, MA; Raleigh, NC",
+      "location": "Lowell; Raleigh",
       "opened": "2026-11-09",
-      "date_source": "workday startDate",
+      "date_source": "job board",
       "deadline": "2027-02-01",
       "grad_window": null,
       "live_verified": "api",
       "level": "unlabeled",
-      "level_basis": "requires \"Java and/or Rust programming experience; professional or academic experience\"; no years asked, no senior duties; $110,940-$177,280",
+      "level_basis": "No years; 'professional or academic experience is required'",
       "no_sponsorship": false
     },
     {
-      "title": "Site Reliability Engineer",
-      "url": "https://redhat.wd5.myworkdayjobs.com/jobs/job/Raleigh/Site-Reliability-Engineer_R-060248",
-      "location": "Raleigh, NC; Remote (US)",
-      "opened": "2026-10-29",
-      "date_source": "workday startDate",
-      "deadline": "2026-12-26",
+      "title": "Software Engineer",
+      "url": "https://redhat.wd5.myworkdayjobs.com/jobs/job/Boston/Software-Engineer_R-061086",
+      "location": "Boston",
+      "opened": "2026-12-14",
+      "date_source": "job board",
+      "deadline": "2027-02-27",
       "grad_window": null,
       "live_verified": "api",
       "level": "unlabeled",
-      "level_basis": "requires \"Bachelor's ... and two (2) years of experience ... OR Master's degree\" in CS; $112,902-$169,640",
+      "level_basis": "requires 2+ years at most: \"oreign equivalent) in Computer Science or related field and two (2) years of experience in the job offered or related ro\"",
       "no_sponsorship": false
     }
   ],
@@ -36,8 +33,12 @@
   "last_cycle_basis": "Tracker history: 'Associate Software Software Engineer' (Durham/Raleigh/Boston), first seen 2025-09-15.",
   "excluded_reason": null,
   "no_sponsorship": false,
+  "company": "Red Hat",
+  "tier": 4,
+  "status": "open",
   "jobs_page": "https://redhat.wd5.myworkdayjobs.com/jobs",
   "jobs_spec": "wd:redhat/wd5/jobs",
-  "evidence": "Workday API full board (140) 2026-11-20: Software Engineer R-057957 (no years asked, ends 2027-02-01) and SRE R-060248 (2 yrs or master's) both live; kept.",
-  "confidence": "medium"
+  "evidence": "2026-12-27 sweep of wd:redhat/wd5/jobs: read all 132. 3 possible software jobs, 2 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "wd:redhat/wd5/jobs is the board its careers page uses"
 }

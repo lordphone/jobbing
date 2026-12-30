@@ -1,22 +1,31 @@
 {
- "company": "Illumina",
- "tier": 4,
- "status": "closed",
- "last_cycle_opened": null,
- "last_cycle_basis": "none found; no tracker history",
- "dropped": [
-  {
-   "url": "https://illumina.wd1.myworkdayjobs.com/illumina-careers/job/US---California---San-Diego/Software-Development-Test-Engineer-1_43752-JOB",
-   "reason": "gone: jobs.py detail says CLOSED (Workday canApply=false) and it is not on the board or in a 'software' search"
-  }
- ],
- "jobs_page": "https://illumina.wd1.myworkdayjobs.com/illumina-careers",
- "jobs_spec": "wd:illumina/wd1/illumina-careers",
- "jobs_spec_basis": "saved board read in full (60) and still lists this company's postings",
- "evidence": "Workday board (60, full) and 'software' search (57) read 2026-11-20. Software Development Test Engineer 1 (San Diego, posted 2026-11-16) now CLOSED. Remaining US software roles are staff, senior or director; entry titles are Singapore or process development.",
- "confidence": "medium",
- "checked": "2026-11-20",
- "postings": [],
- "excluded_reason": null,
- "no_sponsorship": false
+  "company": "Illumina",
+  "tier": 4,
+  "status": "open",
+  "postings": [
+    {
+      "title": "Software Engineer 2",
+      "url": "https://illumina.wd1.myworkdayjobs.com/illumina-careers/job/US---Remote/Software-Engineer-2_43757-JOB-1",
+      "location": "US - Remote",
+      "opened": "2026-12-16",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "\"advanced degree without experience\"",
+      "no_sponsorship": true
+    }
+  ],
+  "dropped": [],
+  "last_cycle_opened": null,
+  "last_cycle_basis": "none found",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://illumina.wd1.myworkdayjobs.com/illumina-careers",
+  "jobs_spec": "wd:illumina/wd1/illumina-careers",
+  "evidence": "2026-12-27 sweep of wd:illumina/wd1/illumina-careers: read all 199. 2 possible software jobs, 1 counted.",
+  "confidence": "high",
+  "checked": "2026-12-27",
+  "jobs_spec_basis": "wd:illumina/wd1/illumina-careers is the board its careers page uses"
 }

@@ -1,26 +1,17 @@
 {
  "company": "Cursor",
  "tier": 1,
- "checked": "2026-11-20",
+ "checked": "2026-12-27",
  "status": "closed",
  "postings": [],
- "dropped": [
-  {
-   "url": "https://jobs.ashbyhq.com/cursor/164e27cd-289e-4bcd-8aaf-5280e75c5ed6",
-   "reason": "gone: not on Ashby board (88, full) 2026-11-20; page showed 404 in browser 2026-11-16"
-  },
-  {
-   "url": "https://jobs.ashbyhq.com/cursor/d0e5b41d-84ab-4887-bd3a-55589b11dd7b",
-   "reason": "gone: page showed 404 on 2026-11-16; reposted as 164e27cd, also gone"
-  }
- ],
+ "dropped": [],
  "last_cycle_opened": null,
- "last_cycle_basis": "none found: tracker shows only this cycle's New Grad posting (first seen 2026-09-09)",
+ "last_cycle_basis": "trackers show only this cycle's New Grad posting (first seen 2026-09-09)",
  "excluded_reason": null,
  "no_sponsorship": false,
- "jobs_page": "https://jobs.ashbyhq.com/cursor",
- "jobs_spec": "ashby:cursor",
- "jobs_spec_basis": "saved board read in full and still lists this company's postings",
- "evidence": "Ashby board (88, full) read 2026-11-20: Software Engineer, New Grad 2027 (opened 2026-09-08) no longer listed (404 on 2026-11-16). Remaining SWE roles ask 3+ yrs at $160K+, FDE senior, none entry-labeled.",
- "confidence": "high"
+ "jobs_page": "https://cursor.com/careers",
+ "jobs_spec": null,
+ "evidence": "cursor.com/careers says No open positions; banner says Cursor is now Grok Build (SpaceX). Tracker New Grad 2027 posting gone. SpaceXAI hiring is tracked under SpaceXAI.",
+ "confidence": "medium",
+ "jobs_spec_basis": "ashby:cursor no longer exists; careers page lists no openings and links no board"
 }

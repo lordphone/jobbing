@@ -1,7 +1,7 @@
 {
  "company": "Lawrence Berkeley National Laboratory (Berkeley Lab)",
  "tier": 4,
- "checked": "2026-11-20",
+ "checked": "2026-12-27",
  "status": "not_yet",
  "postings": [],
  "dropped": [],
@@ -11,6 +11,7 @@
  "no_sponsorship": false,
  "jobs_page": "https://lbl.taleo.net/careersection/5/jobsearch.ftl?searchType=1&lang=en",
  "jobs_spec": null,
- "evidence": "Taleo search REST (77 jobs, all pages) read 2026-11-20 plus postings opened: Platform Engineer KBase needs 5+ yrs (3+ with Master's is the Quantum Simulations Software Developer), HPC Platform Engineer 8+ yrs. Rest are postdocs, scientists, technicians. No entry-level SWE live.",
+ "jobs_spec_basis": "Taleo careersection 5 read via its jobboard JSON endpoint",
+ "evidence": "Taleo JSON search read (92 jobs): software roles need 5+ years (Genomics, AI Co-Scientist), 12+ (network automation), Level 3/4 (HPC) or are senior. No entry-level SWE yet.",
  "confidence": "medium"
 }

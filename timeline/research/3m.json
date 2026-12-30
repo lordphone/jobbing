@@ -1,31 +1,44 @@
 {
- "company": "3M",
- "tier": 5,
- "status": "open",
- "postings": [
-  {
-   "title": "AI/Machine Learning Engineer (posting text: AI Software Developer, Early Career)",
-   "url": "https://3m.wd1.myworkdayjobs.com/Search/job/US-Minnesota-Maplewood/AI-Machine-Learning-Engineer_R01170506",
-   "location": "Maplewood, MN",
-   "opened": "2026-09-04",
-   "date_source": "workday startDate",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "unlabeled",
-   "level_basis": "'As an AI Software Developer, Early Career... you will join an internal incubator'; clearly scoped assignments with senior developers; Bachelor's path, though text also lists 5 yrs Python programming ability. Kept because an earlier run counted it and nothing new rules it out",
-   "no_sponsorship": true
-  }
- ],
- "last_cycle_opened": null,
- "last_cycle_basis": "no US Jul 2025-Jan 2026 entry SWE record found in tracker history",
- "jobs_page": "https://3m.wd1.myworkdayjobs.com/Search",
- "jobs_spec": "wd:3m/wd1/Search",
- "jobs_spec_basis": "saved board confirmed; Workday CXS via curl works",
- "evidence": "Workday board (40) read 2026-11-20; AI/ML Engineer R01170506 (Early Career wording, Maplewood MN) not in the list but detail still live (startDate 2026-09-04), kept as counted earlier. Other software roles India or senior. No sponsorship.",
- "confidence": "medium",
- "checked": "2026-11-20",
- "dropped": [],
- "no_sponsorship": false,
- "excluded_reason": null
+  "company": "3M",
+  "tier": 5,
+  "checked": "2026-12-27",
+  "status": "open",
+  "postings": [
+    {
+      "title": "AI/Machine Learning Engineer",
+      "url": "https://3m.wd1.myworkdayjobs.com/Search/job/US-Minnesota-Maplewood/AI-Machine-Learning-Engineer_R01170506",
+      "location": "US, Minnesota, Maplewood",
+      "opened": "2026-09-04",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "\"AI Software Developer, Early Career\"",
+      "no_sponsorship": true
+    },
+    {
+      "title": "Application Engineer",
+      "url": "https://3m.wd1.myworkdayjobs.com/Search/job/US-Texas-Austin/Application-Engineer_R01175464",
+      "location": "US, Texas, Austin",
+      "opened": "2026-12-17",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "requires 2+ years at most: \"and verified prior to start) from an accredited institution Two (2) years of experience working with electrical systems \"",
+      "no_sponsorship": true
+    }
+  ],
+  "dropped": [],
+  "last_cycle_opened": null,
+  "last_cycle_basis": "no US Jul 2025-Jan 2026 entry SWE record found in tracker history",
+  "excluded_reason": null,
+  "no_sponsorship": true,
+  "jobs_page": "https://3m.wd1.myworkdayjobs.com/Search",
+  "jobs_spec": "wd:3m/wd1/Search",
+  "evidence": "2026-12-27 sweep of wd:3m/wd1/Search: read all 689. 41 possible software jobs, 2 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "Workday board read in full via API"
 }

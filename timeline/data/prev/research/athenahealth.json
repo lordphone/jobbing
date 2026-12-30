@@ -1,16 +1,31 @@
 {
- "company": "athenahealth",
- "tier": 5,
- "status": "not_yet",
- "last_cycle_opened": "2025-12-10",
- "last_cycle_basis": "GitHub tracker first seen 2025-12-10 Software Developer AMTS Boston (not first-party)",
- "jobs_page": "https://athenahealth.wd1.myworkdayjobs.com/External",
- "jobs_spec": "wd:athenahealth/wd1/External",
- "evidence": "Workday CXS board (40 listed, full) read 2026-11-17: US engineering roles are Senior/Lead/Principal/Manager/Architect; MTS roles are Bangalore or Chennai only. No entry-level US SWE live. Has an AMTS/Associate SWE track (Dec 2025 tracker sighting).",
- "confidence": "high",
- "checked": "2026-11-17",
- "postings": [],
- "dropped": [],
- "excluded_reason": null,
- "no_sponsorship": false
+  "company": "athenahealth",
+  "tier": 5,
+  "checked": "2026-12-23",
+  "status": "open",
+  "postings": [
+    {
+      "title": "Associate Application Security Engineer",
+      "url": "https://athenahealth.wd1.myworkdayjobs.com/External/job/Remote---MA/Associate-Application-Security-Engineer_R15689",
+      "location": "Remote - MA; Remote USA",
+      "opened": "2026-11-23",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "new-grad title",
+      "level_basis": null,
+      "no_sponsorship": true
+    }
+  ],
+  "dropped": [],
+  "last_cycle_opened": "2025-12-10",
+  "last_cycle_basis": "GitHub tracker first seen 2025-12-10 Software Developer AMTS Boston (not first-party)",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://athenahealth.wd1.myworkdayjobs.com/External",
+  "jobs_spec": "wd:athenahealth/wd1/External",
+  "jobs_spec_basis": "saved board confirmed: API lists 70 jobs in full; careers page loads same Workday site",
+  "evidence": "2026-12-23 sweep of wd:athenahealth/wd1/External: read all 81. 2 possible software jobs, 1 counted.",
+  "confidence": "high"
 }

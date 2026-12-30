@@ -1,29 +1,17 @@
 {
- "company": "West Monroe",
- "tier": 5,
- "checked": "2026-11-17",
- "postings": [],
- "dropped": [
-  {
-   "url": "https://westmonroe.com/careers/job-details-students?gh_jid=6183016004",
-   "reason": "gone: gh API 404 'Job not found', not on gh:westmonroe5 board (37), job-details-students page renders empty with no title or Apply button, not in student job list"
-  },
-  {
-   "url": "https://westmonroe.com/careers/job-details-students?gh_jid=6181199004",
-   "reason": "gone: gh API 404 'Job not found', not on gh:westmonroe5 board (37), job-details-students page renders empty with no title or Apply button, not in student job list"
-  },
-  {
-   "url": "https://westmonroe.com/careers/job-details-students?gh_jid=6183029004",
-   "reason": "gone: gh API 404 'Job not found', not on gh:westmonroe5 board (37), job-details-students page renders empty with no title or Apply button, not in student job list"
-  }
- ],
- "last_cycle_opened": null,
- "last_cycle_basis": "no last-cycle SWE posting found in tracker history; this cycle's intern postings opened 2026-08-28",
- "excluded_reason": null,
- "no_sponsorship": false,
- "status": "closed",
- "jobs_page": "https://www.westmonroe.com/careers/job-search-students",
- "jobs_spec": "gh:westmonroe5",
- "evidence": "gh:westmonroe5 board (34, full) read 2026-11-17. The three 2027 Software Engineering (AI Concentration) Consultant reqs (first published 2026-10-05) are still gone (API 404, not on board). Remaining 2027 Platforms & Business and Data & Analytics Consultant roles are consulting (Salesforce, ServiceNow, NetSuite), not SWE.",
- "confidence": "medium"
+  "company": "West Monroe",
+  "tier": 5,
+  "checked": "2026-12-27",
+  "status": "closed",
+  "postings": [],
+  "dropped": [],
+  "last_cycle_opened": null,
+  "last_cycle_basis": "no last-cycle SWE posting found in tracker history; this cycle's intern postings opened 2026-08-28",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://www.westmonroe.com/careers/job-search-students",
+  "jobs_spec": "gh:westmonroe5",
+  "jobs_spec_basis": "students careers page embeds greenhouse board westmonroe5, which lists 0 jobs now; kept",
+  "evidence": "2026-12-27 sweep of gh:westmonroe5: read all 6. 0 possible software jobs, 0 counted.",
+  "confidence": "high"
 }

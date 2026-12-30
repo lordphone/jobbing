@@ -1,0 +1,54 @@
+% Apple — Software Engineer (Forward Deployed Engineer), IS&T - SAP Cloud Platform — Role Number 200700325
+\documentclass[11pt, letterpaper]{article}
+\input{../../shared/preamble}
+
+\begin{document}
+
+\header{Mountain View, CA}
+
+\section{Education}
+\edu{Carnegie Mellon University}{M.S.\ in Software Engineering \ $|$ \ GPA: 4.0 / 4.0}{Expected May 2027}{}
+Selected Coursework: Distributed Systems, Large Language Model Systems, Foundations of Software Engineering\\[1pt]
+\edu{University of Wisconsin--Madison}{B.S.\ in Computer Science \& B.S.\ in Computer Engineering \ $|$ \ GPA: 3.72 / 4.0}{May 2024}{}
+Selected Coursework: Operating Systems, Large Language Models in Practice, Software Engineering, Algorithms
+
+\section{Work Experience}
+\role{NewsBreak}{Software Engineering Intern}{May -- August 2026}{Mountain View, CA}
+\begin{itemize}
+  \item Stood up the \href{https://apps.apple.com/app/id6762649287}{SportsBreak} backend on AWS EKS by day 3 of the internship with Docker, Helm, and Jenkins, then traced blocked mobile clients through DNS, TLS, and admission policy and got a public domain set up.
+  \item Diagnosed a 65\% run-failure rate in another team's LLM pipeline as an unbounded reasoning loop using Langfuse, sized an output-token cap that would not have truncated any observed successful run, and found a Helm environment variable overriding the code default.
+  \item Fixed a 5-day silent outage of a Kubernetes CronJob, where one run stuck pulling its image blocked every later run, by setting deadlines on both the job and its scheduler.
+  \item Caught a stale ArgoCD app, pinned to an old release with auto-sync and pruning on, that would have wiped out Jenkins deployments; set up Prometheus metrics and Grafana dashboards for the cluster's nodes.
+  \item Built an LLM search API that runs fixed RAG retrieval on the first question and a capped tool-calling agent on follow-ups; the server resolves every citation, so the model cannot invent a URL, and new entity resolution got 20/20 logged queries right that used to return nothing.
+  \item Moved nine third-party integrations behind the backend so the mobile app ships with no API credentials, and grew the service to 89 REST endpoints with $\sim$1{,}450 offline tests gating every merge in GitHub Actions.
+\end{itemize}
+
+\role{Haddee Education}{Engineering Lead}{June -- September 2025}{San Diego, CA}
+\begin{itemize}
+  \item Led an 8-intern team through Agile sprints to ship a React, Next.js, FastAPI, and Supabase MVP on GCP App Engine; designed schemas and REST APIs for LangChain resume parsing and AI job matching.
+  \item Broke down user stories, led PR reviews, and mentored interns on Git workflows, testing protocols, and scalable code practices.
+\end{itemize}
+
+\role{ZenAI --- MiraclePlus (Formerly YC China) F23}{Full Stack Developer}{September -- December 2023}{Beijing, China}
+\begin{itemize}
+  \item Developed a VC-backed startup's LLM mock-interview web app from 0$\to$1 as the sole engineer in React, Next.js, Supabase, and PostgreSQL; owned authentication, session state, and database interactions.
+  \item Worked directly with recruiters and clients to turn feedback into product changes, and demoed the app until three 200--500-person companies signed contracts.
+\end{itemize}
+
+\section{Projects \& Research}
+\begin{itemize}
+  \item \textbf{\href{https://github.com/lordphone/jobbing}{jobbing}:} Automated my job search with Claude Code skills and Python scripts: Sonnet sub-agents track new-grad hiring at $\sim$1{,}900 companies, and a validator sends failed research back for a rerun.
+  \item \textbf{my-av:} Trained a PyTorch CNN-GRU that predicts steering angle and speed from 1-second video clips, with a data pipeline over 33 hours of Comma2k19 driving footage and training on GCP Vertex AI.
+  \item \textbf{Control \& Learning Group} (CMU, Feb -- June 2026): Mapped natural-language instructions to formal safety specifications with multi-turn LLMs, and built Bayesian estimators for real-time road friction.
+\end{itemize}
+
+\section{Skills}
+\begin{tabularx}{\textwidth}{@{}l @{\hspace{7pt}} >{\raggedright\arraybackslash}X@{}}
+  \textbf{Cloud \& DevOps} & Kubernetes (EKS), AWS, GCP, Docker, Helm, Terraform, ArgoCD, Jenkins, GitHub Actions, Prometheus, Grafana, Linux \\[1pt]
+  \textbf{Languages} & Python, TypeScript, Bash, Go, Java, JavaScript, SQL, C, Swift \\[1pt]
+  \textbf{AI \& Agents} & LLM Agents, Tool Calling, MCP, RAG, LangChain, Langfuse, Claude Code \\[1pt]
+  \textbf{Backend \& Data} & FastAPI, REST APIs, Next.js, React, MongoDB, PostgreSQL, Redis Streams, pytest \\[1pt]
+  \textbf{Certifications} & AWS Certified Solutions Architect -- Associate, AWS Certified Cloud Practitioner \\
+\end{tabularx}
+
+\end{document}

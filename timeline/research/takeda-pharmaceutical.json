@@ -1,16 +1,17 @@
 {
   "company": "Takeda Pharmaceutical",
   "tier": 5,
+  "checked": "2026-12-27",
   "status": "no_program_found",
-  "last_cycle_basis": "none found; no tracker history",
-  "jobs_page": "https://jobs.takeda.com/search-jobs",
-  "jobs_spec": null,
-  "evidence": "jobs.takeda.com search over HTTP 2026-11-20 (software engineer, developer, data engineer, machine learning, AI engineer, graduate, early career, associate software, full stack, entry level, new grad): only managers, directors, senior/principal, bioprocess engineers, product owners and interns. No US or Canada entry-level SWE.",
-  "confidence": "medium",
-  "checked": "2026-11-20",
   "postings": [],
   "dropped": [],
   "last_cycle_opened": null,
+  "last_cycle_basis": "none found",
   "excluded_reason": null,
-  "no_sponsorship": false
+  "no_sponsorship": false,
+  "jobs_page": "https://jobs.takeda.com/search-jobs",
+  "jobs_spec": "tb:jobs.takeda.com",
+  "jobs_spec_basis": "no API; jobs.takeda.com sitemap and searches over HTTP",
+  "evidence": "2026-12-27 sweep of tb:jobs.takeda.com: read all 920. 0 possible software jobs, 0 counted.",
+  "confidence": "high"
 }

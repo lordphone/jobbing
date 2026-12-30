@@ -1,17 +1,31 @@
 {
- "company": "1X Technologies",
- "tier": 3,
- "status": "closed",
- "last_cycle_opened": null,
- "last_cycle_basis": "no tracker history for new-grad SWE (only operator/analyst roles)",
- "jobs_page": "https://jobs.ashbyhq.com/1x",
- "jobs_spec": "ashby:1x",
- "evidence": "Ashby full board (107) re-read 2026-11-20. AI Residency is a fixed-term 3-6 month position, not counted. Backend SWE asks 10+ yrs, Device Management 5+, Simulation 5+, Open Call Research Engineer pays 250-300K. Earlier-counted Research Engineer, Robot Learning remains gone (status kept closed).",
- "confidence": "medium",
- "postings": [],
- "dropped": [],
- "no_sponsorship": false,
- "excluded_reason": null,
- "checked": "2026-11-20",
- "jobs_spec_basis": "saved board confirmed"
+  "company": "1X Technologies",
+  "tier": 3,
+  "checked": "2026-12-27",
+  "status": "open",
+  "postings": [
+    {
+      "title": "AI Residency",
+      "url": "https://jobs.ashbyhq.com/1x/5b2b4c73-13b5-46ca-8467-8024741a4b57",
+      "location": "San Carlos, CA",
+      "opened": "2026-06-17",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "new-grad title",
+      "level_basis": null,
+      "no_sponsorship": false
+    }
+  ],
+  "dropped": [],
+  "last_cycle_opened": null,
+  "last_cycle_basis": "no tracker or page history found",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://jobs.ashbyhq.com/1x",
+  "jobs_spec": "ashby:1x",
+  "evidence": "2026-12-27 sweep of ashby:1x: read all 143. 20 possible software jobs, 1 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "ashby:1x is the board its careers page uses"
 }

@@ -1,30 +1,70 @@
 {
- "company": "Teradyne",
- "tier": 5,
- "checked": "2026-11-17",
- "status": "open",
- "postings": [
-  {
-   "title": "Software Engineer I (Product Security)",
-   "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Software-Engineer%2C-%28Teradyne%2C-North-Reading%2C-MA%29-MA/1410993000/",
-   "location": "North Reading, MA",
-   "opened": "2026-07-21",
-   "date_source": "page text",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "browser",
-   "level": "unlabeled",
-   "level_basis": "'seeking a Software Engineer I'; requires 0-2 years of experience; $102,200-$163,500",
-   "no_sponsorship": true
-  }
- ],
- "dropped": [],
- "last_cycle_opened": "2024-07-31",
- "last_cycle_basis": "tracker/history: New Graduate Software Engineer North Reading MA, first seen 2024-07-31 (jobs.py history)",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://jobs.teradyne.com",
- "jobs_spec": null,
- "evidence": "jobs.teradyne.com search (530 jobs) fetched and US software postings opened 2026-11-17. Software Engineer I (Product Security, North Reading) live (Apply now, page date Nov 10, kept earlier opened), 0-2 yrs, not eligible for sponsorship. Other US SWE reqs are II, 5+ yrs, Experienced, or senior; New College Graduate programs are Applications/Test/Field engineers, not software.",
- "confidence": "medium"
+  "company": "Teradyne",
+  "tier": 5,
+  "status": "open",
+  "postings": [
+    {
+      "title": "Software Engineer (Teradyne, Agoura Hills, CA)",
+      "url": "https://jobs.teradyne.com/Teradyne/job/Agoura-Hills-Software-Engineer-%28Teradyne%2C-Agoura-Hills%2C-CA%29-CA-91301/1460735600/",
+      "location": "Agoura Hills, CA, US",
+      "opened": "2026-12-22",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "\"looking for an entry-level software engineer\"",
+      "no_sponsorship": true
+    },
+    {
+      "title": "Software Engineer, (Teradyne, North Reading, MA)",
+      "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Software-Engineer%2C-%28Teradyne%2C-North-Reading%2C-MA%29-MA/1410993000/",
+      "location": "North Reading, MA, US",
+      "opened": "2026-07-21",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "requires 2+ years at most: \"gineering, Cybersecurity, or a related technical field with 2 years of experience OR Master's degree in Computer Science\"",
+      "no_sponsorship": true
+    },
+    {
+      "title": "Software Engineer, New College Graduate, (Teradyne, Agoura Hills, CA)",
+      "url": "https://jobs.teradyne.com/Teradyne/job/Agoura-Hills-Software-Engineer%2C-New-College-Graduate%2C-%28Teradyne%2C-Agoura-Hills%2C-CA%29-CA-91301/1460436900/",
+      "location": "Agoura Hills, CA, US",
+      "opened": "2026-12-21",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "new-grad title",
+      "level_basis": null,
+      "no_sponsorship": true
+    },
+    {
+      "title": "Software Machine Learning Engineer (Teradyne, North Reading, MA)",
+      "url": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Software-Machine-Learning-Engineer-%28Teradyne%2C-North-Reading%2C-MA%29-MA/1457946100/",
+      "location": "North Reading, MA, US",
+      "opened": "2026-12-11",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "\"2+ years of experience in machine learning\"",
+      "no_sponsorship": false
+    }
+  ],
+  "last_cycle_opened": "2024-07-31",
+  "last_cycle_basis": "tracker/history: New Graduate Software Engineer North Reading MA, first seen 2024-07-31 (jobs.py history)",
+  "jobs_page": "https://jobs.teradyne.com",
+  "jobs_spec": "sf:jobs.teradyne.com",
+  "jobs_spec_basis": "no API board; SuccessFactors careers site read over HTTP",
+  "evidence": "2026-12-23 sweep of sf:jobs.teradyne.com: read all 536. 36 possible software jobs, 4 counted.",
+  "confidence": "high",
+  "checked": "2026-12-23",
+  "dropped": [],
+  "excluded_reason": null,
+  "no_sponsorship": false
 }

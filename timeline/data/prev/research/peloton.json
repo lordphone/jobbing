@@ -1,16 +1,31 @@
 {
   "company": "Peloton",
   "tier": 4,
-  "checked": "2026-11-16",
-  "status": "not_yet",
-  "postings": [],
+  "checked": "2026-12-23",
+  "status": "open",
+  "postings": [
+    {
+      "title": "Machine Learning Engineer, CV",
+      "url": "https://careers.onepeloton.com/en/all-jobs/?gh_jid=8499629",
+      "location": "New York, New York",
+      "opened": "2026-12-21",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "requires 2+ years at most: \"gree equivalent) in Computer Science or a related field and two (2) years of experience in the job offered or a related \"",
+      "no_sponsorship": false
+    }
+  ],
   "dropped": [],
   "last_cycle_opened": "2026-03-26",
-  "last_cycle_basis": "tracker first seen: Software Engineer 1, NYC 2026-03-26 (spring posting, closed)",
+  "last_cycle_basis": "tracker first seen 2026-03-26 (earlier research file); off-cycle spring opening",
   "excluded_reason": null,
   "no_sponsorship": false,
   "jobs_page": "https://job-boards.greenhouse.io/peloton",
   "jobs_spec": "gh:peloton",
-  "evidence": "Greenhouse full board (36) read 2026-11-16: US software titles are Senior or III (ML Engineer III, Sr AI Engineer Full Stack); no entry SWE. Tracker saw Software Engineer 1 (NYC) 2026-03-26, spring timing.",
-  "confidence": "medium"
+  "evidence": "2026-12-23 sweep of gh:peloton: read all 56. 3 possible software jobs, 1 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "gh:peloton is the board its careers page uses"
 }

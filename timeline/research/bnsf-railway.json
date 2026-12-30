@@ -1,35 +1,49 @@
 {
- "company": "BNSF Railway",
- "tier": 5,
- "checked": "2026-11-20",
- "status": "open",
- "postings": [
-  {
-   "title": "Product, Platform & Enterprise Full Stack Software Engineer I/II (Remote - US)",
-   "url": "https://jobs.bnsf.com/us/en/job/95574/Product-Platform-Enterprise-Full-Stack-Software-Engineer-I-II-Remote-US",
-   "location": "Remote (US)",
-   "opened": "2026-07-28",
-   "date_source": "page text (Phenom postedDate)",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "browser",
-   "level": "unlabeled",
-   "level_basis": "title I/II; basic quals: bachelor's in CS, no years required; duties 'Write production-quality code for well-defined tasks'; salary $93,750-$175,000",
-   "no_sponsorship": false
-  }
- ],
- "dropped": [
-  {
-   "url": "https://jobs.bnsf.com/us/en/job/95881/bnsf-tech-Trainee-2027-Remote-US",
-   "reason": "gone: page ddo postingStatus 'Expired', no description or Apply Now"
-  }
- ],
- "last_cycle_opened": null,
- "last_cycle_basis": "no tracker history; no last-cycle open date found",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://jobs.bnsf.com/us/en/search-results?keywords=software",
- "jobs_spec": null,
- "evidence": "2026-11-20 fetched search page (7 jobs) and posting pages. Full Stack SWE I/II 95574 live (postingStatus Updated, bachelor's, no years, posted 2026-07-28). bnsf tech Trainee 2027 95881 postingStatus Expired. Infrastructure SWE II needs 3 yrs, others senior, intern or audit.",
- "confidence": "medium"
+  "company": "BNSF Railway",
+  "tier": 5,
+  "status": "open",
+  "postings": [
+    {
+      "title": "Product, Platform & Enterprise Full Stack Software Engineer I/II (Remote - US)",
+      "url": "https://jobs.bnsf.com/us/en/job/95574/Product-Platform-Enterprise-Full-Stack-Software-Engineer-I-II-Remote-US",
+      "location": "United States",
+      "opened": "2026-07-28",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "new-grad title",
+      "level_basis": null,
+      "no_sponsorship": false
+    },
+    {
+      "title": "bnsf tech Trainee 2027 (Remote - US)",
+      "url": "https://jobs.bnsf.com/us/en/job/95881/bnsf-tech-Trainee-2027-Remote-US",
+      "location": "United States",
+      "opened": "2026-09-04",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": "Start dates 2/1/2027, 6/14/2027, 9/20/2027",
+      "live_verified": "api",
+      "level": "new-grad title",
+      "level_basis": null,
+      "no_sponsorship": true
+    }
+  ],
+  "dropped": [
+    {
+      "url": "https://jobs.bnsf.com/us/en/job/BRSBRWUS96376EXTERNALENUS",
+      "reason": "gone: not among the 135 postings on its board"
+    }
+  ],
+  "last_cycle_opened": null,
+  "last_cycle_basis": "no tracker history",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://jobs.bnsf.com/us/en/search-results?keywords=software",
+  "jobs_spec": "ph:jobs.bnsf.com/us/en/search-results",
+  "evidence": "2026-12-27 sweep of ph:jobs.bnsf.com/us/en/search-results: read all 135. 6 possible software jobs, 2 counted.",
+  "confidence": "high",
+  "checked": "2026-12-27",
+  "jobs_spec_basis": "ph:jobs.bnsf.com/us/en/search-results is the board its careers page uses"
 }

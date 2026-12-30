@@ -1,46 +1,20 @@
 {
  "company": "Nominal",
  "tier": 3,
- "checked": "2026-11-20",
- "status": "open",
+ "checked": "2026-12-27",
+ "status": "unknown",
  "postings": [
   {
-   "title": "Software Engineer - New Grad (Summer 2027)",
-   "url": "https://jobs.gem.com/nominal/am9icG9zdDqzyjGh1V7-Ch-Nh0J_hwYU",
-   "location": "New York, NY; Los Angeles, CA; Austin, TX",
-   "opened": "2026-09-11",
-   "date_source": "gem first_published_at (api.gem.com)",
+   "title": "Product Engineer, Engineering Applications",
+   "url": "https://jobs.gem.com/nominal/am9icG9zdDriFg-AimZwx3kohra63lCV",
+   "location": "New York, United States",
+   "opened": "2026-11-08",
+   "date_source": "job board",
    "deadline": null,
-   "grad_window": "on track to graduate in Summer 2027 or sooner",
-   "live_verified": "api",
-   "level": "new-grad title",
-   "level_basis": "Title 'New Grad (Summer 2027)'",
-   "no_sponsorship": false
-  },
-  {
-   "title": "Mission Dev Engineer - New Grad (Summer 2027)",
-   "url": "https://jobs.gem.com/nominal/am9icG9zdDpgt_L0hB_S2rbd-acejJJS",
-   "location": "New York, NY; Los Angeles, CA",
-   "opened": "2026-09-20",
-   "date_source": "gem first_published_at (api.gem.com)",
-   "deadline": null,
-   "grad_window": "on track to graduate in Summer 2027 or sooner",
-   "live_verified": "api",
-   "level": "new-grad title",
-   "level_basis": "Title 'New Grad (Summer 2027)'",
-   "no_sponsorship": false
-  },
-  {
-   "title": "Instrumentation Engineer - New Grad (Summer 2027)",
-   "url": "https://jobs.gem.com/nominal/am9icG9zdDrespQGgGw-h1yZcUDntmT2",
-   "location": "New York, NY; Los Angeles, CA",
-   "opened": "2026-10-27",
-   "date_source": "gem first_published_at (api.gem.com)",
-   "deadline": null,
-   "grad_window": "graduating in Summer 2027 or sooner",
-   "live_verified": "api",
-   "level": "new-grad title",
-   "level_basis": "Title 'New Grad (Summer 2027)'",
+   "grad_window": null,
+   "live_verified": "no",
+   "level": "unlabeled",
+   "level_basis": "\"2+ years building and shipping software products\"",
    "no_sponsorship": false
   }
  ],
@@ -50,7 +24,8 @@
  "excluded_reason": null,
  "no_sponsorship": false,
  "jobs_page": "https://jobs.gem.com/nominal",
- "jobs_spec": null,
- "evidence": "Gem board read in full via api.gem.com (83 posts) 2026-11-20. Three Summer 2027 new-grad engineering postings (SWE, Mission Dev, Instrumentation) still listed. Mission Operations New Grad and London graduate roles left out. Other SWE roles ask 3+ yrs or are Lead/Staff.",
- "confidence": "high"
+ "jobs_spec": "gem:nominal",
+ "evidence": "jobs.gem.com returned HTTP 503 (board, posting, API) on repeated tries; nominal.io/careers still links it. Earlier open posting kept, not re-verified; retry later.",
+ "confidence": "low",
+ "jobs_spec_basis": "gem:nominal is the board its careers page uses"
 }

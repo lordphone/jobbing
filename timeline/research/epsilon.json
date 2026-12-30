@@ -1,8 +1,8 @@
 {
  "company": "Epsilon",
  "tier": 5,
- "checked": "2026-11-20",
- "status": "open",
+ "checked": "2026-12-27",
+ "status": "unknown",
  "postings": [
   {
    "title": "Associate, Client Integrations Engineer (New Grad Program)",
@@ -12,7 +12,7 @@
    "date_source": "publicis jibe api posted_date",
    "deadline": "2026-12-08",
    "grad_window": null,
-   "live_verified": "api",
+   "live_verified": "no",
    "level": "new-grad title",
    "level_basis": "Description: 'participate in our New Grad Program'; $73,000",
    "no_sponsorship": false
@@ -25,7 +25,7 @@
    "date_source": "publicis jibe api posted_date",
    "deadline": "2026-12-08",
    "grad_window": null,
-   "live_verified": "api",
+   "live_verified": "no",
    "level": "unlabeled",
    "level_basis": "Requires two or three years Java; no lead duties; $73,500-$136,500; borderline, kept from earlier run",
    "no_sponsorship": false
@@ -38,24 +38,19 @@
    "date_source": "publicis jibe api posted_date",
    "deadline": "2027-01-13",
    "grad_window": null,
-   "live_verified": "api",
+   "live_verified": "no",
    "level": "unlabeled",
    "level_basis": "Requires 'at least one year of professional software development experience'; B.S.; no lead duties; $73,500-$136,500",
    "no_sponsorship": false
   }
  ],
- "dropped": [
-  {
-   "url": "https://careers.publicisgroupe.com/jobs/166907",
-   "reason": "gone: Publicis Jibe API listing of all 3279 jobs on 2026-11-20 no longer includes req 166907"
-  }
- ],
+ "dropped": [],
  "last_cycle_opened": "2025-08-22",
  "last_cycle_basis": "GitHub tracker first seen 2025-08-22",
  "excluded_reason": null,
  "no_sponsorship": false,
  "jobs_page": "https://careers.publicisgroupe.com/jobs?brand=Epsilon",
  "jobs_spec": null,
- "evidence": "Publicis Jibe API paged through all jobs 2026-11-20: 174428, 174433, 180183 still live; 166907 no longer listed. New Chicago Software Engineer 178132 requires 3+ years, not counted. Deadlines from posting text. 174433 asks 2-3 yrs Java, borderline, kept.",
- "confidence": "medium"
+ "evidence": "careers.publicisgroupe.com timed out again (curl, browser); SmartRecruiters PublicisGroupe lists 0. Previous postings kept unverified; two deadlines passed 2026-12-08.",
+ "confidence": "low"
 }

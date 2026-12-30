@@ -1,17 +1,26 @@
 {
- "company": "Guidehouse",
- "tier": 5,
- "checked": "2026-11-20",
- "status": "closed",
- "postings": [],
- "dropped": [],
- "last_cycle_opened": "2025-10-08",
- "last_cycle_basis": "tracker first seen: Junior AI Specialist (Springfield, VA), U.S. citizenship required",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://guidehouse.wd1.myworkdayjobs.com/External",
- "jobs_spec": "wd:guidehouse/wd1/External",
- "jobs_spec_basis": "saved board confirmed: Workday board lists 854 via direct API",
- "evidence": "Workday full board (855) read 2026-11-20 via jobs.py. Campus 2027 Technical Associate role not on board. Junior Developer (Scott AFB) needs TOP SECRET clearance; Software Engineer (Springfield) needs TS/SCI and 8 yrs; Jr. OneStream Developer is finance-software support, public trust. No qualifying SWE open.",
- "confidence": "medium"
+  "company": "Guidehouse",
+  "tier": 5,
+  "checked": "2026-12-27",
+  "status": "closed",
+  "postings": [],
+  "dropped": [
+    {
+      "url": "https://guidehouse.wd1.myworkdayjobs.com/External/job/US---VA-Arlington/Jr-OneStream-Developer_44095-1",
+      "reason": "ruled out: needs US citizenship or a clearance: \"equired : Up to 10% Clearance Required : Ability to Obtain Public Trust What Y\""
+    },
+    {
+      "url": "https://guidehouse.wd1.myworkdayjobs.com/External/job/US---TX-San-Antonio/Palantir-Foundry-Engineer-I_42897",
+      "reason": "ruled out: needs US citizenship or a clearance: \"equired : Up to 10% Clearance Required : Ability to Obtain Public Trust What Y\""
+    }
+  ],
+  "last_cycle_opened": "2025-10-08",
+  "last_cycle_basis": "tracker first seen: Junior AI Specialist (Springfield, VA), U.S. citizenship required",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://guidehouse.wd1.myworkdayjobs.com/External",
+  "jobs_spec": "wd:guidehouse/wd1/External",
+  "evidence": "2026-12-27 sweep of wd:guidehouse/wd1/External: read all 879. 54 possible software jobs, 0 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "wd:guidehouse/wd1/External is the board its careers page uses"
 }

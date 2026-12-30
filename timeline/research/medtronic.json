@@ -1,25 +1,22 @@
 {
   "company": "Medtronic",
   "tier": 5,
-  "checked": "2026-11-20",
   "status": "closed",
+  "last_cycle_opened": "2025-08-05",
+  "last_cycle_basis": "tracker first seen 2025-08-05",
+  "jobs_page": "https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers",
+  "jobs_spec": "wd:medtronic/wd1/MedtronicCareers",
+  "jobs_spec_basis": "saved board unflagged; board listing returns partial results so searched keywords too",
+  "evidence": "2026-12-27 sweep of wd:medtronic/wd1/MedtronicCareers: read all 638. 7 possible software jobs, 0 counted.",
+  "confidence": "high",
   "postings": [],
   "dropped": [
     {
-      "url": "https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Minneapolis-Minnesota-United-States-of-America/Software-Engineer-II---CRM_R81671",
-      "reason": "gone: jobs.py detail says CLOSED (Workday canApply false)"
-    },
-    {
-      "url": "https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Fridley-Minnesota-United-States-of-America/Software-Development-Engineer-II-in-Test--SDET-_R77571-1",
-      "reason": "gone: jobs.py detail says CLOSED (Workday canApply false)"
+      "url": "https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Fridley-Minnesota-United-States-of-America/Software-Development-Engineer-I-in-Test--SDET---Onsite_R83967-2",
+      "reason": "ruled out: SDET, software test engineering"
     }
   ],
-  "last_cycle_opened": "2025-08-05",
-  "last_cycle_basis": "tracker first seen 2025-08-05",
   "excluded_reason": null,
   "no_sponsorship": false,
-  "jobs_page": "https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers",
-  "jobs_spec": "wd:medtronic/wd1/MedtronicCareers",
-  "evidence": "Workday searches 2026-11-20 (software, developer, AI, data, graduate; not full board): Software Engineer II CRM R81671 and SDET II R77571 both CLOSED. Remaining US software roles are Sr, Prin or manager; no entry-level SWE.",
-  "confidence": "medium"
+  "checked": "2026-12-27"
 }

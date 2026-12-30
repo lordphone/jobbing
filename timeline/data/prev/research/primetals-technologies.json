@@ -3,15 +3,15 @@
   "tier": 5,
   "status": "no_program_found",
   "jobs_page": "https://careers.primetals.com/global/en/usa-careers",
-  "jobs_spec": null,
-  "evidence": "Phenom widget API read 2026-11-17, all 69 US postings: mechanics, machinists, EH&S, business developers, consulting/automation/systems engineers (Senior or industrial). No entry SWE.",
-  "confidence": "medium",
-  "checked": "2026-11-17",
-  "postings": [],
+  "jobs_spec": "ph:careers.primetals.com/global/en/search-results",
+  "jobs_spec_basis": "no API spec; Phenom widgets endpoint on careers.primetals.com read for the full list",
+  "evidence": "2026-12-23 sweep of ph:careers.primetals.com/global/en/search-results: read all 129. 9 possible software jobs, 0 counted.",
+  "confidence": "high",
+  "checked": "2026-12-23",
   "dropped": [],
-  "last_cycle_opened": null,
-  "last_cycle_basis": "none found",
+  "postings": [],
   "excluded_reason": null,
   "no_sponsorship": false,
-  "jobs_spec_basis": "Phenom widgets API read directly; no jobs.py spec"
+  "last_cycle_opened": null,
+  "last_cycle_basis": "none found"
 }

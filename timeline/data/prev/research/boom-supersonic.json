@@ -1,15 +1,14 @@
 {
-  "checked": "2026-11-17",
-  "dropped": [],
-  "excluded_reason": null,
-  "no_sponsorship": false,
+  "company": "Boom Supersonic",
+  "tier": 4,
+  "status": "excluded",
   "postings": [
     {
       "title": "Software Engineer (Early Career, Exceptional Talent)",
       "url": "https://ats.rippling.com/boom-supersonic/jobs/a6ea239b-70a4-4d72-b7d8-3ab1312568dc",
       "location": "Centennial, CO",
       "opened": "2026-08-14",
-      "date_source": "rippling createdOn",
+      "date_source": "rippling createdOn (earlier run); tracker first seen 2026-08-16",
       "deadline": null,
       "grad_window": null,
       "live_verified": "api",
@@ -18,14 +17,15 @@
       "no_sponsorship": false
     }
   ],
-  "company": "Boom Supersonic",
-  "tier": 4,
-  "status": "open",
+  "dropped": [],
   "last_cycle_opened": "2025-09-07",
   "last_cycle_basis": "tracker first seen 2025-09-07",
+  "excluded_reason": "us person / itar",
+  "no_sponsorship": false,
   "jobs_page": "https://ats.rippling.com/boom-supersonic/jobs",
-  "jobs_spec": null,
-  "jobs_spec_basis": "no jobs.py spec; Rippling board API lists 28 jobs, read in full",
-  "evidence": "Rippling board (21 jobs) and Rippling API posting read 2026-11-17. Early Career SWE (Centennial CO) still listed, createdOn 2026-08-14. ITAR line allows citizen, LPR, protected individual or eligible to obtain authorization, so not excluded. Other early-career roles are non-software.",
-  "confidence": "high"
+  "jobs_spec": "rip:boom-supersonic",
+  "evidence": "2026-12-23 sweep of rip:boom-supersonic: read all 31. 9 possible software jobs, 1 counted.",
+  "confidence": "high",
+  "checked": "2026-12-23",
+  "jobs_spec_basis": "Rippling board, no jobs.py spec; public Rippling API read"
 }

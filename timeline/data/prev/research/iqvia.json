@@ -1,16 +1,31 @@
 {
- "company": "IQVIA",
- "tier": 5,
- "status": "no_program_found",
- "postings": [],
- "dropped": [],
- "last_cycle_opened": null,
- "last_cycle_basis": "no last-cycle posting found in tracker history or board",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://iqvia.wd1.myworkdayjobs.com/IQVIA",
- "jobs_spec": "wd:iqvia/wd1/IQVIA",
- "evidence": "Workday IQVIA board searched via cxs API 2026-11-16 (software, graduate, entry level, AI, developer terms): US tech roles are only Software QA Engineer 2 (Greenwich) and field-service software techs; developer roles are outside US/Canada. No entry-level SWE.",
- "confidence": "high",
- "checked": "2026-11-16"
+  "company": "IQVIA",
+  "tier": 5,
+  "checked": "2026-12-23",
+  "status": "open",
+  "postings": [
+    {
+      "title": "Stat Programmer 2 - MedTech",
+      "url": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Durham-North-Carolina-United-States-of-America/Stat-Programmer-2---MedTech_R1579680-1",
+      "location": "Durham, North Carolina, United States of America",
+      "opened": "2026-12-08",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "requires 2+ years at most: \"Experience: 2+ years of experience with statistical programming in the CRO, medical device, or pharm\"",
+      "no_sponsorship": false
+    }
+  ],
+  "dropped": [],
+  "last_cycle_opened": null,
+  "last_cycle_basis": null,
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://iqvia.wd1.myworkdayjobs.com/IQVIA",
+  "jobs_spec": "wd:iqvia/wd1/IQVIA",
+  "evidence": "2026-12-23 sweep of wd:iqvia/wd1/IQVIA: read all 1823. 12 possible software jobs, 1 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "wd:iqvia/wd1/IQVIA is the board its careers page uses"
 }

@@ -1,7 +1,7 @@
 {
  "company": "Seagate",
  "tier": 5,
- "checked": "2026-11-17",
+ "checked": "2026-12-23",
  "status": "open",
  "postings": [
   {
@@ -16,6 +16,32 @@
    "level": "new-grad title",
    "level_basis": "Early Career title; Master's level",
    "no_sponsorship": false
+  },
+  {
+   "title": "Embedded Software Engineer (Bachelor's Level, Early Career)",
+   "url": "https://seagatecareers.com/job/Embedded-Software-Engineer-%28Bachelor&apos;s-Level%2C-Early-Career%29/15166-en_US",
+   "location": "Longmont, CO; Shakopee, MN",
+   "opened": "2026-12-10",
+   "date_source": "page text (Posting Start Date 12/10/26)",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "browser",
+   "level": "new-grad title",
+   "level_basis": "Early Career title; Bachelor's level",
+   "no_sponsorship": false
+  },
+  {
+   "title": "Test Infrastructure Software Engineer (Early Career)",
+   "url": "https://seagatecareers.com/job/Longmont-Test-Infrastructure-Software-Engineer-(Early-Career)-CO-80501/1459917900/",
+   "location": "Longmont, CO; Shakopee, MN",
+   "opened": "2026-12-18",
+   "date_source": "page text (Posting Start Date 12/18/26)",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "browser",
+   "level": "new-grad title",
+   "level_basis": "Early Career title; Bachelor's or Master's; no years required",
+   "no_sponsorship": false
   }
  ],
  "dropped": [],
@@ -25,6 +51,7 @@
  "no_sponsorship": false,
  "jobs_page": "https://seagatecareers.com",
  "jobs_spec": null,
- "evidence": "Sitemap (309 jobs) and posting page fetched 2026-11-17: Master's Embedded SWE (Early Career, req 15175, posted 10/7/26) still loads with Apply Now, Longmont CO or Shakopee MN, no citizenship limit. Other US Early Career roles are wafer, equipment, facilities, channel or HDM engineering, or senior; Bachelor's-level SWE roles are interns.",
- "confidence": "medium"
+ "jobs_spec_basis": "no JSON API; company careers site, read via its pages and sitemap",
+ "evidence": "seagatecareers.com sitemap (348 jobs) and posting pages read over HTTP 2026-12-23: all three Early Career software roles show Apply Now. Other early-career titles are not software.",
+ "confidence": "high"
 }

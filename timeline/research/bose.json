@@ -1,16 +1,22 @@
 {
   "company": "Bose",
   "tier": 5,
-  "status": "no_program_found",
+  "checked": "2026-12-27",
+  "status": "closed",
+  "postings": [],
+  "dropped": [
+    {
+      "url": "https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Portfolio-Software-Architect---Auto-Tech_R29179",
+      "reason": "gone: detail says CLOSED (no longer taking applications) and it is not in the board list"
+    }
+  ],
   "last_cycle_opened": "2024-08-14",
-  "last_cycle_basis": "tracker first seen 2024-08-14 (jobs.py history)",
-  "jobs_page": "https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers",
-  "jobs_spec": "wd:boseallaboutme/wd503/Bose_Careers",
-  "evidence": "Workday full board (101) read 2026-11-20: US roles are co-ops/interns, Senior/Principal, or ask 3-5+ yrs (ML/AI Engineer, DSP, Acoustical); Research Engineer and Research Scientist roles pay $165K+, not entry. No entry-level software role.",
-  "confidence": "medium",
-  "checked": "2026-11-20",
-  "dropped": [],
+  "last_cycle_basis": "tracker first seen",
   "excluded_reason": null,
   "no_sponsorship": false,
-  "postings": []
+  "jobs_page": "https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers",
+  "jobs_spec": "wd:boseallaboutme/wd503/Bose_Careers",
+  "evidence": "2026-12-27 sweep of wd:boseallaboutme/wd503/Bose_Careers: read all 93. 8 possible software jobs, 0 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "saved Workday board read in full via API"
 }

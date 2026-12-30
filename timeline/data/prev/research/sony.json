@@ -1,9 +1,36 @@
 {
   "company": "Sony (Sony Electronics / Sony Corporation of America)",
   "tier": 4,
-  "checked": "2026-11-17",
-  "status": "not_yet",
-  "postings": [],
+  "checked": "2026-12-23",
+  "status": "open",
+  "postings": [
+    {
+      "title": "Associate Software Engineer",
+      "url": "https://job-boards.greenhouse.io/sonypicturesimageworks/jobs/8207482003",
+      "location": "Vancouver, British Columbia, Canada",
+      "opened": "2026-11-17",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "new-grad title",
+      "level_basis": null,
+      "no_sponsorship": false
+    },
+    {
+      "title": "Infrastructure - Développeur(euse) de logiciel/ Infrastructure - Associate Software Developer",
+      "url": "https://job-boards.greenhouse.io/sonypicturesimageworks/jobs/8207497003",
+      "location": "Montréal, Quebec, Canada",
+      "opened": "2026-11-17",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "new-grad title",
+      "level_basis": null,
+      "no_sponsorship": false
+    }
+  ],
   "dropped": [],
   "last_cycle_opened": "2026-01-24",
   "last_cycle_basis": "tracker first seen 2026-01-24: Software Engineer 1, San Mateo CA (SIE Greenhouse board https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/5727775004)",
@@ -11,6 +38,7 @@
   "no_sponsorship": false,
   "jobs_page": "https://sonyglobal.wd1.myworkdayjobs.com/SonyGlobalCareers",
   "jobs_spec": "wd:sonyglobal/wd1/SonyGlobalCareers",
-  "evidence": "2026-11-17 Sony Global Workday (searches: new grad, graduate, entry, junior, software engineer) and SIE Greenhouse (228, full) read: US engineering roles are Senior/Staff, contract SDET, Data Engineer Austin and Animation Tools Programmer; field-service associate is not software. SWE 1 posted last cycle, none live now.",
-  "confidence": "medium"
+  "evidence": "2026-12-23 sweep of wd:sonyglobal/wd1/SonyGlobalCareers: read all 133; gh:sonypicturesimageworks: read all 46. 4 possible software jobs, 2 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "saved board confirmed: wd:sonyglobal full read (133); Imageworks Greenhouse gh:sonypicturesimageworks also read"
 }

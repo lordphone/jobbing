@@ -1,21 +1,17 @@
 {
- "company": "CarMax",
- "tier": 5,
- "checked": "2026-11-17",
- "postings": [],
- "dropped": [
-  {
-   "url": "https://carmax.wd1.myworkdayjobs.com/External/job/Corporate---Richmond/Technology-Rotation-Program_JR-189585",
-   "reason": "gone: posted 2026-11-09 (July 2027 start); 2026-11-16 Workday job API answers permission denied (403) and keyword searches no longer list it"
-  }
- ],
- "last_cycle_opened": null,
- "last_cycle_basis": "tracker history shows only Analyst Rotation Program and strategy analyst roles, no SWE",
- "excluded_reason": null,
- "no_sponsorship": false,
- "status": "closed",
- "jobs_page": "https://carmax.wd1.myworkdayjobs.com/External",
- "jobs_spec": "wd:carmax/wd1/External",
- "evidence": "Workday CXS searches 2026-11-17 (technology, software engineer, developer, associate, rotation, graduate): no entry software roles. Engineer II Cloud (JR-189688) is a highly experienced infrastructure role, Engineer II is cybersecurity. Technology Rotation Program JR-189585 still permission denied (taken down). May be relisted.",
- "confidence": "medium"
+  "company": "CarMax",
+  "tier": 5,
+  "checked": "2026-12-23",
+  "status": "no_program_found",
+  "postings": [],
+  "dropped": [],
+  "last_cycle_opened": null,
+  "last_cycle_basis": "none found",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://carmax.wd1.myworkdayjobs.com/External",
+  "jobs_spec": "wd:carmax/wd1/External",
+  "evidence": "2026-12-23 sweep of wd:carmax/wd1/External: read all 1171. 3 possible software jobs, 0 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "saved board confirmed; Workday full coverage, 1187 postings"
 }

@@ -1,31 +1,17 @@
 {
- "company": "Splunk",
- "tier": 4,
- "checked": "2026-11-17",
- "status": "open",
- "postings": [
-  {
-   "title": "Software Engineer Full Stack / Backend I (Full Time) - United States",
-   "url": "https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/Austin-Texas-US/Software-Engineer-Full-Stack---Backend-I--Full-Time----United-States_2028784",
-   "location": "Austin, TX; Houston, TX; Charleston, WV; Denver, CO; Irvine, CA; Knoxville, TN; Nashville, TN; Chicago, IL; Philadelphia, PA; Phoenix, AZ; Boise, ID; Carlsbad, CA; San Diego, CA; RTP, NC; Dallas, TX; Atlanta, GA; Costa Mesa, CA; Boca Raton, FL; Miami, FL; Tampa, FL; Plano, TX; Coral Gables, FL; Colorado Springs, CO",
-   "opened": "2026-11-04",
-   "date_source": "workday startDate",
-   "deadline": "2026-11-17",
-   "grad_window": "degree completed within past 3 years or expected within next 12 months",
-   "live_verified": "api",
-   "level": "unlabeled",
-   "level_basis": "Level I; minimum \"Bachelor's degree with 0 years of work experience\"",
-   "no_sponsorship": false
-  }
- ],
- "dropped": [],
- "last_cycle_opened": null,
- "last_cycle_basis": "Splunk early-career SWE tracker history 2024-09 to 2025-03 only; no Splunk-tagged posting 2025-07 to 2026-01",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://careers.cisco.com/global/en/entry-level-careers",
- "jobs_spec": "wd:cisco/wd5/cisco_careers",
- "jobs_spec_basis": "Splunk postings are under Cisco's Workday; saved board confirmed",
- "evidence": "Cisco Workday searched via API 2026-11-17 (jobs.py board cannot reach it): SWE Full Stack/Backend I (Splunk APM) still live, canApply true, startDate 2026-11-04, endDate 2026-11-18, text says window closes 11/17/2026, 0 yrs min. Other Splunk US engineering roles are II or senior.",
- "confidence": "high"
+  "company": "Splunk",
+  "tier": 4,
+  "status": "closed",
+  "postings": [],
+  "last_cycle_opened": null,
+  "last_cycle_basis": "Splunk early-career SWE tracker history 2024-09 to 2025-03 only; no Splunk-tagged posting 2025-07 to 2026-01",
+  "jobs_page": "https://careers.cisco.com/global/en/entry-level-careers",
+  "jobs_spec": "wd:cisco/wd5/cisco_careers",
+  "jobs_spec_basis": "Cisco Workday board (Splunk posts under Cisco) read in full",
+  "evidence": "2026-12-23 sweep of wd:cisco/wd5/cisco_careers: read all 1293. 0 possible software jobs, 0 counted.",
+  "confidence": "high",
+  "checked": "2026-12-23",
+  "dropped": [],
+  "excluded_reason": null,
+  "no_sponsorship": false
 }

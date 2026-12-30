@@ -1,8 +1,8 @@
 {
  "company": "Medpace",
  "tier": 5,
- "checked": "2026-11-17",
- "status": "open",
+ "checked": "2026-12-23",
+ "status": "unknown",
  "postings": [
   {
    "title": "Junior Software Engineer",
@@ -12,7 +12,7 @@
    "date_source": "page text",
    "deadline": null,
    "grad_window": null,
-   "live_verified": "api",
+   "live_verified": "no",
    "level": "new-grad title",
    "level_basis": "Junior title; Bachelor CS, 3.5 GPA, no years required; Catalyst Rotational Onboarding program",
    "no_sponsorship": false
@@ -25,7 +25,7 @@
    "date_source": "page text",
    "deadline": null,
    "grad_window": null,
-   "live_verified": "api",
+   "live_verified": "no",
    "level": "new-grad title",
    "level_basis": "Junior title; bachelor's, 'Internship or project experience in data or software engineering', no years required",
    "no_sponsorship": false
@@ -38,7 +38,7 @@
    "date_source": "page text",
    "deadline": null,
    "grad_window": null,
-   "live_verified": "api",
+   "live_verified": "no",
    "level": "unlabeled",
    "level_basis": "Required: Bachelor's in CS and at least 2 years of software development experience; contributing developer, no lead duties",
    "no_sponsorship": false
@@ -51,7 +51,7 @@
    "date_source": "jibe api posted_date",
    "deadline": null,
    "grad_window": null,
-   "live_verified": "api",
+   "live_verified": "no",
    "level": "unlabeled",
    "level_basis": "Required: Bachelor's in CS and 'at least 2 years of software development experience'; contributing developer duties, no lead role",
    "no_sponsorship": false
@@ -64,7 +64,7 @@
    "date_source": "jibe api posted_date",
    "deadline": null,
    "grad_window": null,
-   "live_verified": "api",
+   "live_verified": "no",
    "level": "unlabeled",
    "level_basis": "Bachelor's CS, 3.5+ GPA; '1-3+ years of experience in Data Engineering, preferred' (preferred only); team member duties, no lead role",
    "no_sponsorship": false
@@ -77,9 +77,22 @@
    "date_source": "jibe api posted_date",
    "deadline": null,
    "grad_window": null,
-   "live_verified": "api",
+   "live_verified": "no",
    "level": "unlabeled",
    "level_basis": "Required: '>1 year post-graduate experience' implementing LLMs; Bachelor's or higher; no lead/mentor duties, no senior title",
+   "no_sponsorship": false
+  },
+  {
+   "title": "Software Engineer",
+   "url": "https://careers.medpace.com/jobs/12116",
+   "location": "Denver, CO",
+   "opened": "2026-11-03",
+   "date_source": "Jibe API posted_date",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "no",
+   "level": "unlabeled",
+   "level_basis": "no years required in qualifications (Bachelor's in CS, C#/Angular); same template as the counted Cincinnati Software Engineer (2+ yrs); $70,000 - $145,000",
    "no_sponsorship": false
   }
  ],
@@ -90,7 +103,7 @@
  "no_sponsorship": false,
  "jobs_page": "https://careers.medpace.com/jobs",
  "jobs_spec": null,
- "evidence": "Jibe API full list (791) read 2026-11-17: all six counted Cincinnati postings (Junior SWE, Junior Data Eng, Software Engineer, SWE Medical Imaging, Data Engineer AI, AI Engineer) still listed. Left out: Data Engineer 12470 (3+ yrs), DevOps (5+ yrs), Denver SWE 12116, SDET 12282, BI roles, Shiny App Developer, QA, interns/co-ops, non-US roles.",
- "confidence": "high",
- "jobs_spec_basis": "Jibe API on careers.medpace.com read in full"
+ "evidence": "careers.medpace.com timed out on curl, WebFetch and browser again on 2026-12-23. Board unread, so postings from the 2026-12-07 full Jibe list are kept, not closed. Retry.",
+ "confidence": "low",
+ "jobs_spec_basis": "careers.medpace.com Jibe /api/jobs (no jobs.py spec); full list read"
 }

@@ -1,16 +1,44 @@
 {
- "company": "Pentair",
- "tier": 5,
- "checked": "2026-11-20",
- "status": "no_program_found",
- "postings": [],
- "dropped": [],
- "last_cycle_opened": null,
- "last_cycle_basis": "no last-cycle posting found",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://pentair.wd5.myworkdayjobs.com/pentair_careers",
- "jobs_spec": "wd:pentair/wd5/pentair_careers",
- "evidence": "Workday cxs searches 2026-11-20 (software, developer, graduate, 2027, program, engineer, data): only entry role is 2027 Engineering Leadership Development Program (CompE/EE, rotations across product development, embedded, software, controls; requires no sponsorship), a general engineering rotation not a software track, so not counted. Rest mechanical, quality, sales or India.",
- "confidence": "medium"
+  "company": "Pentair",
+  "tier": 5,
+  "checked": "2026-12-27",
+  "status": "open",
+  "postings": [
+    {
+      "title": "2027 Engineering Leadership Development Program - Computer Engineering",
+      "url": "https://pentair.wd5.myworkdayjobs.com/pentair_careers/job/Golden-Valley-MN/XMLNAME-2027-Engineering-Leadership-Development-Program---Computer-Science---Computer-Engineering_R23949",
+      "location": "Golden Valley, MN; Delavan, WI; Apex, NC",
+      "opened": "2026-11-18",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "new-grad title",
+      "level_basis": null,
+      "no_sponsorship": true
+    },
+    {
+      "title": "Application Engineer – Project Management",
+      "url": "https://pentair.wd5.myworkdayjobs.com/pentair_careers/job/North-Aurora-IL/Application-Engineer---Project-Management_R24213-1",
+      "location": "North Aurora, IL",
+      "opened": "2026-12-17",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "requires 2+ years at most: \"2+ years of experience in project management, applications engineering, or technical sup\"",
+      "no_sponsorship": false
+    }
+  ],
+  "dropped": [],
+  "last_cycle_opened": null,
+  "last_cycle_basis": null,
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://pentair.wd5.myworkdayjobs.com/pentair_careers",
+  "jobs_spec": "wd:pentair/wd5/pentair_careers",
+  "evidence": "2026-12-27 sweep of wd:pentair/wd5/pentair_careers: read all 120. 10 possible software jobs, 2 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "wd:pentair/wd5/pentair_careers is the board its careers page uses"
 }

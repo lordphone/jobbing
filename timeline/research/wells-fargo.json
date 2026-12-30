@@ -1,21 +1,17 @@
 {
- "company": "Wells Fargo",
- "tier": 5,
- "status": "closed",
- "postings": [],
- "dropped": [
-  {
-   "url": "https://wf.wd1.myworkdayjobs.com/WellsFargoJobs/job/IRVING-TX/Software-Engineer_R-586193-1",
-   "reason": "gone: Workday detail answers permission denied (req taken down) on 2026-11-17; not on the board"
-  }
- ],
- "last_cycle_opened": "2026-01-14",
- "last_cycle_basis": "tracker history: Engineering Associate postings (Chandler AZ / Irving TX) first seen 2026-01-14; Technology Analyst Development Program SWE (London) 2025-10-29",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://wf.wd1.myworkdayjobs.com/WellsFargoJobs",
- "jobs_spec": "wd:wf/wd1/WellsFargoJobs",
- "evidence": "Workday keyword searches 2026-11-20 (software engineer, early careers technology, developer): no US entry software roles; Charlotte Full Stack Developer needs 4+ yrs Java. Java Software Engineer R-586193 (Irving) taken down.",
- "confidence": "medium",
- "checked": "2026-11-20"
+  "company": "Wells Fargo",
+  "tier": 5,
+  "checked": "2026-12-27",
+  "status": "not_yet",
+  "postings": [],
+  "dropped": [],
+  "last_cycle_opened": "2026-01-14",
+  "last_cycle_basis": "tracker first seen 2026-01-14 (Engineering Associate - Application Modernization)",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://wf.wd1.myworkdayjobs.com/WellsFargoJobs",
+  "jobs_spec": "wd:wf/wd1/WellsFargoJobs",
+  "evidence": "2026-12-27 sweep of wd:wf/wd1/WellsFargoJobs: read all 1296. 2 possible software jobs, 0 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "wd:wf/wd1/WellsFargoJobs is the board its careers page uses"
 }

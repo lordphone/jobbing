@@ -1,16 +1,31 @@
 {
- "company": "SOTI",
- "tier": 5,
- "checked": "2026-11-20",
- "status": "not_yet",
- "postings": [],
- "dropped": [],
- "last_cycle_opened": "2026-03-14",
- "last_cycle_basis": "jobs.py history: Software Developer, Mississauga ON, first seen 2026-04-06; Associate Software Developer 2026-06-08; tracker last cycle 2026-03-14",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://soti.wd3.myworkdayjobs.com/Careers",
- "jobs_spec": "wd:soti/wd3/Careers",
- "evidence": "Workday full board (105) read 2026-11-20: Mississauga (not Toronto) developer roles ask 2-4+ yrs (DevOps 2+ C#, Android 2-3, SDiT 2+, Software Developer 4+); Associate SDET is a test role; rest India or senior. No entry-level SWE in US/Toronto/Vancouver.",
- "confidence": "medium"
+  "company": "SOTI",
+  "tier": 5,
+  "checked": "2026-12-27",
+  "status": "open",
+  "postings": [
+    {
+      "title": "Software Developer (DevOps)",
+      "url": "https://soti.wd3.myworkdayjobs.com/Careers/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer--DevOps-_R10687",
+      "location": "Mississauga, Canada – Meadowvale Office (HQ)",
+      "opened": "2026-11-18",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "requires 2+ years at most: \"Experience You’ll Bring: 2+ years of professional software development experience with C#/.NET , Angular, TypeScr\"",
+      "no_sponsorship": false
+    }
+  ],
+  "dropped": [],
+  "last_cycle_opened": "2026-03-14",
+  "last_cycle_basis": "jobs.py history: Software Developer, Mississauga ON, first seen 2026-04-06; Associate Software Developer 2026-06-08; tracker last cycle 2026-03-14",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://soti.wd3.myworkdayjobs.com/Careers",
+  "jobs_spec": "wd:soti/wd3/Careers",
+  "jobs_spec_basis": "saved board unflagged; confirmed via API",
+  "evidence": "2026-12-27 sweep of wd:soti/wd3/Careers: read all 69. 3 possible software jobs, 1 counted.",
+  "confidence": "high"
 }

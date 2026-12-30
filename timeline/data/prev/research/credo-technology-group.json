@@ -1,22 +1,17 @@
 {
- "company": "Credo Technology Group",
- "tier": 4,
- "checked": "2026-11-17",
- "status": "closed",
- "postings": [],
- "dropped": [
-  {
-   "url": "https://credo.careers.hibob.com/jobs/216f785c",
-   "reason": "gone: not in HiBob job-ad list of all open ads"
-  }
- ],
- "last_cycle_opened": null,
- "last_cycle_basis": "no new-grad SWE found",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://credosemi.com/about-credo/careers/",
- "jobs_spec": null,
- "evidence": "Careers page list (23 open positions, full text read via WebFetch) 2026-11-17: earlier-counted Software Engineer (internal AI automation) still absent. No software roles at all; others are hardware/ASIC design, application, security, IT, finance or business.",
- "confidence": "medium",
- "jobs_spec_basis": "credosemi.com careers Apply links go to credo.careers.hibob.com; HiBob job-ad API read directly"
+  "company": "Credo Technology Group",
+  "tier": 4,
+  "checked": "2026-12-23",
+  "status": "no_program_found",
+  "postings": [],
+  "dropped": [],
+  "last_cycle_opened": null,
+  "last_cycle_basis": "none found",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://credosemi.com/about-credo/careers/",
+  "jobs_spec": "ashby:credo",
+  "jobs_spec_basis": "careers page uses HiBob board credo.careers.hibob.com; no jobs.py spec",
+  "evidence": "2026-12-23 sweep of ashby:credo: read all 25. 4 possible software jobs, 0 counted.",
+  "confidence": "high"
 }

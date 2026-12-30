@@ -1,16 +1,31 @@
 {
- "company": "Candid Health",
- "tier": 4,
- "postings": [],
- "dropped": [],
- "last_cycle_opened": "2025-07-01",
- "last_cycle_basis": "tracker first seen 2025-07-01: new-grad SWE and FDE postings (trackers, not first-party)",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://jobs.ashbyhq.com/candidhealth",
- "jobs_spec": "ashby:candidhealth",
- "status": "not_yet",
- "confidence": "medium",
- "evidence": "Ashby full board (30) read 2026-11-20. Front End SWE 3+ yrs, FDE 5+, AI/ML 5+, Analytics 4+. Software Engineer (2025-06-03) asks 2+ yrs at $140K-220K with ownership scope, left out. No entry track live.",
- "checked": "2026-11-20"
+  "checked": "2026-12-27",
+  "dropped": [],
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "postings": [
+    {
+      "title": "Software Engineer",
+      "url": "https://jobs.ashbyhq.com/candidhealth/f770bdc1-6704-44c6-9417-b98c1a4c75c4",
+      "location": "San Francisco; Denver; New York City",
+      "opened": "2025-06-03",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "requires 2+ years at most: \"- You have 2+ years of experience in a Software Engineering position.\"",
+      "no_sponsorship": false
+    }
+  ],
+  "last_cycle_opened": "2025-07-01",
+  "last_cycle_basis": "tracker first seen 2025-07-01: new-grad SWE and FDE postings (trackers, not first-party)",
+  "company": "Candid Health",
+  "tier": 4,
+  "status": "open",
+  "jobs_page": "https://jobs.ashbyhq.com/candidhealth",
+  "jobs_spec": "ashby:candidhealth",
+  "evidence": "2026-12-27 sweep of ashby:candidhealth: read all 26. 4 possible software jobs, 1 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "ashby:candidhealth is the board its careers page uses"
 }

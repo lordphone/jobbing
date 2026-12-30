@@ -1,16 +1,31 @@
 {
- "company": "Pacific Gas and Electric Company (PG&E)",
- "tier": 5,
- "checked": "2026-11-20",
- "status": "not_yet",
- "postings": [],
- "dropped": [],
- "last_cycle_opened": "2025-11-12",
- "last_cycle_basis": "tracker first seen 2025-11-12: 'AI and Automation Programmer Analyst - Associate - SAP S/4HANA Implementation' (no longer active)",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://jobs.pge.com/search-jobs",
- "jobs_spec": null,
- "evidence": "jobs.pge.com results endpoint (first 100 plus keyword searches software, developer, programmer, data engineer, machine learning, graduate, rotational) read 2026-11-20: IT roles are senior/expert/principal (data engineer, cloud architect, SAP); Associate engineer roles are electrical/civil/transmission planning. No entry SWE live. Tracker saw an entry role 2025-11-12.",
- "confidence": "medium"
+  "checked": "2026-12-27",
+  "dropped": [],
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "last_cycle_opened": "2025-11-12",
+  "postings": [
+    {
+      "title": "Storage Platform Engineer Oakland, CA 12/22/2026",
+      "url": "https://jobs.pge.com/job/oakland/storage-platform-engineer/29673/100045378160",
+      "location": "Oakland, CA",
+      "opened": "2026-12-22",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "requires 2+ years at most: \"gy, a related discipline, or equivalent relevant experience 2 years of experience in storage, infrastructure, systems ad\"",
+      "no_sponsorship": false
+    }
+  ],
+  "company": "Pacific Gas and Electric Company (PG&E)",
+  "tier": 5,
+  "status": "open",
+  "last_cycle_basis": "tracker first seen 2025-11-12: 'AI and Automation Programmer Analyst - Associate - SAP S/4HANA Implementation' (no longer active)",
+  "jobs_page": "https://jobs.pge.com/search-jobs",
+  "jobs_spec": "tb:jobs.pge.com",
+  "evidence": "2026-12-27 sweep of tb:jobs.pge.com: read all 88. 2 possible software jobs, 1 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "tb:jobs.pge.com is the board its careers page uses"
 }

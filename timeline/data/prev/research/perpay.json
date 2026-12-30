@@ -1,30 +1,44 @@
 {
- "company": "Perpay",
- "tier": 4,
- "status": "open",
- "postings": [
-  {
-   "title": "Software Engineer, New Grad",
-   "url": "https://job-boards.greenhouse.io/perpay/jobs/4034578007",
-   "location": "Philadelphia, PA",
-   "opened": "on or before 2026-09-10",
-   "date_source": "greenhouse updated_at (link reused since 2023; text says join in 2027)",
-   "deadline": null,
-   "grad_window": "join Software Engineering team in 2027",
-   "live_verified": "api",
-   "level": "new-grad title",
-   "level_basis": null,
-   "no_sponsorship": false
-  }
- ],
- "last_cycle_opened": "2026-01-23",
- "last_cycle_basis": "tracker first seen 2026-01-23 (New Grad 2027: Software Engineer)",
- "jobs_page": "https://job-boards.greenhouse.io/perpay",
- "jobs_spec": "gh:perpay",
- "evidence": "Greenhouse full board (17) read 2026-11-17: Software Engineer, New Grad (join in 2027, updated 2026-09-10, link reused since 2023) live via API. Mid-Level SWE needs 2 yrs; others senior, interns or non-SWE.",
- "confidence": "high",
- "checked": "2026-11-17",
- "dropped": [],
- "excluded_reason": null,
- "no_sponsorship": false
+  "company": "Perpay",
+  "tier": 4,
+  "status": "open",
+  "postings": [
+    {
+      "title": "Data Engineer",
+      "url": "https://job-boards.greenhouse.io/perpay/jobs/4089104007",
+      "location": "Philadelphia, Pennsylvania, United States",
+      "opened": "2026-05-13",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "requires 2+ years at most: \"have used all of this before, but you should have at least two years of production data engineering experience in a comp\"",
+      "no_sponsorship": false
+    },
+    {
+      "title": "Software Engineer, New Grad",
+      "url": "https://job-boards.greenhouse.io/perpay/jobs/4034578007",
+      "location": "Philadelphia, Pennsylvania, United States",
+      "opened": "on or before 2026-09-10",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": "join Software Engineering team in 2027",
+      "live_verified": "api",
+      "level": "new-grad title",
+      "level_basis": null,
+      "no_sponsorship": false
+    }
+  ],
+  "last_cycle_opened": "2026-01-23",
+  "last_cycle_basis": "tracker first seen 2026-01-23 (New Grad 2027: Software Engineer)",
+  "jobs_page": "https://job-boards.greenhouse.io/perpay",
+  "jobs_spec": "gh:perpay",
+  "evidence": "2026-12-23 sweep of gh:perpay: read all 13. 2 possible software jobs, 2 counted.",
+  "confidence": "high",
+  "checked": "2026-12-23",
+  "dropped": [],
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_spec_basis": "gh:perpay is the board its careers page uses"
 }

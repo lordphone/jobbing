@@ -1,16 +1,31 @@
 {
- "company": "Verition Fund Management",
- "tier": 4,
- "checked": "2026-11-16",
- "status": "closed",
- "postings": [],
- "dropped": [],
- "last_cycle_opened": "2025-10-30",
- "last_cycle_basis": "tracker: Quantitative Developer first seen 2025-10-30 (not a labeled new-grad program)",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://www.verition.com/open-positions",
- "jobs_spec": "gh:veritiongroupllc",
- "evidence": "Greenhouse full board (14) read 2026-11-16: Associate Platform Engineer 5173326007 still gone (API 404). Treasury Engineer asks 3+ yrs. Quantitative Developer asks at least 1-3 yrs Python, evergreen since 2024-01, left out. No entry SWE open.",
- "confidence": "medium"
+  "company": "Verition Fund Management",
+  "tier": 4,
+  "status": "open",
+  "last_cycle_opened": "2025-10-30",
+  "last_cycle_basis": "tracker: Quantitative Developer first seen 2025-10-30 (not a labeled new-grad program)",
+  "jobs_page": "https://www.verition.com/open-positions",
+  "jobs_spec": "gh:veritiongroupllc",
+  "evidence": "2026-12-27 sweep of gh:veritiongroupllc: read all 14. 3 possible software jobs, 1 counted.",
+  "confidence": "high",
+  "checked": "2026-12-27",
+  "postings": [
+    {
+      "title": "Quantitative Developer",
+      "url": "https://www.verition.com/open-positions?gh_jid=4011276007",
+      "location": "Dubai, Dubai, United Arab Emirates; Greenwich, Connecticut, United States; Hong Kong; London, England, United Kingdom; New York, New York, United States; Norwalk, CT; Singapore",
+      "opened": "2024-01-10",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "\"At least 1-3 years experience in Python\"",
+      "no_sponsorship": false
+    }
+  ],
+  "dropped": [],
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_spec_basis": "gh:veritiongroupllc is the board its careers page uses"
 }

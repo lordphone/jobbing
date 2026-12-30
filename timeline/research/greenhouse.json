@@ -1,16 +1,44 @@
 {
   "company": "Greenhouse",
   "tier": 4,
-  "status": "no_program_found",
-  "postings": [],
+  "checked": "2026-12-27",
+  "status": "open",
+  "postings": [
+    {
+      "title": "Software Engineer",
+      "url": "https://job-boards.greenhouse.io/greenhouse/jobs/8214721?gh_jid=8214721",
+      "location": "Ontario",
+      "opened": "2026-09-18",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "\"2+ years experience in contributing production code\"",
+      "no_sponsorship": true
+    },
+    {
+      "title": "Software Engineer",
+      "url": "https://job-boards.greenhouse.io/greenhouse/jobs/8214722?gh_jid=8214722",
+      "location": "British Columbia",
+      "opened": "2026-11-17",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "\"2+ years experience in contributing production code\"",
+      "no_sponsorship": true
+    }
+  ],
   "dropped": [],
   "last_cycle_opened": null,
-  "last_cycle_basis": "none found; no tracker history",
+  "last_cycle_basis": "none found; no tracker or careers-page history",
   "excluded_reason": null,
   "no_sponsorship": false,
   "jobs_page": "https://job-boards.greenhouse.io/greenhouse",
   "jobs_spec": "gh:greenhouse",
-  "evidence": "2026-11-20 gh:greenhouse full board (28) read: SWE roles are Argentina and Ontario/British Columbia Software Engineer (no level or years, no Toronto/Vancouver city, not entry-level by title). No new-grad program.",
+  "evidence": "2026-12-27 sweep of gh:greenhouse: read all 23. 2 possible software jobs, 2 counted.",
   "confidence": "high",
-  "checked": "2026-11-20"
+  "jobs_spec_basis": "gh:greenhouse is the board its careers page uses"
 }

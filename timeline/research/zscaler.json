@@ -1,22 +1,17 @@
 {
- "status": "closed",
- "dropped": [
-  {
-   "url": "https://job-boards.greenhouse.io/zscaler/jobs/5177411007",
-   "reason": "gone: Greenhouse API returns 404 and not on board list"
-  }
- ],
- "last_cycle_opened": null,
- "last_cycle_basis": "tracker history: SDE (San Jose) first seen 2026-07-02, gone now; no new-grad SWE in Jul 2025-Jan 2026 history",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_spec_basis": "saved board confirmed; careers page job links go to Greenhouse zscaler",
- "evidence": "Greenhouse full board (376) 2026-11-20: no entry SWE in US/Canada. Earlier SDE 5177411007 (San Jose, first seen 2026-07-02) is gone (API 404), so closed. Salesforce SDE (US) needs Salesforce experience; other US roles are security or support, not entry SWE.",
- "confidence": "medium",
- "company": "Zscaler",
- "tier": 3,
- "checked": "2026-11-20",
- "postings": [],
- "jobs_page": "https://job-boards.greenhouse.io/zscaler",
- "jobs_spec": "gh:zscaler"
+  "company": "Zscaler",
+  "tier": 3,
+  "checked": "2026-12-27",
+  "status": "closed",
+  "postings": [],
+  "dropped": [],
+  "last_cycle_opened": null,
+  "last_cycle_basis": "tracker history: SDE (San Jose) first seen 2026-07-02; no new-grad SWE in Jul 2025-Jan 2026 history",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://job-boards.greenhouse.io/zscaler",
+  "jobs_spec": "gh:zscaler",
+  "evidence": "2026-12-27 sweep of gh:zscaler: read all 319. 4 possible software jobs, 0 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "gh:zscaler is the board its careers page uses"
 }

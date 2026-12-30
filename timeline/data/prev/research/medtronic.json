@@ -1,43 +1,22 @@
 {
   "company": "Medtronic",
   "tier": 5,
-  "checked": "2026-11-17",
-  "status": "open",
-  "postings": [
-    {
-      "title": "Software Engineer II - CRM",
-      "url": "https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Minneapolis-Minnesota-United-States-of-America/Software-Engineer-II---CRM_R81671",
-      "location": "Minneapolis, MN",
-      "opened": "2026-11-11",
-      "date_source": "workday startDate",
-      "deadline": "2026-11-18",
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "unlabeled",
-      "level_basis": "minimum of 2 years of technical experience OR a Master's degree with 0 years of Software Development experience; $100,000 range start",
-      "no_sponsorship": true
-    },
-    {
-      "title": "Software Development Engineer II in Test (SDET)",
-      "url": "https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Fridley-Minnesota-United-States-of-America/Software-Development-Engineer-II-in-Test--SDET-_R77571-1",
-      "location": "Fridley, MN",
-      "opened": "2026-11-16",
-      "date_source": "workday startDate",
-      "deadline": "2026-11-20",
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "unlabeled",
-      "level_basis": "Required: \"Bachelor's degree and 2+ years of software development or software test engineering experience OR Master's degree\"; $100,000-$150,000",
-      "no_sponsorship": true
-    }
-  ],
-  "dropped": [],
+  "status": "closed",
   "last_cycle_opened": "2025-08-05",
   "last_cycle_basis": "tracker first seen 2025-08-05",
-  "excluded_reason": null,
-  "no_sponsorship": false,
   "jobs_page": "https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers",
   "jobs_spec": "wd:medtronic/wd1/MedtronicCareers",
-  "evidence": "Workday board (~960) searched by keyword 2026-11-17. Software Engineer II - CRM R81671 (Minneapolis, Master's with 0 yrs, ends 2026-11-18) and SDET II R77571 (Fridley, 2+ yrs OR Master's, ends 2026-11-20) still live via API. Sponsorship only Principal and above.",
-  "confidence": "high"
+  "jobs_spec_basis": "saved board unflagged; board listing returns partial results so searched keywords too",
+  "evidence": "2026-12-23 sweep of wd:medtronic/wd1/MedtronicCareers: read all 683. 2 possible software jobs, 0 counted.",
+  "confidence": "high",
+  "postings": [],
+  "dropped": [
+    {
+      "url": "https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Fridley-Minnesota-United-States-of-America/Software-Development-Engineer-I-in-Test--SDET---Onsite_R83967-2",
+      "reason": "ruled out: SDET, software test engineering"
+    }
+  ],
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "checked": "2026-12-23"
 }

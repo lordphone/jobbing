@@ -1,16 +1,31 @@
 {
- "company": "Carnival Corporation",
- "tier": 5,
- "checked": "2026-11-20",
- "status": "no_program_found",
- "postings": [],
- "dropped": [],
- "last_cycle_opened": null,
- "last_cycle_basis": "none found",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CORP/jobs",
- "jobs_spec": "oracle:eicl.fa.em5.oraclecloud.com/CORP",
- "evidence": "Oracle CORP full board (262) read 2026-11-20: US tech postings are interns, Sr/Director/Principal roles, and AI Security Posture engineer (3+ yrs mid-level). No new-grad title or entry-level SWE.",
- "confidence": "medium"
+  "company": "Carnival Corporation",
+  "tier": 5,
+  "checked": "2026-12-27",
+  "status": "open",
+  "postings": [
+    {
+      "title": "Full Stack Web Developer, Fuel Performance & Decarbonization",
+      "url": "https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CORP/job/14538",
+      "location": "Miami, FL, United States",
+      "opened": "2026-12-07",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "requires 2+ years at most: \"Experience with version control systems (Git, Azure DevOps) 2+ years of hands-on experience in full stack development 2+\"",
+      "no_sponsorship": false
+    }
+  ],
+  "dropped": [],
+  "last_cycle_opened": null,
+  "last_cycle_basis": "none found",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CORP/jobs",
+  "jobs_spec": "oracle:eicl.fa.em5.oraclecloud.com/CORP",
+  "jobs_spec_basis": "saved Oracle CORP board confirmed via API, careers page links to it",
+  "evidence": "2026-12-27 sweep of oracle:eicl.fa.em5.oraclecloud.com/CORP: read all 220. 3 possible software jobs, 1 counted.",
+  "confidence": "high"
 }

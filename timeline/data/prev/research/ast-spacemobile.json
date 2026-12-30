@@ -1,21 +1,17 @@
 {
- "company": "AST SpaceMobile",
- "tier": 4,
- "checked": "2026-11-17",
- "postings": [],
- "dropped": [
-  {
-   "url": "https://ast-science.com/company/careers/?gh_jid=4708549005",
-   "reason": "gone: Greenhouse API returns 404 Job not found and it is absent from the 280-job board"
-  }
- ],
- "last_cycle_opened": null,
- "last_cycle_basis": "no tracker history; no earlier new-grad SWE posting found",
- "excluded_reason": null,
- "no_sponsorship": false,
- "status": "closed",
- "jobs_page": "https://ast-science.com/company/careers/",
- "jobs_spec": "gh:astspacemobile",
- "evidence": "Greenhouse full board (280) read 2026-11-17: ATE Associate SWE (4708549005) still gone. Junior Tulip Platform Engineer (0-2 yrs), Tulip developer and integration roles require Citizen or Permanent Resident or 4-5+ yrs; other software roles senior; rest hardware or test.",
- "confidence": "high"
+  "company": "AST SpaceMobile",
+  "tier": 4,
+  "checked": "2026-12-23",
+  "status": "excluded",
+  "postings": [],
+  "dropped": [],
+  "last_cycle_opened": null,
+  "last_cycle_basis": null,
+  "excluded_reason": "citizenship",
+  "no_sponsorship": false,
+  "jobs_page": "https://ast-science.com/company/careers/",
+  "jobs_spec": "gh:astspacemobile",
+  "jobs_spec_basis": "saved board read in full; gh jobs link from careers page",
+  "evidence": "2026-12-23 sweep of gh:astspacemobile: read all 253. 23 possible software jobs, 0 counted.",
+  "confidence": "high"
 }

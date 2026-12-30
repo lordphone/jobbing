@@ -1,16 +1,17 @@
 {
-  "company": "A.P. Moller-Maersk",
-  "tier": 5,
-  "status": "no_program_found",
+  "checked": "2026-12-27",
   "postings": [],
   "dropped": [],
   "last_cycle_opened": null,
-  "last_cycle_basis": "jobs.py history: no tracker history for this company",
+  "last_cycle_basis": "none found",
   "excluded_reason": null,
   "no_sponsorship": false,
+  "company": "A.P. Moller-Maersk",
+  "tier": 5,
   "jobs_page": "https://maersk.wd3.myworkdayjobs.com/maersk_careers",
   "jobs_spec": "wd:maersk/wd3/maersk_careers",
-  "evidence": "Workday board (1213, full) read 2026-11-20: no US or Canada software engineering role; Software Engineer and AI/ML roles are India, China or Copenhagen. US tech postings are program manager or Solution Design Engineer.",
-  "confidence": "medium",
-  "checked": "2026-11-20"
+  "status": "no_program_found",
+  "confidence": "high",
+  "evidence": "2026-12-27 sweep of wd:maersk/wd3/maersk_careers: read all 1137. 3 possible software jobs, 0 counted.",
+  "jobs_spec_basis": "wd:maersk/wd3/maersk_careers is the board its careers page uses"
 }

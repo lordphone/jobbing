@@ -1,16 +1,17 @@
 {
   "company": "CAE",
   "tier": 5,
-  "checked": "2026-11-17",
+  "checked": "2026-12-23",
   "status": "excluded",
   "postings": [],
   "dropped": [],
   "last_cycle_opened": "2026-01-22",
   "last_cycle_basis": "Tracker history last cycle first seen 2026-01-22.",
-  "excluded_reason": "citizenship",
+  "excluded_reason": "clearance",
   "no_sponsorship": false,
   "jobs_page": "https://cae.wd3.myworkdayjobs.com/career",
   "jobs_spec": "wd:cae/wd3/career",
-  "evidence": "Browser search of CAE Workday 2026-11-17 (API rate-limited) shows the Wright-Patterson Software Engineer (124607) still live. Earlier full-board read quoted 'DoD Secret Clearance (or higher, required to start)' and 'only U.S. citizens are eligible for this role' for US software roles. Other roles non-US or non-SWE.",
-  "confidence": "high"
+  "evidence": "2026-12-23 sweep of wd:cae/wd3/career: read all 315. 22 possible software jobs, 0 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "saved board read in full and still lists this company's postings"
 }

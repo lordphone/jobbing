@@ -1,16 +1,31 @@
 {
- "company": "J.B. Hunt Transport Services",
- "tier": 5,
- "checked": "2026-11-20",
- "status": "no_program_found",
- "postings": [],
- "dropped": [],
- "last_cycle_opened": null,
- "last_cycle_basis": "none found",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://jbhunt.wd501.myworkdayjobs.com/Careers",
- "jobs_spec": "wd:jbhunt/wd501/Careers",
- "evidence": "Workday Careers board read 2026-11-20 (441): only Engineering Development Program (Lowell AR, industrial/logistics engineering, not software) and Expert Logistics Engineer; no software, developer or data engineer titles.",
- "confidence": "high"
+  "company": "J.B. Hunt Transport Services",
+  "tier": 5,
+  "status": "open",
+  "last_cycle_opened": null,
+  "last_cycle_basis": "no entry-level software posting found",
+  "jobs_page": "https://jbhunt.wd501.myworkdayjobs.com/Careers",
+  "jobs_spec": "wd:jbhunt/wd501/Careers",
+  "evidence": "2026-12-27 sweep of wd:jbhunt/wd501/Careers: read all 370. 1 possible software jobs, 1 counted.",
+  "confidence": "high",
+  "checked": "2026-12-27",
+  "dropped": [],
+  "postings": [
+    {
+      "title": "Logistics Engineer, API Onboarding",
+      "url": "https://jbhunt.wd501.myworkdayjobs.com/Careers/job/Lowell-AR---JB-Hunt-Corporate-B--C/Logistics-Engineer--API-Onboarding_00655919",
+      "location": "Lowell, AR - JB Hunt Corporate B & C",
+      "opened": "2026-12-15",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "API integration engineering, \"with 1 year of experience\", \"Under general supervision\"",
+      "no_sponsorship": true
+    }
+  ],
+  "no_sponsorship": false,
+  "excluded_reason": null,
+  "jobs_spec_basis": "wd:jbhunt/wd501/Careers is the board its careers page uses"
 }

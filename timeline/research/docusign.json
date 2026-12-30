@@ -1,21 +1,17 @@
 {
   "company": "Docusign",
   "tier": 4,
-  "checked": "2026-11-20",
+  "checked": "2026-12-27",
   "status": "closed",
   "postings": [],
-  "dropped": [
-    {
-      "url": "https://uscareers-docusign.icims.com/jobs/30536/login",
-      "reason": "gone: careers.docusign.com/careers-home/jobs/30536 shows 404 'job may be no longer available' and it is absent from the 234-job API list"
-    }
-  ],
+  "dropped": [],
   "last_cycle_opened": "2025-10-22",
   "last_cycle_basis": "tracker first seen 2025-10-22",
   "excluded_reason": null,
   "no_sponsorship": false,
   "jobs_page": "https://careers.docusign.com/careers-home/jobs",
   "jobs_spec": null,
-  "evidence": "2026-11-20 Docusign Jibe API (237 jobs, all pages) read: Software Engineer req 30536 (Seattle, posted 2026-11-09) still absent from the list, so closed. Seattle Software Engineer 30427 needs 3+ yrs; Cloud Ops Engineer is ops; other eng roles senior or non-US. US University roles are internships only.",
-  "confidence": "medium"
+  "jobs_spec_basis": "careers site redirects to docusign.com/lp/careers-update outage page today",
+  "evidence": "careers.docusign.com redirects to a third-party software outage notice, so the board is unread; iCIMS hosts gave nothing. Closed kept from req 30536 seen gone 2026-11-17.",
+  "confidence": "low"
 }

@@ -1,0 +1,54 @@
+% Clera — Founding Member of Technical Staff, Research Engineer (Pre-training)
+\documentclass[11pt, letterpaper]{article}
+\input{../../shared/preamble}
+
+\begin{document}
+
+\header{Mountain View, CA}
+
+\section{Education}
+\edu{Carnegie Mellon University}{M.S.\ in Software Engineering \ $|$ \ GPA: 4.0 / 4.0}{Expected May 2027}{}
+Selected Coursework: Machine Learning, Large Language Model Systems, Distributed Systems\\[1pt]
+\edu{University of Wisconsin--Madison}{B.S.\ in Computer Science \& B.S.\ in Computer Engineering \ $|$ \ GPA: 3.72 / 4.0}{May 2024}{}
+Selected Coursework: Algorithms, Large Language Models in Practice, Operating Systems
+
+\section{Research \& Projects}
+\begin{itemize}
+  \item \textbf{\href{https://github.com/lordphone/my-av}{my-av}:} Trained a PyTorch CNN-GRU for real-time steering-angle and speed prediction from 20-frame (1-second) video, using local CUDA and GCP Vertex AI, and implemented streaming inference.
+  \item \textbf{my-av training data:} Built the pipeline that turns 33 hours of Comma2k19 driving footage into training sequences, with shuffling, temporal windowing, and 240$\times$320 frame processing.
+  \item \textbf{Control \& Learning Group} (CMU, Feb -- June 2026): Developed an online adaptive probabilistic safety certificate with PhD researchers for long-term safety of stochastic systems; it outperformed Adaptive MPC in 3-DOF vehicle simulations.
+  \item \textbf{Road-friction estimation} (same CMU group): Implemented Bayesian estimators for real-time road-friction adaptation on LuGre tire models, with priors mapped from natural-language instructions by multi-turn LLMs.
+  \item \textbf{codingplans:} Building a website that rates LLM coding plans; bought Z.AI, MiniMax, and Kimi plans and tested KV caching, long context, and needle-in-a-haystack to show which providers cut caching or heavily quantized the models they serve.
+  \item \textbf{Operating systems coursework} (UW--Madison): Implemented a pthread-based quicksort in C with mutexes and condition variables, and contributed xv6 system-call entry points and a clone wrapper.
+\end{itemize}
+
+\section{Work Experience}
+\role{NewsBreak}{AI Engineer Intern}{May -- August 2026}{Mountain View, CA}
+\begin{itemize}
+  \item Designed a personalized news-alert pipeline that embeds and LLM-scores each article, then ranks it against its topic's rolling 7-day score distribution; cut low-value alerts from 34\% to 4\% over 11 days in shadow mode.
+  \item Hand-graded alerts, found that non-events scored like confirmed news (median 89 vs.\ 90), so added a categorical event gate; it generalized to a 127-alert holdout (36\% blocked vs.\ 37\% on the tuning day).
+  \item Diagnosed a 65\% failure rate in another team's LLM pipeline as an unbounded reasoning loop that stalled whole batches, and checked the cause with a binomial model that predicted 49--66\% of runs failing.
+  \item Retired my own first detector after 19 hours of production data showed it ran about 15 hours behind a story's first article, and kept its signal only as offline ground truth.
+  \item Built the Python FastAPI and MongoDB backend for \href{https://apps.apple.com/app/id6762649287}{SportsBreak} from its first commit to 89 REST endpoints and 7 Kubernetes CronJobs on AWS EKS, with $\sim$1{,}450 offline tests gating every merge in CI.
+\end{itemize}
+
+\role{Haddee Education}{Engineering Lead}{June -- September 2025}{San Diego, CA}
+\begin{itemize}
+  \item Led an 8-intern team to take a React, Next.js, FastAPI, and Supabase web app from 0$\to$1 and ship it on GCP App Engine, and designed the schemas and REST APIs behind its LangChain features for resume parsing, improvement suggestions, and AI job matching.
+\end{itemize}
+
+\role{ZenAI --- MiraclePlus (Formerly YC China) F23}{Full Stack Developer}{September -- December 2023}{Beijing, China}
+\begin{itemize}
+  \item Single-handedly engineered a VC-backed startup's LLM mock-interview web app from the ground up in React, Next.js, and Supabase, and iterated with clients until three 200--500-person companies signed contracts.
+\end{itemize}
+
+\section{Skills}
+\begin{tabularx}{\textwidth}{@{}l @{\hspace{7pt}} >{\raggedright\arraybackslash}X@{}}
+  \textbf{ML \& Research} & PyTorch, CUDA, NumPy, OpenCV, GCP Vertex AI, Bayesian Estimation, RAG, Langfuse \\[1pt]
+  \textbf{Languages} & Python, C, SQL, Go, Java, TypeScript, JavaScript \\[1pt]
+  \textbf{Data \& Backend} & asyncio, FastAPI, Pydantic, MongoDB, PostgreSQL, MySQL, Redis Streams \\[1pt]
+  \textbf{Cloud \& Infra} & AWS, GCP, Kubernetes (EKS), Docker, Linux, GitHub Actions, CI/CD, pytest, Git \\[1pt]
+  \textbf{Certifications} & AWS Certified Solutions Architect -- Associate, AWS Certified Cloud Practitioner \\
+\end{tabularx}
+
+\end{document}

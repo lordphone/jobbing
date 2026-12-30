@@ -1,17 +1,31 @@
 {
- "company": "Centene",
- "tier": 5,
- "checked": "2026-11-17",
- "status": "not_yet",
- "postings": [],
- "dropped": [],
- "last_cycle_opened": "2025-09-15",
- "last_cycle_basis": "tracker first seen Application Development Engineer I, MO, https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/Application-Development-Engineer-I_159211",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://jobs.centene.com/us/en/jobs/",
- "jobs_spec": "wd:centene/wd5/Centene_External",
- "evidence": "Workday API searches 2026-11-17 (software engineer 5 hits, developer 311, application development engineer 15): all Senior, Manager, II or non-software. No entry software role. Last cycle had Application Development Engineer I.",
- "confidence": "high",
- "jobs_spec_basis": "saved board unflagged; confirmed via API search"
+  "company": "Centene",
+  "tier": 5,
+  "checked": "2026-12-23",
+  "status": "open",
+  "postings": [
+    {
+      "title": "Application Development Engineer II",
+      "url": "https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-NC/Application-Development-Engineer-II_1655656-1",
+      "location": "Remote-NC; Remote-FL",
+      "opened": "2026-12-08",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "\"2 – 4 years of related experience\"",
+      "no_sponsorship": false
+    }
+  ],
+  "dropped": [],
+  "last_cycle_opened": "2025-09-15",
+  "last_cycle_basis": "tracker first seen 2025-09-15 (Application developer role, previous run)",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://jobs.centene.com/us/en/jobs/",
+  "jobs_spec": "wd:centene/wd5/Centene_External",
+  "evidence": "2026-12-23 sweep of wd:centene/wd5/Centene_External: read all 364. 2 possible software jobs, 1 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "wd:centene/wd5/Centene_External is the board its careers page uses"
 }

@@ -1,20 +1,33 @@
 {
   "company": "Quest Diagnostics",
   "tier": 5,
-  "checked": "2026-11-17",
+  "checked": "2026-12-23",
   "status": "open",
   "postings": [
     {
       "title": "Full Stack Software Workflow Engineer (PHP)",
-      "url": "https://careers.questdiagnostics.com/job/marlborough/full-stack-software-workflow-engineer-php/38852/100765746112",
-      "location": "Marlborough, MA; Baltimore, MD; Secaucus, NJ (hybrid; posting says other locations nationwide are available)",
-      "opened": "2026-09-17",
-      "date_source": "page text (datePosted)",
+      "url": "https://hdox.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/69247",
+      "location": "Marlborough, MA, United States",
+      "opened": "2026-12-16",
+      "date_source": "job board",
       "deadline": null,
       "grad_window": null,
-      "live_verified": "browser",
+      "live_verified": "api",
       "level": "unlabeled",
-      "level_basis": "Required Work Experience: 1+ Years of Relevant Experience; bachelor's required; implement and maintain features, no lead or mentor duties",
+      "level_basis": "\"1+ Years of Relevant Experience\"",
+      "no_sponsorship": false
+    },
+    {
+      "title": "LIMS/LIS Software Engineer",
+      "url": "https://hdox.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/76137",
+      "location": "Marlborough, MA, United States",
+      "opened": "2026-12-08",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "\"1+ Years of Relevant Experience\"",
       "no_sponsorship": false
     }
   ],
@@ -24,7 +37,8 @@
   "excluded_reason": null,
   "no_sponsorship": false,
   "jobs_page": "https://careers.questdiagnostics.com/search-jobs/software%20engineer",
-  "jobs_spec": null,
-  "evidence": "Sitemap (2186 jobs) scan and page fetch 2026-11-17: Full Stack PHP workflow engineer (1+ yrs, posted 2026-09-17, Marlborough) returns 200 with Apply. Other software roles are Hyderabad, Sr, Lead, III or Director; no new US entry SWE.",
-  "confidence": "medium"
+  "jobs_spec": "oracle:hdox.fa.us6.oraclecloud.com/CX_1",
+  "evidence": "2026-12-23 sweep of oracle:hdox.fa.us6.oraclecloud.com/CX_1: read all 1996. 7 possible software jobs, 2 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "oracle:hdox.fa.us6.oraclecloud.com/CX_1 is the board its careers page uses"
 }

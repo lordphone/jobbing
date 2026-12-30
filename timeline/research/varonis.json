@@ -1,17 +1,31 @@
 {
- "company": "Varonis",
- "tier": 5,
- "status": "no_program_found",
- "last_cycle_opened": null,
- "last_cycle_basis": "no tracker history found",
- "jobs_page": "https://jobs.jobvite.com/varonis",
- "jobs_spec": null,
- "evidence": "Jobvite list read via fetch 2026-11-20: US R&D roles are Applied/Senior Data Scientist and Application Security Architect; Vancouver has Senior SWE, Software Escalation Engineer (minimum 3 years Python) and Product Manager; others are support, sales, MDDR. No entry-level US or Canada SWE.",
- "confidence": "medium",
- "checked": "2026-11-20",
- "postings": [],
- "dropped": [],
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_spec_basis": "no API; Jobvite list read over HTTP"
+  "company": "Varonis",
+  "tier": 5,
+  "checked": "2026-12-27",
+  "status": "open",
+  "postings": [
+    {
+      "title": "Security Engineer MDDR United States",
+      "url": "https://jobs.jobvite.com/varonis/job/obw3Afw4",
+      "location": "",
+      "opened": "on or before 2026-12-22",
+      "date_source": "first seen",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "'2+ years in DevOps, cloud, or security engineering'; Python, pipelines",
+      "no_sponsorship": false
+    }
+  ],
+  "dropped": [],
+  "last_cycle_opened": null,
+  "last_cycle_basis": "none found",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://jobs.jobvite.com/varonis",
+  "jobs_spec": "jv:varonis",
+  "evidence": "2026-12-27 sweep of jv:varonis: read all 27. 9 possible software jobs, 1 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "Jobvite has no API spec; full list (34) read over HTTP"
 }

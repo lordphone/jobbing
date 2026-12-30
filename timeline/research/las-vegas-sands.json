@@ -1,17 +1,31 @@
 {
- "company": "Las Vegas Sands",
- "tier": 5,
- "status": "not_yet",
- "last_cycle_opened": "2025-09-20",
- "last_cycle_basis": "tracker first seen 2025-09-20: 'Associate Software Engineer' (Dallas, TX)",
- "jobs_page": "https://sands.wd1.myworkdayjobs.com/sands_careers",
- "jobs_spec": "wd:sands/wd1/sands_careers",
- "evidence": "Workday full board (15) read 2026-11-20: only engineer title is Infrastructure Engineer (Dallas); rest business. No entry SWE live. Associate Software Engineer (Dallas) opened Sep 2025 last cycle.",
- "confidence": "medium",
- "checked": "2026-11-20",
- "postings": [],
- "dropped": [],
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_spec_basis": "saved Workday board matches careers page; full coverage"
+  "company": "Las Vegas Sands",
+  "tier": 5,
+  "checked": "2026-12-27",
+  "status": "open",
+  "postings": [
+    {
+      "title": "Application Support Engineer - AI-First Development",
+      "url": "https://sands.wd1.myworkdayjobs.com/sands_careers/job/Remote-United-States/Application-Support-Engineer---AI-First-Development_R26_0263",
+      "location": "Remote, United States",
+      "opened": "2026-12-08",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "\"2+ years of experience in application support, production support, software development\"",
+      "no_sponsorship": false
+    }
+  ],
+  "dropped": [],
+  "last_cycle_opened": "2025-09-20",
+  "last_cycle_basis": "tracker first seen 2025-09-20: Associate Software Engineer (Dallas, TX)",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://sands.wd1.myworkdayjobs.com/sands_careers",
+  "jobs_spec": "wd:sands/wd1/sands_careers",
+  "evidence": "2026-12-27 sweep of wd:sands/wd1/sands_careers: read all 28. 4 possible software jobs, 1 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "wd:sands/wd1/sands_careers is the board its careers page uses"
 }

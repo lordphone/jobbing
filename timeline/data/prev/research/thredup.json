@@ -1,7 +1,7 @@
 {
  "company": "ThredUp",
  "tier": 4,
- "checked": "2026-11-17",
+ "checked": "2026-12-23",
  "status": "no_program_found",
  "postings": [],
  "dropped": [],
@@ -9,8 +9,9 @@
  "last_cycle_basis": "none found; no tracker history",
  "excluded_reason": null,
  "no_sponsorship": false,
- "jobs_page": "https://careers.thredup.com/us/en/search-results",
+ "jobs_page": "https://careers.thredup.com/jobs",
  "jobs_spec": null,
- "evidence": "careers.thredup.com sitemap (68 URLs) read 2026-11-17: engineering roles are Staff ML Engineer, Senior SWE Agentic Commerce, Senior Engineer Infrastructure, Senior Automation Engineer. No entry-level SWE.",
+ "jobs_spec_basis": "careers.thredup.com jobs-api/v6 search read over HTTP; no ATS spec",
+ "evidence": "careers.thredup.com jobs API read in full (18 jobs): only Senior Backend, Senior Automation and Staff ML engineers; rest warehouse, marketing, sales, talent. No entry-level software role.",
  "confidence": "high"
 }

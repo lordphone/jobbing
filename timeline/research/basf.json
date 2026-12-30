@@ -1,23 +1,9 @@
 {
  "company": "BASF",
  "tier": 5,
- "checked": "2026-11-20",
- "status": "open",
- "postings": [
-  {
-   "title": "Software Developer",
-   "url": "https://basf.jobs/dark_blue_NA/job/Austin-Software-Developer-TX-7800/1457024133/",
-   "location": "Austin, TX",
-   "opened": "on or before 2026-11-12",
-   "date_source": "page text (no date shown)",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "browser",
-   "level": "unlabeled",
-   "level_basis": "Requires degree in CS; \"preferably 2+ years of professional software development experience\" or relevant coursework; embedded C++/CV, no lead duties",
-   "no_sponsorship": false
-  }
- ],
+ "checked": "2026-12-27",
+ "status": "closed",
+ "postings": [],
  "dropped": [],
  "last_cycle_opened": null,
  "last_cycle_basis": "none found",
@@ -25,6 +11,7 @@
  "no_sponsorship": false,
  "jobs_page": "https://basf.jobs/search",
  "jobs_spec": null,
- "evidence": "2026-11-20 page re-read: Austin Software Developer (trinamiX, a BASF brand) still shows Apply now; 2+ yrs only preferred or coursework, kept as unlabeled. Work authorization required, no sponsorship statement. Earlier sweep found other US roles plant, engineering, internship or non-software.",
+ "jobs_spec_basis": "basf.jobs is the careers site (SuccessFactors), no API spec",
+ "evidence": "Sitemap (780 jobs) has no US or Canada software posting. Earlier Austin Software Developer (seen 2026-11) was found unavailable by a prior run, so closed stands.",
  "confidence": "medium"
 }

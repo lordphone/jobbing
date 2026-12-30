@@ -1,17 +1,17 @@
 {
   "company": "SiriusXM",
   "tier": 5,
-  "status": "no_program_found",
-  "last_cycle_basis": "jobs.py history: none found",
-  "jobs_page": "https://careers.siriusxm.com/careers/jobs?categories=Engineering",
-  "jobs_spec": null,
-  "jobs_spec_basis": "no jobs.py API; careers.siriusxm.com Jibe JSON API read over HTTP",
-  "evidence": "2026-11-20: careers.siriusxm.com Jibe API (44 on software search) read: US engineering roles are Staff, Senior, Principal or Manager; Software Engineer II and junior engineering roles are Dublin; US internships are part-time spring non-engineering.",
-  "confidence": "medium",
-  "checked": "2026-11-20",
-  "dropped": [],
+  "checked": "2026-12-27",
+  "status": "unknown",
   "postings": [],
+  "dropped": [],
+  "last_cycle_opened": null,
+  "last_cycle_basis": "no tracker history for a new-grad SWE role (only a closed 2026-08 analytics posting)",
   "excluded_reason": null,
   "no_sponsorship": false,
-  "last_cycle_opened": null
+  "jobs_page": "https://careers.siriusxm.com/careers/jobs?categories=Engineering",
+  "jobs_spec": null,
+  "evidence": "careers.siriusxm.com did not answer in curl or the browser today, so the board is unread. Web search showed only interns and senior or staff software roles; nothing entry-level confirmed.",
+  "confidence": "low",
+  "jobs_spec_basis": "custom careers board (careers.siriusxm.com), no jobs.py spec"
 }

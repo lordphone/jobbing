@@ -1,44 +1,31 @@
 {
- "company": "Acuity Inc.",
- "tier": 5,
- "checked": "2026-11-17",
- "status": "open",
- "postings": [
-  {
-   "title": "Specialist Growth & Transformation Software Engineering BUILD Program",
-   "url": "https://careers.acuityinc.com/job/Atlanta-Specialist-Growth-&-Transformation-Software-Engineering-BUILD-Program-GA-30309/1429282700/",
-   "location": "Atlanta, GA",
-   "opened": "2026-09-11",
-   "date_source": "earlier run (tracker first seen); search list shows Oct 10, 2026",
-   "deadline": null,
-   "grad_window": "starts July 12, 2027",
-   "live_verified": "browser",
-   "level": "unlabeled",
-   "level_basis": "0 to 2 years of applicable work experience; two-year rotational early-career BUILD program",
-   "no_sponsorship": false
-  },
-  {
-   "title": "Specialist Data & AI BUILD Program",
-   "url": "https://careers.acuityinc.com/job/Atlanta-Specialist-Data-&-AI-BUILD-Program-GA-30309/1429285300/",
-   "location": "Atlanta, GA",
-   "opened": "2026-09-12",
-   "date_source": "earlier run (tracker first seen)",
-   "deadline": null,
-   "grad_window": "starts July 12, 2027",
-   "live_verified": "browser",
-   "level": "unlabeled",
-   "level_basis": "0 to 2 years of applicable work experience; recent graduates; two-year rotational early-career BUILD program",
-   "no_sponsorship": false
-  }
- ],
- "dropped": [],
- "last_cycle_opened": "2025-10-28",
- "last_cycle_basis": "tracker first seen: Leadership Program - Software Engineering (July 2026), Atlanta",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://careers.acuityinc.com/search/",
- "jobs_spec": null,
- "jobs_spec_basis": "no API; careers.acuityinc.com is the company's own SuccessFactors site",
- "evidence": "2026-11-17 HTTP fetch: both Atlanta BUILD pages (Growth & Transformation SWE, Data & AI) show Apply now, start July 12 2027, 0-2 yrs, no deadline; Growth & Transformation also in careers search ('software' query). Other software reqs are Senior/Lead, Ireland, Quebec or QA; not added.",
- "confidence": "medium"
+  "company": "Acuity Inc.",
+  "tier": 5,
+  "status": "open",
+  "dropped": [],
+  "last_cycle_opened": "2025-10-28",
+  "last_cycle_basis": "tracker first seen: Leadership Program - Software Engineering (July 2026), Atlanta",
+  "jobs_page": "https://careers.acuityinc.com/search/",
+  "jobs_spec": "sf:careers.acuityinc.com",
+  "jobs_spec_basis": "SuccessFactors careers site, no API in jobs.py; keyword searches read over HTTP",
+  "evidence": "2026-12-23 sweep of sf:careers.acuityinc.com: read all 214. 12 possible software jobs, 1 counted.",
+  "confidence": "high",
+  "checked": "2026-12-23",
+  "postings": [
+    {
+      "title": "Software Engineer",
+      "url": "https://careers.acuityinc.com/job/Washington-Software-Engineer-MO-63090/1457028600/",
+      "location": "Washington, MO, US, 63090",
+      "opened": "2026-12-08",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "requires 2+ years at most: \"Bachelor’s degree with 2+ or more years of relevant experience\"",
+      "no_sponsorship": true
+    }
+  ],
+  "no_sponsorship": false,
+  "excluded_reason": null
 }

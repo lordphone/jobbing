@@ -1,17 +1,31 @@
 {
   "company": "Qualys",
   "tier": 4,
-  "status": "no_program_found",
+  "checked": "2026-12-23",
+  "status": "open",
+  "postings": [
+    {
+      "title": "Software Engineer (Job Code: JC11)",
+      "url": "https://qualys.wd5.myworkdayjobs.com/Careers/job/Foster-City/Software-Engineer--Job-Code--JC11-_R0005319",
+      "location": "Foster City",
+      "opened": "2026-12-01",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "Master's requirement; \"Experience with or coursework in\"",
+      "no_sponsorship": false
+    }
+  ],
+  "dropped": [],
   "last_cycle_opened": null,
-  "last_cycle_basis": "no tracker or first-party history of a new-grad SWE found",
+  "last_cycle_basis": "none found",
+  "excluded_reason": null,
+  "no_sponsorship": false,
   "jobs_page": "https://qualys.wd5.myworkdayjobs.com/Careers",
   "jobs_spec": "wd:qualys/wd5/Careers",
-  "jobs_spec_basis": "saved board confirmed; Workday CXS via curl",
-  "evidence": "Workday CXS searches 2026-11-17 (software, engineer, developer, graduate): Software Engineer roles are all Pune, India; US roles are senior, staff, sales, architects. No US or Canada entry-level SWE.",
+  "evidence": "2026-12-23 sweep of wd:qualys/wd5/Careers: read all 228. 1 possible software jobs, 1 counted.",
   "confidence": "high",
-  "checked": "2026-11-17",
-  "postings": [],
-  "dropped": [],
-  "no_sponsorship": false,
-  "excluded_reason": null
+  "jobs_spec_basis": "wd:qualys/wd5/Careers is the board its careers page uses"
 }

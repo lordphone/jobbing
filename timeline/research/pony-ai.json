@@ -1,44 +1,49 @@
 {
- "checked": "2026-11-20",
- "dropped": [],
- "postings": [
-  {
-   "title": "Software Engineer - Evaluation",
-   "url": "https://apply.workable.com/pony-dot-ai/j/95D88E76BE/",
-   "location": "Fremont, CA",
-   "opened": "2026-07-31",
-   "date_source": "workable created_at",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "unlabeled",
-   "level_basis": "Title has no senior level; requirements list BS/MS/PhD in CS and general software skills, no years; $120,000-$200,000",
-   "no_sponsorship": false
-  },
-  {
-   "title": "Software Engineer, Behavior",
-   "url": "https://apply.workable.com/pony-dot-ai/j/38035832EE/",
-   "location": "Fremont, CA",
-   "opened": "2026-08-06",
-   "date_source": "workable created_at",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "unlabeled",
-   "level_basis": "Requires 'BS in Computer Science, ML, Robotics... or equivalent practical experience', 'General software engineering experience', no years; $120,000-$200,000",
-   "no_sponsorship": false
-  }
- ],
- "no_sponsorship": false,
- "excluded_reason": null,
- "last_cycle_opened": "2025-12-03",
- "last_cycle_basis": "previous research file",
- "company": "Pony.ai",
- "tier": 4,
- "status": "open",
- "jobs_page": "https://apply.workable.com/pony-dot-ai/",
- "jobs_spec": null,
- "evidence": "2026-11-20 Workable widget API (9 jobs, all Fremont) and job API read: Evaluation and Behavior SWE (non-senior, BS, no years) still published, counted as unlabeled. Decision Making & Path Planning left out (architecture design duties); others Senior, Staff, MLE or intern.",
- "confidence": "medium",
- "jobs_spec_basis": "Workable has no jobs.py spec; widget API read directly"
+  "company": "Pony.ai",
+  "tier": 4,
+  "checked": "2026-12-27",
+  "status": "open",
+  "postings": [
+    {
+      "title": "Software Engineer, Behavior",
+      "url": "https://apply.workable.com/pony-dot-ai/j/38035832EE/",
+      "location": "Fremont, California, United States",
+      "opened": "2026-08-06",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "\"BS... or equivalent\", one mainstream language; MS only preferred",
+      "no_sponsorship": false
+    },
+    {
+      "title": "Software Engineer, Decision Making & Path Planning",
+      "url": "https://apply.workable.com/pony-dot-ai/j/6137A19FBD/",
+      "location": "Fremont, California, United States",
+      "opened": "2026-10-26",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "\"BS... or equivalent\", general software experience; MS only preferred",
+      "no_sponsorship": false
+    }
+  ],
+  "dropped": [
+    {
+      "url": "https://apply.workable.com/pony-dot-ai/j/95D88E76BE/",
+      "reason": "ruled out: No years; designs distributed architectures; no junior sign"
+    }
+  ],
+  "last_cycle_opened": "2025-12-03",
+  "last_cycle_basis": "tracker first seen 2025-12-03 and previous research file",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://apply.workable.com/pony-dot-ai/",
+  "jobs_spec": "wk:pony-dot-ai",
+  "jobs_spec_basis": "wk:pony-dot-ai is the board its careers page uses",
+  "evidence": "2026-12-27 sweep of wk:pony-dot-ai: read all 9. 4 possible software jobs, 2 counted.",
+  "confidence": "high"
 }

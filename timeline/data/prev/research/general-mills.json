@@ -1,22 +1,17 @@
 {
- "company": "General Mills",
- "tier": 5,
- "checked": "2026-11-17",
- "status": "closed",
- "postings": [],
- "dropped": [
-  {
-   "url": "https://genmills.wd1.myworkdayjobs.com/GMI_External_Careers/job/Minneapolis-MN/Digital---Technology-Associate---Campus-Recruiting_10128732",
-   "reason": "gone: Workday API answers permission denied (403) and the posting is absent from the board 2026-11-17"
-  }
- ],
- "last_cycle_opened": null,
- "last_cycle_basis": "none found",
- "excluded_reason": null,
- "no_sponsorship": true,
- "jobs_page": "https://genmills.wd1.myworkdayjobs.com/GMI_External_Careers",
- "jobs_spec": "wd:genmills/wd1/GMI_External_Careers",
- "evidence": "Workday full board (375) read 2026-11-17 via API. D&T Associate Campus Recruiting (Minneapolis) still returns 403 permission denied and is off the board, so closed. Remaining US campus roles are manufacturing, R&D, food safety, brand; tech roles are Mumbai only.",
- "confidence": "medium",
- "jobs_spec_basis": "General Mills careers links go to genmills.wd1 GMI_External_Careers"
+  "company": "General Mills",
+  "tier": 5,
+  "checked": "2026-12-23",
+  "status": "closed",
+  "postings": [],
+  "dropped": [],
+  "last_cycle_opened": null,
+  "last_cycle_basis": "none found",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://genmills.wd1.myworkdayjobs.com/GMI_External_Careers",
+  "jobs_spec": "wd:genmills/wd1/GMI_External_Careers",
+  "evidence": "2026-12-23 sweep of wd:genmills/wd1/GMI_External_Careers: read all 343. 1 possible software jobs, 0 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "saved Workday board confirmed; reads in full"
 }

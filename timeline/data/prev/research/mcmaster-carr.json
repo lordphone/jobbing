@@ -1,31 +1,17 @@
 {
   "company": "McMaster-Carr",
   "tier": 5,
-  "checked": "2026-11-17",
-  "status": "open",
-  "postings": [
-    {
-      "title": "Technology, Development, & Design",
-      "url": "https://job-boards.greenhouse.io/mcmaster-carr-systems/jobs/4463263009",
-      "location": "Elmhurst, IL",
-      "opened": "2026-10-22",
-      "date_source": "greenhouse first_published",
-      "deadline": null,
-      "grad_window": "December 2026 through Summer 2027 graduates",
-      "live_verified": "api",
-      "level": "new-grad title",
-      "level_basis": "Posting says it is open to December 2026 through Summer 2027 graduates; duties are writing code, debugging and delivering features; base pay $133,000",
-      "no_sponsorship": true
-    }
-  ],
+  "checked": "2026-12-23",
+  "status": "closed",
+  "postings": [],
   "dropped": [],
   "last_cycle_opened": null,
-  "last_cycle_basis": "tracker shows only 'Technology - Development - Design' Chicago first seen 2026-07-22 (now closed), outside the 2025-07 to 2026-01 window; no earlier posting found",
+  "last_cycle_basis": "tracker shows only 'Technology - Development - Design' Chicago first seen 2026-07-22 (now closed), outside the 2025-07 to 2026-01 window",
   "excluded_reason": null,
   "no_sponsorship": false,
-  "jobs_page": "https://www.mcmaster.com/careers/",
-  "jobs_spec": "gh:mcmaster-carr-systems",
-  "jobs_spec_basis": "tracker link is the company's Greenhouse board; mcmaster.com/apply is the careers entry; board lists only this role",
-  "evidence": "gh:mcmaster-carr-systems full board (1 posting) read 2026-11-17: Technology, Development, & Design, Elmhurst IL, first published 2026-10-22, open to Dec 2026 to Summer 2027 grads, coding duties. Posting says not eligible for work authorization sponsorship.",
-  "confidence": "medium"
+  "jobs_page": "https://job-boards.greenhouse.io/mcmastercarr",
+  "jobs_spec": "gh:mcmastercarr",
+  "jobs_spec_basis": "mcmaster.com/apply redirects to gh:mcmastercarr (18 jobs); old mcmaster-carr-systems lists 0",
+  "evidence": "2026-12-23 sweep of gh:mcmastercarr: read all 18. 2 possible software jobs, 0 counted.",
+  "confidence": "high"
 }

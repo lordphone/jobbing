@@ -1,17 +1,44 @@
 {
   "company": "Humana",
   "tier": 5,
-  "checked": "2026-11-17",
-  "status": "closed",
-  "postings": [],
-  "dropped": [],
+  "status": "open",
+  "postings": [
+    {
+      "title": "Software Engineer",
+      "url": "https://humana.wd5.myworkdayjobs.com/humana_external_career_site/job/Louisville-KY/Software-Engineer_R-425715",
+      "location": "Louisville, KY; Washington, DC; New York, NY; Nashville, TN; Dallas, TX",
+      "opened": "2026-12-03",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "\"2+ years of software engineering\"; Apex development",
+      "no_sponsorship": false
+    },
+    {
+      "title": "Software Engineer, Salesforce",
+      "url": "https://humana.wd5.myworkdayjobs.com/humana_external_career_site/job/Louisville-KY/Software-Engineer--Salesforce_R-438497-1",
+      "location": "Louisville, KY; Washington, DC; Nashville, TN; Dallas, TX",
+      "opened": "2026-11-25",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "\"1+ year of software engineering or application development experience\"",
+      "no_sponsorship": false
+    }
+  ],
   "last_cycle_opened": "2025-10-10",
   "last_cycle_basis": "tracker first seen 2025-10-10: Software Engineer 1 - Cybersecurity Identity",
-  "excluded_reason": null,
-  "no_sponsorship": false,
   "jobs_page": "https://humana.wd5.myworkdayjobs.com/humana_external_career_site",
   "jobs_spec": "wd:humana/wd5/humana_external_career_site",
-  "jobs_spec_basis": "saved board confirmed; queried Workday cxs API with curl since jobs.py got no response",
-  "evidence": "Browser search of Humana Workday 2026-11-17 (API rate-limited): 'software engineer' gives 56 jobs, all Senior, Lead, Director or Software Engineer II (R-432135, R-432908, level II not counted); 'entry level' gives no engineering role. AI Engineer R-434028 still gone. Nothing entry-level open.",
-  "confidence": "medium"
+  "evidence": "2026-12-23 sweep of wd:humana/wd5/humana_external_career_site: read all 454. 5 possible software jobs, 2 counted.",
+  "confidence": "high",
+  "checked": "2026-12-23",
+  "dropped": [],
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_spec_basis": "wd:humana/wd5/humana_external_career_site is the board its careers page uses"
 }

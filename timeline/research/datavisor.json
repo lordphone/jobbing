@@ -1,70 +1,96 @@
 {
- "company": "DataVisor",
- "tier": 4,
- "checked": "2026-11-20",
- "status": "open",
- "postings": [
-  {
-   "title": "Software Engineer",
-   "url": "https://apply.workable.com/j/B8B9084C93",
-   "location": "Mountain View, CA",
-   "opened": "2026-03-03",
-   "date_source": "workable published_on",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "new-grad title",
-   "level_basis": "Workable experience field \"Entry level\"; requires 1-5 years",
-   "no_sponsorship": false
-  },
-  {
-   "title": "Software Engineer - Canada",
-   "url": "https://apply.workable.com/j/95134ABE3C",
-   "location": "Vancouver, BC",
-   "opened": "2026-07-28",
-   "date_source": "workable published_on",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "new-grad title",
-   "level_basis": "Workable experience field \"Entry level\"; requires 1-5 years",
-   "no_sponsorship": false
-  },
-  {
-   "title": "Software Engineer, AI Solutions",
-   "url": "https://apply.workable.com/j/5F7109B03C",
-   "location": "Mountain View, CA",
-   "opened": "2026-09-09",
-   "date_source": "workable published_on",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "unlabeled",
-   "level_basis": "\"At least 1 year of full-time professional software engineering experience\"; \"This role is open at both junior and senior levels\"",
-   "no_sponsorship": false
-  },
-  {
-   "title": "Infrastructure Engineer, Junior / New Grad (Toronto)",
-   "url": "https://apply.workable.com/j/14ABD92A86",
-   "location": "Toronto, ON",
-   "opened": "2026-11-13",
-   "date_source": "workable published_on",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "new-grad title",
-   "level_basis": "title 'Junior / New Grad'; Workable experience field 'Entry level'",
-   "no_sponsorship": false
-  }
- ],
- "dropped": [],
- "last_cycle_opened": "2025-12-11",
- "last_cycle_basis": "tracker last cycle first seen 2025-12-11 (Software Engineer, DataVisor)",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://www.datavisor.com/about/careers",
- "jobs_spec": null,
- "jobs_spec_basis": "Careers page embeds Workable whr_embed(56790); feed at apply.workable.com/api/v1/widget/accounts/56790",
- "evidence": "Workable account 56790 feed re-read 2026-11-20 (35 jobs, all four kept postings still listed): Infrastructure Engineer Junior/New Grad (Toronto, published 2026-11-13), SWE Mountain View, SWE Canada Vancouver (entry level, 1-5 yrs), SWE AI Solutions (1+ yr). Others senior, tech lead, non-software or interns.",
- "confidence": "medium"
+  "company": "DataVisor",
+  "tier": 4,
+  "checked": "2026-12-27",
+  "status": "open",
+  "postings": [
+    {
+      "title": "Data Scientist (Entry Level) - LLMs for Fraud Detection",
+      "url": "https://apply.workable.com/datavisor-jobs/j/26662D53C4/",
+      "location": "Mountain View, California, United States",
+      "opened": "2026-12-02",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "new-grad title",
+      "level_basis": null,
+      "no_sponsorship": false
+    },
+    {
+      "title": "Infrastructure Engineer, Junior / New Grad (Toronto)",
+      "url": "https://apply.workable.com/datavisor-jobs/j/14ABD92A86/",
+      "location": "Toronto, Ontario, Canada; Remote",
+      "opened": "2026-11-13",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "new-grad title",
+      "level_basis": null,
+      "no_sponsorship": false
+    },
+    {
+      "title": "Software Engineer",
+      "url": "https://apply.workable.com/datavisor-jobs/j/B8B9084C93/",
+      "location": "Mountain View, California, United States",
+      "opened": "2026-03-03",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "requires 1+ years at most: \"ink) Requirements 1-5 years software development experience 1-5 years experience in Java, Shell, Python development Exce\"",
+      "no_sponsorship": false
+    },
+    {
+      "title": "Software Engineer - Canada",
+      "url": "https://apply.workable.com/j/95134ABE3C",
+      "location": "Vancouver, British Columbia, Canada; Remote",
+      "opened": "2026-07-28",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "Workable experience field \"Entry level\"; requires 1-5 years",
+      "no_sponsorship": false
+    },
+    {
+      "title": "Software Engineer, AI Solutions",
+      "url": "https://apply.workable.com/datavisor-jobs/j/5F7109B03C/",
+      "location": "Mountain View, California, United States",
+      "opened": "2026-09-09",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "requires 1+ years at most: \"Experience: At least 1 year of full-time professional software engineering experience building and shipping\"",
+      "no_sponsorship": false
+    }
+  ],
+  "dropped": [
+    {
+      "url": "https://apply.workable.com/j/B8B9084C93",
+      "reason": "reposted: https://apply.workable.com/datavisor-jobs/j/B8B9084C93/"
+    },
+    {
+      "url": "https://apply.workable.com/j/5F7109B03C",
+      "reason": "reposted: https://apply.workable.com/datavisor-jobs/j/5F7109B03C/"
+    },
+    {
+      "url": "https://apply.workable.com/j/14ABD92A86",
+      "reason": "reposted: https://apply.workable.com/datavisor-jobs/j/14ABD92A86/"
+    }
+  ],
+  "last_cycle_opened": "2025-12-11",
+  "last_cycle_basis": "tracker last cycle first seen 2025-12-11 (Software Engineer, DataVisor)",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://www.datavisor.com/about/careers",
+  "jobs_spec": "wk:datavisor-jobs",
+  "jobs_spec_basis": "careers page embeds Workable datavisor-jobs; widget API read directly",
+  "evidence": "2026-12-27 sweep of wk:datavisor-jobs: read all 21. 5 possible software jobs, 5 counted.",
+  "confidence": "high"
 }

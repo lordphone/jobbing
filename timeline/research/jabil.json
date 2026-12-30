@@ -1,17 +1,31 @@
 {
- "checked": "2026-11-20",
- "postings": [],
- "dropped": [],
- "last_cycle_opened": "2025-10-17",
- "last_cycle_basis": "jobs.py history: Associate Cloud Engineer, St. Petersburg/Tampa FL, first seen 2025-10-17; Programmer Analyst 1 2026-01-16",
- "excluded_reason": null,
- "no_sponsorship": false,
- "company": "Jabil",
- "tier": 5,
- "status": "not_yet",
- "jobs_page": "https://jabil.wd5.myworkdayjobs.com/Jabil_Careers",
- "jobs_spec": "wd:jabil/wd5/Jabil_Careers",
- "evidence": "2026-11-20 Workday API keyword searches (software engineer, full stack, new grad, college graduate, entry level, machine learning) read: US software roles are Sr Software Developer, Senior/Lead BMC and BIOS, Sr Android (remote); no entry-level software title. Previously posted Associate Cloud Engineer in Oct 2025.",
- "confidence": "medium",
- "jobs_spec_basis": "saved board confirmed via API"
+  "company": "Jabil",
+  "tier": 5,
+  "checked": "2026-12-27",
+  "status": "open",
+  "postings": [
+    {
+      "title": "CNC Programmer",
+      "url": "https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/Clinton-MA/CAM-Technician-III_J2440106",
+      "location": "Clinton, MA",
+      "opened": "2026-07-23",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "requires 2+ years at most: \"2+ years of CNC programming experience in a mold-making or precision machining environme\"",
+      "no_sponsorship": false
+    }
+  ],
+  "dropped": [],
+  "last_cycle_opened": "2025-10-17",
+  "last_cycle_basis": "tracker first seen 2025-10-17 (worklist tracker_last_cycle)",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://jabil.wd5.myworkdayjobs.com/Jabil_Careers",
+  "jobs_spec": "wd:jabil/wd5/Jabil_Careers",
+  "evidence": "2026-12-27 sweep of wd:jabil/wd5/Jabil_Careers: read all 1141 (US and Canada). 49 possible software jobs, 1 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "wd:jabil/wd5/Jabil_Careers is the board its careers page uses"
 }

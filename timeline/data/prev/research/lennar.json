@@ -1,15 +1,30 @@
 {
   "company": "Lennar",
   "tier": 5,
-  "status": "not_yet",
+  "status": "open",
   "last_cycle_opened": "2025-09-04",
-  "last_cycle_basis": "tracker first seen: Future Builders Recent College Grad Program - Software Engineering (Workday)",
+  "last_cycle_basis": "tracker first seen 2025-09-04: Future Builders Recent College Grad Program - Software Engineering (Workday)",
   "jobs_page": "https://lennar.wd1.myworkdayjobs.com/Lennar_Jobs",
   "jobs_spec": "wd:lennar/wd1/Lennar_Jobs",
-  "evidence": "Workday full board (227) read 2026-11-17 via CXS API: software roles are Lead/Sr Software Engineer, Software Engineer II (2-5 yrs), AI Agent Developer (2-4+ yrs), Lead Data Engineer. No Recent College Grad or entry SWE posting. Tracker last cycle 2025-09-04.",
-  "confidence": "medium",
-  "checked": "2026-11-17",
-  "postings": [],
+  "jobs_spec_basis": "saved board confirmed",
+  "confidence": "high",
+  "evidence": "2026-12-23 sweep of wd:lennar/wd1/Lennar_Jobs: read all 163; wd:lennar/wd1/Early_Careers: read all 20. 6 possible software jobs, 1 counted.",
+  "checked": "2026-12-23",
+  "postings": [
+    {
+      "title": "LTG - Software Engineer II",
+      "url": "https://lennar.wd1.myworkdayjobs.com/Lennar_Jobs/job/Irving-TX-Job-Posting-Location/LTG---Software-Engineer-II_R26_0000004797",
+      "location": "Irving, TX (Job Posting Location)",
+      "opened": "2026-12-01",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "'2–5 years of professional software development experience'",
+      "no_sponsorship": false
+    }
+  ],
   "dropped": [],
   "excluded_reason": null,
   "no_sponsorship": false

@@ -1,20 +1,20 @@
 {
   "company": "EvenUp",
   "tier": 4,
-  "checked": "2026-11-20",
+  "checked": "2026-12-27",
   "status": "open",
   "postings": [
     {
       "title": "Machine Learning Engineer",
       "url": "https://jobs.ashbyhq.com/evenup/affdd14d-7563-49c4-8a78-dce44daf5c37",
-      "location": "San Francisco, CA; Toronto, ON",
+      "location": "Hybrid - San Francisco; Hybrid - Toronto",
       "opened": "2026-10-21",
-      "date_source": "ashby publishedDate",
+      "date_source": "job board",
       "deadline": null,
       "grad_window": null,
-      "live_verified": "browser",
+      "live_verified": "api",
       "level": "unlabeled",
-      "level_basis": "no years required; B.S., M.S., or Ph.D.; \"Working alongside senior ML engineers\"; no lead or mentor duties",
+      "level_basis": "no years required; B.S., M.S., or Ph.D.; 'Working alongside senior ML engineers'; no lead or mentor duties",
       "no_sponsorship": false
     }
   ],
@@ -24,7 +24,8 @@
   "excluded_reason": null,
   "no_sponsorship": false,
   "jobs_page": "https://jobs.ashbyhq.com/evenup",
-  "jobs_spec": null,
-  "evidence": "Ashby board (39) read 2026-11-20 via graphql: Machine Learning Engineer (SF/Toronto hybrid) still listed, no years asked, B.S./M.S./Ph.D., works alongside senior ML engineers. Backend/Frontend/SWE roles ask 3-10+ yrs or own projects end to end.",
-  "confidence": "medium"
+  "jobs_spec": "ashby:evenup",
+  "evidence": "2026-12-27 sweep of ashby:evenup: read all 44. 0 possible software jobs, 1 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "careers page links to jobs.ashbyhq.com/evenup; public posting API 404s so graphql board read"
 }

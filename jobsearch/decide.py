@@ -1,8 +1,7 @@
 """Facts and preferences in, a decision out. No network, no database, no agents."""
-import json
-import re
-
 from . import paths, titles
+
+import common
 
 # judging: 'rules' applies the fixed rules to the facts; 'fit' takes the agent's own judgment, except for three hard rules
 DEFAULTS = {'max_required_years': 2, 'roles': ['software', 'adjacent'], 'class_year': 2027, 'judging': 'rules', 'since': '', 'undated_since': ''}
@@ -11,9 +10,7 @@ LISTED = ('yes', 'stretch')
 
 def preferences(path=None):
     """The settings block of inventory/job-rules.md, the only place his rules live, and this program's own settings."""
-    with open(path or paths.RULES) as f:
-        block = re.search(r'```json\n(.*?)```', f.read(), re.S)
-    return {**DEFAULTS, **json.loads(block[1]), **paths.settings()}
+    return {**DEFAULTS, **common.read_rules(path or paths.RULES), **paths.settings()}
 
 
 def quoted(facts, name):

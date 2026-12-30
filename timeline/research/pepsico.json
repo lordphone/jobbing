@@ -1,8 +1,8 @@
 {
  "company": "PepsiCo",
  "tier": 5,
- "checked": "2026-11-20",
- "status": "open",
+ "checked": "2026-12-27",
+ "status": "unknown",
  "postings": [
   {
    "title": "Analytics Platform Engineer",
@@ -12,7 +12,7 @@
    "date_source": "page text (JSON-LD datePosted)",
    "deadline": null,
    "grad_window": null,
-   "live_verified": "api",
+   "live_verified": "no",
    "level": "unlabeled",
    "level_basis": "'This entry-level role will contribute to platform development'; 1-2 years incl. internships",
    "no_sponsorship": false
@@ -20,11 +20,12 @@
  ],
  "dropped": [],
  "last_cycle_opened": "2025-10-20",
- "last_cycle_basis": "tracker first seen: Junior Data Scientist - New Grad (Mississauga, Canada); data science not SWE; no US new-grad SWE found",
+ "last_cycle_basis": "tracker first seen 2025-10-20 (Junior Data Scientist - New Grad, Mississauga; data science, not SWE)",
  "excluded_reason": null,
  "no_sponsorship": false,
  "jobs_page": "https://uscareers-pepsico.icims.com/jobs/search?searchKeyword=software%20engineer",
  "jobs_spec": null,
- "evidence": "iCIMS 2026-11-20 over HTTP: Analytics Platform Engineer 468920 (NYC) page still loads with Apply, datePosted 2026-09-08, 'entry-level role', 1-2 yrs incl. internships; borderline data-platform, kept per earlier run. Keyword searches show only senior/lead engineers otherwise.",
- "confidence": "medium"
+ "evidence": "2026-12-27: uscareers-pepsico.icims.com does not resolve; pepsicojobs.com and its jibeapply mirror time out (curl, WebFetch). Previous Analytics Platform Engineer posting kept, not re-opened.",
+ "confidence": "low",
+ "jobs_spec_basis": "no API board; careers page read directly"
 }

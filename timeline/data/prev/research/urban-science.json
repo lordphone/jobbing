@@ -1,7 +1,8 @@
 {
  "company": "Urban Science",
  "tier": 5,
- "status": "open",
+ "checked": "2026-12-23",
+ "status": "unknown",
  "postings": [
   {
    "title": "Associate Software Engineer",
@@ -11,7 +12,7 @@
    "date_source": "page text",
    "deadline": null,
    "grad_window": null,
-   "live_verified": "browser",
+   "live_verified": "no",
    "level": "unlabeled",
    "level_basis": "Associate Software Engineer title; requires only internship/capstone experience, no years, no lead duties",
    "no_sponsorship": true
@@ -24,7 +25,7 @@
  "no_sponsorship": false,
  "jobs_page": "https://careers-urbanscience.icims.com/jobs/search",
  "jobs_spec": null,
- "evidence": "2026-11-17 iCIMS list (10 jobs) and posting 5234 fetched: Detroit Associate Software Engineer posted 2026-10-30 still listed and readable, no years required, states no immigration sponsorship. Other Associate SWE (5178) is Madrid, not US. Other roles analyst, consultant or implementation.",
- "confidence": "medium",
- "checked": "2026-11-17"
+ "jobs_spec_basis": "urbanscience.com careers links to this iCIMS host; no API",
+ "evidence": "careers-urbanscience.icims.com does not resolve (browser, WebFetch), though urbanscience.com still links to it. Posting 5234 kept from 12-07 read, unverified.",
+ "confidence": "low"
 }

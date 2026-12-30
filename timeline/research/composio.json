@@ -1,43 +1,26 @@
 {
- "company": "Composio",
- "tier": 4,
- "checked": "2026-11-20",
- "status": "open",
- "postings": [
-  {
-   "title": "Fullstack Engineer, Product Team (New Grad)",
-   "url": "https://jobs.ashbyhq.com/composio/01e0e7ad-44a2-44e8-9340-64ca70eff491",
-   "location": "San Francisco, CA",
-   "opened": "2026-08-13",
-   "date_source": "tracker first seen (ashby publishedAt 2026-08-14T03:24Z)",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "new-grad title",
-   "level_basis": null,
-   "no_sponsorship": false
-  },
-  {
-   "title": "Forward Deployed Engineer (New Grad)",
-   "url": "https://jobs.ashbyhq.com/composio/f83a19a0-8188-4100-9dd5-b259efb342e6",
-   "location": "San Francisco, CA",
-   "opened": "2026-08-13",
-   "date_source": "tracker first seen (ashby publishedAt 2026-08-14T03:24Z)",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "new-grad title",
-   "level_basis": null,
-   "no_sponsorship": false
-  }
- ],
- "dropped": [],
- "last_cycle_opened": null,
- "last_cycle_basis": "none found; tracker first saw the New Grad postings 2026-08-13 (this cycle)",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://jobs.ashbyhq.com/composio",
- "jobs_spec": "ashby:composio",
- "evidence": "ashby:composio full board (30) read 2026-11-20: both New Grad postings (Fullstack Product Team, Forward Deployed Engineer) still listed, published 2026-08-13 PT. Other MTS roles unlabeled with no years, not counted; Applied AI MTS 2-4 yrs and Bangalore.",
- "confidence": "medium"
+  "company": "Composio",
+  "tier": 4,
+  "checked": "2026-12-27",
+  "status": "closed",
+  "postings": [],
+  "dropped": [
+    {
+      "url": "https://jobs.ashbyhq.com/composio/01e0e7ad-44a2-44e8-9340-64ca70eff491",
+      "reason": "gone: not on the Ashby board list; page still loads but shows Employment Type Intern, no listing, so not a live new-grad posting"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/composio/f83a19a0-8188-4100-9dd5-b259efb342e6",
+      "reason": "gone: not on the Ashby board list; page still loads but shows Employment Type Intern, no listing, so not a live new-grad posting"
+    }
+  ],
+  "last_cycle_opened": null,
+  "last_cycle_basis": "no last-cycle new-grad posting found in tracker history (earliest 2026-08-13)",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://jobs.ashbyhq.com/composio",
+  "jobs_spec": "ashby:composio",
+  "evidence": "2026-12-27 sweep of ashby:composio: read all 18. 9 possible software jobs, 0 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "ashby:composio is the board its careers page uses"
 }

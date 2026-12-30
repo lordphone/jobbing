@@ -1,16 +1,44 @@
 {
- "company": "Jacobs Solutions",
- "tier": 5,
- "checked": "2026-11-20",
- "status": "excluded",
- "postings": [],
- "dropped": [],
- "last_cycle_opened": "2025-08-07",
- "last_cycle_basis": "tracker first seen: Software Engineer, Entry (Kennedy Space Center) 2025-08-07",
- "excluded_reason": "citizenship",
- "no_sponsorship": false,
- "jobs_page": "https://careers.jacobs.com/en_US/careers/SearchJobs/",
- "jobs_spec": null,
- "evidence": "2026-11-20 browser careers.jacobs.com 'software engineer' search (page 1) and posting page: only entry-level software role is Entry Level Software Engineer 44217 (Nashua NH, National Security & Defense), live with Apply, saying 'Must be a US Citizen' and 'US DoD Secret or Higher'. Other software roles are Senior, Intermediate, Chantilly defense or Krakow.",
- "confidence": "high"
+  "company": "Jacobs Solutions",
+  "tier": 5,
+  "checked": "2026-12-27",
+  "status": "open",
+  "postings": [
+    {
+      "title": "Forward Deployed Engineer (Data, AI and Cloud Solutions)",
+      "url": "https://careers.jacobs.com/en_US/careers/JobDetail/Forward-Deployed-Engineer-Data-AI-and-Cloud-Solutions/48680",
+      "location": "Bend, OR; Cincinnati, OH",
+      "opened": "2026-11-19",
+      "date_source": "page text",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "browser",
+      "level": "unlabeled",
+      "level_basis": "requires 'At least 1 year of experience'; 'learn from senior data engineers'; $150K-160K",
+      "no_sponsorship": false
+    },
+    {
+      "title": "Forward Deployed Engineer (Palantir Foundry & Custom Development)",
+      "url": "https://careers.jacobs.com/en_US/careers/JobDetail/Forward-Deployed-Engineer-Palantir-Foundry-Custom-Development/47838",
+      "location": "Dallas, TX; Austin, TX; Seattle, WA; San Francisco, CA; Chicago, IL; Atlanta, GA; New York, NY; Fort Lauderdale, FL; Moon Township, PA",
+      "opened": "2026-09-22",
+      "date_source": "page text (Job posted on)",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "browser",
+      "level": "unlabeled",
+      "level_basis": "FDE I, \"open to Entry level, Intermediate and Associate levels\"; \"1\u20135 years of relevant experience\"; $80K-110K",
+      "no_sponsorship": false
+    }
+  ],
+  "dropped": [],
+  "last_cycle_opened": "2025-08-07",
+  "last_cycle_basis": "tracker first seen: Software Engineer, Entry (Kennedy Space Center) 2025-08-07",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://careers.jacobs.com/en_US/careers/SearchJobs/",
+  "jobs_spec": null,
+  "evidence": "Browser: both FDE reqs (48680, 47838) live with Apply, no citizenship line. Chantilly Software Engineers need 5+ years or citizenship; Nashua/Herndon junior roles need clearance.",
+  "confidence": "high",
+  "jobs_spec_basis": "no API; careers site searched in browser"
 }

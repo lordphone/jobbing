@@ -1,16 +1,44 @@
 {
- "company": "Render",
- "tier": 3,
- "status": "no_program_found",
- "last_cycle_opened": null,
- "last_cycle_basis": "no tracker history; no entry-level SWE posting found",
- "jobs_page": "https://jobs.ashbyhq.com/render",
- "jobs_spec": "ashby:render",
- "evidence": "ashby:render full board (36) read and screened 2026-11-16. SWE postings ask 5-7+ yrs; Dev Velocity (all levels) and Bare Metal Infrastructure need production-system track records. No entry-level SWE role; tracker history empty.",
- "confidence": "medium",
- "postings": [],
- "dropped": [],
- "no_sponsorship": false,
- "excluded_reason": null,
- "checked": "2026-11-16"
+  "company": "Render",
+  "tier": 3,
+  "checked": "2026-12-23",
+  "status": "open",
+  "postings": [
+    {
+      "title": "Software Engineer, Application Security (all levels)",
+      "url": "https://jobs.ashbyhq.com/render/9c7e862a-c9fe-48a8-aaf8-26f8e25c66f5",
+      "location": "SF or Remote (US/Canada)",
+      "opened": "2026-11-20",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "\"Application Security (all levels)\", no required years",
+      "no_sponsorship": true
+    },
+    {
+      "title": "Software Engineer, Platform Security (All Levels)",
+      "url": "https://jobs.ashbyhq.com/render/566c3a20-bfc3-4ba0-a6f4-d378e05a5525",
+      "location": "Remote: United States; Remote",
+      "opened": "2026-11-24",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "\"Platform Security (All Levels)\", no required years",
+      "no_sponsorship": true
+    }
+  ],
+  "dropped": [],
+  "last_cycle_opened": null,
+  "last_cycle_basis": null,
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://jobs.ashbyhq.com/render",
+  "jobs_spec": "ashby:render",
+  "evidence": "2026-12-23 sweep of ashby:render: read all 47. 14 possible software jobs, 2 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "ashby:render is the board its careers page uses"
 }

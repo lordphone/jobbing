@@ -1,16 +1,22 @@
 {
- "company": "Marathon Petroleum",
- "tier": 5,
- "checked": "2026-11-20",
- "postings": [],
- "dropped": [],
- "last_cycle_opened": "2026-08-31",
- "last_cycle_basis": "tracker first seen: Associate Software Engineer 00023623 (Findlay OH; San Antonio TX) 2026-08-31",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://mpc.wd1.myworkdayjobs.com/MPCCareers",
- "jobs_spec": "wd:mpc/wd1/MPCCareers",
- "status": "closed",
- "evidence": "2026-11-20 Workday full board (110) read: Associate Software Engineer 00023623 (opened 2026-08-31) now CLOSED per Workday detail. Only software role listed is Senior Software Engineer; Platforms Engineer ServiceNow is senior; rest are process, project or analyst roles.",
- "confidence": "medium"
+  "company": "Marathon Petroleum",
+  "tier": 5,
+  "checked": "2026-12-27",
+  "status": "closed",
+  "postings": [],
+  "dropped": [
+    {
+      "url": "https://mpc.wd1.myworkdayjobs.com/MPCCareers/job/San-Antonio-Texas/Software-Engineer_00025606",
+      "reason": "gone: the board says closed"
+    }
+  ],
+  "last_cycle_opened": "2026-08-31",
+  "last_cycle_basis": "tracker first seen: Associate Software Engineer 00023623 (Findlay OH; San Antonio TX) 2026-08-31",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://mpc.wd1.myworkdayjobs.com/MPCCareers",
+  "jobs_spec": "wd:mpc/wd1/MPCCareers",
+  "jobs_spec_basis": "saved board unflagged; full board read via API",
+  "evidence": "2026-12-27 sweep of wd:mpc/wd1/MPCCareers: read all 120. 6 possible software jobs, 0 counted.",
+  "confidence": "high"
 }

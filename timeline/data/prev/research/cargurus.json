@@ -1,16 +1,44 @@
 {
-  "checked": "2026-11-17",
-  "postings": [],
+  "company": "CarGurus",
+  "tier": 4,
+  "status": "open",
+  "postings": [
+    {
+      "title": "Software Development Engineer II, DevX Kubernetes Platform as a Service",
+      "url": "https://careers.cargurus.com/us/en/job/8331003?gh_jid=8331003",
+      "location": "Boston, Massachusetts, United States",
+      "opened": "2026-12-15",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "\"2+ years of experience working as a Software Engineer\"",
+      "no_sponsorship": false
+    },
+    {
+      "title": "Software Development Engineer II, Full Stack",
+      "url": "https://careers.cargurus.com/us/en/job/8204313?gh_jid=8204313",
+      "location": "Boston, Massachusetts, United States",
+      "opened": "2026-11-05",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "\"2-5 years of hands-on software development experience\"",
+      "no_sponsorship": false
+    }
+  ],
   "dropped": [],
   "last_cycle_opened": "2026-04-30",
   "last_cycle_basis": "tracker first-seen 2026-04-30 (SDE 1)",
   "excluded_reason": null,
   "no_sponsorship": false,
-  "company": "CarGurus",
-  "tier": 4,
-  "status": "not_yet",
   "jobs_page": "https://job-boards.greenhouse.io/cargurus",
   "jobs_spec": "gh:cargurus",
-  "evidence": "Greenhouse full board (42) re-read 2026-11-17: US SDE II roles ask 2-4 and 2-5 yrs and carry II level, not counted; rest senior, principal or manager. Content Engineer is not SWE. No SDE I open now; SDE 1 postings appeared in Apr 2026.",
-  "confidence": "medium"
+  "jobs_spec_basis": "saved gh:cargurus board confirmed, lists CarGurus roles",
+  "evidence": "2026-12-23 sweep of gh:cargurus: read all 42. 2 possible software jobs, 2 counted.",
+  "confidence": "high",
+  "checked": "2026-12-23"
 }

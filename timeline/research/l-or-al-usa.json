@@ -1,31 +1,17 @@
 {
   "company": "L'Oréal USA",
   "tier": 5,
-  "status": "open",
-  "postings": [
-    {
-      "title": "AI Engineer / Forward Deployed Engineer",
-      "url": "https://careers.loreal.com/en/job/new-york/ai-engineer-forward-deployed-engineer/3456/47033188224",
-      "location": "New York, NY",
-      "opened": "2026-11-18",
-      "date_source": "page text (Date posted)",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "browser",
-      "level": "unlabeled",
-      "level_basis": "Required: Master or Bachelor degree; deploying AI/ML models (internships, co-ops, or full-time roles) (2+ years); no leadership duties; no higher level in title",
-      "no_sponsorship": false
-    }
-  ],
-  "dropped": [],
+  "status": "no_program_found",
   "last_cycle_opened": null,
   "last_cycle_basis": "no entry-level SWE found last cycle on the L'Oréal board or trackers",
+  "jobs_page": "https://careers.loreal.com/en/search-jobs",
+  "jobs_spec": "tb:careers.loreal.com",
+  "evidence": "2026-12-27 sweep of tb:careers.loreal.com: read all 1310. 3 possible software jobs, 0 counted.",
+  "confidence": "high",
+  "checked": "2026-12-27",
+  "dropped": [],
+  "postings": [],
   "excluded_reason": null,
   "no_sponsorship": false,
-  "jobs_page": "https://careers.loreal.com/en/search-jobs",
-  "jobs_spec": null,
-  "evidence": "careers.loreal.com searches 2026-11-20 (software engineer, developer, data, AI, graduate, technology): new AI Engineer / Forward Deployed Engineer (New York, posted 2026-11-18) asks 2+ yrs incl. internships, counted as unlabeled. Toronto ModiFace AI Researcher asks 5-7 yrs. Fellowship is a 2028 internship.",
-  "confidence": "medium",
-  "checked": "2026-11-20",
-  "jobs_spec_basis": "no API board; careers.loreal.com (Radancy) search pages read by HTTP"
+  "jobs_spec_basis": "tb:careers.loreal.com is the board its careers page uses"
 }

@@ -1,16 +1,17 @@
 {
+  "company": "eBay",
+  "tier": 4,
+  "status": "closed",
   "postings": [],
   "dropped": [],
   "last_cycle_opened": "2026-02",
   "last_cycle_basis": "prior research: '2026 Software Engineer - Recent Graduates' (San Jose/Austin); tracker: Software Engineer 1 NYC 2025-02-27, Applied Researcher 1 Austin 2026-04-03, Toronto 2026-04-20",
   "excluded_reason": null,
   "no_sponsorship": false,
-  "jobs_spec": "wd:ebay/wd5/apply",
-  "confidence": "medium",
-  "checked": "2026-11-17",
-  "company": "eBay",
-  "tier": 4,
-  "status": "closed",
   "jobs_page": "https://ebay.wd5.myworkdayjobs.com/apply",
-  "evidence": "Workday board (291, full) read 2026-11-17 via API: Toronto Applied Researcher 1 still off the board, so closed. Toronto/Austin software roles ask 3+ to 10+ yrs; Austin Full Stack Platform Engineer states no entry wording, left out. MTS 1 roles are Amsterdam/Bengaluru."
+  "jobs_spec": "wd:ebay/wd5/apply",
+  "evidence": "2026-12-23 sweep of wd:ebay/wd5/apply: read all 288. 10 possible software jobs, 0 counted.",
+  "confidence": "high",
+  "checked": "2026-12-23",
+  "jobs_spec_basis": "wd:ebay/wd5/apply is the board its careers page uses"
 }

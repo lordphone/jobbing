@@ -1,22 +1,16 @@
 {
-  "company": "Eaton Corporation",
-  "tier": 5,
-  "checked": "2026-11-20",
-  "status": "closed",
-  "postings": [],
-  "jobs_page": "https://eaton.eightfold.ai",
-  "evidence": "2026-11-20 eightfold board (1162 US postings) read in full via in-page API. Raleigh Software Engineer 687239574071 (posted 2026-11-05) now returns 'Position not found' and is not in the list, so closed. Remaining software roles are Senior or Specialist (6-7+ yrs); Development Programs are non-software.",
-  "confidence": "medium",
-  "last_cycle_opened": null,
-  "last_cycle_basis": "jobs.py history: 2025-10-30 entries are Product Engineer / D-IT Technical Support Engineer, not SWE; no dated Jul 2025-Jan 2026 SWE new-grad posting",
-  "dropped": [
-    {
-      "url": "https://eaton.eightfold.ai/careers/job/687239574071",
-      "reason": "gone: position details API returns 404 'Position not found' and the job is not in the 1162-posting list"
-    }
-  ],
-  "excluded_reason": null,
-  "no_sponsorship": false,
-  "jobs_spec": "eightfold:eaton.eightfold.ai/eaton.com",
-  "jobs_spec_basis": "saved eightfold board confirmed; jobs.py board read 1163 postings"
+ "company": "Eaton Corporation",
+ "tier": 5,
+ "status": "excluded",
+ "last_cycle_opened": null,
+ "last_cycle_basis": "jobs.py history: 2025-10-30 entries are IT support and product engineer, not SWE",
+ "excluded_reason": "citizenship",
+ "no_sponsorship": false,
+ "jobs_page": "https://eaton.eightfold.ai",
+ "jobs_spec": "eightfold:eaton.eightfold.ai/eaton.com",
+ "evidence": "Browser searches (API 403): Davenport Software Engineer 'must be a U.S. citizen'. Other US software roles senior or physical. Brossard Software Developer C++ states no years or junior signal, French required.",
+ "confidence": "medium",
+ "checked": "2026-12-27",
+ "dropped": [],
+ "postings": []
 }

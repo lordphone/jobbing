@@ -1,30 +1,44 @@
 {
- "company": "Belvedere Trading",
- "tier": 4,
- "status": "open",
- "postings": [
-  {
-   "title": "Software Engineer - Entry Level 2027",
-   "url": "https://jobs.lever.co/belvederetrading/2f6480e5-7bf1-4c41-b3b5-3c7404d95b5f",
-   "location": "Chicago, IL",
-   "opened": "2026-08-04",
-   "date_source": "tracker first seen",
-   "deadline": null,
-   "grad_window": "Dec 2026 or May/Jun 2027",
-   "live_verified": "browser",
-   "level": "new-grad title",
-   "level_basis": "Title 'Entry Level 2027'; Technology Campus role for graduating seniors Dec 2026 or May/Jun 2027",
-   "no_sponsorship": false
-  }
- ],
- "last_cycle_opened": "2025-08-08",
- "last_cycle_basis": "tracker first seen: Software Engineer - Entry Level 2026, Chicago, 2025-08-08",
- "jobs_page": "https://jobs.lever.co/belvederetrading",
- "jobs_spec": "lever:belvederetrading",
- "evidence": "Lever board (11) 2026-11-17 omits the Software Engineer Entry Level 2027 posting (API not found), but its page fetched 2026-11-17 shows full description and Apply for this job, so unlisted but live, not a shell. Other tech roles are experienced.",
- "confidence": "medium",
- "checked": "2026-11-17",
- "dropped": [],
- "excluded_reason": null,
- "no_sponsorship": false
+  "company": "Belvedere Trading",
+  "tier": 4,
+  "checked": "2026-12-27",
+  "status": "open",
+  "postings": [
+    {
+      "title": "Quantitative Researcher - Entry Level 2027",
+      "url": "https://jobs.lever.co/belvederetrading/337314ee-4de5-4b96-a419-1b9287a7df68",
+      "location": "Chicago, Illinois",
+      "opened": "2026-10-05",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "new-grad title",
+      "level_basis": null,
+      "no_sponsorship": false
+    },
+    {
+      "title": "Trading Systems Configuration Engineer / Product Specialist, Middle & Back Office",
+      "url": "https://jobs.lever.co/belvederetrading/f53fb52b-8434-4790-aff5-18ca5011895f",
+      "location": "Chicago, Illinois",
+      "opened": "2026-10-12",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "\"2 to 5 years\" in application or production support",
+      "no_sponsorship": false
+    }
+  ],
+  "dropped": [],
+  "last_cycle_opened": "2025-08-08",
+  "last_cycle_basis": "tracker first seen 2025-08-08",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://jobs.lever.co/belvederetrading",
+  "jobs_spec": "lever:belvederetrading",
+  "evidence": "2026-12-27 sweep of lever:belvederetrading: read all 9. 2 possible software jobs, 2 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "careers page links to lever:belvederetrading; confirmed"
 }

@@ -1,32 +1,44 @@
 {
   "company": "Clearwater Analytics",
   "tier": 4,
+  "checked": "2026-12-27",
   "status": "open",
   "postings": [
     {
       "title": "Software Development Engineer",
       "url": "https://clearwateranalytics.wd1.myworkdayjobs.com/Clearwater_Analytics_Careers/job/Office---New-York/Software-Development-Engineer_R11464",
-      "location": "New York, NY",
+      "location": "Office - New York",
       "opened": "2026-02-17",
-      "date_source": "workday startDate",
+      "date_source": "job board",
       "deadline": null,
       "grad_window": null,
       "live_verified": "api",
       "level": "unlabeled",
-      "level_basis": "Trading & Risk Management Systems SDE; requires 2+ years; no senior duties",
+      "level_basis": "\"2+ years of professional software development experience\"; \"entry level\"",
+      "no_sponsorship": false
+    },
+    {
+      "title": "Software Development Engineer I",
+      "url": "https://clearwateranalytics.wd1.myworkdayjobs.com/Clearwater_Analytics_Careers/job/Office---Boise/Software-Development-Engineer-I_R12059",
+      "location": "Office - Boise",
+      "opened": "2026-12-18",
+      "date_source": "job board",
+      "deadline": "2027-04-16",
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "new-grad title",
+      "level_basis": null,
       "no_sponsorship": false
     }
   ],
-  "last_cycle_basis": "Tracker shows Associate SDE in Boise ID from 2026-04 onward; none in 2025-07 to 2026-01.",
-  "jobs_page": "https://clearwateranalytics.wd1.myworkdayjobs.com/Clearwater_Analytics_Careers",
-  "jobs_spec": "wd:clearwateranalytics/wd1/Clearwater_Analytics_Careers",
-  "evidence": "2026-11-20: Workday board (120, full) read; SDE New York R11464 is absent from the list but its detail API still returns it with canApply true, so kept (2+ yrs, no senior duties). Other US SDE roles are III or Staff; Boise Front End SDE listed as Staff.",
-  "confidence": "medium",
-  "checked": "2026-11-20",
   "dropped": [],
+  "last_cycle_opened": null,
+  "last_cycle_basis": "Tracker shows Associate SDE in Boise ID from 2026-04 onward; none in 2025-07 to 2026-01.",
   "excluded_reason": null,
   "no_sponsorship": false,
-  "last_cycle_opened": null,
-  "slug": "clearwater-analytics",
-  "jobs_spec_basis": "saved board confirmed; full board read 2026-11-16"
+  "jobs_page": "https://clearwateranalytics.wd1.myworkdayjobs.com/Clearwater_Analytics_Careers",
+  "jobs_spec": "wd:clearwateranalytics/wd1/Clearwater_Analytics_Careers",
+  "evidence": "2026-12-27 sweep of wd:clearwateranalytics/wd1/Clearwater_Analytics_Careers: read all 248. 3 possible software jobs, 2 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "saved board confirmed; full board (258) read via API"
 }

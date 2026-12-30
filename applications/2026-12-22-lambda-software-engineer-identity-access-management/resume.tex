@@ -1,0 +1,55 @@
+% Lambda — Software Engineer, Identity & Access Management
+\documentclass[11pt, letterpaper]{article}
+\input{../../shared/preamble}
+
+\begin{document}
+
+\header{Mountain View, CA}
+
+\section{Education}
+\edu{Carnegie Mellon University}{M.S.\ in Software Engineering \ $|$ \ GPA: 4.0 / 4.0}{Expected May 2027}{}
+Selected Coursework: Distributed Systems, Foundations of Software Engineering, Software Refactoring\\[1pt]
+\edu{University of Wisconsin--Madison}{B.S.\ in Computer Science \& B.S.\ in Computer Engineering \ $|$ \ GPA: 3.72 / 4.0}{May 2024}{}
+Selected Coursework: Operating Systems, Software Engineering, Algorithms, Computer Architecture
+
+\section{Work Experience}
+\role{NewsBreak}{Backend Engineer Intern}{May -- August 2026}{Mountain View, CA}
+\begin{itemize}
+  \item Built the Python FastAPI and MongoDB backend for \href{https://apps.apple.com/app/id6762649287}{SportsBreak} from its first commit to 89 REST endpoints and 7 Kubernetes CronJobs on AWS EKS, with $\sim$1{,}450 offline tests gating every merge in CI.
+  \item Moved nine third-party integrations behind the backend so the iOS app ships zero third-party API credentials, and shipped a Stripe checkout where only a signature-verified webhook can fulfill an order, idempotently.
+  \item Shipped Firebase authentication with Google, Apple, and email sign-in, where users start in an anonymous guest session that later links to a full account.
+  \item Diagnosed a 5-day silent outage of a Kubernetes CronJob, where an image-pull failure that never terminated blocked every later run, and fixed it with paired job and scheduler deadlines.
+  \item Stood up the service on production EKS on day 3 with Helm and Jenkins, traced blocked public-network clients through DNS, TLS, and admission policy, and set up Prometheus metrics and Grafana dashboards.
+  \item Re-checked two security tickets I had closed, found the fixes missing from the code, and reopened them with line-level evidence; wrote 34 contract-first API specs and onboarded the second engineer.
+\end{itemize}
+
+\role{Haddee Education}{Engineering Lead}{June -- September 2025}{San Diego, CA}
+\begin{itemize}
+  \item Led an 8-intern team through Agile sprints to take a React, Next.js, FastAPI, and Supabase web app from 0$\to$1 and ship it on GCP App Engine, leading pull-request reviews and mentoring interns on testing protocols.
+  \item Designed the database schemas and REST APIs behind LangChain features for resume parsing, improvement suggestions, and AI job matching.
+\end{itemize}
+
+\role{ZenAI --- MiraclePlus (Formerly YC China) F23}{Full Stack Developer}{September -- December 2023}{Beijing, China}
+\begin{itemize}
+  \item Built a VC-backed startup's LLM mock-interview web app from 0$\to$1 as the sole engineer in React, Next.js, Supabase, and PostgreSQL; owned authentication, user session state, and database interactions.
+  \item Demoed the product and iterated with clients until three 200--500-person companies signed contracts.
+\end{itemize}
+
+\section{Projects \& Research}
+\begin{itemize}
+  \item \textbf{Operating systems coursework} (UW--Madison): Implemented a pthread-based quicksort in C with mutexes and condition variables, and contributed xv6 system-call entry points and a clone wrapper that validates its pointer arguments before calling the kernel.
+  \item \textbf{\href{https://github.com/lordphone/jobbing}{jobbing}:} Created an agentic job-search system with Claude Code skills, sub-agents that research $\sim$1{,}900 companies, and a Python validator that sends failed research back for a rerun.
+  \item \textbf{Control \& Learning Group} (CMU, Feb -- June 2026): Developed an online adaptive probabilistic safety certificate with PhD researchers that outperformed Adaptive MPC in 3-DOF vehicle simulations under environmental uncertainty, and implemented Bayesian road-friction estimators.
+  \item \textbf{\href{https://github.com/lordphone/my-av}{my-av}:} Trained a PyTorch CNN-GRU that predicts steering angle and speed from 1-second video, on 33 hours of driving footage, using local CUDA and GCP Vertex AI.
+\end{itemize}
+
+\section{Skills}
+\begin{tabularx}{\textwidth}{@{}l @{\hspace{7pt}} >{\raggedright\arraybackslash}X@{}}
+  \textbf{Languages} & Python, Go, Java, SQL, TypeScript, JavaScript, C, Bash \\[1pt]
+  \textbf{Backend \& Auth} & FastAPI, REST APIs, Pydantic, Firebase Auth / Sign in with Apple, PostgreSQL, MongoDB \\[1pt]
+  \textbf{Cloud \& Infra} & AWS, Kubernetes (EKS), Helm, Docker, Terraform, Linux, GCP, Prometheus, Grafana \\[1pt]
+  \textbf{Practices} & CI/CD, GitHub Actions, Jenkins, Unit Testing, pytest, Git, Claude Code \\[1pt]
+  \textbf{Certifications} & AWS Certified Solutions Architect -- Associate, AWS Certified Cloud Practitioner \\
+\end{tabularx}
+
+\end{document}

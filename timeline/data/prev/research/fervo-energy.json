@@ -1,16 +1,31 @@
 {
- "company": "Fervo Energy",
- "tier": 4,
- "checked": "2026-11-17",
- "status": "no_program_found",
- "postings": [],
- "dropped": [],
- "last_cycle_opened": null,
- "last_cycle_basis": "none found",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://fervoenergy.com/careers/",
- "jobs_spec": "gh:fervoenergy",
- "evidence": "gh:fervoenergy full board (61) read 2026-11-17: GIS Developer requires 3+ yrs (confirmed in posting); other engineering roles are drilling, reservoir, I&C, facilities, or senior. No entry-level SWE.",
- "confidence": "high"
+  "company": "Fervo Energy",
+  "tier": 4,
+  "checked": "2026-12-23",
+  "status": "open",
+  "postings": [
+    {
+      "title": "Agentic AI Engineer",
+      "url": "https://job-boards.greenhouse.io/fervoenergy/jobs/4528771009",
+      "location": "Golden, CO, Houston, TX, Oakland, CA",
+      "opened": "2026-12-01",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "requires 2+ years at most: \"2+ years of hands-on experience building and deploying agentic AI or LLM-powered applica\"",
+      "no_sponsorship": false
+    }
+  ],
+  "dropped": [],
+  "last_cycle_opened": null,
+  "last_cycle_basis": "no tracker history",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://fervoenergy.com/careers/",
+  "jobs_spec": "gh:fervoenergy",
+  "jobs_spec_basis": "saved board confirmed",
+  "evidence": "2026-12-23 sweep of gh:fervoenergy: read all 61. 4 possible software jobs, 1 counted.",
+  "confidence": "high"
 }

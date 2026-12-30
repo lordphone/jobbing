@@ -1,17 +1,17 @@
 {
   "company": "Enphase Energy",
   "tier": 5,
-  "checked": "2026-11-20",
   "status": "no_program_found",
-  "postings": [],
-  "dropped": [],
   "last_cycle_opened": null,
   "last_cycle_basis": "none found; no tracker history",
-  "excluded_reason": null,
-  "no_sponsorship": false,
   "jobs_page": "https://enphase.com/careers",
-  "jobs_spec": null,
-  "jobs_spec_basis": "no API board; careers site JSON feed enphase.com/api/v2/jobs paged in full",
-  "evidence": "2026-11-20: enphase.com/api/v2/jobs read in the browser (7 jobs): Senior Power Electronics, Senior Manager Mechanical, field service, electrician, quality, supply planning. No software or entry-level engineering; Emerging Talent Program named but no posting.",
-  "confidence": "high"
+  "jobs_spec": "jv:enphase-energy",
+  "jobs_spec_basis": "Jobvite board jobs.jobvite.com/enphase-energy, read in full",
+  "evidence": "2026-12-27 sweep of jv:enphase-energy: read all 30. 0 possible software jobs, 0 counted.",
+  "confidence": "high",
+  "checked": "2026-12-27",
+  "postings": [],
+  "dropped": [],
+  "no_sponsorship": false,
+  "excluded_reason": null
 }

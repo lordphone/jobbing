@@ -1,16 +1,44 @@
 {
- "company": "Boston Dynamics",
- "tier": 3,
- "status": "not_yet",
- "postings": [],
- "last_cycle_opened": null,
- "last_cycle_basis": "Tracker: Software Engineer, Waltham first seen 2025-05-23 (before the window); none 2025-07 to 2026-01. Two cycles ago opened 2024-08-19.",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics",
- "jobs_spec": "wd:bostondynamics/wd1/Boston_Dynamics",
- "evidence": "Workday cxs 2026-11-17, all 86 postings listed. Software Engineer in Automation (R3393, Waltham) requires 2+ yrs and extensive performance-optimization experience, no sponsorship, not entry-level. Atlas ML SWE 3+ yrs, SLAM role wants a PhD, rest Senior/Staff. No entry-level SWE.",
- "confidence": "medium",
- "checked": "2026-11-17",
- "dropped": []
+  "company": "Boston Dynamics",
+  "tier": 3,
+  "checked": "2026-12-23",
+  "status": "open",
+  "postings": [
+    {
+      "title": "Atlas Controls Reliability, Data Engineer",
+      "url": "https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Atlas-Controls-Reliability--Senior-Data-Engineer_R3241",
+      "location": "Waltham Office (POST)",
+      "opened": "on or before 2026-12-22",
+      "date_source": "first seen",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "\"At least one year of professional experience\"; builds data pipelines",
+      "no_sponsorship": false
+    },
+    {
+      "title": "Software Engineer in Automation - Humanoid Robotics",
+      "url": "https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Senior-Software-Engineer--Test-Infrastructure_R3393",
+      "location": "Waltham Office (POST)",
+      "opened": "on or before 2026-12-22",
+      "date_source": "first seen",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "\"2+ years of prior software development\"",
+      "no_sponsorship": true
+    }
+  ],
+  "dropped": [],
+  "last_cycle_opened": null,
+  "last_cycle_basis": "Tracker: Software Engineer, Waltham first seen 2025-05-23 (before the window); none 2025-07 to 2026-01. Two cycles ago opened 2024-08-19.",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics",
+  "jobs_spec": "wd:bostondynamics/wd1/Boston_Dynamics",
+  "evidence": "2026-12-23 sweep of wd:bostondynamics/wd1/Boston_Dynamics: read all 92. 6 possible software jobs, 2 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "saved board unflagged; board read in full"
 }

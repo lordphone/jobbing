@@ -1,30 +1,22 @@
 {
- "company": "Western Digital",
- "tier": 5,
- "checked": "2026-11-17",
- "status": "open",
- "postings": [
-  {
-   "title": "Software Engineer",
-   "url": "https://jobs.smartrecruiters.com/WesternDigital/744000160973301",
-   "location": "San Jose, CA; Fremont, CA; Irvine, CA; Colorado Springs, CO; Longmont, CO; Rochester, MN",
-   "opened": "2026-07-20",
-   "date_source": "smartrecruiters releasedDate",
-   "deadline": "2027-01-20",
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "new-grad title",
-   "level_basis": "SmartRecruiters experienceLevel label: Entry Level; early-career posting for recent graduates (Bachelor or Master, currently pursuing or recently completed)",
-   "no_sponsorship": false
-  }
- ],
- "dropped": [],
- "last_cycle_opened": "2025-08-15",
- "last_cycle_basis": "tracker last-cycle first seen 2025-08-15; history also shows New Grad 2025 postings from 2024-09 to 2024-11",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://jobs.smartrecruiters.com/WesternDigital",
- "jobs_spec": "sr:WesternDigital",
- "evidence": "SmartRecruiters full board re-read 2026-11-17: San Jose Software Engineer (Entry Level, early-career 0-2 yrs, id 744000160973301) live via API; kept earlier opened 2026-07-20 (API now shows releasedDate 2026-11-10). Other US software roles senior or non-SWE.",
- "confidence": "medium"
+  "company": "Western Digital",
+  "tier": 5,
+  "checked": "2026-12-23",
+  "status": "closed",
+  "postings": [],
+  "dropped": [
+    {
+      "url": "https://jobs.smartrecruiters.com/WesternDigital/744000160973301",
+      "reason": "ruled out: Early career, but 'As a Firmware Engineer'"
+    }
+  ],
+  "last_cycle_opened": "2025-08-15",
+  "last_cycle_basis": "tracker last-cycle first seen 2025-08-15; history also shows New Grad 2025 posting",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://jobs.smartrecruiters.com/WesternDigital",
+  "jobs_spec": "sr:WesternDigital",
+  "evidence": "2026-12-23 sweep of sr:WesternDigital: read all 356. 12 possible software jobs, 0 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "sr:WesternDigital is the board its careers page uses"
 }

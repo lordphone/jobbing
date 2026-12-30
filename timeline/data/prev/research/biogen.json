@@ -1,16 +1,17 @@
 {
   "company": "Biogen",
   "tier": 5,
+  "checked": "2026-12-23",
   "status": "no_program_found",
   "postings": [],
+  "dropped": [],
   "last_cycle_opened": null,
-  "last_cycle_basis": "no tracker history",
+  "last_cycle_basis": null,
+  "excluded_reason": null,
+  "no_sponsorship": false,
   "jobs_page": "https://biibhr.wd3.myworkdayjobs.com/external",
   "jobs_spec": "wd:biibhr/wd3/external",
-  "evidence": "Workday cxs searched 2026-11-17 for software, data scientist, ML, AI, developer, graduate, early career: only biopharma, co-op and non-US graduate roles; no entry-level software or data engineering postings.",
-  "confidence": "medium",
-  "checked": "2026-11-17",
-  "dropped": [],
-  "no_sponsorship": false,
-  "excluded_reason": null
+  "jobs_spec_basis": "saved board unflagged; full board read via API (233)",
+  "evidence": "2026-12-23 sweep of wd:biibhr/wd3/external: read all 226. 1 possible software jobs, 0 counted.",
+  "confidence": "high"
 }

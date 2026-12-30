@@ -1,16 +1,31 @@
 {
- "company": "Huntington Bank (Huntington Bancshares)",
- "tier": 5,
- "checked": "2026-11-17",
- "status": "not_yet",
- "postings": [],
- "dropped": [],
- "last_cycle_opened": "2025-11-28",
- "last_cycle_basis": "tracker history: Technology Delivery Analyst (Columbus, OH) first seen 2025-11-28 on Huntington board",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://huntington.wd12.myworkdayjobs.com/HNBcareers",
- "jobs_spec": "wd:huntington/wd12/HNBcareers",
- "evidence": "2026-11-17 Workday full board (728) read via API: no new-grad software titles; only Summer 2027 internships. Programmer/Analyst 2 R0077832 (Columbus, opened 2026-11-17, 1+ yr, no sponsorship) carries level 2 in the title so left out; Java Developer roles need 3+ yrs and say beyond entry-level; Salesforce, SRE roles need more.",
- "confidence": "medium"
+  "company": "Huntington Bank (Huntington Bancshares)",
+  "tier": 5,
+  "checked": "2026-12-23",
+  "status": "open",
+  "postings": [
+    {
+      "title": "Platform Engineer 2",
+      "url": "https://huntington.wd12.myworkdayjobs.com/HNBcareers/job/Columbus-OH/Platform-Engineer-2_R0078473",
+      "location": "Columbus, OH",
+      "opened": "2026-12-10",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "requires 2+ years at most: \"es and issues Excellent grammar/spelling and typing skills, two years of experience on Office 365 products.\"",
+      "no_sponsorship": true
+    }
+  ],
+  "dropped": [],
+  "last_cycle_opened": "2025-11",
+  "last_cycle_basis": "tracker first seen 2025-11-28 (jobs.py history)",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://huntington.wd12.myworkdayjobs.com/HNBcareers",
+  "jobs_spec": "wd:huntington/wd12/HNBcareers",
+  "evidence": "2026-12-23 sweep of wd:huntington/wd12/HNBcareers: read all 731. 14 possible software jobs, 1 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "wd:huntington/wd12/HNBcareers is the board its careers page uses"
 }

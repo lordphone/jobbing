@@ -1,31 +1,57 @@
 {
- "company": "GE Vernova",
- "tier": 5,
- "status": "open",
- "postings": [
-  {
-   "title": "AI Engineer",
-   "url": "https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/Greenville/AI-Engineer_R5051916-2",
-   "location": "Greenville, SC",
-   "opened": "2026-09-09",
-   "date_source": "tracker first seen 2026-09-09; workday startDate 2026-09-10 (req R5051916-2)",
-   "deadline": "2026-11-30",
-   "grad_window": "Bachelor's or Master's completed by the start date",
-   "live_verified": "api",
-   "level": "unlabeled",
-   "level_basis": "'entry-level AI Engineer'; 'designed for a recent graduate'; recent graduate, 0-1 year of related experience",
-   "no_sponsorship": false
-  }
- ],
- "last_cycle_opened": "2025-12-10",
- "last_cycle_basis": "tracker: Software Engineering Specialist (Bellevue, WA) first seen 2025-12-10; level unclear",
- "jobs_page": "https://careers.gevernova.com/jobs",
- "jobs_spec": "wd:gevernova/wd5/vernova_externalsite",
- "jobs_spec_basis": "Workday board confirmed live; careers.gevernova.com job links go to it",
- "evidence": "Workday cxs searches 2026-11-17 (jobs.py board returned no response). AI Engineer Greenville R5051916-2 still live (canApply, endDate 2026-11-30, entry-level recent graduate text). Bellevue Power Systems AI/ML SWE needs power-systems AI experience, Roanoke SWE U.S. Persons only, rest senior, intern or non-US.",
- "confidence": "high",
- "checked": "2026-11-17",
- "dropped": [],
- "excluded_reason": null,
- "no_sponsorship": false
+  "company": "GE Vernova",
+  "tier": 5,
+  "checked": "2026-12-23",
+  "status": "open",
+  "postings": [
+    {
+      "title": "GE Vernova Advanced Research Development Program (Edison, Master's Level) - US 2027",
+      "url": "https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/Niskayuna/GE-Vernova-Advanced-Research-Development-Program--Edison--Master-s-Level----US-2027_R5047236-2",
+      "location": "Niskayuna",
+      "opened": "2026-09-15",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "new-grad title",
+      "level_basis": null,
+      "no_sponsorship": true
+    },
+    {
+      "title": "GE Vernova Nuclear Instrumentation & Controls Embedded Software Engineer",
+      "url": "https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/Wilmington-NC-USA/GE-Vernova-Nuclear-Instrumentation---Controls-Embedded-Software-Engineer_R5060989-2",
+      "location": "Wilmington NC USA",
+      "opened": "2026-12-17",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "Embedded software, \"1+ years\" only desired; bachelor's only required, entry pay",
+      "no_sponsorship": false
+    },
+    {
+      "title": "Research Scientist - Artificial Intelligence",
+      "url": "https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/Niskayuna/Research-Scientist---Artificial-Intelligence_R5061876-1",
+      "location": "Niskayuna",
+      "opened": "2026-12-15",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "\"MS degree ... with a minimum of 2 years\" AI experience accepted",
+      "no_sponsorship": false
+    }
+  ],
+  "dropped": [],
+  "last_cycle_opened": "2025-12-10",
+  "last_cycle_basis": "tracker history first seen 2025-12-10",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://careers.gevernova.com/jobs",
+  "jobs_spec": "wd:gevernova/wd5/vernova_externalsite",
+  "evidence": "2026-12-23 sweep of wd:gevernova/wd5/vernova_externalsite: searched only: 1473 found with 21 searches; the board has 2205. 105 possible software jobs, 3 counted.",
+  "confidence": "medium",
+  "jobs_spec_basis": "wd:gevernova/wd5/vernova_externalsite is the board its careers page uses"
 }

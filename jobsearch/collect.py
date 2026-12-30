@@ -14,22 +14,24 @@ from . import paths, places, sources, titles
 from .decide import LISTED
 from .db import later, now, pack, unpack
 
-BACKOFF = (1, 4, 12, 24)        # hours to wait after 1, 2, 3, 4+ failures in a row
-MISSING_WAIT = 24 * 7           # a board that no longer exists is asked about weekly
 SMALL = 0.3                     # a full read under this share of the last good one is suspicious
 CONFIRM_HOURS = 6               # and is believed once a second read at least this much later agrees
 MISSES_TO_CLOSE = 2             # full reads in a row without a job before it is closed
 MISS_GAP_HOURS = 1              # reads closer together than this count as one
 DROPPED_TEXT_DAYS = 9           # a dropped posting's text is kept when it was posted this recently
-LISTED_HOURS = 12               # a listed job's page read longer ago than this is opened again
 POSTING_FAILS = 15              # posting pages in a row a job system may fail before the run leaves it alone
+
+
+def run_start(store):
+    """When this run began reading boards. Anything read before that is read again: every run reads everything."""
+    return store.one("SELECT MAX(started) FROM runs WHERE command = 'collect'")[0] or now()
 
 
 class Breaker:
     """Stops asking a shared job system after it refuses several times in a row, for the rest of the run."""
 
-    def __init__(self, limits=None, bad=('blocked', 'throttled')):
-        self.limits, self.bad = sources.SHARED if limits is None else limits, bad
+    def __init__(self, limits=None, bad=('blocked', 'throttled'), default=0):
+        self.limits, self.bad, self.default = sources.SHARED if limits is None else limits, bad, default
         self.streak = collections.Counter()
         self.open = set()
         self.lock = threading.Lock()
@@ -45,7 +47,7 @@ class Breaker:
                 return
             self.streak[kind] += 1
             # a plain "no" (403) is usually one company's choice; "too fast" (429, 406) is about us and covers them all
-            limit = self.limits[kind] if isinstance(self.limits, collections.defaultdict) else self.limits.get(kind, 0)
+            limit = self.limits.get(kind, self.default)
             if limit and self.streak[kind] >= (max(3, limit) if outcome == 'blocked' else limit):
                 self.open.add(kind)
 
@@ -70,7 +72,7 @@ def fan_out(items, kind_of, work, breaker, deadline, workers=None):
                 pools[kind] = cf.ThreadPoolExecutor(min(workers or 99, sources.WORKERS.get(kind, 4)))
             futures[pools[kind].submit(one, item)] = item
         for f in cf.as_completed(futures):
-            yield futures[f], f.result()
+            yield futures.pop(f), f.result()  # popped, or every board's postings stay in memory until the run ends
     finally:
         for pool in pools.values():
             pool.shutdown(wait=False, cancel_futures=True)
@@ -122,18 +124,13 @@ RELATED = re.compile(r'\b(?:related|similar|recommended|other open) (?:jobs|posi
 SHORTER = 0.5  # a new text under this share of the one we have is a summary, not an edit
 
 
-def own_signature(title, text):
-    """The signature without the other jobs a page shows under this one: those come and go."""
-    cut = RELATED.search(text, len(text) // 2)
-    return signature(title, text[:cut.start()] if cut else text)
-
-
 def save_description(store, key, text, source):
     """Keep the newest text, unless it only looks new. source is 'list' (sent with the board) or 'page' (the job's own page): the two
     word one posting differently, so a change counts only against what the same source said before."""
     row = store.one('SELECT title, desc_hash, sig, desc_sigs FROM jobs WHERE key = ?', key)
     h, sig = hashlib.sha256(text.encode()).hexdigest(), signature(row['title'], text)
-    seen, own = json.loads(row['desc_sigs']), own_signature(row['title'], text)
+    cut = RELATED.search(text, len(text) // 2)  # the other jobs a page shows under this one come and go, so they don't count
+    seen, own = json.loads(row['desc_sigs']), signature(row['title'], text[:cut.start()]) if cut else sig
     before = unpack(store.one('SELECT body FROM descriptions WHERE hash = ?', row['desc_hash'])['body']) if row['desc_hash'] else ''
     same = seen.get(source) in (None, own) and row['sig'] != sig  # nothing new from this source, and the text we have is the other one's
     summary = len(text) < SHORTER * len(before)
@@ -197,9 +194,10 @@ def save_job(store, board, j, samples):
     row = store.one('SELECT * FROM jobs WHERE key = ?', key)
     if row is None:
         ok, why = titles.state(store, j['title'], j.get('label', ''))
-        if ok == 0:
-            store.count(f'dropped: {why}')
-            samples.offer('no technical word' if 'no technical' in why else 'technical', (j['title'], board.company, j['url'], why))
+        if ok == 0 or ok is None and titles.parked(j['title'], j.get('label', '')):
+            store.count(f'dropped: {why}' if ok == 0 else 'waiting for an agent to sort the title')
+            if ok == 0:
+                samples.offer('no technical word' if 'no technical' in why else 'technical', (j['title'], board.company, j['url'], why))
             keep_dropped(store, board, j, key, why, text)
             return key
         if not places.in_range(store, j['loc']):
@@ -243,11 +241,19 @@ def window(prefs):
     return {'since': prefs['since'], 'undated_since': prefs['undated_since'] or prefs['since']}
 
 
+def set_aside(store, prefs):
+    """Every posting in the window that is still on its board and waits in `dropped`."""
+    return store.db.execute(f"""SELECT * FROM dropped WHERE {RECENT} AND last_seen > :seen AND COALESCE(note, '') != 'closed'""",
+                            {**window(prefs), 'seen': later(-24 * DROPPED_TEXT_DAYS)})
+
+
 def dropped_lately(store, prefs):
-    """Postings in the window, still on their board, that the rules turned away though the title may be fine."""
-    rows = store.db.execute(f"""SELECT * FROM dropped WHERE {RECENT} AND last_seen > :seen AND COALESCE(note, '') != 'closed'""",
-                            {**window(prefs), 'seen': later(-24 * DROPPED_TEXT_DAYS)}).fetchall()
-    return [r for r in rows if titles.state(store, r['title'], r['label'])[0] != 0]
+    """Postings in the window, still on their board, that were set aside though the title is fine now, or may be."""
+    if paths.settings()['judging'] == 'fit':
+        said = {r['title']: r['ok'] for r in store.all('SELECT title, ok FROM titles')}
+        return [r for r in set_aside(store, prefs) if said.get(titles.clean(r['title'])) or
+                titles.clean(r['title']) not in said and not titles.parked(r['title'], r['label'])]
+    return [r for r in set_aside(store, prefs).fetchall() if titles.state(store, r['title'], r['label'])[0] != 0]
 
 
 def reconsider(store, prefs):
@@ -297,28 +303,24 @@ def save_read(store, board, outcome, jobs, note, secs, samples):
                 store.do('UPDATE boards SET suspect_count = ?, suspect_at = ? WHERE spec = ?', len(jobs), t, board.spec)
             note = f'{len(jobs)} postings, {prev["good_count"]} last time: nothing closed until a later read agrees'
         if outcome in ('full', 'partial', 'suspicious'):
-            store.do('UPDATE boards SET last_ok = ?, fails = 0, next_try = NULL WHERE spec = ?', t, board.spec)
+            store.do('UPDATE boards SET last_ok = ?, fails = 0 WHERE spec = ?', t, board.spec)
         else:
-            wait = MISSING_WAIT if outcome == 'missing' else BACKOFF[min(prev['fails'], len(BACKOFF) - 1)]
-            store.do('UPDATE boards SET fails = fails + 1, next_try = ? WHERE spec = ?', later(wait), board.spec)
+            store.do('UPDATE boards SET fails = fails + 1 WHERE spec = ?', board.spec)
         store.do('UPDATE boards SET last_try = ?, last_outcome = ?, last_note = ?, secs = ? WHERE spec = ?', t, outcome, note, secs, board.spec)
         store.event('board.read', board.spec, company=board.company, outcome=outcome, postings=len(jobs), note=note, secs=secs)
         return outcome
 
 
-def collect(store, boards, read=sources.read_board, tiers=(1, 5), only=None, force=False, seconds=3600, pause=45, log=print):
-    """Read every board that is due, then give the ones that failed for a passing reason a second, slower try."""
+def collect(store, boards, read=sources.read_board, only=None, seconds=None, pause=45, log=print):
+    """Read every board, then give the ones that failed for a passing reason a second, slower try."""
     sync_boards(store, boards)
-    t = now()
-    due = {r['spec']: r for r in store.all('SELECT * FROM boards WHERE active = 1')
-           if force or not r['next_try'] or r['next_try'] <= t}
+    rows = {r['spec']: r for r in store.all('SELECT * FROM boards WHERE active = 1')}
     boards = [b for b in boards if sources.kind(b.spec) != 'browser']
-    todo = [b for b in boards if tiers[0] <= b.tier <= tiers[1] and (not only or only & {b.company, *b.names})]
-    store.count('boards waiting after a failure', sum(b.spec not in due for b in todo))
-    todo = sorted((b for b in todo if b.spec in due), 
-                  # slow boards first, but the best companies first where we may be cut off
-                  key=lambda b: (b.tier if sources.WORKERS.get(sources.kind(b.spec)) == 1 else 0, -(due[b.spec]['secs'] or 5)))
-    breaker, samples, deadline = Breaker(), Samples(), time.monotonic() + seconds
+    todo = [b for b in boards if not only or only & {b.company, *b.names}]
+    todo = sorted(todo,
+                  # slow boards first, but quick ones first where one at a time is read, so a huge board can't use up the time
+                  key=lambda b: (rows[b.spec]['secs'] or 5) * (1 if sources.WORKERS.get(sources.kind(b.spec)) == 1 else -1))
+    breaker, samples, deadline = Breaker(), Samples(), time.monotonic() + (seconds or float('inf'))
 
     def timed(b):
         start = time.monotonic()
@@ -368,8 +370,9 @@ def seen(store, boards, spec, jobs, full):
     as any other board; `full` only when every page of the list was read."""
     sync_boards(store, boards)
     board = next((b for b in boards if b.spec == spec), None)
-    if board is None or sources.kind(spec) != 'browser':
-        raise ValueError(f'{spec} is not a board read in the browser')
+    if board is None:
+        raise ValueError(f'{spec} is not a board')
+    full = full and sources.kind(spec) == 'browser'  # a board scripts read closes jobs only on a script's full read
     for j in jobs:
         if not (j.get('title') or '').strip() or not re.match(r'https?://\S+$', j.get('url') or ''):
             raise ValueError(f'a job needs a title and a link: {j}')
@@ -380,6 +383,49 @@ def seen(store, boards, spec, jobs, full):
     outcome = save_read(store, board, 'full' if full else 'partial', jobs, f'read {len(jobs)} in the browser', 0, samples)
     samples.save(store)
     store.count(f'boards {outcome}')
+
+
+def not_read(store, boards, spec, outcome, why):
+    """Record that the browser couldn't read a board either, so the run's report names it."""
+    sync_boards(store, boards)
+    board = next((b for b in boards if b.spec == spec), None)
+    if board is None:
+        raise ValueError(f'{spec} is not a board')
+    save_read(store, board, outcome, [], f'in the browser: {why}'[:200], 0, Samples())
+    store.count(f'boards {outcome} in the browser')
+
+
+REFUSED = ('blocked', 'throttled', 'missing', 'failed')
+
+
+def sites_to_open(store, boards, pages, size=8):
+    """Write lists of the job boards an agent has to read in the browser, because no script can or the script just failed.
+    One list per agent, each with different sites."""
+    sync_boards(store, boards)
+    rows = {r['spec']: r for r in store.all('SELECT * FROM boards WHERE active = 1')}
+    due = []
+    for b in boards:
+        r, page = rows[b.spec], sources.page_of(b, pages)
+        stale = (r['last_ok'] or '') < run_start(store)
+        if stale and page and (sources.kind(b.spec) == 'browser' or r['last_outcome'] in REFUSED):
+            due.append((b, page))
+    folder = os.path.join(paths.VAR, 'browser', 'sites')
+    os.makedirs(folder, exist_ok=True)
+    for old in os.listdir(folder):
+        os.remove(os.path.join(folder, old))
+    host = lambda x: re.sub(r'^https?://(?:www\.)?([^/]+).*', r'\1', x[1])
+    due.sort(key=host)  # one agent per site
+    made, group = [], []
+    for i, x in enumerate(due):
+        group.append({'spec': x[0].spec, 'company': x[0].company, 'page': x[1],
+                      'save_to': os.path.join(folder, 'read-' + re.sub(r'\W+', '-', x[0].spec) + '.json')})
+        if i + 1 == len(due) or len(group) >= size and host(due[i + 1]) != host(x):
+            made.append(os.path.join(folder, f'list-{len(made) + 1}.json'))
+            with open(made[-1], 'w') as f:
+                json.dump(group, f, indent=1, ensure_ascii=False)
+            group = []
+    store.count('sites to open', len(due))
+    return made
 
 
 def texts(store, found):
@@ -407,9 +453,10 @@ def to_open(store, size=40, limit=None):
     check = [r for r in store.all("""SELECT j.* FROM jobs j JOIN decisions d ON d.job_key = j.key LEFT JOIN boards b ON b.spec = j.spec
         WHERE j.closed IS NULL AND d.verdict IN ('yes', 'stretch') AND j.desc_hash IS NOT NULL AND j.desc_at < ? AND j.spec NOT LIKE 'browser:%'
           AND (j.desc_fails > 0 OR b.last_outcome IN ('blocked', 'throttled', 'missing')
-               OR j.spec IN (SELECT subject FROM events WHERE kind = 'system.stopped' AND ts > ?))""", later(-LISTED_HOURS), later(-24))
+               OR j.spec IN (SELECT subject FROM events WHERE kind = 'system.stopped' AND ts > ?))""", run_start(store), later(-24))
              if areas(r['loc']) and r['spec'] not in sources.PAGES_NEED_BROWSER]
-    rows.sort(key=lambda r: (not areas(r['loc']), r['tier'], r['spec'], r['key']))
+    rows.sort(key=lambda r: (r['posted'] or r['first_seen'])[-10:], reverse=True)
+    rows.sort(key=lambda r: not areas(r['loc']))
     rows = check + rows
     folder = os.path.join(paths.VAR, 'browser', 'todo')
     os.makedirs(folder, exist_ok=True)
@@ -480,66 +527,56 @@ def pages(store, logs):
                             store.count('pages closed' if got == 'closed' else 'pages saved' if got else 'pages refused')
 
 
+def read_pages(store, todo, read, deadline, what, pages, log):
+    """Open each posting's own page. Yields (row, answer), or (row, None) when it wasn't tried. A company or a job system whose
+    pages keep failing is left alone for the rest of the run."""
+    systems = Breaker(dict.fromkeys(sources.WORKERS, 2 * POSTING_FAILS), bad=('failed',))  # more than one company can use up alone
+    boards = Breaker({}, bad=('failed',), default=POSTING_FAILS)  # one company's pages can fail while its job system is fine
+
+    def one(r):
+        if r['spec'] in sources.PAGES_NEED_BROWSER or not boards.allows(r['spec']):
+            return None
+        got = read(r['url'], r['spec'], r['title'])
+        if r['spec']:
+            boards.record(r['spec'], got[0])
+        return got
+    store.count(f'{what} wanted', len(todo))
+    for n, (r, got) in enumerate(fan_out(todo, lambda r: sources.kind(r['spec']), one, systems, deadline, workers=4), 1):
+        if n % 500 == 0:
+            log(f'  {n} of {len(todo)} {what}')
+        yield r, got
+    for kind in sorted(systems.open | boards.open):
+        store.event('system.stopped', kind, why=f'{POSTING_FAILS} {pages} in a row failed')
+        store.count('boards stopped' if ':' in kind else 'job systems stopped')
+
+
 def describe_dropped(store, since, read=sources.read_posting, seconds=10800, limit=None, log=print):
     """Fetch the text of postings the rules dropped, posted since a day and in his areas, to measure what the rules lose."""
     areas = functools.partial(places.areas, store)
     rows = [dict(r) for r in store.all("""SELECT key, url, spec, title, loc FROM dropped WHERE body IS NULL AND COALESCE(note, '') != 'closed'
             AND why NOT LIKE 'place:%' AND substr(posted, -10) >= ?""", since) if areas(r['loc'])]
     random.Random(1).shuffle(rows)  # no company gets a long run of requests in a row
-    breaker = Breaker(dict.fromkeys(sources.WORKERS, 2 * POSTING_FAILS), bad=('failed',))
-    boards = Breaker(collections.defaultdict(lambda: POSTING_FAILS), bad=('failed',))
-    todo, deadline = rows[:limit], time.monotonic() + seconds
-
-    def one(r):
-        if r['spec'] in sources.PAGES_NEED_BROWSER or not boards.allows(r['spec']):
-            return None
-        got = read(r['url'], r['spec'], r['title'])
-        boards.record(r['spec'], got[0])
-        return got
-    store.count('dropped postings wanted', len(todo))
-    for n, (r, got) in enumerate(fan_out(todo, lambda r: sources.kind(r['spec']), one, breaker, deadline, workers=4), 1):
-        if n % 500 == 0:
-            log(f'  {n} of {len(todo)} dropped postings')
+    for r, got in read_pages(store, rows[:limit], read, time.monotonic() + seconds, 'dropped postings', 'dropped posting pages', log):
         outcome, text, extra = got or ('not tried', '', {})
         store.count(f'dropped postings {outcome}')
         if outcome == 'ok':
             store.do('UPDATE dropped SET body = ?, note = NULL WHERE key = ?', pack(text), r['key'])
         elif got:
             store.do('UPDATE dropped SET note = ? WHERE key = ?', 'closed' if outcome == 'closed' else (extra.get('error') or 'failed')[:200], r['key'])
-    for kind in sorted(breaker.open | boards.open):
-        store.event('system.stopped', kind, why=f'{POSTING_FAILS} dropped posting pages in a row failed')
-        store.count('boards stopped' if ':' in kind else 'job systems stopped')
 
 
-def describe(store, read=sources.read_posting, seconds=1800, limit=None, log=print):
+def describe(store, read=sources.read_posting, seconds=None, limit=None, log=print):
     areas = functools.partial(places.areas, store)
-    t = now()
     # a listed job's page is opened on every run, so a closed one leaves the list; the rest every 6 weeks, to notice edits
     rows = store.all('''SELECT j.*, d.verdict FROM jobs j LEFT JOIN decisions d ON d.job_key = j.key LEFT JOIN boards b ON b.spec = j.spec
-        WHERE j.closed IS NULL AND j.title_ok = 1 AND (d.verdict IN ('yes', 'stretch') OR j.desc_next IS NULL OR j.desc_next <= ?)
-          AND (j.desc_at IS NULL OR j.desc_at < CASE WHEN d.verdict IN ('yes', 'stretch') THEN ? ELSE ? END)
+        WHERE j.closed IS NULL AND j.title_ok = 1 AND (j.desc_at IS NULL OR j.desc_at < CASE WHEN d.verdict IN ('yes', 'stretch') THEN ? ELSE ? END)
           AND j.spec NOT LIKE 'browser:%'
-          AND COALESCE(b.last_outcome, '') NOT IN ('blocked', 'throttled', 'missing')''', t, later(-LISTED_HOURS), later(-24 * 42))
+          AND COALESCE(b.last_outcome, '') NOT IN ('blocked', 'throttled', 'missing')''', run_start(store), later(-24 * 42))
     old = later(-24 * 42)
     rows = [r for r in rows if r['spec'] not in sources.PAGES_NEED_BROWSER and (places.worth_reading(store, r['loc']) or not r['desc_at'] or r['desc_at'] < old)]
-    rows.sort(key=lambda r: (r['verdict'] not in LISTED or not areas(r['loc']), r['desc_at'] is not None, not areas(r['loc']), r['tier'], r['key']))
-    breaker = Breaker(dict.fromkeys(sources.WORKERS, 2 * POSTING_FAILS), bad=('failed',))  # more than one company can use up alone
-    boards = Breaker(collections.defaultdict(lambda: POSTING_FAILS), bad=('failed',))  # one company's pages can fail while its job system is fine
-    deadline = time.monotonic() + seconds
-    todo = [dict(r) for r in rows[:limit]]
-
-    def one(r):
-        if r['spec'] and not boards.allows(r['spec']):
-            return None
-        got = read(r['url'], r['spec'], r['title'])
-        if r['spec']:
-            boards.record(r['spec'], got[0])
-        return got
-    store.count('descriptions wanted', len(todo))
-    for n, (r, got) in enumerate(fan_out(todo, lambda r: sources.kind(r['spec']), one, breaker, deadline,
-                                         workers=4), 1):
-        if n % 500 == 0:
-            log(f'  {n} of {len(todo)} descriptions')
+    rows.sort(key=lambda r: (r['verdict'] not in LISTED or not areas(r['loc']), r['desc_at'] is not None, not areas(r['loc']), r['key']))
+    deadline = time.monotonic() + (seconds or float('inf'))
+    for r, got in read_pages(store, [dict(r) for r in rows[:limit]], read, deadline, 'descriptions', 'posting pages', log):
         if got is None:
             store.count('descriptions not tried')
             continue
@@ -558,9 +595,5 @@ def describe(store, read=sources.read_posting, seconds=1800, limit=None, log=pri
             elif outcome == 'closed':
                 close(store, r['key'], "the posting's own page says it is closed")
             else:
-                store.do('UPDATE jobs SET desc_fails = desc_fails + 1, desc_next = ? WHERE key = ?',
-                         later(BACKOFF[min(r['desc_fails'], len(BACKOFF) - 1)]), r['key'])
+                store.do('UPDATE jobs SET desc_fails = desc_fails + 1 WHERE key = ?', r['key'])
                 store.event('description.failed', r['key'], why=extra.get('error', ''))
-    for kind in sorted(breaker.open | boards.open):
-        store.event('system.stopped', kind, why=f'{POSTING_FAILS} posting pages in a row failed')
-        store.count('boards stopped' if ':' in kind else 'job systems stopped')

@@ -1,7 +1,6 @@
 {
   "company": "Allianz (Allianz Life / Allianz Global Investors US)",
   "tier": 5,
-  "checked": "2026-11-20",
   "status": "open",
   "postings": [
     {
@@ -9,23 +8,24 @@
       "url": "https://careers.allianz.com/us/en/job/105620/TechSTART-Associate-2027-3318",
       "location": "Minneapolis, MN",
       "opened": "2026-09-03",
-      "date_source": "phenom postedDate (JSON-LD datePosted 2026-10-10 is a later repost)",
+      "date_source": "phenom postedDate (JSON-LD datePosted 2026-11-22 is a later repost)",
       "deadline": null,
       "grad_window": "June 2027 program start; 0-1 yrs experience",
-      "live_verified": "browser",
+      "live_verified": "api",
       "level": "new-grad title",
       "level_basis": "Entry-level TechSTART cohort; '0 - 1 years' experience recommended'; technical track: Application Development, Cloud/DevOps",
       "no_sponsorship": false
     }
   ],
-  "dropped": [],
   "last_cycle_opened": "2025-08-18",
   "last_cycle_basis": "WebSearch 2026-10-18: 'TechSTART Associate - 2026' (June 2026 cohort) Allianz internal-careers listing dated 2025-08-18, reposted 2026-03-24; snippet only, medium certainty.",
-  "excluded_reason": null,
-  "no_sponsorship": false,
   "jobs_page": "https://careers.allianz.com/us/en/graduates",
-  "jobs_spec": null,
+  "jobs_spec": "ph:careers.allianz.com/us/en/search-results",
   "jobs_spec_basis": "no API board; Phenom search-results and posting page read over HTTP",
-  "evidence": "2026-11-20 browser: posting 105620 (TechSTART Associate 2027, Minneapolis, Entry Level, June 2027 start, 0-1 yrs) loads with Apply Now; track covers application development and cloud/DevOps. Careers search for software developer shows only Greece and Germany roles. No other US entry SWE found.",
-  "confidence": "medium"
+  "evidence": "2026-12-27 sweep of ph:careers.allianz.com/us/en/search-results: searched only: 340 found; the board has 1502. 1 possible software jobs, 1 counted.",
+  "confidence": "medium",
+  "checked": "2026-12-27",
+  "dropped": [],
+  "excluded_reason": null,
+  "no_sponsorship": false
 }

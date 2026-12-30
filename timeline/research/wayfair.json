@@ -1,16 +1,75 @@
 {
-  "company": "Wayfair",
-  "tier": 4,
-  "checked": "2026-11-20",
-  "status": "not_yet",
-  "postings": [],
-  "dropped": [],
-  "last_cycle_opened": "2025-10-02",
-  "last_cycle_basis": "Tracker: 'Software Engineer 1 - Early Careers' (Toronto, ON) first seen 2025-10-02; 2024 cycle US Software Engineer I from 2024-06/07",
-  "excluded_reason": null,
-  "no_sponsorship": false,
-  "jobs_page": "https://www.wayfair.com/careers/jobs?selectedJobTypeIds=8%2C4",
-  "jobs_spec": null,
-  "evidence": "Careers page (browser) 2026-11-20: Early Talent and Entry Level Full-time filters show 4 jobs, all Boston Summer 2027 business roles (operations, commercial, talent). No early-talent SWE yet.",
-  "confidence": "medium"
+ "company": "Wayfair",
+ "tier": 4,
+ "checked": "2026-12-27",
+ "status": "open",
+ "postings": [
+  {
+   "title": "Software Engineer II, Financing",
+   "url": "https://www.wayfair.com/careers/job/software-engineer-ii--financing/2-21676",
+   "location": "Boston, MA",
+   "opened": "on or before 2026-12-27",
+   "date_source": "page text (no date shown)",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "browser",
+   "level": "unlabeled",
+   "level_basis": "'2–5 years of professional experience in full-time software development'; 'with guidance from experienced teammates'",
+   "no_sponsorship": false
+  },
+  {
+   "title": "Software Engineer II, Display Growth & Decisioning",
+   "url": "https://www.wayfair.com/careers/job/software-engineer-ii--display-growth---decisioning/2-20932",
+   "location": "Toronto, ON, Canada",
+   "opened": "on or before 2026-12-27",
+   "date_source": "page text (no date shown)",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "browser",
+   "level": "unlabeled",
+   "level_basis": "'2+ years of experience as a fullstack engineer'",
+   "no_sponsorship": false
+  },
+  {
+   "title": "Machine Learning Scientist II - Measurement & Attribution",
+   "url": "https://www.wayfair.com/careers/job/machine-learning-scientist-ii---measurement---attribution/2-21725",
+   "location": "Boston, MA",
+   "opened": "on or before 2026-12-27",
+   "date_source": "page text (no date shown)",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "browser",
+   "level": "unlabeled",
+   "level_basis": "'Ph.D. with 0-1+ years of experience, or 2+ years of industry experience with a Master's degree'",
+   "no_sponsorship": false
+  },
+  {
+   "title": "Data Scientist II, Customer Technology",
+   "url": "https://www.wayfair.com/careers/job/data-scientist-ii--customer-technology/2-21420",
+   "location": "Toronto, ON, Canada",
+   "opened": "on or before 2026-12-27",
+   "date_source": "page text (no date shown)",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "browser",
+   "level": "unlabeled",
+   "level_basis": "'2+ years of experience in data science, quantitative analytics, experimentation, or a related field'",
+   "no_sponsorship": false
+  }
+ ],
+ "dropped": [
+  {
+   "url": "https://www.wayfair.com/careers/job/machine-learning-scientist-i/2-19636",
+   "reason": "gone: page shows 'This job is no longer active.'"
+  }
+ ],
+ "last_cycle_opened": "2025-10-02",
+ "last_cycle_basis": "Tracker: Software Engineer 1 - Early Careers (Toronto, ON) first seen 2025-10-02; 2024 cycle US Software Engineer I from 2024-06/07",
+ "excluded_reason": null,
+ "no_sponsorship": false,
+ "jobs_page": "https://www.wayfair.com/careers/jobs?selectedJobTypeIds=8%2C4",
+ "jobs_spec": null,
+ "jobs_spec_basis": "wayfair.com/careers job search is first-party; readable in browser today, no API",
+ "evidence": "Browser board readable: no US new-grad SWE (Early Talent is operations/analyst); Engineering list (42) read. ML Scientist I gone. Four level-II roles need 2 years; Android/App II have mentoring duties.",
+ "confidence": "medium"
 }

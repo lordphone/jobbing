@@ -1,36 +1,17 @@
 {
- "company": "Huron",
- "tier": 5,
- "status": "open",
- "postings": [
-  {
-   "title": "Data Platform Engineer (Associate)",
-   "url": "https://huron.wd1.myworkdayjobs.com/huroncareers/job/Chicago---550-Van-Buren/Data-Platform-Engineer--Associate-_JR-0015729",
-   "location": "Chicago, IL",
-   "opened": "2026-09-16",
-   "date_source": "workday startDate",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "new-grad title",
-   "level_basis": "title level 'Associate'; posting asks 3+ yrs software engineering; kept as an earlier run counted it and it is still live",
-   "no_sponsorship": false
-  }
- ],
- "last_cycle_basis": "Tracker history shows only Associate data roles (Data Scientist - Associate 2025-12-23); no dated new-grad SWE program found.",
- "jobs_page": "https://huron.wd1.myworkdayjobs.com/huroncareers",
- "jobs_spec": "wd:huron/wd1/huroncareers",
- "jobs_spec_basis": "saved board confirmed",
- "evidence": "Workday CXS searched 2026-11-20 (software, engineer, data): Data Platform Engineer (Associate) JR-0015729 still live (Associate title, asks 3+ yrs, kept as earlier counted). GenAI Engineer, Associate now CLOSED. Other engineer roles are India, Senior Associate or Lead; AI Performance Associate is analytics.",
- "confidence": "low",
- "checked": "2026-11-20",
- "dropped": [
-  {
-   "url": "https://huron.wd1.myworkdayjobs.com/huroncareers/job/Chicago---550-Van-Buren/GenAI-Engineer--Associate_JR-0015456",
-   "reason": "gone: Workday detail says CLOSED (canApply false, ended 2026-11-18)"
-  }
- ],
- "excluded_reason": null,
- "no_sponsorship": false,
- "last_cycle_opened": null
+  "company": "Huron",
+  "tier": 5,
+  "checked": "2026-12-27",
+  "status": "no_program_found",
+  "postings": [],
+  "dropped": [],
+  "last_cycle_opened": null,
+  "last_cycle_basis": "Tracker history shows only Associate data roles (Data Scientist - Associate 2025-12-23); no dated new-grad SWE program found.",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://huron.wd1.myworkdayjobs.com/huroncareers",
+  "jobs_spec": "wd:huron/wd1/huroncareers",
+  "jobs_spec_basis": "saved board confirmed; Workday API read 2026-12-21 (247, full)",
+  "evidence": "2026-12-27 sweep of wd:huron/wd1/huroncareers: read all 237. 4 possible software jobs, 0 counted.",
+  "confidence": "high"
 }

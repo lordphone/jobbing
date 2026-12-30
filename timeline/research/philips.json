@@ -1,17 +1,31 @@
 {
- "company": "Philips (Royal Philips)",
- "tier": 5,
- "checked": "2026-11-20",
- "status": "closed",
- "postings": [],
- "dropped": [],
- "last_cycle_opened": "2026-08-10",
- "last_cycle_basis": "Tracker: AI & Analytics Associate - Graduate Development Program, Nashville, first seen 2026-08-10 (now gone)",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers",
- "jobs_spec": "wd:philips/wd3/jobs-and-careers",
- "jobs_spec_basis": "saved board unflagged; confirmed via board read",
- "evidence": "Workday full board (779) read 2026-11-20. Associate Data & AI Engineer (Bedford) gone; Nashville AI & Data Engineer (2+ yr analytics, no sponsorship) and Cambridge Physical AI Engineer (2+ yr robotics) not counted. US software roles Senior/Lead. Tracker Aug 2026 Nashville graduate program posting gone.",
- "confidence": "medium"
+  "company": "Philips (Royal Philips)",
+  "tier": 5,
+  "checked": "2026-12-27",
+  "status": "open",
+  "postings": [
+    {
+      "title": "Software Test Engineer",
+      "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Cambridge-US-Massachusetts-United-States/Software-Test-Engineer_592670",
+      "location": "Cambridge (US), Massachusetts, United States",
+      "opened": "2026-12-10",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "requires 2+ years at most: \"You're the right fit if: You’ve acquired 2+ years of experience testing critical, real-time, large-scale distributed cli\"",
+      "no_sponsorship": true
+    }
+  ],
+  "dropped": [],
+  "last_cycle_opened": "2026-08-10",
+  "last_cycle_basis": "tracker history: AI & Analytics Associate Graduate Development Program, Nashville TN, first seen 2026-08-10",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers",
+  "jobs_spec": "wd:philips/wd3/jobs-and-careers",
+  "evidence": "2026-12-27 sweep of wd:philips/wd3/jobs-and-careers: read all 705. 40 possible software jobs, 1 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "wd:philips/wd3/jobs-and-careers is the board its careers page uses"
 }

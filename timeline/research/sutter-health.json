@@ -1,16 +1,31 @@
 {
- "checked": "2026-11-20",
- "postings": [],
- "dropped": [],
- "last_cycle_opened": null,
- "last_cycle_basis": "none found",
- "excluded_reason": null,
- "no_sponsorship": false,
- "company": "Sutter Health",
- "tier": 5,
- "status": "no_program_found",
- "jobs_page": "https://jobs.sutterhealth.org/us/en/search-results?keywords=software%20engineer",
- "jobs_spec": null,
- "evidence": "Phenom search API read in browser 2026-11-20 (software engineer, software developer, developer, new graduate, data engineer, AI engineer, programmer): results are clinical, supervisory and one EPIC AI Solutions Architect. No entry-level SWE in US.",
- "confidence": "high"
+  "company": "Sutter Health",
+  "tier": 5,
+  "checked": "2026-12-27",
+  "status": "open",
+  "postings": [
+    {
+      "title": "Infrastructure Engineer II, Cisco Network",
+      "url": "https://jobs.sutterhealth.org/us/en/job/SHJSHYUSR147722EXTERNALENUS",
+      "location": "Soquel, California, United States of America; Remote",
+      "opened": "2026-11-30",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "Network infrastructure, '1 year recent relevant experience'",
+      "no_sponsorship": false
+    }
+  ],
+  "dropped": [],
+  "last_cycle_opened": null,
+  "last_cycle_basis": null,
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://jobs.sutterhealth.org/us/en/search-results?keywords=software%20engineer",
+  "jobs_spec": "ph:jobs.sutterhealth.org/us/en/search-results",
+  "evidence": "2026-12-27 sweep of ph:jobs.sutterhealth.org/us/en/search-results: read all 1373. 4 possible software jobs, 1 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "ph:jobs.sutterhealth.org/us/en/search-results is the board its careers page uses"
 }

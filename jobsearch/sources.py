@@ -13,6 +13,8 @@ from sweep_apply import owner
 
 from . import websites
 
+boardread.DEEP = True  # this search reads every board to the end; the old one keeps its page limits
+
 Board = collections.namedtuple('Board', 'spec company tier names', defaults=((),))
 
 # Every customer of these sits behind one shared limit: one refusal speaks for all of them.
@@ -45,7 +47,15 @@ def key(url):
 
 
 def boards():
-    """Every board a script can read, with its company and tier."""
+    """Every board, with its company and tier: those a script reads, then the companies only a browser can read."""
+    return scripted() + [Board(browser_spec(c), c, t, (c,)) for c, t, page in unscripted() if page]
+
+
+def browser_spec(company):
+    return 'browser:' + re.sub(r'[^a-z0-9]+', '-', company.lower()).strip('-')
+
+
+def scripted():
     tier = {c['name']: c['tier'] for c in common.load_companies()}
     out = []
     for s, cs in old.specs().items():
@@ -61,7 +71,7 @@ def boards():
 PAGES_NEED_BROWSER = ('ibm:',)  # the list reads fine by script, but every posting's page is a bot check
 BROWSER = {'browser:citadel': ('Citadel', 'https://www.citadel.com/careers/open-opportunities/'),
            'browser:citadelsecurities': ('Citadel Securities', 'https://www.citadelsecurities.com/careers/open-opportunities/'),
-           'browser:meta': ('Meta', 'https://www.metacareers.com/jobsearch?q=University%20Grad'),
+           'browser:meta': ('Meta', 'https://www.metacareers.com/jobsearch'),
            'browser:tesla': ('Tesla', 'https://www.tesla.com/careers/search/?site=US')}
 
 
@@ -75,9 +85,27 @@ def own_boards():
 
 def unscripted():
     """Companies with a careers page and no board a script can read: (company, tier, page)."""
-    have = {c for b in boards() for c in b.names}
+    have = {c for b in scripted() for c in b.names}
     with open(os.path.join(paths.TIMELINE, 'sources.csv')) as f:
         return [(r['Company'], int(r['Tier']), r['Jobs page']) for r in csv.DictReader(f) if r['Company'] not in have]
+
+
+# Where a person sees the same board a script reads, so that both give a job the same link.
+HOSTED = {'gem': 'https://jobs.gem.com/', 'ashby': 'https://jobs.ashbyhq.com/', 'gh': 'https://job-boards.greenhouse.io/', 'lever': 'https://jobs.lever.co/'}
+
+
+def pages():
+    """The careers page of each company, from the company list."""
+    with open(os.path.join(paths.TIMELINE, 'sources.csv')) as f:
+        return {r['Company']: r['Jobs page'] for r in csv.DictReader(f)}
+
+
+def page_of(board, pages):
+    """The page an agent opens to read a board in the browser, or ''."""
+    if board.spec in BROWSER:
+        return BROWSER[board.spec][1]
+    host = HOSTED.get(kind(board.spec))
+    return host + board.spec.partition(':')[2] if host else pages.get(board.company) or ''
 
 
 def classify(err):

@@ -1,16 +1,17 @@
 {
  "company": "JCPenney (Catalyst Brands)",
  "tier": 5,
- "status": "no_program_found",
+ "checked": "2026-12-27",
+ "status": "unknown",
  "postings": [],
  "dropped": [],
  "last_cycle_opened": null,
- "last_cycle_basis": "no software new-grad history in trackers or board",
+ "last_cycle_basis": "no tracker history",
  "excluded_reason": null,
  "no_sponsorship": false,
  "jobs_page": "https://jobs.jcp.com/careers-home/jobs",
  "jobs_spec": null,
- "evidence": "Jibe API at jobs.jcp.com read 2026-11-20 (software, engineer, developer, graduate): Engineer 1/2 are Bangalore; only US tech role is VP Digital & Platform Engineer (Dallas). No US entry software role.",
- "confidence": "medium",
- "checked": "2026-11-20"
+ "evidence": "jobs.jcp.com timed out in browser, curl and WebFetch; careers-catalystbrand.icims.com would not load. Board unread; no first-party posting seen. Retry later.",
+ "confidence": "low",
+ "jobs_spec_basis": "catalystbrands.com/careers JCPenney link goes to jobs.jcp.com"
 }

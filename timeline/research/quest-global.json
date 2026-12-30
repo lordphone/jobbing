@@ -1,17 +1,57 @@
 {
   "company": "Quest Global",
   "tier": 5,
-  "status": "no_program_found",
-  "postings": [],
-  "dropped": [],
-  "last_cycle_opened": null,
+  "status": "open",
+  "postings": [
+    {
+      "title": "Embedded Software Developer",
+      "url": "https://careers.quest-global.com/global/en/job/QGRQGAGLOBALP125343EXTERNALENGLOBAL",
+      "location": "Erie, PA, USA",
+      "opened": "2026-12-09",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "Embedded software on Linux/QNX, \"2+ years of experience\"",
+      "no_sponsorship": false
+    },
+    {
+      "title": "Embedded Software Developer",
+      "url": "https://careers.quest-global.com/global/en/job/QGRQGAGLOBALP124929EXTERNALENGLOBAL",
+      "location": "Erie, PA, USA",
+      "opened": "2026-11-30",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "Embedded software on Linux/QNX, \"2+ years of experience\"",
+      "no_sponsorship": false
+    },
+    {
+      "title": "Engineer - Software Support",
+      "url": "https://careers.quest-global.com/global/en/job/QGRQGAGLOBALP124121EXTERNALENGLOBAL",
+      "location": "Atlanta, Georgia, United States",
+      "opened": "2026-10-28",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "'6 months - 2 Years of experience' in software support",
+      "no_sponsorship": false
+    }
+  ],
   "last_cycle_basis": "tracker history shows only experienced or non-SWE roles (Full Stack Developer Charlotte 2025-10, Data Analyst); no entry SWE track",
-  "excluded_reason": null,
-  "no_sponsorship": false,
+  "last_cycle_opened": null,
   "jobs_page": "https://careers.quest-global.com/global/en/search-results",
-  "jobs_spec": null,
-  "evidence": "careers.quest-global.com Phenom widgets API 2026-11-20 (1877 roles, 260 US, 4 Canada) read. Engineer - Software Support (Atlanta, LA, Vancouver) is L3 support, not SWE. Java/Full Stack/AI/DevOps roles are client contract roles for experienced candidates. Entry-level role is PLC controls. No entry SWE.",
+  "jobs_spec": "ph:careers.quest-global.com/global/en/search-results",
+  "jobs_spec_basis": "careers page Phenom search; widgets API read directly",
+  "evidence": "2026-12-27 sweep of ph:careers.quest-global.com/global/en/search-results: searched only: 303 found; the board has 1965. 52 possible software jobs, 3 counted.",
   "confidence": "medium",
-  "checked": "2026-11-20",
-  "jobs_spec_basis": "careers page Phenom search; no API spec"
+  "checked": "2026-12-27",
+  "dropped": [],
+  "excluded_reason": null,
+  "no_sponsorship": false
 }

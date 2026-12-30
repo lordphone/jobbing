@@ -1,17 +1,33 @@
 {
-  "checked": "2026-11-20",
+  "company": "Cirrus Logic",
+  "tier": 5,
+  "checked": "2026-12-27",
+  "status": "open",
   "postings": [
     {
-      "title": "AI Engineer (AI Applications team)",
-      "url": "https://jobs.eu.lever.co/cirrus/39e72f1c-e12b-4395-8f42-7e23b4928e98",
-      "location": "Austin, TX",
-      "opened": "2026-09-14",
-      "date_source": "page JSON-LD datePosted",
+      "title": "Full‑Stack Software Developer (FC-50024371)",
+      "url": "https://jobs.eu.lever.co/cirrus/35c7c8a9-384e-48b7-acb4-a73f45774bcb",
+      "location": "Austin, Texas",
+      "opened": "2026-12-02",
+      "date_source": "job board",
       "deadline": null,
       "grad_window": null,
-      "live_verified": "browser",
+      "live_verified": "api",
       "level": "unlabeled",
-      "level_basis": "Required: 1+ years of relevant software engineering experience; no lead/mentor duties, no senior title",
+      "level_basis": "Master's degree, \"Basic Linux/UNIX experience\"; no years",
+      "no_sponsorship": true
+    },
+    {
+      "title": "Software Applications Engineer",
+      "url": "https://jobs.eu.lever.co/cirrus/e627fd87-79ff-4cfc-9fb5-5f81bef7fc03",
+      "location": "Austin, Texas",
+      "opened": "2026-11-11",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "requires 2+ years at most: \"ectrical Engineering, Physics, or a related technical field 2+ years of relevant professional experience\"",
       "no_sponsorship": true
     }
   ],
@@ -20,11 +36,9 @@
   "last_cycle_basis": "no tracker history for Cirrus Logic",
   "excluded_reason": null,
   "no_sponsorship": false,
-  "company": "Cirrus Logic",
-  "tier": 5,
-  "status": "open",
   "jobs_page": "https://www.cirrus.com/careers/jobs",
   "jobs_spec": "levereu:cirrus",
-  "evidence": "Lever EU full board (125) re-read 2026-11-20: AI Engineer (AI Applications) is unlisted by API but its page loads over HTTP 200 with Apply link, datePosted 2026-09-14, 1+ yr, no visa sponsorship. AI Platform Engineer needs 3+ yrs, Applied AI 6+, Software Tools 6+; Software Applications Engineer asks 2+ yrs but is PC-ecosystem apps; Applications Engineering Rotation is hardware.",
-  "confidence": "medium"
+  "evidence": "2026-12-27 sweep of levereu:cirrus: read all 123. 23 possible software jobs, 2 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "levereu:cirrus is the board its careers page uses"
 }

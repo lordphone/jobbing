@@ -1,16 +1,31 @@
 {
   "company": "Merck & Co. (MSD)",
   "tier": 5,
-  "status": "no_program_found",
-  "postings": [],
+  "checked": "2026-12-23",
+  "status": "open",
+  "postings": [
+    {
+      "title": "Data Scientist – Scientific Data Integration (Hybrid)",
+      "url": "https://msd.wd5.myworkdayjobs.com/searchjobs/job/USA---Massachusetts---Boston-MA-Parcel-B-Laboratory/Data-Scientist---Scientific-Data-Integration---Hybrid-_R431051-1",
+      "location": "USA - Massachusetts - Boston (MA Parcel B Laboratory)",
+      "opened": "2026-12-21",
+      "date_source": "job board",
+      "deadline": "2026-12-29",
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "Master's path, or \"Bachelor's... with at least 2 years\"",
+      "no_sponsorship": true
+    }
+  ],
   "dropped": [],
-  "last_cycle_opened": "2024-10-25",
-  "last_cycle_basis": "tracker first seen 2024-10-25 (history, two cycles ago); no 2025-26 entry SWE record",
+  "last_cycle_opened": null,
+  "last_cycle_basis": "tracker first seen 2024-10-25 (two cycles ago); no 2025-26 entry SWE record",
   "excluded_reason": null,
   "no_sponsorship": false,
   "jobs_page": "https://jobs.merck.com/us/en/search-results",
   "jobs_spec": "wd:msd/wd5/searchjobs",
-  "evidence": "Workday cxs keyword searches (software engineer, developer, data scientist, machine learning, AI engineer, new grad, entry level, associate) read 2026-11-17: US software, data and AI roles are Director, Senior, Principal or Lead; 2027 Future Talent Program postings are co-ops; Associate Specialist and Associate Scientist roles are manufacturing, engineering or lab, not software. No entry SWE.",
-  "confidence": "medium",
-  "checked": "2026-11-17"
+  "evidence": "2026-12-23 sweep of wd:msd/wd5/searchjobs: read all 850. 15 possible software jobs, 1 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "wd:msd/wd5/searchjobs is the board its careers page uses"
 }

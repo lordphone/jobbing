@@ -1,16 +1,31 @@
 {
   "company": "Nordstrom",
   "tier": 5,
-  "checked": "2026-11-20",
-  "status": "closed",
-  "postings": [],
+  "checked": "2026-12-27",
+  "status": "open",
+  "postings": [
+    {
+      "title": "Identity Security Engineer 2 - HYBRID",
+      "url": "https://nordstrom.wd501.myworkdayjobs.com/nordstrom_careers/job/Seattle-WA/Identity-Security-Engineer-2---HYBRID_R-900376",
+      "location": "Seattle, WA",
+      "opened": "2026-11-23",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "'2+ years of direct experience'; builds automation and APIs",
+      "no_sponsorship": false
+    }
+  ],
   "dropped": [],
   "last_cycle_opened": "2025-09-11",
-  "last_cycle_basis": "tracker first seen 2025-09-11 (Engineer 1, Full Stack, Store POS+ Team, Seattle)",
+  "last_cycle_basis": "tracker first seen 2025-09-11 (Engineer 1 postings)",
   "excluded_reason": null,
   "no_sponsorship": false,
   "jobs_page": "https://nordstrom.wd501.myworkdayjobs.com/nordstrom_careers",
   "jobs_spec": "wd:nordstrom/wd501/nordstrom_careers",
-  "evidence": "Workday board (1101, full) read 2026-11-20: no software engineer or developer roles; only a Senior Identity Security Engineer, Sr AI Architect and apparel Product Developers. Last cycle Engineer 1 postings (2025) are gone.",
-  "confidence": "medium"
+  "evidence": "2026-12-27 sweep of wd:nordstrom/wd501/nordstrom_careers: read all 470. 2 possible software jobs, 1 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "wd:nordstrom/wd501/nordstrom_careers is the board its careers page uses"
 }

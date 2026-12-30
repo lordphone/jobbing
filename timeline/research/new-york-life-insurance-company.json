@@ -1,48 +1,31 @@
 {
- "company": "New York Life Insurance Company",
- "tier": 5,
- "status": "open",
+ "checked": "2026-12-27",
  "postings": [
   {
-   "title": "Associate - Full-Stack Software Developer",
-   "url": "https://careers.newyorklife.com/careers/job/45404606",
+   "title": "Associate - Workforce Data & AI Engineer",
+   "url": "https://careers.newyorklife.com/careers/job/44417724",
    "location": "New York, NY",
-   "opened": "2026-11-06",
-   "date_source": "careers position API t_create",
+   "opened": "2026-09-08",
+   "date_source": "careers position API creationTs (postedTs 2026-12-14)",
    "deadline": null,
    "grad_window": null,
    "live_verified": "browser",
    "level": "unlabeled",
-   "level_basis": "Associate title; \"1-2 years of professional software development experience\", \"under the guidance of senior developers\"; $81,000-$115,500",
-   "no_sponsorship": false
-  },
-  {
-   "title": "Associate - Full Stack Developer",
-   "url": "https://careers.newyorklife.com/careers/job/42989249",
-   "location": "New York, NY",
-   "opened": "2026-07-07",
-   "date_source": "page text",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "browser",
-   "level": "unlabeled",
-   "level_basis": "Associate title; requires \"1+ years\" of integration/API development; $66,500-$95,500",
+   "level_basis": "Associate (LEVELPF2) title; \"1 - 4 years of experience in software development, data engineering\"; Bachelor's or Master's; $81,000-$115,500, same band as the earlier counted Associate developer roles",
    "no_sponsorship": false
   }
  ],
- "dropped": [
-  {
-   "url": "https://careers.newyorklife.com/careers/job/44173452",
-   "reason": "gone: page returned HTTP 404 'The job you are looking for may have closed' on 2026-11-20"
-  }
- ],
+ "dropped": [],
  "last_cycle_opened": null,
  "last_cycle_basis": "none found",
  "excluded_reason": null,
  "no_sponsorship": false,
+ "company": "New York Life Insurance Company",
+ "tier": 5,
  "jobs_page": "https://careers.newyorklife.com/careers",
- "jobs_spec": null,
- "evidence": "Eightfold careers pages opened in browser 2026-11-20: Associate Full-Stack Software Developer (req 95354) and Associate Full Stack Developer (94359) load with descriptions; Associate Full-Stack AI Engineer 44173452 now 404, closed. Kept the two as unlabeled.",
- "confidence": "medium",
- "checked": "2026-11-20"
+ "jobs_spec": "eightfold:careers.newyorklife.com/newyorklife.com",
+ "jobs_spec_basis": "careers.newyorklife.com job URLs are Eightfold; board API read 291 US/Canada postings in full",
+ "status": "open",
+ "confidence": "high",
+ "evidence": "Eightfold board read in full (292); posting 44417724 opened in browser with Apply Now, asks 1-4 years. Technology Data Analyst asks 3-5; other tech titles Senior or Corporate VP."
 }

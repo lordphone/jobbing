@@ -1,16 +1,44 @@
 {
- "company": "Lennar",
- "tier": 5,
- "status": "not_yet",
- "last_cycle_opened": "2025-09-04",
- "last_cycle_basis": "tracker first seen: Future Builders Recent College Grad Program - Software Engineering (Workday)",
- "jobs_page": "https://lennar.wd1.myworkdayjobs.com/Lennar_Jobs",
- "jobs_spec": "wd:lennar/wd1/Lennar_Jobs",
- "evidence": "Workday full board (60) read 2026-11-20: software roles are Lead/Sr Software Engineer, Software Engineer II (2-5 yrs), AI Agent Developer (2-4+ yrs), Lead Data Engineer. No Recent College Graduate or new-grad SWE track.",
- "confidence": "medium",
- "checked": "2026-11-20",
- "postings": [],
- "dropped": [],
- "excluded_reason": null,
- "no_sponsorship": false
+  "company": "Lennar",
+  "tier": 5,
+  "status": "open",
+  "last_cycle_opened": "2025-09-04",
+  "last_cycle_basis": "tracker first seen 2025-09-04: Future Builders Recent College Grad Program - Software Engineering (Workday)",
+  "jobs_page": "https://lennar.wd1.myworkdayjobs.com/Lennar_Jobs",
+  "jobs_spec": "wd:lennar/wd1/Lennar_Jobs",
+  "jobs_spec_basis": "saved board confirmed",
+  "confidence": "high",
+  "evidence": "2026-12-27 sweep of wd:lennar/wd1/Lennar_Jobs: read all 158; wd:lennar/wd1/Early_Careers: read all 20. 7 possible software jobs, 2 counted.",
+  "checked": "2026-12-27",
+  "postings": [
+    {
+      "title": "Future Builder - QA Engineer",
+      "url": "https://lennar.wd1.myworkdayjobs.com/Early_Careers/job/Miami-FL-Job-Posting-Location/Future-Builder---QA-Engineer_R26_0000004287",
+      "location": "Miami, FL (Job Posting Location)",
+      "opened": "2026-09-30",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "\"early career\" program; \"recent graduate between May 2026 and May 2027\"",
+      "no_sponsorship": true
+    },
+    {
+      "title": "LTG - Software Engineer II",
+      "url": "https://lennar.wd1.myworkdayjobs.com/Lennar_Jobs/job/Irving-TX-Job-Posting-Location/LTG---Software-Engineer-II_R26_0000004797",
+      "location": "Irving, TX (Job Posting Location)",
+      "opened": "2026-12-01",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "'2–5 years of professional software development experience'",
+      "no_sponsorship": false
+    }
+  ],
+  "dropped": [],
+  "excluded_reason": null,
+  "no_sponsorship": false
 }

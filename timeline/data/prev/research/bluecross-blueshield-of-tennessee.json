@@ -1,16 +1,31 @@
 {
- "checked": "2026-11-17",
- "postings": [],
- "dropped": [],
- "last_cycle_opened": "2025-08-14",
- "last_cycle_basis": "tracker first seen 2025-08-14 (Associate Software Engineer I); Associate SWE 1 reposted through 2026-06",
- "excluded_reason": null,
- "no_sponsorship": false,
- "company": "BlueCross BlueShield of Tennessee",
- "tier": 5,
- "status": "closed",
- "jobs_page": "https://bcbst.wd1.myworkdayjobs.com/External",
- "jobs_spec": "wd:bcbst/wd1/External",
- "evidence": "Workday full board (20) read 2026-11-17: only software roles are IBM BAW Software Engineer (asks 3+ yrs equivalent, no sponsorship) and senior roles. Earlier Associate SWE 1 reqs (2026-05/06) and Software Engineer R-51968 are no longer listed, so no entry-level role is open.",
- "confidence": "medium"
+  "company": "BlueCross BlueShield of Tennessee",
+  "tier": 5,
+  "checked": "2026-12-23",
+  "status": "open",
+  "postings": [
+    {
+      "title": "Associate Software Engineer II",
+      "url": "https://bcbst.wd1.myworkdayjobs.com/External/job/USA-TN-Chattanooga-Remote/Associate-Software-Engineer-II_R-52243",
+      "location": "USA, TN, Chattanooga, Remote",
+      "opened": "2026-12-17",
+      "date_source": "job board",
+      "deadline": "2026-12-26",
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "new-grad title",
+      "level_basis": null,
+      "no_sponsorship": true
+    }
+  ],
+  "dropped": [],
+  "last_cycle_opened": "2025-08-14",
+  "last_cycle_basis": "tracker first seen 2025-08-14 (Associate Software Engineer I); Associate SWE 1 reposted through 2026-06",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://bcbst.wd1.myworkdayjobs.com/External",
+  "jobs_spec": "wd:bcbst/wd1/External",
+  "jobs_spec_basis": "saved board confirmed; full board read via Workday API",
+  "evidence": "2026-12-23 sweep of wd:bcbst/wd1/External: read all 18. 3 possible software jobs, 1 counted.",
+  "confidence": "high"
 }

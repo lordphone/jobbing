@@ -1,16 +1,31 @@
 {
   "company": "Pfizer",
   "tier": 5,
-  "checked": "2026-11-17",
-  "status": "no_program_found",
-  "postings": [],
-  "dropped": [],
+  "status": "open",
   "last_cycle_opened": null,
-  "last_cycle_basis": "none found",
+  "last_cycle_basis": null,
   "excluded_reason": null,
   "no_sponsorship": false,
   "jobs_page": "https://pfizer.wd1.myworkdayjobs.com/PfizerCareers",
   "jobs_spec": "wd:pfizer/wd1/PfizerCareers",
-  "evidence": "Workday board searched 2026-11-17 (several queries rate-limited) plus full board (711) read 2026-11-16: no US entry software roles. Informatics and AI Engineer Biotherapeutics (Cambridge MA) needs PhD or Master plus 2+ yrs, research duties, and permanent work authorization, not counted. Data Science Associate CMO is commercial analytics.",
-  "confidence": "medium"
+  "evidence": "2026-12-23 sweep of wd:pfizer/wd1/PfizerCareers: read all 565. 3 possible software jobs, 1 counted.",
+  "confidence": "high",
+  "checked": "2026-12-23",
+  "dropped": [],
+  "postings": [
+    {
+      "title": "Informatics and AI Engineer, Biotherapeutics",
+      "url": "https://pfizer.wd1.myworkdayjobs.com/PfizerCareers/job/United-States---Massachusetts---Cambridge/Informatics-and-AI-Engineer--Biotherapeutics_4966440-1",
+      "location": "United States - Massachusetts - Cambridge",
+      "opened": "2026-12-09",
+      "date_source": "job board",
+      "deadline": "2027-01-04",
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "\"Master's degree and 2+ years of experience\"",
+      "no_sponsorship": true
+    }
+  ],
+  "jobs_spec_basis": "wd:pfizer/wd1/PfizerCareers is the board its careers page uses"
 }

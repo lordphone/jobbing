@@ -1,6 +1,7 @@
 {
   "company": "Glean",
   "tier": 2,
+  "checked": "2026-12-27",
   "status": "open",
   "postings": [
     {
@@ -8,12 +9,25 @@
       "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4711484005",
       "location": "San Francisco, CA",
       "opened": "2026-08-03",
-      "date_source": "greenhouse first_published",
+      "date_source": "job board",
       "deadline": null,
       "grad_window": null,
       "live_verified": "api",
       "level": "unlabeled",
-      "level_basis": "requires '2+ years of industry experience'; $180K-$205K; no lead duties",
+      "level_basis": "\"2+ years of industry experience\"",
+      "no_sponsorship": false
+    },
+    {
+      "title": "Machine Learning Engineer, Search Quality",
+      "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4006735005",
+      "location": "Mountain View, CA; San Francisco, CA",
+      "opened": "2022-04-08",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "Page: \"2+ years of industry experience\"",
       "no_sponsorship": false
     },
     {
@@ -21,24 +35,62 @@
       "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4614706005",
       "location": "Mountain View, CA",
       "opened": "2025-10-02",
-      "date_source": "greenhouse first_published",
+      "date_source": "job board",
       "deadline": null,
       "grad_window": null,
       "live_verified": "api",
       "level": "unlabeled",
-      "level_basis": "requires '2+ years of relevant full time work experience'; $140K-$220K",
+      "level_basis": "requires 2+ years at most: \"About you 2+ years of relevant full time work experience.\"",
+      "no_sponsorship": false
+    },
+    {
+      "title": "Software Engineer, Frontend",
+      "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4006733005",
+      "location": "Mountain View, CA",
+      "opened": "2022-04-08",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "No years on lowest path; \"learn from battle tested ones\"; BA/BS; pay from $115k",
+      "no_sponsorship": false
+    },
+    {
+      "title": "Software Engineer, Fullstack",
+      "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4006734005",
+      "location": "Mountain View, CA",
+      "opened": "2022-04-08",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "BA/BS, no years; \"learn from battle tested ones\"",
+      "no_sponsorship": false
+    },
+    {
+      "title": "Software Engineer, Product Backend",
+      "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4428090005",
+      "location": "Mountain View, CA",
+      "opened": "2024-06-04",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "BA/BS, no years; \"learn from battle tested ones\"",
       "no_sponsorship": false
     }
   ],
   "dropped": [],
   "last_cycle_opened": "2025-09-03",
   "last_cycle_basis": "jobs.py history: Software Engineer (new grad, retitled) Palo Alto first seen 2025-09-07; tracker 2025-09-03",
+  "excluded_reason": null,
+  "no_sponsorship": false,
   "jobs_page": "https://job-boards.greenhouse.io/gleanwork",
   "jobs_spec": "gh:gleanwork",
   "jobs_spec_basis": "saved board confirmed; careers page uses Greenhouse gleanwork",
-  "evidence": "gh:gleanwork full board (128) read and screened 2026-11-20. Counted MLE Assistant Quality and Developer Productivity (both 2+ yrs, still live via API). New roles ask 3 to 8+ yrs; MLE Search Quality (2+ yrs, 2022 evergreen, mentoring duty) left out.",
-  "confidence": "medium",
-  "checked": "2026-11-20",
-  "excluded_reason": null,
-  "no_sponsorship": false
+  "evidence": "2026-12-27 sweep of gh:gleanwork: read all 111. 31 possible software jobs, 6 counted.",
+  "confidence": "high"
 }

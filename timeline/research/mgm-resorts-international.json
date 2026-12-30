@@ -1,16 +1,17 @@
 {
   "company": "MGM Resorts International",
   "tier": 5,
-  "status": "closed",
-  "last_cycle_opened": null,
-  "last_cycle_basis": "jobs.py history: no new-grad SWE in the 2025-07 to 2026-01 window",
-  "jobs_page": "https://mgmresorts.wd5.myworkdayjobs.com/MGMCareers",
-  "jobs_spec": "wd:mgmresorts/wd5/MGMCareers",
-  "evidence": "Workday full board (484) read 2026-11-20: tech roles are Sr/Lead/Director, Identity Governance Engineer and Compliance Automation Engineer (both ask 3+ yrs). Digital Software Engineer Associate (first seen 2026-10-05) still gone, so closed.",
-  "confidence": "medium",
-  "checked": "2026-11-20",
+  "checked": "2026-12-27",
+  "status": "no_program_found",
+  "postings": [],
   "dropped": [],
+  "last_cycle_opened": null,
+  "last_cycle_basis": "no tracker history and no new-grad SWE posting found",
   "excluded_reason": null,
   "no_sponsorship": false,
-  "postings": []
+  "jobs_page": "https://mgmresorts.wd5.myworkdayjobs.com/MGMCareers",
+  "jobs_spec": "wd:mgmresorts/wd5/MGMCareers",
+  "evidence": "2026-12-27 sweep of wd:mgmresorts/wd5/MGMCareers: read all 508. 5 possible software jobs, 0 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "wd:mgmresorts/wd5/MGMCareers is the board its careers page uses"
 }

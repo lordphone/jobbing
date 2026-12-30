@@ -1,16 +1,17 @@
 {
  "company": "TEKsystems (Allegis Group)",
  "tier": 5,
- "checked": "2026-11-20",
+ "checked": "2026-12-27",
+ "status": "unknown",
  "postings": [],
  "dropped": [],
  "last_cycle_opened": null,
  "last_cycle_basis": "no tracker history",
  "excluded_reason": null,
  "no_sponsorship": false,
- "status": "no_program_found",
  "jobs_page": "https://careers-teksystems.icims.com/jobs/search",
  "jobs_spec": null,
- "evidence": "careers-teksystems.icims.com all-jobs list read over HTTP 2026-11-20 (pages 1-6 of 7, 116 distinct titles): only sales, recruiter, operations and intern roles, no software engineering. Keyword searches for software/developer/new grad return no jobs. No entry SWE.",
- "confidence": "medium"
+ "evidence": "teksystems.com internal careers page warns of application issues; its iCIMS board careers-teksystems.icims.com does not resolve (DNS, both resolvers). Board unread; earlier runs found no software roles.",
+ "confidence": "low",
+ "jobs_spec_basis": "teksystems.com/en/careers/internal-careers Corporate links go to this iCIMS board"
 }

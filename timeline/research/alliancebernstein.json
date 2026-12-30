@@ -1,30 +1,22 @@
 {
- "company": "AllianceBernstein",
- "tier": 5,
- "checked": "2026-11-20",
- "status": "open",
- "postings": [
-  {
-   "title": "Software Developer",
-   "url": "https://abglobal.wd1.myworkdayjobs.com/alliancebernsteincareers/job/Nashville-Tennessee/Developer_R0019142-2",
-   "location": "Nashville, TN",
-   "opened": "on or before 2026-06-19",
-   "date_source": "workday startDate",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "browser",
-   "level": "unlabeled",
-   "level_basis": "Qualifications: 'Recent graduates accepted; 2+ years of professional experience is a strong plus'",
-   "no_sponsorship": false
-  }
- ],
- "dropped": [],
- "last_cycle_opened": "2025-09-16",
- "last_cycle_basis": "tracker 'Software Development Associate' Nashville first seen 2025-09-16",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://abglobal.wd1.myworkdayjobs.com/abcampuscareers",
- "jobs_spec": "wd:abglobal/wd1/abcampuscareers",
- "evidence": "Workday campus board (14) read 2026-11-20 via API: interns only. Software Developer Nashville (recent graduates accepted) still returns via detail on main board, counted. Other main-board dev roles need 3+ yrs.",
- "confidence": "medium"
+  "company": "AllianceBernstein",
+  "tier": 5,
+  "checked": "2026-12-27",
+  "status": "closed",
+  "postings": [],
+  "dropped": [
+    {
+      "url": "https://abglobal.wd1.myworkdayjobs.com/alliancebernsteincareers/job/Nashville-Tennessee/Developer_R0019142-2",
+      "reason": "gone: jobs.py detail says CLOSED (Workday canApply false or req taken down)"
+    }
+  ],
+  "last_cycle_opened": "2025-09-16",
+  "last_cycle_basis": "tracker 'Software Development Associate' Nashville first seen 2025-09-16",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://abglobal.wd1.myworkdayjobs.com/abcampuscareers",
+  "jobs_spec": "wd:abglobal/wd1/abcampuscareers",
+  "evidence": "2026-12-27 sweep of wd:abglobal/wd1/abcampuscareers: read all 4; wd:abglobal/wd1/alliancebernsteincareers: read all 92. 1 possible software jobs, 0 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "campus board wd:abglobal/abcampuscareers (5, full) plus main board alliancebernsteincareers (93, full) both read"
 }

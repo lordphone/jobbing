@@ -1,66 +1,17 @@
 {
  "company": "Lockheed Martin",
  "tier": 5,
- "status": "open",
- "postings": [
-  {
-   "title": "Software Engineer - Early Career",
-   "url": "https://lockheedmartin.eightfold.ai/careers/job/996477409431",
-   "location": "Highlands Ranch, CO; Houston, TX",
-   "opened": "2026-10-15",
-   "date_source": "eightfold t_create",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "browser",
-   "level": "new-grad title",
-   "level_basis": null,
-   "no_sponsorship": false
-  },
-  {
-   "title": "Software Engineer - Early Career",
-   "url": "https://lockheedmartin.eightfold.ai/careers/job/996477644034",
-   "location": "Houston, TX; Highlands Ranch, CO",
-   "opened": "2026-10-28",
-   "date_source": "eightfold t_create",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "browser",
-   "level": "new-grad title",
-   "level_basis": null,
-   "no_sponsorship": false
-  },
-  {
-   "title": "Software Engineer - Early Career",
-   "url": "https://lockheedmartin.eightfold.ai/careers/job/996477645104",
-   "location": "Littleton, CO",
-   "opened": "2026-11-16",
-   "date_source": "eightfold board posted date",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "browser",
-   "level": "new-grad title",
-   "level_basis": null,
-   "no_sponsorship": false
-  }
- ],
- "dropped": [
-  {
-   "url": "https://lockheedmartin.eightfold.ai/careers/job/996476200445",
-   "reason": "ruled out: position API clearancePriorToStart 'Interim Secret', finalSecurityClearance 'Secret'"
-  },
-  {
-   "url": "https://lockheedmartin.eightfold.ai/careers/job/996477474296",
-   "reason": "ruled out: 'Must be a US Citizen' and 'Must be able to obtain an maintain a Top Secret security clearance'"
-  }
- ],
+ "checked": "2026-12-27",
+ "status": "excluded",
+ "postings": [],
+ "dropped": [],
  "last_cycle_opened": "2025-11-26",
  "last_cycle_basis": "tracker: 'Early Career: Software Engineer' Owego NY first seen 2025-11-26",
+ "excluded_reason": "clearance",
+ "no_sponsorship": false,
  "jobs_page": "https://lockheedmartin.eightfold.ai/careers",
  "jobs_spec": "eightfold:lockheedmartin.eightfold.ai/lockheedmartin.com",
- "evidence": "2026-11-20 Eightfold board (920) and position API read in browser: Early Career SWE reqs 409431, 644034, 645104 (clearance None, no citizenship text) live. Early Career SWE 474296, 219515, 476875 and Full Stack 875298 say 'Must be a US Citizen'; Associate SWE 200445 needs Secret; E2/E4 roles need clearance or are experienced.",
+ "evidence": "Early-career software reqs opened state 'Must be a US Citizen' plus clearance or carry final clearance fields. Clearance-free exceptions: a junior 'Architect' title and an experienced-professional E2; neither counted.",
  "confidence": "medium",
- "checked": "2026-11-20",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_spec_basis": "saved eightfold board confirmed (920 postings, US)"
+ "jobs_spec_basis": "Eightfold API returned the board (partial: 4000 of 6190 US) today"
 }

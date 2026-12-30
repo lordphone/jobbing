@@ -1,16 +1,31 @@
 {
- "company": "Baker Hughes",
- "tier": 5,
- "status": "no_program_found",
- "jobs_page": "https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes",
- "jobs_spec": "wd:bakerhughes/wd5/BakerHughes",
- "evidence": "Workday board (160 listed) plus cxs searches (software engineer 167, new graduate 19, entry level, data scientist, developer) read 2026-11-20: US new-grad roles are LEAD Field Engineer 2027 and field/mechanical roles; Houston digital roles Senior; Full Stack Developer is India (5+ yrs). No US entry-level SWE.",
- "confidence": "medium",
- "checked": "2026-11-20",
- "postings": [],
- "dropped": [],
- "last_cycle_opened": null,
- "last_cycle_basis": "none found",
- "excluded_reason": null,
- "no_sponsorship": false
+  "company": "Baker Hughes",
+  "tier": 5,
+  "status": "open",
+  "last_cycle_opened": null,
+  "last_cycle_basis": "none found",
+  "jobs_page": "https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes",
+  "jobs_spec": "wd:bakerhughes/wd5/BakerHughes",
+  "evidence": "2026-12-27 sweep of wd:bakerhughes/wd5/BakerHughes: read all 606. 34 possible software jobs, 1 counted.",
+  "confidence": "high",
+  "checked": "2026-12-27",
+  "postings": [
+    {
+      "title": "Embedded Software Engineer",
+      "url": "https://bakerhughes.wd5.myworkdayjobs.com/BakerHughes/job/US-NV-MINDEN-1631-BENTLY-PARKWAY-SOUTH/Embedded-Software-Engineer_R171142",
+      "location": "US-NV-MINDEN-1631 BENTLY PARKWAY SOUTH",
+      "opened": "2026-12-02",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "\"2–5 years of relevant embedded software experience\"; lowest is 2",
+      "no_sponsorship": true
+    }
+  ],
+  "dropped": [],
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_spec_basis": "wd:bakerhughes/wd5/BakerHughes is the board its careers page uses"
 }

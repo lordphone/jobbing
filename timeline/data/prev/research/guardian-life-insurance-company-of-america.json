@@ -1,17 +1,17 @@
 {
   "company": "Guardian Life Insurance Company of America",
   "tier": 5,
-  "checked": "2026-11-17",
+  "checked": "2026-12-23",
+  "status": "no_program_found",
   "postings": [],
   "dropped": [],
   "last_cycle_opened": null,
-  "last_cycle_basis": "no tracker history; none found",
+  "last_cycle_basis": null,
   "excluded_reason": null,
   "no_sponsorship": false,
   "jobs_page": "https://guardianlife.wd5.myworkdayjobs.com/guardian-life-careers",
   "jobs_spec": "wd:guardianlife/wd5/guardian-life-careers",
-  "status": "no_program_found",
-  "evidence": "Workday cxs searches 2026-11-17 (software, developer, engineer, data, graduate, analyst, technology): tech postings are 2027 MBA associates, Senior/Lead/Head/Principal roles, or Digital Workplace Agency Technical Engineer. No entry-level SWE this or last cycle.",
-  "confidence": "medium",
-  "jobs_spec_basis": "saved wd:guardianlife/wd5/guardian-life-careers; jobs.py board gave no response, read via Workday cxs with curl"
+  "evidence": "2026-12-23 sweep of wd:guardianlife/wd5/guardian-life-careers: read all 82. 7 possible software jobs, 0 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "saved board confirmed: wd:guardianlife full read (88)"
 }

@@ -1,31 +1,22 @@
 {
   "company": "Techstra Solutions",
   "tier": 5,
-  "checked": "2026-11-20",
-  "status": "open",
-  "postings": [
+  "checked": "2026-12-27",
+  "status": "closed",
+  "postings": [],
+  "dropped": [
     {
-      "title": "AI Engineer",
       "url": "https://techstrasolutions.applytojob.com/apply/h0W1v7gpzI/AI-Engineer",
-      "location": "Pittsburgh, PA",
-      "opened": "on or before 2026-11-10",
-      "date_source": "tracker first seen",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "browser",
-      "level": "unlabeled",
-      "level_basis": "\"an excellent opportunity for a recent master's graduate\"; no years of experience required",
-      "no_sponsorship": false
+      "reason": "gone: not among the 21 postings on its board"
     }
   ],
-  "dropped": [],
   "last_cycle_opened": null,
   "last_cycle_basis": "none found",
   "excluded_reason": null,
   "no_sponsorship": false,
   "jobs_page": "https://techstrasolutions.applytojob.com",
-  "jobs_spec": null,
-  "evidence": "Board list (23) read 2026-11-20 shows only Senior/Lead roles and no longer lists AI Engineer, but its posting page (Pittsburgh) still loads with full description and apply form: recent master's graduate, no years required. Kept, not a shell.",
-  "confidence": "medium",
-  "jobs_spec_basis": "no API board; read directly"
+  "jobs_spec": "atj:techstrasolutions",
+  "evidence": "2026-12-27 sweep of atj:techstrasolutions: read all 22. 1 possible software jobs, 0 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "applytojob (JazzHR) careers page, no API; read over HTTP"
 }

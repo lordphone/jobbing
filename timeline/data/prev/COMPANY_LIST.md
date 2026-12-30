@@ -1,6 +1,6 @@
 # Company List
 
-2050 companies.
+2221 companies.
 
 A company owned by another company gets its own entry if it hires under its own name, like Tinder, Slack, Twitch, X, or Hulu. Only merge entries that are the same company listed twice.
 
@@ -8,7 +8,7 @@ Tiers rank how much a new-grad offer is worth having: how hard it is to get, how
 
 1. **Dream:** the hardest offers to get. Frontier AI labs, the top quant firms, and the most selective big tech companies.
 2. **Elite:** the rest of big tech, top AI startups and unicorns, top-tier quant, SpaceX/Anduril/Waymo/Palantir.
-3. **Strong:** well-known companies with strong engineering and good pay, hot startups, and solid quant shops. Tiers 1–3 are the top-tier search.
+3. **Strong:** well-known companies with strong engineering and good pay, hot startups, and solid quant shops.
 4. **Solid:** real tech companies and good tech teams at well-known names, with less selectivity or prestige.
 5. **Fallback:** banks, consulting, traditional companies, legacy enterprise, and hardware vendors where software is not the main product.
 
@@ -132,7 +132,7 @@ Tiers rank how much a new-grad offer is worth having: how hard it is to get, how
 
 - Valve
 
-## 3. Strong (207)
+## 3. Strong (210)
 
 ### FAANG+ / Big Tech
 
@@ -184,6 +184,9 @@ Tiers rank how much a new-grad offer is worth having: how hard it is to get, how
 - Scale AI
 - Character.AI
 - fal
+- Parallel Web Systems
+- CodeRabbit
+- Inferact
 
 ### Late-stage / unicorns
 
@@ -368,7 +371,7 @@ Tiers rank how much a new-grad offer is worth having: how hard it is to get, how
 - Rockstar Games
 - Pixar Animation Studios
 
-## 4. Solid (661)
+## 4. Solid (708)
 
 ### FAANG+ / Big Tech
 
@@ -464,6 +467,25 @@ Tiers rank how much a new-grad offer is worth having: how hard it is to get, how
 - Composio
 - Viggle AI
 - H2O.ai
+- Pathos
+- Kobalt Labs
+- Vals AI
+- NTT DATA AIVista
+- Ollama
+- Polished Snow
+- Embedding VC
+- Parasail
+- Zaimler
+- Ema
+- Impiricus
+- Parambil
+- Baba
+- Horizon Intelligence Labs
+- Monogram
+- Orbital
+- Senseye
+- Actively AI
+- Cognitiv
 
 ### Late-stage / unicorns
 
@@ -677,6 +699,11 @@ Tiers rank how much a new-grad offer is worth having: how hard it is to get, how
 - DriveWealth
 - Nium
 - Opto Investments
+- Vestwell
+- Gauntlet Networks
+- TXSE (Texas Stock Exchange)
+- Hedge (Hedge Specialty)
+- tastytrade
 
 ### Enterprise software & security
 
@@ -786,7 +813,7 @@ Tiers rank how much a new-grad offer is worth having: how hard it is to get, how
 - iManage
 - FloQast
 - DataVisor
-- Dagster Labs
+- Prefect (formerly Dagster Labs)
 - Lumos
 - Maybern
 - FourKites
@@ -803,6 +830,17 @@ Tiers rank how much a new-grad offer is worth having: how hard it is to get, how
 - Alation
 - Qumulo
 - Cylake
+- Secureframe
+- Mural
+- Flexcompute
+- Trunk Tools
+- Feathery
+- Artera
+- Bluesight
+- FullStory
+- Relativity
+- WhiteMatter
+- Mendix
 
 ### Chips, hardware & infrastructure
 
@@ -851,6 +889,8 @@ Tiers rank how much a new-grad offer is worth having: how hard it is to get, how
 - Diligent Robotics
 - Lumafield
 - Nexthop.ai
+- Fab2
+- Monarch Quantum
 
 ### Auto, aerospace & defense
 
@@ -895,6 +935,12 @@ Tiers rank how much a new-grad offer is worth having: how hard it is to get, how
 - Radiant
 - Northwood Space
 - Rendezvous Robotics
+- Scout AI
+- Isembard
+- Coco Robotics
+- Rivet Industries
+- Noble Machines
+- Cyngn
 
 ### Consumer, media, gaming & retail tech
 
@@ -1039,6 +1085,9 @@ Tiers rank how much a new-grad offer is worth having: how hard it is to get, how
 - Fetch
 - Slice
 - Demiurge Studios
+- Empowerly
+- Triumph Labs
+- Disco
 
 ### Traditional companies with large tech orgs
 
@@ -1060,8 +1109,9 @@ Tiers rank how much a new-grad offer is worth having: how hard it is to get, how
 - Fermi National Accelerator Laboratory (Fermilab)
 - Brookhaven National Laboratory
 - National Laboratory of the Rockies (formerly NREL)
+- Kairos Power
 
-## 5. Fallback (1099)
+## 5. Fallback (1220)
 
 ### AI labs & AI-first
 
@@ -1072,6 +1122,10 @@ Tiers rank how much a new-grad offer is worth having: how hard it is to get, how
 - Teserac
 - Avathon
 - Corgi
+- neurohire.ai
+- Keplar
+- RoadRunner
+- WebAI
 
 ### Late-stage / unicorns
 
@@ -1249,6 +1303,19 @@ Tiers rank how much a new-grad offer is worth having: how hard it is to get, how
 - Old Republic Title
 - Brown & Brown Insurance
 - Built Technologies
+- Supernova Technology
+- Further
+- MSU Federal Credit Union
+- CPI Card Group
+- Star Mountain Capital
+- Merchants Insurance Group
+- K1 Investment Management
+- Bertram Capital Management
+- Investure
+- Deluxe
+- Broadview Federal Credit Union
+- NationsBenefits
+- GreatAmerica Financial Services
 
 ### Enterprise software & security
 
@@ -1417,6 +1484,25 @@ Tiers rank how much a new-grad offer is worth having: how hard it is to get, how
 - ZettaSquared
 - Comscore
 - Datacor
+- Digital.ai
+- RainFocus
+- Journal Technologies
+- Takt
+- Miraterra
+- Minitab
+- USAN
+- Quantiq
+- Starbridge
+- Serko
+- Encore
+- NetScout
+- Litera
+- Smarter Agent
+- Evio
+- Gravitate
+- Rocscience
+- Intelliguard
+- Third Wave Systems
 
 ### Chips, hardware & infrastructure
 
@@ -1523,6 +1609,16 @@ Tiers rank how much a new-grad offer is worth having: how hard it is to get, how
 - Aerotech
 - Integrated Biosciences
 - InterDigital
+- Bitdeer
+- Forge Nano
+- DEKA
+- AlphaOne Robotics
+- Compunetix
+- Ayo Semiconductor
+- Nextpower
+- Pendar Technologies
+- Biointellisense
+- Hottinger Brüel & Kjaer
 
 ### Auto, aerospace & defense
 
@@ -1582,6 +1678,15 @@ Tiers rank how much a new-grad offer is worth having: how hard it is to get, how
 - Gentex
 - Stellar Science
 - Innovative Defense Technologies
+- Applied Research Associates
+- Williams International
+- Performance Software
+- METECS
+- Intuitive Research and Technology Corporation
+- ATA Engineering
+- World View (World View Enterprises)
+- Orbis Operations
+- PlanetiQ
 
 ### Consumer, media, gaming & retail tech
 
@@ -1774,6 +1879,17 @@ Tiers rank how much a new-grad offer is worth having: how hard it is to get, how
 - Bask Health
 - Pure
 - Foundation Health
+- Kira Learning
+- edmentum
+- BodySpec
+- Bags
+- Sorenson
+- Constructive Dialogue Institute
+- Appodeal
+- Madhive
+- Miami HEAT
+- OUTFRONT Media
+- Zendrop
 
 ### Consulting & IT services
 
@@ -1878,6 +1994,26 @@ Tiers rank how much a new-grad offer is worth having: how hard it is to get, how
 - Zensar
 - The Brattle Group
 - Hardin Design
+- Milliman
+- MetaPhase
+- ActioNet
+- DMC Engineering
+- SZNS Solutions
+- Myriad360
+- Perr&Knight
+- WonderBotz
+- Eide Bailly
+- Sparksoft
+- Udig
+- Resultant
+- Harbor
+- Marcus Thomas
+- Ryan
+- eClerx
+- TOGA Technology
+- Sigla
+- Nebo
+- Elliott Davis
 
 ### Traditional companies with large tech orgs
 
@@ -1978,6 +2114,7 @@ Tiers rank how much a new-grad offer is worth having: how hard it is to get, how
 - Baxter International
 - Dexcom
 - Insulet
+- MiniMed
 - Edwards Lifesciences
 - Philips (Royal Philips)
 - Hologic
@@ -2191,3 +2328,37 @@ Tiers rank how much a new-grad offer is worth having: how hard it is to get, how
 - McMaster-Carr
 - Prime Controls
 - 84 Lumber
+- Laborie Medical Technologies
+- Zepto Life Technology
+- Empower Pharmacy
+- Rise Internet
+- Acuity Insurance
+- Vertex Service Partners
+- TransCore
+- Calyx Containers
+- Meyer Distributing
+- Zotec Partners
+- CHEP
+- Blue Cross Blue Shield of Massachusetts
+- Oceaneering
+- Clean Harbors
+- Daikin Comfort
+- Specialized
+- KSB
+- Promega
+- Stuller
+- Oxbridge Health
+- Mead & Hunt
+- Simpson Strong-Tie
+- FedEx Freight
+- Bruno Independent Living Aids
+- NetJets
+- CoorsTek
+- Republic Services
+- Trafigura
+- Little Caesars
+- Nabors
+- Vermeer
+- Diesel Laptops
+- Gorbel
+- New Jersey Resources

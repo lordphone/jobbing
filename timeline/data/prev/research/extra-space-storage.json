@@ -1,22 +1,31 @@
 {
   "company": "Extra Space Storage",
   "tier": 5,
-  "status": "closed",
-  "postings": [],
-  "last_cycle_opened": "2025-09-07",
-  "last_cycle_basis": "tracker first seen 2025-09-07 (Associate Software Engineer, Salt Lake City)",
-  "jobs_page": "https://careers.extraspace.com/search-jobs",
-  "jobs_spec": "wd:extraspace/wd5/ESS_External",
-  "jobs_spec_basis": "careers.extraspace.com job API applyUrls go to extraspace.wd5 ESS_External",
-  "evidence": "2026-11-17 Workday API searches (software, engineer, developer, associate, graduate): only Sr. Software Engineer and Software Engineer Internal Applications (3+ yrs). Associate Software Engineer R-82836 still gone (job API refused, absent from list).",
-  "confidence": "high",
-  "checked": "2026-11-17",
-  "dropped": [
+  "checked": "2026-12-23",
+  "status": "open",
+  "postings": [
     {
-      "url": "https://extraspace.wd5.myworkdayjobs.com/ESS_External/job/Salt-Lake-City-UT-United-States/Associate-Software-Engineer_R-82836",
-      "reason": "gone: Workday API returns permission denied (req taken down) and board omits it"
+      "title": "Security Engineer",
+      "url": "https://extraspace.wd5.myworkdayjobs.com/ESS_External/job/Salt-Lake-City-UT-United-States/Security-Engineer_R-82115",
+      "location": "Salt Lake City, UT, United States",
+      "opened": "2026-10-02",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "\"2-4 Years of experience in Software Development, IT Systems Administration and/or Cyber Security\"",
+      "no_sponsorship": true
     }
   ],
+  "dropped": [],
+  "last_cycle_opened": "2025-09-07",
+  "last_cycle_basis": "tracker first seen 2025-09-07 (Associate Software Engineer, Salt Lake City)",
   "excluded_reason": null,
-  "no_sponsorship": false
+  "no_sponsorship": false,
+  "jobs_page": "https://careers.extraspace.com/search-jobs",
+  "jobs_spec": "wd:extraspace/wd5/ESS_External",
+  "evidence": "2026-12-23 sweep of wd:extraspace/wd5/ESS_External: read all 369. 2 possible software jobs, 1 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "wd:extraspace/wd5/ESS_External is the board its careers page uses"
 }

@@ -1,16 +1,31 @@
 {
- "company": "Pathward",
- "tier": 5,
- "checked": "2026-11-20",
- "status": "no_program_found",
- "postings": [],
- "dropped": [],
- "last_cycle_opened": "2024-07-31",
- "last_cycle_basis": "tracker first seen 2024-07-31 (2 cycles ago); nothing found for last cycle",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://job-boards.greenhouse.io/pathward",
- "jobs_spec": "gh:pathward",
- "evidence": "gh:pathward full board (40) read 2026-11-20: AI Engineer Senior and AI Forward Deployed Engineer Senior are senior; rest analyst, director, operations. No entry SWE; last new-grad posting opened 2024-07.",
- "confidence": "high"
+  "company": "Pathward",
+  "tier": 5,
+  "checked": "2026-12-27",
+  "status": "open",
+  "postings": [
+    {
+      "title": "Software Engineer I (Req 1330)",
+      "url": "https://job-boards.greenhouse.io/pathward/jobs/6275418004",
+      "location": "Remote",
+      "opened": "2026-12-08",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "new-grad title",
+      "level_basis": null,
+      "no_sponsorship": false
+    }
+  ],
+  "dropped": [],
+  "last_cycle_opened": "2024-07-31",
+  "last_cycle_basis": "tracker first seen 2024-07-31 (Software Engineer I); nothing in 2025-07 to 2026-01 cycle",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://job-boards.greenhouse.io/pathward",
+  "jobs_spec": "gh:pathward",
+  "evidence": "2026-12-27 sweep of gh:pathward: read all 27. 3 possible software jobs, 1 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "gh:pathward is the board its careers page uses"
 }

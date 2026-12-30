@@ -1,16 +1,31 @@
 {
- "company": "Etsy",
- "tier": 4,
- "checked": "2026-11-17",
- "status": "closed",
- "postings": [],
- "dropped": [],
- "last_cycle_opened": "2025-12-01",
- "last_cycle_basis": "tracker first seen 2025-12-01",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://etsy.wd5.myworkdayjobs.com/Etsy_Careers",
- "jobs_spec": "wd:etsy/wd5/Etsy_Careers",
- "evidence": "Workday board (69) read 2026-11-17 via CXS. Software Engineer I Marketplace Makers (JR6037-1, seen 2026-10-20) now returns permission denied (taken down), so closed. Other engineering roles are Senior, Staff, II or mid-level ML.",
- "confidence": "high"
+  "company": "Etsy",
+  "tier": 4,
+  "status": "open",
+  "postings": [
+    {
+      "title": "Site Reliability Engineer II",
+      "url": "https://etsy.wd5.myworkdayjobs.com/Etsy_Careers/job/Brooklyn-New-York/Site-Reliability-Engineer-II_JR6069-1",
+      "location": "Brooklyn, New York",
+      "opened": "2026-10-29",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "\"2–4 years of software engineering experience\"",
+      "no_sponsorship": false
+    }
+  ],
+  "dropped": [],
+  "last_cycle_opened": "2025-12-02",
+  "last_cycle_basis": "tracker history: Software Engineer 1 - Machine Learning, Brooklyn, first seen 2025-12-02",
+  "jobs_page": "https://etsy.wd5.myworkdayjobs.com/Etsy_Careers",
+  "jobs_spec": "wd:etsy/wd5/Etsy_Careers",
+  "evidence": "2026-12-23 sweep of wd:etsy/wd5/Etsy_Careers: read all 51. 2 possible software jobs, 1 counted.",
+  "confidence": "high",
+  "checked": "2026-12-23",
+  "no_sponsorship": false,
+  "excluded_reason": null,
+  "jobs_spec_basis": "wd:etsy/wd5/Etsy_Careers is the board its careers page uses"
 }

@@ -1,7 +1,7 @@
 {
  "company": "AOL",
  "tier": 5,
- "checked": "2026-11-20",
+ "checked": "2026-12-27",
  "status": "no_program_found",
  "postings": [],
  "dropped": [],
@@ -11,6 +11,7 @@
  "no_sponsorship": false,
  "jobs_page": "https://jobs.bendingspoons.com/",
  "jobs_spec": null,
- "evidence": "aol.com/careers is a news page with no job list or job board link (rechecked 2026-11-20). Parent Bending Spoons board jobs.bendingspoons.com lists Graduate software engineer, US, but nothing on it names AOL, so not counted as an AOL role (listing is JavaScript-rendered, not re-read in browser today). Retry if AOL roles appear.",
- "confidence": "medium"
+ "evidence": "aol.com/careers is a news feed and links no job board. Parent Bending Spoons page lists a Graduate software engineer role but never mentions AOL, so it stays group-level and uncounted.",
+ "confidence": "medium",
+ "jobs_spec_basis": "no API; AOL has no board of its own, parent Bending Spoons page"
 }

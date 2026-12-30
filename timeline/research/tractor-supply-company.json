@@ -1,16 +1,17 @@
 {
   "company": "Tractor Supply Company",
   "tier": 5,
-  "checked": "2026-11-20",
   "status": "not_yet",
+  "last_cycle_opened": null,
+  "last_cycle_basis": "none found",
+  "jobs_page": "https://www.tractorsupply.careers/",
+  "jobs_spec": "sf:www.tractorsupply.careers",
+  "jobs_spec_basis": "careers site is a Phenom-style page with no API in jobs.py; sitemap read instead",
+  "evidence": "2026-12-27 sweep of sf:www.tractorsupply.careers: searched only: 1641 found with 10 searches; the board has 6906. 1 possible software jobs, 0 counted.",
+  "confidence": "medium",
+  "checked": "2026-12-27",
   "postings": [],
   "dropped": [],
-  "last_cycle_opened": null,
-  "last_cycle_basis": "no dated first-party posting found; a third-party Handshake listing 'IT Rotational Development Program (Aug start)' is undated",
-  "excluded_reason": null,
   "no_sponsorship": false,
-  "jobs_page": "https://www.tractorsupply.careers/",
-  "jobs_spec": null,
-  "evidence": "Careers page Early Career lists a Brentwood TN IT rotational trainee program, but the 2026-11-20 sitemap (6853 postings) shows no such posting live; only Summer 2027 interns. Developer, IT Mobile Apps asks 2-5 yrs; other IT developer roles are Sr, Lead or Architect: not counted.",
-  "confidence": "medium"
+  "excluded_reason": null
 }

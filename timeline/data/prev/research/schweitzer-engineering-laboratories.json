@@ -1,21 +1,31 @@
 {
- "company": "Schweitzer Engineering Laboratories",
- "tier": 5,
- "checked": "2026-11-17",
- "status": "closed",
- "postings": [],
- "dropped": [
-  {
-   "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Associate-Software-Engineer_2026-23435",
-   "reason": "gone: Workday job API 403 permission denied (S22, taken down), absent from full board"
-  }
- ],
- "last_cycle_opened": null,
- "last_cycle_basis": "no tracker history for SEL software roles; tracker history shows Associate Software Engineer postings Apr-Jul 2026 (all closed)",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://selinc.wd1.myworkdayjobs.com/SEL",
- "jobs_spec": "wd:selinc/wd1/SEL",
- "evidence": "Workday full board (306) read 2026-11-17. Associate Software Engineer (Pullman, 2026-23435) stays taken down. Software Engineering Technician is a technician role; Associate Integration & Automation and Rotation Program are power-systems/hardware. Firmware roles are firmware/hardware or Lead; software intern only.",
- "confidence": "medium"
+  "checked": "2026-12-23",
+  "postings": [
+    {
+      "title": "Software Engineer - C++/C#/Linux/Security",
+      "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Idaho---Boise/Software-Engineer---C---C--Linux-Security_2026-23998",
+      "location": "Idaho - Boise",
+      "opened": "2026-12-16",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "B.S. and knowledge only required; \"4-5 years\" preferred; \"more or less experience\" reviewed",
+      "no_sponsorship": false
+    }
+  ],
+  "dropped": [],
+  "last_cycle_opened": null,
+  "last_cycle_basis": "tracker history shows Associate Software Engineer postings Apr-Jul 2026 (all closed)",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "company": "Schweitzer Engineering Laboratories",
+  "tier": 5,
+  "status": "open",
+  "jobs_page": "https://selinc.wd1.myworkdayjobs.com/SEL",
+  "jobs_spec": "wd:selinc/wd1/SEL",
+  "evidence": "2026-12-23 sweep of wd:selinc/wd1/SEL: read all 313. 29 possible software jobs, 1 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "wd:selinc/wd1/SEL is the board its careers page uses"
 }

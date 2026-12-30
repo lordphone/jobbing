@@ -1,25 +1,17 @@
 {
-  "checked": "2026-11-20",
-  "postings": [],
-  "dropped": [
-    {
-      "url": "https://wk.wd3.myworkdayjobs.com/External/job/USA---Waltham-MA/Product-Software-Engineer_R0061394",
-      "reason": "gone: jobs.py detail says CLOSED (Workday canApply=false), not in board list"
-    },
-    {
-      "url": "https://wk.wd3.myworkdayjobs.com/External/job/USA---Waltham-MA/Enterprise-Software-Engineer_R0061393",
-      "reason": "gone: jobs.py detail says CLOSED (Workday canApply=false), not in board list"
-    }
-  ],
-  "last_cycle_opened": "2025-11-26",
-  "last_cycle_basis": "jobs.py history: Associate Product Software Engineer, Waltham MA first seen 2025-11-26",
-  "excluded_reason": null,
-  "no_sponsorship": false,
-  "jobs_spec": "wd:wk/wd3/External",
   "company": "Wolters Kluwer",
   "tier": 5,
   "status": "closed",
+  "dropped": [],
+  "last_cycle_opened": "2025-11-26",
+  "last_cycle_basis": "jobs.py history: Associate Product Software Engineer, Waltham MA first seen 2025-11-26",
   "jobs_page": "https://wk.wd3.myworkdayjobs.com/External",
-  "evidence": "Workday board (474, full) read 2026-11-20. The two Waltham entry-level engineer reqs opened 2026-11-12 (R0061394, R0061393) are now CLOSED and off the board. Remaining US engineering roles are Lead, Senior, Manager, or are in India and Europe.",
-  "confidence": "medium"
+  "jobs_spec": "wd:wk/wd3/External",
+  "evidence": "2026-12-27 sweep of wd:wk/wd3/External: read all 462. 15 possible software jobs, 0 counted.",
+  "confidence": "high",
+  "checked": "2026-12-27",
+  "postings": [],
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_spec_basis": "saved board confirmed; Workday wk External read via API"
 }

@@ -1,16 +1,31 @@
 {
- "company": "Upstart",
- "tier": 4,
- "checked": "2026-11-17",
- "status": "no_program_found",
- "postings": [],
- "dropped": [],
- "last_cycle_opened": null,
- "last_cycle_basis": "tracker history shows only a Machine Learning Engineer (2025-10-30), not entry-level",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://job-boards.greenhouse.io/upstart",
- "jobs_spec": "gh:upstart",
- "evidence": "Greenhouse full board (76) read 2026-11-17: four US remote Software Engineer postings; bodies fetched via API ask 3 years (Distribution Platform, Lifecycle) and 4+ years (Unsecured Installments, Upstart Bank). No new-grad SWE.",
- "confidence": "high"
+  "company": "Upstart",
+  "tier": 4,
+  "checked": "2026-12-23",
+  "status": "open",
+  "postings": [
+    {
+      "title": "Applied Scientist",
+      "url": "https://careers.upstart.com/jobs?gh_jid=8360595",
+      "location": "United States | Remote",
+      "opened": "2026-11-11",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "\"0-2 years of experience in machine learning\"",
+      "no_sponsorship": false
+    }
+  ],
+  "dropped": [],
+  "last_cycle_opened": null,
+  "last_cycle_basis": "tracker first seen 2025-10-30 but no new-grad SWE title confirmed",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://job-boards.greenhouse.io/upstart",
+  "jobs_spec": "gh:upstart",
+  "evidence": "2026-12-23 sweep of gh:upstart: read all 55. 6 possible software jobs, 1 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "saved board; careers.upstart.com links carry Greenhouse gh_jid"
 }

@@ -4,16 +4,29 @@
  "status": "open",
  "postings": [
   {
-   "title": "engineer I - ST - Partner Technology (Front-End iOS)",
-   "url": "https://starbucks.eightfold.ai/careers/job/481081685995",
-   "location": "Nashville, TN",
-   "opened": "2026-11-03",
+   "title": "full stack engineer I, Data & AI Experience Engineering (Seattle, WA)",
+   "url": "https://starbucks.eightfold.ai/careers/job/481082499488",
+   "location": "Seattle, WA",
+   "opened": "2026-12-23",
+   "deadline": "2027-02-06",
+   "level": "new-grad title",
+   "level_basis": null,
    "date_source": "page text",
-   "deadline": "2026-12-03",
    "grad_window": null,
    "live_verified": "browser",
+   "no_sponsorship": false
+  },
+  {
+   "title": "IoT engineer II - ST, Seattle, WA",
+   "url": "https://starbucks.eightfold.ai/careers/job/481082135844",
+   "location": "Seattle, WA",
+   "opened": "2026-11-30",
+   "deadline": "2026-12-31",
    "level": "unlabeled",
-   "level_basis": "Engineer I title; \"0-2+ years of professional software-development experience\"; Individual Contributor",
+   "level_basis": "level II stating \"At least 2 years of professional experience\"",
+   "date_source": "page text",
+   "grad_window": null,
+   "live_verified": "browser",
    "no_sponsorship": false
   }
  ],
@@ -22,10 +35,10 @@
  "last_cycle_basis": "no tracker history found in Jul 2025-Jan 2026 window",
  "jobs_page": "https://starbucks.eightfold.ai",
  "jobs_spec": "eightfold:starbucks.eightfold.ai/starbucks.com",
- "jobs_spec_basis": "eightfold board returns inconsistent counts (1260, 240, none) and omits engineer roles; pcsx search API read in browser instead",
- "evidence": "pcsx search API run from the careers page 2026-11-17 (engineer I, software engineer, developer): engineer I iOS Partner Technology (Nashville, posted 2026-11-03, expires 2026-12-03, 0-2+ yrs) still listed. Other engineering roles are II, Sr, Lead or Principal. Eightfold board list omits engineer roles. Earlier dropped posting was already gone.",
- "confidence": "medium",
- "checked": "2026-11-17",
+ "evidence": "Dec 23: browser-read Eightfold engineer/developer lists; full stack engineer I (new) and IoT engineer II (2 years) are live with Apply. Other engineer II roles ask 3+ years or none stated; data engineer II skipped.",
+ "confidence": "high",
+ "checked": "2026-12-23",
  "excluded_reason": null,
- "no_sponsorship": false
+ "no_sponsorship": false,
+ "jobs_spec_basis": "saved eightfold board confirmed with jobs.py board"
 }

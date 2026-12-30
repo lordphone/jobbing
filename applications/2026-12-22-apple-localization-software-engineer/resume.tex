@@ -1,0 +1,54 @@
+% Apple — Localization Software Engineer — Role Number 200698326
+\documentclass[11pt, letterpaper]{article}
+\input{../../shared/preamble}
+
+\begin{document}
+
+\header{Mountain View, CA}
+
+\section{Education}
+\edu{Carnegie Mellon University}{M.S.\ in Software Engineering \ $|$ \ GPA: 4.0 / 4.0}{Expected May 2027}{}
+Selected Coursework: Large Language Model Systems, Foundations of Software Engineering, Software Refactoring\\[1pt]
+\edu{University of Wisconsin--Madison}{B.S.\ in Computer Science \& B.S.\ in Computer Engineering \ $|$ \ GPA: 3.72 / 4.0}{May 2024}{}
+Selected Coursework: Mobile Computing Laboratory, Large Language Models in Practice, Software Engineering
+
+\section{Work Experience}
+\role{NewsBreak}{iOS Engineer Intern}{May -- August 2026}{Mountain View, CA}
+\begin{itemize}
+  \item Shipped \href{https://apps.apple.com/app/id6762649287}{SportsBreak}, a SwiftUI app with 233 views, to the App Store about 20 days into the internship as the primary iOS engineer; it grew to $\sim$6{,}000 installs and 1{,}119 peak daily active users.
+  \item Created server-driven UI over 27 widget types, so new catalog screens ship without an App Store release and an unknown type is dropped instead of failing the page.
+  \item Launched a personalized LLM morning digest that reached 5{,}026 users ($\sim$81\% of the base), and an LLM search API whose name matching got 20/20 logged queries right that used to return nothing.
+  \item Debugged Live Activities that never started remotely: iOS silently dropped the push when it had no alert text, while Apple's push service still reported success; added a check on the sender.
+  \item Built the Python FastAPI and MongoDB backend from its first commit to 89 REST endpoints, with $\sim$1{,}450 offline tests, linting, and type checks gating every merge in GitHub Actions.
+  \item Started the team's Jira backlog unprompted, wrote 34 API specs, onboarded the second engineer, and worked with the legal team on App Store trademark rejections and on holding back live chat until the team had the tools to monitor it.
+\end{itemize}
+
+\role{Haddee Education}{Engineering Lead}{June -- September 2025}{San Diego, CA}
+\begin{itemize}
+  \item Led an 8-intern team through Agile sprints to ship a React, Next.js, FastAPI, and Supabase MVP on GCP App Engine; designed schemas and REST APIs for LangChain resume parsing and AI job matching.
+  \item Broke down user stories, led PR reviews, and mentored interns on Git workflows, testing protocols, and scalable code practices.
+\end{itemize}
+
+\role{ZenAI --- MiraclePlus (Formerly YC China) F23}{Full Stack Developer}{September -- December 2023}{Beijing, China}
+\begin{itemize}
+  \item Developed a VC-backed startup's LLM mock-interview web app from 0$\to$1 as the sole engineer in React, Next.js, Supabase, and PostgreSQL; owned authentication, session state, and database interactions.
+  \item Iterated AI scoring and UI from user testing, worked with recruiters so scoring matched real hiring, and demoed the product until three 200--500-person companies signed contracts.
+\end{itemize}
+
+\section{Projects \& Research}
+\begin{itemize}
+  \item \textbf{\href{https://github.com/lordphone/jobbing}{jobbing}:} Automated my job search with Claude Code skills and Python scripts: Sonnet sub-agents track new-grad hiring at $\sim$1{,}900 companies, and a validator sends failed research back for a rerun.
+  \item \textbf{Control \& Learning Group} (CMU, Feb -- June 2026): Mapped natural-language instructions to formal safety specifications with multi-turn LLMs, and built Bayesian estimators for real-time road friction.
+  \item \textbf{my-av:} Trained a PyTorch CNN-GRU that predicts steering angle and speed from 1-second video clips, with a data pipeline over 33 hours of Comma2k19 driving footage and training on GCP Vertex AI.
+\end{itemize}
+
+\section{Skills}
+\begin{tabularx}{\textwidth}{@{}l @{\hspace{7pt}} >{\raggedright\arraybackslash}X@{}}
+  \textbf{Programming} & Swift, Python, Bash, Java, TypeScript, JavaScript, C, Go, SQL, HTML, CSS \\[1pt]
+  \textbf{Apple Platforms} & SwiftUI, ActivityKit, WidgetKit, APNs, Xcode, Swift Package Manager, App Store Connect, Firebase, Amplitude, Server-Driven UI \\[1pt]
+  \textbf{AI \& Tools} & LLM Agents, RAG, MCP, LangChain, Claude Code, Linux, Git, Jira, GitHub Actions, pytest, FastAPI, MongoDB \\[1pt]
+  \textbf{Spoken Languages} & English, Mandarin (fluent) \\[1pt]
+  \textbf{Certifications} & AWS Certified Solutions Architect -- Associate, AWS Certified Cloud Practitioner \\
+\end{tabularx}
+
+\end{document}

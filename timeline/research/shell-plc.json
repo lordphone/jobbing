@@ -1,32 +1,22 @@
 {
- "postings": [
-  {
-   "title": "Shell Graduate Program 2027 - United States",
-   "url": "https://shell.wd3.myworkdayjobs.com/ShellCareers/job/Texas---Houston---Woodcreek/Shell-Graduate-Program-2027---United-States_R205157-1",
-   "location": "Houston, TX; Midland, TX; San Diego, CA; Norco, LA; New Orleans, LA; Deer Park, TX; Geismar, LA; Monaca, PA; Sewaren, NJ; Galena Park, TX",
-   "opened": "2026-10-01",
-   "date_source": "page text",
-   "deadline": "2027-02-01",
-   "grad_window": "graduated before start; start Feb or Aug 2027",
-   "live_verified": "api",
-   "level": "new-grad title",
-   "level_basis": "Shell Graduate Programme 2027; covers Information Digital Technologies function",
-   "no_sponsorship": true
-  }
- ],
- "dropped": [],
- "last_cycle_opened": null,
- "last_cycle_basis": "tracker shows on or before 2026-06-13 only; not a software role",
- "excluded_reason": null,
- "no_sponsorship": true,
- "checked": "2026-11-20",
- "company": "Shell plc (Shell USA)",
- "tier": 5,
- "status": "open",
- "jobs_page": "https://shell.wd3.myworkdayjobs.com/ShellCareers",
- "jobs_spec": "wd:shell/wd3/ShellCareers",
- "jobs_spec_basis": "jobs.py board failed here; queried Workday cxs API directly and it answered",
- "evidence": "wd:shell full board (135) read 2026-11-20: Shell Graduate Program 2027 - United States still live (ends 2027-02-01, Houston/Norco/Midland/New Orleans/San Diego, covers IT/digital function). DTA Software Engineer asks 3-6 yrs. Kept as counted.",
- "confidence": "medium",
- "deadline": "2027-02-01"
+  "company": "Shell plc (Shell USA)",
+  "tier": 5,
+  "checked": "2026-12-27",
+  "status": "closed",
+  "postings": [],
+  "dropped": [
+    {
+      "url": "https://shell.wd3.myworkdayjobs.com/ShellCareers/job/Texas---Houston---Woodcreek/Shell-Graduate-Program-2027---United-States_R205157-1",
+      "reason": "ruled out: needs US citizenship or a clearance: \"ular U.S. positions must be a U.S. citizen or national, an alien admitted as perma\""
+    }
+  ],
+  "last_cycle_opened": null,
+  "last_cycle_basis": "tracker shows on or before 2026-06-13 only; not a software role",
+  "excluded_reason": null,
+  "no_sponsorship": true,
+  "jobs_page": "https://shell.wd3.myworkdayjobs.com/ShellCareers",
+  "jobs_spec": "wd:shell/wd3/ShellCareers",
+  "evidence": "2026-12-27 sweep of wd:shell/wd3/ShellCareers: read all 123. 16 possible software jobs, 0 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "board answered in full (134) on 2026-12-18; careers Apply links go to this tenant"
 }

@@ -1,43 +1,17 @@
 {
- "postings": [
-  {
-   "title": "Associate Software Engineer, Early Career",
-   "url": "https://careers.viasat.com/jobs/7077",
-   "location": "Carlsbad, CA",
-   "opened": "2026-11-19",
-   "date_source": "viasat jibe api posted_date",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "new-grad title",
-   "level_basis": "Early Career, Associate title; 'intended for someone with 0-3 years'; bachelor's completion; requires valid work permit, no clearance or citizenship line",
-   "no_sponsorship": false
-  },
-  {
-   "title": "Software Engineer (ViaControl, Python)",
-   "url": "https://careers.viasat.com/jobs/6907",
-   "location": "Duluth, GA",
-   "opened": "2026-09-24",
-   "date_source": "viasat jibe api posted_date",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "unlabeled",
-   "level_basis": "requires 2+ yrs Python, degree 'or currently pursuing'; no senior duties, no clearance line; $117,000 base start",
-   "no_sponsorship": false
-  }
- ],
+ "company": "Viasat",
+ "tier": 5,
+ "checked": "2026-12-27",
+ "status": "unknown",
+ "postings": [],
  "dropped": [],
  "last_cycle_opened": "2025-06-07",
  "last_cycle_basis": "tracker first seen 2025-06-07",
  "excluded_reason": null,
  "no_sponsorship": false,
- "jobs_spec": null,
- "confidence": "medium",
- "checked": "2026-11-20",
- "company": "Viasat",
- "tier": 5,
- "status": "open",
  "jobs_page": "https://careers.viasat.com/jobs",
- "evidence": "Jibe API (265) read 2026-11-20. New Associate Software Engineer, Early Career 7077 (Carlsbad, posted 2026-11-19, 0-3 yrs, no clearance line) added. 6907 Duluth still listed. Early Career Embedded 6722/6723 need citizenship and Secret clearance."
+ "jobs_spec": null,
+ "evidence": "careers.viasat.com timed out today (curl, its /api/jobs, browser twice), so board unread; earlier closed finding (Associate Software Engineer 7077 gone, 2026-12-07 read) not re-checked.",
+ "confidence": "low",
+ "jobs_spec_basis": "careers.viasat.com is a Jibe site; API /api/jobs read directly on 2026-12-07"
 }

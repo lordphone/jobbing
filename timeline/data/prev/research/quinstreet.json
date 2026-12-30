@@ -1,30 +1,22 @@
 {
- "company": "QuinStreet",
- "tier": 5,
- "status": "open",
- "postings": [
-  {
-   "title": "Algorithms Engineer",
-   "url": "https://www.quinstreet.com/careers/?gh_jid=8093165",
-   "location": "Foster City, CA",
-   "opened": "2026-07-28",
-   "date_source": "greenhouse first_published",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "unlabeled",
-   "level_basis": "Requires 'a Bachelor's degree in Computer Science or a related field plus 2 years of experience'; works 'as directed by manager'; must have authority to work permanently in the U.S.",
-   "no_sponsorship": true
-  }
- ],
- "dropped": [],
- "last_cycle_opened": "2025-07-24",
- "last_cycle_basis": "tracker first seen 2025-07-24: Entry Level Software Engineer, Foster City CA (more entry-level SWE postings Nov 2025, Feb and Apr 2026, all closed)",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://job-boards.greenhouse.io/quinstreet",
- "jobs_spec": "gh:quinstreet",
- "evidence": "Greenhouse full board (28) read 2026-11-17: Algorithms Engineer (Foster City) still listed with API, requires Bachelor plus 2 yrs, work as directed by manager, counted unlabeled entry. Requires authority to work permanently in the U.S. Other engineering roles are Pune, Europe.",
- "confidence": "medium",
- "checked": "2026-11-17"
+  "company": "QuinStreet",
+  "tier": 5,
+  "checked": "2026-12-23",
+  "status": "closed",
+  "postings": [],
+  "dropped": [
+    {
+      "url": "https://www.quinstreet.com/careers/?gh_jid=8093165",
+      "reason": "gone: Greenhouse API 404 and not on the 29-posting board (Algorithms Engineer, Foster City)"
+    }
+  ],
+  "last_cycle_opened": "2025-07-24",
+  "last_cycle_basis": "tracker first seen 2025-07-24: Entry Level Software Engineer, Foster City CA (more entry-level postings Nov 2025, Feb and Apr 2026, all closed)",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://job-boards.greenhouse.io/quinstreet",
+  "jobs_spec": "gh:quinstreet",
+  "evidence": "2026-12-23 sweep of gh:quinstreet: read all 27. 0 possible software jobs, 0 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "gh:quinstreet is the board its careers page uses"
 }

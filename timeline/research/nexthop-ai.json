@@ -1,17 +1,57 @@
 {
   "company": "Nexthop.ai",
   "tier": 4,
-  "checked": "2026-11-20",
-  "status": "closed",
-  "postings": [],
+  "checked": "2026-12-27",
+  "status": "open",
+  "postings": [
+    {
+      "title": "Customer Engineer – Network [Bellevue & Santa Clara]",
+      "url": "https://nexthopai.bamboohr.com/careers/90",
+      "location": "Bellevue, Washington",
+      "opened": "2026-04-14",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "\"new grad or recent graduate to join our Customer Engineering\"",
+      "no_sponsorship": false
+    },
+    {
+      "title": "Software Engineer",
+      "url": "https://nexthopai.bamboohr.com/careers/27",
+      "location": "Burnaby, British Columbia",
+      "opened": "2025-03-20",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "\"at all the experience levels\"; Burnaby is Vancouver area",
+      "no_sponsorship": false
+    },
+    {
+      "title": "Software Engineer",
+      "url": "https://nexthopai.bamboohr.com/careers/26",
+      "location": "Santa Clara, California",
+      "opened": "2025-03-10",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "\"hiring talented engineers at all the experience levels\"",
+      "no_sponsorship": false
+    }
+  ],
   "dropped": [],
-  "last_cycle_opened": null,
-  "last_cycle_basis": "Simplify shows a Santa Clara new-grad SWE posted 2026-03-13 (third party, not confirmed first-party)",
+  "last_cycle_opened": "2025-12-05",
+  "last_cycle_basis": "earlier run read BambooHR job 62 Software Engineer - New Grad 2027, Burnaby BC, posted 2025-12-05 (now removed)",
   "excluded_reason": null,
   "no_sponsorship": false,
   "jobs_page": "https://nexthopai.bamboohr.com/careers",
-  "jobs_spec": null,
-  "jobs_spec_basis": "no API board; BambooHR /careers/list JSON read by HTTP",
-  "evidence": "2026-11-20: BambooHR list JSON (41 jobs) still lacks id 62 (Software Engineer - New Grad 2027, Burnaby BC, posted 2025-12-05); detail 404 so closed. Santa Clara/Burnaby Software Engineer reqs (26, 27, posted 2025-03) are experienced-level, not counted.",
-  "confidence": "medium"
+  "jobs_spec": "bamboo:nexthopai",
+  "evidence": "2026-12-27 sweep of bamboo:nexthopai: read all 42. 12 possible software jobs, 3 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "BambooHR has no jobs.py spec; list JSON read directly"
 }

@@ -1,18 +1,22 @@
 {
- "company": "Tyson Foods",
- "slug": "tyson-foods",
- "tier": 5,
- "status": "closed",
- "postings": [],
- "dropped": [],
- "last_cycle_opened": "2025-06-18",
- "last_cycle_basis": "Tracker: 'Data Engineer I' Springdale AR first seen 2025-06-18; reposted 2026-08-06 and 2026-09-21",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://tysonfoods.wd5.myworkdayjobs.com/TSN",
- "jobs_spec": "wd:tysonfoods/wd5/TSN",
- "jobs_spec_basis": "saved board confirmed; board read and tested 2026-11-06",
- "evidence": "Workday full board (743) read 2026-11-20. No US entry-level software role live: US tech roles are Development Engineer II, Lead, Senior; Data Engineer I / Development Engineer I only Bangalore or Mexico. Tracker-seen Data Engineer 1 postings (2026-09/10) are gone. Prior closed status stands.",
- "confidence": "medium",
- "checked": "2026-11-20"
+  "company": "Tyson Foods",
+  "tier": 5,
+  "status": "closed",
+  "postings": [],
+  "last_cycle_opened": "2025-06-18",
+  "last_cycle_basis": "tracker first seen 2025-06-18 (Data Engineer I, Springdale AR)",
+  "jobs_page": "https://tysonfoods.wd5.myworkdayjobs.com/TSN",
+  "jobs_spec": "wd:tysonfoods/wd5/TSN",
+  "evidence": "2026-12-27 sweep of wd:tysonfoods/wd5/TSN: read all 629. 8 possible software jobs, 0 counted.",
+  "confidence": "high",
+  "checked": "2026-12-27",
+  "dropped": [
+    {
+      "url": "https://tysonfoods.wd5.myworkdayjobs.com/TSN/job/Tyson-Emma---Springdale-Arkansas/Data-Engineer-I---Onsite-_R0492784-2",
+      "reason": "gone: detail API says CLOSED and R0492784 not on the 711-posting board"
+    }
+  ],
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_spec_basis": "wd:tysonfoods/wd5/TSN is the board its careers page uses"
 }

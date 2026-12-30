@@ -1,21 +1,17 @@
 {
- "company": "Hilton",
- "tier": 5,
- "status": "closed",
- "postings": [],
- "dropped": [
-  {
-   "url": "https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1009/job/229427",
-   "reason": "gone: jobs.py detail says NOT ON THE BOARD; earlier browser page showed 'This job is no longer available'"
-  }
- ],
- "last_cycle_opened": null,
- "last_cycle_basis": "no tracker history and no dated new-grad SWE source found",
- "jobs_page": "https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1009/jobs",
- "jobs_spec": "oracle:efet.fa.us2.oraclecloud.com/CX_1009",
- "evidence": "Oracle board searched 2026-11-17 (2242 of 4328 via keyword searches): US software roles are Senior/Lead/Manager; Engineer I are hotel maintenance. Earlier-counted AI Software Engineer 229427 still gone.",
- "confidence": "medium",
- "checked": "2026-11-17",
- "no_sponsorship": false,
- "excluded_reason": null
+  "company": "Hilton",
+  "tier": 5,
+  "checked": "2026-12-23",
+  "status": "closed",
+  "postings": [],
+  "dropped": [],
+  "last_cycle_opened": null,
+  "last_cycle_basis": "no tracker history and no dated new-grad SWE source found",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1009/jobs",
+  "jobs_spec": "oracle:efet.fa.us2.oraclecloud.com/CX_1009",
+  "evidence": "2026-12-23 sweep of oracle:efet.fa.us2.oraclecloud.com/CX_1009: read all 4351. 25 possible software jobs, 0 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "oracle:efet.fa.us2.oraclecloud.com/CX_1009 is the board its careers page uses"
 }

@@ -1,30 +1,17 @@
 {
- "company": "66 Degrees",
- "tier": 5,
- "checked": "2026-11-17",
- "status": "closed",
- "postings": [],
- "dropped": [
-  {
-   "url": "https://job-boards.greenhouse.io/66degrees/jobs/6220274004",
-   "reason": "gone: API 404, not on board"
-  },
-  {
-   "url": "https://job-boards.greenhouse.io/66degrees/jobs/6220259004",
-   "reason": "gone: API 404, not on board"
-  },
-  {
-   "url": "https://job-boards.greenhouse.io/66degrees/jobs/6220280004",
-   "reason": "gone: API 404, not on board"
-  }
- ],
- "last_cycle_opened": null,
- "last_cycle_basis": null,
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://job-boards.greenhouse.io/66degrees",
- "jobs_spec": "gh:66degrees",
- "evidence": "Greenhouse full board (17) read 2026-11-17: the three Gradient Specialist SWE/AI-ML/Data roles (first published 2026-10-08) remain gone, API not-on-board and page redirects to board?error=true. Associate Delivery Consultant is consulting; rest contract, senior, sales or India.",
- "confidence": "medium",
- "jobs_spec_basis": "saved board unflagged; confirmed"
+  "company": "66 Degrees",
+  "tier": 5,
+  "status": "closed",
+  "postings": [],
+  "last_cycle_opened": null,
+  "last_cycle_basis": "tracker 2026-10-08: Gradient Specialist Associate AI/ML, Data and Software Engineer 2027 roles (this cycle, now gone)",
+  "jobs_page": "https://job-boards.greenhouse.io/66degrees",
+  "jobs_spec": "gh:66degrees",
+  "jobs_spec_basis": "saved board unflagged; confirmed",
+  "evidence": "2026-12-23 sweep of gh:66degrees: read all 12. 1 possible software jobs, 0 counted.",
+  "confidence": "high",
+  "dropped": [],
+  "checked": "2026-12-23",
+  "excluded_reason": null,
+  "no_sponsorship": false
 }

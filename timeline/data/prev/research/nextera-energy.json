@@ -1,17 +1,17 @@
 {
   "company": "NextEra Energy",
   "tier": 5,
-  "status": "closed",
-  "last_cycle_opened": "2025-09-22",
-  "last_cycle_basis": "tracker last-cycle first seen 2025-09-22",
-  "jobs_page": "https://jobs.nexteraenergy.com/search-jobs",
-  "jobs_spec": null,
-  "jobs_spec_basis": "SuccessFactors/Radancy-style site, no jobs.py spec; searched via /search/?q= in browser",
-  "evidence": "jobs.nexteraenergy.com keyword searches (software, developer, data, AI, analytics, programmer, graduate, early career, entry level, associate, digital, engineer I) read in browser 2026-11-17: software roles are Sr/Prin Software Development Engineers; Associate Power Generation Technical Services Specialist - QA/Cloud (0+ yrs) is cloud admin plus test automation, left out as not SWE. Last cycle's entry role is gone.",
-  "confidence": "medium",
-  "checked": "2026-11-17",
+  "checked": "2026-12-23",
+  "status": "not_yet",
   "postings": [],
   "dropped": [],
+  "last_cycle_opened": "2025-09-22",
+  "last_cycle_basis": "tracker last-cycle first seen 2025-09-22",
+  "excluded_reason": null,
   "no_sponsorship": false,
-  "excluded_reason": null
+  "jobs_page": "https://jobs.nexteraenergy.com/search-jobs",
+  "jobs_spec": "sf:jobs.nexteraenergy.com",
+  "evidence": "2026-12-23 sweep of sf:jobs.nexteraenergy.com: read all 353. 6 possible software jobs, 0 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "No API; careers search list paged over HTTP"
 }

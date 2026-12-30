@@ -1,17 +1,17 @@
 {
  "company": "Contextual AI",
  "tier": 4,
- "checked": "2026-11-20",
  "status": "no_program_found",
- "postings": [],
- "dropped": [],
  "last_cycle_opened": null,
- "last_cycle_basis": null,
+ "last_cycle_basis": "none found",
  "excluded_reason": null,
  "no_sponsorship": false,
- "jobs_page": "https://ats.rippling.com/contextual-careers/jobs",
+ "jobs_page": "https://contextual.ai/careers",
  "jobs_spec": null,
- "evidence": "2026-11-20: Rippling board API (ats.rippling.com/contextual-careers) now returns 0 jobs (1 sales role on 2026-11-17); contextual.ai/careers lists no roles. No engineering or new-grad posting.",
+ "jobs_spec_basis": "careers page links no board; Rippling contextual-careers is Contextual.io, another company",
+ "evidence": "contextual.ai/careers read in browser: Open roles section lists nothing and links no job board. Board guesses (Greenhouse, Ashby, Lever, SmartRecruiters) found nothing. No tracker history.",
  "confidence": "medium",
- "jobs_spec_basis": "careers page has no ATS link; Rippling board found via web search, lists 1 sales role"
+ "checked": "2026-12-27",
+ "dropped": [],
+ "postings": []
 }

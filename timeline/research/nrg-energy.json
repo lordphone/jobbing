@@ -1,16 +1,31 @@
 {
   "company": "NRG Energy",
   "tier": 5,
-  "checked": "2026-11-20",
-  "postings": [],
+  "status": "open",
+  "postings": [
+    {
+      "title": "ML / AI Engineer",
+      "url": "https://careers.nrgenergy.com/nrg/job/Princeton-ML-AI-Engineer-NJ-08540/1455700600/",
+      "location": "Princeton, NJ, US, 08540",
+      "opened": "2026-12-03",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "requires 2+ years at most: \"Two or more years of relevant experience developing machine learning, statistical, optimization,\"",
+      "no_sponsorship": false
+    }
+  ],
   "dropped": [],
   "last_cycle_opened": null,
   "last_cycle_basis": "none found",
-  "excluded_reason": null,
-  "no_sponsorship": false,
   "jobs_page": "https://careers.nrgenergy.com/search/",
-  "jobs_spec": null,
-  "status": "no_program_found",
-  "evidence": "Careers search (SuccessFactors, fetched 2026-11-20; software, developer, software engineer, data engineer, machine learning queries): software roles are all Sr (Seattle Smart Homes) or Sr Data & AI Platform Engineer; others are plant, trades, sales and managers. No entry-level SWE or new-grad program.",
-  "confidence": "medium"
+  "jobs_spec": "sf:careers.nrgenergy.com",
+  "jobs_spec_basis": "SuccessFactors careers site, no API in jobs.py; keyword searches read over HTTP",
+  "evidence": "2026-12-27 sweep of sf:careers.nrgenergy.com: read all 268. 10 possible software jobs, 1 counted.",
+  "confidence": "high",
+  "checked": "2026-12-27",
+  "no_sponsorship": false,
+  "excluded_reason": null
 }

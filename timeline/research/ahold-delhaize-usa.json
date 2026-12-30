@@ -1,17 +1,17 @@
 {
  "company": "Ahold Delhaize USA",
  "tier": 5,
+ "checked": "2026-12-27",
  "status": "no_program_found",
  "postings": [],
+ "dropped": [],
  "last_cycle_opened": null,
- "last_cycle_basis": "no tracker history found",
+ "last_cycle_basis": "no tracker history",
  "excluded_reason": null,
  "no_sponsorship": false,
  "jobs_page": "https://aholddelhaizeusa.careerswithus.com/",
  "jobs_spec": null,
- "jobs_spec_basis": "careers site own search endpoint /api/mcp/jobs lists all jobs; no jobs.py spec",
- "evidence": "Careers site jobs API read 2026-11-20 (keyword engineer): tech roles are Platform Engineer III, AI/ML Engineer III, Senior/Staff roles, plus Fall Data Engineer Co-ops. No entry-level SWE or new-grad program.",
+ "evidence": "careerswithus job query API read, all 143: no entry-level SWE; Data Quality Engineer needs 8+ years; software/data roles are co-ops or Staff.",
  "confidence": "high",
- "checked": "2026-11-20",
- "dropped": []
+ "jobs_spec_basis": "careerswithus site with public job query API; apply links go to AppVault"
 }

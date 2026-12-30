@@ -1,17 +1,31 @@
 {
- "company": "Slate Auto",
- "tier": 4,
- "checked": "2026-11-20",
- "status": "not_yet",
- "postings": [],
- "dropped": [],
- "last_cycle_opened": "2026-05-04",
- "last_cycle_basis": "tracker first seen 2026-05-04",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://recar.wd108.myworkdayjobs.com/SLATEcareers",
- "jobs_spec": "wd:recar/wd108/SLATEcareers",
- "jobs_spec_basis": "saved board unflagged; confirmed via board read",
- "evidence": "Workday full board (124) read 2026-11-20 via API: no entry-level SWE. Software Engineer II, Frontend SDE II, Salesforce Dev Engineer (3+ yrs), Lead/Staff/Senior/Principal, managers. Tracker saw a posting May 2026, none live now.",
- "confidence": "medium"
+  "company": "Slate Auto",
+  "tier": 4,
+  "checked": "2026-12-27",
+  "status": "open",
+  "postings": [
+    {
+      "title": "SDE I",
+      "url": "https://recar.wd108.myworkdayjobs.com/SLATEcareers/job/Remote/Frontend-SDE-II_JR101148",
+      "location": "Remote",
+      "opened": "2026-12-14",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "new-grad title",
+      "level_basis": null,
+      "no_sponsorship": true
+    }
+  ],
+  "dropped": [],
+  "last_cycle_opened": "2026-05-04",
+  "last_cycle_basis": "tracker first seen 2026-05-04",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://recar.wd108.myworkdayjobs.com/SLATEcareers",
+  "jobs_spec": "wd:recar/wd108/SLATEcareers",
+  "jobs_spec_basis": "careers page Apply links go to recar.wd108 SLATEcareers; confirmed",
+  "evidence": "2026-12-27 sweep of wd:recar/wd108/SLATEcareers: read all 115. 4 possible software jobs, 1 counted.",
+  "confidence": "high"
 }

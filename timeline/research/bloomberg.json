@@ -1,21 +1,44 @@
 {
- "company": "Bloomberg",
- "tier": 3,
- "status": "unknown",
- "dropped": [
-  {
-   "url": "https://bloomberg.avature.net/careers/JobDetail/21414",
-   "reason": "shell: no description, not in the job list"
-  }
- ],
- "last_cycle_opened": "2025-09-25",
- "last_cycle_basis": "tracker first seen 2025-09-25 (Software Engineer new grad); previous cycle 2024-09-17",
- "jobs_page": "https://bloomberg.avature.net/careers",
- "jobs_spec": null,
- "evidence": "Avature search 2026-11-20 via WebFetch (software engineer: US SWE are Senior/Lead; 2027: only non-US support, analytics and internship roles). JobDetail/21414 (2027 Software Engineer, New York) is still a shell with title and Apply but no description and not in the job list. Shell posting, so unknown.",
- "confidence": "medium",
- "checked": "2026-11-20",
- "postings": [],
- "excluded_reason": null,
- "no_sponsorship": false
+  "company": "Bloomberg",
+  "tier": 3,
+  "checked": "2026-12-27",
+  "status": "open",
+  "postings": [
+    {
+      "title": "Client Quant Developer, BQuant Desktop - Financial Solutions",
+      "url": "https://bloomberg.avature.net/careers/JobDetail/Client-Quant-Developer-BQuant-Desktop-Financial-Solutions/20466",
+      "location": "New York, New York, United States of America",
+      "opened": "on or before 2026-12-23",
+      "date_source": "first seen",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "Quant developer; requires \"At least two years in financial services or fintech\"",
+      "no_sponsorship": false
+    },
+    {
+      "title": "Client Quant Developer, BQuant Desktop - Financial Solutions",
+      "url": "https://bloomberg.avature.net/careers/JobDetail/Client-Quant-Developer-BQuant-Desktop-Financial-Solutions/22326",
+      "location": "San Francisco, California, United States of America",
+      "opened": "on or before 2026-12-23",
+      "date_source": "first seen",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "Quant developer; requires \"At least 2 years in financial services or fintech\"",
+      "no_sponsorship": false
+    }
+  ],
+  "dropped": [],
+  "last_cycle_opened": "2025-09-25",
+  "last_cycle_basis": "tracker first seen 2025-09-25 (Software Engineer new grad); previous cycle 2024-09-17",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://bloomberg.avature.net/careers",
+  "jobs_spec": "avt:bloomberg.avature.net/careers",
+  "evidence": "2026-12-27 sweep of avt:bloomberg.avature.net/careers: read all 275. 5 possible software jobs, 2 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "careers page Search jobs links go to bloomberg.avature.net; no API"
 }

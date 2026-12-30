@@ -1,22 +1,44 @@
 {
- "company": "Caterpillar",
- "tier": 5,
- "checked": "2026-11-17",
- "status": "closed",
- "postings": [],
- "dropped": [
-  {
-   "url": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Chicago-Illinois/Software-Engineer_R0000392873",
-   "reason": "gone: Workday detail returns permission denied (req taken down), not in board, stated deadline 2026-11-14 passed"
-  }
- ],
- "last_cycle_opened": "2026-01-26",
- "last_cycle_basis": "tracker history: Software Engineer (Peoria/Chicago/Irving) first seen 2026-01-26; Early Career Software Engineer 2025-02-18 (spring)",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers",
- "jobs_spec": "wd:cat/wd5/CaterpillarCareers",
- "evidence": "Workday board (1048, full) read 2026-11-17. Software Engineer R0000392873 (0-2 yrs) still gone. Mossville Software Development Engineer, Irving Software Engineer (Autonomy Services) and Embedded Software Test Engineer state no years or entry signal (no sponsorship, pay $97.5K+), left out as unclear. 2027 ERDP is mechanical/electrical/computer product development, not SWE.",
- "confidence": "medium",
- "jobs_spec_basis": "saved board confirmed, lists Caterpillar jobs"
+  "company": "Caterpillar",
+  "tier": 5,
+  "checked": "2026-12-23",
+  "status": "open",
+  "postings": [
+    {
+      "title": "Autonomy Engineer",
+      "url": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Green-Valley-Arizona/Autonomy-Engineer_R0000408766",
+      "location": "Green Valley, Arizona",
+      "opened": "2026-12-08",
+      "date_source": "job board",
+      "deadline": "2027-04-08",
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "Autonomy software, degree \"plus 1 year of experience\"",
+      "no_sponsorship": true
+    },
+    {
+      "title": "Software Engineer (Autonomy Services)",
+      "url": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers/job/Irving-Texas/Software-Engineer--Autonomy-Services-_R0000380992",
+      "location": "Irving, Texas",
+      "opened": "2026-12-08",
+      "date_source": "job board",
+      "deadline": "2027-02-01",
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "\"grow your technical depth\"; no years stated",
+      "no_sponsorship": true
+    }
+  ],
+  "dropped": [],
+  "last_cycle_opened": "2026-01-26",
+  "last_cycle_basis": "tracker history: Software Engineer (Peoria/Chicago/Irving) first seen 2026-01-26; Early Career Software Engineer 2025-02-18 (spring)",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://cat.wd5.myworkdayjobs.com/CaterpillarCareers",
+  "jobs_spec": "wd:cat/wd5/CaterpillarCareers",
+  "evidence": "2026-12-23 sweep of wd:cat/wd5/CaterpillarCareers: read all 867. 83 possible software jobs, 2 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "wd:cat/wd5/CaterpillarCareers is the board its careers page uses"
 }

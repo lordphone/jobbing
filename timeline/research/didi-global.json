@@ -1,16 +1,31 @@
 {
   "company": "DiDi Global",
   "tier": 4,
-  "checked": "2026-11-17",
-  "status": "no_program_found",
-  "postings": [],
-  "dropped": [],
+  "status": "open",
   "last_cycle_opened": null,
-  "last_cycle_basis": "none found",
-  "excluded_reason": null,
-  "no_sponsorship": false,
+  "last_cycle_basis": "none found; no tracker history",
   "jobs_page": "https://job-boards.greenhouse.io/didi",
   "jobs_spec": "gh:didi",
-  "evidence": "Greenhouse full board (10) re-read 2026-11-17. Software Engineer, Motion Planning (8299704) is a Software Engineer / Sr band ($141K-$235K) needing robotics and C++ experience, left out as unclear. ML Engineer Agentic AI is senior-band ($169K+). No clear entry SWE.",
-  "confidence": "medium"
+  "jobs_spec_basis": "saved board confirmed; Greenhouse lists 10 postings, full",
+  "evidence": "2026-12-27 sweep of gh:didi: read all 11. 3 possible software jobs, 1 counted.",
+  "confidence": "high",
+  "checked": "2026-12-27",
+  "postings": [
+    {
+      "title": "Software Engineer, Motion Planning",
+      "url": "https://job-boards.greenhouse.io/didi/jobs/8299704",
+      "location": "San Jose, CA",
+      "opened": "2026-10-18",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "Hired as Software Engineer or Senior; \"PhD or internship experience\" only preferred",
+      "no_sponsorship": false
+    }
+  ],
+  "dropped": [],
+  "no_sponsorship": false,
+  "excluded_reason": null
 }

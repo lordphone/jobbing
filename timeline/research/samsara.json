@@ -1,9 +1,36 @@
 {
   "company": "Samsara",
   "tier": 3,
-  "checked": "2026-11-20",
-  "status": "closed",
-  "postings": [],
+  "checked": "2026-12-27",
+  "status": "open",
+  "postings": [
+    {
+      "title": "Sales Engineer, SE Desk - Northeast",
+      "url": "https://www.samsara.com/company/careers/roles/7311741?gh_jid=7311741",
+      "location": "Remote - ME; Remote - NH; Remote - PA; Remote - VT",
+      "opened": "2025-10-17",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "Only \"Preferred 1+ years\" pre-sales; entry-level OTE $77,350-104,000",
+      "no_sponsorship": false
+    },
+    {
+      "title": "Sales Engineer, SE Desk - TOLA",
+      "url": "https://www.samsara.com/company/careers/roles/7848363?gh_jid=7848363",
+      "location": "Remote - LA; Remote - OK; Remote - TX",
+      "opened": "2026-04-24",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "Only \"Preferred 1+ years\" pre-sales; entry-level OTE $77,350-104,000",
+      "no_sponsorship": false
+    }
+  ],
   "dropped": [],
   "last_cycle_opened": "2025-08-27",
   "last_cycle_basis": "tracker first seen: New Grad Software Engineering, San Francisco (Samsara careers), 2025-08-27",
@@ -11,7 +38,7 @@
   "no_sponsorship": false,
   "jobs_page": "https://job-boards.greenhouse.io/samsara",
   "jobs_spec": "gh:samsara",
-  "evidence": "gh:samsara full board (306) read 2026-11-20. 2026 New Grad SWE posting 8097343 returns 404 on the Greenhouse API and is not listed, so closed. No new SWE grad roles live; (New Grad) postings are sales or security ops; SWE II and Data Platform need 3-4+ yrs.",
+  "evidence": "2026-12-27 sweep of gh:samsara: read all 319. 22 possible software jobs, 2 counted.",
   "confidence": "high",
-  "jobs_spec_basis": "saved board unflagged; confirmed via API"
+  "jobs_spec_basis": "saved board confirmed; careers page links to this Greenhouse board"
 }

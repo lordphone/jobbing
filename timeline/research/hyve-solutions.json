@@ -1,17 +1,31 @@
 {
-  "company": "Hyve Solutions",
-  "tier": 5,
-  "status": "no_program_found",
-  "postings": [],
+  "checked": "2026-12-27",
+  "postings": [
+    {
+      "title": "Site Reliability Engineer- EDI",
+      "url": "https://synnex.wd5.myworkdayjobs.com/hyvecareers/job/Fremont-CA/Site-Reliability-Engineer--EDI_R55727",
+      "location": "Fremont, CA",
+      "opened": "2026-11-17",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "\"Minimum of 2 years of experience in site reliability engineering\"",
+      "no_sponsorship": false
+    }
+  ],
   "dropped": [],
   "last_cycle_opened": null,
   "last_cycle_basis": "no tracker history",
   "excluded_reason": null,
   "no_sponsorship": false,
+  "company": "Hyve Solutions",
+  "tier": 5,
   "jobs_page": "https://synnex.wd5.myworkdayjobs.com/hyvecareers",
   "jobs_spec": "wd:synnex/wd5/hyvecareers",
-  "evidence": "Workday board (100 listed, full) read 2026-11-20. New College Grad role is a Taiwan BMC firmware engineer. US Software Engineer Fremont needs 5+ yrs; SRE EDI Fremont is 2+ yrs SRE/DevOps, not counted as SWE.",
+  "jobs_spec_basis": "saved board confirmed: careers page links to synnex hyvecareers Workday",
+  "status": "open",
   "confidence": "high",
-  "checked": "2026-11-20",
-  "jobs_spec_basis": "jobs.py board errored; read Workday cxs API directly with curl, 578 postings"
+  "evidence": "2026-12-27 sweep of wd:synnex/wd5/hyvecareers: read all 566. 35 possible software jobs, 1 counted."
 }

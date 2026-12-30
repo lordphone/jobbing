@@ -1,17 +1,31 @@
 {
- "company": "Starburst",
- "tier": 4,
- "status": "no_program_found",
- "last_cycle_opened": null,
- "last_cycle_basis": "none found",
- "jobs_page": "https://job-boards.greenhouse.io/starburst",
- "jobs_spec": "gh:starburst",
- "jobs_spec_basis": "saved board confirmed; Greenhouse board lists Starburst jobs",
- "evidence": "Greenhouse full board (36) read 2026-11-20: US AI Agent Engineer (5+ yrs) and Applied AI Research Engineer (3+ yrs) are experienced roles, support roles are support, other software roles are Senior/Staff or non-US. No entry-level US/Canada SWE.",
- "confidence": "high",
- "checked": "2026-11-20",
- "postings": [],
- "dropped": [],
- "no_sponsorship": false,
- "excluded_reason": null
+  "company": "Starburst",
+  "tier": 4,
+  "checked": "2026-12-27",
+  "status": "open",
+  "postings": [
+    {
+      "title": "Customer Support Engineer",
+      "url": "https://job-boards.greenhouse.io/starburst/jobs/5455394008",
+      "location": "US, West",
+      "opened": "2026-10-21",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "No years; \"participation in team training\", \"desire and ability to learn\"",
+      "no_sponsorship": false
+    }
+  ],
+  "dropped": [],
+  "last_cycle_opened": null,
+  "last_cycle_basis": "none found (no tracker history)",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://job-boards.greenhouse.io/starburst",
+  "jobs_spec": "gh:starburst",
+  "evidence": "2026-12-27 sweep of gh:starburst: read all 29. 4 possible software jobs, 1 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "gh:starburst is the board its careers page uses"
 }

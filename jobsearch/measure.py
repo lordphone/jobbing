@@ -88,8 +88,8 @@ def outside_check(store):
 
 def health(store, prefs):
     out = []
-    b = store.one('SELECT COUNT(*) n, SUM(COALESCE(last_full, \'\') > ?) k FROM boards WHERE active = 1 AND tier <= 3', later(-48))
-    out.append(share('Tier 1-3 boards read in full, last 2 days', b['k'] or 0, b['n'], 0.95))
+    b = store.one('SELECT COUNT(*) n, SUM(COALESCE(last_ok, \'\') > ?) k, SUM(COALESCE(last_full, \'\') > ?) whole FROM boards WHERE active = 1', later(-48), later(-48))
+    out.append(share('Boards read, last 2 days', b['k'] or 0, b['n'], 0.95, f'{b["whole"] or 0:,} of them in full'))
     d = store.one('SELECT COUNT(*) n, COUNT(desc_hash) k FROM jobs WHERE closed IS NULL AND title_ok = 1')
     out.append(share('Open jobs with a description', d['k'], d['n'], 1.0, 'see `undescribed` for the rest' if d['k'] < d['n'] else ''))
     w = [places.known(store, j['loc']) for j in store.all("SELECT j.loc FROM jobs j JOIN decisions d ON d.job_key = j.key WHERE j.closed IS NULL AND d.verdict IN ('yes', 'stretch')")]
@@ -138,7 +138,7 @@ def judge_drop(store, number, wrong):
     store.event('drop.judged', f'drop:{number}', wrong=wrong)
 
 
-def sheet(store, prefs, n=20, rng=None):
+def sheet(store, n=20, rng=None):
     """Jobs for him to judge: half we list and half we read and left out, so both kinds of mistake can show."""
     rng = rng or random.Random()
     done = set(newest_labels(store, 'him'))
@@ -199,11 +199,30 @@ def summary(store):
     lines += [f'  {k}: {v:,}' for k, v in sorted(total.items()) if v]
     last = store.one("SELECT stats FROM runs WHERE id >= ? AND command = 'publish' AND outcome = 'ok' ORDER BY id DESC LIMIT 1", first)
     lines += [f'  {k}: {v:,}' for k, v in json.loads(last['stats']).items() if k.startswith('listed')] if last else ['  THE LIST WAS NOT UPDATED']
-    lines += [f'  board not read in 2 days: tier {b["tier"]} {b["company"]}: {b["last_outcome"]}, {b["last_note"]}' for b in needs_him(store)]
+    lines += to_check(store)
     return '\n'.join(lines)
 
 
-def needs_him(store):
-    """Tier 1-3 boards no script has read in 2 days, worst first."""
-    return store.all('''SELECT * FROM boards WHERE active = 1 AND tier <= 3 AND COALESCE(last_ok, '') < ? AND last_try IS NOT NULL
-                        ORDER BY tier, fails DESC, company''', later(-48))
+def to_check(store):
+    """The companies this run could not read, for him to look at himself: who, why, and a link."""
+    from . import collect
+    boards, pages = {b.spec: b for b in sources.boards()}, sources.pages()
+    rows = store.all('SELECT * FROM boards WHERE active = 1 AND COALESCE(last_ok, \'\') < ? ORDER BY company', collect.run_start(store))
+    out = []
+    for head, those in (('BLOCKED US', [r for r in rows if r['last_outcome'] in ('blocked', 'throttled')]),
+                        ('DOWN OR NOT READ', [r for r in rows if r['last_outcome'] not in ('blocked', 'throttled')])):
+        out.append(f'{head}, for him to check himself: {len(those)}')
+        out += [f'  {r["company"]}: {r["last_note"] or "not tried"}: {sources.page_of(boards[r["spec"]], pages) if r["spec"] in boards else ""}' for r in those]
+    pages_blocked = store.all("""SELECT company, COUNT(*) n, MIN(url) url FROM jobs WHERE closed IS NULL AND title_ok = 1 AND desc_hash IS NULL
+                                 AND spec IN (SELECT spec FROM boards WHERE last_ok IS NOT NULL) GROUP BY company ORDER BY n DESC""")
+    out.append(f'LIST READ, BUT NOT THESE JOB PAGES: {sum(r["n"] for r in pages_blocked)} at {len(pages_blocked)} companies')
+    return out + [f'  {r["company"]}: {r["n"]}, such as {r["url"]}' for r in pages_blocked]
+
+
+def unread_boards(store):
+    """Boards nobody has read in 2 days, by why, worst first."""
+    out = {}
+    for b in store.all("""SELECT * FROM boards WHERE active = 1 AND COALESCE(last_ok, '') < ?
+                          ORDER BY fails DESC, company""", later(-48)):
+        out.setdefault(b['last_outcome'] or 'never tried', []).append(b['company'])
+    return [f'  boards not read in 2 days, {why}: {len(c)}: {", ".join(c)}' for why, c in out.items()]

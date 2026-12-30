@@ -1,9 +1,23 @@
 {
  "company": "Boston Scientific",
  "tier": 5,
- "checked": "2026-11-20",
- "status": "closed",
- "postings": [],
+ "checked": "2026-12-27",
+ "status": "open",
+ "postings": [
+  {
+   "title": "Software Engineer II - P2",
+   "url": "https://bostonscientific.eightfold.ai/careers/job/563602814054924",
+   "location": "Arden Hills, MN",
+   "opened": "2026-12-14",
+   "date_source": "eightfold board date",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "api",
+   "level": "unlabeled",
+   "level_basis": "Level II requiring \"Minimum of 2 years' experience in professional software development\"; no senior duties",
+   "no_sponsorship": true
+  }
+ ],
  "dropped": [],
  "last_cycle_opened": "2025-08-07",
  "last_cycle_basis": "jobs.py history: Software Engineer I - Engineering - Development (Roseville MN) first seen 2025-08-07",
@@ -11,6 +25,7 @@
  "no_sponsorship": false,
  "jobs_page": "https://bostonscientific.eightfold.ai",
  "jobs_spec": "eightfold:bostonscientific.eightfold.ai/bostonscientific.com",
- "evidence": "Eightfold board (324 US, full) read 2026-11-20: software titles are Senior/Principal/III or co-op. Software Engineer I (req 635346) seen closed earlier. New Health AI Engineer 1 (Marlborough MA, req 637886) requires prior BSC internship, BME degree May 2027, no sponsorship: returning-intern only, not counted.",
- "confidence": "medium"
+ "evidence": "Read all 330 board postings (US 328, Canada 2). Software Engineer II (2-year minimum, no sponsorship) still live; Systems Evaluation Engineer II is medical-device systems testing, not counted.",
+ "confidence": "medium",
+ "jobs_spec_basis": "saved board unflagged; API read works today"
 }

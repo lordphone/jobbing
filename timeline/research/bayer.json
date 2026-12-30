@@ -1,17 +1,22 @@
 {
   "company": "Bayer",
   "tier": 5,
-  "checked": "2026-11-20",
-  "status": "no_program_found",
+  "checked": "2026-12-27",
+  "status": "closed",
   "postings": [],
-  "dropped": [],
+  "dropped": [
+    {
+      "url": "https://bayer.wd103.myworkdayjobs.com/Bayer_External_Career_Site/job/Remote-Workforce-in-United-States-of-America-USA/NA-ANZ-PS-Data-Engineer_JR10004038",
+      "reason": "gone: the board says closed"
+    }
+  ],
   "last_cycle_opened": null,
-  "last_cycle_basis": "no earlier cycle found",
+  "last_cycle_basis": "none found",
   "excluded_reason": null,
   "no_sponsorship": false,
   "jobs_page": "https://jobs.bayer.com/",
   "jobs_spec": "wd:bayer/wd103/Bayer_External_Career_Site",
-  "jobs_spec_basis": "bayer.com careers Search jobs link goes to jobs.bayer.com, which links to bayer.wd103 Workday site; old Eightfold board 403",
-  "evidence": "talent.bayer.com (Eightfold) returns 403 today, but bayer.com careers now point to jobs.bayer.com, a Workday site (bayer.wd103 Bayer_External_Career_Site, 212 postings, full read 2026-11-20). US roles are manufacturing, sales, science, senior or project engineering; software roles are Warszawa/Bangalore Senior or Lead. No US/Canada entry SWE. Board looks mid-migration, so recheck.",
-  "confidence": "low"
+  "evidence": "2026-12-27 sweep of wd:bayer/wd103/Bayer_External_Career_Site: read all 453. 2 possible software jobs, 0 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "wd:bayer/wd103/Bayer_External_Career_Site is the board its careers page uses"
 }

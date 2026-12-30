@@ -1,21 +1,44 @@
 {
   "company": "MetLife",
   "tier": 5,
-  "checked": "2026-11-17",
-  "postings": [],
-  "dropped": [
+  "checked": "2026-12-23",
+  "status": "open",
+  "postings": [
     {
-      "url": "https://www.metlifecareers.com/en_US/ml/JobDetail/Software-Development-Engineer/21288",
-      "reason": "gone: opened in browser 2026-11-16, 'Page not found', and absent from software/engineer/developer searches"
+      "title": "Assistant Enterprise Infrastructure Engineer",
+      "url": "https://www.metlifecareers.com/en_US/ml/JobDetail/Assistant-Enterprise-Infrastructure-Engineer/20497",
+      "location": "Cary, United States",
+      "opened": "on or before 2026-12-22",
+      "date_source": "first seen",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "Infrastructure engineer, \"2+ years supporting enterprise infrastructure\"",
+      "no_sponsorship": false
+    },
+    {
+      "title": "Software Development Engineer",
+      "url": "https://www.metlifecareers.com/en_US/ml/JobDetail/Software-Development-Engineer/22216",
+      "location": "Cary, United States",
+      "opened": "on or before 2026-12-22",
+      "date_source": "first seen",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "\"2 - 3 years of overall experience\"",
+      "no_sponsorship": false
     }
   ],
+  "dropped": [],
   "last_cycle_opened": null,
   "last_cycle_basis": "none found",
   "excluded_reason": null,
   "no_sponsorship": false,
   "jobs_page": "https://www.metlifecareers.com/en_US/ml/SearchJobs",
-  "jobs_spec": null,
-  "status": "closed",
-  "evidence": "Avature search read 2026-11-17: US software roles are Cary Software Engineer 16871 (4+ yrs Java per earlier read), Senior SDE, Senior Full Stack (Greenville, Cary). Posting 21288 (SDE, Cary) seen gone 2026-11-16 (Page not found), so this-cycle posting closed. Entry roles listed are India only.",
-  "confidence": "medium"
+  "jobs_spec": "avt:www.metlifecareers.com/en_US/ml",
+  "evidence": "2026-12-23 sweep of avt:www.metlifecareers.com/en_US/ml: read all 380. 7 possible software jobs, 2 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "avt:www.metlifecareers.com/en_US/ml is the board its careers page uses"
 }

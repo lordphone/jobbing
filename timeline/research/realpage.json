@@ -1,16 +1,17 @@
 {
  "company": "RealPage",
  "tier": 5,
- "checked": "2026-11-20",
- "status": "no_program_found",
+ "checked": "2026-12-27",
+ "status": "unknown",
  "postings": [],
  "dropped": [],
  "last_cycle_opened": null,
- "last_cycle_basis": null,
+ "last_cycle_basis": "none found",
  "excluded_reason": null,
  "no_sponsorship": false,
  "jobs_page": "https://careers-realpagepms.icims.com/jobs/search",
  "jobs_spec": null,
- "evidence": "iCIMS list (45 jobs, 1 page) read 2026-11-20. Tech roles: Platform Engineer, Agentic AI Developer IV, Agentic AI Architect I, Developer Analyst II, Director roles; no entry-level SWE or new-grad title.",
- "confidence": "medium"
+ "evidence": "Dec 27: realpage.com/careers still links careers-realpagepms.icims.com, which does not resolve (curl, WebFetch; iCIMS outage). Board unread; earlier AI Engineer I search hit unverified.",
+ "confidence": "low",
+ "jobs_spec_basis": "realpage.com/careers links careers-realpagepms.icims.com; iCIMS, no API"
 }

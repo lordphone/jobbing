@@ -1,25 +1,17 @@
 {
- "company": "Marriott International",
- "tier": 5,
- "status": "closed",
- "postings": [],
- "dropped": [
-  {
-   "url": "https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26099780",
-   "reason": "gone: jobs.py detail says NOT ON THE BOARD and not in board listing (2026-11-20)"
-  },
-  {
-   "url": "https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26099783",
-   "reason": "gone: not in the Oracle board listing (2026-11-20); API returned no item 2026-11-17"
-  }
- ],
- "last_cycle_opened": "2025-11-05",
- "last_cycle_basis": "tracker first-seen: Associate Software Engineer - Platform Engineering, Bethesda MD, https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25174792",
- "jobs_page": "https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/jobs",
- "jobs_spec": "oracle:ejwl.fa.us2.oraclecloud.com/CX",
- "evidence": "2026-11-20: Oracle board searched (6671 listed, keyword searches, not full): US tech roles are Senior, Director, Manager or FLEX senior; engineer I roles are hotel maintenance. Aug 2026 Associate SWE reqs 26099780/26099783 no longer on board, so closed.",
- "confidence": "medium",
- "checked": "2026-11-20",
- "excluded_reason": null,
- "no_sponsorship": false
+  "company": "Marriott International",
+  "tier": 5,
+  "checked": "2026-12-27",
+  "status": "closed",
+  "postings": [],
+  "dropped": [],
+  "last_cycle_opened": "2025-11-05",
+  "last_cycle_basis": "tracker first-seen: Associate Software Engineer - Platform Engineering, Bethesda MD, https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25174792",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/jobs",
+  "jobs_spec": "oracle:ejwl.fa.us2.oraclecloud.com/CX",
+  "evidence": "2026-12-27 sweep of oracle:ejwl.fa.us2.oraclecloud.com/CX: searched only: 2821 found with 21 searches; the board has 11563. 49 possible software jobs, 0 counted.",
+  "confidence": "medium",
+  "jobs_spec_basis": "saved Oracle board confirmed; full listing too slow, searched by keyword"
 }

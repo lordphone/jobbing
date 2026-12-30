@@ -1,30 +1,31 @@
 {
- "company": "Mailchimp",
- "tier": 4,
- "checked": "2026-11-20",
- "status": "open",
- "postings": [
-  {
-   "title": "Software Engineer 1 (New College Grad, general posting)",
-   "url": "https://jobs.intuit.com/job/mountain-view/software-engineer-1/27595/102012325536",
-   "location": "Mountain View, CA; Atlanta, GA; Charlotte, NC; New York, NY; San Diego, CA",
-   "opened": "2025-08-14",
-   "date_source": "tracker first seen (earlier posting, reposted 2026-10-15 under a new link)",
-   "deadline": null,
-   "grad_window": "Degree completed within the last 12 months",
-   "live_verified": "browser",
-   "level": "new-grad title",
-   "level_basis": "Category Software Engineering, New College Grad; Less than 12 months of relevant professional work experience",
-   "no_sponsorship": false
-  }
- ],
- "dropped": [],
- "last_cycle_opened": "2025-08-15",
- "last_cycle_basis": "tracker first seen: Intuit Software Engineer 1 (Mountain View) 2025-08-15, Intuit-wide.",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://jobs.intuit.com",
- "jobs_spec": null,
- "evidence": "2026-11-20 re-fetched Intuit SWE 1 New College Grad page (Mailchimp has no board, posts under Intuit; Job ID 24776): Apply Now present, 5 US cities, no posted date. General Intuit posting, not Mailchimp-specific; earlier opened date kept (reposted 2026-10-15).",
- "confidence": "medium"
+  "company": "Mailchimp",
+  "tier": 4,
+  "checked": "2026-12-27",
+  "status": "open",
+  "postings": [
+    {
+      "title": "Software Engineer 1 Multiple Locations",
+      "url": "https://jobs.intuit.com/job/mountain-view/software-engineer-1/27595/102012325536",
+      "location": "Mountain View, California, United States; San Diego, California, United States; Oakland, California, United States; New York, New York, United States; Charlotte, North Carolina, United States",
+      "opened": "2025-08-14",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": "Degree completed within the last 12 months",
+      "live_verified": "api",
+      "level": "new-grad title",
+      "level_basis": null,
+      "no_sponsorship": false
+    }
+  ],
+  "dropped": [],
+  "last_cycle_opened": "2025-08-15",
+  "last_cycle_basis": "tracker first seen: Intuit Software Engineer 1 (Mountain View) 2025-08-15, Intuit-wide",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://jobs.intuit.com",
+  "jobs_spec": "tb:jobs.intuit.com",
+  "evidence": "2026-12-27 sweep of tb:jobs.intuit.com: read all 593. 0 possible software jobs, 1 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "tb:jobs.intuit.com is the board its careers page uses"
 }

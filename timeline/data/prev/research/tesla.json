@@ -1,7 +1,8 @@
 {
  "company": "Tesla",
  "tier": 2,
- "checked": "2026-11-17",
+ "checked": "2026-12-23",
+ "status": "open",
  "postings": [
   {
    "title": "Applied Reinforcement Learning Engineer, Whole Body Controls, Optimus",
@@ -13,7 +14,7 @@
    "live_verified": "browser",
    "deadline": null,
    "level": "unlabeled",
-   "level_basis": "'We hire at all levels, including recent graduates with ...' (job text, checked 2026-10-08); no years required",
+   "level_basis": "'We hire at all levels, including recent graduates with ...' (job text, checked 2026-12-23); no years required",
    "no_sponsorship": false
   },
   {
@@ -26,7 +27,7 @@
    "live_verified": "browser",
    "deadline": null,
    "level": "unlabeled",
-   "level_basis": "'We hire at all levels, including recent graduates with ...' (job text, checked 2026-10-08); no years required",
+   "level_basis": "'We hire at all levels, including recent graduates with ...' (job text, checked 2026-12-23); no years required",
    "no_sponsorship": false
   },
   {
@@ -39,7 +40,7 @@
    "live_verified": "browser",
    "deadline": null,
    "level": "unlabeled",
-   "level_basis": "'We hire at all levels, including recent graduates with strong deep learning fundamentals' (job text 2026-10-13); no years required",
+   "level_basis": "'We hire at all levels, including recent graduates with strong deep learning fundamentals' (job text, checked 2026-12-23); no years required",
    "no_sponsorship": false
   },
   {
@@ -61,11 +62,9 @@
  "last_cycle_basis": "tracker first-seen 'Software Engineer, Machine Learning Integration, Optimus' (Palo Alto, CA), job/245229 (no formal new-grad program; 'New Grad 2025: Software Engineer' seen 2025-06-29)",
  "excluded_reason": null,
  "no_sponsorship": false,
- "status": "open",
  "jobs_page": "https://www.tesla.com/careers/search/?site=US",
  "jobs_spec": null,
- "evidence": "2026-11-17 browser: tesla.com job pages 276000, 244485, 275999, 245750 all re-opened live with descriptions (render after a few seconds); first three say they hire recent graduates, Robotaxi role says all levels; none asks years. No formal new-grad title; counted as unlabeled. Tesla has no board API; list search not re-run, earlier postings kept.",
- "confidence": "medium",
- "slug": "tesla",
- "jobs_spec_basis": "Tesla careers site has no API; read in browser pane"
+ "jobs_spec_basis": "Tesla careers site has no API; read in browser pane",
+ "evidence": "Browser read of state API (8405 listings) and posting API: four kept postings live. Camera Systems 293368 and Demand Forecasting 293717 state no years or level, so left out.",
+ "confidence": "medium"
 }

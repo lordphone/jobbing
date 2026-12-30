@@ -1,43 +1,57 @@
 {
- "company": "Supermicro",
- "tier": 5,
- "status": "open",
- "postings": [
-  {
-   "title": "Software Engineer",
-   "url": "https://jobs.supermicro.com/job/San-Jose-Software-Engineer-Cali/1428832300/",
-   "location": "San Jose, CA",
-   "opened": "2026-09-10",
-   "date_source": "page text",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "browser",
-   "level": "unlabeled",
-   "level_basis": "1+ years of experience in Software Engineering; works closely with senior engineers; $100,000-$115,000 (req 30180)",
-   "no_sponsorship": false
-  },
-  {
-   "title": "Software Engineer",
-   "url": "https://jobs.supermicro.com/job/San-Jose-Software-Engineer-Cali/1437083400/",
-   "location": "San Jose, CA",
-   "opened": "2026-10-05",
-   "date_source": "page text",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "browser",
-   "level": "unlabeled",
-   "level_basis": "A minimum of 1 year of hands-on experience; $110,000-$140,000 (req 30426); duties mention architecting test software, borderline",
-   "no_sponsorship": false
-  }
- ],
- "dropped": [],
- "last_cycle_opened": null,
- "last_cycle_basis": "no tracker history; none found",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://jobs.supermicro.com",
- "jobs_spec": null,
- "evidence": "2026-11-20 WebFetch: pages for reqs 30180 (1+ yrs) and 30426 (1 yr) still show Apply now (page dates Oct 28/Nov 3 are reposts, earlier opened kept). Search list is 313 results, only first 25 readable. Other US SWEs need 2+ to 5+ yrs or are Sr/Staff, left out as in the earlier run.",
- "confidence": "medium",
- "checked": "2026-11-20"
+  "company": "Supermicro",
+  "tier": 5,
+  "status": "open",
+  "postings": [
+    {
+      "title": "Application Engineer",
+      "url": "https://jobs.supermicro.com/job/San-Jose-Application-Engineer-Cali/1434917600/",
+      "location": "San Jose, California, United States",
+      "opened": "on or before 2026-12-23",
+      "date_source": "first seen",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "requires 1+ years at most: \"• 1+ year of working experience in computer systems and/or servers.\"",
+      "no_sponsorship": false
+    },
+    {
+      "title": "Software Engineer",
+      "url": "https://jobs.supermicro.com/job/San-Jose-Software-Engineer-Cali/1397913300/",
+      "location": "San Jose, California, United States",
+      "opened": "2026-06-08",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "requires 0+ years at most: \"ring, Information Technology, or a related technical field (0–2 years of software development experience; relevant inter\"",
+      "no_sponsorship": false
+    },
+    {
+      "title": "Software Engineer",
+      "url": "https://jobs.supermicro.com/job/San-Jose-Software-Engineer-Cali/1458633100/",
+      "location": "San Jose, California, United States",
+      "opened": "2026-12-14",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "requires 0+ years at most: \"0-2 years' experience in software development\"",
+      "no_sponsorship": false
+    }
+  ],
+  "dropped": [],
+  "last_cycle_opened": null,
+  "last_cycle_basis": "no tracker history; none found",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://jobs.supermicro.com",
+  "jobs_spec": "sf:jobs.supermicro.com",
+  "jobs_spec_basis": "careers site is SuccessFactors-style, no API; read via HTTP search and job pages",
+  "evidence": "2026-12-27 sweep of sf:jobs.supermicro.com: read all 623. 23 possible software jobs, 3 counted.",
+  "confidence": "high",
+  "checked": "2026-12-27"
 }

@@ -1,35 +1,17 @@
 {
- "company": "Twilio",
- "tier": 3,
- "status": "open",
- "postings": [
-  {
-   "title": "Software Engineer - Platform Engineering (Software Development Engineer 1)",
-   "url": "https://job-boards.greenhouse.io/twilio/jobs/8385593",
-   "location": "Remote (US; not hireable in CA, CT, NJ, NY, PA, WA)",
-   "opened": "2026-11-18",
-   "date_source": "greenhouse first_published",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "unlabeled",
-   "level_basis": "'entry-level platform engineer'; SDE 1; requires a bachelor's and foundational Go/AWS skills, no years asked",
-   "no_sponsorship": false
-  }
- ],
- "last_cycle_opened": "2025-07-01",
- "last_cycle_basis": "tracker first seen 2025-07-01",
- "jobs_page": "https://job-boards.greenhouse.io/twilio",
- "jobs_spec": "gh:twilio",
- "evidence": "Greenhouse full board (106) read 2026-11-20. Platform Access L2 8026211 is gone (404). New entry-level SDE 1 Platform Engineering 8385593 (remote US, first published 2026-11-18) counted. SWE P2 8131089 asks 3+ yrs; rest senior or non-US.",
- "confidence": "medium",
- "dropped": [
-  {
-   "url": "https://job-boards.greenhouse.io/twilio/jobs/8026211",
-   "reason": "gone: Greenhouse API returns 404 Job not found and the page redirects to the board with error=true"
-  }
- ],
- "excluded_reason": null,
- "no_sponsorship": false,
- "checked": "2026-11-20"
+  "company": "Twilio",
+  "tier": 3,
+  "checked": "2026-12-27",
+  "status": "closed",
+  "postings": [],
+  "dropped": [],
+  "last_cycle_opened": "2025-07-01",
+  "last_cycle_basis": "tracker first seen 2025-07-01",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://job-boards.greenhouse.io/twilio",
+  "jobs_spec": "gh:twilio",
+  "evidence": "2026-12-27 sweep of gh:twilio: read all 111. 9 possible software jobs, 0 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "gh:twilio is the board its careers page uses"
 }

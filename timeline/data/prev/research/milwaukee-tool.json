@@ -1,21 +1,57 @@
 {
- "company": "Milwaukee Tool (Techtronic Industries)",
- "tier": 5,
- "status": "closed",
- "dropped": [
-  {
-   "url": "https://tti.wd1.myworkdayjobs.com/Milwaukee/job/Menomonee-Falls-WI/Software-Engineer-Agentic-AI-Automation-_R78372",
-   "reason": "gone: not on the board, cxs 404, req search finds nothing"
-  }
- ],
- "last_cycle_opened": "2025-11-01",
- "last_cycle_basis": "SimplifyJobs/vanshb03 tracker: Software Engineer - .NET/React, Menomonee Falls WI, first seen 2025-11-01",
- "jobs_page": "https://tti.wd1.myworkdayjobs.com/Milwaukee",
- "jobs_spec": "wd:tti/wd1/Milwaukee",
- "evidence": "2026-11-17 Workday CXS (272 via keyword searches) re-read. Software Engineer (Agentic AI Automation) R78372 still gone (cxs 404). Remaining SWE roles are II or Sr. Platform Engineer I R78703 (0-2 yrs) only administers email/marketing platforms, not SWE, left out.",
- "confidence": "medium",
- "checked": "2026-11-17",
- "postings": [],
- "excluded_reason": null,
- "no_sponsorship": false
+  "company": "Milwaukee Tool (Techtronic Industries)",
+  "tier": 5,
+  "checked": "2026-12-23",
+  "status": "open",
+  "postings": [
+    {
+      "title": "Data Engineer II",
+      "url": "https://tti.wd1.myworkdayjobs.com/Milwaukee/job/Menomonee-Falls-WI/Sr-Data-Engineer_R76328",
+      "location": "Menomonee Falls, WI",
+      "opened": "2026-12-22",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "'2+ years of experience in data engineering'",
+      "no_sponsorship": true
+    },
+    {
+      "title": "Machine Learning Engineer II",
+      "url": "https://tti.wd1.myworkdayjobs.com/Milwaukee/job/Brookfield-WI/Machine-Learning-Engineer-II_R79826",
+      "location": "Brookfield, WI",
+      "opened": "2026-11-20",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "'At least one year of hands-on experience'",
+      "no_sponsorship": true
+    },
+    {
+      "title": "Platform Engineer - Digital Measurement",
+      "url": "https://tti.wd1.myworkdayjobs.com/Milwaukee/job/Milwaukee-WI/Platform-Engineer---Digital-Measurement_R78704",
+      "location": "Milwaukee, WI",
+      "opened": "2026-10-22",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "requires 0+ years at most: \"0–2 years of relevant experience, including internships, coursework, personal projects, o\"",
+      "no_sponsorship": false
+    }
+  ],
+  "dropped": [],
+  "last_cycle_opened": "2025-11-01",
+  "last_cycle_basis": "SimplifyJobs/vanshb03 tracker: Software Engineer - .NET/React, Menomonee Falls WI, first seen 2025-11-01",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://tti.wd1.myworkdayjobs.com/Milwaukee",
+  "jobs_spec": "wd:tti/wd1/Milwaukee",
+  "evidence": "2026-12-23 sweep of wd:tti/wd1/Milwaukee: read all 573. 24 possible software jobs, 3 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "wd:tti/wd1/Milwaukee is the board its careers page uses"
 }

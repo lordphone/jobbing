@@ -1,39 +1,17 @@
 {
  "company": "iPipeline",
  "tier": 5,
- "status": "open",
- "postings": [
-  {
-   "title": "Java Software Developer (entry level)",
-   "url": "https://careers-ipipeline.icims.com/jobs/1741/java-software-developer-%28entry-level%29/job",
-   "location": "Wayne, PA",
-   "opened": "on or before 2026-11-10",
-   "date_source": "page text (no date shown)",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "browser",
-   "level": "new-grad title",
-   "level_basis": "title says 'entry level'; basic proficiency qualifications, works under senior guidance",
-   "no_sponsorship": false
-  }
- ],
- "dropped": [
-  {
-   "url": "https://careers-ipipeline.icims.com/jobs/1718/software-development-engineer-%28emerging-professionals-jan-2027%29/job",
-   "reason": "gone: iCIMS page 2026-11-17 says 'The requested job could not be found... no longer open' and it is absent from the 18-job list"
-  },
-  {
-   "url": "https://careers-ipipeline.icims.com/jobs/1730/software-quality-engineer-%28emerging-professional%29/job",
-   "reason": "gone: same 'no longer open' error on 2026-11-17 and absent from the job list"
-  }
- ],
+ "checked": "2026-12-27",
+ "status": "unknown",
+ "postings": [],
+ "dropped": [],
  "last_cycle_opened": null,
- "last_cycle_basis": "no tracker history found",
+ "last_cycle_basis": "none found",
  "excluded_reason": null,
  "no_sponsorship": false,
- "jobs_page": "https://careers-ipipeline.icims.com",
+ "jobs_page": "https://talent-ipipeline.icims.com",
  "jobs_spec": null,
- "evidence": "iCIMS list (18 jobs, 1 page) read over HTTP 2026-11-20: Java Software Developer (entry level) 1741 live, basic-proficiency quals. Software Quality Engineer (Emerging Professional Jan 2027) 1730 Ft. Lauderdale is a QA/test role with no sponsorship (no OPT), left out. SDE Emerging Professionals 1718 not found.",
- "confidence": "medium",
- "checked": "2026-11-20"
+ "evidence": "talent-ipipeline.icims.com DNS has no address (curl, dig) on 2026-12-27, so board unread. Last good read 12-07 found no US entry-level SWE.",
+ "confidence": "low",
+ "jobs_spec_basis": "careers page links talent-ipipeline.icims.com, which does not resolve"
 }

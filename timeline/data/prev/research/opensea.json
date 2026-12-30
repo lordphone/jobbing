@@ -1,7 +1,7 @@
 {
   "company": "OpenSea",
   "tier": 4,
-  "checked": "2026-11-17",
+  "checked": "2026-12-23",
   "status": "no_program_found",
   "postings": [],
   "dropped": [],
@@ -10,7 +10,8 @@
   "excluded_reason": null,
   "no_sponsorship": false,
   "jobs_page": "https://opensea.io/careers",
-  "jobs_spec": null,
-  "evidence": "opensea.io/careers fetched 2026-11-17 says not actively hiring, no open positions; Ashby API lists 0 jobs. No entry-level SWE, no tracker history.",
-  "confidence": "medium"
+  "jobs_spec": "ashby:opensea",
+  "evidence": "2026-12-23 sweep of ashby:opensea: read all 2. 0 possible software jobs, 0 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "ashby:opensea is the board its careers page uses"
 }

@@ -1,16 +1,57 @@
 {
   "company": "MatX",
   "tier": 3,
-  "checked": "2026-11-20",
-  "status": "not_yet",
-  "postings": [],
-  "dropped": [],
+  "status": "open",
   "last_cycle_opened": "2025-12-02",
   "last_cycle_basis": "tracker first seen 2025-12-02",
   "excluded_reason": null,
   "no_sponsorship": false,
   "jobs_page": "https://jobs.ashbyhq.com/matx",
   "jobs_spec": "ashby:matx",
-  "evidence": "Ashby full board (41) read 2026-11-20: no new-grad title; 2027 internships only. SWE roles list Early/Mid/Senior pay bands in one posting and no entry-level requirement, so not counted; Kernels is 10+ yrs.",
-  "confidence": "medium"
+  "jobs_spec_basis": "saved board confirmed; full Ashby board (53) read 2026-12-18",
+  "evidence": "2026-12-27 sweep of ashby:matx: read all 54. 11 possible software jobs, 3 counted.",
+  "confidence": "high",
+  "checked": "2026-12-27",
+  "dropped": [],
+  "postings": [
+    {
+      "title": "Runtime Engineer",
+      "url": "https://jobs.ashbyhq.com/matx/83eeb688-261b-4723-8f3f-90475a6e10cf",
+      "location": "Mountain View",
+      "opened": "2026-05-27",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "Levels include \"Early Career - $160,000 - $250,000\"",
+      "no_sponsorship": false
+    },
+    {
+      "title": "Software Engineer, AI Tooling",
+      "url": "https://jobs.ashbyhq.com/matx/4d6a4a63-2430-4ada-86b7-4c17cecad6b5",
+      "location": "Mountain View",
+      "opened": "2026-09-22",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "Pay bands include \"Early Career - $160,000 - $275,000\"",
+      "no_sponsorship": false
+    },
+    {
+      "title": "System Software Engineer, Linux Driver and Driver Adjacent",
+      "url": "https://jobs.ashbyhq.com/matx/22b757ee-40cd-455e-8b66-4334abf8fbc8",
+      "location": "Mountain View",
+      "opened": "2026-09-17",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "Pay bands include \"Early Career - $160,000 - $275,000\"",
+      "no_sponsorship": false
+    }
+  ]
 }

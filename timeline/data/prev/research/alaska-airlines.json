@@ -1,17 +1,16 @@
 {
  "company": "Alaska Airlines (Alaska Air Group)",
  "tier": 5,
+ "checked": "2026-12-23",
  "status": "no_program_found",
+ "postings": [],
+ "dropped": [],
  "last_cycle_opened": null,
- "last_cycle_basis": "jobs.py history: no entries",
+ "last_cycle_basis": null,
+ "excluded_reason": null,
+ "no_sponsorship": false,
  "jobs_page": "https://careers.alaskaair.com/jobs/",
  "jobs_spec": null,
- "jobs_spec_basis": "saved page confirmed; careers.alaskaair.com is the company's own list",
- "evidence": "careers.alaskaair.com (about 72 jobs) read in browser 2026-11-17: Corporate & Operations category shows only Principal Software Engineer and managers/directors; the rest are pilots, mechanics, airport, flight attendant. No entry-level software role.",
- "confidence": "medium",
- "checked": "2026-11-17",
- "dropped": [],
- "postings": [],
- "excluded_reason": null,
- "no_sponsorship": false
+ "evidence": "careers.alaskaair.com jobs sitemap (79 job URLs, full list) read 2026-12-23: software roles are Senior or Principal AI and Mobile engineers; rest operations and non-software. No entry SWE.",
+ "confidence": "medium"
 }

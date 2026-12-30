@@ -1,43 +1,31 @@
 {
   "company": "Brown & Brown Insurance",
   "tier": 5,
-  "checked": "2026-11-20",
+  "status": "open",
   "postings": [
     {
       "title": "Junior HubSpot Developer",
       "url": "https://bbinsurance.wd1.myworkdayjobs.com/careers/job/Plano-TX-USA/Junior-HubSpot-Developer_R26_0000003694",
-      "location": "Plano, TX",
+      "location": "Plano, TX, USA",
       "opened": "2026-10-15",
-      "date_source": "tracker first seen (Workday startDate 2026-11-01 is a repost)",
+      "date_source": "job board",
       "deadline": null,
       "grad_window": null,
       "live_verified": "api",
-      "level": "unlabeled",
-      "level_basis": "'entry-level member of the HubSpot Delivery team'; '0-2 years of software or web development experience'",
-      "no_sponsorship": false
-    },
-    {
-      "title": "Software Engineer",
-      "url": "https://bbinsurance.wd1.myworkdayjobs.com/careers/job/Olivette-MO-USA/Software-Engineer_R26_0000003648",
-      "location": "Olivette, MO",
-      "opened": "2026-11-19",
-      "date_source": "workday startDate",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "unlabeled",
-      "level_basis": "'someone early in their career who wants hands-on experience across the full stack'; no years required",
+      "level": "new-grad title",
+      "level_basis": null,
       "no_sponsorship": false
     }
   ],
-  "dropped": [],
-  "last_cycle_opened": null,
   "last_cycle_basis": "none found",
-  "excluded_reason": null,
-  "no_sponsorship": false,
   "jobs_page": "https://bbinsurance.wd1.myworkdayjobs.com/careers",
   "jobs_spec": "wd:bbinsurance/wd1/careers",
-  "status": "open",
-  "evidence": "Workday cxs search 2026-11-20 (engineer, 41 hits) and detail pages read: both roles live with Apply enabled. Data Engineer asks 4+ yrs, Cloud Platform Engineer 5+ yrs, others senior. Same two postings as previous run.",
-  "confidence": "medium"
+  "jobs_spec_basis": "saved board confirmed: bbinsurance careers is the company site; board read in full (283)",
+  "evidence": "2026-12-27 sweep of wd:bbinsurance/wd1/careers: read all 284. 5 possible software jobs, 1 counted.",
+  "confidence": "high",
+  "checked": "2026-12-27",
+  "dropped": [],
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "last_cycle_opened": null
 }

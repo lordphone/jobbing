@@ -1,22 +1,17 @@
 {
- "company": "Microchip Technology",
- "tier": 5,
- "status": "closed",
- "postings": [],
- "dropped": [
-  {
-   "url": "https://microchiphr.wd5.myworkdayjobs.com/external/job/CA---San-Jose---3850-N-First-St/Engineer-I---Software_R4657-26",
-   "reason": "gone: detail says CLOSED (Workday permission denied), not on the board"
-  }
- ],
- "last_cycle_opened": "2025-10-17",
- "last_cycle_basis": "tracker first seen: Engineer I - Software (FPGA Place and Route), San Jose CA 2025-10-17",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://microchiphr.wd5.myworkdayjobs.com/external",
- "jobs_spec": "wd:microchiphr/wd5/external",
- "jobs_spec_basis": "saved board confirmed; Workday board read 2026-11-20 (340 listed)",
- "evidence": "Workday board re-read 2026-11-20 (full, 340). Engineer I - Software San Jose R4657-26 still CLOSED per detail. Toronto Software Engineer R4603-26 asks 5 yrs; other Engineer I roles are hardware/foundry. No entry SWE.",
- "confidence": "medium",
- "checked": "2026-11-20"
+  "company": "Microchip Technology",
+  "tier": 5,
+  "checked": "2026-12-27",
+  "status": "not_yet",
+  "postings": [],
+  "dropped": [],
+  "last_cycle_opened": "2025-10-17",
+  "last_cycle_basis": "tracker first seen: Engineer I - Software (FPGA Place and Route), San Jose CA 2025-10-17",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://microchiphr.wd5.myworkdayjobs.com/external",
+  "jobs_spec": "wd:microchiphr/wd5/external",
+  "evidence": "2026-12-27 sweep of wd:microchiphr/wd5/external: read all 530. 51 possible software jobs, 0 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "saved board unflagged, jobs.py board read in full (526 postings)"
 }

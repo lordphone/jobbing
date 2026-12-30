@@ -1,30 +1,17 @@
 {
   "company": "PwC",
   "tier": 5,
-  "status": "open",
+  "status": "closed",
   "last_cycle_opened": null,
   "last_cycle_basis": "jobs.py history: no SWE-titled PwC posting between 2025-07 and 2026-01; closest prior entry is Associate - Data Engineer (Tampa) 2026-03-13",
   "jobs_page": "https://pwc.wd3.myworkdayjobs.com/US_Entry_Level_Careers",
   "jobs_spec": "wd:pwc/wd3/US_Entry_Level_Careers",
-  "evidence": "Browser read of Workday US_Entry_Level_Careers 2026-11-17 (search 'software' returns 2 jobs): AIT Software Engineering Associate Winter 2027 live with Apply, posted 2026-11-16, ends 2026-11-20, requires pursuing/completed Bachelor's. Earlier API read: PwC does not intend to hire entry-level candidates needing H-1B sponsorship. Full board not re-listed (API rate-limited).",
+  "evidence": "2026-12-23 sweep of wd:pwc/wd3/US_Entry_Level_Careers: read all 20. 1 possible software jobs, 0 counted.",
   "confidence": "high",
-  "checked": "2026-11-17",
-  "postings": [
-    {
-      "title": "Assurance Innovation & Technology (AIT) - Software Engineering - Associate - Winter 2027",
-      "url": "https://pwc.wd3.myworkdayjobs.com/US_Entry_Level_Careers/job/IL-Rosemont/Assurance-Innovation---Technology--AIT----Software-Engineering---Associate---Winter-2027_768636WD-1",
-      "location": "Rosemont, IL; Tampa, FL; Boston, MA; New York, NY",
-      "opened": "2026-11-16",
-      "date_source": "workday startDate",
-      "deadline": "2026-11-20",
-      "grad_window": "Winter 2027 start",
-      "live_verified": "browser",
-      "level": "new-grad title",
-      "level_basis": "Associate - Winter 2027; requires currently pursuing or completed Bachelor's degree",
-      "no_sponsorship": true
-    }
-  ],
+  "checked": "2026-12-23",
   "dropped": [],
+  "postings": [],
   "excluded_reason": null,
-  "no_sponsorship": true
+  "no_sponsorship": false,
+  "jobs_spec_basis": "wd:pwc/wd3/US_Entry_Level_Careers is the board its careers page uses"
 }

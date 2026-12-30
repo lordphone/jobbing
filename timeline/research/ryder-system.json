@@ -1,16 +1,31 @@
 {
- "company": "Ryder System",
- "tier": 5,
- "checked": "2026-11-20",
- "status": "not_yet",
- "postings": [],
- "dropped": [],
- "last_cycle_opened": "2025-11-01",
- "last_cycle_basis": "tracker first seen 2025-11-01 (IT Corporate Fellowship, Coral Gables FL); Application Developer 1 first seen 2026-01-21",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://ryder.wd5.myworkdayjobs.com/RyderCareers",
- "jobs_spec": "wd:ryder/wd5/RyderCareers",
- "evidence": "Workday board (20, full) read 2026-11-20: only Application Development and Support Engineer II (guides Level I engineers, not entry), Application Developer IV, Software Quality Lead and manager roles. IT Corporate Fellowship is veterans-only. Entry developer track existed last cycle, none live.",
- "confidence": "medium"
+  "company": "Ryder System",
+  "tier": 5,
+  "status": "open",
+  "last_cycle_opened": "2025-11-01",
+  "last_cycle_basis": "tracker first seen: Information Technology Corporate Fellowship, Coral Gables FL (ryder.wd5 RyderCareers)",
+  "jobs_page": "https://ryder.wd5.myworkdayjobs.com/RyderCareers",
+  "jobs_spec": "wd:ryder/wd5/RyderCareers",
+  "evidence": "2026-12-27 sweep of wd:ryder/wd5/RyderCareers: read all 1694. 4 possible software jobs, 1 counted.",
+  "confidence": "high",
+  "postings": [
+    {
+      "title": "Application Development and Support Engineer II",
+      "url": "https://ryder.wd5.myworkdayjobs.com/RyderCareers/job/USA---Coral-Gables-FL-33134/Application-Development-and-Support-Engineer-II_R188185",
+      "location": "USA - Coral Gables FL 33134; USA - Remote GA; USA - Remote NC; USA - Remote FL; USA - Remote VA; USA - Remote MA",
+      "opened": "2026-10-29",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "'Two (2) years to Four (4) years' in application support or development",
+      "no_sponsorship": false
+    }
+  ],
+  "dropped": [],
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "checked": "2026-12-27",
+  "jobs_spec_basis": "wd:ryder/wd5/RyderCareers is the board its careers page uses"
 }

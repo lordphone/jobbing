@@ -1,17 +1,17 @@
 {
   "company": "Terex",
   "tier": 5,
+  "checked": "2026-12-27",
   "status": "no_program_found",
   "postings": [],
+  "dropped": [],
   "last_cycle_opened": "2025-08-01",
-  "last_cycle_basis": "tracker first seen 2025-08-01: Software Engineer I - 3rd Eye, Austin TX (closed): https://terex.wd1.myworkdayjobs.com/terexcareers/job/USA-TX-Austin/Software-Engineer-I--3rd-Eye_REQ-9369",
+  "last_cycle_basis": "tracker first seen 2025-08-01: Software Engineer I - 3rd Eye, Austin TX (closed)",
+  "excluded_reason": null,
+  "no_sponsorship": false,
   "jobs_page": "https://terex.wd1.myworkdayjobs.com/terexcareers",
   "jobs_spec": "wd:terex/wd1/terexcareers",
-  "jobs_spec_basis": "terex.com/careers links to terex.wd1.myworkdayjobs.com/terexcareers; jobs.py board lists 195 postings",
-  "evidence": "Workday API board (452, full) read 2026-11-20: entry titles are mechanical, electrical, manufacturing and sales engineering; the only data engineer is Bangalore. No software engineering entry roles in US/Canada.",
-  "confidence": "medium",
-  "checked": "2026-11-20",
-  "dropped": [],
-  "excluded_reason": null,
-  "no_sponsorship": false
+  "evidence": "2026-12-27 sweep of wd:terex/wd1/terexcareers: read all 468. 7 possible software jobs, 0 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "wd:terex/wd1/terexcareers is the board its careers page uses"
 }

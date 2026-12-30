@@ -1,32 +1,33 @@
 {
   "company": "CDPHP",
   "tier": 5,
-  "checked": "2026-11-20",
+  "checked": "2026-12-27",
+  "status": "open",
   "postings": [
     {
-      "title": "AI Engineer (I/II)",
-      "url": "https://lthc.wd1.myworkdayjobs.com/CDPHPCareers/job/Rochester/AI-Engineer-I-II_JR103556",
-      "location": "Rochester, NY; Buffalo, NY; Utica, NY; DeWitt, NY; Binghamton, NY; Albany, NY",
-      "opened": "2026-11-10",
-      "date_source": "tracker first seen (workday startDate 2026-11-11)",
+      "title": "Publishing Systems Engineer",
+      "url": "https://lthc.wd1.myworkdayjobs.com/CDPHPCareers/job/Rochester/Publishing-Systems-Engineer_JR104443",
+      "location": "Rochester; Buffalo; Utica; Dewitt; Binghamton; Albany",
+      "opened": "2026-12-17",
+      "date_source": "job board",
       "deadline": null,
       "grad_window": null,
       "live_verified": "api",
       "level": "unlabeled",
-      "level_basis": "Level I: Bachelor's degree required, no years asked, relevant coursework or internship; Level I pay from $60,410",
+      "level_basis": "Level I 'Develops code'; Bachelor's, no years; hires Level I to III",
       "no_sponsorship": false
     },
     {
       "title": "Software Engineer - ETL",
       "url": "https://lthc.wd1.myworkdayjobs.com/CDPHPCareers/job/Rochester/Software-Engineer---ETL_JR104172",
-      "location": "Rochester, NY; Buffalo, NY; Utica, NY; DeWitt, NY; Binghamton, NY; Albany, NY",
+      "location": "Rochester; Buffalo; Utica; Dewitt; Binghamton; Albany",
       "opened": "2026-11-11",
-      "date_source": "tracker first seen (workday startDate 2026-11-12)",
+      "date_source": "job board",
       "deadline": null,
       "grad_window": null,
       "live_verified": "api",
       "level": "unlabeled",
-      "level_basis": "Levels I-III; all levels need an Associate's degree and basic programming knowledge, no years asked; Level I pay $60,410-$106,929",
+      "level_basis": "hires at Level I through IV; Associate's degree, \"basic understanding\"",
       "no_sponsorship": false
     }
   ],
@@ -37,8 +38,7 @@
   "no_sponsorship": false,
   "jobs_page": "https://careers.cdphp.com/us/en",
   "jobs_spec": "wd:lthc/wd1/CDPHPCareers",
-  "status": "open",
-  "evidence": "Workday board lthc/CDPHPCareers (29, full) read 2026-11-20: AI Engineer I/II and Software Engineer - ETL both still live; no years required beyond degree. Salesforce Developer left out.",
-  "confidence": "medium",
-  "jobs_spec_basis": "Careers page Apply links go to lthc.wd1 Workday CDPHPCareers."
+  "jobs_spec_basis": "careers.cdphp.com job links go to lthc.wd1 CDPHPCareers Workday; board confirmed by prior run and still lists CDPHP roles",
+  "evidence": "2026-12-27 sweep of wd:lthc/wd1/CDPHPCareers: read all 39. 7 possible software jobs, 2 counted.",
+  "confidence": "high"
 }

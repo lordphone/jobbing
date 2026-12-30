@@ -1,21 +1,31 @@
 {
   "company": "Aquatic Capital Management",
   "tier": 3,
-  "checked": "2026-11-20",
-  "status": "closed",
-  "postings": [],
-  "dropped": [
+  "checked": "2026-12-27",
+  "status": "open",
+  "postings": [
     {
-      "url": "https://job-boards.greenhouse.io/aquaticcapitalmanagement/jobs/8489226002",
-      "reason": "gone: not on the Greenhouse board and the job API returns 404 Job not found (2026-11-20)"
+      "title": "Quantitative Researcher, Early Career",
+      "url": "https://job-boards.greenhouse.io/aquaticcapitalmanagement/jobs/8489150002",
+      "location": "Chicago; New York",
+      "opened": "2026-04-01",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "new-grad title",
+      "level_basis": null,
+      "no_sponsorship": false
     }
   ],
+  "dropped": [],
   "last_cycle_opened": "2024-09-06",
   "last_cycle_basis": "tracker: New Grad SWE first seen 2024-09-08; SWE Early Career first published 2026-04-01 (off-cycle)",
   "excluded_reason": null,
   "no_sponsorship": false,
   "jobs_page": "https://job-boards.greenhouse.io/aquaticcapitalmanagement",
   "jobs_spec": "gh:aquaticcapitalmanagement",
-  "evidence": "Greenhouse full board (12) read 2026-11-20: Software Engineer, Early Career 8489226002 is gone (not on board, API 404). Remaining SWE roles ask 4+ yrs; only early-career opening is Quantitative Researcher, not SWE. Was open on 2026-11-16.",
+  "jobs_spec_basis": "saved board confirmed; greenhouse full coverage, 7 postings",
+  "evidence": "2026-12-27 sweep of gh:aquaticcapitalmanagement: read all 5. 2 possible software jobs, 1 counted.",
   "confidence": "high"
 }

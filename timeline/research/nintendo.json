@@ -1,16 +1,44 @@
 {
- "company": "Nintendo",
- "tier": 4,
- "status": "no_program_found",
- "last_cycle_opened": null,
- "last_cycle_basis": "no tracker history for permanent entry SWE",
- "jobs_page": "https://careers.nintendo.com/",
- "jobs_spec": "gh:nintendo",
- "evidence": "gh:nintendo full board (75) read 2026-11-20. CONTRACT Associate SWE Audio and CONTRACT Gameplay SWE are contract roles, not counted. SWE II (NST) needs 3+ yrs; Retro Studios and DevOps/AppSec roles are experienced; SWE roles otherwise intern or senior.",
- "confidence": "medium",
- "checked": "2026-11-20",
- "dropped": [],
- "postings": [],
- "excluded_reason": null,
- "no_sponsorship": false
+  "company": "Nintendo",
+  "tier": 4,
+  "checked": "2026-12-27",
+  "status": "open",
+  "postings": [
+    {
+      "title": "Assoc Engineer (NTD)",
+      "url": "https://careers.nintendo.com/?gh_jid=4557423009",
+      "location": "Redmond, WA",
+      "opened": "2026-12-18",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "\"entry-level position for Engineering\"; \"Produces production-ready code\"",
+      "no_sponsorship": true
+    },
+    {
+      "title": "Engineer, Security (NTD)",
+      "url": "https://careers.nintendo.com/?gh_jid=4560328009",
+      "location": "Redmond, WA",
+      "opened": "2026-12-18",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "Embedded security software; '2+ years working within platform security'",
+      "no_sponsorship": true
+    }
+  ],
+  "dropped": [],
+  "last_cycle_opened": null,
+  "last_cycle_basis": "no new-grad SWE tracker history",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://careers.nintendo.com/",
+  "jobs_spec": "gh:nintendo",
+  "evidence": "2026-12-27 sweep of gh:nintendo: read all 59. 9 possible software jobs, 2 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "gh:nintendo failed via jobs.py today; Greenhouse boards API for nintendo returned 61 jobs and careers.nintendo.com uses gh_jid links"
 }

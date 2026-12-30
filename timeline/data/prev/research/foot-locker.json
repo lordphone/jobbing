@@ -1,16 +1,17 @@
 {
  "company": "Foot Locker (part of Dick's Sporting Goods)",
  "tier": 5,
- "checked": "2026-11-17",
- "status": "closed",
+ "checked": "2026-12-23",
+ "status": "unknown",
  "postings": [],
  "dropped": [],
  "last_cycle_opened": "2025-12-05",
- "last_cycle_basis": "tracker: Technology Development Program posting first seen 2025-12-05",
+ "last_cycle_basis": "tracker first seen Technology Development Program 2025-12-05",
  "excluded_reason": null,
  "no_sponsorship": false,
  "jobs_page": "https://careers.footlocker.com",
  "jobs_spec": null,
- "evidence": "careers.footlocker.com Jibe API queried 2026-11-17 (software, engineer, developer, graduate, new grad, data): tech roles are Sr/Lead/Director or Boomi/finance integration engineers; only interns for graduate. No entry-level software posting. Earlier this-cycle posting remains gone.",
- "confidence": "medium"
+ "evidence": "careers.footlocker.com timed out in curl, WebFetch and browser pane; Dick's Workday (partial search) shows no Foot Locker software role. Tracker's 2026-09-15 Associate Software Engineer unconfirmed.",
+ "confidence": "low",
+ "jobs_spec_basis": "careers.footlocker.com is the own board; site did not answer today"
 }

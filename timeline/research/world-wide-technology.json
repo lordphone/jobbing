@@ -1,31 +1,17 @@
 {
- "company": "World Wide Technology (WWT)",
- "tier": 5,
- "checked": "2026-11-20",
- "status": "open",
- "postings": [
-  {
-   "title": "Developer - Workforce AI",
-   "url": "https://myjobs.adp.com/wwtexternalcareersite/cx/job-details?reqId=5001237506300&c=2166501&d=WWTExternalCareerSite",
-   "location": "Maryland Heights, MO",
-   "opened": "2026-11-11",
-   "date_source": "adp postingDate",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "unlabeled",
-   "level_basis": "Required qualifications list a bachelor's and 'experience developing software' with no years ask; 'work independently on assigned work... seek feedback when needed'; no lead or architecture duties; $84,800-$127,200",
-   "no_sponsorship": false
-  }
- ],
- "dropped": [],
- "last_cycle_opened": null,
- "last_cycle_basis": "none found",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://myjobs.adp.com/wwtexternalcareersite/?c=2166501&d=WWTExternalCareerSite",
- "jobs_spec": null,
- "evidence": "ADP requisitions API read 2026-11-20 (765 reqs, canApply true): Developer - Workforce AI 26-3512 (Maryland Heights, 2026-11-11) asks no years, no senior duties: borderline, kept as unlabeled. Other developers ask 3-5+ yrs; Toronto SWE AI 4-6; Data Engineer no sponsorship; 2027 interns only.",
- "confidence": "low",
- "jobs_spec_basis": "ADP careers site API (myjobs.adp.com job-requisitions, orgoid from career-site config) read in full: 765 reqs"
+  "company": "World Wide Technology (WWT)",
+  "tier": 5,
+  "checked": "2026-12-27",
+  "status": "closed",
+  "postings": [],
+  "dropped": [],
+  "last_cycle_opened": null,
+  "last_cycle_basis": "none found",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://myjobs.adp.com/wwtexternalcareersite/?c=2166501&d=WWTExternalCareerSite",
+  "jobs_spec": null,
+  "evidence": "Read all 392 ADP postings by API and opened candidates: developer/SRE/DevOps reqs need 3-5+ years or clearance; OT security consultant is not a software role. Earlier this-cycle posting stays closed.",
+  "confidence": "medium",
+  "jobs_spec_basis": "ADP careers site public job-requisitions API read in full (395); no jobs.py spec"
 }

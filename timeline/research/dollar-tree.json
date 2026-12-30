@@ -1,7 +1,6 @@
 {
   "company": "Dollar Tree",
   "tier": 5,
-  "checked": "2026-11-20",
   "status": "no_program_found",
   "postings": [],
   "dropped": [],
@@ -11,6 +10,8 @@
   "no_sponsorship": false,
   "jobs_page": "https://careers.dollartree.com/us/en/search-results",
   "jobs_spec": "wd:dollartree/wd5/dollartreeus",
-  "evidence": "Workday searches 2026-11-20 (software engineer, developer, new grad, graduate, data engineer; board over 18k roles, not full): results are warehouse, maintenance and director roles. No entry-level software role found.",
-  "confidence": "medium"
+  "jobs_spec_basis": "saved board answers keyword searches 2026-12-20 (full listing times out)",
+  "evidence": "2026-12-27 sweep of wd:dollartree/wd5/dollartreeus: searched only: 721 found with 21 searches; the board has 18125. 0 possible software jobs, 0 counted.",
+  "confidence": "medium",
+  "checked": "2026-12-27"
 }

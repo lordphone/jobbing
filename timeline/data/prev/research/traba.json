@@ -1,21 +1,17 @@
 {
   "company": "Traba",
   "tier": 4,
-  "checked": "2026-11-16",
   "status": "closed",
-  "postings": [],
-  "dropped": [
-    {
-      "url": "https://jobs.ashbyhq.com/traba/90d6307c-1bb1-4abf-8e73-7afa6a7e0a70",
-      "reason": "gone: Ashby jobPosting query returns null, not on board"
-    }
-  ],
   "last_cycle_opened": null,
   "last_cycle_basis": "none found; tracker only shows this cycle's New Grad SWE NYC first seen 2026-07-22",
-  "excluded_reason": null,
-  "no_sponsorship": false,
   "jobs_page": "https://jobs.ashbyhq.com/traba",
   "jobs_spec": "ashby:traba",
-  "evidence": "ashby:traba full board (17) 2026-11-16 lists only Senior/Staff SWE plus Summer 2027 Operations Analyst and SDR grad roles (non-software). Software Engineer New Grad NYC (90d6307c) is off the board and Ashby's jobPosting query returns null.",
-  "confidence": "medium"
+  "jobs_spec_basis": "saved board confirmed, Ashby API lists 17 postings, full",
+  "evidence": "2026-12-23 sweep of ashby:traba: read all 17. 0 possible software jobs, 0 counted.",
+  "confidence": "high",
+  "checked": "2026-12-23",
+  "postings": [],
+  "dropped": [],
+  "no_sponsorship": false,
+  "excluded_reason": null
 }

@@ -1,16 +1,57 @@
 {
   "company": "Aptiv",
   "tier": 5,
-  "checked": "2026-11-17",
-  "status": "closed",
-  "postings": [],
+  "checked": "2026-12-23",
+  "status": "open",
+  "postings": [
+    {
+      "title": "ADAS Algorithm Developer",
+      "url": "https://aptiv.wd5.myworkdayjobs.com/aptiv_careers/job/Troy-MI---USA/ADAS-Algorithm-Developer_J000704027",
+      "location": "Troy, MI - USA",
+      "opened": "2026-11-30",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "\"2+ years of experience in ADAS, computer vision\"",
+      "no_sponsorship": false
+    },
+    {
+      "title": "ADAS Planning Algorithm Engineer",
+      "url": "https://aptiv.wd5.myworkdayjobs.com/aptiv_careers/job/Troy-MI---USA/ADAS-Planning-Algorithm-Engineer_J000705049-1",
+      "location": "Troy, MI - USA",
+      "opened": "2026-12-17",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "\"2+ years of industry experience developing algorithms\"",
+      "no_sponsorship": false
+    },
+    {
+      "title": "Associate Data Developer",
+      "url": "https://aptiv.wd5.myworkdayjobs.com/aptiv_careers/job/USA-Walnut-Creek-CA---WR/Associate-Data-Developer_J000705531",
+      "location": "USA Walnut Creek, CA - WR",
+      "opened": "2026-10-21",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "new-grad title",
+      "level_basis": null,
+      "no_sponsorship": false
+    }
+  ],
   "dropped": [],
   "last_cycle_opened": null,
-  "last_cycle_basis": null,
+  "last_cycle_basis": "no entry-level SWE posting found in tracker history",
   "excluded_reason": null,
   "no_sponsorship": false,
   "jobs_page": "https://aptiv.wd5.myworkdayjobs.com/aptiv_careers",
   "jobs_spec": "wd:aptiv/wd5/aptiv_careers",
-  "evidence": "Workday cxs searches (software, graduate, entry) read 2026-11-17 (jobs.py board fails here, rate limits): US software roles are 3+ yrs (Agoura Hills SWE, Carmel GPU), 5+ yrs (DSP), 2+ yrs plus Master's and lead duties (ADAS Planning Algorithm), architect or senior, or Vehicle Software Integration Troy (EU driving licence, test-driver duties). No entry SWE live. Earlier RTOS Walnut Creek req from prior run still absent; status kept closed.",
-  "confidence": "medium"
+  "evidence": "2026-12-23 sweep of wd:aptiv/wd5/aptiv_careers: read all 818. 22 possible software jobs, 3 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "wd:aptiv/wd5/aptiv_careers is the board its careers page uses"
 }

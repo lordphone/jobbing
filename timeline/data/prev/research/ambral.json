@@ -1,30 +1,22 @@
 {
  "company": "Ambral",
  "tier": 4,
- "checked": "2026-11-17",
- "status": "open",
- "postings": [
-  {
-   "title": "Member of Technical Staff (New Grad)",
-   "url": "https://jobs.ashbyhq.com/Ambral/bfcfbd07-03b9-4e7c-82b1-b17d7c3a5e90",
-   "location": "New York, NY; San Francisco, CA",
-   "opened": "2026-08-17",
-   "date_source": "ashby publishedAt",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "new-grad title",
-   "level_basis": null,
-   "no_sponsorship": false
-  }
- ],
- "dropped": [],
+ "status": "closed",
+ "postings": [],
  "last_cycle_opened": null,
  "last_cycle_basis": "no earlier cycle in tracker history; first seen 2026-08-17",
- "excluded_reason": null,
- "no_sponsorship": false,
  "jobs_page": "https://jobs.ashbyhq.com/ambral",
  "jobs_spec": "ashby:ambral",
- "evidence": "Ashby board (3, full) read 2026-11-17: MTS (New Grad), New York and San Francisco, published 2026-08-17, live via API. MTS Evals & Post-Training asks 1-7 yrs across levels, left out. Head of Research not entry.",
- "confidence": "high"
+ "evidence": "Ashby API answers with 0 jobs and the 2027 MTS (New Grad) page returns 404, so it closed since 2026-12-18. ambral.com redirects to measuredintelligence.ai, which still links that board.",
+ "confidence": "high",
+ "checked": "2026-12-22",
+ "dropped": [
+  {
+   "url": "https://jobs.ashbyhq.com/Ambral/bfcfbd07-03b9-4e7c-82b1-b17d7c3a5e90",
+   "reason": "gone: posting page returns HTTP 404 with no posting; Ashby API lists 0 jobs; jobs.py detail says NOT ON THE BOARD"
+  }
+ ],
+ "excluded_reason": null,
+ "no_sponsorship": false,
+ "jobs_spec_basis": "company site (now measuredintelligence.ai) Careers link goes to jobs.ashbyhq.com/Ambral; 0 jobs"
 }

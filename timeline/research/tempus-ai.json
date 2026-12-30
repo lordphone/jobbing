@@ -1,17 +1,31 @@
 {
- "company": "Tempus AI",
- "tier": 4,
- "status": "not_yet",
- "last_cycle_opened": "2025-10-30",
- "last_cycle_basis": "tracker first seen: Data Engineer 1, Chicago, 2025-10-30 (https://tempus.wd5.myworkdayjobs.com/Tempus_Careers/job/Chicago/Data-Engineer-I_JR202500792)",
- "jobs_page": "https://tempus.wd5.myworkdayjobs.com/Tempus_Careers",
- "jobs_spec": "wd:tempus/wd5/Tempus_Careers",
- "evidence": "Workday full board (154) read 2026-11-20 via API: only entry-titled role is ServiceNow Engineer I (IT platform admin, not SWE). Software Engineer II needs 3 yrs; rest Senior/Staff, scientist, IT or analyst. No entry-level SWE.",
- "confidence": "high",
- "checked": "2026-11-20",
- "postings": [],
- "dropped": [],
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_spec_basis": "saved Workday board confirmed: full read 154 postings"
+  "company": "Tempus AI",
+  "tier": 4,
+  "checked": "2026-12-27",
+  "status": "open",
+  "postings": [
+    {
+      "title": "GenAI Product Builder",
+      "url": "https://tempus.wd5.myworkdayjobs.com/Tempus_Careers/job/Chicago/GenAI-Product-Builder_JR202600350",
+      "location": "Chicago; New York City",
+      "opened": "2026-12-22",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "\"2+ years\" hybrid product and software/AI engineering",
+      "no_sponsorship": false
+    }
+  ],
+  "dropped": [],
+  "last_cycle_opened": "2025-10-30",
+  "last_cycle_basis": "tracker first seen 2025-10-30: Data Engineer 1, Chicago",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://tempus.wd5.myworkdayjobs.com/Tempus_Careers",
+  "jobs_spec": "wd:tempus/wd5/Tempus_Careers",
+  "evidence": "2026-12-27 sweep of wd:tempus/wd5/Tempus_Careers: read all 195. 10 possible software jobs, 1 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "wd:tempus/wd5/Tempus_Careers is the board its careers page uses"
 }

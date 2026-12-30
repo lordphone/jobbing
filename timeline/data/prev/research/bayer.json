@@ -1,17 +1,31 @@
 {
- "company": "Bayer",
- "tier": 5,
- "checked": "2026-11-17",
- "status": "unknown",
- "postings": [],
- "dropped": [],
- "last_cycle_opened": null,
- "last_cycle_basis": "none found",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://talent.bayer.com/careers?domain=bayer.com",
- "jobs_spec": null,
- "jobs_spec_basis": "careers page job search links to talent.bayer.com Eightfold; jobs API reachable but 0 jobs today, no spec",
- "evidence": "talent.bayer.com (Eightfold) returned 0 jobs for every query on 2026-11-17, including the unfiltered list, and a posting URL gave 404, so the board looks down or empty today. 2026-11-16 read found 43 hits and only co-ops, interns and non-software roles. Web search shows Engineer II (Digital Farming, 2+ yrs, II level) not counted. Retry.",
- "confidence": "low"
+  "company": "Bayer",
+  "tier": 5,
+  "checked": "2026-12-23",
+  "status": "open",
+  "postings": [
+    {
+      "title": "NA ANZ PS Data Engineer",
+      "url": "https://bayer.wd103.myworkdayjobs.com/Bayer_External_Career_Site/job/Remote-Workforce-in-United-States-of-America-USA/NA-ANZ-PS-Data-Engineer_JR10004038",
+      "location": "Remote Workforce in United States of America, USA",
+      "opened": "2026-12-21",
+      "date_source": "job board",
+      "deadline": "2026-12-24",
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "Data engineer; 'Minimum 2 years experience' required",
+      "no_sponsorship": false
+    }
+  ],
+  "dropped": [],
+  "last_cycle_opened": null,
+  "last_cycle_basis": "none found",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://jobs.bayer.com/",
+  "jobs_spec": "wd:bayer/wd103/Bayer_External_Career_Site",
+  "evidence": "2026-12-23 sweep of wd:bayer/wd103/Bayer_External_Career_Site: read all 475. 3 possible software jobs, 1 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "wd:bayer/wd103/Bayer_External_Career_Site is the board its careers page uses"
 }

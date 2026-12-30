@@ -1,16 +1,57 @@
 {
   "company": "Box",
   "tier": 4,
-  "checked": "2026-11-20",
-  "status": "no_program_found",
-  "postings": [],
-  "dropped": [],
-  "last_cycle_opened": null,
+  "status": "open",
   "last_cycle_basis": "no tracker history",
-  "excluded_reason": null,
-  "no_sponsorship": false,
   "jobs_page": "https://job-boards.greenhouse.io/boxinc",
   "jobs_spec": "gh:boxinc",
-  "evidence": "Greenhouse board (129, full) read 2026-11-20: US engineers are Senior, Manager or III; GRC Controls Automation asks 5+ yrs; only new-grad-tagged title is Associate Technical Support Engineer in Tokyo.",
-  "confidence": "medium"
+  "evidence": "2026-12-27 sweep of gh:boxinc: read all 130. 9 possible software jobs, 3 counted.",
+  "confidence": "high",
+  "checked": "2026-12-27",
+  "postings": [
+    {
+      "title": "Scaled Sales Engineer",
+      "url": "https://job-boards.greenhouse.io/boxinc/jobs/8463090",
+      "location": "San Francisco, CA, United States",
+      "opened": "2026-12-17",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "\"2+ years of pre-sales, solutions engineering\"",
+      "no_sponsorship": false
+    },
+    {
+      "title": "Scaled Sales Engineer",
+      "url": "https://job-boards.greenhouse.io/boxinc/jobs/8463102",
+      "location": "Chicago, Illinois, United States",
+      "opened": "2026-12-17",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "\"2+ years of pre-sales, solutions engineering\"",
+      "no_sponsorship": false
+    },
+    {
+      "title": "Scaled Sales Engineer",
+      "url": "https://job-boards.greenhouse.io/boxinc/jobs/8463092",
+      "location": "New York, NY, United States",
+      "opened": "2026-12-17",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "\"2+ years of pre-sales, solutions engineering\"",
+      "no_sponsorship": false
+    }
+  ],
+  "dropped": [],
+  "last_cycle_opened": null,
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_spec_basis": "careers page Apply links go to gh:boxinc board"
 }

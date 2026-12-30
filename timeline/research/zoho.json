@@ -1,16 +1,17 @@
 {
  "company": "Zoho",
  "tier": 4,
- "checked": "2026-11-20",
+ "checked": "2026-12-27",
  "status": "no_program_found",
  "postings": [],
  "dropped": [],
  "last_cycle_opened": null,
- "last_cycle_basis": "none found",
+ "last_cycle_basis": "no tracker history; nothing found",
  "excluded_reason": null,
  "no_sponsorship": false,
  "jobs_page": "https://careers.zohocorp.com/jobs/Careers",
  "jobs_spec": null,
- "evidence": "careers.zohocorp.com/jobs/Careers page data fetched over HTTP 2026-11-20: only 2 openings (Technical Support Engineers, Sales Executives), neither a developer nor new-grad role. No SWE program found.",
+ "jobs_spec_basis": "Zoho Recruit public API (no jobs.py spec) read over HTTP",
+ "evidence": "careers.zohocorp.com public Recruit API lists two openings, Technical Support Engineers and Sales Executives, both India. No US developer or new-grad software role.",
  "confidence": "medium"
 }

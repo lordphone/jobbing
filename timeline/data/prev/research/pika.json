@@ -1,30 +1,22 @@
 {
   "company": "Pika",
   "tier": 4,
-  "checked": "2026-11-17",
-  "status": "open",
-  "postings": [
+  "checked": "2026-12-23",
+  "status": "closed",
+  "postings": [],
+  "dropped": [
     {
-      "title": "Applied AI Engineer, Creative Experiences",
       "url": "https://jobs.ashbyhq.com/pika/b075e6fb-df01-4eac-9437-1c1db97ea881",
-      "location": "Palo Alto, CA",
-      "opened": "2026-11-09",
-      "date_source": "ashby publishedAt 2026-11-10T02:23Z (Nov 9 Pacific)",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "unlabeled",
-      "level_basis": "'Open to full-time hires and interns'; no years of experience required; hackathon-style prototyping, no leadership duties",
-      "no_sponsorship": false
+      "reason": "gone: jobs.py detail says NOT ON THE BOARD and the posting page returns 404 (Applied AI Engineer, Creative Experiences)"
     }
   ],
-  "dropped": [],
   "last_cycle_opened": null,
-  "last_cycle_basis": "none found",
+  "last_cycle_basis": "no tracker history",
   "excluded_reason": null,
   "no_sponsorship": false,
   "jobs_page": "https://jobs.ashbyhq.com/pika",
   "jobs_spec": "ashby:pika",
-  "evidence": "2026-11-17 ashby:pika full board (19) re-read with posting bodies. Applied AI Engineer, Creative Experiences (published 2026-11-09, open to full-time and interns, no years required) still live, kept as unlabeled, borderline applied-research. Other SWE roles need 4-5+ yrs or senior; FDE Applied AI is client-facing, left out.",
-  "confidence": "medium"
+  "evidence": "2026-12-23 sweep of ashby:pika: read all 12. 2 possible software jobs, 0 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "ashby:pika is the board its careers page uses"
 }

@@ -1,16 +1,44 @@
 {
- "company": "Mass General Brigham",
- "tier": 5,
- "status": "not_yet",
- "last_cycle_opened": "2025-10-30",
- "last_cycle_basis": "tracker first seen 2025-10-30: Software Engineer I (mgbexternal RQ4019105), now closed",
- "jobs_page": "https://massgeneralbrigham.wd1.myworkdayjobs.com/mgbexternal",
- "jobs_spec": "wd:massgeneralbrigham/wd1/mgbexternal",
- "evidence": "Workday searched 2026-11-17 via in-page API (software engineer, developer, new grad, associate software, machine learning, data scientist, data engineer, graduate, AI; 633 unique): only Systems Engineer I (web platform admin, 1+ yrs), Data Engineer (2+ yrs data warehousing, reporting), Epic EDI Developer (2-5 yrs); research/AI roles are postdoc or bioinformatics. No entry-level SWE posting.",
- "confidence": "medium",
- "postings": [],
- "dropped": [],
- "no_sponsorship": false,
- "excluded_reason": null,
- "checked": "2026-11-17"
+  "company": "Mass General Brigham",
+  "tier": 5,
+  "status": "open",
+  "last_cycle_opened": "2025-10-30",
+  "last_cycle_basis": "tracker first seen 2025-10-30: Software Engineer I (mgbexternal RQ4019105), now closed",
+  "jobs_page": "https://massgeneralbrigham.wd1.myworkdayjobs.com/mgbexternal",
+  "jobs_spec": "wd:massgeneralbrigham/wd1/mgbexternal",
+  "evidence": "2026-12-23 sweep of wd:massgeneralbrigham/wd1/mgbexternal: searched only: 1988 found with 21 searches; the board has 2000. 13 possible software jobs, 2 counted.",
+  "confidence": "medium",
+  "checked": "2026-12-23",
+  "postings": [
+    {
+      "title": "Data Engineer",
+      "url": "https://massgeneralbrigham.wd1.myworkdayjobs.com/mgbexternal/job/Somerville-MA/Data-Engineer_RQ4083510-1",
+      "location": "Somerville-MA",
+      "opened": "2026-12-08",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "'2+ years of data warehousing development'",
+      "no_sponsorship": false
+    },
+    {
+      "title": "Data Engineer",
+      "url": "https://massgeneralbrigham.wd1.myworkdayjobs.com/mgbexternal/job/Somerville-MA/Data-Engineer_RQ4075315-1",
+      "location": "Somerville-MA",
+      "opened": "2026-12-02",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "'2–5 years of experience': lowest path is 2",
+      "no_sponsorship": false
+    }
+  ],
+  "dropped": [],
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_spec_basis": "wd:massgeneralbrigham/wd1/mgbexternal is the board its careers page uses"
 }

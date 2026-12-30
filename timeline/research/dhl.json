@@ -1,22 +1,17 @@
 {
- "company": "DHL (DHL Group, US)",
- "tier": 5,
- "checked": "2026-11-20",
- "status": "closed",
- "postings": [],
- "dropped": [
-  {
-   "url": "https://careers.dhl.com/global/en/job/DPDHGLOBAL11113014ENGLOBALEXTERNALTALENTREEF",
-   "reason": "gone: page returns HTTP 410 and Data Engineer I is no longer in the careers.dhl.com US search"
-  }
- ],
- "last_cycle_opened": null,
- "last_cycle_basis": "no new-grad SWE posting found in tracker history or on the site",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://careers.dhl.com/amer/en/students-graduates",
- "jobs_spec": null,
- "jobs_spec_basis": "Phenom site with no jobs.py spec; job page fetched over HTTP 2026-11-02",
- "evidence": "2026-11-20 careers.dhl.com Phenom search API (US and Canada filter, keywords software engineer, developer, new grad, data engineer, ML, full stack, graduate) shows no US/Canada software or entry engineering roles; Data Engineer I (Whiteland IN, posted 2026-08-25) stays gone, so closed. US engineering roles are industrial engineering, WMS or HR data engineer.",
- "confidence": "medium"
+  "company": "DHL (DHL Group, US)",
+  "tier": 5,
+  "status": "no_program_found",
+  "postings": [],
+  "last_cycle_opened": null,
+  "last_cycle_basis": "No tracker or careers-page entry-level SWE in the 2025-07 to 2026-01 window",
+  "jobs_page": "https://careers.dhl.com/amer/en/students-graduates",
+  "jobs_spec": "ph:careers.dhl.com/amer/en/search-results",
+  "evidence": "2026-12-27 sweep of ph:careers.dhl.com/amer/en/search-results: searched only: 300 found; the board has 7542. 2 possible software jobs, 0 counted.",
+  "confidence": "medium",
+  "dropped": [],
+  "checked": "2026-12-27",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_spec_basis": "ph:careers.dhl.com/amer/en/search-results is the board its careers page uses"
 }

@@ -1,8 +1,8 @@
 {
   "company": "Intercontinental Exchange (ICE)",
   "tier": 4,
-  "checked": "2026-11-20",
-  "status": "open",
+  "checked": "2026-12-27",
+  "status": "unknown",
   "postings": [
     {
       "title": "Full Stack Developer (Settlements platform)",
@@ -12,7 +12,7 @@
       "date_source": "icims datePosted",
       "deadline": null,
       "grad_window": null,
-      "live_verified": "browser",
+      "live_verified": "no",
       "level": "unlabeled",
       "level_basis": "requires 2+ yrs Java and 1+ yrs JavaScript framework; development with guidance from senior engineers",
       "no_sponsorship": false
@@ -25,7 +25,7 @@
       "date_source": "icims datePosted",
       "deadline": null,
       "grad_window": null,
-      "live_verified": "browser",
+      "live_verified": "no",
       "level": "unlabeled",
       "level_basis": "'We are hiring at the 2+ year experience level'; no lead or mentor duties; $130,000-160,000",
       "no_sponsorship": false
@@ -38,7 +38,7 @@
       "date_source": "icims datePosted",
       "deadline": null,
       "grad_window": null,
-      "live_verified": "browser",
+      "live_verified": "no",
       "level": "unlabeled",
       "level_basis": "requires 2+ yrs Java; 'with guidance from senior engineers', no lead or mentor duties; same profile as the counted Atlanta Full Stack Developer; posted 2025-09, still listed",
       "no_sponsorship": false
@@ -51,7 +51,7 @@
       "date_source": "icims datePosted",
       "deadline": null,
       "grad_window": null,
-      "live_verified": "browser",
+      "live_verified": "no",
       "level": "unlabeled",
       "level_basis": "Associate title; requires '1+ years of professional software development experience or equivalent experience'",
       "no_sponsorship": false
@@ -64,22 +64,9 @@
       "date_source": "page text (iCIMS datePosted)",
       "deadline": null,
       "grad_window": null,
-      "live_verified": "api",
+      "live_verified": "no",
       "level": "new-grad title",
       "level_basis": "Junior in title; trains on test automation tools (Cypress, Playwright, Selenium)",
-      "no_sponsorship": false
-    },
-    {
-      "title": "Associate Software Developer",
-      "url": "https://careers-ice.icims.com/jobs/14039/associate-software-developer/job",
-      "location": "Jacksonville, FL",
-      "opened": "2026-11-17",
-      "date_source": "icims datePosted",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "browser",
-      "level": "unlabeled",
-      "level_basis": "Associate title; requires '0-2+ years of professional software development experience'",
       "no_sponsorship": false
     }
   ],
@@ -88,9 +75,8 @@
   "last_cycle_basis": "tracker history: 'Software Engineer 1' Jacksonville FL first seen 2026-02-24 (careers-ice.icims.com/jobs/12331)",
   "excluded_reason": null,
   "no_sponsorship": false,
-  "jobs_page": "https://careers-ice.icims.com",
+  "jobs_page": "https://careers.ice.com/jobs",
   "jobs_spec": null,
-  "evidence": "iCIMS search lists and posting pages re-read 2026-11-20 over HTTP (208 listings across software, developer, engineer, junior, associate queries): 13532 (1+), 13120, 13416, 11195 (2+), 14205, 14039 (0-2+) all still listed with datePosted unchanged. Other Java, Full Stack, Data and SDET roles need 3+ yrs, left out.",
-  "confidence": "high",
-  "jobs_spec_basis": "careers-ice.icims.com is ICE careers site; read list and posting pages via HTTP"
+  "evidence": "careers.ice.com timed out again (browser twice, curl). Postings kept from the 2026-12-07 read, not re-verified; an unread board is not a closed posting.",
+  "confidence": "low"
 }

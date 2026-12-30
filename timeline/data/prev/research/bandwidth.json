@@ -1,16 +1,44 @@
 {
   "company": "Bandwidth",
   "tier": 5,
-  "checked": "2026-11-16",
-  "status": "no_program_found",
-  "postings": [],
-  "dropped": [],
+  "status": "open",
+  "postings": [
+    {
+      "title": "Software Engineer (Developer Relations, SI Integrations)",
+      "url": "https://job-boards.greenhouse.io/bandwidth/jobs/8448193",
+      "location": "Raleigh, NC",
+      "opened": "2026-12-11",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "requires 2+ years at most: \"You Need: 2+ years of professional software engineering experience (or equivalent hands-on experie\"",
+      "no_sponsorship": false
+    },
+    {
+      "title": "Software Engineer (Voice)",
+      "url": "https://job-boards.greenhouse.io/bandwidth/jobs/8400122",
+      "location": "Raleigh, NC",
+      "opened": "2026-11-24",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "requires 2+ years at most: \"You Need: 2 - 4 years of professional software engineering experience, mainly backend, including feat\"",
+      "no_sponsorship": false
+    }
+  ],
   "last_cycle_opened": null,
-  "last_cycle_basis": "no tracker new-grad SWE history in window",
-  "excluded_reason": null,
-  "no_sponsorship": false,
+  "last_cycle_basis": "no new-grad SWE posting found in tracker history (jobs.py history)",
   "jobs_page": "https://job-boards.greenhouse.io/bandwidth",
   "jobs_spec": "gh:bandwidth",
-  "evidence": "Greenhouse full board (22) read 2026-11-16: Applied AI Engineer (Raleigh) needs expert AI infrastructure, owning LLM platforms, strong AWS and deep Kubernetes, no entry wording, left out; other engineering roles are Sr. No entry-level SWE.",
-  "confidence": "medium"
+  "evidence": "2026-12-23 sweep of gh:bandwidth: read all 39. 2 possible software jobs, 2 counted.",
+  "confidence": "high",
+  "checked": "2026-12-23",
+  "dropped": [],
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_spec_basis": "gh:bandwidth is the board its careers page uses"
 }

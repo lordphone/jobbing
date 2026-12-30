@@ -1,49 +1,57 @@
 {
   "company": "DraftKings",
   "tier": 4,
-  "checked": "2026-11-20",
   "status": "open",
   "postings": [
     {
+      "title": "Database Reliability Engineer",
+      "url": "https://draftkings.wd1.myworkdayjobs.com/Campus_Career_Portal/job/Boston-MA/Database-Reliability-Engineer_JR14784-4",
+      "location": "Boston, MA; Remote - US",
+      "opened": "2026-12-08",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "\"At least 2 years\" database reliability; infrastructure engineering",
+      "no_sponsorship": false
+    },
+    {
       "title": "Software Engineer (December 2026 Grads)",
       "url": "https://draftkings.wd1.myworkdayjobs.com/Campus_Career_Portal/job/Remote---Canada/Software-Engineer--December-2026-Grads-_JR15324",
-      "location": "Remote (Canada, no city listed)",
+      "location": "Remote - Canada",
       "opened": "2026-10-23",
-      "date_source": "workday startDate",
+      "date_source": "job board",
       "deadline": null,
       "grad_window": "degree completed by December 2026",
       "live_verified": "api",
-      "level": "new-grad title",
-      "level_basis": "Campus Careers Portal; Dec 2026 grads title",
+      "level": "unlabeled",
+      "level_basis": "requires 2+ years at most: \"What You’ll Bring 2+ years of professional software engineering experience.\"",
       "no_sponsorship": false
     },
     {
       "title": "Software Engineer, Casino",
       "url": "https://draftkings.wd1.myworkdayjobs.com/Campus_Career_Portal/job/Remote---Canada/Software-Engineer--Casino_JR15319-1",
-      "location": "Remote (Canada, no city listed)",
+      "location": "Remote - Canada",
       "opened": "2026-11-05",
-      "date_source": "workday startDate",
+      "date_source": "job board",
       "deadline": null,
       "grad_window": null,
       "live_verified": "api",
       "level": "unlabeled",
-      "level_basis": "posted on Campus_Career_Portal; requires 'At least 1 year of experience'; works 'in close collaboration with senior engineers'",
+      "level_basis": "\"At least 1 year of experience as a Software Engineer\"; Remote Canada",
       "no_sponsorship": false
-    }
-  ],
-  "dropped": [
-    {
-      "url": "https://draftkings.wd1.myworkdayjobs.com/Campus_Career_Portal/job/Boston-MA/Software-Engineer--December-2026-Grads-_JR15389",
-      "reason": "gone: jobs.py detail says CLOSED and it is not in the Campus_Career_Portal board (12 postings)"
     }
   ],
   "last_cycle_opened": "2025-10-22",
   "last_cycle_basis": "tracker first seen: Software Engineer (Remote US) https://draftkings.wd1.myworkdayjobs.com/draftkings/job/Remote---US/Software-Engineer_JR13105-3",
-  "excluded_reason": null,
-  "no_sponsorship": false,
   "jobs_page": "https://careers.draftkings.com/jobs/",
   "jobs_spec": "wd:draftkings/wd1/draftkings",
-  "evidence": "2026-11-20 Workday API: Campus_Career_Portal (12) and main board (71) read in full. Boston JR15389 now CLOSED; two Remote-Canada SWE postings (JR15324, JR15319) still live via API, kept. Others are interns/co-ops, Associate Data Engineer is data.",
+  "jobs_spec_basis": "saved board confirmed; campus postings sit on Campus_Career_Portal site of same tenant",
+  "evidence": "2026-12-27 sweep of wd:draftkings/wd1/draftkings: read all 48; wd:draftkings/wd1/Campus_Career_Portal: read all 8. 5 possible software jobs, 3 counted.",
   "confidence": "high",
-  "jobs_spec_basis": "saved board wd:draftkings/wd1/draftkings confirmed; campus postings on Campus_Career_Portal site, same tenant"
+  "dropped": [],
+  "checked": "2026-12-27",
+  "excluded_reason": null,
+  "no_sponsorship": false
 }

@@ -1,16 +1,44 @@
 {
   "company": "Fireworks AI",
   "tier": 2,
-  "status": "closed",
+  "checked": "2026-12-27",
+  "status": "open",
+  "postings": [
+    {
+      "title": "Member of Technical Staff, Evals Platform",
+      "url": "https://jobs.ashbyhq.com/fireworks/cca38fd5-9cbd-4cee-8fdb-d6e6d230b036",
+      "location": "San Mateo",
+      "opened": "2025-10-30",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "\"1–7 years\" experience, \"hiring at multiple levels\"",
+      "no_sponsorship": false
+    },
+    {
+      "title": "Member of Technical Staff, Research",
+      "url": "https://jobs.ashbyhq.com/fireworks/ee35bd97-43f9-4574-8ab7-81debd5d3d1a",
+      "location": "San Mateo; Greater Seattle Area",
+      "opened": "2026-08-04",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "Experience \"demonstrated via internships... coding competitions\"; PhD only preferred",
+      "no_sponsorship": false
+    }
+  ],
   "dropped": [],
   "last_cycle_opened": "2025-10-13",
   "last_cycle_basis": "tracker first seen: 'Software Engineer - Early Career - Cloud Infrastructure' (Greenhouse job 4036755009)",
+  "excluded_reason": null,
+  "no_sponsorship": false,
   "jobs_page": "https://jobs.ashbyhq.com/fireworks",
   "jobs_spec": "ashby:fireworks",
-  "evidence": "Ashby API (105, full) read 2026-11-20: 2027 MTS New Grad postings (Oct-Nov 2026 tracker) NOT ON THE BOARD, gone. Only 2026 PhD New Grad role remains (PhD, last cycle, not counted). Other MTS roles ask 3+ yrs; Evals Platform 1-7 yrs multi-level, not counted.",
+  "evidence": "2026-12-27 sweep of ashby:fireworks: read all 101. 25 possible software jobs, 2 counted.",
   "confidence": "high",
-  "postings": [],
-  "checked": "2026-11-20",
-  "excluded_reason": null,
-  "no_sponsorship": false
+  "jobs_spec_basis": "ashby:fireworks is the board its careers page uses"
 }

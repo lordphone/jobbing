@@ -1,43 +1,22 @@
 {
   "company": "ExxonMobil",
   "tier": 5,
-  "checked": "2026-11-20",
-  "status": "open",
-  "postings": [
+  "status": "closed",
+  "postings": [],
+  "dropped": [
     {
-      "title": "Students Seeking Full-Time Employment in Trading",
       "url": "https://jobs.exxonmobil.com/job/Spring-Students-Seeking-Full-Time-Employment-in-Trading-TX-77389/1417890600/",
-      "location": "Spring, TX",
-      "opened": "2026-08-10",
-      "date_source": "tracker first seen (job list now shows Nov 5, 2026)",
-      "deadline": null,
-      "grad_window": "Graduating 2026/2027 or within last three years",
-      "live_verified": "browser",
-      "level": "new-grad title",
-      "level_basis": "Global Trading new-grad program; Trading Data, Analytics and AI track covers data engineering, software development and AI; borderline SWE, other tracks are trading analytics",
-      "no_sponsorship": false
-    },
-    {
-      "title": "2026USH - Trading Desk Full Stack Developer",
-      "url": "https://jobs.exxonmobil.com/job/Spring-2026USH-Trading-Desk-Full-Stack-Developer-TX-77389/1424876900/",
-      "location": "Spring, TX",
-      "opened": "2026-09-29",
-      "date_source": "page text (earlier run datePosted; job list shows Oct 28, 2026)",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "browser",
-      "level": "unlabeled",
-      "level_basis": "2026USH university-hire req code; required quals list a Bachelor's degree with no years of experience; no lead or senior duties",
-      "no_sponsorship": false
+      "reason": "ruled out: Trading development program, not software engineering"
     }
   ],
-  "dropped": [],
   "last_cycle_opened": "2025-10-31",
-  "last_cycle_basis": "tracker: Engineering Students Seeking Full-Time Employment first seen 2025-10-31",
+  "last_cycle_basis": "2025-10-31 tracker: Engineering Students Seeking Full-Time Employment first seen 2025-10-31",
+  "jobs_page": "https://jobs.exxonmobil.com/search/",
+  "jobs_spec": "sf:jobs.exxonmobil.com",
+  "evidence": "2026-12-27 sweep of sf:jobs.exxonmobil.com: read all 521. 52 possible software jobs, 0 counted.",
+  "confidence": "high",
+  "checked": "2026-12-27",
   "excluded_reason": null,
   "no_sponsorship": false,
-  "jobs_page": "https://jobs.exxonmobil.com/search/",
-  "jobs_spec": null,
-  "evidence": "Fetched both posting pages over HTTP 2026-11-20: both still show Apply now (Global Trading new-grad program, graduating 2026/2027; 2026USH Trading Desk Full Stack Developer). Site keyword search does not filter, so no other US software role found; STEM Early Career pool not software-specific, not counted. Earlier opened dates kept (page datePosted shows later repost dates).",
-  "confidence": "medium"
+  "jobs_spec_basis": "sf:jobs.exxonmobil.com is the board its careers page uses"
 }

@@ -1,44 +1,17 @@
 {
   "company": "X",
   "tier": 4,
-  "status": "open",
-  "postings": [
-    {
-      "title": "Software Engineer, Ads Product",
-      "url": "https://job-boards.greenhouse.io/xai/jobs/5152408007",
-      "location": "Palo Alto, CA",
-      "opened": "2026-06-01",
-      "date_source": "greenhouse first_published",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "unlabeled",
-      "level_basis": "'early-career engineers can take on real ownership'; requires 1+ years incl. internships/projects; $140,000-$225,000",
-      "no_sponsorship": false
-    },
-    {
-      "title": "Software Engineer, Safety",
-      "url": "https://job-boards.greenhouse.io/xai/jobs/5297316007",
-      "location": "Palo Alto, CA",
-      "opened": "2026-11-16",
-      "date_source": "greenhouse first_published",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "unlabeled",
-      "level_basis": "Full Stack SWE; basic qualifications are only a bachelor or master in CS, no years asked; $140,000-$225,000",
-      "no_sponsorship": false
-    }
-  ],
+  "status": "excluded",
   "last_cycle_opened": null,
   "last_cycle_basis": "none found; no new-grad-labeled SWE posting on the xAI/X Greenhouse board in tracker history",
-  "jobs_page": "https://job-boards.greenhouse.io/xai",
-  "jobs_spec": "gh:xai",
-  "evidence": "gh:xai full board (301) re-read and screened 2026-11-17. Ads Product SWE still live (1+ yrs incl. projects, early-career wording). New Safety full-stack SWE (2026-11-16) asks only a CS degree, added as unlabeled. Not counted: Ads Serving/Consumer Subscriptions/Grok/Voice (2+ yrs), Super Intelligence (2+ yrs C++/Rust), Data Eng/Evals (3+).",
-  "confidence": "medium",
-  "checked": "2026-11-17",
-  "dropped": [],
-  "excluded_reason": null,
+  "excluded_reason": "us person / itar",
   "no_sponsorship": false,
-  "jobs_spec_basis": "saved gh:xai board is the careers page board; read in full"
+  "jobs_page": "https://www.spacex.com/careers/jobs?programs=SpaceXSI",
+  "jobs_spec": "gh:spacex",
+  "jobs_spec_basis": "X (xAI) careers redirect to SpaceX jobs; X-labeled roles listed on gh:spacex",
+  "evidence": "2026-12-23 sweep of gh:spacex: read all 3631. 0 possible software jobs, 0 counted.",
+  "confidence": "high",
+  "dropped": [],
+  "postings": [],
+  "checked": "2026-12-23"
 }

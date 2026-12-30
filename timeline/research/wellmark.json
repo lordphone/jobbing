@@ -1,16 +1,22 @@
 {
   "company": "Wellmark",
   "tier": 5,
+  "checked": "2026-12-27",
   "status": "closed",
+  "postings": [],
+  "dropped": [
+    {
+      "url": "https://jobs.smartrecruiters.com/wellmarkinc/744000167517149",
+      "reason": "gone: the board says closed"
+    }
+  ],
   "last_cycle_opened": "2026-04-29",
-  "last_cycle_basis": "tracker: Software Engineer first seen 2026-04-29 (outside window); Data Science Associate 2025-11-05 not SWE",
+  "last_cycle_basis": "tracker: Software Engineer first seen 2026-04-29 (outside 2025-07..2026-01 window); Data Science Associate 2025-11-05 not SWE https://jobs.smartrecruiters.com/WellmarkInc",
   "excluded_reason": null,
   "no_sponsorship": false,
   "jobs_page": "https://jobs.smartrecruiters.com/WellmarkInc",
   "jobs_spec": "sr:wellmarkinc",
-  "evidence": "sr:wellmarkinc full board (40) read 2026-11-20: earlier Software Engineer - Member Experience Delivery stays gone. Software Engineer 744000161531884 asks 1 yr but its title says open to hiring Sr, so not counted as entry. Platform Engineer 7+ yrs; others Sr/Lead or internships.",
-  "confidence": "medium",
-  "checked": "2026-11-20",
-  "dropped": [],
-  "postings": []
+  "evidence": "2026-12-27 sweep of sr:wellmarkinc: read all 47. 4 possible software jobs, 0 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "sr:wellmarkinc is the board its careers page uses"
 }

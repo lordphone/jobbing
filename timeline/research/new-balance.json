@@ -1,16 +1,17 @@
 {
   "company": "New Balance",
   "tier": 5,
-  "checked": "2026-11-20",
   "status": "no_program_found",
   "postings": [],
-  "dropped": [],
   "last_cycle_opened": null,
-  "last_cycle_basis": "no tracker history or program found",
+  "last_cycle_basis": "no new-grad SWE history found; jobs.py history empty",
   "excluded_reason": null,
   "no_sponsorship": false,
   "jobs_page": "https://newbalance.wd1.myworkdayjobs.com/Careers",
   "jobs_spec": "wd:newbalance/wd1/Careers",
-  "evidence": "Workday API full board (140) read 2026-11-20: only software title is Senior Software Engineer - ERP (Boston); rest is retail, distribution, marketing, security ops. No entry-level SWE or new-grad program.",
-  "confidence": "high"
+  "jobs_spec_basis": "saved board confirmed; careers links go to newbalance.wd1 Careers site",
+  "evidence": "2026-12-27 sweep of wd:newbalance/wd1/Careers: read all 184. 0 possible software jobs, 0 counted.",
+  "confidence": "high",
+  "dropped": [],
+  "checked": "2026-12-27"
 }

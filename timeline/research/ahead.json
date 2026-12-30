@@ -1,56 +1,30 @@
 {
- "checked": "2026-11-20",
- "postings": [
-  {
-   "title": "Associate Data Engineer",
-   "url": "https://jobs.lever.co/thinkahead/14fefcf2-720f-4333-8bcc-ff3ba62d3b8e",
-   "location": "Chicago, IL",
-   "opened": "2026-09-18",
-   "date_source": "tracker first seen",
-   "deadline": null,
-   "grad_window": "Graduated by 1/11/2027",
-   "live_verified": "browser",
-   "level": "new-grad title",
-   "level_basis": "Associate title; 'Graduated with a degree in technical discipline by 1/11/2027'",
-   "no_sponsorship": true
-  },
-  {
-   "title": "Associate Technical Consultant - Application Development",
-   "url": "https://jobs.lever.co/thinkahead/79b4cd4c-b1e0-4f02-b95f-fd44b3d5d9ae",
-   "location": "Chicago, IL",
-   "opened": "2026-09-18",
-   "date_source": "tracker first seen",
-   "deadline": null,
-   "grad_window": "Graduated by 1/11/2027",
-   "live_verified": "browser",
-   "level": "new-grad title",
-   "level_basis": "Associate title; 'Graduated with a degree in technical discipline by 1/11/2027'",
-   "no_sponsorship": false
-  },
-  {
-   "title": "Associate ServiceNow Developer",
-   "url": "https://jobs.lever.co/thinkahead/a599a882-b8af-41b3-82d0-a72dc58524c7",
-   "location": "Chicago, IL; Atlanta, GA",
-   "opened": "on or before 2026-10-03",
-   "date_source": "tracker first seen",
-   "deadline": null,
-   "grad_window": "Graduated by 1/11/2027",
-   "live_verified": "browser",
-   "level": "new-grad title",
-   "level_basis": "Associate title; 'Graduated with a degree in technical discipline by 1/11/2027'",
-   "no_sponsorship": true
-  }
- ],
- "dropped": [],
- "last_cycle_opened": "2025-11-05",
- "last_cycle_basis": "Tracker: Associate AI Engineer (Chicago) first seen 2025-11-05; graduated by 1/11/26 (leftover)",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_spec": "lever:thinkahead",
- "company": "AHEAD",
- "tier": 5,
- "status": "open",
- "jobs_page": "https://jobs.lever.co/thinkahead",
- "evidence": "2026-11-20: Lever board (128, full) read. Three recorded Associate postings (Data Engineer, Technical Consultant App Dev, ServiceNow Developer, graduated by 1/11/2027) are not in the API list (API 404) but pages return 200 with full description and Apply, so kept. Launch Associate Product Engineer is hardware; Associate Network Engineer is network; India roles ask 3+ yrs.",
- "confidence": "medium"
+  "company": "AHEAD",
+  "tier": 5,
+  "checked": "2026-12-27",
+  "status": "closed",
+  "postings": [],
+  "dropped": [
+    {
+      "url": "https://jobs.lever.co/thinkahead/14fefcf2-720f-4333-8bcc-ff3ba62d3b8e",
+      "reason": "gone: the board says missing"
+    },
+    {
+      "url": "https://jobs.lever.co/thinkahead/79b4cd4c-b1e0-4f02-b95f-fd44b3d5d9ae",
+      "reason": "gone: the board says missing"
+    },
+    {
+      "url": "https://jobs.lever.co/thinkahead/a599a882-b8af-41b3-82d0-a72dc58524c7",
+      "reason": "gone: the board says missing"
+    }
+  ],
+  "last_cycle_opened": "2025-11-05",
+  "last_cycle_basis": "Tracker: Associate AI Engineer (Chicago) first seen 2025-11-05; graduated by 1/11/26 (leftover)",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://jobs.lever.co/thinkahead",
+  "jobs_spec": "lever:thinkahead",
+  "evidence": "2026-12-27 sweep of lever:thinkahead: read all 111. 0 possible software jobs, 0 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "lever:thinkahead is the board its careers page uses"
 }

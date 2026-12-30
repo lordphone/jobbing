@@ -1,20 +1,30 @@
 {
-  "company": "S&P Global",
-  "tier": 5,
-  "checked": "2026-11-20",
-  "status": "open",
+  "checked": "2026-12-27",
   "postings": [
     {
       "title": "Machine Learning Operations Engineer I",
       "url": "https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/Cambridge-MA/ML-Ops-Engineer-II_330647-1",
       "location": "Cambridge, MA; New York, NY",
       "opened": "2026-10-15",
-      "date_source": "workday startDate",
+      "date_source": "job board",
       "deadline": null,
       "grad_window": null,
       "live_verified": "api",
       "level": "new-grad title",
-      "level_basis": "title Engineer I; requires 1+ years in ML infra; $120K-140K",
+      "level_basis": null,
+      "no_sponsorship": false
+    },
+    {
+      "title": "Software Engineer II",
+      "url": "https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/New-York-NY/Software-Engineer-II_332945-2",
+      "location": "New York, NY; Cambridge, MA",
+      "opened": "2026-12-16",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "'At least two years of direct experience'",
       "no_sponsorship": false
     }
   ],
@@ -23,8 +33,12 @@
   "last_cycle_basis": "tracker first seen 2024-09-17, two cycles ago",
   "excluded_reason": null,
   "no_sponsorship": false,
+  "company": "S&P Global",
+  "tier": 5,
+  "status": "open",
   "jobs_page": "https://spgi.wd5.myworkdayjobs.com/SPGI_Careers",
   "jobs_spec": "wd:spgi/wd5/SPGI_Careers",
-  "evidence": "Workday full board (300) read 2026-11-20; ML Operations Engineer I (Kensho, Cambridge MA / NYC, req 1+ yrs, posted 2026-10-15) live via API. Toronto Full-Stack SWE asks 7+ yrs; Detection Engineer 5+ yrs. Associate, AI Solutions & Enablement (NY, Dallas) is a business-facing prompt/workflow role, left out as not SWE.",
-  "confidence": "medium"
+  "evidence": "2026-12-27 sweep of wd:spgi/wd5/SPGI_Careers: read all 373. 12 possible software jobs, 2 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "wd:spgi/wd5/SPGI_Careers is the board its careers page uses"
 }

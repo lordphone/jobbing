@@ -1,17 +1,43 @@
 {
-  "company": "Constellation Energy",
-  "tier": 5,
-  "checked": "2026-11-20",
-  "status": "closed",
-  "postings": [],
-  "dropped": [],
-  "last_cycle_opened": "2026-08",
-  "last_cycle_basis": "tracker first seen Aug 2026: Associate Software Engineer - AI (jobs/138264) and Associate AI Solutions Specialist (jobs/138125)",
-  "excluded_reason": null,
-  "no_sponsorship": false,
-  "jobs_page": "https://jobs.constellationenergy.com/careers-home/jobs",
-  "jobs_spec": null,
-  "evidence": "2026-11-20: Jibe API (47 on software search) read: only 2027 interns and co-ops, Integrator/Developer II (San Diego, asks 3+ yrs), Engineering Analyst (Cordova IL, plant engineering, not SWE) and senior roles. Aug 2026 Associate Software Engineer - AI reqs 138264, 138781, 138125 are gone, so closed.",
-  "confidence": "medium",
-  "jobs_spec_basis": "careers page jobs.constellationenergy.com Jibe API read directly"
+ "company": "Constellation Energy",
+ "tier": 5,
+ "checked": "2026-12-27",
+ "status": "unknown",
+ "postings": [
+  {
+   "title": "Software Engineer, AI",
+   "url": "https://jobs.constellationenergy.com/careers-home/jobs/143645",
+   "location": "Chicago, IL; Baltimore, MD; Houston, TX; De Pere, WI; Kennett Square, PA; Hurstbourne Acres, KY",
+   "opened": "on or before 2026-12-05",
+   "date_source": "page text (no posted date shown)",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "no",
+   "level": "unlabeled",
+   "level_basis": "developing technical contributor; bachelor's plus 2 years; $108,000 to $120,000",
+   "no_sponsorship": false
+  },
+  {
+   "title": "Software Engineer",
+   "url": "https://jobs.constellationenergy.com/careers-home/jobs/146021",
+   "location": "Des Moines, IA; Kennett Square, PA; Remote (US)",
+   "opened": "on or before 2026-12-05",
+   "date_source": "page text (no posted date shown)",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "no",
+   "level": "unlabeled",
+   "level_basis": "bachelor's plus two years of software engineering experience; $91,874 to $126,000",
+   "no_sponsorship": false
+  }
+ ],
+ "dropped": [],
+ "last_cycle_opened": "2026-08",
+ "last_cycle_basis": "tracker first seen Aug 2026: Associate Software Engineer - AI (jobs/138264) and Associate AI Solutions Specialist (jobs/138125)",
+ "excluded_reason": null,
+ "no_sponsorship": false,
+ "jobs_page": "https://jobs.constellationenergy.com/careers-home/jobs",
+ "jobs_spec": null,
+ "evidence": "jobs.constellationenergy.com still redirects to a site-update page (curl, browser), so the board is unread. Earlier two postings kept, unverified; unread is not closed.",
+ "confidence": "low"
 }

@@ -1,17 +1,31 @@
 {
   "company": "Cyera",
   "tier": 3,
-  "status": "no_program_found",
-  "jobs_page": "https://www.comeet.com/jobs/cyera/17.008",
-  "jobs_spec": null,
-  "jobs_spec_basis": "no API; Comeet page data (232 positions) read over HTTP",
-  "last_cycle_basis": "none found",
-  "evidence": "2026-11-20 Comeet page data (241 positions) read: US, Toronto and Vancouver rows are sales, sales engineers, customer success, solution architects, marketing; engineering roles are Tel Aviv or senior. No SWE entry roles.",
-  "confidence": "high",
-  "checked": "2026-11-20",
+  "checked": "2026-12-27",
+  "status": "open",
+  "postings": [
+    {
+      "title": "Associate Customer Success Engineer - Commercial",
+      "url": "https://www.comeet.com/jobs/cyera/17.008/associate-customer-success-engineer---commercial/C5.F57",
+      "location": "New York, NY, US",
+      "opened": "2026-12-09",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "new-grad title",
+      "level_basis": null,
+      "no_sponsorship": false
+    }
+  ],
   "dropped": [],
-  "postings": [],
+  "last_cycle_opened": null,
+  "last_cycle_basis": null,
   "excluded_reason": null,
   "no_sponsorship": false,
-  "last_cycle_opened": null
+  "jobs_page": "https://www.comeet.com/jobs/cyera/17.008",
+  "jobs_spec": "comeet:cyera/17.008",
+  "jobs_spec_basis": "Comeet careers page is the company board; no jobs.py API, read via page data",
+  "evidence": "2026-12-27 sweep of comeet:cyera/17.008: read all 241. 15 possible software jobs, 1 counted.",
+  "confidence": "high"
 }

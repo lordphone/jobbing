@@ -1,16 +1,44 @@
 {
   "company": "RingCentral",
   "tier": 5,
-  "status": "not_yet",
+  "checked": "2026-12-27",
+  "status": "open",
+  "postings": [
+    {
+      "title": "Software Engineer (Full Time; Multiple Openings)",
+      "url": "https://ringcentral.wd1.myworkdayjobs.com/RingCentral_Careers/job/Belmont-California/Software-Engineer--Full-Time--Multiple-Openings-_R078903",
+      "location": "Belmont, California",
+      "opened": "2026-12-11",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "\"Master's degree ... plus one (1) year\"",
+      "no_sponsorship": false
+    },
+    {
+      "title": "Technical Support Engineer, Tier 2",
+      "url": "https://ringcentral.wd1.myworkdayjobs.com/RingCentral_Careers/job/Denver-Colorado/Technical-Support-Engineer--Tier-2_R078872",
+      "location": "Denver, Colorado",
+      "opened": "2026-12-07",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "Software product support, '2 to 3 years of experience'",
+      "no_sponsorship": false
+    }
+  ],
+  "dropped": [],
   "last_cycle_opened": "2026-02",
-  "last_cycle_basis": "tracker history: first RingCentral new-grad SWE seen 2026-02",
+  "last_cycle_basis": "tracker last cycle 2026-02",
+  "excluded_reason": null,
+  "no_sponsorship": false,
   "jobs_page": "https://ringcentral.wd1.myworkdayjobs.com/RingCentral_Careers",
   "jobs_spec": "wd:ringcentral/wd1/RingCentral_Careers",
-  "evidence": "Workday full board (84) read 2026-11-20: US roles are network and service engineers (Denver, Belmont), sales, customer success and corporate; all engineering/data/AI roles are Senior, Principal or outside the US. No entry-level US SWE; new-grad track exists per tracker (2026-02), none live.",
-  "confidence": "medium",
-  "checked": "2026-11-20",
-  "postings": [],
-  "dropped": [],
-  "excluded_reason": null,
-  "no_sponsorship": false
+  "evidence": "2026-12-27 sweep of wd:ringcentral/wd1/RingCentral_Careers: read all 98. 6 possible software jobs, 2 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "wd:ringcentral/wd1/RingCentral_Careers is the board its careers page uses"
 }

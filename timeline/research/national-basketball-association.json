@@ -1,16 +1,31 @@
 {
- "company": "National Basketball Association (NBA)",
- "tier": 5,
- "status": "not_yet",
- "postings": [],
- "last_cycle_opened": null,
- "last_cycle_basis": "none found",
- "jobs_page": "https://careers.nba.com/search-results",
- "jobs_spec": "wd:nba/wd108/nbacareers",
- "evidence": "2026-11-20 Workday full board (50) read and screened: Full Stack SWE Integrity (5+ yrs), Analytics Engineer WNBA (5+ yrs), HR Technology SWE (10+ yrs), Enterprise Data Products SWE (senior, $155K-$175K) and a temp Project Employee full stack role are not entry level. No entry SWE.",
- "confidence": "medium",
- "dropped": [],
- "checked": "2026-11-20",
- "excluded_reason": null,
- "no_sponsorship": false
+  "company": "National Basketball Association (NBA)",
+  "tier": 5,
+  "checked": "2026-12-27",
+  "status": "open",
+  "postings": [
+    {
+      "title": "Team Solutions Engineer, Team Strategy & Analytics",
+      "url": "https://nba.wd108.myworkdayjobs.com/nbacareers/job/New-York-USA/Team-Solutions-Engineer--Team-Strategy---Analytics_JR001239",
+      "location": "New York, USA",
+      "opened": "2026-12-18",
+      "date_source": "job board",
+      "deadline": "2026-12-31",
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "Solutions engineer, \"Minimum 2-4 years of experience\"",
+      "no_sponsorship": false
+    }
+  ],
+  "dropped": [],
+  "last_cycle_opened": null,
+  "last_cycle_basis": "none found for last cycle; an earlier opening was 2024-11-23",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://careers.nba.com/search-results",
+  "jobs_spec": "wd:nba/wd108/nbacareers",
+  "jobs_spec_basis": "saved board confirmed, reads full",
+  "evidence": "2026-12-27 sweep of wd:nba/wd108/nbacareers: read all 45. 8 possible software jobs, 1 counted.",
+  "confidence": "high"
 }

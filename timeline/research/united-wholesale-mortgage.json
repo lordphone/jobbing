@@ -1,8 +1,8 @@
 {
   "company": "United Wholesale Mortgage",
   "tier": 5,
-  "checked": "2026-11-20",
-  "status": "no_program_found",
+  "checked": "2026-12-27",
+  "status": "unknown",
   "postings": [],
   "dropped": [],
   "last_cycle_opened": null,
@@ -11,7 +11,6 @@
   "no_sponsorship": false,
   "jobs_page": "https://careers-uwmcareers.icims.com/jobs/search",
   "jobs_spec": null,
-  "evidence": "iCIMS sitemap (66 jobs) and keyword searches by curl 2026-11-20: engineering titles are Building, Senior Threat, Systems Eng III, Detection Eng III, UC Eng II, Web Administrator II; only a 2027 Technology Summer Internship. No entry SWE.",
-  "confidence": "high",
-  "jobs_spec_basis": "no API board; iCIMS list and sitemap read by curl"
+  "evidence": "uwmcareers.com still links to careers-uwmcareers.icims.com, which does not resolve (curl, WebFetch). Board not read, so status unknown.",
+  "confidence": "low"
 }

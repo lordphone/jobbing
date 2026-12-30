@@ -1,17 +1,44 @@
 {
   "company": "Cedars-Sinai",
   "tier": 5,
-  "checked": "2026-11-17",
-  "status": "no_program_found",
-  "postings": [],
-  "dropped": [],
+  "status": "open",
   "last_cycle_opened": null,
   "last_cycle_basis": "no tracker history found in Jul 2025-Jan 2026 window",
+  "jobs_page": "https://careers.cshs.org/search-jobs",
+  "jobs_spec": "tb:careers.cshs.org",
+  "evidence": "2026-12-23 sweep of tb:careers.cshs.org: read all 921. 5 possible software jobs, 2 counted.",
+  "confidence": "high",
+  "checked": "2026-12-23",
+  "postings": [
+    {
+      "title": "Research Associate Data Scientist - Levy Lab - Digital Pathology Cedars-Sinai Medical Center Los Angeles, CA Information Technology Req ID: 22166",
+      "url": "https://careers.cshs.org/job/los-angeles/research-associate-data-scientist-levy-lab-digital-pathology/252/103745748704",
+      "location": "Los Angeles, CA",
+      "opened": "2026-11-24",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "new-grad title",
+      "level_basis": null,
+      "no_sponsorship": false
+    },
+    {
+      "title": "Research Data Scientist - Artificial Intelligence in Medicine Research Center - Agarwal Lab Cedars-Sinai Medical Center Los Angeles, CA Information Technology Req ID: 20651",
+      "url": "https://careers.cshs.org/job/los-angeles/research-data-scientist-artificial-intelligence-in-medicine-research-center-agarwal-lab/252/102034981600",
+      "location": "Los Angeles, CA",
+      "opened": "2026-10-16",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "\"Two (2) years of professional experience\" required",
+      "no_sponsorship": false
+    }
+  ],
+  "dropped": [],
   "excluded_reason": null,
   "no_sponsorship": false,
-  "jobs_page": "https://careers.cshs.org/search-jobs",
-  "jobs_spec": null,
-  "evidence": "careers.cshs.org keyword searches (software engineer, software developer, application developer, new graduate, data engineer, machine learning, programmer) read in browser 2026-11-17: only research data specialists, research data scientist, optical engineer, postdocs and facilities roles. No software engineering role, no new-grad SWE track.",
-  "confidence": "medium",
-  "jobs_spec_basis": "careers.cshs.org is the only list; no API board found"
+  "jobs_spec_basis": "tb:careers.cshs.org is the board its careers page uses"
 }

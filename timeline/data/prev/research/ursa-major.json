@@ -1,17 +1,31 @@
 {
   "company": "Ursa Major",
   "tier": 4,
-  "checked": "2026-11-17",
-  "status": "excluded",
-  "postings": [],
+  "checked": "2026-12-23",
+  "status": "open",
+  "postings": [
+    {
+      "title": "Software Engineer, Additive Manufacturing",
+      "url": "https://ursamajor.com/careers/?gh_jid=4762627005",
+      "location": "Youngstown, Ohio",
+      "opened": "2026-12-10",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "\"0- 2 years of relevant experience\"",
+      "no_sponsorship": false
+    }
+  ],
   "dropped": [],
   "last_cycle_opened": "2025-10-09",
   "last_cycle_basis": "tracker first seen: Software Engineer, Loveland CO",
-  "excluded_reason": "us person / itar",
+  "excluded_reason": null,
   "no_sponsorship": false,
   "jobs_page": "https://job-boards.greenhouse.io/ursamajor",
   "jobs_spec": "gh:ursamajor",
-  "jobs_spec_basis": "saved board read in full and still lists this company's postings",
-  "evidence": "Greenhouse full board (127) read 2026-11-17: only software roles are Senior Embedded and Senior Test Software. Posting 4722637005 quote: Must be a U.S. Person with the ability to perform work subject to ITAR/EAR.",
+  "jobs_spec_basis": "saved board unflagged; full board read",
+  "evidence": "2026-12-23 sweep of gh:ursamajor: read all 119. 14 possible software jobs, 1 counted.",
   "confidence": "high"
 }

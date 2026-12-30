@@ -1,16 +1,44 @@
 {
- "company": "Elevance Health",
- "tier": 5,
- "status": "not_yet",
- "last_cycle_opened": null,
- "last_cycle_basis": "",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://careers.elevancehealth.com/jobs",
- "jobs_spec": "wd:elevancehealth/wd1/ELV-ET",
- "evidence": "Workday ELV-ET (9, full) has only interns; ANT site CXS searches (software engineer, new grad, early career, engineer I) 2026-11-20: engineering titles are Senior, Lead, Principal, Distinguished, Developer Senior; only 2027 postings are interns. No entry SWE live.",
- "confidence": "high",
- "checked": "2026-11-20",
- "postings": [],
- "dropped": []
+  "company": "Elevance Health",
+  "tier": 5,
+  "checked": "2026-12-27",
+  "status": "open",
+  "postings": [
+    {
+      "title": "Engineer I (US)",
+      "url": "https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/VA-NORFOLK-5800-NORTHAMPTON-BLVD/Engineer-I--US-_JR213326",
+      "location": "VA-NORFOLK, 5800 NORTHAMPTON BLVD",
+      "opened": "2026-12-24",
+      "date_source": "job board",
+      "deadline": "2027-01-07",
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "new-grad title",
+      "level_basis": null,
+      "no_sponsorship": true
+    },
+    {
+      "title": "Software Engineer",
+      "url": "https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/Software-Engineer_JR213466",
+      "location": "GA-ATLANTA, 740 W PEACHTREE ST NW",
+      "opened": "2026-12-15",
+      "date_source": "job board",
+      "deadline": "2026-12-31",
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "\"minimum of 1 year experience on one platform\"",
+      "no_sponsorship": false
+    }
+  ],
+  "dropped": [],
+  "last_cycle_opened": null,
+  "last_cycle_basis": "no tracker history or university page date found",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://careers.elevancehealth.com/jobs",
+  "jobs_spec": "wd:elevancehealth/wd1/ANT",
+  "jobs_spec_basis": "careers site Apply links go to Workday ANT site; ELV-ET holds only interns",
+  "evidence": "2026-12-27 sweep of wd:elevancehealth/wd1/ANT: read all 257. 6 possible software jobs, 2 counted.",
+  "confidence": "high"
 }

@@ -1,7 +1,7 @@
 {
   "company": "Xylem",
   "tier": 5,
-  "checked": "2026-11-17",
+  "checked": "2026-12-23",
   "status": "no_program_found",
   "postings": [],
   "dropped": [],
@@ -11,6 +11,7 @@
   "no_sponsorship": false,
   "jobs_page": "https://xylem.wd5.myworkdayjobs.com/en-US/xylem-careers",
   "jobs_spec": "wd:xylem/wd5/xylem-careers",
-  "evidence": "Workday full board (503) read 2026-11-17 via CXS API: US postings are manufacturing, quality, sales, support. Engineering Leadership Development Program (Morrisville NC/Pittsburgh/Morton Grove) is a multi-discipline rotation, not a software track, so not counted. Software Engineer roles are India.",
-  "confidence": "medium"
+  "evidence": "2026-12-23 sweep of wd:xylem/wd5/xylem-careers: read all 515. 17 possible software jobs, 0 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "wd:xylem/wd5/xylem-careers is the board its careers page uses"
 }

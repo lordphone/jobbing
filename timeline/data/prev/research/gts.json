@@ -1,16 +1,17 @@
 {
+ "checked": "2026-12-23",
+ "dropped": [],
+ "postings": [],
+ "excluded_reason": null,
+ "no_sponsorship": false,
+ "last_cycle_opened": null,
+ "last_cycle_basis": "not found",
  "company": "GTS",
  "tier": 4,
- "status": "no_program_found",
- "last_cycle_basis": "not found",
+ "status": "unknown",
  "jobs_page": "https://careers-gtsx.icims.com",
  "jobs_spec": null,
- "evidence": "iCIMS listing careers-gtsx.icims.com (15 jobs, 1 page) read over HTTP 2026-11-17: software roles are Software Developer Java Wholesale Market Making (5+ yrs per earlier read), Senior SWE C++, Senior DeFi Trading Systems Engineer, Data Center Engineer, Eng Manager. No entry-level SWE.",
- "confidence": "medium",
- "checked": "2026-11-17",
- "postings": [],
- "dropped": [],
- "last_cycle_opened": null,
- "excluded_reason": null,
- "no_sponsorship": false
+ "evidence": "gtsx.com/careers links its search to careers-gtsx.icims.com, which does not resolve (curl, browser pane), so the board is unread.",
+ "confidence": "low",
+ "jobs_spec_basis": "gtsx.com/careers job links go to careers-gtsx.icims.com"
 }

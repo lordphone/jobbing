@@ -1,9 +1,21 @@
 {
  "company": "Dassault Systèmes",
  "tier": 5,
- "checked": "2026-11-17",
  "status": "open",
  "postings": [
+  {
+   "title": "QA - AI Software Engineer",
+   "url": "https://www.3ds.com/careers/jobs/qa-ai-software-engineer-550655",
+   "location": "Waltham, MA",
+   "opened": "2026-12-15",
+   "date_source": "page text",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "api",
+   "level": "new-grad title",
+   "level_basis": "board requisition type 'Graduate Program', seniority Junior, 0 to 3 years; pay $110,000-$130,000",
+   "no_sponsorship": false
+  },
   {
    "title": "Software Engineer",
    "url": "https://www.3ds.com/careers/jobs/software-engineer-550016",
@@ -12,7 +24,7 @@
    "date_source": "page text",
    "deadline": null,
    "grad_window": null,
-   "live_verified": "browser",
+   "live_verified": "api",
    "level": "unlabeled",
    "level_basis": "board Experience level: 0 to 3 years; posting asks 1-4 years",
    "no_sponsorship": false
@@ -25,7 +37,7 @@
    "date_source": "page text",
    "deadline": null,
    "grad_window": null,
-   "live_verified": "browser",
+   "live_verified": "api",
    "level": "unlabeled",
    "level_basis": "board Experience level: 0 to 3 years; Masters or PhD in engineering or CS",
    "no_sponsorship": false
@@ -38,18 +50,59 @@
    "date_source": "page text",
    "deadline": null,
    "grad_window": null,
-   "live_verified": "browser",
+   "live_verified": "api",
    "level": "unlabeled",
    "level_basis": "board Experience level: 0 to 3 years, seniority Junior; posting asks Master's and 3+ years software development with AI/ML",
    "no_sponsorship": false
+  },
+  {
+   "title": "Software Engineer (BIOVIA Lab Operations)",
+   "url": "https://www.3ds.com/careers/jobs/software-engineer-550656",
+   "location": "San Diego, CA; Waltham, MA",
+   "opened": "2026-11-11",
+   "date_source": "page text",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "api",
+   "level": "unlabeled",
+   "level_basis": "requires '0–2 years of professional software development experience'; pay $120,000-$140,000",
+   "no_sponsorship": false
+  },
+  {
+   "title": "Software Developer - SPATIAL C++",
+   "url": "https://www.3ds.com/careers/jobs/software-developer-spatial-c-550721",
+   "location": "Broomfield, CO",
+   "opened": "on or before 2026-12-07",
+   "level_basis": "'At least 1 year of hands-on C++ development experience is required; 3-5 years is preferred'; $125,000-$155,000",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "api",
+   "level": "unlabeled",
+   "no_sponsorship": false,
+   "date_source": "page text"
+  },
+  {
+   "title": "Agentic AI Software Development",
+   "url": "https://www.3ds.com/careers/jobs/agentic-ai-software-development-550688",
+   "location": "Johnston, RI",
+   "opened": "2026-12-11",
+   "level_basis": "board Experience level '0 to 3 years'; requires '2-5 years of experience' (minimum 2); no lead duties",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "api",
+   "level": "unlabeled",
+   "no_sponsorship": false,
+   "date_source": "page text"
   }
  ],
  "last_cycle_opened": null,
  "last_cycle_basis": "no tracker history; only a 2026 Graduate Development Program - Technical Sales (sales track)",
  "jobs_page": "https://www.3ds.com/careers/jobs",
  "jobs_spec": null,
- "evidence": "3ds.com card-search API (705 jobs, all read) and card details 2026-11-17: Software Engineer 550016 (Waltham, 0 to 3 yrs board, asks 1-4), Fluids AI Engineer 548989 (Johnston RI, 0 to 3) and AI Scientific Software Engineer 550021 (San Diego, 0 to 3 Junior, asks 3+ yrs) live. Other US software roles are 4 to 5 yrs or senior; AI QA Engineer is test.",
+ "jobs_spec_basis": "no API spec; careers page apisearch card API (536 jobs, full) read over HTTP",
+ "evidence": "3ds.com card API (514 career cards) and posting pages: earlier five still live; added Spatial C++ (1 year required) and Agentic AI (2-5 years). Unclear-level PowerFLOW and LLM Quality roles left out.",
  "confidence": "medium",
+ "checked": "2026-12-23",
  "dropped": [],
  "excluded_reason": null,
  "no_sponsorship": false

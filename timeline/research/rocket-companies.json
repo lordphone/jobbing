@@ -1,7 +1,7 @@
 {
   "company": "Rocket Companies",
   "tier": 5,
-  "checked": "2026-11-20",
+  "checked": "2026-12-27",
   "status": "open",
   "postings": [
     {
@@ -9,25 +9,12 @@
       "url": "https://quickenloans.wd5.myworkdayjobs.com/rocket_careers/job/Detroit-MI/Software-Engineer-I_R-083877",
       "location": "Detroit, MI",
       "opened": "2026-11-18",
-      "date_source": "workday startDate",
+      "date_source": "job board",
       "deadline": null,
       "grad_window": null,
       "live_verified": "api",
       "level": "new-grad title",
-      "level_basis": "Level I title; '2+ years of professional software engineering experience with demonstrated growth and learning'",
-      "no_sponsorship": false
-    },
-    {
-      "title": "Software Engineer I",
-      "url": "https://quickenloans.wd5.myworkdayjobs.com/rocket_careers/job/Detroit-MI/Software-Engineer-I_R-083975",
-      "location": "Detroit, MI; Cypress Waters, TX",
-      "opened": "2026-11-06",
-      "date_source": "workday startDate",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "new-grad title",
-      "level_basis": "Level I title; 'About you: 1-3 years of professional experience in software development'",
+      "level_basis": null,
       "no_sponsorship": false
     },
     {
@@ -35,25 +22,25 @@
       "url": "https://quickenloans.wd5.myworkdayjobs.com/rocket_careers/job/Detroit-MI/Software-Engineer-I_R-083895",
       "location": "Detroit, MI; Dallas, TX",
       "opened": "2026-11-03",
-      "date_source": "workday startDate",
+      "date_source": "job board",
       "deadline": null,
       "grad_window": null,
       "live_verified": "api",
       "level": "new-grad title",
-      "level_basis": "Level I title; 'Minimum Qualifications 2+ years of professional software development experience post-graduation'",
+      "level_basis": null,
       "no_sponsorship": false
     },
     {
-      "title": "Software Developer I",
-      "url": "https://quickenloans.wd5.myworkdayjobs.com/rocket_careers/job/Seattle-WA/Software-Developer-I_R-083083",
-      "location": "Seattle, WA",
-      "opened": "2026-05-22",
-      "date_source": "workday startDate (earlier value kept from previous file)",
+      "title": "Software Engineer I",
+      "url": "https://quickenloans.wd5.myworkdayjobs.com/rocket_careers/job/Detroit-MI/Software-Engineer-I_R-083858",
+      "location": "Detroit, MI",
+      "opened": "2026-12-14",
+      "date_source": "job board",
       "deadline": null,
       "grad_window": null,
       "live_verified": "api",
       "level": "new-grad title",
-      "level_basis": "Level I title; '1-3 years of professional experience in software development'",
+      "level_basis": null,
       "no_sponsorship": false
     }
   ],
@@ -64,6 +51,7 @@
   "no_sponsorship": false,
   "jobs_page": "https://quickenloans.wd5.myworkdayjobs.com/rocket_careers",
   "jobs_spec": "wd:quickenloans/wd5/rocket_careers",
-  "evidence": "Workday full board (370) read 2026-11-20 via API. Four Level I software postings listed (R-083877 new, R-083975, R-083895, Seattle Developer I), each asking 1-3 or 2+ yrs. Full Stack Software Developer asks 3+ yrs; II/Senior not counted.",
+  "jobs_spec_basis": "saved board confirmed; 374 postings listed in full",
+  "evidence": "2026-12-27 sweep of wd:quickenloans/wd5/rocket_careers: read all 380. 0 possible software jobs, 3 counted.",
   "confidence": "high"
 }

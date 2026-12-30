@@ -1,43 +1,57 @@
 {
- "checked": "2026-11-17",
- "postings": [
-  {
-   "title": "Jr. .Net Engineer (On-Site San Diego)",
-   "url": "https://careers-inc.nttdata.com/job/San-Diego-Jr_-_Net-Engineer-%28On-Site-San-Diego%29-CA-92101/1443020200/",
-   "location": "San Diego, CA",
-   "opened": "2026-10-23",
-   "date_source": "page text",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "browser",
-   "level": "unlabeled",
-   "level_basis": "Jr. title; posting asks 3+ yrs .NET, not counted against a Jr. title",
-   "no_sponsorship": false
-  },
-  {
-   "title": "Member of Technical Staff - Enterprise Engineering I [Bay Area]",
-   "url": "https://jobs.ashbyhq.com/ntt-data-aivista/eef8b2f4-c13e-4e28-80c0-3008d3937991",
-   "location": "Palo Alto, CA",
-   "opened": "2026-10-13",
-   "date_source": "ashby publishedAt",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "unlabeled",
-   "level_basis": "This is an entry-level role.",
-   "no_sponsorship": false
-  }
- ],
- "dropped": [],
- "last_cycle_opened": "2025-10-02",
- "last_cycle_basis": "tracker first seen 2025-10-02: Digital Technology Engineer / Senior Analyst Pathways Campus Hires (Charlotte NC); reposted 2025-10-30",
- "excluded_reason": null,
- "no_sponsorship": false,
- "company": "NTT DATA",
- "tier": 5,
- "status": "open",
- "jobs_page": "https://careers-inc.nttdata.com/search/?locationsearch=United+States",
- "jobs_spec": null,
- "evidence": "2026-11-17: careers-inc searches (junior, graduate, entry level software, associate developer) show senior/lead SWE besides Jr. .Net San Diego (live, Apply present, Jr title though asks 3+ yrs). AIVista Ashby MTS Enterprise Engineering I (Bay Area) live via API, states entry-level. Other AIVista roles need 3+ or 5+ yrs or PhD.",
- "confidence": "medium"
+  "company": "NTT DATA",
+  "tier": 5,
+  "checked": "2026-12-23",
+  "status": "open",
+  "postings": [
+    {
+      "title": "Jr. .Net Engineer (On-Site San Diego)",
+      "url": "https://careers-inc.nttdata.com/job/San-Diego-Jr_-_Net-Engineer-%28On-Site-San-Diego%29-CA-92101/1443020200/",
+      "location": "San Diego, CA, US",
+      "opened": "2026-10-23",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "new-grad title",
+      "level_basis": null,
+      "no_sponsorship": false
+    },
+    {
+      "title": "Member of Technical Staff - Enterprise Engineering I",
+      "url": "https://jobs.ashbyhq.com/ntt-data-aivista/eef8b2f4-c13e-4e28-80c0-3008d3937991",
+      "location": "San Francisco Bay Area",
+      "opened": "2026-10-13",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "\"This is an entry-level role\"",
+      "no_sponsorship": false
+    },
+    {
+      "title": "Member of Technical Staff I – AI Engineer",
+      "url": "https://jobs.ashbyhq.com/ntt-data-aivista/5cacf98d-6fb3-4dfc-b8c1-9dd615605550",
+      "location": "San Francisco Bay Area",
+      "opened": "2026-11-18",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "new-grad title",
+      "level_basis": null,
+      "no_sponsorship": false
+    }
+  ],
+  "dropped": [],
+  "last_cycle_opened": "2025-10-02",
+  "last_cycle_basis": "tracker first seen 2025-10-02: Digital Technology Engineer / Senior Analyst Pathways Campus Hires (Charlotte NC); reposted 2025-10-30",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://careers-inc.nttdata.com/search/?locationsearch=United+States",
+  "jobs_spec": "sf:careers-inc.nttdata.com",
+  "evidence": "2026-12-23 sweep of sf:careers-inc.nttdata.com: read all 1166. 47 possible software jobs, 3 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "careers-inc.nttdata.com has no API; AIVista subsidiary posts on ashby:ntt-data-aivista; jobs_spec kept null"
 }

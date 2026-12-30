@@ -1,16 +1,31 @@
 {
- "checked": "2026-11-16",
- "postings": [],
- "dropped": [],
- "last_cycle_opened": null,
- "last_cycle_basis": "no new-grad SWE posting seen on gh:avride",
- "excluded_reason": null,
- "no_sponsorship": false,
- "company": "Avride",
- "tier": 4,
- "status": "no_program_found",
- "jobs_page": "https://job-boards.greenhouse.io/avride",
- "jobs_spec": "gh:avride",
- "evidence": "Greenhouse full board (49) read 2026-11-16. Austin roles ask 4-5+ yrs, say 'not suited for new graduates', or list no years or entry wording. Sensors SWE (2 yrs, posted 11-05) says guide other team members, so left out as borderline.",
- "confidence": "medium"
+  "company": "Avride",
+  "tier": 4,
+  "checked": "2026-12-23",
+  "status": "open",
+  "postings": [
+    {
+      "title": "Software Engineer, Sensors and System Software (C++, Linux)",
+      "url": "https://job-boards.greenhouse.io/avride/jobs/4483495009",
+      "location": "Austin, Texas",
+      "opened": "2026-11-05",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "requires 2+ years at most: \"Minimum of 2 years of experience in production software development.\"",
+      "no_sponsorship": true
+    }
+  ],
+  "dropped": [],
+  "last_cycle_opened": null,
+  "last_cycle_basis": "no tracker history and no new-grad SWE posting found",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://job-boards.greenhouse.io/avride",
+  "jobs_spec": "gh:avride",
+  "evidence": "2026-12-23 sweep of gh:avride: read all 45. 10 possible software jobs, 1 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "gh:avride is the board its careers page uses"
 }

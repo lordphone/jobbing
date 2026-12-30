@@ -1,17 +1,17 @@
 {
   "company": "Veterans United Home Loans",
   "tier": 5,
-  "checked": "2026-11-17",
   "status": "not_yet",
   "postings": [],
-  "dropped": [],
   "last_cycle_opened": "2025-08-14",
-  "last_cycle_basis": "tracker first seen Associate Software Engineer (Workday R5288) 2025-08-14",
-  "excluded_reason": null,
-  "no_sponsorship": false,
+  "last_cycle_basis": "tracker first seen 2025-08-14 (ran one last cycle)",
   "jobs_page": "https://veteransunited.wd1.myworkdayjobs.com/VUHL",
   "jobs_spec": "wd:veteransunited/wd1/VUHL",
-  "jobs_spec_basis": "saved board confirmed; queried Workday cxs API with curl since jobs.py got no response",
-  "evidence": "2026-11-17 Workday full board (28, API) read. Full Stack Developer R6006 asks 3+ yrs, Systems Application Engineer 5+ yrs, only 2027 interns (software intern Summer 2027, excluded). No entry software role open.",
-  "confidence": "medium"
+  "evidence": "2026-12-23 sweep of wd:veteransunited/wd1/VUHL: read all 18. 0 possible software jobs, 0 counted.",
+  "confidence": "high",
+  "checked": "2026-12-23",
+  "dropped": [],
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_spec_basis": "wd:veteransunited/wd1/VUHL is the board its careers page uses"
 }

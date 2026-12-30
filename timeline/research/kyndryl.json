@@ -1,43 +1,31 @@
 {
  "company": "Kyndryl",
  "tier": 5,
- "checked": "2026-11-20",
+ "checked": "2026-12-27",
  "status": "open",
  "postings": [
   {
    "title": "Early Career Consult Program - Associate AI Engineer",
-   "url": "https://kyndryl.wd5.myworkdayjobs.com/KyndrylEarlyCareers/job/Dallas-USDALFRI-Frisco-AI-HUB/Early-Career-Consult-Program---Associate-AI-Engineer_R-66739",
+   "url": "https://kyndryl.avature.net/en_US/careersmarketplace/JobDetail/Early-Career-Consult-Program-Associate-AI-Engineer/13161",
    "location": "Frisco, TX",
-   "opened": "2026-10-02",
-   "date_source": "workday startDate",
+   "opened": "2026-08-12",
+   "date_source": "tracker first seen",
    "deadline": null,
    "grad_window": null,
-   "live_verified": "api",
+   "live_verified": "browser",
    "level": "new-grad title",
-   "level_basis": "Early Career program; 0-3 years of experience",
-   "no_sponsorship": true
-  },
-  {
-   "title": "Early Career Consult Program - Associate Data Engineer",
-   "url": "https://kyndryl.wd5.myworkdayjobs.com/KyndrylEarlyCareers/job/Dallas-USDALFRI-Frisco-AI-HUB/Data-Engineer_R-66870-1",
-   "location": "Frisco, TX",
-   "opened": "2026-11-09",
-   "date_source": "workday startDate",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "new-grad title",
-   "level_basis": "Early Career Consult Program title; builds RAG data pipelines and CI/CD",
+   "level_basis": "'entry-level technical role'; '0-3 years of experience'; Early Career title",
    "no_sponsorship": true
   }
  ],
  "dropped": [],
  "last_cycle_opened": null,
- "last_cycle_basis": "jobs.py history shows no 2025 postings; first Frisco early-career roles seen 2026-08-12",
+ "last_cycle_basis": "none found",
  "excluded_reason": null,
  "no_sponsorship": false,
- "jobs_page": "https://kyndryl.wd5.myworkdayjobs.com/KyndrylEarlyCareers",
- "jobs_spec": "wd:kyndryl/wd5/KyndrylEarlyCareers",
- "evidence": "EarlyCareers Workday full board (30) read 2026-11-20 with cxs detail: Associate AI Engineer and Associate Data Engineer (Frisco TX) live with Apply, no sponsorship. Associate Creative Technologist is not software. Other early-career roles are non-US or infrastructure.",
- "confidence": "medium"
+ "jobs_page": "https://kyndryl.avature.net/en_US/careersmarketplace/SearchJobs",
+ "jobs_spec": null,
+ "evidence": "Avature searched (Frisco, Early Career): Associate AI Engineer 13161 listed with Apply, posted 12-16, no sponsorship. Forward Deployed Data Engineer (Frisco) states no years, reads experienced; left out.",
+ "confidence": "medium",
+ "jobs_spec_basis": "kyndryl.com/careers links kyndryl.avature.net careersmarketplace; no API"
 }

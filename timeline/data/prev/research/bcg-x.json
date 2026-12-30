@@ -1,16 +1,44 @@
 {
- "company": "BCG X",
- "tier": 5,
- "checked": "2026-11-17",
- "status": "not_yet",
- "postings": [],
- "dropped": [],
- "last_cycle_opened": "2025-11-24",
- "last_cycle_basis": "tracker 2025-11-24: BCG X AI Engineer, https://careers.bcg.com/global/en/job/55995 (not first-party)",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://careers.bcg.com/global/en/search-results",
- "jobs_spec": null,
- "evidence": "careers.bcg.com Phenom search API read 2026-11-17: BCG X campus roles are Forward Deployed AI Engineer/Scientist internships (US) and 2027 intake roles in Singapore, Hong Kong, Tokyo (non-US). US FDE AI Engineer 59461 and Canada 63149 span levels I to Senior with no stated years, left out as unclear. Platinion roles are senior. Nothing counted live.",
- "confidence": "medium"
+  "company": "BCG X",
+  "tier": 5,
+  "checked": "2026-12-23",
+  "status": "open",
+  "postings": [
+    {
+      "title": "Forward Deployed AI Engineer, Canada - BCG X",
+      "url": "https://careers.bcg.com/global/en/job/BCG1US63149EXTERNALENGLOBAL",
+      "location": "Toronto, Ontario, Canada; Montreal, Quebec, Canada",
+      "opened": "2026-11-10",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "Hires at levels including \"Forward Deployed AI Engineer I\"",
+      "no_sponsorship": false
+    },
+    {
+      "title": "Forward Deployed AI Engineer, United States - BCG X",
+      "url": "https://careers.bcg.com/global/en/job/BCG1US59461EXTERNALENGLOBAL",
+      "location": "Boston, Massachusetts, United States of America; New York, New York, United States of America; Brooklyn, New York, United States of America; Chicago, Illinois, United States of America; Miami, Florida, United States of America; Dallas, Texas, United States of America; San Francisco, California, United States of America; Seattle, Washington, United States of America; Manhattan Beach, California, United States of America; Pittsburgh, Pennsylvania, United States of America; Los Angeles, California, United States of America; Washington, District of Columbia, United States of America",
+      "opened": "2026-09-22",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "Hires at levels including \"Forward Deployed AI Engineer I\"",
+      "no_sponsorship": false
+    }
+  ],
+  "dropped": [],
+  "last_cycle_opened": "2025-11-24",
+  "last_cycle_basis": "jobs.py history tracker first seen 2025-11-24",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://careers.bcg.com/global/en/search-results",
+  "jobs_spec": "ph:careers.bcg.com/global/en/search-results",
+  "evidence": "2026-12-23 sweep of ph:careers.bcg.com/global/en/search-results: read 914 of 966. 7 possible software jobs, 2 counted.",
+  "confidence": "medium",
+  "jobs_spec_basis": "ph:careers.bcg.com/global/en/search-results is the board its careers page uses"
 }

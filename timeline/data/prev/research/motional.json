@@ -1,16 +1,31 @@
 {
- "company": "Motional",
- "tier": 4,
- "status": "closed",
- "last_cycle_opened": "2025-12-02",
- "last_cycle_basis": "tracker first seen: ML Engineer postings 2025-12-02 (Greenhouse); Associate Software Engineer 2024-10-17",
- "jobs_page": "https://job-boards.greenhouse.io/motional",
- "jobs_spec": "gh:motional",
- "evidence": "Greenhouse full board (76) read 2026-11-17: Perception Engineer 8081593003 needs two years of automotive software experience and architects workflows, not counted; AV Test Engineer is test. All other engineering roles Senior/Staff/Principal. No new-grad SWE live.",
- "confidence": "medium",
- "checked": "2026-11-17",
- "dropped": [],
- "excluded_reason": null,
- "no_sponsorship": false,
- "postings": []
+  "company": "Motional",
+  "tier": 4,
+  "checked": "2026-12-23",
+  "status": "open",
+  "postings": [
+    {
+      "title": "Perception Engineer",
+      "url": "https://motional.com/open-positions/?gh_jid=8081593003#/8081593003",
+      "location": "Boston, Massachusetts, United States; Remote U.S.",
+      "opened": "2026-10-29",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "Perception software; 'Two years of industry experience'",
+      "no_sponsorship": false
+    }
+  ],
+  "dropped": [],
+  "last_cycle_opened": "2025-12-02",
+  "last_cycle_basis": "tracker first seen 2025-12-02 (Machine Learning Engineer postings, level unverified); 2024-10-17 Associate Software Engineer",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://job-boards.greenhouse.io/motional",
+  "jobs_spec": "gh:motional",
+  "evidence": "2026-12-23 sweep of gh:motional: read all 76. 1 possible software jobs, 1 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "gh:motional is the board its careers page uses"
 }

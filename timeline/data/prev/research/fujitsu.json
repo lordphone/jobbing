@@ -1,17 +1,17 @@
 {
  "company": "Fujitsu",
  "tier": 5,
- "checked": "2026-11-17",
+ "checked": "2026-12-23",
+ "status": "no_program_found",
  "postings": [],
  "dropped": [],
  "last_cycle_opened": null,
- "last_cycle_basis": "none found",
+ "last_cycle_basis": null,
  "excluded_reason": null,
  "no_sponsorship": false,
  "jobs_page": "https://www.jobs.global.fujitsu.com/search/",
  "jobs_spec": null,
- "status": "no_program_found",
- "evidence": "Sitemap of jobs.global.fujitsu.com (704 URLs) re-read 2026-11-17, titles only: US/Canada items are Oracle/SAP consultants, Dallas Support Eng II, senior AI researchers, research interns, Ottawa non-SWE. No entry SWE in US, Toronto or Vancouver.",
- "confidence": "medium",
- "jobs_spec_basis": "no API; careers site jobs.global.fujitsu.com read via its sitemap (704 job URLs, titles only)"
+ "jobs_spec_basis": "no jobs.py spec; SuccessFactors search API (/services/recruiting/v1/jobs) read over HTTP",
+ "evidence": "2026-12-23 job search API read in full (285 jobs): US/Canada engineering roles are Richardson SWE Applications (mentor juniors), senior, research or consulting. No entry-level SWE.",
+ "confidence": "medium"
 }

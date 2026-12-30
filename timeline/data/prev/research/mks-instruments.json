@@ -1,6 +1,7 @@
 {
   "company": "MKS Instruments",
   "tier": 5,
+  "checked": "2026-12-23",
   "status": "open",
   "postings": [
     {
@@ -8,23 +9,23 @@
       "url": "https://mksinst.wd1.myworkdayjobs.com/mkscareersamericas/job/Rochester-NY/Software-Engineer_R22713",
       "location": "Rochester, NY",
       "opened": "2026-10-22",
-      "date_source": "workday startDate",
+      "date_source": "job board",
       "deadline": null,
       "grad_window": null,
       "live_verified": "api",
       "level": "unlabeled",
-      "level_basis": "requires \"2 years of job-related work experience\"; $71,025-$118,375; no lead duties",
+      "level_basis": "\"2 years of job-related work experience\"; ITAR only for \"certain positions\"",
       "no_sponsorship": false
     }
   ],
+  "dropped": [],
   "last_cycle_opened": null,
   "last_cycle_basis": "no tracker history",
+  "excluded_reason": null,
+  "no_sponsorship": false,
   "jobs_page": "https://mksinst.wd1.myworkdayjobs.com/mkscareersamericas",
   "jobs_spec": "wd:mksinst/wd1/mkscareersamericas",
-  "evidence": "Workday search (99 postings) read 2026-11-17: Software Engineer R22713 (Rochester NY, requires 2 yrs) still live, counted. Software Test Engineer excluded as test; Senior roles left out. Generic ITAR boilerplate says only 'certain positions' may need U.S. persons, not stated for this role.",
-  "confidence": "medium",
-  "checked": "2026-11-17",
-  "dropped": [],
-  "excluded_reason": null,
-  "no_sponsorship": false
+  "evidence": "2026-12-23 sweep of wd:mksinst/wd1/mkscareersamericas: read all 196. 6 possible software jobs, 1 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "wd:mksinst/wd1/mkscareersamericas is the board its careers page uses"
 }

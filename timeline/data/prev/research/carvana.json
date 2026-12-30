@@ -1,43 +1,17 @@
 {
   "company": "Carvana",
   "tier": 4,
-  "status": "open",
-  "postings": [
-    {
-      "title": "Engineering Apex",
-      "url": "https://www.carvana.com/careers/apply?gh_jid=7542940",
-      "location": "Tempe, AZ",
-      "opened": "2026-01-23",
-      "date_source": "greenhouse first_published",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "unlabeled",
-      "level_basis": "Carvana Apex early-career program; 'Experience: 0-3 years of software development experience'; eligible for visa sponsorship",
-      "no_sponsorship": false
-    },
-    {
-      "title": "Software Engineer",
-      "url": "https://www.carvana.com/careers/apply?gh_jid=8120638",
-      "location": "Carmel, IN; Indianapolis, IN",
-      "opened": "2026-08-10",
-      "date_source": "greenhouse first_published",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "unlabeled",
-      "level_basis": "requires 2+ years software development, bachelor's degree; no lead or mentor duties; eligible for visa sponsorship",
-      "no_sponsorship": false
-    }
-  ],
+  "status": "closed",
+  "postings": [],
   "dropped": [],
   "last_cycle_opened": "2026-01-09",
-  "last_cycle_basis": "tracker first-seen: Data Engineer - Production Analytics, Tempe AZ (not clearly new grad), https://www.carvana.com/careers/apply?gh_jid=7507650",
-  "excluded_reason": null,
-  "no_sponsorship": false,
+  "last_cycle_basis": "tracker first seen 2026-01-09",
   "jobs_page": "https://job-boards.greenhouse.io/carvana",
   "jobs_spec": "gh:carvana",
-  "evidence": "Greenhouse full board (1673) read 2026-11-17; both postings live via API. Engineering Apex (Tempe, early-career, 0-3 yrs, sponsors) and Software Engineer (Carmel/Indianapolis IN, 2+ yrs, sponsors). Data Product Engineer not counted (owns architecture).",
-  "confidence": "medium",
-  "checked": "2026-11-17"
+  "jobs_spec_basis": "saved board confirmed; Carvana careers apply links carry Greenhouse gh_jid",
+  "confidence": "high",
+  "evidence": "2026-12-23 sweep of gh:carvana: read all 1474. 3 possible software jobs, 0 counted.",
+  "checked": "2026-12-23",
+  "excluded_reason": null,
+  "no_sponsorship": false
 }

@@ -1,16 +1,17 @@
 {
- "status": "closed",
- "postings": [],
- "evidence": "Browser 2026-11-20: paycomjobs.com available-jobs list (15K chars, all read) shows only sales, account management, client success, recruiting, marketing, datacenter, accounting and admin roles; no software roles.",
- "confidence": "medium",
  "company": "Paycom",
  "tier": 5,
- "checked": "2026-11-20",
+ "checked": "2026-12-27",
+ "status": "no_program_found",
+ "postings": [],
  "dropped": [],
  "last_cycle_opened": null,
- "last_cycle_basis": "no tracker history found; unknown",
+ "last_cycle_basis": "none found",
  "excluded_reason": null,
  "no_sponsorship": false,
- "jobs_page": "https://www.paycomjobs.com/job-search/",
- "jobs_spec": null
+ "jobs_page": "https://pc00.paycomonline.com/v4/ats/web.php/portal/A38173AIE92874820ALRE20847CDE927PIW76526/career-page",
+ "jobs_spec": null,
+ "evidence": "Paycom board (123 jobs) read in browser: keyword searches for developer and engineer return nothing; listings are sales, client service and corporate roles. No entry-level software role.",
+ "confidence": "medium",
+ "jobs_spec_basis": "paycom.com/careers links this paycomonline board; paycomjobs.com mirrors non-tech roles"
 }

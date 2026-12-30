@@ -1,31 +1,17 @@
 {
- "checked": "2026-11-17",
- "postings": [
-  {
-   "title": "Engineer I",
-   "url": "https://sallie-mae.wd5.myworkdayjobs.com/Careers/job/Indianapolis-IN/Engineer-I_R26_000476",
-   "location": "Indianapolis, IN",
-   "opened": "2026-10-19",
-   "date_source": "tracker first seen / page JSON-LD datePosted 2026-10-22",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "browser",
-   "level": "unlabeled",
-   "level_basis": "Engineer I, 'intended for an early-career engineer'; requires '1-2 years of experience in software engineering or a related technical role'",
-   "no_sponsorship": false
-  }
- ],
- "dropped": [],
- "last_cycle_opened": null,
- "last_cycle_basis": "No last-cycle SWE posting found; board shows Analytics and Lines of Defense Early Career Development",
- "excluded_reason": null,
- "no_sponsorship": false,
  "company": "Sallie Mae (SLM Corporation)",
  "tier": 5,
- "status": "open",
+ "checked": "2026-12-23",
+ "status": "closed",
+ "postings": [],
+ "dropped": [],
+ "last_cycle_opened": null,
+ "last_cycle_basis": "tracker shows only 2026 entries; no 2025-07 to 2026-01 posting found",
+ "excluded_reason": null,
+ "no_sponsorship": false,
  "jobs_page": "https://sallie-mae.wd5.myworkdayjobs.com/Careers",
  "jobs_spec": null,
- "jobs_spec_basis": "Workday cxs API returns 422 for this tenant; read siteMap.xml and job pages",
- "evidence": "No API. 2026-11-17: Workday siteMap.xml still lists Indianapolis Engineer I R26_000476 (1-2 yrs, early-career); Engineer II, III not entry; interns not counted. Newark Engineer I gone earlier.",
- "confidence": "medium"
+ "jobs_spec_basis": "own Workday tenant sallie_mae; jobs.py fails SSL on underscore host, read cxs with curl",
+ "evidence": "Workday cxs full list (41) read: tech roles are Engineer III, Senior Solution Architect II, InfoSec Analyst II and interns. Engineer I R26_000476 returns permission denied (taken down).",
+ "confidence": "high"
 }

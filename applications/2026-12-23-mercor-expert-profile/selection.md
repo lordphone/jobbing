@@ -34,3 +34,12 @@ Mountain View, CA — no location given.
 - Last content yMax: 764.06 pt
 - Unused height: 2.02 pt (within 0–12)
 - Visual check: rendered at 110 dpi; no empty strip, clipping, overlap or cramped text.
+
+## Update 2026-12-23 — plain-language rewrite (his request)
+Every bullet reworded so an outsider gets it on one read. Replaces the item notes above where they differ.
+- Dropped: 20/20 entity-resolution score (small, needs explaining), the 65% / token-cap bullet (no confirmed outcome), 89 vs. 90 and the 127-alert holdout.
+- Added: nb-morning-digest (5,026 users, ~81% of lifetime users, sourced bullets); nb-app-store (live ~20 days in); nb-ownership (primary iOS engineer, sole backend author).
+- Search bullet now rests on server-resolved citations (nb-agentic-search). No accuracy claim.
+- ZenAI scoring is worded as the aim, not a proven match. CMU research credits the PhD researchers.
+- "Spoken" row renamed "Languages".
+- Page fill: 1 page, last content yMax 765.34 pt, unused 0.74 pt, rendered and checked.

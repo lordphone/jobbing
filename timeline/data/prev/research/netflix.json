@@ -3,15 +3,15 @@
   "tier": 1,
   "status": "not_yet",
   "postings": [],
-  "dropped": [],
   "last_cycle_opened": "2025-12-05",
-  "last_cycle_basis": "tracker first seen 2025-12-05 (New Grad Software Engineer - 2026, Los Gatos); earlier New Grad 2025 seen 2024-09-12",
+  "last_cycle_basis": "tracker first seen 2025-12-05 (New Grad Software Engineer - 2026, Los Gatos, https://explore.jobs.netflix.net/careers/job/790313102199); earlier New Grad 2025 seen 2024-09-12",
+  "jobs_page": "https://explore.jobs.netflix.net/careers",
+  "jobs_spec": "eightfold:explore.jobs.netflix.net/netflix.com",
+  "evidence": "Eightfold API, all 450 read: software roles are senior (L6), ask 5+ years or are unleveled senior-pay teams; opened ones confirm. No New Grad posting yet this cycle.",
+  "confidence": "medium",
+  "checked": "2026-12-23",
+  "dropped": [],
   "excluded_reason": null,
   "no_sponsorship": false,
-  "jobs_page": "https://explore.jobs.netflix.net/careers",
-  "jobs_spec": null,
-  "evidence": "Netflix Eightfold apply API (explore.jobs.netflix.net) queried 2026-11-17 (new grad, software engineer 136, early career, university, 2027): only Software Engineer Intern Summer 2027 is entry. Rest are SWE 4/5/6 and senior; Software Engineer - Customer Service Platform has no level or years stated, left out. Last cycle New Grad SWE 2026 posted 2025-12-05.",
-  "confidence": "high",
-  "checked": "2026-11-17",
-  "jobs_spec_basis": "no jobs.py spec; explore.jobs.netflix.net Eightfold apply API (api/apply/v2/jobs) searched directly"
+  "jobs_spec_basis": "jobs.py eightfold reader returned the full board (450 postings) from the careers host"
 }

@@ -1,16 +1,22 @@
 {
   "company": "Hinge Health",
   "tier": 4,
-  "checked": "2026-11-20",
-  "status": "no_program_found",
+  "checked": "2026-12-27",
+  "status": "closed",
   "postings": [],
-  "dropped": [],
+  "dropped": [
+    {
+      "url": "https://jobs.ashbyhq.com/hinge-health/7564ec75-617b-4065-8da6-72210460a6ef",
+      "reason": "gone: the board says missing"
+    }
+  ],
   "last_cycle_opened": null,
   "last_cycle_basis": "jobs.py history: no entry SWE posting found",
   "excluded_reason": null,
   "no_sponsorship": false,
   "jobs_page": "https://jobs.ashbyhq.com/hinge-health",
   "jobs_spec": "ashby:hinge-health",
-  "evidence": "Ashby full board (85) read 2026-11-20: every SWE, data and AI role is Senior, Staff, Lead, II, Manager or Bengaluru. No new-grad program.",
-  "confidence": "high"
+  "evidence": "2026-12-27 sweep of ashby:hinge-health: read all 73. 1 possible software jobs, 0 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "ashby:hinge-health is the board its careers page uses"
 }

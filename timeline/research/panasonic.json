@@ -1,56 +1,31 @@
 {
   "company": "Panasonic",
   "tier": 5,
-  "status": "open",
+  "checked": "2026-12-27",
+  "status": "unknown",
   "postings": [
     {
-      "title": "Software Engineer (Full Stack)",
-      "url": "https://careers.na.panasonic.com/jobs/49874",
-      "location": "Irvine, CA",
-      "opened": "2026-07-30",
-      "date_source": "careers site API posted_date",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "unlabeled",
-      "level_basis": "requires '0-3 years of proven experience in software engineering'; Bachelor's CS/SE/EE; internships and projects count",
-      "no_sponsorship": false
-    },
-    {
-      "title": "Software Engineer - Embedded / Linux",
-      "url": "https://careers.na.panasonic.com/jobs/50895",
-      "location": "Irvine, CA",
-      "opened": "2026-09-29",
-      "date_source": "careers site API posted_date",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "unlabeled",
-      "level_basis": "requires '0-3 years of proven experience in software engineering'; Bachelor's CS/SE/EE; internships and projects count",
-      "no_sponsorship": false
-    },
-    {
-      "title": "Software Engineer I – Embedded Systems",
+      "title": "Software Engineer I \u2013 Embedded Systems",
       "url": "https://careers.na.panasonic.com/jobs/50269",
       "location": "Irvine, CA",
       "opened": "2026-10-08",
       "date_source": "careers site API posted_date",
       "deadline": null,
       "grad_window": null,
-      "live_verified": "api",
+      "live_verified": "no",
       "level": "new-grad title",
-      "level_basis": "title 'Software Engineer I'; 0 - 3 years' work experience",
+      "level_basis": "title 'Software Engineer I'; '0 - 3 years' work experience', Bachelor's",
       "no_sponsorship": false
     }
   ],
+  "dropped": [],
   "last_cycle_opened": "2025-09-10",
   "last_cycle_basis": "tracker first seen: Software Engineer 1 - Microservices, Beaverton OR (careers.na.panasonic.com/jobs/44350)",
+  "excluded_reason": null,
+  "no_sponsorship": false,
   "jobs_page": "https://careers.na.panasonic.com/jobs",
   "jobs_spec": null,
-  "evidence": "careers.na.panasonic.com API (425 jobs, full) read 2026-11-20: same three Irvine CA postings live (0-3 yrs, Bachelor, no citizenship text). MTS II Software (3+/3-6 yrs), eCommerce SWE (8+) and seniors left out; AI Automation Process Assurance Engineer I (0-2 yrs) is process assurance, not counted.",
-  "confidence": "medium",
-  "checked": "2026-11-20",
-  "dropped": [],
-  "excluded_reason": null,
-  "no_sponsorship": false
+  "evidence": "careers.na.panasonic.com still says \"Our careers site is temporarily down\"; /jobs/50269 returns 404. Board unread; earlier Irvine Software Engineer I kept unverified.",
+  "confidence": "low",
+  "jobs_spec_basis": "careers.na.panasonic.com home says careers site is temporarily down"
 }

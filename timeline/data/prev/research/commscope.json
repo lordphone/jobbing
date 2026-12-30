@@ -1,17 +1,17 @@
 {
   "company": "CommScope",
   "tier": 5,
-  "checked": "2026-11-17",
+  "checked": "2026-12-23",
   "status": "no_program_found",
   "postings": [],
   "dropped": [],
   "last_cycle_opened": null,
-  "last_cycle_basis": "no new-grad SWE history found",
+  "last_cycle_basis": null,
   "excluded_reason": null,
   "no_sponsorship": false,
   "jobs_page": "https://jobs.commscope.com/go/Early-Career-jobs/9128600/",
-  "jobs_spec": null,
-  "evidence": "jobs.commscope.com read 2026-11-17 (WebFetch): Early Career page says no open positions; recent list is non-software engineers, sales, ops and India/Asia roles. Prior searches found no US entry-level software role.",
-  "confidence": "medium",
-  "jobs_spec_basis": "SuccessFactors site, no API"
+  "jobs_spec": "sf:jobs.commscope.com",
+  "jobs_spec_basis": "No API; careers site search read over HTTP",
+  "evidence": "2026-12-23 sweep of sf:jobs.commscope.com: read all 114. 16 possible software jobs, 0 counted.",
+  "confidence": "high"
 }

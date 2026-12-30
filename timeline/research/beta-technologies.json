@@ -1,21 +1,17 @@
 {
- "company": "Beta Technologies",
- "tier": 4,
- "checked": "2026-11-20",
- "status": "closed",
- "postings": [],
- "dropped": [
-  {
-   "url": "https://job-boards.greenhouse.io/betatechnologiesinc/jobs/4265190009",
-   "reason": "gone: Greenhouse API 404 and not on the board"
-  }
- ],
- "last_cycle_opened": null,
- "last_cycle_basis": "none found; tracker history shows only non-SWE roles",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://job-boards.greenhouse.io/betatechnologiesinc",
- "jobs_spec": "gh:betatechnologiesinc",
- "evidence": "Greenhouse board (125, full) read 2026-11-20: Platform Software Engineer 4265190009 still gone. Software roles ask 3-6+ yrs (Digital Ops, Embedded, Data Platform, Composites 5+, AI/ML Advanced Concepts 3+ and US Person); only Associate Supplier Development Engineer is entry but not software.",
- "confidence": "medium"
+  "company": "Beta Technologies",
+  "tier": 4,
+  "status": "closed",
+  "postings": [],
+  "dropped": [],
+  "last_cycle_opened": null,
+  "last_cycle_basis": "none found; tracker history shows only non-SWE roles",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://job-boards.greenhouse.io/betatechnologiesinc",
+  "jobs_spec": "gh:betatechnologiesinc",
+  "jobs_spec_basis": "saved board read in full via API",
+  "evidence": "2026-12-27 sweep of gh:betatechnologiesinc: read all 126. 38 possible software jobs, 0 counted.",
+  "confidence": "high",
+  "checked": "2026-12-27"
 }

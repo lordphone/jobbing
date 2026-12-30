@@ -1,0 +1,58 @@
+% Apple — Machine Learning Research Engineer, Siri Agent Modeling — Role Number 200701048
+\documentclass[11pt, letterpaper]{article}
+\input{../../shared/preamble}
+\titlespacing*{\section}{0pt}{5.3pt}{2.5pt}
+\begin{document}
+
+\header{Mountain View, CA}
+
+\section{Education}
+\edu{Carnegie Mellon University}{M.S.\ in Software Engineering \ $|$ \ GPA: 4.0 / 4.0}{Expected May 2027}{}
+Selected Coursework: Large Language Model Systems, Machine Learning, Distributed Systems\\[1pt]
+\edu{University of Wisconsin--Madison}{B.S.\ in Computer Science \& B.S.\ in Computer Engineering \ $|$ \ GPA: 3.72 / 4.0}{May 2024}{}
+Selected Coursework: Large Language Models in Practice, Mobile Computing Laboratory, Computer Architecture
+
+\section{Work Experience}
+\role{NewsBreak}{AI Engineer Intern}{May -- August 2026}{Mountain View, CA}
+\begin{itemize}
+  \item Built an LLM search API that runs fixed RAG retrieval on the first question and a tool-calling agent on follow-ups, capped at 3 hops over 5 tools; the server resolves every citation, so the model cannot invent a URL.
+  \item Got 20/20 logged search queries right that used to return nothing by adding deterministic entity matching over a 206-entity catalog, chosen after measurements showed embeddings blurred similar teams together.
+  \item Designed a personalized breaking-news alert pipeline (embeddings, LLM scoring, LLM duplicate check) and ran it in shadow mode on production traffic for 11 days before launch, cutting filler alerts from 34\% to 4\%.
+  \item Hand-graded its alerts and found non-events scored as high as confirmed ones (median 89 vs.\ 90 out of 100), so added a categorical event check, then validated it with prompt ablations and a 127-alert holdout.
+  \item Traced a 65\% run-failure rate in another team's LLM pipeline to an unbounded reasoning loop using Langfuse, and sized an output-token cap that would not have truncated any observed successful run.
+  \item Shipped \href{https://apps.apple.com/app/id6762649287}{SportsBreak} to the App Store as primary iOS engineer (SwiftUI) and sole author of its FastAPI backend on AWS EKS; its personalized LLM morning digest reached 5{,}026 users, $\sim$81\% of the base.
+\end{itemize}
+
+\role{Haddee Education}{Engineering Lead}{June -- September 2025}{San Diego, CA}
+\begin{itemize}
+  \item Led an 8-intern team to ship a React, Next.js, FastAPI, and Supabase MVP on GCP App Engine; designed schemas and REST APIs for LangChain resume parsing, improvement suggestions, and AI job matching.
+\end{itemize}
+
+\role{ZenAI --- MiraclePlus (Formerly YC China) F23}{Full Stack Developer}{September -- December 2023}{Beijing, China}
+\begin{itemize}
+  \item Developed a VC-backed startup's LLM mock-interview web app from 0$\to$1 as the sole engineer in React, Next.js, and Supabase, and worked with recruiters so AI scoring categories matched real hiring.
+\end{itemize}
+
+\section{Research Experience}
+\role{Control \& Learning Group --- Carnegie Mellon University}{Graduate Researcher $|$ Advisor: Prof.\ Yorie Nakahira}{February -- June 2026}{}
+\begin{itemize}
+  \item Mapped natural-language instructions to formal safety specifications with multi-turn LLMs, and implemented Bayesian estimators that adapt to road friction in real time.
+  \item Developed an Online Adaptive Probabilistic Safety Certificate with PhD researchers that outperformed Adaptive MPC in 3-DOF vehicle simulations under environmental uncertainty, including ice.
+\end{itemize}
+
+\section{Projects}
+\begin{itemize}
+  \item \textbf{my-av:} Trained a PyTorch CNN-GRU on GCP Vertex AI to predict steering angle and speed from 1-second video clips; built the data pipeline over 33 hours of driving footage and added streaming inference.
+  \item \textbf{codingplans:} Testing KV caching, long context, and needle-in-a-haystack retrieval on LLM coding plans from Z.AI, MiniMax, and Kimi to show which providers limit caching or heavily quantize their models.
+  \item \textbf{\href{https://github.com/lordphone/jobbing}{jobbing}:} Automated my job search with Claude Code skills and Python scripts: Sonnet sub-agents track new-grad hiring at $\sim$1{,}900 companies, and a validator sends failed research back for a rerun.
+\end{itemize}
+
+\section{Skills}
+\begin{tabularx}{\textwidth}{@{}l @{\hspace{7pt}} >{\raggedright\arraybackslash}X@{}}
+  \textbf{ML \& LLM} & PyTorch, CUDA, LLM Agents, Tool Calling, RAG, MCP, LangChain, Langfuse, Claude Code \\[1pt]
+  \textbf{Languages} & Python, Swift, C, Go, Java, TypeScript, SQL, Bash \\[1pt]
+  \textbf{Infra \& Data} & GCP Vertex AI, AWS, Kubernetes (EKS), Docker, Linux, FastAPI, MongoDB, NVIDIA Jetson \\[1pt]
+  \textbf{Certifications} & AWS Certified Solutions Architect -- Associate, AWS Certified Cloud Practitioner \\
+\end{tabularx}
+
+\end{document}

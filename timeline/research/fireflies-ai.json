@@ -1,8 +1,8 @@
 {
  "company": "Fireflies.ai",
  "tier": 4,
- "checked": "2026-11-20",
- "status": "no_program_found",
+ "checked": "2026-12-27",
+ "status": "unknown",
  "postings": [],
  "dropped": [],
  "last_cycle_opened": null,
@@ -10,7 +10,8 @@
  "excluded_reason": null,
  "no_sponsorship": false,
  "jobs_page": "https://jobs.gem.com/fireflies",
- "jobs_spec": null,
- "evidence": "Gem board API (8 roles) read 2026-11-20: only engineering roles are Full stack Engineer (Singapore) and Security Engineer (Vancouver, security not SWE). Rest are design, marketing, recruiting. No US/Toronto/Vancouver SWE.",
- "confidence": "high"
+ "jobs_spec": "gem:fireflies",
+ "evidence": "Gem job board and API returned HTTP 503 on repeated tries today (also WebFetch). Board unread; 2026-12-23 read found no counted role. Retry.",
+ "confidence": "low",
+ "jobs_spec_basis": "fireflies.ai/careers redirects to jobs.gem.com/fireflies"
 }

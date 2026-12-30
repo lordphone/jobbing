@@ -1,31 +1,44 @@
 {
- "company": "Vimeo (owned by Bending Spoons)",
- "tier": 4,
- "checked": "2026-11-20",
- "postings": [
-  {
-   "title": "Graduate software engineer, US",
-   "url": "https://jobs.bendingspoons.com/positions/6ace4e547cbcd6cf9947b5b0",
-   "location": "Atlanta, GA; Boston, MA; Miami, FL; New York, NY",
-   "opened": "on or before 2026-10-13",
-   "date_source": "page text: job id creation timestamp (board shows no posted date)",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "browser",
-   "level": "new-grad title",
-   "level_basis": "Title Graduate; page data suitableForStudentsAndNewGraduates true, status active; AI & Engineering track",
-   "no_sponsorship": false
-  }
- ],
- "dropped": [],
- "last_cycle_opened": null,
- "last_cycle_basis": "No tracker history or first-party record of a 2025-26 new-grad SWE posting found.",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://jobs.bendingspoons.com",
- "jobs_spec": null,
- "status": "open",
- "evidence": "Vimeo group board (pinpoint:bendingspoons) has no SWE. jobs.bendingspoons.com 2026-11-20 in browser: Graduate software engineer, US (Atlanta, Boston, Miami, New York) page still shows Apply; Graduate software engineer and AI software engineer are Milan/Madrid/Warsaw. No Vimeo mention, no deadline. Group-wide Bending Spoons role, so low confidence.",
- "confidence": "low",
- "jobs_spec_basis": "Vimeo is owned by Bending Spoons; its careers page jobs.bendingspoons.com lists group roles, pinpoint:bendingspoons has none for SWE"
+  "company": "Vimeo (owned by Bending Spoons)",
+  "tier": 4,
+  "checked": "2026-12-27",
+  "status": "open",
+  "postings": [
+    {
+      "title": "Graduate software engineer, US",
+      "url": "https://jobs.bendingspoons.com/positions/6ace4e547cbcd6cf9947b5b0",
+      "location": "Atlanta, GA; Boston, MA; Miami, FL; New York, NY",
+      "opened": "on or before 2026-10-13",
+      "date_source": "job id creation timestamp (board shows no posted date)",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "new-grad title",
+      "level_basis": "Title Graduate; 'You don't need to wait until graduation to apply'",
+      "no_sponsorship": false
+    },
+    {
+      "title": "Security engineer, US",
+      "url": "https://jobs.bendingspoons.com/positions/6ae123268b07d8a00f7d410a",
+      "location": "Atlanta, GA; Boston, MA; Miami, FL; New York, NY",
+      "opened": "on or before 2026-10-27",
+      "date_source": "job id creation timestamp (board shows no posted date)",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "No years stated; 'we offer individuals with limited experience an annual salary of $164,852'",
+      "no_sponsorship": false
+    }
+  ],
+  "dropped": [],
+  "last_cycle_opened": null,
+  "last_cycle_basis": "No tracker history or first-party record of a 2025-26 new-grad SWE posting found.",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://jobs.bendingspoons.com",
+  "jobs_spec": null,
+  "evidence": "Bending Spoons board data (111 positions) read over HTTP. Graduate software engineer and Security engineer (no years; limited-experience pay line) active. Group-wide, not Vimeo-specific.",
+  "confidence": "medium",
+  "jobs_spec_basis": "Vimeo is owned by Bending Spoons; board is jobs.bendingspoons.com"
 }

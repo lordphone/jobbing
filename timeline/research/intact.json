@@ -1,16 +1,31 @@
 {
- "company": "Intact",
- "tier": 5,
- "checked": "2026-11-20",
- "status": "closed",
- "postings": [],
- "dropped": [],
- "last_cycle_opened": "2025-09-23",
- "last_cycle_basis": "tracker first seen: New Grad Tech Development Program - Software Development - Cloud, Toronto, 2025-09-23",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://intactfc.wd3.myworkdayjobs.com/intactfc",
- "jobs_spec": "wd:intactfc/wd3/intactfc",
- "evidence": "Workday full board (148) read 2026-11-20: no new-grad tech program posting. Software Developer Specialist roles ask 7-10 yrs; the 2026-09-27 Tech Development Program New Grad posting is gone from the board.",
- "confidence": "medium"
+  "company": "Intact",
+  "tier": 5,
+  "checked": "2026-12-27",
+  "status": "open",
+  "postings": [
+    {
+      "title": "Rating Systems Programmer-Analyst",
+      "url": "https://intactfc.wd3.myworkdayjobs.com/intactfc/job/Montral-Quebec-CAN/Rating-Systems-Programmer-Analyst_R157110",
+      "location": "Montréal, Quebec, CAN; Toronto, Ontario, CAN",
+      "opened": "2026-12-08",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "\"supervised member of the team\"; system programming experience only \"an asset\"",
+      "no_sponsorship": true
+    }
+  ],
+  "dropped": [],
+  "last_cycle_opened": "2025-09-23",
+  "last_cycle_basis": "tracker first seen: New Grad Tech Development Program - Software Development - Cloud, Toronto, 2025-09-23",
+  "excluded_reason": null,
+  "no_sponsorship": true,
+  "jobs_page": "https://intactfc.wd3.myworkdayjobs.com/intactfc",
+  "jobs_spec": "wd:intactfc/wd3/intactfc",
+  "evidence": "2026-12-27 sweep of wd:intactfc/wd3/intactfc: read all 142. 8 possible software jobs, 1 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "saved board confirmed; jobs.py board lists 148 full"
 }

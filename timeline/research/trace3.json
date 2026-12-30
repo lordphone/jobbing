@@ -1,17 +1,31 @@
 {
- "company": "Trace3",
- "tier": 5,
- "checked": "2026-11-20",
- "status": "excluded",
- "postings": [],
- "dropped": [],
- "last_cycle_opened": "2026-01-22",
- "last_cycle_basis": "Tracker: Software Engineer - I - Secret Clearance Required (Colorado Springs) first seen 2026-01-22",
- "excluded_reason": "clearance",
- "no_sponsorship": false,
- "jobs_page": "https://job-boards.greenhouse.io/trace3",
- "jobs_spec": "gh:trace3",
- "evidence": "gh:trace3 full board (99) read 2026-11-20. Software roles are Colorado Springs and say 'CLEARANCE REQUIRMENT: Active (or active within 24months) Secret Clearance Minimum' (8282468) or need 3-7 yrs; last cycle's SWE I also required Secret. Tracker lead 8186113 is a cleared Systems Engineer, not SWE.",
- "confidence": "medium",
- "jobs_spec_basis": "saved Greenhouse board read in full"
+  "company": "Trace3",
+  "tier": 5,
+  "checked": "2026-12-27",
+  "status": "open",
+  "postings": [
+    {
+      "title": "Cloud Engineer I",
+      "url": "https://job-boards.greenhouse.io/trace3/jobs/8444460?gh_jid=8444460",
+      "location": "Denver, CO",
+      "opened": "2026-12-03",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "new-grad title",
+      "level_basis": null,
+      "no_sponsorship": false
+    }
+  ],
+  "dropped": [],
+  "last_cycle_opened": "2026-01-22",
+  "last_cycle_basis": "Tracker: Software Engineer - I - Secret Clearance Required (Colorado Springs) first seen 2026-01-22",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://job-boards.greenhouse.io/trace3",
+  "jobs_spec": "gh:trace3",
+  "evidence": "2026-12-27 sweep of gh:trace3: read all 98. 10 possible software jobs, 1 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "gh:trace3 is the board its careers page uses"
 }

@@ -1,21 +1,17 @@
 {
   "company": "Man Group",
   "tier": 3,
-  "checked": "2026-11-17",
+  "checked": "2026-12-23",
   "status": "closed",
   "postings": [],
-  "dropped": [
-    {
-      "url": "https://job-boards.eu.greenhouse.io/mangroup/jobs/4978937101",
-      "reason": "gone: board API 404 and NOT ON THE BOARD on 2026-11-17, page redirects to board ?error=true (2027 Technology Rotational Program Associate Engineer, Boston)"
-    }
-  ],
+  "dropped": [],
   "last_cycle_opened": "2025-11-13",
   "last_cycle_basis": "tracker: Technology Rotational Program - Associate Engineer, Boston, first seen 2025-11-13",
   "excluded_reason": null,
   "no_sponsorship": false,
   "jobs_page": "https://job-boards.eu.greenhouse.io/mangroup",
   "jobs_spec": "gh:mangroup",
-  "evidence": "2026-11-17 gh:mangroup full board (67): the 2027 Technology Rotational Program Associate Engineer (Boston, opened 2026-09-24) is still gone (API 404, page redirects to board error=true). Graduate Programme SWE roles are Sofia only. US roles are quant, intern or non-tech. Status unchanged.",
+  "jobs_spec_basis": "saved board confirmed; gh EU board lists Man Group roles",
+  "evidence": "2026-12-23 sweep of gh:mangroup: read all 54. 0 possible software jobs, 0 counted.",
   "confidence": "high"
 }

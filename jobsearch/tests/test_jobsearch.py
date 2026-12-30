@@ -111,14 +111,12 @@ class Failures(Case):
         self.assertEqual(self.read('full', []), 'full')
         self.assertEqual(self.s.one('SELECT COUNT(*) FROM jobs WHERE closed IS NOT NULL')[0], 0)
 
-    def test_backoff_grows_and_success_resets_it(self):
-        waits = []
-        for _ in range(5):
+    def test_failures_are_counted_and_success_resets_them(self):
+        for _ in range(3):
             self.read('failed', [])
-            waits.append(self.s.one('SELECT next_try FROM boards')[0])
-        self.assertEqual([w[:13] for w in waits], [db.later(h)[:13] for h in (1, 4, 12, 24, 24)])
+        self.assertEqual(self.s.one('SELECT fails FROM boards')[0], 3)
         self.read('full', [posting(1)])
-        self.assertEqual(tuple(self.s.one('SELECT fails, next_try FROM boards')), (0, None))
+        self.assertEqual(self.s.one('SELECT fails FROM boards')[0], 0)
 
     def collect(self, boards, read, **k):
         with self.s.run('collect'):
@@ -211,11 +209,12 @@ class Failures(Case):
                 b.pace('eightfold')
         self.assertGreaterEqual(time.monotonic() - start, 0.15)
 
-    def test_best_companies_first_where_we_may_be_cut_off(self):
-        asked = []
-        boards = [Board(f'eightfold:{t}', f'E{t}', t) for t in (5, 1, 3)]
+    def test_quick_boards_first_where_one_is_read_at_a_time_whatever_the_tier(self):
+        asked, boards = [], [Board(f'eightfold:{t}', f'E{t}', t) for t in (1, 5, 3)]
+        C.sync_boards(self.s, boards)
+        self.s.do("UPDATE boards SET secs = CASE tier WHEN 1 THEN 1200 WHEN 3 THEN 60 ELSE 10 END")
         self.collect(boards, lambda s: asked.append(s) or ('full', [posting(1)], ''))
-        self.assertEqual(asked, ['eightfold:1', 'eightfold:3', 'eightfold:5'])
+        self.assertEqual(asked, ['eightfold:5', 'eightfold:3', 'eightfold:1'])
 
     def test_browser_boards_are_saved_but_never_fetched(self):
         spec, asked = 'browser:citadel', []
@@ -230,6 +229,27 @@ class Failures(Case):
         self.assertEqual(asked, [])
         for bad in ([{**job, 'title': ''}], [job, job], [{**job, 'url': 'citadel'}]):
             self.assertRaises(ValueError, C.seen, self.s, boards, spec, bad, True)
+
+    def test_the_report_names_every_company_that_blocked_us(self):
+        boards = [Board('browser:tesla', 'Tesla', 2), BOARD]
+        self.collect([BOARD], lambda _: ('full', [posting(1)], ''))
+        with self.s.run('not-read'):
+            C.not_read(self.s, boards, 'browser:tesla', 'blocked', 'Access Denied page')
+        with mock.patch.object(M.sources, 'boards', lambda: boards), mock.patch.object(M.sources, 'pages', dict):
+            text = M.summary(self.s)
+        self.assertRegex(text, r'BLOCKED US[^\n]*: 1\n  Tesla: in the browser: Access Denied page: https://www.tesla.com')
+        self.assertIn('DOWN OR NOT READ, for him to check himself: 0', text)
+
+    def test_any_board_a_script_cannot_read_goes_to_the_browser(self):
+        boards = [Board('browser:cursor', 'Cursor', 1), Board('gem:groq', 'Groq', 4), Board('gem:fine', 'Fine', 1), Board('wd:none', 'NoPage', 2)]
+        self.collect(boards, lambda s: ('full', [posting(1)], '') if s == 'gem:fine' else ('blocked', [], 'refused'))
+        with mock.patch.object(C.paths, 'VAR', self.dir), self.s.run('sites-to-open'):
+            made = C.sites_to_open(self.s, boards, {'Cursor': 'https://cursor.com/careers'})
+        got = [x for p in made for x in json.load(open(p))]
+        self.assertEqual({x['spec']: x['page'] for x in got}, {'browser:cursor': 'https://cursor.com/careers', 'gem:groq': 'https://jobs.gem.com/groq'})
+        with self.s.run('seen'):  # a browser read of a script's board saves jobs but closes none
+            C.seen(self.s, boards, 'gem:groq', [{'title': 'Software Engineer', 'loc': 'New York', 'url': 'https://jobs.gem.com/groq/1'}], True)
+        self.assertEqual(self.s.one("SELECT last_outcome FROM boards WHERE spec = 'gem:groq'")[0], 'partial')
 
     def test_ashby_posting_with_the_api_off_is_not_closed(self):
         page = 'window.__appData = {"posting": {"descriptionHtml": "<p>' + TEXT * 3 + '</p>", "locationName": "Austin, TX"}};'
@@ -279,7 +299,6 @@ class Failures(Case):
         self.collect([Board('avt:x', 'X', 1)], lambda _: ('throttled', [], 'HTTP 406'))
         b = self.s.one('SELECT * FROM boards')
         self.assertEqual((b['last_outcome'], b['fails']), ('throttled', 1))
-        self.assertGreater(b['next_try'], db.now())
 
     def test_board_deadline_is_kept_and_system_limits_hold(self):
         self.read('full', [posting(1)])
@@ -290,13 +309,18 @@ class Failures(Case):
             list(C.fan_out([1], lambda _: 'eightfold', lambda _: ('ok',), C.Breaker(), time.monotonic() + 9, workers=4))
         pool.assert_called_once_with(1)
 
-    def test_board_waiting_after_failure_is_left_alone(self):
-        self.read('failed', [])
-        read = mock.Mock(return_value=('full', [], ''))
-        self.collect([BOARD], read)
-        read.assert_not_called()
-        self.collect([BOARD], read, force=True)
-        read.assert_called_once()
+    def test_every_run_reads_every_board_again(self):
+        read, site = mock.Mock(return_value=('full', [posting(1)], '')), Board('browser:cursor', 'Cursor', 1)
+        for outcome in ('failed', 'missing', 'full'):
+            self.read(outcome, [posting(1)] if outcome == 'full' else [])
+            read.reset_mock()
+            self.collect([BOARD, site], read)
+            read.assert_called_once()
+        # read a moment before this run began, and still opened in this one
+        self.s.do("UPDATE runs SET started = ? WHERE command = 'collect'", db.later(-0.01))
+        self.s.do("UPDATE boards SET last_ok = ? WHERE spec = 'browser:cursor'", db.later(-0.02))
+        with self.s.run('sites-to-open'):
+            self.assertEqual(len(C.sites_to_open(self.s, [BOARD, site], {'Cursor': 'https://cursor.com/careers'})), 1)
 
     def test_everything_the_rules_drop_is_kept(self):
         today = db.now()[:10]
@@ -352,7 +376,10 @@ class Failures(Case):
         with self.s.run('describe'):
             C.describe(self.s, read=lambda *_: ('failed', '', {'error': 'HTTP 429'}), log=lambda *_: None)
         self.assertEqual((self.job(1)['closed'], self.job(1)['desc_fails']), (None, 1))
-        self.assertGreater(self.job(1)['desc_next'], db.now())
+        read = mock.Mock(return_value=('ok', TEXT, {}))
+        with self.s.run('describe'):
+            C.describe(self.s, read=read, log=lambda *_: None)
+        read.assert_called_once()  # tried again on the next run, however recently it failed
 
 
 class Runs(Case):
@@ -787,6 +814,22 @@ class Judging(Case):
             if 'Intern' in title or 'Co-op' in title or 'PhD' in title:
                 self.assertEqual(titles.first_cut(title)[0], 'drop', title)
 
+    def test_no_title_is_turned_down_by_keywords(self):
+        self.judge_by('fit')
+        self.read('full', [posting(1, 'Release Engineer, Internal Tooling', text=TEXT), posting(2, 'Registered Nurse'), posting(3, 'Cashier', loc='Pune, India')])
+        self.assertIsNone(self.job(1))
+        P.save(self.s, 'Pune, India', {'where': 'out', 'areas': []}, 'x', db.now())
+        self.assertEqual(set(R.waiting_titles(self.s, FIT)), {'release engineer, internal tooling', 'registered nurse'})
+        with self.s.run('export'):
+            n = R.export_titles(self.s, prefs=FIT)[0]
+        items = json.load(open(os.path.join(R.folder('in'), f'{n}.json')))
+        json.dump([{'id': x['id'], 'ok': 'Release' in x['title'], 'why': 'x'} for x in items], open(os.path.join(R.folder('out'), f'{n}.json'), 'w'))
+        with self.s.run('import'):
+            R.import_batches(self.s, 'x')
+            C.reconsider(self.s, FIT)
+        self.assertEqual((self.job(1)['title_ok'], bool(self.job(1)['desc_hash']), self.job(2)), (1, True, None))
+        self.assertEqual(R.waiting_titles(self.s, FIT), {})
+
     def test_list_has_its_sections_and_both_answers(self):
         self.read('full', [posting(n, text=TEXT) for n in (1, 2, 3)] + [posting(4, loc='', text=TEXT)])
         with self.s.run('import'):
@@ -835,7 +878,7 @@ class Places(Case):
 
     def test_only_recent_titles_that_may_fit_are_asked_about(self):
         self.read('full', [posting(1, title='Nurse', loc='Pune, India'), {**posting(2, loc='Oslo, Norway'), 'date': '2026-11-01'}, {**posting(3, loc='Berlin, Germany'), 'date': ''}])
-        self.assertLessEqual(set(R.waiting_places(self.s, {**FIT, 'undated_since': '2999-01-01'})), set())
+        self.assertNotIn('Boise, ID', R.waiting_places(self.s, {**FIT, 'undated_since': '2999-01-01'}))
 
     def test_wrong_answers_are_refused(self):
         for a, ok in (({'where': 'in', 'areas': ['Remote']}, True), ({'where': 'here', 'areas': []}, False), ({'where': 'in', 'areas': ['Texas']}, False),

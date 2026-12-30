@@ -1,30 +1,31 @@
 {
-  "company": "Yardi",
-  "tier": 5,
-  "checked": "2026-11-20",
-  "status": "open",
-  "postings": [
-    {
-      "title": "Software Development Engineer I",
-      "url": "https://careers.yardi.com/openings/job-posting/RES25425895/",
-      "location": "Santa Barbara, CA",
-      "opened": "on or before 2026-10-26",
-      "date_source": "tracker first seen 2026-10-26; page shows no date",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "browser",
-      "level": "new-grad title",
-      "level_basis": "Level I; foundational programming skills, no years of experience required",
-      "no_sponsorship": false
-    }
-  ],
-  "dropped": [],
-  "last_cycle_opened": null,
-  "last_cycle_basis": "tracker history shows SDE I postings 2024-10-14 and 2024-12-22 (two cycles ago); none in 2025-07 to 2026-01",
-  "excluded_reason": null,
-  "no_sponsorship": false,
-  "jobs_page": "https://careers.yardi.com/openings/",
-  "jobs_spec": null,
-  "evidence": "Browser 2026-11-20: openings list shows SDE I (Santa Barbara) live with full description and Login to Apply, no citizenship line. Associate QA Engineer (Cleveland) is test, Associate Technical Account Manager roles are client services, not counted. Only SWE on the list.",
-  "confidence": "medium"
+ "company": "Yardi",
+ "tier": 5,
+ "checked": "2026-12-27",
+ "status": "open",
+ "postings": [
+  {
+   "title": "Associate Quality Assurance Engineer",
+   "url": "https://careers.yardi.com/openings/job-posting/RES26327372/",
+   "location": "Cleveland, OH",
+   "opened": "on or before 2026-12-23",
+   "date_source": "first seen on the openings page by an earlier run; page shows no date",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "browser",
+   "level": "new-grad title",
+   "level_basis": "'Associate' software QA engineer; test plans and automated scripts (asks 1 yr property management/accounting)",
+   "no_sponsorship": false
+  }
+ ],
+ "dropped": [],
+ "last_cycle_opened": null,
+ "last_cycle_basis": "tracker history shows SDE I postings 2024-10-14 and 2024-12-22 (two cycles ago); none in 2025-07 to 2026-01",
+ "excluded_reason": null,
+ "no_sponsorship": false,
+ "jobs_page": "https://careers.yardi.com/openings/",
+ "jobs_spec": null,
+ "evidence": "Openings page read in browser: only Software Development role is Associate QA Engineer (software testing), which counts under job-rules, so status moves from closed to open. SDE I stays gone.",
+ "confidence": "medium",
+ "jobs_spec_basis": "own jobs page; no ATS API; read in browser pane"
 }

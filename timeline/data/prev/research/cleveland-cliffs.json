@@ -1,17 +1,17 @@
 {
+ "company": "Cleveland-Cliffs",
+ "tier": 5,
+ "checked": "2026-12-23",
+ "status": "no_program_found",
  "postings": [],
  "dropped": [],
  "last_cycle_opened": null,
  "last_cycle_basis": "none found",
  "excluded_reason": null,
  "no_sponsorship": false,
- "checked": "2026-11-17",
- "company": "Cleveland-Cliffs",
- "tier": 5,
- "status": "no_program_found",
  "jobs_page": "https://careers.clevelandcliffs.com/job-search-results/",
  "jobs_spec": null,
- "jobs_spec_basis": "careers site is JS-rendered; its job API (jobsapi-internal.m-cloud.io org 2205) read over HTTP, all 275 postings",
- "evidence": "Read all 274 live postings via the careers site job API 2026-11-17. Engineering roles are process control, mining, electrical, mechanical, quality; IT roles are Senior/Lead (SAP, network, cybersecurity, applications) or IT Support Engineer. Rest are interns, co-ops and hourly. No entry-level SWE.",
- "confidence": "high"
+ "evidence": "Careers job API (m-cloud org 2205) read in full, 189 of 189: no software developer roles; IT, SAP, process-control and quality titles are not entry-level software. No entry-level software role.",
+ "confidence": "high",
+ "jobs_spec_basis": "careers site is JS-rendered; its job API jobsapi-internal.m-cloud.io org 2205 read over HTTP"
 }

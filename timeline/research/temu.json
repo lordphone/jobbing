@@ -1,17 +1,16 @@
 {
  "company": "Temu (PDD Holdings)",
  "tier": 4,
- "checked": "2026-11-20",
  "status": "unknown",
- "postings": [],
- "dropped": [],
  "last_cycle_opened": null,
  "last_cycle_basis": "none found",
- "excluded_reason": null,
- "no_sponsorship": false,
  "jobs_page": "https://careers.temu.com",
  "jobs_spec": null,
- "evidence": "careers.temu.com returns HTTP 403 (error_code 40003) to curl and to the browser pane on 2026-11-20, so the first-party board could not be read. One web search: only experienced Temu roles (3+ yrs) on aggregators, PDD 2027 campus program is Shanghai only. No US new-grad posting found. Status unknown, retry later.",
+ "evidence": "careers.temu.com returns HTTP 403 (error 40003) to curl and the browser. One web search found no Temu new-grad or 2027 software posting; first-party board unread.",
  "confidence": "low",
- "jobs_spec_basis": "no API board; careers.temu.com blocked (403) in curl and browser"
+ "checked": "2026-12-27",
+ "postings": [],
+ "dropped": [],
+ "excluded_reason": null,
+ "no_sponsorship": false
 }

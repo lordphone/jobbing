@@ -1,16 +1,22 @@
 {
   "company": "BlueCross BlueShield of Tennessee",
   "tier": 5,
-  "checked": "2026-11-20",
+  "checked": "2026-12-27",
   "status": "closed",
   "postings": [],
-  "dropped": [],
+  "dropped": [
+    {
+      "url": "https://bcbst.wd1.myworkdayjobs.com/External/job/USA-TN-Chattanooga-Remote/Associate-Software-Engineer-II_R-52243",
+      "reason": "gone: the board says missing"
+    }
+  ],
   "last_cycle_opened": "2025-08-14",
   "last_cycle_basis": "tracker first seen 2025-08-14 (Associate Software Engineer I); Associate SWE 1 reposted through 2026-06",
   "excluded_reason": null,
   "no_sponsorship": false,
   "jobs_page": "https://bcbst.wd1.myworkdayjobs.com/External",
   "jobs_spec": "wd:bcbst/wd1/External",
-  "evidence": "Workday full board (26) read 2026-11-20, postings opened via API: Platform Engineer needs 3 yrs IT, IBM BAW Software Engineer needs 3+ yrs and project lead duties; rest senior. Earlier Associate SWE 1 reqs (2026-05/06) and Software Engineer R-51968 are no longer listed, so no entry-level role is open.",
-  "confidence": "medium"
+  "jobs_spec_basis": "saved board confirmed; full board read via Workday API",
+  "evidence": "2026-12-27 sweep of wd:bcbst/wd1/External: read all 16. 2 possible software jobs, 0 counted.",
+  "confidence": "high"
 }

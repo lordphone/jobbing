@@ -1,16 +1,44 @@
 {
   "company": "Howmet Aerospace",
   "tier": 5,
-  "status": "no_program_found",
-  "postings": [],
+  "status": "open",
   "last_cycle_opened": null,
   "last_cycle_basis": "no tracker history",
+  "excluded_reason": null,
+  "no_sponsorship": false,
   "jobs_page": "https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs",
   "jobs_spec": "oracle:fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/CX_1",
-  "evidence": "Full Oracle board (828) read 2026-11-17. New-grad roles are manufacturing/process engineering. Data Engineer asks 3+ yrs, Cloud & AI Engineer 3+ yrs and US-person; Programmer Analyst (shopfloor apps, no sponsorship, years unclear) left out.",
-  "confidence": "medium",
-  "checked": "2026-11-17",
+  "jobs_spec_basis": "saved board confirmed, lists Howmet jobs",
+  "evidence": "2026-12-23 sweep of oracle:fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/CX_1: read all 856. 41 possible software jobs, 2 counted.",
+  "confidence": "high",
+  "checked": "2026-12-23",
   "dropped": [],
-  "no_sponsorship": false,
-  "excluded_reason": null
+  "postings": [
+    {
+      "title": "Programmer Analyst",
+      "url": "https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/120471",
+      "location": "Whitehall, MI, United States",
+      "opened": "2026-11-23",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "\"one year of IT or automation engineering experience\"; develops data systems",
+      "no_sponsorship": true
+    },
+    {
+      "title": "Programmer Analyst",
+      "url": "https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/120264",
+      "location": "Whitehall, MI, United States",
+      "opened": "2026-11-11",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "\"minimum of two years\" as application developer",
+      "no_sponsorship": true
+    }
+  ]
 }

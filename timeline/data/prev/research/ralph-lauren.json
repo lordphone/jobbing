@@ -1,7 +1,7 @@
 {
  "company": "Ralph Lauren",
  "tier": 5,
- "checked": "2026-11-17",
+ "checked": "2026-12-23",
  "status": "no_program_found",
  "postings": [],
  "dropped": [],
@@ -11,7 +11,7 @@
  "no_sponsorship": false,
  "jobs_page": "https://careers.ralphlauren.com/en_US/CareersCorporate/SearchJobsCorporate",
  "jobs_spec": null,
- "evidence": "Corporate Avature search read in full in browser 2026-11-17 (227 listed, all pages). US tech roles are AI Engineering Lead, Application Development Manager, Sr Windows Engineer, DevOps Developer (NYC, 3+ yrs per earlier read), architects and analysts. No entry-level SWE or new-grad track.",
- "confidence": "high",
- "jobs_spec_basis": "no API; Avature corporate list paged in browser via jobOffset, all listings read"
+ "jobs_spec_basis": "no API; Avature corporate list searched in browser with ?search= and paged via jobOffset",
+ "evidence": "Browser 2026-12-23: searches for software (20, all pages) and developer (8): no US entry SWE. US matches are DevOps Developer, Quality Engineer, managers, architect, senior analyst and intern roles.",
+ "confidence": "medium"
 }

@@ -1,22 +1,83 @@
 {
- "company": "Electronic Arts",
- "tier": 4,
- "checked": "2026-11-20",
- "status": "closed",
- "postings": [],
- "dropped": [
-  {
-   "url": "https://jobs.ea.com/en_US/careers/JobDetail/216357",
-   "reason": "gone: page says This position is no longer accepting applications (2026-11-16)"
-  }
- ],
- "last_cycle_opened": "2025-09-24",
- "last_cycle_basis": "tracker first seen 'Software Engineer 1', Vancouver BC (jobs.ea.com/en_US/careers/JobDetail/Software-Engineer-I/210201); EA Sports Academy (Orlando) posted 2025-12-15",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://jobs.ea.com",
- "jobs_spec": null,
- "evidence": "jobs.ea.com (WebFetch) 2026-11-20: 2027 EA SPORTS Academy SE (216357) previously showed no longer accepting; not in academy search (4 senior roles). 'software engineer' search 148: Summer 2027 interns, Senior/III, SWE II Vancouver 216763 asks 5+ yrs. No entry-level SWE open.",
- "confidence": "medium",
- "jobs_spec_basis": "saved board unflagged; confirmed"
+  "company": "Electronic Arts",
+  "tier": 4,
+  "status": "open",
+  "last_cycle_opened": "2025-09-24",
+  "last_cycle_basis": "tracker first seen 'Software Engineer 1', Vancouver BC (jobs.ea.com/en_US/careers/JobDetail/Software-Engineer-I/210201); EA Sports Academy (Orlando) posted 2025-12-15",
+  "jobs_page": "https://jobs.ea.com",
+  "jobs_spec": "avt:jobs.ea.com/careers",
+  "jobs_spec_basis": "jobs.ea.com Avature search read via WebFetch; no jobs.py spec",
+  "evidence": "2026-12-27 sweep of avt:jobs.ea.com/careers: read all 283. 49 possible software jobs, 5 counted.",
+  "confidence": "high",
+  "postings": [
+    {
+      "title": "Build Engineer I",
+      "url": "https://jobs.ea.com/en_US/careers/JobDetail/Build-Engineer-I/216834",
+      "location": "Vancouver, BC, Canada",
+      "opened": "on or before 2026-12-22",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "new-grad title",
+      "level_basis": null,
+      "no_sponsorship": false
+    },
+    {
+      "title": "Build Engineer II",
+      "url": "https://jobs.ea.com/en_US/careers/JobDetail/Build-Engineer-II/216808",
+      "location": "",
+      "opened": "on or before 2026-12-22",
+      "date_source": "first seen",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "Vancouver build/CI infrastructure; '3+ years experience or education', '2+ years' CI automation",
+      "no_sponsorship": false
+    },
+    {
+      "title": "Build Engineer II",
+      "url": "https://jobs.ea.com/en_US/careers/JobDetail/Build-Engineer-II/216807",
+      "location": "",
+      "opened": "on or before 2026-12-22",
+      "date_source": "first seen",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "Vancouver build/CI infrastructure; '3+ years experience or education', '2+ years' CI automation",
+      "no_sponsorship": false
+    },
+    {
+      "title": "Software Engineer - EA SPORTS Academy",
+      "url": "https://jobs.ea.com/en_US/careers/JobDetail/Software-Engineer-EA-SPORTS-Academy/216981",
+      "location": "",
+      "opened": "on or before 2026-12-27",
+      "date_source": "first seen",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "Vancouver; \"graduation date between December 2025 and May 2027\", no years required",
+      "no_sponsorship": false
+    },
+    {
+      "title": "Software Engineer II, Mobile Test Automation",
+      "url": "https://jobs.ea.com/en_US/careers/JobDetail/SE-II-SGP-CompApp/216448",
+      "location": "",
+      "opened": "on or before 2026-12-22",
+      "date_source": "first seen",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "Vancouver; \"2+ years of professional software development or test automation experience\"",
+      "no_sponsorship": false
+    }
+  ],
+  "dropped": [],
+  "checked": "2026-12-27",
+  "no_sponsorship": false,
+  "excluded_reason": null
 }

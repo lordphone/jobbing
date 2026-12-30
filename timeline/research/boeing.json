@@ -1,16 +1,17 @@
 {
   "company": "Boeing",
   "tier": 5,
+  "checked": "2026-12-27",
   "status": "excluded",
+  "postings": [],
+  "dropped": [],
   "last_cycle_opened": "2025-07-02",
   "last_cycle_basis": "tracker first seen: Associate Software Engineer",
-  "excluded_reason": "us person / itar",
+  "excluded_reason": "clearance",
   "no_sponsorship": true,
   "jobs_page": "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS",
   "jobs_spec": "wd:boeing/wd1/EXTERNAL_CAREERS",
-  "evidence": "Workday board (260, full) read 2026-11-20. Entry US software roles read via CXS: Colorado Springs Software Engineer requires 'Secret Security Clearance'; Tukwila Associate SWE 'Citizenship only'; others say 'U.S. Person' per 22 C.F.R. and 'will not sponsor'.",
+  "evidence": "2026-12-27 sweep of wd:boeing/wd1/EXTERNAL_CAREERS: read all 857. 79 possible software jobs, 0 counted.",
   "confidence": "high",
-  "checked": "2026-11-20",
-  "dropped": [],
-  "postings": []
+  "jobs_spec_basis": "wd:boeing/wd1/EXTERNAL_CAREERS is the board its careers page uses"
 }

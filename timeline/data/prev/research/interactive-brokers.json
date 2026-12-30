@@ -1,21 +1,17 @@
 {
-  "company": "Interactive Brokers",
-  "tier": 4,
-  "checked": "2026-11-17",
-  "status": "closed",
-  "postings": [],
-  "dropped": [
-    {
-      "url": "https://jobs.dayforcehcm.com/en-US/ibgllc/CANDIDATEPORTAL/jobs/2768",
-      "reason": "gone: job page renders empty (no posting) on 2026-11-17 and it is absent from the newest-first board list"
-    }
-  ],
-  "last_cycle_opened": null,
-  "last_cycle_basis": "nothing dated found; hires entry developers ad hoc",
-  "excluded_reason": null,
-  "no_sponsorship": false,
-  "jobs_page": "https://jobs.dayforcehcm.com/en-US/ibgllc/CANDIDATEPORTAL",
-  "jobs_spec": null,
-  "evidence": "Dayforce board read in browser 2026-11-17 (newest-first list back to about req 2676, Oct): Software Engineer - Compliance Tech (job 2768) still has no page, so closed. Other US SWE are Software Engineer III, Sr Software Engineer, Senior Java Developer; Junior QA is Tallinn. Earlier run read the full 187-posting board.",
-  "confidence": "medium"
+ "company": "Interactive Brokers",
+ "tier": 4,
+ "status": "closed",
+ "last_cycle_opened": null,
+ "last_cycle_basis": "nothing dated found; hires entry developers ad hoc",
+ "jobs_page": "https://jobs.dayforcehcm.com/en-US/ibgllc/CANDIDATEPORTAL",
+ "jobs_spec": null,
+ "confidence": "medium",
+ "evidence": "Dayforce portal searched (developer, junior, graduate software): US software roles are Senior, III or 5+ years; junior software role is Mumbai only. Earlier closed finding kept.",
+ "checked": "2026-12-23",
+ "postings": [],
+ "dropped": [],
+ "excluded_reason": null,
+ "no_sponsorship": false,
+ "jobs_spec_basis": "no jobs.py spec; Dayforce careers portal read in browser"
 }

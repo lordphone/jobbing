@@ -1,22 +1,17 @@
 {
- "company": "Teledyne",
- "tier": 5,
- "postings": [],
- "dropped": [
-  {
-   "url": "https://flir.wd1.myworkdayjobs.com/flircareers/job/US---Huntsville-AL/Associate-Software-Engineer_REQ36189",
-   "reason": "gone: Associate Software Engineer REQ36189 Huntsville is off the board and not found; it also quoted U.S. citizens required with Secret clearance"
-  }
- ],
- "last_cycle_opened": null,
- "last_cycle_basis": "jobs.py history: only Junior Modeling and Simulation Developer Huntsville (2026-03), not a clear new-grad SWE window",
- "excluded_reason": "green card",
- "no_sponsorship": false,
- "status": "excluded",
- "jobs_page": "https://flir.wd1.myworkdayjobs.com/flircareers",
- "jobs_spec": "wd:flir/wd1/flircareers",
- "jobs_spec_basis": "saved board confirmed, searched via wday API 2026-11-17",
- "evidence": "Workday flircareers full board (774) read 2026-11-20. US entry-level software roles are restricted: Goleta Calibration SWE (2+ yrs) says 'Applicants must be U.S. citizens or lawful permanent residents'; Imaging SWE 'U.S. citizen or lawful permanent resident'; Chestnut Ridge Application Software Developer requires 'U.S. Person'. Other US SWE need 3+ yrs or are senior.",
- "confidence": "high",
- "checked": "2026-11-20"
+  "company": "Teledyne",
+  "tier": 5,
+  "checked": "2026-12-27",
+  "status": "excluded",
+  "postings": [],
+  "dropped": [],
+  "last_cycle_opened": null,
+  "last_cycle_basis": "jobs.py history: only Junior Modeling and Simulation Developer Huntsville (2026-03), not a clear new-grad SWE window",
+  "excluded_reason": "green card",
+  "no_sponsorship": false,
+  "jobs_page": "https://flir.wd1.myworkdayjobs.com/flircareers",
+  "jobs_spec": "wd:flir/wd1/flircareers",
+  "jobs_spec_basis": "saved board confirmed; API read in full",
+  "evidence": "2026-12-27 sweep of wd:flir/wd1/flircareers: read all 830. 68 possible software jobs, 0 counted.",
+  "confidence": "high"
 }

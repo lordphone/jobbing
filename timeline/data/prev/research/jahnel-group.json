@@ -1,6 +1,7 @@
 {
  "company": "Jahnel Group",
  "tier": 5,
+ "checked": "2026-12-23",
  "status": "open",
  "postings": [
   {
@@ -8,12 +9,12 @@
    "url": "https://www.jahnelgroup.com/positions",
    "location": "Schenectady, NY",
    "opened": "on or before 2026-10-28",
-   "date_source": "page text (own careers API shows no date; earlier run's bound kept)",
+   "date_source": "page text",
    "deadline": null,
    "grad_window": null,
    "live_verified": "api",
    "level": "new-grad title",
-   "level_basis": "Associate Software Engineer: 'foundational understanding of software development practices'; full-time, no years ask",
+   "level_basis": "Associate title; full-time, no years ask",
    "no_sponsorship": false
   },
   {
@@ -21,23 +22,23 @@
    "url": "https://www.jahnelgroup.com/positions#job_lXsU82F7UccZ7pO_",
    "location": "New York, NY",
    "opened": "on or before 2026-11-17",
-   "date_source": "page text (own careers API shows no date; first seen this run)",
+   "date_source": "page text",
    "deadline": null,
    "grad_window": null,
    "live_verified": "api",
    "level": "unlabeled",
-   "level_basis": "'Has 2+ years of software or data engineering experience'; works within workstreams architected by senior engineers; hybrid, full-time",
+   "level_basis": "\"Has 2+ years of software or data engineering experience\"; works within workstreams architected by senior engineers",
    "no_sponsorship": false
   }
  ],
+ "dropped": [],
  "last_cycle_opened": "2025-09-09",
  "last_cycle_basis": "tracker last cycle 2025-09-09 (community tracker, not first-party)",
+ "excluded_reason": null,
+ "no_sponsorship": false,
  "jobs_page": "https://www.jahnelgroup.com/positions",
  "jobs_spec": null,
- "evidence": "Own careers API (careers.connect.jahnelgroup.com/v1/jobs, 16 jobs) read 2026-11-17: Associate Software Engineer (Schenectady, no years ask) still listed and counted; Data Platform Engineer (NYC, 2+ yrs, under senior engineers) added as unlabeled. Intern, contract, Senior, Principal, Lead, FDE (3+) and LATAM roles not counted. API gives no posting date.",
+ "evidence": "Own careers API (18 jobs) read: Associate Software Engineer (Schenectady) and Data Platform Engineer (NYC, 2+ years) still listed. Others intern, senior, lead, contract LATAM or 3+ years. API shows no dates.",
  "confidence": "medium",
- "checked": "2026-11-17",
- "dropped": [],
- "excluded_reason": null,
- "no_sponsorship": false
+ "jobs_spec_basis": "positions page loads jobs from careers.connect.jahnelgroup.com/v1/jobs"
 }

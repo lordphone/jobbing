@@ -1,17 +1,31 @@
 {
   "company": "USAA",
   "tier": 5,
-  "checked": "2026-11-20",
-  "status": "closed",
-  "postings": [],
+  "checked": "2026-12-27",
+  "status": "open",
+  "postings": [
+    {
+      "title": "Infrastructure Engineer II",
+      "url": "https://usaa.wd1.myworkdayjobs.com/USAAJOBSWD/job/Plano-Legacy/Infrastructure-Engineer-II_R0122825",
+      "location": "Plano Legacy",
+      "opened": "2026-11-25",
+      "date_source": "job board",
+      "deadline": "2027-01-03",
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "'2 years of experience in the job offered'",
+      "no_sponsorship": false
+    }
+  ],
   "dropped": [],
   "last_cycle_opened": "2026-10-27",
   "last_cycle_basis": "Workday Software Engineer - Entry Level, first seen 2026-10-27 (tracker history)",
   "excluded_reason": null,
-  "no_sponsorship": true,
+  "no_sponsorship": false,
   "jobs_page": "https://usaa.wd1.myworkdayjobs.com/USAAJOBSWD",
   "jobs_spec": "wd:usaa/wd1/USAAJOBSWD",
-  "jobs_spec_basis": "saved board confirmed; read in full 2026-11-17",
-  "evidence": "2026-11-20 Workday full board (209) read: software roles are Mid Level (req R0120279 reads Mid Level, 4 yrs), Intermediate, Lead or Senior. The Software Engineer - Entry Level posting opened 2026-10-27 is gone. Closed.",
+  "jobs_spec_basis": "saved board confirmed; read via API",
+  "evidence": "2026-12-27 sweep of wd:usaa/wd1/USAAJOBSWD: read all 170. 3 possible software jobs, 1 counted.",
   "confidence": "high"
 }

@@ -1,17 +1,17 @@
 {
  "company": "LMI",
  "tier": 5,
- "checked": "2026-11-17",
  "status": "excluded",
  "postings": [],
  "dropped": [],
  "last_cycle_opened": null,
- "last_cycle_basis": "none found; no tracker history",
+ "last_cycle_basis": null,
  "excluded_reason": "clearance",
  "no_sponsorship": false,
  "jobs_page": "https://careers-lmi.icims.com/jobs/search",
  "jobs_spec": null,
- "jobs_spec_basis": "iCIMS board, no API spec; list read over HTTP",
- "evidence": "iCIMS list (224 jobs) re-read over HTTP 2026-11-17. Entry-plausible software roles are gated: Junior Platform Engineer 14863/14864 say \"This position requires an active TS/SCI security clearance\"; Full Stack SWE and AI Full Stack Engineer say \"Only US Citizens are eligible for a security clearance\"; others need Secret or CBP BI with US citizenship, or 5-10+ yrs.",
- "confidence": "medium"
+ "jobs_spec_basis": "lmisolutions.com Current Openings link goes to careers-lmi.icims.com; no API",
+ "evidence": "Dec 23: careers-lmi.icims.com (linked from lmisolutions.com/careers) does not resolve (iCIMS outage); board unread. Kept exclusion: Full Stack Engineer AI Applications 15118 required US citizenship.",
+ "confidence": "low",
+ "checked": "2026-12-23"
 }

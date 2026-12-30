@@ -1,53 +1,17 @@
 {
   "company": "Deutsche Bank",
   "tier": 5,
-  "checked": "2026-11-20",
-  "status": "open",
-  "postings": [
-    {
-      "title": "Deutsche Bank Graduate Programme - Technology, Data and Innovation (TDI) - Cary 2027",
-      "url": "https://db.recsolu.com/external/requisitions/SQwx6bgi807TVsg6v9Psog",
-      "location": "Cary, NC",
-      "opened": "2026-08-17",
-      "date_source": "tracker first seen",
-      "deadline": null,
-      "grad_window": "Graduating 2026-01-01 to 2027-07-31; start Jul 2027",
-      "live_verified": "browser",
-      "level": "new-grad title",
-      "level_basis": null,
-      "no_sponsorship": true
-    },
-    {
-      "title": "Deutsche Bank Graduate Programme - Technology, Data and Innovation (TDI) - New York 2027",
-      "url": "https://db.recsolu.com/external/requisitions/Ee5GJSb8oLkc4V9xxetvWQ",
-      "location": "New York, NY",
-      "opened": "2026-08-17",
-      "date_source": "tracker first seen",
-      "deadline": null,
-      "grad_window": "Graduating 2026-01-01 to 2027-07-31; start Jul 2027",
-      "live_verified": "browser",
-      "level": "new-grad title",
-      "level_basis": null,
-      "no_sponsorship": true
-    },
-    {
-      "title": "Engineer (cloud backend, Python)",
-      "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Cary-3000-CentreGreen-Way/Engineer_R0454226",
-      "location": "Cary, NC",
-      "opened": "2026-10-05",
-      "date_source": "workday cxs startDate",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "unlabeled",
-      "level_basis": "two (2) years of experience designing and developing scalable backend microservices; $116,000-$140,000",
-      "no_sponsorship": false
-    }
-  ],
+  "checked": "2026-12-27",
+  "status": "closed",
+  "postings": [],
   "dropped": [
     {
-      "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Cary-3000-CentreGreen-Way/Engineer_R0453098",
-      "reason": "gone: jobs.py detail says CLOSED (Workday canApply false)"
+      "url": "https://db.recsolu.com/external/requisitions/SQwx6bgi807TVsg6v9Psog",
+      "reason": "gone: not among the 1100 postings on its board"
+    },
+    {
+      "url": "https://db.recsolu.com/external/requisitions/Ee5GJSb8oLkc4V9xxetvWQ",
+      "reason": "gone: not among the 1100 postings on its board"
     }
   ],
   "last_cycle_opened": "2025-08-26",
@@ -56,6 +20,7 @@
   "no_sponsorship": true,
   "jobs_page": "https://db.wd3.myworkdayjobs.com/DBWebsite",
   "jobs_spec": "wd:db/wd3/DBWebsite",
-  "evidence": "2026-11-20: recsolu TDI Graduate Programme 2027 Cary and New York pages fetched, Apply present, Jul 2027 start, no visa sponsorship. Cary Engineer R0454226 (2 yrs Python) live via Workday API; Engineer R0453098 now CLOSED. Production Engineer R0454442 (2 yrs automation, SRE-like) not counted.",
+  "jobs_spec_basis": "saved board unflagged and read in full 2026-12-18",
+  "evidence": "2026-12-27 sweep of wd:db/wd3/DBWebsite: read all 1081. 7 possible software jobs, 0 counted.",
   "confidence": "high"
 }

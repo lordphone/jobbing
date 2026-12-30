@@ -1,7 +1,7 @@
 {
   "company": "Julius AI",
   "tier": 4,
-  "checked": "2026-11-17",
+  "checked": "2026-12-27",
   "status": "open",
   "postings": [
     {
@@ -9,12 +9,12 @@
       "url": "https://jobs.ashbyhq.com/julius/5e0b677a-f677-44de-93c6-f7848ab5a8e6",
       "location": "San Francisco, CA",
       "opened": "2026-05-21",
-      "date_source": "ashby publishedAt",
+      "date_source": "job board",
       "deadline": null,
       "grad_window": null,
       "live_verified": "api",
       "level": "new-grad title",
-      "level_basis": "title says New Grad",
+      "level_basis": null,
       "no_sponsorship": false
     }
   ],
@@ -25,6 +25,7 @@
   "no_sponsorship": false,
   "jobs_page": "https://jobs.ashbyhq.com/julius",
   "jobs_spec": "ashby:julius",
-  "evidence": "Ashby full board (6) read 2026-11-17: New Grad Software Engineer - Product (SF) still listed and live via API, published 2026-05-21 with no class year (rolling new-grad posting). Other SWE roles are Mid-Senior.",
-  "confidence": "medium"
+  "evidence": "2026-12-27 sweep of ashby:julius: read all 6. 1 possible software jobs, 1 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "ashby:julius is the board its careers page uses"
 }

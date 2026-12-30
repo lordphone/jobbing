@@ -1,9 +1,11 @@
 """The first cut, by title and place only. Three answers, because a keyword can't settle a title it doesn't know:
 
-  drop    no reader would argue: a nurse, a director, an internship, a job abroad
+  drop    looks like no match: a nurse, a director. Under the `fit` judging this only decides where the posting waits: an agent
+          sorts these titles too, and no title is turned down by keywords
   pass    names a software job
   unsure  anything else, such as "Member of Data Staff": an agent sorts it (once per distinct title)
 """
+import functools
 import re
 
 from . import paths  # also puts the shared scripts on the path
@@ -28,6 +30,7 @@ OTHER_FIELD = re.compile(r'\b(?:rn|lpn|lvn|cna|nurs\w*|medical|physician|surg\w*
 OTHER_STAFF = re.compile(r'staff (?:nurse|accountant|pharmac|attorney|physician|therap|assistant|writer|auditor)|\bstaffing\b', re.I)
 
 
+@functools.lru_cache(maxsize=None)  # one title is asked about several times per run
 def clean(title):
     """The title without links, dates and req numbers, so one job posted 50 times is sorted once."""
     t = re.sub(r'https?://\S+', ' ', title or '')
@@ -44,6 +47,7 @@ def without_student(title):
     return re.sub(r'\s+', ' ', YEAR.sub(' ', STUDENT.sub(' ', title))).strip(' -–—,|/():')
 
 
+@functools.lru_cache(maxsize=None)
 def first_cut(title, label='', students=False):
     """(answer, why). students: internships and past class years are judged by the kind of work, like any other title."""
     t = clean(title)
@@ -80,11 +84,17 @@ def first_cut(title, label='', students=False):
 
 def state(store, title, label=''):
     """(1 read it / 0 no / None an agent has to sort it, why)"""
-    cut, why = first_cut(title, label, paths.settings()['judging'] == 'fit')
-    if cut != 'unsure':
+    agents = paths.settings()['judging'] == 'fit'
+    cut, why = first_cut(title, label, agents)
+    if cut == 'pass' or cut == 'drop' and not agents:
         return int(cut == 'pass'), why
     known = store.one('SELECT ok, why FROM titles WHERE title = ?', clean(title))
     return (known['ok'], known['why']) if known else (None, why)
+
+
+def parked(title, label=''):
+    """True for a title keywords would turn down. There are half a million, so they wait in `dropped` until an agent says yes."""
+    return first_cut(title, label, True)[0] == 'drop'
 
 
 def refilter(store):

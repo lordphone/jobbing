@@ -1,35 +1,31 @@
 {
   "company": "Corning",
   "tier": 5,
-  "checked": "2026-11-20",
+  "checked": "2026-12-27",
   "status": "open",
   "postings": [
     {
       "title": "Application Developer / Analyst",
       "url": "https://corningjobs.corning.com/job/Christiansburg-Application-Developer-Analyst-VA-24073/1442967800/",
-      "location": "Christiansburg, VA",
+      "location": "Christiansburg, VA, US, 24073",
       "opened": "2026-10-22",
-      "date_source": "page text (posting date)",
+      "date_source": "job board",
       "deadline": null,
       "grad_window": null,
-      "live_verified": "browser",
+      "live_verified": "api",
       "level": "unlabeled",
-      "level_basis": "no years required, \"Applicable work experience, including internships, will be taken into consideration\"; pay $65,338-$89,840",
+      "level_basis": "Bachelor's, \"work experience, including internships\" considered, entry pay",
       "no_sponsorship": true
     }
   ],
-  "dropped": [
-    {
-      "url": "https://corningjobs.corning.com/job/Concord-Division-Digital-Software-Engineer-NC-28026/1405277500/",
-      "reason": "gone: page shows 'this position has either been filled or is not available', no description or Apply"
-    }
-  ],
+  "dropped": [],
   "last_cycle_opened": "2026-01-14",
-  "last_cycle_basis": "tracker first-seen for 'IT Warehouse System Developer' (Wilmington, NC) 2026-01-14",
+  "last_cycle_basis": "tracker first seen 2026-01-14",
   "excluded_reason": null,
   "no_sponsorship": false,
   "jobs_page": "https://corningjobs.corning.com",
-  "jobs_spec": null,
-  "evidence": "2026-11-20 careers site software search (159 US) and posting pages read in browser/HTTP: Application Developer/Analyst (Christiansburg VA, no years, no sponsorship) still live with Apply. Concord Division Digital SWE now shows filled. Hickory app developer 3+ yrs and Wilmington .NET 5+ yrs not counted; others interns, senior or non-software.",
-  "confidence": "medium"
+  "jobs_spec": "sf:corningjobs.corning.com",
+  "confidence": "high",
+  "evidence": "2026-12-27 sweep of sf:corningjobs.corning.com: read all 1762. 186 possible software jobs, 1 counted.",
+  "jobs_spec_basis": "sf:corningjobs.corning.com is the board its careers page uses"
 }

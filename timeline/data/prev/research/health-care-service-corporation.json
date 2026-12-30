@@ -1,7 +1,7 @@
 {
   "company": "Health Care Service Corporation (HCSC)",
   "tier": 5,
-  "checked": "2026-11-17",
+  "checked": "2026-12-23",
   "status": "not_yet",
   "postings": [],
   "dropped": [],
@@ -11,7 +11,7 @@
   "no_sponsorship": false,
   "jobs_page": "https://hcsc.wd1.myworkdayjobs.com/HCSC_External",
   "jobs_spec": "wd:hcsc/wd1/HCSC_External",
-  "evidence": "Workday full board (204) re-read 2026-11-17: no entry software or developer roles (only Sr roles); Early Careers New Grad postings are Sales/Account Associates. Early Careers program is running, so a tech new-grad posting may follow.",
-  "confidence": "medium",
-  "jobs_spec_basis": "saved Workday board confirmed: full read 204 HCSC jobs"
+  "jobs_spec_basis": "saved board confirmed via API",
+  "evidence": "2026-12-23 sweep of wd:hcsc/wd1/HCSC_External: read all 210. 1 possible software jobs, 0 counted.",
+  "confidence": "high"
 }

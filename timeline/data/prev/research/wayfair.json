@@ -1,16 +1,31 @@
 {
-  "company": "Wayfair",
-  "tier": 4,
-  "checked": "2026-11-17",
-  "status": "not_yet",
-  "postings": [],
-  "dropped": [],
-  "last_cycle_opened": "2025-10-02",
-  "last_cycle_basis": "Tracker: 'Software Engineer 1 - Early Careers' (Toronto, ON) first seen 2025-10-02; 2024 cycle US Software Engineer I from 2024-06/07",
-  "excluded_reason": null,
-  "no_sponsorship": false,
-  "jobs_page": "https://www.wayfair.com/careers/jobs?selectedJobTypeIds=8%2C4",
-  "jobs_spec": null,
-  "evidence": "Careers page (browser) 2026-11-17: Early Talent and Entry Level Full-time filters show 4 jobs, all Boston Summer 2027 business roles (operations, commercial, talent). No early-talent SWE. A keyword search hit a bot check, so the 2026-11-16 keyword read stands.",
-  "confidence": "medium"
+ "company": "Wayfair",
+ "tier": 4,
+ "checked": "2026-12-23",
+ "status": "unknown",
+ "postings": [
+  {
+   "title": "Machine Learning Scientist I",
+   "url": "https://www.wayfair.com/careers/job/machine-learning-scientist-i/2-19636",
+   "location": "Toronto, ON, Canada",
+   "opened": "on or before 2026-12-22",
+   "date_source": "page text (no date shown; first seen today)",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "no",
+   "level": "new-grad title",
+   "level_basis": "Campus category, level I: 'recent graduates who have 0-3 years of work experience'; rolling",
+   "no_sponsorship": true
+  }
+ ],
+ "dropped": [],
+ "last_cycle_opened": "2025-10-02",
+ "last_cycle_basis": "Tracker: Software Engineer 1 - Early Careers (Toronto, ON) first seen 2025-10-02; 2024 cycle US Software Engineer I from 2024-06/07",
+ "excluded_reason": null,
+ "no_sponsorship": false,
+ "jobs_page": "https://www.wayfair.com/careers/jobs?selectedJobTypeIds=8%2C4",
+ "jobs_spec": null,
+ "jobs_spec_basis": "no API board; wayfair.com/careers job search is first-party",
+ "evidence": "Careers search showed a press-and-hold bot check (429), not bypassed. ML Scientist I (Toronto, no sponsorship), open 2026-12-22, kept unverified; status unknown, not closed.",
+ "confidence": "low"
 }

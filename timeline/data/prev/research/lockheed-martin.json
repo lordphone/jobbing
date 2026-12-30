@@ -1,56 +1,16 @@
 {
- "company": "Lockheed Martin",
- "tier": 5,
- "status": "open",
- "postings": [
-  {
-   "title": "Software Engineer - Early Career",
-   "url": "https://lockheedmartin.eightfold.ai/careers/job/996477409431",
-   "location": "Highlands Ranch, CO; Houston, TX",
-   "opened": "2026-10-15",
-   "date_source": "eightfold t_create",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "new-grad title",
-   "level_basis": null,
-   "no_sponsorship": false
-  },
-  {
-   "title": "Software Engineer - Early Career",
-   "url": "https://lockheedmartin.eightfold.ai/careers/job/996477644034",
-   "location": "Houston, TX; Highlands Ranch, CO",
-   "opened": "2026-10-28",
-   "date_source": "eightfold t_create",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "new-grad title",
-   "level_basis": null,
-   "no_sponsorship": false
-  }
- ],
- "dropped": [
-  {
-   "url": "https://lockheedmartin.eightfold.ai/careers/job/996476200445",
-   "reason": "ruled out: position API clearancePriorToStart 'Interim Secret', finalSecurityClearance 'Secret'"
-  },
-  {
-   "url": "https://lockheedmartin.eightfold.ai/careers/job/996477474296",
-   "reason": "ruled out: 'Must be able to obtain an maintain a Top Secret security clearance'"
-  },
-  {
-   "url": "https://lockheedmartin.eightfold.ai/careers/job/996477185662",
-   "reason": "gone: not on the Eightfold board list; earlier run saw 'No longer accepting applications'"
-  }
- ],
- "last_cycle_opened": "2025-11-26",
- "last_cycle_basis": "tracker: 'Early Career: Software Engineer' Owego NY first seen 2025-11-26",
- "jobs_page": "https://lockheedmartin.eightfold.ai/careers",
- "jobs_spec": "eightfold:lockheedmartin.eightfold.ai/lockheedmartin.com",
- "evidence": "2026-11-17 Eightfold board (720) and position API: Early Career SWE reqs 20404 and 23284 (clearance None, no citizenship text) live. Early Career 17683 says 'Must be a US Citizen', 21737 needs TS, E2/E4 roles need clearance or citizenship.",
- "confidence": "medium",
- "checked": "2026-11-17",
- "excluded_reason": null,
- "no_sponsorship": false
+  "checked": "2026-12-23",
+  "postings": [],
+  "dropped": [],
+  "last_cycle_opened": "2025-11-26",
+  "last_cycle_basis": "tracker: 'Early Career: Software Engineer' Owego NY first seen 2025-11-26",
+  "excluded_reason": "clearance",
+  "no_sponsorship": false,
+  "company": "Lockheed Martin",
+  "tier": 5,
+  "status": "excluded",
+  "jobs_page": "https://lockheedmartin.eightfold.ai/careers",
+  "jobs_spec": "eightfold:lockheedmartin.eightfold.ai/lockheedmartin.com",
+  "evidence": "Browser: Early Career SWE reqs live (Littleton, Owego, King of Prussia, Huntsville, Orlando, Manassas); opened ones state 'Final Clearance for the Role: Secret' or 'TS/SCI'. Eightfold API returned 403 today.",
+  "confidence": "medium"
 }

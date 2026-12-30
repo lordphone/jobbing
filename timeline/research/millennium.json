@@ -1,20 +1,46 @@
 {
   "company": "Millennium",
   "tier": 3,
-  "checked": "2026-11-20",
+  "checked": "2026-12-27",
   "status": "open",
   "postings": [
     {
-      "title": "Software Engineer - Learning Engineering and Data (LEaD) Program",
-      "url": "https://mlp.eightfold.ai/careers/job/755953879362",
-      "location": "Miami, FL",
-      "opened": "2026-01-14",
+      "title": "Quant Developer - Non-Linear Equity",
+      "url": "https://mlp.eightfold.ai/careers/job/755959686227",
+      "location": "New York, NY",
+      "opened": "2026-11-08",
       "date_source": "eightfold t_create",
       "deadline": null,
       "grad_window": null,
       "live_verified": "api",
       "level": "unlabeled",
-      "level_basis": "training program ('comprehensive training ... alongside technology mentors'); requires '2-5 years of experience working with C++, Python, or Java'; no lead duties. Borderline on years.",
+      "level_basis": "'1–3 years of hands-on Python development experience'; builds components 'alongside senior developers'",
+      "no_sponsorship": false
+    },
+    {
+      "title": "Quantitative Analyst – Quant Analyst Program",
+      "url": "https://mlp.eightfold.ai/careers/job/755959471860",
+      "location": "New York, NY",
+      "opened": "2026-10-18",
+      "date_source": "eightfold t_create",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "new-grad title",
+      "level_basis": null,
+      "no_sponsorship": false
+    },
+    {
+      "title": "Server Lifecycle Automation Engineer",
+      "url": "https://mlp.eightfold.ai/careers/job/755956008377",
+      "location": "New York, NY",
+      "opened": "2026-04-28",
+      "date_source": "eightfold t_create",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "No years stated; builds automation 'with guidance from senior team members'; asks for one AI-related project",
       "no_sponsorship": false
     }
   ],
@@ -24,7 +50,8 @@
   "excluded_reason": null,
   "no_sponsorship": false,
   "jobs_page": "https://career.mlp.com/careers?domain=mlp.com",
-  "jobs_spec": null,
-  "evidence": "2026-11-20 career.mlp.com Eightfold API read in browser (241 jobs): LEaD Program SWE (Miami) still listed and live, 2-5 yrs, training program, kept. Other US SWE roles ask 3-6+ yrs and are left out (Miami SWE 6+, Trade Capture NY, Digital Assets NY, Quant Dev NY).",
+  "jobs_spec": "eightfold:career.mlp.com/mlp.com",
+  "jobs_spec_basis": "career.mlp.com is its own Eightfold site; API read in full today",
+  "evidence": "Eightfold board read in full (260); unlabeled US engineering postings opened. Quant Developer stays; added Quant Analyst Program (early-career) and Server Lifecycle Automation Engineer (mentored duties), both missed before.",
   "confidence": "medium"
 }

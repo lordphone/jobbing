@@ -1,5 +1,4 @@
 """Turn facts into decisions, record every decision that changes, and write the list."""
-import csv
 import datetime as dt
 import json
 import os
@@ -9,6 +8,7 @@ from . import paths, places, sources, titles
 from .db import later, now
 
 import common
+from common import norm_title as plain, short_day as day
 
 OUT = paths.LIST
 STALE_DAYS = 3  # a job not seen for longer is marked with the day it last was
@@ -65,10 +65,6 @@ LONG = 8  # an id this long names one posting whatever the company is called (Au
 ID = re.compile(r'[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}|(?<![\w-])(?:[A-Z]{1,3}-?)?\d{5,}(?:-\d+)?')
 
 
-def plain(title):
-    return re.sub(r'[^a-z0-9]+', ' ', title.lower()).strip()
-
-
 def redecide(store, prefs):
     """Decide every open job again. Free, so it runs whenever facts or preferences change."""
     from .decide import by_rules, decide
@@ -92,12 +88,12 @@ def redecide(store, prefs):
                      j['key'], verdict, why, basis, now(), *rules)
 
 
-def listed(store, prefs, applied, any_area=False):
+def listed(store, applied):
     rows = store.all('''SELECT j.*, d.verdict, d.why, d.basis FROM jobs j JOIN decisions d ON d.job_key = j.key
                         WHERE j.closed IS NULL AND d.verdict IN ('yes', 'stretch') ''')
     out = []
     for r in rows:
-        if not any_area and not places.areas(store, r['loc']) and not places.unknown(store, r['loc']):
+        if not places.areas(store, r['loc']) and not places.unknown(store, r['loc']):
             continue
         done = applied.status(r)
         if done:
@@ -113,20 +109,13 @@ def status_line(store, prefs):
     from .reading import waiting
     n = store.one("""SELECT COUNT(*) total, SUM(last_full > ?) complete, SUM(last_outcome = 'blocked') blocked FROM boards WHERE active = 1""", later(-48))
     unread = len(waiting(store, prefs=prefs))
-    failing = [r['company'] for r in store.all('SELECT company FROM boards WHERE active = 1 AND tier = 1 AND fails >= 2 ORDER BY company')]
+    failing = [r['company'] for r in store.all('SELECT company FROM boards WHERE active = 1 AND fails >= 2 ORDER BY company')]
     return (f'{n["complete"] or 0:,} of {n["total"]:,} boards read in full in the last 2 days, {n["blocked"] or 0} refuse scripts. {unread:,} recent jobs not read yet.'
-            + (f' **Tier 1 boards failing: {", ".join(failing)}.**' if failing else ''))
+            + (f' **Boards failing: {", ".join(failing)}.**' if failing else ''))
 
 
 def cell(s):
     return re.sub(r'\s+', ' ', s or '').replace('|', '/').replace('[', '(').replace(']', ')') or '—'
-
-
-def day(v):
-    if not v:
-        return '—'
-    d = dt.date.fromisoformat(v[-10:])
-    return ('≤ ' if v.startswith('on or') else '') + f'{d:%b} {d.day}'
 
 
 def section(store, r, f):
@@ -144,7 +133,7 @@ SECTIONS = (('good', 'Good fits', 'An agent read the posting and judged it reali
             ('earlier', 'From the earlier search', 'Judged by the earlier, fixed rules and still open.'))
 
 
-def row(store, r, new, f, why=False):
+def row(r, new, f, why=False):
     notes = ['internship'] * bool(f.get('internship'))
     if f.get('sponsorship', 'no' if r['no_sponsor'] else '') == 'no':
         notes.append('no sponsorship')
@@ -160,7 +149,7 @@ def publish(store, prefs, out=OUT, tracker=None, force=False):
     titles.refilter(store)
     redecide(store, prefs)
     applied = Applications(tracker)
-    rows = listed(store, prefs, applied)
+    rows = listed(store, applied)
     keys = [r['key'] for r in rows]
     last = store.one('SELECT keys FROM published ORDER BY id DESC LIMIT 1')
     before = json.loads(last['keys']) if last else []
@@ -182,7 +171,7 @@ def publish(store, prefs, out=OUT, tracker=None, force=False):
         f = facts_of(store, r['key']) or {}
         f = f if judged else {k: v for k, v in f.items() if k != 'fit'}
         name = section(store, r, f)
-        parts.setdefault(name, []).append(row(store, r, r['key'] in new, f, judged and name != 'earlier'))
+        parts.setdefault(name, []).append(row(r, r['key'] in new, f, judged and name != 'earlier'))
     lines = [f'# Open and not applied to, {dt.date.today()}', '', status_line(store, prefs), '',
              f'{len(rows)} jobs in {", ".join(prefs["show_areas"])}, by tier and then newest posted.' + (f' {len(new)} new since the last list.' if last else ''), '']
     for name, head, what in SECTIONS:
@@ -207,9 +196,3 @@ def public_lists():
             return [(c['name'], p['title'], p['url']) for c in json.load(f) for p in c.get('open') or [] if p.get('url')]
     except OSError:
         return []
-
-
-def old_list():
-    """{job key: row} of the old search's open postings, for comparing the two."""
-    with open(os.path.join(paths.TIMELINE, 'postings.csv')) as f:
-        return {sources.key(r['Link']): r for r in csv.DictReader(f)}

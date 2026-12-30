@@ -1,35 +1,26 @@
 {
- "company": "Wonder",
- "tier": 4,
- "checked": "2026-11-17",
- "postings": [
-  {
-   "title": "Software Engineer, Robotics",
-   "url": "https://wonder.wd1.myworkdayjobs.com/WG/job/Spyce/Software-Engineer--Robotics_JR101331",
-   "location": "Boston, MA",
-   "opened": "2026-09-08",
-   "date_source": "workday startDate",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "unlabeled",
-   "level_basis": "requires '1-3 years experience'; 'Dedicated mentorship from senior controls and software engineers'; $139,500-$145,500",
-   "no_sponsorship": false
-  }
- ],
- "dropped": [
-  {
-   "url": "https://wonder.wd1.myworkdayjobs.com/WG/job/Spyce/Software-Engineer--Back-End-_JR101409",
-   "reason": "gone: Workday answers permission denied (req taken down) and it is absent from the board and keyword search"
-  }
- ],
- "last_cycle_opened": null,
- "last_cycle_basis": "no tracker history of a new-grad SWE posting found",
- "excluded_reason": null,
- "no_sponsorship": true,
- "jobs_page": "https://wonder.wd1.myworkdayjobs.com/WG",
- "jobs_spec": "wd:wonder/wd1/WG",
- "status": "open",
- "evidence": "Workday board (searched 2026-11-17 via API): Software Engineer, Robotics (Boston, 1-3 yrs with mentorship) still live, kept as borderline unlabeled. Back End (2+ yrs) is now taken down. Front End 3+ yrs; Senior/Staff/Principal and Enterprise AI infra senior.",
- "confidence": "medium"
+  "company": "Wonder",
+  "tier": 4,
+  "status": "closed",
+  "dropped": [
+    {
+      "url": "https://wonder.wd1.myworkdayjobs.com/WG/job/Spyce/Associate-Software-Engineer--Robotics_JR101475",
+      "reason": "gone: not on the Workday board (11 postings) 2026-12-18; earlier browser page said page doesn't exist"
+    },
+    {
+      "url": "https://wonder.wd1.myworkdayjobs.com/WG/job/Spyce/Software-Engineer--Robotics_JR101331",
+      "reason": "gone: not on the Workday board (11 postings) 2026-12-18; earlier browser page said page doesn't exist"
+    }
+  ],
+  "last_cycle_opened": null,
+  "last_cycle_basis": "no tracker history of a new-grad SWE posting found",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://wonder.wd1.myworkdayjobs.com/WG",
+  "jobs_spec": "wd:wonder/wd1/WG",
+  "jobs_spec_basis": "saved board confirmed; careers page Apply links go to this Workday site",
+  "evidence": "2026-12-23 sweep of wd:wonder/wd1/WG: read all 11. 0 possible software jobs, 0 counted.",
+  "confidence": "high",
+  "checked": "2026-12-23",
+  "postings": []
 }

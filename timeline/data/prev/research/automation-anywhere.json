@@ -1,21 +1,17 @@
 {
- "company": "Automation Anywhere",
- "tier": 5,
- "checked": "2026-11-17",
- "status": "closed",
- "postings": [],
- "dropped": [
-  {
-   "url": "https://automationanywhere.wd5.myworkdayjobs.com/AutomationAnywhereJobs/job/San-Jose-California/Software-Engineer_JR1492",
-   "reason": "gone: jobs.py detail says CLOSED (Workday took the req down); absent from the Workday board"
-  }
- ],
- "last_cycle_opened": null,
- "last_cycle_basis": "jobs.py history: none found",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://automationanywhere.wd5.myworkdayjobs.com/AutomationAnywhereJobs",
- "jobs_spec": "wd:automationanywhere/wd5/AutomationAnywhereJobs",
- "evidence": "Workday board (33, full) read 2026-11-17: no US engineering roles (US are sales/finance/revops; engineering in India, senior). Earlier Software Engineer JR1492 (San Jose, first seen 2026-10-06) is absent from the board and its API answers 403 (taken down), so closed.",
- "confidence": "medium"
+  "company": "Automation Anywhere",
+  "tier": 5,
+  "checked": "2026-12-23",
+  "status": "no_program_found",
+  "postings": [],
+  "dropped": [],
+  "last_cycle_opened": null,
+  "last_cycle_basis": null,
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://automationanywhere.wd5.myworkdayjobs.com/AutomationAnywhereJobs",
+  "jobs_spec": "wd:automationanywhere/wd5/AutomationAnywhereJobs",
+  "jobs_spec_basis": "saved board unflagged; full board read via API",
+  "evidence": "2026-12-23 sweep of wd:automationanywhere/wd5/AutomationAnywhereJobs: read all 20. 1 possible software jobs, 0 counted.",
+  "confidence": "high"
 }

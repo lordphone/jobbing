@@ -1,35 +1,31 @@
 {
   "company": "LinkedIn",
   "tier": 2,
-  "checked": "2026-11-17",
+  "checked": "2026-12-23",
   "status": "open",
   "postings": [
     {
-      "title": "Software Engineer, Systems and Infrastructure",
+      "title": "Software Engineer - Systems and Infrastructure",
       "url": "https://jobs.smartrecruiters.com/LinkedIn3/744000161375119",
-      "location": "Mountain View, CA",
+      "location": "Mountain View, CA, us",
       "opened": "2026-09-15",
-      "date_source": "smartrecruiters releasedDate",
+      "date_source": "job board",
       "deadline": null,
       "grad_window": null,
       "live_verified": "api",
       "level": "unlabeled",
-      "level_basis": "basic qualifications 1+ years; preferred 2+ yrs; $120,000 - $195,000",
+      "level_basis": "\"1+ years of industry experience\"",
       "no_sponsorship": false
     }
   ],
-  "dropped": [
-    {
-      "url": "https://jobs.smartrecruiters.com/LinkedIn3/744000158161003",
-      "reason": "gone: SmartRecruiters API active=false, detail says CLOSED"
-    }
-  ],
+  "dropped": [],
   "last_cycle_opened": "2025-09-02",
   "last_cycle_basis": "tracker first seen 2025-09-02: Associate Product Builder (APB) - Rotational Program, Mountain View / San Francisco",
   "excluded_reason": null,
   "no_sponsorship": false,
   "jobs_page": "https://linkedin.com/jobs",
   "jobs_spec": "sr:LinkedIn3",
-  "evidence": "sr:LinkedIn3 full board (203) read 2026-11-17: no new-grad SWE title. Mountain View SWE Systems and Infrastructure live via API (1+ yrs basic, 120-195K), reposted 2026-11-12, opened date kept. Other engineer roles are senior or India.",
-  "confidence": "medium"
+  "evidence": "2026-12-23 sweep of sr:LinkedIn3: read all 191. 3 possible software jobs, 1 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "saved board confirmed; full SmartRecruiters list read"
 }

@@ -1,31 +1,49 @@
 {
- "company": "CrowdStrike",
- "tier": 3,
- "status": "open",
- "postings": [
-  {
-   "title": "Software Engineer - Sensor, Sensor Performance and Stability (Hybrid)",
-   "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Redmond-WA/Software-Engineer---Sensor--SaO--Hybrid-_R29874",
-   "location": "Redmond, WA; Sunnyvale, CA",
-   "opened": "2026-08-23",
-   "date_source": "tracker first seen (workday startDate 2026-08-28)",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "unlabeled",
-   "level_basis": "'We are hiring an entry-level engineer'; $90,000 - $125,000",
-   "no_sponsorship": false
-  }
- ],
- "last_cycle_opened": "2026-02-17",
- "last_cycle_basis": "tracker: Engineer 1 - Sensor - SSP (Toronto) first seen 2026-02-17; Engineer 1 New Grad - Agentic AI (Sunnyvale) 2026-06-11, closed; none Jul 2025-Jan 2026",
- "jobs_page": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers",
- "jobs_spec": "wd:crowdstrike/wd5/crowdstrikecareers",
- "jobs_spec_basis": "jobs.py board returned no response (rate limit); CXS API read directly with curl",
- "evidence": "Workday CXS searched 2026-11-17 (engineer 315, software 185, entry, graduate): Sensor Performance and Stability SWE (R29874) still live with Apply, says 'hiring an entry-level engineer'. Other roles are Engineer II/III security, Sr, Manager or interns.",
- "confidence": "high",
- "checked": "2026-11-17",
- "dropped": [],
- "excluded_reason": null,
- "no_sponsorship": false
+  "company": "CrowdStrike",
+  "tier": 3,
+  "checked": "2026-12-23",
+  "status": "open",
+  "postings": [
+    {
+      "title": "Network Development Engineer, IT Cloud & Infrastructure (Remote)",
+      "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote-CA/Network-Development-Engineer--IT-Cloud---Infrastructure_R30810",
+      "location": "USA - Remote, CA",
+      "opened": "2026-12-14",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "\"early-career role\", \"1+ years\"; cloud network infrastructure",
+      "no_sponsorship": false
+    },
+    {
+      "title": "Network Development Engineer, IT Cloud & Infrastructure (Remote)",
+      "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote-CA/Network-Development-Engineer--IT-Cloud---Infrastructure_R30809",
+      "location": "USA - Remote, CA",
+      "opened": "2026-12-14",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "\"2 to 4 years\" cloud/infrastructure/network engineering; lowest path is 2",
+      "no_sponsorship": false
+    }
+  ],
+  "dropped": [
+    {
+      "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote-CA/DevOps-Engineer--Remote-_R30874",
+      "reason": "gone: not on its board, or closed there, in the 2026-12-23 read"
+    }
+  ],
+  "last_cycle_opened": "2026-02-17",
+  "last_cycle_basis": "tracker first seen",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers",
+  "jobs_spec": "wd:crowdstrike/wd5/crowdstrikecareers",
+  "evidence": "2026-12-23 sweep of wd:crowdstrike/wd5/crowdstrikecareers: read all 497. 16 possible software jobs, 2 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "wd:crowdstrike/wd5/crowdstrikecareers is the board its careers page uses"
 }

@@ -1,17 +1,31 @@
 {
- "company": "NextToken",
- "tier": 4,
- "checked": "2026-11-17",
- "status": "not_yet",
- "postings": [],
- "dropped": [],
- "last_cycle_opened": null,
- "last_cycle_basis": "none found",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://jobs.ashbyhq.com/nexttoken",
- "jobs_spec": "ashby:nexttoken",
- "evidence": "ashby:nexttoken full board (3) read 2026-11-17: two MTS roles (Research Engineering, ML Systems) state no years or level, founder-adjacent post-training and systems depth, not clearly entry-level, left out. Applied Research Intern is an internship.",
- "confidence": "medium",
- "jobs_spec_basis": "saved board confirmed; ashby:nexttoken lists the tracker leads"
+  "company": "NextToken",
+  "tier": 4,
+  "checked": "2026-12-23",
+  "status": "open",
+  "postings": [
+    {
+      "title": "Member of Technical Staff - Research Engineering",
+      "url": "https://jobs.ashbyhq.com/nexttoken/7210dc03-3696-4ec0-9a25-634b07f43106",
+      "location": "Mountain View; San Francisco",
+      "opened": "2026-10-24",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "\"strong engineers earlier in their careers\" welcome",
+      "no_sponsorship": false
+    }
+  ],
+  "dropped": [],
+  "last_cycle_opened": null,
+  "last_cycle_basis": "none found",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://jobs.ashbyhq.com/nexttoken",
+  "jobs_spec": "ashby:nexttoken",
+  "evidence": "2026-12-23 sweep of ashby:nexttoken: read all 3. 2 possible software jobs, 1 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "saved ashby:nexttoken board confirmed; tracker lead matches its MTS listing"
 }

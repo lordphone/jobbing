@@ -1,16 +1,17 @@
 {
  "company": "Spotify",
  "tier": 3,
- "checked": "2026-11-17",
+ "checked": "2026-12-22",
  "status": "not_yet",
  "postings": [],
  "dropped": [],
  "last_cycle_opened": "2025-07-24",
- "last_cycle_basis": "tracker first seen 2025-07-24: Associate Machine Learning Engineer, New York, NY (jobs.lever.co/spotify/21c24edb-f625-4895-ad23-5a6320d54813)",
+ "last_cycle_basis": "tracker first seen 2025-07-24",
  "excluded_reason": null,
  "no_sponsorship": false,
  "jobs_page": "https://jobs.lever.co/spotify",
  "jobs_spec": "lever:spotify",
- "evidence": "Lever full board (87) read 2026-11-17: US/Toronto engineering is Senior/Staff/Manager, or Full Stack Engineer Music NY (no years or level line, $133-190K, experienced), plus a Toronto security engineer. No new-grad SWE live.",
- "confidence": "high"
+ "evidence": "lifeatspotify.com jobs API and lever:spotify both answer with empty lists; careers page shows 0 jobs. Nothing live to check; not_yet kept from prior read.",
+ "confidence": "low",
+ "jobs_spec_basis": "careers page lifeatspotify.com/jobs and lever board both show 0 jobs; kept lever:spotify as the board the careers page used"
 }

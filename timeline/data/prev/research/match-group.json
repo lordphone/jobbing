@@ -1,16 +1,44 @@
 {
- "company": "Match Group",
- "tier": 4,
- "checked": "2026-11-16",
- "status": "no_program_found",
- "postings": [],
- "dropped": [],
- "last_cycle_opened": null,
- "last_cycle_basis": "no new-grad SWE history in trackers or board",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://jobs.lever.co/matchgroup",
- "jobs_spec": "lever:matchgroup",
- "evidence": "lever:matchgroup full board (69) read 2026-11-16. Internships excluded. Tinder Software Engineer, Android (LA, $125-130K) lists no years and architecture/roadmap duties, no entry signal, not counted. Platform Engineer Vancouver asks 3+ yrs. Other engineering roles are Tokyo/Seoul or Senior/Staff.",
- "confidence": "medium"
+  "checked": "2026-12-23",
+  "postings": [
+    {
+      "title": "Platform Engineer",
+      "url": "https://jobs.lever.co/matchgroup/a086e742-7817-4abf-a22f-d00d10567bc6",
+      "location": "Vancouver, British Columbia",
+      "opened": "2026-11-14",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "requires 1+ years at most: \"1+ years of experience working within major cloud platforms, such as AWS, with a strong\"",
+      "no_sponsorship": false
+    },
+    {
+      "title": "Software Engineer II, Backend",
+      "url": "https://jobs.lever.co/matchgroup/990882fc-4d03-4a49-b16c-4af72b8a2094",
+      "location": "Los Angeles, California; San Francisco, California; Palo Alto, California",
+      "opened": "2026-07-29",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "\"2+ years of industry work experience\"",
+      "no_sponsorship": false
+    }
+  ],
+  "dropped": [],
+  "last_cycle_opened": null,
+  "last_cycle_basis": null,
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "company": "Match Group",
+  "tier": 4,
+  "status": "open",
+  "jobs_page": "https://jobs.lever.co/matchgroup",
+  "jobs_spec": "lever:matchgroup",
+  "evidence": "2026-12-23 sweep of lever:matchgroup: read all 65. 2 possible software jobs, 2 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "lever:matchgroup is the board its careers page uses"
 }

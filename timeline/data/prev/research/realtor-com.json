@@ -1,17 +1,17 @@
 {
  "company": "Realtor.com (Move, Inc., News Corp)",
  "tier": 5,
+ "checked": "2026-12-23",
  "status": "unknown",
+ "postings": [],
+ "dropped": [],
  "last_cycle_opened": null,
- "last_cycle_basis": "none found; web search shows an undated 'Software Engineer - New Grads' listing on Built In only",
+ "last_cycle_basis": "none found; web search shows an undated Built In new-grad listing only",
+ "excluded_reason": null,
+ "no_sponsorship": false,
  "jobs_page": "https://careers.realtor.com",
  "jobs_spec": null,
- "jobs_spec_basis": "saved careers page kept; old Greenhouse rdccareers board no longer lists postings (detail says not on the board)",
- "evidence": "2026-11-17: could not read a first-party board. careers.realtor.com and realtor.com are refused by the browser pane and WebFetch; Greenhouse rdccareers returns nothing. Web search shows only third-party listings and Summer 2027 internships from Dec 2026.",
- "confidence": "low",
- "checked": "2026-11-17",
- "dropped": [],
- "postings": [],
- "excluded_reason": null,
- "no_sponsorship": false
+ "jobs_spec_basis": "old Greenhouse rdccareers board API 404; careers.realtor.com not readable; kept null",
+ "evidence": "2026-12-23: careers.realtor.com not opened (browser needs a site attestation I could not truthfully give; fetch refused). Greenhouse rdccareers 404. Search results are undated third-party listings.",
+ "confidence": "low"
 }

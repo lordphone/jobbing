@@ -1,17 +1,22 @@
 {
   "company": "Lambda",
   "tier": 3,
-  "checked": "2026-11-20",
-  "status": "no_program_found",
+  "checked": "2026-12-27",
+  "status": "closed",
   "postings": [],
-  "dropped": [],
+  "dropped": [
+    {
+      "url": "https://jobs.ashbyhq.com/Lambda/9f67b0c1-e5ff-4478-943a-f9d640bd0e1a",
+      "reason": "gone: the board says missing"
+    }
+  ],
   "last_cycle_opened": null,
-  "last_cycle_basis": "no new-grad SWE found; tracker 2025-10 postings were Cloud Support Engineer I (support, not SWE)",
+  "last_cycle_basis": "tracker history: only Cloud Support Engineer I (2025-09), not SWE",
   "excluded_reason": null,
   "no_sponsorship": false,
   "jobs_page": "https://jobs.ashbyhq.com/lambda",
   "jobs_spec": "ashby:lambda",
-  "evidence": "2026-11-20 Ashby full board (96) read. Software Engineer - Data Center Tooling asks 5+ years; other engineering roles are data center operations, recruiting or senior. No entry-level SWE or new-grad track.",
+  "evidence": "2026-12-27 sweep of ashby:lambda: read all 116. 4 possible software jobs, 0 counted.",
   "confidence": "high",
-  "jobs_spec_basis": "saved board confirmed live"
+  "jobs_spec_basis": "ashby:lambda is the board its careers page uses"
 }

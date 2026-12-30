@@ -3,15 +3,15 @@
  "tier": 5,
  "status": "no_program_found",
  "postings": [],
+ "dropped": [],
  "last_cycle_opened": null,
  "last_cycle_basis": "none found",
  "excluded_reason": null,
  "no_sponsorship": false,
  "jobs_page": "https://jobs.mercedes-benz.com/en?ParentOrganization=%5B202%5D",
  "jobs_spec": null,
- "jobs_spec_basis": "careers page confirmed; old lever:MBRDNA board returns not found",
- "evidence": "Browser 2026-11-20: jobs.mercedes-benz.com search page rendered blank, so not re-read; kept 2026-11-17 reading (MBRDNA 9 jobs: AD/ADAS integration, test, electrical, 3 interns, legal) and web search showing only mid/senior MBRDNA software roles. No entry SWE found.",
- "confidence": "low",
- "checked": "2026-11-20",
- "dropped": []
+ "evidence": "MBRDNA-filtered search API, all 9 entries (staff designer, senior system integration, head of autonomous driving). No entry-level software engineer.",
+ "confidence": "medium",
+ "jobs_spec_basis": "careers site public search API (jobs.api.mercedes-benz.com) with MBRDNA filter; no jobs.py spec",
+ "checked": "2026-12-27"
 }

@@ -1,16 +1,44 @@
 {
- "company": "Mastercard",
- "tier": 4,
- "status": "closed",
- "last_cycle_opened": "2025-11-12",
- "last_cycle_basis": "tracker first seen 2025-11-12 (Software Engineer I, Launch Program, O'Fallon MO)",
- "jobs_page": "https://mastercard.wd1.myworkdayjobs.com/Campus",
- "jobs_spec": "wd:mastercard/wd1/Campus",
- "evidence": "Campus board read 2026-11-17: only interns and non-US launch programs, plus St. Louis Platform Engineering Intern. CorporateCareers US/Canada SWE roles are titled Software Engineer II ($92-147K, no years stated, independent work) or senior, so not counted as entry; 2027 SWE I postings from Sep-Oct are gone.",
- "confidence": "medium",
- "checked": "2026-11-17",
- "dropped": [],
- "excluded_reason": null,
- "no_sponsorship": false,
- "postings": []
+  "company": "Mastercard",
+  "tier": 4,
+  "checked": "2026-12-23",
+  "status": "open",
+  "postings": [
+    {
+      "title": "Software Engineer I",
+      "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/OFallon-Missouri/Software-Engineer-I_R-296725",
+      "location": "O'Fallon, Missouri",
+      "opened": "2026-12-18",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "new-grad title",
+      "level_basis": null,
+      "no_sponsorship": false
+    },
+    {
+      "title": "Software Engineer II",
+      "url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers/job/OFallon-Missouri/Software-Engineer-II_R-290657",
+      "location": "O'Fallon, Missouri",
+      "opened": "2026-12-01",
+      "date_source": "job board",
+      "deadline": "2027-03-01",
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "\"1-2 years of hands-on Java development experience\"",
+      "no_sponsorship": false
+    }
+  ],
+  "dropped": [],
+  "last_cycle_opened": "2025-11-12",
+  "last_cycle_basis": "tracker first seen 2025-11-12 (Software Engineer I, Launch Program, O'Fallon MO)",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://mastercard.wd1.myworkdayjobs.com/Campus",
+  "jobs_spec": "wd:mastercard/wd1/Campus",
+  "evidence": "2026-12-23 sweep of wd:mastercard/wd1/Campus: read all 8; wd:mastercard/wd1/CorporateCareers: read all 480. 4 possible software jobs, 2 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "saved board confirmed full coverage"
 }

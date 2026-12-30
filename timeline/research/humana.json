@@ -1,16 +1,49 @@
 {
   "company": "Humana",
   "tier": 5,
-  "status": "closed",
+  "status": "open",
+  "postings": [
+    {
+      "title": "Cybersecurity Engineer",
+      "url": "https://humana.wd5.myworkdayjobs.com/humana_external_career_site/job/Remote-Kentucky/Cybersecurity-Engineer_R-437147",
+      "location": "Remote Kentucky; Remote New York; Remote Illinois; Remote Texas; Remote Tennessee; Remote Georgia; Remote Florida; Remote District of Columbia; Remote Massachusetts",
+      "opened": "2026-12-23",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "\"Minimum of 2 years of professional experience in cybersecurity engineering\"",
+      "no_sponsorship": false
+    },
+    {
+      "title": "Software Engineer",
+      "url": "https://humana.wd5.myworkdayjobs.com/humana_external_career_site/job/Louisville-KY/Software-Engineer_R-425715",
+      "location": "Louisville, KY; Washington, DC; New York, NY; Nashville, TN; Dallas, TX",
+      "opened": "2026-12-03",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "\"2+ years of software engineering\"; Apex development",
+      "no_sponsorship": false
+    }
+  ],
   "last_cycle_opened": "2025-10-10",
   "last_cycle_basis": "tracker first seen 2025-10-10: Software Engineer 1 - Cybersecurity Identity",
-  "excluded_reason": null,
-  "no_sponsorship": false,
   "jobs_page": "https://humana.wd5.myworkdayjobs.com/humana_external_career_site",
   "jobs_spec": "wd:humana/wd5/humana_external_career_site",
-  "evidence": "Workday board (309, full) read 2026-11-20. Software Engineer R-424641 asks 3+ yrs; Data Engineer roles ask 5 yrs or 2-5 yrs; ECM Software Engineer requires U.S. citizenship and clearance; rest Senior/Lead. No entry-level role open; last cycle's Software Engineer 1 is gone.",
-  "confidence": "medium",
-  "checked": "2026-11-20",
-  "dropped": [],
-  "postings": []
+  "evidence": "2026-12-27 sweep of wd:humana/wd5/humana_external_career_site: read all 437. 5 possible software jobs, 2 counted.",
+  "confidence": "high",
+  "checked": "2026-12-27",
+  "dropped": [
+    {
+      "url": "https://humana.wd5.myworkdayjobs.com/humana_external_career_site/job/Louisville-KY/Software-Engineer--Salesforce_R-438497-1",
+      "reason": "gone: the board says closed"
+    }
+  ],
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_spec_basis": "wd:humana/wd5/humana_external_career_site is the board its careers page uses"
 }

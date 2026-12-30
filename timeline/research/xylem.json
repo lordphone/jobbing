@@ -1,16 +1,31 @@
 {
- "company": "Xylem",
- "tier": 5,
- "checked": "2026-11-20",
- "status": "no_program_found",
- "postings": [],
- "dropped": [],
- "last_cycle_opened": null,
- "last_cycle_basis": null,
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://xylem.wd5.myworkdayjobs.com/en-US/xylem-careers",
- "jobs_spec": "wd:xylem/wd5/xylem-careers",
- "evidence": "Workday full board (523) read 2026-11-20 via API: US postings are manufacturing, quality, sales, support. Engineering Leadership Development Program (Morrisville NC/Pittsburgh/Morton Grove) is a multi-discipline rotation, not a software track, so not counted. Software Engineer roles are India or Germany senior.",
- "confidence": "medium"
+  "company": "Xylem",
+  "tier": 5,
+  "checked": "2026-12-27",
+  "status": "open",
+  "postings": [
+    {
+      "title": "AI and Automation Solutions Engineer",
+      "url": "https://xylem.wd5.myworkdayjobs.com/xylem-careers/job/Clackamas/AI-and-Automation-Solutions-Engineer_R52205",
+      "location": "Clackamas; Vancouver, Washington",
+      "opened": "2026-12-23",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "\"2–4 years of experience\"; automation, SQL, scripting",
+      "no_sponsorship": false
+    }
+  ],
+  "dropped": [],
+  "last_cycle_opened": null,
+  "last_cycle_basis": null,
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://xylem.wd5.myworkdayjobs.com/en-US/xylem-careers",
+  "jobs_spec": "wd:xylem/wd5/xylem-careers",
+  "evidence": "2026-12-27 sweep of wd:xylem/wd5/xylem-careers: read all 511. 38 possible software jobs, 1 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "wd:xylem/wd5/xylem-careers is the board its careers page uses"
 }

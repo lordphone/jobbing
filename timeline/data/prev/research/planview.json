@@ -1,56 +1,44 @@
 {
-  "company": "Planview",
-  "tier": 5,
-  "status": "open",
-  "postings": [
-    {
-      "title": "Software Engineer I",
-      "url": "https://careers.planview.com/careers-home/jobs/5149",
-      "location": "Austin, TX",
-      "opened": "2026-11-09",
-      "date_source": "page text (JobPosting datePosted)",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "unlabeled",
-      "level_basis": "Software Engineer I title; duties: \"implementing well-defined changes with guidance from experienced engineers\"; no years required; Bachelor's in CS",
-      "no_sponsorship": false
-    },
-    {
-      "title": "Software Engineer I",
-      "url": "https://careers.planview.com/careers-home/jobs/5182",
-      "location": "Vancouver, BC, Canada (remote)",
-      "opened": "2026-10-26",
-      "date_source": "page text (JobPosting datePosted)",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "unlabeled",
-      "level_basis": "Software Engineer I title; same program as req 5080 (1-2 years or recent graduate with internship)",
-      "no_sponsorship": false
-    },
-    {
-      "title": "Software Engineer I",
-      "url": "https://careers.planview.com/careers-home/jobs/5080",
-      "location": "Vancouver, BC, Canada (remote)",
-      "opened": "2026-10-19",
-      "date_source": "page text (JobPosting datePosted)",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "unlabeled",
-      "level_basis": "\"1-2 years of professional software development experience, or a recent graduate with relevant internship or co-op experience\"",
-      "no_sponsorship": false
-    }
-  ],
-  "last_cycle_opened": null,
-  "last_cycle_basis": null,
-  "excluded_reason": null,
-  "no_sponsorship": false,
-  "jobs_page": "https://careers.planview.com/careers-home/jobs",
-  "jobs_spec": null,
-  "evidence": "Planview careers JSON list (31 jobs) read 2026-11-17: Software Engineer I reqs 5149 (Austin), 5182 and 5080 (Vancouver) all still listed, entry-level duties. Others are II, Sr, India or Israel. No sponsorship text.",
-  "confidence": "medium",
-  "checked": "2026-11-17",
-  "dropped": []
+ "company": "Planview",
+ "tier": 5,
+ "checked": "2026-12-23",
+ "status": "unknown",
+ "postings": [
+  {
+   "title": "Software Engineer I",
+   "url": "https://careers.planview.com/careers-home/jobs/5149",
+   "location": "Austin, TX",
+   "opened": "2026-11-09",
+   "date_source": "careers API posted_date",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "no",
+   "level": "unlabeled",
+   "level_basis": "Software Engineer I title; requires bachelor's or equivalent practical experience, no years stated",
+   "no_sponsorship": false
+  },
+  {
+   "title": "Software Engineer I",
+   "url": "https://careers.planview.com/careers-home/jobs/5080",
+   "location": "Vancouver, Canada",
+   "opened": "2026-10-19",
+   "date_source": "careers API posted_date",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "no",
+   "level": "unlabeled",
+   "level_basis": "Requires 1-2 years of professional experience, or a recent graduate with relevant internship or co-op experience",
+   "no_sponsorship": false
+  }
+ ],
+ "dropped": [],
+ "last_cycle_opened": null,
+ "last_cycle_basis": "none found",
+ "excluded_reason": null,
+ "no_sponsorship": false,
+ "jobs_page": "https://careers.planview.com/careers-home/jobs",
+ "jobs_spec": null,
+ "evidence": "careers.planview.com timed out today (curl, WebFetch, two browser tries), so reqs 5149 (Austin) and 5080 (Vancouver) were not re-opened. Kept from earlier reads, unverified.",
+ "confidence": "low",
+ "jobs_spec_basis": "no API spec; careers site did not answer today"
 }

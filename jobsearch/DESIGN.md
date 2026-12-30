@@ -25,8 +25,8 @@ It is built beside the old search (`.agents/skills/new-grad-timeline`, `full-sea
 | Decide and write the list | `publish` | script | no |
 | Report and measure | `summary`, `report`, `health`, `why <url>` | script | no |
 
-The skill `.agents/skills/job-search` runs all of it. Agents read postings from `since` in `settings.json` onward, in his areas or with
-an unclear location.
+The skill `.agents/skills/job-search` runs all of it. Agents read every open posting, however old, in his areas or
+with an unclear location. (`since` and `undated_since` in `settings.json` can set a first day; neither is set.)
 
 ## Data (`jobsearch/var/jobs.db`, SQLite, not in git; a dated copy is kept for the last 7 days with a run)
 
@@ -50,9 +50,9 @@ an unclear location.
 |---|---|
 | A posting's page words it differently from the board's list | each source is compared only with what it said before; a much shorter text never replaces the full one |
 | Posting edited while an agent reads it | the answer is refused and the new text is read |
-| Page or board doesn't load | second, slower try at the end of the run; then wait 1 h, 4 h, 12 h, 24 h. Known jobs stay, with the date last seen |
+| Page or board doesn't load | second, slower try at the end of the run; then the browser. The next run tries it again. Known jobs stay, with the date last seen |
 | A shared job system throttles | a circuit breaker stops that system for this run; other systems go on |
-| Script can't read or is refused | the board is listed for a browser agent (`export` prints them, tiers 1-3 first) |
+| Script can't read or is refused | an agent reads it in the browser: `sites-to-open` for job lists, `to-open` for postings |
 | Browser is stopped too (CAPTCHA, block page, sign-in) | stop; it is listed under "needs you". Never worked around |
 | Board suddenly far smaller | `suspicious`: nothing closes until a second read at least 6 h later agrees |
 | Job missing from a board | closed only after two full reads in a row without it |
@@ -64,7 +64,7 @@ an unclear location.
 
 | Measure | Target |
 |---|---|
-| Tier 1-3 boards read in full in the last 2 days | 95% |
+| Boards read in the last 2 days, whatever the tier | 95% |
 | Jobs with a description | 100%; `undescribed` names the rest and why |
 | Agent answers accepted (complete, quotes real) | 97% |
 | Two readers reach the same decision | 90% |

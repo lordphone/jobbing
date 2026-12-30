@@ -1,31 +1,31 @@
 {
   "company": "Ascend Analytics",
   "tier": 5,
-  "checked": "2026-11-20",
   "status": "open",
   "postings": [
     {
       "title": "Junior Software Engineer",
       "url": "https://ascendanalytics.bamboohr.com/careers/42",
-      "location": "Boulder, CO; Raleigh, NC",
+      "location": "Boulder, Colorado",
       "opened": "2026-10-15",
-      "date_source": "page text (BambooHR datePosted)",
+      "date_source": "job board",
       "deadline": null,
       "grad_window": null,
       "live_verified": "api",
       "level": "new-grad title",
-      "level_basis": "BambooHR minimumExperience 'Entry-level'; Junior title; mentored by senior engineers; rolling pipeline role; $78,000-$91,000",
+      "level_basis": null,
       "no_sponsorship": true
     }
   ],
-  "dropped": [],
-  "last_cycle_opened": null,
-  "last_cycle_basis": "no last-cycle posting found in 2025-07 to 2026-01; earlier Python Software Engineer 2024-07-03 (tracker)",
+  "last_cycle_opened": "2024-07-03",
+  "last_cycle_basis": "tracker history: Python Software Engineer, Boulder CO first seen 2024-07-03 (two years ago, nothing found for 2025-26)",
   "excluded_reason": null,
-  "no_sponsorship": false,
+  "no_sponsorship": true,
   "jobs_page": "https://ascendanalytics.bamboohr.com/careers",
-  "jobs_spec": null,
-  "jobs_spec_basis": "careers page embeds ascendanalytics.bamboohr.com; no API spec supported, read via BambooHR JSON",
-  "evidence": "BambooHR list and detail JSON read 2026-11-20: 6 listings, one entry-level engineering role, Junior Software Engineer (posted 2026-10-15, Open, Boulder or Raleigh, hybrid, rolling pipeline). Posting says no visa sponsorship. Platform Engineer (Azure) asks 4+ yrs.",
-  "confidence": "medium"
+  "jobs_spec": "bamboo:ascendanalytics",
+  "evidence": "2026-12-27 sweep of bamboo:ascendanalytics: read all 8. 4 possible software jobs, 1 counted.",
+  "confidence": "high",
+  "checked": "2026-12-27",
+  "dropped": [],
+  "jobs_spec_basis": "first-party BambooHR board; no jobs.py spec; list and detail JSON read"
 }

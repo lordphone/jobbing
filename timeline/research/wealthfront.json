@@ -1,16 +1,44 @@
 {
- "company": "Wealthfront",
- "tier": 4,
- "checked": "2026-11-20",
- "status": "no_program_found",
- "postings": [],
- "dropped": [],
- "last_cycle_opened": null,
- "last_cycle_basis": null,
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://jobs.lever.co/wealthfront",
- "jobs_spec": "lever:wealthfront",
- "evidence": "Lever full board (20) read 2026-11-20: engineering roles ask 2-6 or 2+ yrs plus 'designed and deployed mission-critical distributed systems', on-call, pay from $150K; no entry label. Left out as not entry-level. No new-grad SWE.",
- "confidence": "high"
+  "company": "Wealthfront",
+  "tier": 4,
+  "checked": "2026-12-27",
+  "status": "open",
+  "postings": [
+    {
+      "title": "Backend Engineer",
+      "url": "https://jobs.lever.co/wealthfront/f5a0963a-ca1a-4140-b9e6-dbf6072093fe",
+      "location": "Palo Alto, CA; New York City, NY; Seattle, WA; San Francisco, CA",
+      "opened": "2023-09-11",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "\"2-6 years of experience\"",
+      "no_sponsorship": false
+    },
+    {
+      "title": "Software Engineer – DevOps Platform",
+      "url": "https://jobs.lever.co/wealthfront/91c149ed-18fa-4e72-a3a6-386840aae86e",
+      "location": "Palo Alto, CA; New York City, NY; San Francisco, CA; Seattle, WA",
+      "opened": "2025-10-03",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "\"2+ years of experience developing reliable production-grade software\"",
+      "no_sponsorship": false
+    }
+  ],
+  "dropped": [],
+  "last_cycle_opened": null,
+  "last_cycle_basis": "no this-cycle or last-cycle new-grad posting found",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://jobs.lever.co/wealthfront",
+  "jobs_spec": "lever:wealthfront",
+  "evidence": "2026-12-27 sweep of lever:wealthfront: read all 12. 3 possible software jobs, 2 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "saved board confirmed; Coverage full"
 }

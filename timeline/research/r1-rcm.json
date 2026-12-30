@@ -1,17 +1,17 @@
 {
   "company": "R1 RCM",
   "tier": 5,
+  "checked": "2026-12-27",
   "status": "no_program_found",
+  "postings": [],
+  "dropped": [],
   "last_cycle_opened": null,
   "last_cycle_basis": "no tracker history for a new-grad SWE role",
-  "jobs_page": "https://careers.r1rcm.com/jobs/search",
-  "jobs_spec": null,
-  "jobs_spec_basis": "Workday wd:r1rcm lists only 40 patient-registration/finance roles; careers.r1rcm.com holds the full list (Software Engineering dept, 15), so no API spec",
-  "evidence": "careers.r1rcm.com (WebFetch: 370 jobs, Software Engineering dept 14) plus R1RCM Workday API (380) read 2026-11-20: US engineering roles are R37 level (Software Engineer 3-6+ yrs, Data Platform 5+, Product 5+, Applied AI 4+, ML/ML Ops senior skills, IAM Architecture 4+). Entry-level Software Engineer I postings are Noida, India only. Tracker lead (ML Ops R37) is not entry-level.",
-  "confidence": "medium",
-  "checked": "2026-11-20",
-  "dropped": [],
-  "postings": [],
+  "excluded_reason": null,
   "no_sponsorship": false,
-  "excluded_reason": null
+  "jobs_page": "https://careers.r1rcm.com/jobs/search",
+  "jobs_spec": "wd:r1rcm/wd1/R1RCM",
+  "evidence": "2026-12-27 sweep of wd:r1rcm/wd1/R1RCM: read all 453. 9 possible software jobs, 0 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "wd:r1rcm/wd1/R1RCM is the board its careers page uses"
 }

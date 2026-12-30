@@ -1,17 +1,44 @@
 {
   "company": "Capco",
   "tier": 5,
-  "checked": "2026-11-20",
-  "status": "closed",
-  "postings": [],
+  "checked": "2026-12-27",
+  "status": "open",
+  "postings": [
+    {
+      "title": "AI Product Engineer",
+      "url": "https://job-boards.greenhouse.io/capco/jobs/8355385",
+      "location": "US - Washington DC",
+      "opened": "2026-11-05",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "\"2–3 years of relevant professional experience\"",
+      "no_sponsorship": false
+    },
+    {
+      "title": "AI Product Engineer",
+      "url": "https://job-boards.greenhouse.io/capco/jobs/8353951",
+      "location": "US - New York",
+      "opened": "2026-11-05",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "\"2–3 years of relevant professional experience\"",
+      "no_sponsorship": false
+    }
+  ],
   "dropped": [],
   "last_cycle_opened": "2025-10-17",
-  "last_cycle_basis": "Tracker: Junior AI Engineer (Orlando, FL) first seen 2025-10-17, https://job-boards.greenhouse.io/capco/jobs/7335392",
+  "last_cycle_basis": "tracker: Junior AI Engineer (Orlando, FL) first seen 2025-10-17, https://job-boards.greenhouse.io/capco/jobs/7335392",
   "excluded_reason": null,
   "no_sponsorship": false,
   "jobs_page": "https://job-boards.greenhouse.io/capco",
   "jobs_spec": "gh:capco",
-  "evidence": "gh:capco full board (697) read 2026-11-20; US and Toronto dev/AI postings screened: AI Product Engineer NY asks 2-3 yrs product-focused, Mid Level AI Engineer Orlando 2-3 yrs, Toronto roles 3-7+ yrs, ETRM Developer Houston mid-level. None entry-level; last cycle Junior AI Engineer (Orlando) posting is gone. Status unchanged.",
-  "confidence": "medium",
-  "jobs_spec_basis": "saved board confirmed; careers links go to job-boards.greenhouse.io/capco"
+  "evidence": "2026-12-27 sweep of gh:capco: read all 652. 21 possible software jobs, 2 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "gh:capco is the board its careers page uses"
 }

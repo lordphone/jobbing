@@ -1,16 +1,17 @@
 {
   "company": "PGA TOUR",
   "tier": 5,
-  "checked": "2026-11-20",
+  "checked": "2026-12-27",
+  "status": "no_program_found",
   "postings": [],
   "dropped": [],
   "last_cycle_opened": null,
-  "last_cycle_basis": "history shows no PGA TOUR new-grad SWE posting Jul 2025-Jan 2026",
+  "last_cycle_basis": null,
   "excluded_reason": null,
   "no_sponsorship": false,
   "jobs_page": "https://pgatour.wd5.myworkdayjobs.com/PGATOURExternal",
   "jobs_spec": "wd:pgatour/wd5/PGATOURExternal",
-  "status": "no_program_found",
-  "evidence": "Workday board (16) read 2026-11-20 via API: only software role is Senior Software Engineer; only a 2027 summer internship otherwise. No entry-level SWE.",
-  "confidence": "medium"
+  "jobs_spec_basis": "saved board confirmed via jobs.py board today",
+  "evidence": "2026-12-27 sweep of wd:pgatour/wd5/PGATOURExternal: read all 13. 0 possible software jobs, 0 counted.",
+  "confidence": "high"
 }

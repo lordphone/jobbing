@@ -1,21 +1,17 @@
 {
   "company": "Conduent",
   "tier": 5,
-  "checked": "2026-11-17",
+  "checked": "2026-12-23",
   "status": "closed",
   "postings": [],
-  "dropped": [
-    {
-      "url": "https://egua.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/22738",
-      "reason": "gone: not on the Oracle board (476, full) and the requisition API returns no item for it"
-    }
-  ],
+  "dropped": [],
   "last_cycle_opened": "2025-10-30",
   "last_cycle_basis": "tracker first seen 2025-10-30 (Application Development & Support Engineer 1)",
   "excluded_reason": null,
   "no_sponsorship": false,
   "jobs_page": "https://egua.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs",
   "jobs_spec": "oracle:egua.fa.us2.oraclecloud.com/CX_1",
-  "evidence": "Oracle board (476, full) read 2026-11-17. Java Developer (Entry Level, Atlanta, opened 2026-07-29) is gone from board and requisition API. Remaining US dev roles ask 3+ to 10 yrs; entry I roles are India only.",
-  "confidence": "medium"
+  "evidence": "2026-12-23 sweep of oracle:egua.fa.us2.oraclecloud.com/CX_1: read all 500. 8 possible software jobs, 0 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "oracle:egua.fa.us2.oraclecloud.com/CX_1 is the board its careers page uses"
 }

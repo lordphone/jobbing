@@ -1,17 +1,31 @@
 {
- "company": "Wawa",
- "tier": 5,
- "status": "no_program_found",
- "last_cycle_opened": null,
- "last_cycle_basis": "none found",
- "jobs_page": "https://wawa.wd1.myworkdayjobs.com/Careers",
- "jobs_spec": "wd:wawa/wd1/Careers",
- "evidence": "Workday API searched 2026-11-17 (software, developer, engineer, graduate, data, technology): only tech postings are Software Quality Assurance Senior Test Engineer and Lead Backend Engineer; rest store and corporate non-tech or interns. No entry-level SWE.",
- "confidence": "medium",
- "postings": [],
- "dropped": [],
- "no_sponsorship": false,
- "excluded_reason": null,
- "checked": "2026-11-17",
- "jobs_spec_basis": "saved board unflagged; confirmed via API"
+  "company": "Wawa",
+  "tier": 5,
+  "checked": "2026-12-23",
+  "status": "open",
+  "postings": [
+    {
+      "title": "Associate Data Engineer",
+      "url": "https://wawa.wd1.myworkdayjobs.com/Careers/job/WAWA---Wawa-Inc---Corporate-Office/Associate-Data-Engineer_JR123072",
+      "location": "WAWA - Wawa, Inc. - Corporate Office",
+      "opened": "2026-12-16",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "new-grad title",
+      "level_basis": null,
+      "no_sponsorship": false
+    }
+  ],
+  "dropped": [],
+  "last_cycle_opened": null,
+  "last_cycle_basis": "no new-grad SWE posting found last cycle in tracker history",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://wawa.wd1.myworkdayjobs.com/Careers",
+  "jobs_spec": "wd:wawa/wd1/Careers",
+  "evidence": "2026-12-23 sweep of wd:wawa/wd1/Careers: read all 1533. 2 possible software jobs, 1 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "wd:wawa/wd1/Careers is the board its careers page uses"
 }

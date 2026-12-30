@@ -1,21 +1,22 @@
 {
   "company": "Meijer",
   "tier": 5,
-  "checked": "2026-11-20",
+  "checked": "2026-12-27",
   "status": "closed",
   "postings": [],
   "dropped": [
     {
       "url": "https://meijer.wd5.myworkdayjobs.com/Meijer/job/Grand-Rapids-MI/Software-Engineer_R000692154",
-      "reason": "gone: Workday detail says CLOSED (req taken down) and it is not on the board 2026-11-20"
+      "reason": "gone: detail API says CLOSED (no longer taking applications) and req not on the full board"
     }
   ],
-  "last_cycle_opened": null,
-  "last_cycle_basis": "no posting found in Jul 2025-Jan 2026; earlier Entry Level Data Engineer first seen 2024-11-15 (tracker)",
+  "last_cycle_opened": "2024-11-15",
+  "last_cycle_basis": "tracker first seen: Entry Level Data Engineer, Grand Rapids MI (2024-11-15), two cycles ago; no posting Jul 2025-Jan 2026",
   "excluded_reason": null,
   "no_sponsorship": false,
   "jobs_page": "https://meijer.wd5.myworkdayjobs.com/Meijer",
   "jobs_spec": "wd:meijer/wd5/Meijer",
-  "evidence": "Workday cxs API full board (181) read 2026-11-20: Software Engineer R000692154 (Grand Rapids) still CLOSED and absent from board. Only software roles are Senior Software Engineer .NET and a senior security engineer; rest retail, leadership programs. Closed.",
-  "confidence": "medium"
+  "evidence": "2026-12-27 sweep of wd:meijer/wd5/Meijer: read all 154. 0 possible software jobs, 0 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "wd:meijer/wd5/Meijer is the board its careers page uses"
 }

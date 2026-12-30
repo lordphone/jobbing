@@ -1,22 +1,17 @@
 {
  "company": "Mercury Insurance",
  "tier": 5,
- "checked": "2026-11-20",
- "status": "closed",
+ "checked": "2026-12-27",
+ "status": "unknown",
  "postings": [],
- "dropped": [
-  {
-   "url": "https://careers-mercuryinsurance.icims.com/jobs/6943/software-engineer-i/job",
-   "reason": "gone: page says 'The job that you were looking for either does not exist or is no longer open', absent from list, 2026-11-16"
-  }
- ],
+ "dropped": [],
  "last_cycle_opened": "2025-11-05",
  "last_cycle_basis": "tracker first seen 2025-11-05 (new-grad posting, Mercury Insurance)",
  "excluded_reason": null,
  "no_sponsorship": false,
  "jobs_page": "https://careers-mercuryinsurance.icims.com",
  "jobs_spec": null,
- "evidence": "iCIMS list and posting pages read over HTTP 2026-11-20: Software Engineer I (6943) says the job could not be found and is absent from the list, so closed. Remaining engineering roles are Software Engineer II (2-4 yrs minimum), Senior, Staff, Lead, Director.",
- "confidence": "medium",
+ "evidence": "iCIMS host does not resolve; company careers page reports a temporary application-system outage (Dec 18). Board unread, so unknown; 7551 was seen gone 2026-12-07.",
+ "confidence": "low",
  "jobs_spec_basis": "no API; iCIMS board is the company's own careers site"
 }

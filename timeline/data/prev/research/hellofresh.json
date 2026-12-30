@@ -3,32 +3,15 @@
   "tier": 5,
   "status": "closed",
   "postings": [],
-  "dropped": [
-    {
-      "url": "https://careers.hellofresh.com/global/en/job/8313385?gh_jid=8313385",
-      "reason": "gone: Greenhouse API returns 404 and careers page served HTTP 410 'the job ... has been filled' (checked 2026-11-16)"
-    },
-    {
-      "url": "https://careers.hellofresh.com/global/en/job/8334705?gh_jid=8334705",
-      "reason": "gone: Greenhouse API returns 404 and careers page served HTTP 410 'the job ... has been filled' (checked 2026-11-16)"
-    },
-    {
-      "url": "https://careers.hellofresh.com/global/en/job/8334962?gh_jid=8334962",
-      "reason": "gone: Greenhouse API returns 404 and careers page served HTTP 410 'the job ... has been filled' (checked 2026-11-16)"
-    },
-    {
-      "url": "https://careers.hellofresh.com/global/en/job/8313383?gh_jid=8313383",
-      "reason": "gone: Greenhouse API returns 404 and careers page served HTTP 410 'the job ... has been filled' (checked 2026-11-16)"
-    }
-  ],
+  "dropped": [],
   "last_cycle_opened": null,
   "last_cycle_basis": "none found",
   "excluded_reason": null,
   "no_sponsorship": false,
   "jobs_page": "https://job-boards.greenhouse.io/hellofresh",
   "jobs_spec": "gh:hellofresh",
-  "evidence": "gh:hellofresh full board (369) re-read 2026-11-17: the four WMS Software Engineer/Developer postings (first published 2026-10-29) are gone (API 404, pages HTTP 410 filled as of 2026-11-16). No other entry SWE in US or Toronto; Toronto Backend Engineer Consumer (Dec 2025) is not entry-level.",
-  "confidence": "medium",
-  "checked": "2026-11-17",
-  "jobs_spec_basis": "saved gh board confirmed: careers.hellofresh.com ?gh_jid links, full read 369"
+  "evidence": "2026-12-23 sweep of gh:hellofresh: read all 330. 1 possible software jobs, 0 counted.",
+  "confidence": "high",
+  "checked": "2026-12-23",
+  "jobs_spec_basis": "gh:hellofresh is the board its careers page uses"
 }

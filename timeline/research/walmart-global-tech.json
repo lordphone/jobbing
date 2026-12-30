@@ -1,44 +1,31 @@
 {
- "company": "Walmart Global Tech",
- "tier": 4,
- "status": "open",
- "postings": [
-  {
-   "title": "(USA) Software Engineer II",
-   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-ISD-Office---DGTC-AR-BENTONVILLE-Home-Office/XMLNAME--USA--Software-Engineer-II_R-2707200",
-   "location": "Bentonville, AR",
-   "opened": "2026-11-18",
-   "date_source": "workday startDate",
-   "deadline": "2026-11-25",
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "unlabeled",
-   "level_basis": "minimum qualification Option 1: bachelor's degree in CS or related (Option 2: 3 yrs experience); no senior duties; $80,000-$155,000",
-   "no_sponsorship": false
-  },
-  {
-   "title": "(USA) Software Engineer II",
-   "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-Crossman-Respect-Building-CA-SUNNYVALE-Home-Office/XMLNAME--USA--Software-Engineer-II_R-2702168-1",
-   "location": "Sunnyvale, CA",
-   "opened": "2026-11-19",
-   "date_source": "workday startDate",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "unlabeled",
-   "level_basis": "minimum qualification Option 1: bachelor's degree in CS or related (Option 2: 3 yrs experience); $104,000-$202,000",
-   "no_sponsorship": false
-  }
- ],
- "dropped": [],
- "last_cycle_opened": null,
- "last_cycle_basis": "no new-grad SWE tracker history; FT new-grad hiring mostly via intern conversion",
- "jobs_spec": "wd:walmart/wd504/WalmartExternal",
- "jobs_page": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal",
- "jobs_spec_basis": "wd:walmart/wd504/WalmartExternal board read 2026-11-20, matches Walmart careers",
- "evidence": "2026-11-20: Workday API searched. Two US Software Engineer II postings (Bentonville, Sunnyvale) need only a bachelor's (or 3 yrs), counted as entry-level unlabeled; status changed from not_yet because these opened Nov 18-19. SWE III and up are senior; Summer 2027 roles are interns.",
- "confidence": "medium",
- "checked": "2026-11-20",
- "excluded_reason": null,
- "no_sponsorship": false
+  "company": "Walmart Global Tech",
+  "tier": 4,
+  "checked": "2026-12-27",
+  "status": "open",
+  "postings": [
+    {
+      "title": "Software Engineer II",
+      "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/Bentonville-AR/Software-Engineer-II_R-2734440-2",
+      "location": "Bentonville, AR",
+      "opened": "2026-12-23",
+      "date_source": "job board",
+      "deadline": "2027-01-05",
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "\"Employer will accept any amount of experience\"",
+      "no_sponsorship": false
+    }
+  ],
+  "dropped": [],
+  "last_cycle_opened": null,
+  "last_cycle_basis": "no new-grad SWE tracker history; FT new-grad hiring mostly via intern conversion",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal",
+  "jobs_spec": "wd:walmart/wd504/WalmartExternal",
+  "jobs_spec_basis": "saved board confirmed; wd:walmart searched via cxs keywords",
+  "evidence": "2026-12-27 sweep of wd:walmart/wd504/WalmartExternal: searched only: 3716 found with 21 searches; the board has 2000. 9 possible software jobs, 1 counted.",
+  "confidence": "medium"
 }

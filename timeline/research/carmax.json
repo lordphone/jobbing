@@ -1,17 +1,31 @@
 {
- "company": "CarMax",
- "tier": 5,
- "checked": "2026-11-20",
- "postings": [],
- "dropped": [],
- "last_cycle_opened": null,
- "last_cycle_basis": "tracker history shows only Analyst Rotation Program and strategy analyst roles, no SWE",
- "excluded_reason": null,
- "no_sponsorship": false,
- "status": "closed",
- "jobs_page": "https://carmax.wd1.myworkdayjobs.com/External",
- "jobs_spec": "wd:carmax/wd1/External",
- "evidence": "2026-11-20 Workday board (280, full) read: only tech roles are Senior Software Engineer, Engineer II Cloud, Principal Engineer Cloud, Sr BI Platform Engineer. No entry software roles. Tracker history shows only Analyst Rotation Program, so closed here means nothing entry SWE is live.",
- "confidence": "medium",
- "jobs_spec_basis": "saved board unflagged; confirmed via API"
+  "company": "CarMax",
+  "tier": 5,
+  "checked": "2026-12-27",
+  "status": "open",
+  "postings": [
+    {
+      "title": "Engineer II, Cybersecurity - Application Security",
+      "url": "https://carmax.wd1.myworkdayjobs.com/External/job/Corporate---Richmond/Engineer-II--Cybersecurity---Application-Security_JR-182739",
+      "location": "Corporate - Richmond",
+      "opened": "2026-08-05",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "\"2+ years of work experience required in Cybersecurity\"",
+      "no_sponsorship": false
+    }
+  ],
+  "dropped": [],
+  "last_cycle_opened": null,
+  "last_cycle_basis": "none found",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://carmax.wd1.myworkdayjobs.com/External",
+  "jobs_spec": "wd:carmax/wd1/External",
+  "evidence": "2026-12-27 sweep of wd:carmax/wd1/External: read all 1172. 3 possible software jobs, 1 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "saved board confirmed; Workday full coverage, 1187 postings"
 }

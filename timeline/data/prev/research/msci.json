@@ -1,16 +1,31 @@
 {
  "company": "MSCI",
  "tier": 5,
- "checked": "2026-11-17",
- "status": "no_program_found",
- "postings": [],
+ "checked": "2026-12-23",
+ "status": "open",
+ "postings": [
+  {
+   "title": "Software Engineer - Analyst",
+   "url": "https://careers.msci.com/job/technology/new-york/software-engineer-analyst/2026-6079",
+   "location": "New York, NY",
+   "opened": "2026-11-29",
+   "date_source": "tracker first seen",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "api",
+   "level": "unlabeled",
+   "level_basis": "'work under the guidance of senior engineers'; degree or equivalent experience, no years asked; Analyst title; $75,000-$80,000",
+   "no_sponsorship": false
+  }
+ ],
  "dropped": [],
  "last_cycle_opened": null,
- "last_cycle_basis": "no tracker history",
+ "last_cycle_basis": null,
  "excluded_reason": null,
  "no_sponsorship": false,
- "jobs_page": "https://uscareers-msci.icims.com",
+ "jobs_page": "https://careers.msci.com/job-search",
  "jobs_spec": null,
- "evidence": "iCIMS US board (about 42 jobs, one page fetched over HTTP) read 2026-11-17: Platform Engineer needs 3+ yrs Kubernetes, Quantitative Developer 5+, Senior Data Engineer, Principal Engineer, Engineering Manager senior. Only entry role is an Intern - Data Transformation. No new-grad software role.",
- "confidence": "medium"
+ "evidence": "2026-12-23 careers.msci.com sitemap read; Software Engineer - Analyst (New York) page live with Apply (platform outage, interim apply process). Senior Associate and VP roles not counted.",
+ "confidence": "high",
+ "jobs_spec_basis": "no API; job pages listed in careers.msci.com/sitemap.xml"
 }

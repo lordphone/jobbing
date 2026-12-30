@@ -1,17 +1,31 @@
 {
- "company": "Exiger",
- "tier": 5,
- "status": "no_program_found",
- "jobs_page": "https://job-boards.greenhouse.io/exiger",
- "jobs_spec": "gh:exiger",
- "evidence": "Greenhouse full board (60) read 2026-11-20 with posting text via API: only entry-titled role is Junior Python Developer in Bucharest, Romania (non-US). US engineering roles ask 4-10+ yrs (Backend 6+, SET 4-6, Delivery Workflow 4-5, FDE 5+, Database 5+, SRE 6); Infrastructure Engineer II is level II. No US entry-level SWE.",
- "confidence": "high",
- "checked": "2026-11-20",
- "dropped": [],
- "postings": [],
- "no_sponsorship": false,
- "excluded_reason": null,
- "last_cycle_opened": null,
- "last_cycle_basis": "none found",
- "jobs_spec_basis": "saved board unflagged; confirmed via API"
+  "company": "Exiger",
+  "tier": 5,
+  "status": "open",
+  "postings": [
+    {
+      "title": "AI Product Builder",
+      "url": "https://www.exiger.com/careers/?gh_jid=6202657004",
+      "location": "McLean, Virginia, United States; Richmond, Virginia, United States",
+      "opened": "2026-09-21",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "\"early-career opportunity\"; \"one to three years of relevant experience\"",
+      "no_sponsorship": false
+    }
+  ],
+  "last_cycle_opened": null,
+  "last_cycle_basis": "none found",
+  "jobs_page": "https://job-boards.greenhouse.io/exiger",
+  "jobs_spec": "gh:exiger",
+  "evidence": "2026-12-27 sweep of gh:exiger: read all 51. 15 possible software jobs, 1 counted.",
+  "confidence": "high",
+  "dropped": [],
+  "checked": "2026-12-27",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_spec_basis": "gh:exiger is the board its careers page uses"
 }

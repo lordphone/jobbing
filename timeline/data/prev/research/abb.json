@@ -1,31 +1,44 @@
 {
- "company": "ABB",
- "tier": 5,
- "checked": "2026-11-17",
- "status": "open",
- "postings": [
-  {
-   "title": "Discovery Information Systems Track - 2027",
-   "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-NC-Cary/Discovery-Information-Systems-Track---2027_JR00050513",
-   "location": "Cary, NC",
-   "opened": "2026-10-25",
-   "date_source": "workday startDate",
-   "deadline": "2026-11-23",
-   "grad_window": "Dec 2026 – Jun 2027",
-   "live_verified": "api",
-   "level": "new-grad title",
-   "level_basis": "2027 Discovery two-year rotational program; 'expected graduation date between December 2026 and June 2027'; duties include 'Design, develop, and implement technology solutions using Python, APIs, SQL' (borderline: IS rotation)",
-   "no_sponsorship": true
-  }
- ],
- "dropped": [],
- "last_cycle_opened": "2025-10-18",
- "last_cycle_basis": "jobs.py history: R&D Early Career Program (Bloomfield CT et al.) first seen 2025-10-18 (engineering rotation, not SWE)",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://abb.wd3.myworkdayjobs.com/external_career_page",
- "jobs_spec": "wd:abb/wd3/external_career_page",
- "evidence": "Workday API searches (software, graduate, 2027, early career, developer) and detail read 2026-11-17: Discovery Information Systems Track 2027 (Cary NC) live, ends 2026-11-23, no visa sponsorship. R&D Early Career Program 2027 is engineering rotation (not SWE); software roles listed are non-US. Same as prior run.",
- "confidence": "medium",
- "jobs_spec_basis": "saved wd:abb board answers via Workday cxs API (site name lowercase works); careers Apply links go there"
+  "company": "ABB",
+  "tier": 5,
+  "checked": "2026-12-23",
+  "status": "open",
+  "postings": [
+    {
+      "title": "R&D Software Engineer",
+      "url": "https://abb.wd3.myworkdayjobs.com/external_career_page/job/Bartlesville-Oklahoma-United-States-of-America/R-D-Software-Engineer_JR00047145",
+      "location": "Bartlesville, Oklahoma, United States of America",
+      "opened": "2026-12-16",
+      "date_source": "job board",
+      "deadline": "2027-01-13",
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "requires 1+ years at most: \"trical Engineering, Computer Science, or related discipline 1-3 years of embedded software development experience throug\"",
+      "no_sponsorship": false
+    },
+    {
+      "title": "Software Developer",
+      "url": "https://abb.wd3.myworkdayjobs.com/external_career_page/job/Pinetops-North-Carolina-United-States-of-America/Software-Developer_JR00054543",
+      "location": "Pinetops, North Carolina, United States of America",
+      "opened": "2026-12-15",
+      "date_source": "job board",
+      "deadline": "2027-01-13",
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "requires 2+ years at most: \"2 - 5 years of experience developing software in C# and the .NET ecosystem.\"",
+      "no_sponsorship": true
+    }
+  ],
+  "dropped": [],
+  "last_cycle_opened": "2025-10-18",
+  "last_cycle_basis": "jobs.py history: R&D Early Career Program (US) first seen 2025-10-18 (engineering rotation, not SWE)",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://abb.wd3.myworkdayjobs.com/external_career_page",
+  "jobs_spec": "wd:abb/wd3/external_career_page",
+  "evidence": "2026-12-23 sweep of wd:abb/wd3/external_career_page: read all 684 (US and Canada). 25 possible software jobs, 2 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "wd:abb/wd3/external_career_page is the board its careers page uses"
 }

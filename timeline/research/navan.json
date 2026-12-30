@@ -1,16 +1,31 @@
 {
- "company": "Navan",
- "tier": 3,
- "checked": "2026-11-20",
- "status": "not_yet",
- "postings": [],
- "dropped": [],
- "last_cycle_opened": "2026-04-03",
- "last_cycle_basis": "tracker first seen 2026-04-03: New College Grad Software Engineer - Backend, Palo Alto (gh:tripactions history); opened 2024-07-26 two cycles ago",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://job-boards.greenhouse.io/tripactions",
- "jobs_spec": "gh:tripactions",
- "evidence": "Greenhouse full board (236) 2026-11-20: US engineering roles senior/staff; new AI Forward Engineer (NY, Palo Alto, posted 2026-11-18) requires 4+ yrs, not counted. Entry-looking roles (Junior Backend London, Backend Berlin, AI Engineer Tel Aviv) are outside US/Toronto/Vancouver.",
- "confidence": "medium"
+  "company": "Navan",
+  "tier": 3,
+  "checked": "2026-12-27",
+  "status": "open",
+  "postings": [
+    {
+      "title": "Site Reliability Engineer II",
+      "url": "https://navan.com/careers/openings?gh_jid=8350952",
+      "location": "Palo Alto, CA",
+      "opened": "2026-11-04",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "II title; \"2+ years of progressive experience as an SRE\"",
+      "no_sponsorship": false
+    }
+  ],
+  "dropped": [],
+  "last_cycle_opened": "2026-04-03",
+  "last_cycle_basis": "tracker first seen 2026-04-03: New College Grad Software Engineer - Backend, Palo Alto (gh:tripactions history); opened 2024-07-26 two cycles ago",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://job-boards.greenhouse.io/tripactions",
+  "jobs_spec": "gh:tripactions",
+  "evidence": "2026-12-27 sweep of gh:tripactions: read all 232. 3 possible software jobs, 1 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "gh:tripactions is the board its careers page uses"
 }

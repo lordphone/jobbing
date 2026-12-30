@@ -1,31 +1,31 @@
 {
- "company": "FlexAI",
- "tier": 4,
- "checked": "2026-11-20",
- "status": "open",
- "postings": [
-  {
-   "title": "Software Engineer, New Grad",
-   "url": "https://ats.rippling.com/flexai/jobs/93ada67c-8527-427c-b2f6-4a5557b00674",
-   "location": "San Jose, CA",
-   "opened": "on or before 2026-11-05",
-   "date_source": "tracker first seen",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "browser",
-   "level": "new-grad title",
-   "level_basis": "title 'Software Engineer, New Grad'",
-   "no_sponsorship": false
-  }
- ],
- "dropped": [],
- "last_cycle_opened": "2026-04-02",
- "last_cycle_basis": "tracker first seen 2026-04-02: Software Engineer - New Grad (San Jose, CA), same Rippling link",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://ats.rippling.com/flexai/jobs",
- "jobs_spec": null,
- "evidence": "Rippling board (5 jobs shown) read 2026-11-20 via fetch. Software Engineer, New Grad San Jose still listed; posting page loads with description (pay 100-150K, BS/MS, no years per earlier read). Other roles Senior or sales. Tracker first saw link 2026-04-02.",
- "confidence": "high",
- "jobs_spec_basis": "flex.ai/careers 'View all roles' and 'See open positions' links go to ats.rippling.com/flexai/jobs"
+  "company": "FlexAI",
+  "tier": 4,
+  "status": "open",
+  "postings": [
+    {
+      "title": "Software Engineer, New Grad",
+      "url": "https://ats.rippling.com/flexai/jobs/93ada67c-8527-427c-b2f6-4a5557b00674",
+      "location": "San Jose, CA",
+      "opened": "2026-04-02",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "new-grad title",
+      "level_basis": null,
+      "no_sponsorship": false
+    }
+  ],
+  "dropped": [],
+  "last_cycle_opened": "2026-04-02",
+  "last_cycle_basis": "tracker first seen 2026-04-02: Software Engineer - New Grad (San Jose, CA), same Rippling link",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://ats.rippling.com/flexai/jobs",
+  "jobs_spec": "rip:flexai",
+  "evidence": "2026-12-27 sweep of rip:flexai: read all 6. 1 possible software jobs, 1 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "flex.ai/careers 'View all roles' links go to ats.rippling.com/flexai/jobs",
+  "checked": "2026-12-27"
 }

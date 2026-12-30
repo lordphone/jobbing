@@ -1,16 +1,17 @@
 {
   "company": "UPS",
   "tier": 5,
+  "checked": "2026-12-27",
   "status": "not_yet",
-  "last_cycle_opened": "2025-11-25",
-  "last_cycle_basis": "tracker first seen 2025-11-25 (Software Development Engineer 1 - Salesforce, Parsippany NJ)",
-  "jobs_spec": "wd:hcmportal/wd5/Search",
-  "jobs_page": "https://hcmportal.wd5.myworkdayjobs.com/Search",
-  "evidence": "2026-11-20 Workday full board (1040) read: new-grad-titled roles are Aircraft Engineer and Corp IE Associate Engineering Supervisor (industrial); entry developers are India-only (TDC 1). No US entry SWE.",
-  "confidence": "high",
-  "checked": "2026-11-20",
-  "dropped": [],
   "postings": [],
+  "dropped": [],
+  "last_cycle_opened": "2025-11-25",
+  "last_cycle_basis": "tracker last cycle 2025-11-25",
   "excluded_reason": null,
-  "no_sponsorship": false
+  "no_sponsorship": false,
+  "jobs_page": "https://hcmportal.wd5.myworkdayjobs.com/Search",
+  "jobs_spec": "wd:hcmportal/wd5/Search",
+  "evidence": "2026-12-27 sweep of wd:hcmportal/wd5/Search: read all 1280. 33 possible software jobs, 0 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "wd:hcmportal/wd5/Search is the board its careers page uses"
 }

@@ -1,69 +1,49 @@
 {
   "company": "Chime",
   "tier": 3,
-  "checked": "2026-11-17",
+  "checked": "2026-12-23",
   "status": "open",
   "postings": [
     {
+      "title": "Software Engineer, Infrastructure",
+      "url": "https://boards.greenhouse.io/chime/jobs/8616359002?gh_jid=8616359002",
+      "location": "Chicago, IL, USA; New York, NY, USA; San Francisco, CA, USA",
+      "opened": "2026-07-10",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "\"More than 2 years of cloud and Infrastructure experience\"",
+      "no_sponsorship": false
+    },
+    {
       "title": "Software Engineer, Membership Experience",
-      "url": "https://boards.greenhouse.io/chime/jobs/8614188002?gh_jid=8614188002",
-      "location": "San Francisco, CA",
-      "opened": "2026-07-07",
-      "date_source": "greenhouse first_published",
+      "url": "https://boards.greenhouse.io/chime/jobs/8662237002?gh_jid=8662237002",
+      "location": "San Francisco, CA, USA",
+      "opened": "2026-12-22",
+      "date_source": "job board",
       "deadline": null,
       "grad_window": null,
       "live_verified": "api",
       "level": "unlabeled",
-      "level_basis": "requires '2+ years developing software in a production environment'; no lead/mentor duties; $133,000-$184,000",
-      "no_sponsorship": false
-    },
-    {
-      "title": "Software Engineer, Growth",
-      "url": "https://boards.greenhouse.io/chime/jobs/8782503002?gh_jid=8782503002",
-      "location": "San Francisco, CA",
-      "opened": "2026-09-03",
-      "date_source": "greenhouse first_published",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "unlabeled",
-      "level_basis": "requires '2+ years of experience building scalable software in production'; no lead duties; $133,000-$184,000",
-      "no_sponsorship": false
-    },
-    {
-      "title": "Software Engineer, Jade Foundation - AI Financial Partner",
-      "url": "https://boards.greenhouse.io/chime/jobs/8868948002?gh_jid=8868948002",
-      "location": "San Francisco, CA",
-      "opened": "2026-10-30",
-      "date_source": "greenhouse first_published",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "unlabeled",
-      "level_basis": "requires '2+ years developing software in a production environment at scale'; 'scoped features ... with feedback and support from your teammates'; $133,000-$184,000",
-      "no_sponsorship": false
-    },
-    {
-      "title": "Software Engineer, Jade Awareness - AI Financial Partner",
-      "url": "https://boards.greenhouse.io/chime/jobs/8922481002?gh_jid=8922481002",
-      "location": "San Francisco, CA",
-      "opened": "2026-10-30",
-      "date_source": "greenhouse first_published",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "unlabeled",
-      "level_basis": "requires '2+ years developing software in a production environment at scale'; same level and pay as the Membership posting; $133,000-$184,000",
+      "level_basis": "requires 2+ years at most: \"member and business impact To thrive in this role, you have 2+ years developing software in a production environment at \"",
       "no_sponsorship": false
     }
   ],
-  "dropped": [],
+  "dropped": [
+    {
+      "url": "https://boards.greenhouse.io/chime/jobs/8859182002?gh_jid=8859182002",
+      "reason": "gone: not on its board, or closed there, in the 2026-12-23 read"
+    }
+  ],
   "last_cycle_opened": "2025-08-05",
   "last_cycle_basis": "Tracker history: 'Software Engineer - New Grad' (SF; Chicago; LA) first seen 2025-08-05 via RippleMatch; 2024 cycle opened 2024-08-08.",
   "excluded_reason": null,
   "no_sponsorship": false,
   "jobs_page": "https://job-boards.greenhouse.io/chime",
   "jobs_spec": "gh:chime",
-  "evidence": "gh:chime full board (74) read and screened 2026-11-17: no new-grad titles. Four SF SWE postings ask 2+ yrs, scoped duties, no lead role, $133K-$184K; counted unlabeled, all still listed. Left out: Financial Platform 4+, Lending 3+, Trust & Safety 3+, Infrastructure over 2, AI/ML Engineer.",
-  "confidence": "medium"
+  "evidence": "2026-12-23 sweep of gh:chime: read all 74. 8 possible software jobs, 2 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "gh:chime is the board its careers page uses"
 }

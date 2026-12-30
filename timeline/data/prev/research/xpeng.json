@@ -1,17 +1,22 @@
 {
   "company": "XPENG",
   "tier": 5,
+  "checked": "2026-12-23",
   "status": "closed",
-  "dropped": [],
-  "last_cycle_opened": "2025-08-14",
-  "last_cycle_basis": "tracker first seen: Autonomous Driving Center Full-Time Position, Santa Clara CA, https://job-boards.greenhouse.io/xpengmotors/jobs/8091749002",
-  "jobs_page": "https://job-boards.greenhouse.io/xpengmotors",
-  "jobs_spec": "gh:xpengmotors",
-  "evidence": "Greenhouse full board (20) read 2026-11-12: no entry role (Senior/Staff ML, interns, managers). The three 2027 campus postings (8680015002, 8680040002, 8811971002) are not on the board and returned 404 earlier, so gone; closed.",
-  "confidence": "medium",
-  "checked": "2026-11-12",
   "postings": [],
+  "dropped": [
+    {
+      "url": "https://job-boards.greenhouse.io/xpengmotors/jobs/8962912002",
+      "reason": "gone: not on the Greenhouse board (API 404), page redirects to /xpengmotors?error=true"
+    }
+  ],
+  "last_cycle_opened": "2025-08-14",
+  "last_cycle_basis": "tracker first seen 2025-08-14: Autonomous Driving Center Full-Time Position, Santa Clara CA",
   "excluded_reason": null,
   "no_sponsorship": false,
-  "jobs_spec_basis": "unflagged; reread full Greenhouse board"
+  "jobs_page": "https://job-boards.greenhouse.io/xpengmotors",
+  "jobs_spec": "gh:xpengmotors",
+  "evidence": "2026-12-23 sweep of gh:xpengmotors: read all 13. 0 possible software jobs, 0 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "gh:xpengmotors is the board its careers page uses"
 }

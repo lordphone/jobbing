@@ -1,48 +1,44 @@
 {
  "company": "Koch Inc. (Koch Industries)",
  "tier": 5,
+ "checked": "2026-12-27",
  "status": "open",
  "postings": [
   {
-   "title": "Software Engineer (Flint Hills Resources, HIPE team)",
-   "url": "https://koch.avature.net/en_US/careers/JobDetail/United-States-Software-Engineer/195062",
-   "location": "Wichita, KS",
-   "opened": "on or before 2026-10-07",
-   "date_source": "tracker first seen",
+   "title": "Software Engineer",
+   "url": "https://koch.avature.net/en_US/careers/JobDetail/United-States-Software-Engineer/198089",
+   "location": "Fremont, CA",
+   "opened": "on or before 2026-12-22",
+   "date_source": "job board",
    "deadline": null,
    "grad_window": null,
-   "live_verified": "browser",
+   "live_verified": "api",
    "level": "unlabeled",
-   "level_basis": "Requires 2+ years professional software engineering; no senior duties; not eligible for visa sponsorship",
-   "no_sponsorship": true
+   "level_basis": "BS/MS with 'strong foundation in software engineering' and 'willingness to learn'; no years required; $120,000 - $130,000",
+   "no_sponsorship": false
   },
   {
    "title": "Software Engineer (AI Agents)",
    "url": "https://koch.avature.net/en_US/careers/JobDetail/197657",
    "location": "Fremont, CA",
    "opened": "on or before 2026-11-19",
-   "date_source": "tracker first seen",
+   "date_source": "job board",
    "deadline": null,
    "grad_window": null,
-   "live_verified": "browser",
+   "live_verified": "api",
    "level": "unlabeled",
    "level_basis": "Page says role is 'open to recent graduates and early-career professionals'; no years required; no senior duties",
    "no_sponsorship": false
   }
  ],
- "last_cycle_basis": "not found; tracker shows only data analyst roles (Aug 2026) and AI Solutions Engineer (2026-10-02)",
- "jobs_page": "https://koch.avature.net/en_US/careers/SearchJobs",
- "jobs_spec": null,
- "evidence": "Avature pages read via WebFetch 2026-11-20: 195062 (Wichita, 2+ yrs, no visa sponsorship) and new 197657 Software Engineer AI Agents (Fremont, open to recent grads) show Apply now. 193720 (Lisle) now 404. Search list only partly readable (999+ results); dates are tracker bounds.",
- "confidence": "medium",
- "dropped": [
-  {
-   "url": "https://koch.avature.net/en_US/careers/JobDetail/United-States-AI-Data-Analytics-Engineer/193720",
-   "reason": "gone: Avature page returns HTTP 404 (job not found) on both URL forms on 2026-11-20"
-  }
- ],
- "checked": "2026-11-20",
+ "dropped": [],
  "last_cycle_opened": null,
+ "last_cycle_basis": "not found; tracker shows only data analyst roles (Aug 2026) and AI Solutions Engineer (2026-10-02)",
  "excluded_reason": null,
- "no_sponsorship": false
+ "no_sponsorship": false,
+ "jobs_page": "https://koch.avature.net/en_US/careers/SearchJobs",
+ "jobs_spec": "avt:koch.avature.net/en_US/careers",
+ "jobs_spec_basis": "careers page is koch.avature.net; board via avt reader, postings read by HTTP",
+ "evidence": "Read 960 board postings (partial) and screened US software titles; both counted Molex Fremont postings still load with no years. Others are senior, non-US, non-software or show no junior sign.",
+ "confidence": "medium"
 }

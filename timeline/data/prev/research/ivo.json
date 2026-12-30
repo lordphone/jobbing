@@ -1,16 +1,31 @@
 {
   "company": "Ivo",
   "tier": 4,
-  "status": "no_program_found",
+  "status": "open",
   "last_cycle_opened": "2025-09-03",
   "last_cycle_basis": "tracker first seen 2025-09-03",
   "excluded_reason": null,
   "no_sponsorship": false,
   "jobs_page": "https://jobs.ashbyhq.com/ivo-inc",
   "jobs_spec": "ashby:ivo-inc",
-  "evidence": "Ashby full board (43) read 2026-11-12. SWE Fullstack/Backend (SF) state no years or entry word and have Senior and Staff variants, so left out. Infrastructure Engineer needs 2+ yrs with Senior/Staff variants. Legal Engineer needs legal years, Web Developer 5+.",
-  "confidence": "medium",
-  "checked": "2026-11-12",
-  "postings": [],
-  "dropped": []
+  "evidence": "2026-12-23 sweep of ashby:ivo-inc: read all 45. 4 possible software jobs, 1 counted.",
+  "confidence": "high",
+  "checked": "2026-12-23",
+  "postings": [
+    {
+      "title": "Infrastructure Engineer",
+      "url": "https://jobs.ashbyhq.com/ivo-inc/888ab541-e8a3-4acf-a468-59950641590c",
+      "location": "San Francisco, CA",
+      "opened": "2026-08-12",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "\"Years of experience: 2+\"",
+      "no_sponsorship": false
+    }
+  ],
+  "dropped": [],
+  "jobs_spec_basis": "saved board confirmed"
 }

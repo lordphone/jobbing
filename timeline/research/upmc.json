@@ -1,21 +1,17 @@
 {
  "company": "UPMC",
  "tier": 5,
- "checked": "2026-11-20",
+ "checked": "2026-12-27",
  "status": "closed",
  "postings": [],
- "dropped": [
-  {
-   "url": "https://careers.upmc.com/job/24140890/software-engineer-associate-remote/",
-   "reason": "gone: page still says the job is no longer available on 2026-11-20 and the id is absent from the full job list (2802 jobs)"
-  }
- ],
+ "dropped": [],
  "last_cycle_opened": null,
  "last_cycle_basis": "unknown; UPMC posting timeline says applications run early August to end of October; no dated tracker record",
  "excluded_reason": null,
  "no_sponsorship": false,
  "jobs_page": "https://careers.upmc.com/job-search-results/?keyword=software%20engineer",
  "jobs_spec": null,
- "evidence": "Paged UPMC's Google-jobs API (the careers site's own backend, all 2802 jobs) 2026-11-20: no software engineer or developer roles. Software Engineer - Associate (24140890, posted 2026-11-16) still gone. Interoperability Associate is business analysis; Data Engineer is Senior; only new-grad tracks are nursing and therapy.",
- "confidence": "medium"
+ "evidence": "Read all 2638 jobs from UPMC's career search API by title: only a Senior HRIS developer; no entry software role. Software Engineer - Associate 24140890 stays gone.",
+ "confidence": "medium",
+ "jobs_spec_basis": "careers.upmc.com is the own board; its m-cloud search API has no jobs.py spec"
 }

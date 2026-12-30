@@ -1,31 +1,17 @@
 {
   "company": "Caris Life Sciences",
   "tier": 5,
-  "checked": "2026-11-17",
-  "status": "open",
-  "postings": [
-    {
-      "title": "Software Engineer",
-      "url": "https://carislifesciences.wd12.myworkdayjobs.com/cls/job/Irving-TX---75039/Software-Engineer_JR105463",
-      "location": "Irving, TX",
-      "opened": "2026-08-24",
-      "date_source": "workday startDate",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "unlabeled",
-      "level_basis": "requires '2+ years of professional software engineering experience'; individual contributor, owning well-scoped work, no lead or mentoring duties",
-      "no_sponsorship": false
-    }
-  ],
-  "dropped": [],
+  "status": "closed",
   "last_cycle_opened": "2025-10-13",
   "last_cycle_basis": "Tracker: Associate Software Engineer - Clinical Systems (Irving, TX) first seen 2025-10-13",
-  "excluded_reason": null,
-  "no_sponsorship": false,
+  "dropped": [],
   "jobs_page": "https://carislifesciences.wd12.myworkdayjobs.com/cls",
   "jobs_spec": "wd:carislifesciences/wd12/cls",
-  "jobs_spec_basis": "board confirmed: Caris Workday cls site, saved board lists the company's jobs",
-  "evidence": "Workday cls searched 2026-11-17 via direct cxs API (jobs.py timed out): Software Engineer JR105463 (Irving, 2+ yrs, individual contributor) still live, canApply true, kept as unlabeled. Clinical Software JR105771 asks 3+ yrs, Identity Resolution and Data Integration need more, so left out.",
-  "confidence": "medium"
+  "evidence": "2026-12-23 sweep of wd:carislifesciences/wd12/cls: read all 162. 6 possible software jobs, 0 counted.",
+  "confidence": "high",
+  "postings": [],
+  "checked": "2026-12-23",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_spec_basis": "wd:carislifesciences/wd12/cls is the board its careers page uses"
 }

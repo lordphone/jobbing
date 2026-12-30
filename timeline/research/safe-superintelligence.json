@@ -1,17 +1,17 @@
 {
  "company": "Safe Superintelligence (SSI)",
  "tier": 1,
- "checked": "2026-11-20",
+ "checked": "2026-12-22",
  "status": "no_program_found",
  "postings": [],
  "dropped": [],
  "last_cycle_opened": null,
- "last_cycle_basis": null,
+ "last_cycle_basis": "none found",
  "excluded_reason": null,
  "no_sponsorship": false,
  "jobs_page": "https://jobs.ashbyhq.com/ssi",
  "jobs_spec": "ashby:ssi",
- "jobs_spec_basis": "saved board unflagged; confirmed via API",
- "evidence": "2026-11-20 Ashby posting API and hosted board GraphQL both return 0 jobs. Earlier unlisted Member of Technical Staff posting was a shell and is not counted. No entry-level SWE found.",
- "confidence": "high"
+ "evidence": "Ashby ssi board lists 0 jobs. ssi.inc links only to unlisted generic Member of Technical Staff posting (Palo Alto/Tel Aviv, no level or requirements), so not counted.",
+ "confidence": "medium",
+ "jobs_spec_basis": "ssi.inc Apply link goes to jobs.ashbyhq.com/ssi; board API lists 0 jobs, kept"
 }

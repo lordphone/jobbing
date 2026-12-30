@@ -1,16 +1,17 @@
 {
   "company": "SAP",
   "tier": 4,
+  "checked": "2026-12-27",
   "status": "not_yet",
+  "postings": [],
+  "dropped": [],
   "last_cycle_opened": "2024-09-13",
   "last_cycle_basis": "tracker first seen 2024-09-13 (two cycles ago); nothing found for last cycle",
-  "jobs_page": "https://careers.sap.com/search/?createNewAlert=false&q=&optionsFacetsDD_department=Software-Design+and+Development&optionsFacetsDD_country=US",
-  "jobs_spec": null,
-  "evidence": "Browser re-read 2026-11-20 of careers.sap.com US Software-Design-and-Development list (33): roles are Senior/Principal/Expert, NS2 clearance, Forward Deployed AI Engineer (not entry) and an iXp intern. No entry SWE.",
-  "confidence": "medium",
-  "checked": "2026-11-20",
-  "dropped": [],
-  "postings": [],
   "excluded_reason": null,
-  "no_sponsorship": false
+  "no_sponsorship": false,
+  "jobs_page": "https://careers.sap.com/search/?createNewAlert=false&q=&optionsFacetsDD_department=Software-Design+and+Development&optionsFacetsDD_country=US",
+  "jobs_spec": "sf:careers.sap.com",
+  "evidence": "2026-12-27 sweep of sf:careers.sap.com: read all 276. 19 possible software jobs, 0 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "careers site has no API; read in browser pane"
 }

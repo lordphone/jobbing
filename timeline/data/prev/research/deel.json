@@ -1,16 +1,17 @@
 {
  "company": "Deel",
  "tier": 4,
- "checked": "2026-11-17",
- "postings": [],
- "dropped": [],
- "last_cycle_opened": null,
- "last_cycle_basis": null,
- "excluded_reason": null,
- "no_sponsorship": false,
  "status": "no_program_found",
+ "postings": [],
+ "last_cycle_opened": null,
+ "last_cycle_basis": "none found",
  "jobs_page": "https://www.deel.com/careers/",
  "jobs_spec": null,
- "evidence": "2026-11-17 HTTP: careers page embeds its Ashby job data (Ashby API board is empty). Engineering roles are Europe, LATAM, APAC, India or senior; Backend Engineer NodeJS is Canada remote at about 60-92K, not Toronto or entry labeled; US FDE pays 150-210K, not entry. No entry-level US/Toronto/Vancouver SWE.",
- "confidence": "medium"
+ "evidence": "218 listings embedded in deel.com/careers filtered: no US software role. Canada-eligible backend roles want senior-capable experience (new Country Expansion req: solid prior Sr/Backend experience). No entry-level role.",
+ "confidence": "high",
+ "dropped": [],
+ "checked": "2026-12-23",
+ "excluded_reason": null,
+ "no_sponsorship": false,
+ "jobs_spec_basis": "deel.com/careers embeds all 221 listings, linking jobs.deel.com; no jobs.py spec"
 }

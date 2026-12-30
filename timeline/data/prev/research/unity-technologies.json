@@ -1,22 +1,17 @@
 {
- "company": "Unity Technologies",
- "tier": 4,
- "checked": "2026-11-17",
- "postings": [],
- "dropped": [
-  {
-   "url": "https://unitytech.wd1.myworkdayjobs.com/Unity/job/Bellevue-WA-USA/Software-Engineer--XR_JOBREQ-2616415",
-   "reason": "gone: Workday API returns permission denied (req taken down) and it is not in board search"
-  }
- ],
- "excluded_reason": null,
- "no_sponsorship": false,
- "status": "closed",
- "last_cycle_opened": "2026-06-16",
- "last_cycle_basis": "tracker: MLE New Grad (Next-Generation Recommendation) first seen 2026-06-16, now gone",
- "jobs_page": "https://unity.com/careers/positions",
- "jobs_spec": "wd:unitytech/wd1/Unity",
- "jobs_spec_basis": "saved board confirmed: full read returned Unity postings",
- "evidence": "2026-11-17: Workday (131 total) searched; Software Engineer, XR (Bellevue) now returns 403 permission denied from the Workday API (a live req returns data) and is absent from search, so taken down. Other US eng roles are Senior/Staff; entry roles are Vilnius or Montreal.",
- "confidence": "medium"
+  "checked": "2026-12-23",
+  "dropped": [],
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "last_cycle_opened": "2026-06-16",
+  "postings": [],
+  "company": "Unity Technologies",
+  "tier": 4,
+  "status": "closed",
+  "last_cycle_basis": "tracker: MLE New Grad (Next-Generation Recommendation) first seen 2026-06-16, now gone",
+  "jobs_page": "https://unity.com/careers/positions",
+  "jobs_spec": "wd:unitytech/wd1/Unity",
+  "jobs_spec_basis": "saved board confirmed via jobs.py board (111, full)",
+  "evidence": "2026-12-23 sweep of wd:unitytech/wd1/Unity: read all 106. 1 possible software jobs, 0 counted.",
+  "confidence": "high"
 }

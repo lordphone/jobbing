@@ -1,33 +1,33 @@
 {
   "company": "Morgan Stanley",
   "tier": 5,
-  "checked": "2026-11-20",
+  "checked": "2026-12-27",
   "status": "open",
   "postings": [
     {
       "title": "Associate, Software Engineer",
-      "url": "https://ms.wd5.myworkdayjobs.com/External/job/Alpharetta-Georgia-United-States-of-America/Associate--Software-Engineer_JR042814",
-      "location": "Alpharetta, GA",
+      "url": "https://ms.wd5.myworkdayjobs.com/External/job/Alpharetta-Georgia-United-States-of-America/Associate--Software-Engineer_JR037440",
+      "location": "Alpharetta, Georgia, United States of America",
       "opened": "2026-11-09",
-      "date_source": "workday postedOn",
+      "date_source": "job board",
       "deadline": null,
       "grad_window": null,
       "live_verified": "api",
-      "level": "new-grad title",
-      "level_basis": "Associate, Software Engineer title; posting asks 3 years in H-1B-style boilerplate, counted as last cycle's Associate Software Engineer",
+      "level": "unlabeled",
+      "level_basis": "requires 1+ years at most: \"uires one (1) year of experience in the position offered or one (1) year as a Consultant, Associate Consultant, or a rel\"",
       "no_sponsorship": false
     },
     {
-      "title": "Associate, Software Engineer",
-      "url": "https://ms.wd5.myworkdayjobs.com/External/job/Alpharetta-GA-3/Associate--Software-Engineer_JR024846-1",
-      "location": "Alpharetta, GA",
-      "opened": "2026-11-10",
-      "date_source": "workday startDate",
+      "title": "Forward Deployed Engineer",
+      "url": "https://ms.wd5.myworkdayjobs.com/External/job/New-York-New-York-United-States-of-America/Forward-Deployed-Engineer_PT-JR046769",
+      "location": "New York, New York, United States of America",
+      "opened": "2026-12-04",
+      "date_source": "job board",
       "deadline": null,
       "grad_window": null,
       "live_verified": "api",
-      "level": "new-grad title",
-      "level_basis": "Associate, Software Engineer title; posting asks 3 years in H-1B-style boilerplate, counted like JR042814",
+      "level": "unlabeled",
+      "level_basis": "\"2 - 5 years of experience in software engineering\"",
       "no_sponsorship": false
     }
   ],
@@ -38,6 +38,7 @@
   "no_sponsorship": false,
   "jobs_page": "https://ms.wd5.myworkdayjobs.com/External",
   "jobs_spec": "wd:ms/wd5/External",
-  "evidence": "Workday board (340, full) read 2026-11-20; both Alpharetta Associate, Software Engineer postings (JR042814 posted 11-09, JR024846-1 posted 11-10) still live (canApply via CXS); each asks 3 yrs in H-1B-style text, counted by Associate title as before. Other US SWE roles need 4+ yrs or are VP/Director.",
-  "confidence": "medium"
+  "jobs_spec_basis": "saved board confirmed; jobs.py board now lists the full 1010 postings",
+  "evidence": "2026-12-27 sweep of wd:ms/wd5/External: read all 983. 40 possible software jobs, 2 counted.",
+  "confidence": "high"
 }

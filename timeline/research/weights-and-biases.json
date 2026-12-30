@@ -1,17 +1,22 @@
 {
- "company": "Weights & Biases",
- "tier": 3,
- "checked": "2026-11-20",
- "status": "closed",
- "postings": [],
- "dropped": [],
- "last_cycle_opened": null,
- "last_cycle_basis": "none found; no tracker history",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://coreweave.com/careers/weights-biases",
- "jobs_spec": "gh:coreweave",
- "jobs_spec_basis": "gh:weights_and_biases 404s; W&B careers page links to CoreWeave listings and W&B roles appear on gh:coreweave",
- "evidence": "gh:coreweave full board (320) read 2026-11-20: W&B roles are Senior, Staff or Engineering Manager; no entry-level W&B SWE. Earlier W&B posting gh_jid 4696550006 (opened 2026-07-13) still absent from the board, so closed.",
- "confidence": "medium"
+  "company": "Weights & Biases",
+  "tier": 3,
+  "checked": "2026-12-27",
+  "status": "closed",
+  "postings": [],
+  "dropped": [
+    {
+      "url": "https://coreweave.com/careers/job?4718129006&board=coreweave&gh_jid=4718129006",
+      "reason": "gone: not among the 332 postings on its board"
+    }
+  ],
+  "last_cycle_opened": null,
+  "last_cycle_basis": "none found; no tracker history",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://coreweave.com/careers/weights-biases",
+  "jobs_spec": "gh:coreweave",
+  "evidence": "2026-12-27 sweep of gh:coreweave: read all 332. 0 possible software jobs, 0 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "W&B posts on CoreWeave board gh:coreweave; read in full 2026-12-05"
 }

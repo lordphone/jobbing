@@ -1,16 +1,31 @@
 {
- "company": "MongoDB",
- "tier": 3,
- "status": "not_yet",
- "last_cycle_opened": null,
- "last_cycle_basis": "none confirmed; history shows only 2024-06/07 NYC SWE postings (two cycles ago)",
- "jobs_page": "https://job-boards.greenhouse.io/mongodb",
- "jobs_spec": "gh:mongodb",
- "evidence": "2026-11-17 gh:mongodb full board (394) read. US SWE roles are Senior, Principal or Engineer 3; Software Engineer 8065483 is 'experienced' and requires US citizenship; only 2027 SWE roles are Software Engineering Interns. Toronto Associate Technical Services Engineer is support. No entry SWE live.",
- "confidence": "medium",
- "checked": "2026-11-17",
- "postings": [],
- "dropped": [],
- "excluded_reason": null,
- "no_sponsorship": false
+  "company": "MongoDB",
+  "tier": 3,
+  "checked": "2026-12-23",
+  "status": "open",
+  "postings": [
+    {
+      "title": "Software Engineer 2, Atlas Growth Partner Integrations",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=8383896",
+      "location": "New York City",
+      "opened": "2026-12-15",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "called \"associate-level Software Engineer\"",
+      "no_sponsorship": false
+    }
+  ],
+  "dropped": [],
+  "last_cycle_opened": null,
+  "last_cycle_basis": "history shows only 2024-06/07 NYC SWE postings (two cycles ago); none confirmed for 2025-26",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://job-boards.greenhouse.io/mongodb",
+  "jobs_spec": "gh:mongodb",
+  "evidence": "2026-12-23 sweep of gh:mongodb: read all 445. 4 possible software jobs, 1 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "gh:mongodb is the board its careers page uses"
 }

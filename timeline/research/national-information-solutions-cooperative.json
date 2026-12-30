@@ -1,48 +1,57 @@
 {
- "company": "National Information Solutions Cooperative (NISC)",
- "tier": 5,
- "checked": "2026-11-20",
- "status": "open",
- "postings": [
-  {
-   "title": "Software Developer - Service/Billing Software (Full Stack, Angular)",
-   "url": "https://job-boards.greenhouse.io/nisc/jobs/8300544",
-   "location": "Mandan, ND; Lake Saint Louis, MO; Cedar Rapids, IA",
-   "opened": "2026-10-19",
-   "date_source": "greenhouse first_published",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "unlabeled",
-   "level_basis": "\"Generally, requires 1+ years' experience in software development\"; no senior duties",
-   "no_sponsorship": false
-  },
-  {
-   "title": "Software Developer - SmartHub (Angular, Java)",
-   "url": "https://job-boards.greenhouse.io/nisc/jobs/8300603",
-   "location": "Mandan, ND; Lake Saint Louis, MO; Cedar Rapids, IA",
-   "opened": "2026-10-19",
-   "date_source": "greenhouse first_published",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "unlabeled",
-   "level_basis": "\"Generally, requires 1+ years' experience in software development\"; no senior duties",
-   "no_sponsorship": false
-  }
- ],
- "dropped": [
-  {
-   "url": "https://job-boards.greenhouse.io/nisc/jobs/8213668",
-   "reason": "gone: Greenhouse API 404 and page redirects to the job list; not on the board"
-  }
- ],
- "last_cycle_opened": "2026-01-15",
- "last_cycle_basis": "tracker first seen Software Developer - Provisioning 2026-01-15; no clear new-grad label",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://job-boards.greenhouse.io/nisc",
- "jobs_spec": "gh:nisc",
- "evidence": "Greenhouse full board (31) read 2026-11-20: two Software Developer postings live (Service/Billing, SmartHub), 1+ yrs, counted unlabeled. Financials posting now gone. Provisioning and ETL ask no years, left out.",
- "confidence": "medium"
+  "company": "National Information Solutions Cooperative (NISC)",
+  "tier": 5,
+  "status": "open",
+  "postings": [
+    {
+      "title": "Database Conversion (ETL) Programmer",
+      "url": "https://job-boards.greenhouse.io/nisc/jobs/8197988",
+      "location": "Any NISC Location",
+      "opened": "2026-09-11",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "\"Basic level knowledge\" of databases and ETL; simple duties",
+      "no_sponsorship": false
+    },
+    {
+      "title": "Software Developer - Service/Billing Software (Full Stack, Angular)",
+      "url": "https://job-boards.greenhouse.io/nisc/jobs/8300544",
+      "location": "Mandan, ND; Lake Saint Louis, MO; Cedar Rapids, IA",
+      "opened": "2026-10-19",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "requires 1+ years at most: \"Experience and Skills: Generally, requires 1+ years’ experience in software development Proficient with Angular, or othe\"",
+      "no_sponsorship": false
+    },
+    {
+      "title": "Software Developer - SmartHub (Angular, Java)",
+      "url": "https://job-boards.greenhouse.io/nisc/jobs/8300603",
+      "location": "Mandan, ND; Lake Saint Louis, MO; Cedar Rapids, IA",
+      "opened": "2026-10-19",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "Only preferred \"1+ years' experience in software development\"",
+      "no_sponsorship": false
+    }
+  ],
+  "last_cycle_opened": "2026-01-15",
+  "last_cycle_basis": "tracker first seen Software Developer - Provisioning 2026-01-15; no clear new-grad label",
+  "jobs_page": "https://job-boards.greenhouse.io/nisc",
+  "jobs_spec": "gh:nisc",
+  "jobs_spec_basis": "saved board unflagged; confirmed via API",
+  "evidence": "2026-12-27 sweep of gh:nisc: read all 27. 4 possible software jobs, 3 counted.",
+  "confidence": "high",
+  "checked": "2026-12-27",
+  "dropped": [],
+  "excluded_reason": null,
+  "no_sponsorship": false
 }

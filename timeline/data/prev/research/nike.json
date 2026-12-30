@@ -1,16 +1,31 @@
 {
- "company": "Nike",
- "tier": 5,
- "status": "not_yet",
- "postings": [],
- "dropped": [],
- "last_cycle_opened": "2025-09-17",
- "last_cycle_basis": "jobs.py history: Software Engineer I - Innovation first seen 2025-09-17 (Beaverton, OR); more SWE I reqs through 2025-12",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://nike.wd1.myworkdayjobs.com/nke",
- "jobs_spec": "wd:nike/wd1/nke",
- "evidence": "2026-11-17 Workday nke full board (694) read via API: no entry-level US SWE. Beaverton Software Engineer R-96465 and R-82625 require 5 years; SWE I/II roles are Vietnam/India; US software roles are Senior, Lead, Manager. Only graduate internships.",
- "confidence": "medium",
- "checked": "2026-11-17"
+  "company": "Nike",
+  "tier": 5,
+  "status": "open",
+  "postings": [
+    {
+      "title": "Software Engineer I",
+      "url": "https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/Software-Engineer-I_R-99041",
+      "location": "Beaverton, Oregon",
+      "opened": "2026-12-17",
+      "date_source": "job board",
+      "deadline": "2026-12-24",
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "new-grad title",
+      "level_basis": null,
+      "no_sponsorship": false
+    }
+  ],
+  "last_cycle_opened": "2025-09-17",
+  "last_cycle_basis": "jobs.py history: Software Engineer I - Innovation first seen 2025-09-17 (Beaverton, OR); more SWE I reqs through 2025-12",
+  "jobs_page": "https://nike.wd1.myworkdayjobs.com/nke",
+  "jobs_spec": "wd:nike/wd1/nke",
+  "jobs_spec_basis": "saved board confirmed via jobs.py board today",
+  "evidence": "2026-12-23 sweep of wd:nike/wd1/nke: read all 568. 3 possible software jobs, 1 counted.",
+  "confidence": "high",
+  "checked": "2026-12-23",
+  "dropped": [],
+  "excluded_reason": null,
+  "no_sponsorship": false
 }

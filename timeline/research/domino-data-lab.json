@@ -1,21 +1,17 @@
 {
   "company": "Domino Data Lab",
   "tier": 4,
-  "checked": "2026-11-16",
+  "checked": "2026-12-27",
   "status": "closed",
   "postings": [],
-  "dropped": [
-    {
-      "url": "https://app.careerpuck.com/job-board/domino-data-lab/job/7992556?gh_jid=7992556",
-      "reason": "gone: Greenhouse API 404 Job not found, not on board list, job page redirects to board with error"
-    }
-  ],
+  "dropped": [],
   "last_cycle_opened": "2025-10-03",
-  "last_cycle_basis": "Tracker first seen 'Software Engineer - New Grad - Campus Recruiting 2026' (SF) https://app.careerpuck.com/job-board/domino-data-lab/job/7275094",
+  "last_cycle_basis": "tracker first seen 2025-10-03",
   "excluded_reason": null,
   "no_sponsorship": false,
   "jobs_page": "https://job-boards.greenhouse.io/dominodatalab",
   "jobs_spec": "gh:dominodatalab",
-  "evidence": "2026-11-16 gh:dominodatalab full board (16) read: the SWE New Grad 2027 NYC posting (7992556) is gone, Greenhouse API 404 'Job not found' and not in board list. Remaining engineering roles are Staff, intern, or non-US; NYC FDE no longer listed.",
-  "confidence": "high"
+  "evidence": "2026-12-27 sweep of gh:dominodatalab: read all 12. 0 possible software jobs, 0 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "gh:dominodatalab is the board its careers page uses"
 }

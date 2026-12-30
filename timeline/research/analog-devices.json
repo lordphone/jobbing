@@ -1,39 +1,57 @@
 {
- "company": "Analog Devices",
- "tier": 5,
- "checked": "2026-11-20",
- "status": "open",
- "postings": [
-  {
-   "title": "Associate Engineer - SDK and Tools Development",
-   "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/Canada-Vancouver/Associate-Engineer---SDK-and-Tools-Development_R266973-1",
-   "location": "Vancouver, BC",
-   "opened": "2026-10-23",
-   "date_source": "workday postedOn",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "new-grad title",
-   "level_basis": "Workday Job Req Type: Graduate Job",
-   "no_sponsorship": false
-  }
- ],
- "dropped": [
-  {
-   "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Associate-Embedded-Software-Engineer_R266131",
-   "reason": "gone: jobs.py detail says CLOSED (Workday canApply=false / req taken down)"
-  },
-  {
-   "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Boston/Associate-Machine-Learning-Engineer_R266607-1",
-   "reason": "gone: jobs.py detail says CLOSED (Workday canApply=false / req taken down)"
-  }
- ],
- "last_cycle_opened": "2025-12-23",
- "last_cycle_basis": "tracker first-seen: Associate Machine Learning Operations Engineer - MLOps (Burlington, MA), 2025-12-23",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://analogdevices.wd1.myworkdayjobs.com/External",
- "jobs_spec": "wd:analogdevices/wd1/External",
- "evidence": "Workday cxs searches 2026-11-20: Vancouver Associate Engineer SDK and Tools (entry-level, live via API) remains. Wilmington Associate Embedded SW and Boston Associate ML now CLOSED. New Vancouver Engineer Embedded Software is beyond entry-level. US grad roles are non-software. Export-control boilerplate only.",
- "confidence": "high"
+  "company": "Analog Devices",
+  "tier": 5,
+  "status": "open",
+  "postings": [
+    {
+      "title": "Associate Engineer – SDK and Tools Development",
+      "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/Canada-Vancouver/Associate-Engineer---SDK-and-Tools-Development_R266973-1",
+      "location": "Canada, Vancouver",
+      "opened": "2026-10-23",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "new-grad title",
+      "level_basis": null,
+      "no_sponsorship": false
+    },
+    {
+      "title": "Engineer, Mechatronics Engineering",
+      "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/US-OR-Beaverton/Engineer--Mechatronics-Engineering_R269845",
+      "location": "US, OR, Beaverton",
+      "opened": "2026-12-04",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "'Master's degree ... and one (1) year of experience'; robotics software development",
+      "no_sponsorship": false
+    },
+    {
+      "title": "Engineer, Process Sustaining Engineering",
+      "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/US-OR-Beaverton/Engineer--Process-Sustaining-Engineering_R267381",
+      "location": "US, OR, Beaverton",
+      "opened": "2026-11-20",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "'2+ years of software development experience'",
+      "no_sponsorship": false
+    }
+  ],
+  "dropped": [],
+  "last_cycle_opened": "2025-12-23",
+  "last_cycle_basis": "tracker first-seen: Associate Machine Learning Operations Engineer - MLOps (Burlington, MA), 2025-12-23",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://analogdevices.wd1.myworkdayjobs.com/External",
+  "jobs_spec": "wd:analogdevices/wd1/External",
+  "jobs_spec_basis": "saved board kept; read 2026-12-05, matches careers page",
+  "evidence": "2026-12-27 sweep of wd:analogdevices/wd1/External: read all 730. 42 possible software jobs, 3 counted.",
+  "confidence": "high",
+  "checked": "2026-12-27"
 }

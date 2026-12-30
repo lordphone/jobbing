@@ -1,17 +1,17 @@
 {
   "company": "EVgo",
   "tier": 5,
-  "checked": "2026-11-17",
-  "status": "not_yet",
+  "checked": "2026-12-23",
+  "status": "no_program_found",
   "postings": [],
   "dropped": [],
-  "last_cycle_opened": "2025-10-17",
-  "last_cycle_basis": "tracker first seen 2025-10-17",
+  "last_cycle_opened": null,
+  "last_cycle_basis": "tracker last cycle 2025-10-17 only; no dated posting found",
   "excluded_reason": null,
   "no_sponsorship": false,
-  "jobs_page": "https://www.evgo.com/company/careers/",
-  "jobs_spec": null,
-  "evidence": "Careers page links to Rippling board ats.rippling.com/evgo-careers, fetched 2026-11-17: 10 postings, all energy/grid, accounting, marketing or electrical hardware roles. No software engineer posting; last cycle opened 2025-10-17 per trackers.",
-  "confidence": "medium",
-  "jobs_spec_basis": "Careers page links to Rippling board ats.rippling.com/evgo-careers"
+  "jobs_page": "https://ats.rippling.com/evgo-careers/jobs",
+  "jobs_spec": "rip:evgo-careers",
+  "jobs_spec_basis": "careers page links to ats.rippling.com/evgo-careers; no API",
+  "evidence": "2026-12-23 sweep of rip:evgo-careers: read all 5. 0 possible software jobs, 0 counted.",
+  "confidence": "high"
 }

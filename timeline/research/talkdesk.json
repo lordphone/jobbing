@@ -1,16 +1,31 @@
 {
   "company": "Talkdesk",
   "tier": 5,
-  "checked": "2026-11-20",
-  "status": "no_program_found",
-  "postings": [],
+  "checked": "2026-12-27",
+  "status": "open",
+  "postings": [
+    {
+      "title": "Applied AI Engineer",
+      "url": "https://job-boards.greenhouse.io/talkdesk2/jobs/8400416",
+      "location": "Remote - United States",
+      "opened": "2026-12-01",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "requires 1+ years at most: \"What you bring 1–5 years of software or solutions engineering experience.\"",
+      "no_sponsorship": false
+    }
+  ],
   "dropped": [],
   "last_cycle_opened": "2026-02-18",
-  "last_cycle_basis": "tracker last cycle date 2026-02-18 (outside the Jul-Jan window; no title or board evidence of a new-grad track)",
+  "last_cycle_basis": "tracker first seen 2026-02-18 (tracker listing, unverified on company site)",
   "excluded_reason": null,
   "no_sponsorship": false,
   "jobs_page": "https://job-boards.greenhouse.io/talkdesk2",
   "jobs_spec": "gh:talkdesk2",
-  "evidence": "2026-11-20 gh:talkdesk2 full board (37) read: engineering roles are Senior or outside the US; Forward Deployed AI Engineer (Bellevue) asks 5-7 yrs; Associate Solutions Engineer is pre-sales. No entry SWE.",
-  "confidence": "high"
+  "evidence": "2026-12-27 sweep of gh:talkdesk2: read all 43. 3 possible software jobs, 1 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "saved board confirmed; full Greenhouse listing"
 }

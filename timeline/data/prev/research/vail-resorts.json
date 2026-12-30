@@ -1,7 +1,7 @@
 {
   "company": "Vail Resorts",
   "tier": 5,
-  "checked": "2026-11-17",
+  "checked": "2026-12-23",
   "status": "no_program_found",
   "postings": [],
   "dropped": [],
@@ -10,7 +10,8 @@
   "excluded_reason": null,
   "no_sponsorship": false,
   "jobs_page": "https://jobs.vailresortscareers.com/search/",
-  "jobs_spec": null,
-  "evidence": "jobs.vailresortscareers.com searches (software, developer, engineer, new grad, graduate, data) read 2026-11-17: tech roles are Senior Full-Stack Lead Developer, FinOps analyst, IT support and PC technicians. No entry-level SWE or new-grad program.",
-  "confidence": "medium"
+  "jobs_spec": "sf:jobs.vailresortscareers.com",
+  "evidence": "2026-12-23 sweep of sf:jobs.vailresortscareers.com: read all 933. 1 possible software jobs, 0 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "careers site is server-rendered; read over HTTP, no API spec"
 }

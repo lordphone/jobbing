@@ -1,19 +1,20 @@
 {
  "company": "Eightfold AI",
  "tier": 4,
- "checked": "2026-11-17",
+ "checked": "2026-12-23",
+ "status": "open",
  "postings": [
   {
    "title": "Software Engineer - AI Agentic Product Dev Team (US)",
    "url": "https://app.eightfold.ai/careers/job/68763148348",
    "location": "Santa Clara, CA",
    "opened": "2026-08-04",
-   "date_source": "page text",
+   "date_source": "eightfold pcsx API postedTs",
    "deadline": null,
    "grad_window": null,
    "live_verified": "api",
    "level": "unlabeled",
-   "level_basis": "Looking for '1-2 years of professional software engineering experience'; $120,750-$161,000; no senior duties",
+   "level_basis": "Looking for '1-2 years of professional software engineering experience'; $120,750-$161,000; no senior duties (read 2026-12-07)",
    "no_sponsorship": false
   },
   {
@@ -26,7 +27,7 @@
    "grad_window": null,
    "live_verified": "api",
    "level": "unlabeled",
-   "level_basis": "Looking for '1-2 years of professional software engineering experience'; $120,750-$161,000; no senior duties",
+   "level_basis": "Looking for '1-2 years of professional software engineering experience'; $120,750-$161,000; no senior duties (read 2026-12-07)",
    "no_sponsorship": false
   }
  ],
@@ -37,8 +38,7 @@
  "no_sponsorship": false,
  "jobs_page": "https://app.eightfold.ai/careers/search",
  "jobs_spec": "eightfold:app.eightfold.ai/eightfold.ai",
- "status": "open",
- "jobs_spec_basis": "eightfold API lists 23 US jobs; job pages read in browser",
- "evidence": "Eightfold API list (20 US) and both job records read 2026-11-17; both Santa Clara SWE AI Agentic postings listed, 1-2 yrs professional experience, no senior duties. ML Engineer (Apr) asks min 1-3+ yrs ML and Master's/PhD, left out. Others senior or non-engineering.",
- "confidence": "high"
+ "jobs_spec_basis": "saved board unflagged; API listing works today",
+ "evidence": "Read the 13-job board and postings; both AI Agentic SWE roles ask 1-2 years. Data Platform SWE and ML Engineer lead or architect systems, so left out.",
+ "confidence": "medium"
 }

@@ -1,0 +1,54 @@
+% Apple — Software Development Engineer - iOS for Keyboard — Role Number 200701727
+\documentclass[11pt, letterpaper]{article}
+\input{../../shared/preamble}
+
+\begin{document}
+
+\header{Mountain View, CA}
+
+\section{Education}
+\edu{Carnegie Mellon University}{M.S.\ in Software Engineering \ $|$ \ GPA: 4.0 / 4.0}{Expected May 2027}{}
+Selected Coursework: Software Refactoring, Foundations of Software Engineering, Distributed Systems\\[1pt]
+\edu{University of Wisconsin--Madison}{B.S.\ in Computer Science \& B.S.\ in Computer Engineering \ $|$ \ GPA: 3.72 / 4.0}{May 2024}{}
+Selected Coursework: Mobile Computing Laboratory, Operating Systems, Algorithms, Software Engineering
+
+\section{Work Experience}
+\role{NewsBreak}{iOS Engineer Intern}{May -- August 2026}{Mountain View, CA}
+\begin{itemize}
+  \item Shipped \href{https://apps.apple.com/app/id6762649287}{SportsBreak}, a SwiftUI app with 233 views, to the App Store about 20 days into the internship as the primary iOS engineer; it grew to $\sim$6{,}000 installs and 1{,}119 peak daily active users.
+  \item Traced an App Store rejection to a cold-launch lifecycle bug: SwiftUI's \texttt{onChange} does not fire for its initial value, so the tracking-permission prompt was skipped; moved the request to \texttt{didBecomeActive}.
+  \item Built Live Activities and a widget extension on one scoreboard module compiled into both targets, and fixed remotely started activities, which iOS silently dropped when the push had no alert.
+  \item Designed server-driven UI over 27 widget types, so new catalog screens ship without an App Store release; the app drops a type it does not recognize instead of failing the whole page.
+  \item Root-caused missing ad adapters to the linker stripping classes only looked up by name at runtime, and verified the fix in the binary's symbols; on \href{https://apps.apple.com/app/id6758861738}{DramaBreak}, traced a black screen after ads to AVPlayer contention.
+  \item Wrote 34 contract-first API specs and the FastAPI and MongoDB backend behind the app, from its first commit to 89 REST endpoints, with $\sim$1{,}450 offline tests gating every merge.
+\end{itemize}
+
+\role{Haddee Education}{Engineering Lead}{June -- September 2025}{San Diego, CA}
+\begin{itemize}
+  \item Led an 8-intern team through Agile sprints to ship a React, Next.js, FastAPI, and Supabase MVP on GCP App Engine; designed its database schemas and REST APIs.
+  \item Broke down user stories, led PR reviews, and mentored interns on Git workflows, testing protocols, and scalable code practices.
+\end{itemize}
+
+\role{ZenAI --- MiraclePlus (Formerly YC China) F23}{Full Stack Developer}{September -- December 2023}{Beijing, China}
+\begin{itemize}
+  \item Developed a VC-backed startup's LLM mock-interview web app from 0$\to$1 as the sole engineer in React, Next.js, Supabase, and PostgreSQL; owned authentication, session state, and database interactions.
+  \item Iterated the UI and AI scoring from user-testing sessions, and demoed the product until three 200--500-person companies signed contracts.
+\end{itemize}
+
+\section{Projects \& Research}
+\begin{itemize}
+  \item \textbf{Operating systems coursework:} Wrote a multithreaded quicksort in C with pthreads, mutexes, and condition variables, and contributed xv6 system-call entry points and an argument-checked clone wrapper.
+  \item \textbf{Wisconsin Autonomous:} Integrated wheel-speed encoders on the competition rover using voltage-to-frequency converters and streamed real-time data to the onboard NVIDIA Jetson.
+  \item \textbf{\href{https://github.com/lordphone/jobbing}{jobbing}:} Automated my job search with Claude Code skills and Python scripts: Sonnet sub-agents track new-grad hiring at $\sim$1{,}900 companies, and a validator sends failed research back for a rerun.
+  \item \textbf{Control \& Learning Group} (CMU, Feb -- June 2026): Developed an adaptive safety certificate for stochastic systems with PhD researchers that outperformed Adaptive MPC in vehicle simulations, including on ice.
+\end{itemize}
+
+\section{Skills}
+\begin{tabularx}{\textwidth}{@{}l @{\hspace{7pt}} >{\raggedright\arraybackslash}X@{}}
+  \textbf{Languages} & Swift, C, Python, Java, TypeScript, JavaScript, Go, SQL, Bash \\[1pt]
+  \textbf{iOS} & SwiftUI, ActivityKit, WidgetKit, APNs, Xcode, Swift Package Manager, App Store Connect, Firebase, Amplitude, Server-Driven UI \\[1pt]
+  \textbf{Backend \& Tools} & FastAPI, REST APIs, MongoDB, PostgreSQL, pytest, Git, GitHub Actions, Jenkins, Docker, Kubernetes (EKS), Claude Code \\[1pt]
+  \textbf{Certifications} & AWS Certified Solutions Architect -- Associate, AWS Certified Cloud Practitioner \\
+\end{tabularx}
+
+\end{document}

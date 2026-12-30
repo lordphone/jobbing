@@ -1,17 +1,31 @@
 {
- "company": "Imprint",
- "tier": 4,
- "checked": "2026-11-20",
- "status": "no_program_found",
- "postings": [],
- "dropped": [],
- "last_cycle_opened": null,
- "last_cycle_basis": "tracker history: one Software Engineer SF/NYC posting first seen 2026-05-05, level unclear, now closed",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://jobs.ashbyhq.com/imprint",
- "jobs_spec": "ashby:imprint",
- "jobs_spec_basis": "saved board unflagged; confirmed via API",
- "evidence": "ashby:imprint full board (18) read 2026-11-20: no software engineer IC role at all (only engineering managers, solutions lead, and non-engineering). Earlier Backend role (2-5 yrs, not entry-level) is gone. No entry-level SWE.",
- "confidence": "medium"
+  "checked": "2026-12-27",
+  "postings": [
+    {
+      "title": "Software BE Engineer - Payments & Messaging",
+      "url": "https://jobs.ashbyhq.com/imprint/59515de7-3866-4b25-a17a-145f967b7a3f",
+      "location": "New York City",
+      "opened": "2026-12-04",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "\"2–5 years of experience building production backend systems\"",
+      "no_sponsorship": false
+    }
+  ],
+  "dropped": [],
+  "last_cycle_opened": null,
+  "last_cycle_basis": "tracker history: one Software Engineer SF/NYC posting first seen 2026-05-05, level unclear, now closed",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "company": "Imprint",
+  "tier": 4,
+  "jobs_page": "https://jobs.ashbyhq.com/imprint",
+  "jobs_spec": "ashby:imprint",
+  "status": "open",
+  "confidence": "high",
+  "evidence": "2026-12-27 sweep of ashby:imprint: read all 25. 2 possible software jobs, 1 counted.",
+  "jobs_spec_basis": "ashby:imprint is the board its careers page uses"
 }

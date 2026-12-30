@@ -1,9 +1,23 @@
 {
   "company": "Cars.com (Cars Commerce)",
   "tier": 5,
-  "checked": "2026-11-20",
-  "status": "no_program_found",
-  "postings": [],
+  "checked": "2026-12-27",
+  "status": "open",
+  "postings": [
+    {
+      "title": "Solutions Engineer",
+      "url": "https://cars.wd12.myworkdayjobs.com/cars/job/Remote---Illinois/Solutions-Engineer_JR11422",
+      "location": "Remote - Illinois",
+      "opened": "2026-12-09",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "\"One (1) year of customer service\"; \"first-level\" software product support",
+      "no_sponsorship": true
+    }
+  ],
   "dropped": [],
   "last_cycle_opened": "2025-11-25",
   "last_cycle_basis": "tracker first seen Software Engineer - Frontend, Remote US 2025-11-25",
@@ -11,6 +25,7 @@
   "no_sponsorship": false,
   "jobs_page": "https://cars.wd12.myworkdayjobs.com/cars",
   "jobs_spec": "wd:cars/wd12/cars",
-  "evidence": "Workday full board (26) read 2026-11-20: engineering roles are only Principal Security Engineer and Lead Software Quality Test Engineer; rest is sales, finance, product. No entry SWE now; tracker saw Software Engineer - Frontend (remote US) 2025-11-25.",
-  "confidence": "high"
+  "evidence": "2026-12-27 sweep of wd:cars/wd12/cars: read all 23. 1 possible software jobs, 1 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "wd:cars/wd12/cars is the board its careers page uses"
 }

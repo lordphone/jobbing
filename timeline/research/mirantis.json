@@ -1,36 +1,31 @@
 {
   "company": "Mirantis",
   "tier": 5,
-  "checked": "2026-11-20",
+  "checked": "2026-12-27",
   "status": "open",
   "postings": [
     {
       "title": "Software Engineer, Backend (Go)",
       "url": "https://jobs.smartrecruiters.com/Mirantis/744000162186029",
-      "location": "Raleigh, NC; Remote (US)",
+      "location": "Raleigh, NC, us; Remote",
       "opened": "2026-11-17",
-      "date_source": "smartrecruiters releasedDate",
+      "date_source": "job board",
       "deadline": null,
       "grad_window": null,
       "live_verified": "api",
-      "level": "new-grad title",
-      "level_basis": "posting: \"We are looking for a new graduate software engineer\"; no years required",
+      "level": "unlabeled",
+      "level_basis": "\"looking for a new graduate software engineer\"",
       "no_sponsorship": false
     }
   ],
-  "dropped": [
-    {
-      "url": "https://jobs.smartrecruiters.com/Mirantis/744000160982204",
-      "reason": "gone: SmartRecruiters active=false, not on board list 2026-11-20"
-    }
-  ],
+  "dropped": [],
   "last_cycle_opened": null,
   "last_cycle_basis": "tracker history shows only a Raleigh Software Engineer (non-new-grad) 2026-09-11, now closed",
   "excluded_reason": null,
   "no_sponsorship": false,
   "jobs_page": "https://careers.mirantis.com",
   "jobs_spec": "sr:Mirantis",
-  "evidence": "sr:Mirantis board (109, full) read 2026-11-20: Software Engineer, Backend (Go) Raleigh (744000162186029, released 2026-11-17) is active on the board and says it seeks a new graduate; earlier run called it closed. Old SDE remote req 744000160982204 is CLOSED. Other US engineering roles ask 3-7+ yrs.",
-  "confidence": "high",
-  "jobs_spec_basis": "sr:Mirantis lists the tracker lead; jobs.smartrecruiters.com/Mirantis is the company board"
+  "jobs_spec_basis": "sr:Mirantis lists the tracker lead; jobs.smartrecruiters.com/Mirantis is the company board",
+  "evidence": "2026-12-27 sweep of sr:Mirantis: read all 93. 16 possible software jobs, 1 counted.",
+  "confidence": "high"
 }

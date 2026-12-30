@@ -1,7 +1,7 @@
 {
   "company": "Stack Overflow",
   "tier": 4,
-  "checked": "2026-11-20",
+  "checked": "2026-12-22",
   "status": "no_program_found",
   "postings": [],
   "dropped": [],
@@ -11,6 +11,7 @@
   "no_sponsorship": false,
   "jobs_page": "https://stackoverflow.co/company/careers/",
   "jobs_spec": "gh:stackexchange",
-  "evidence": "gh:stackexchange board lists 0 postings (full) on 2026-11-20; no new-grad track found.",
-  "confidence": "medium"
+  "evidence": "gh:stackexchange lists 0 postings and stackoverflow.co/company/careers HTML shows \"No jobs found\". No entry SWE or new-grad track found.",
+  "confidence": "medium",
+  "jobs_spec_basis": "careers page 'Current openings' says 'No jobs found' (WebFetch) and gh:stackexchange lists 0; board stays saved, no other board linked"
 }

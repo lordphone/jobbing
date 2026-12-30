@@ -1,4 +1,5 @@
 """Hand work to agents and check what comes back. An answer is refused unless it is complete and its quotes are real."""
+import collections
 import datetime as dt
 import json
 import os
@@ -41,38 +42,52 @@ def in_flight(store):
 
 
 def rank(store, job):
-    return (not places.areas(store, job['loc']), job['tier'], [-ord(c) for c in (job['posted'] or job['first_seen'])[-10:]], job['key'])
+    return (not places.areas(store, job['loc']), [-ord(c) for c in (job['posted'] or job['first_seen'])[-10:]], job['key'])
 
 
-def in_window(prefs):
-    """The part of a query that keeps postings agents read: recent ones, when the settings name a first day."""
-    return f'AND {collect.RECENT}' if prefs and prefs['since'] else ''
+def open_jobs(store, where, prefs=None):
+    """Open jobs that match. With prefs, only the recent ones agents read, when the settings name a first day."""
+    recent = f'AND {collect.RECENT}' if prefs and prefs['since'] else ''
+    return store.db.execute(f'SELECT * FROM jobs j WHERE closed IS NULL AND {where} {recent}', collect.window(prefs) if recent else {}).fetchall()
 
 
 def waiting(store, catch_up=False, prefs=None):
     """Open jobs with a description no reader has seen. catch_up adds those only the old search judged. With prefs, only recent
     ones in his areas or whose place nobody knows yet."""
-    rows = store.db.execute(f'''SELECT * FROM jobs j WHERE closed IS NULL AND title_ok = 1 AND desc_hash IS NOT NULL
-        {'' if catch_up else 'AND old_verdict IS NULL'} {in_window(prefs)}
-        AND NOT EXISTS (SELECT 1 FROM facts f WHERE f.job_key = j.key AND f.role = 'main' AND f.sig = j.sig)''', collect.window(prefs) if prefs else {}).fetchall()
+    rows = open_jobs(store, f'''title_ok = 1 AND desc_hash IS NOT NULL {'' if catch_up else 'AND old_verdict IS NULL'}
+        AND NOT EXISTS (SELECT 1 FROM facts f WHERE f.job_key = j.key AND f.role = 'main' AND f.sig = j.sig)''', prefs)
     ok = places.worth_reading if prefs else places.in_range
     return sorted((r for r in rows if ok(store, r['loc'])), key=lambda r: rank(store, r))
 
 
 def waiting_titles(store, prefs=None):
     out, ok = {}, places.worth_reading if prefs else places.in_range
-    rows = store.db.execute(f'SELECT * FROM jobs WHERE closed IS NULL AND title_ok IS NULL {in_window(prefs)}', collect.window(prefs) if prefs else {}).fetchall()
+    rows = open_jobs(store, 'title_ok IS NULL', prefs)
     for r in sorted(rows, key=lambda r: rank(store, r)):
         if ok(store, r['loc']):
             out.setdefault(titles.clean(r['title']), r)
+    if prefs and prefs['judging'] == 'fit':  # and those keywords would turn down: an agent sorts every title
+        said, fits = {r['title'] for r in store.all('SELECT title FROM titles')}, {}
+        for r in collect.set_aside(store, prefs):
+            t, loc = titles.clean(r['title']), r['loc']
+            if t in said or t in out:
+                continue
+            if loc not in fits:  # "3 Locations" may include one of his
+                fits[loc] = ok(store, loc) or places.known(store, loc) is None and sources.old.place(loc) == 'maybe'
+            if fits[loc] and titles.parked(r['title'], r['label']):
+                out[t] = r
     return out
 
 
 def waiting_places(store, prefs):
-    """Location texts no agent has sorted, listed jobs first: of listed jobs, of recent jobs, and of recent ones dropped as abroad."""
+    """Location texts no agent has sorted, listed jobs first: of listed jobs, of the other jobs, and of postings set aside."""
     rows = store.all("SELECT j.loc FROM jobs j JOIN decisions d ON d.job_key = j.key WHERE j.closed IS NULL AND d.verdict IN ('yes', 'stretch')")
-    rows += store.db.execute(f'SELECT loc FROM jobs WHERE closed IS NULL AND COALESCE(title_ok, 1) = 1 {in_window(prefs)}', collect.window(prefs)).fetchall()
-    rows += collect.dropped_lately(store, prefs)
+    rows += open_jobs(store, 'COALESCE(title_ok, 1) = 1', prefs)
+    if prefs['judging'] == 'fit':  # every place, except those only of titles an agent said no to
+        no = {r['title'] for r in store.all('SELECT title FROM titles WHERE ok = 0')}
+        rows += [r for r in collect.set_aside(store, prefs) if titles.clean(r['title']) not in no]
+    else:
+        rows += collect.dropped_lately(store, prefs)
     return [t for t in dict.fromkeys(places.clean(r['loc']) for r in rows) if t and places.known(store, t) is None]
 
 
@@ -237,7 +252,9 @@ def accept_place(store, loc, a, reader):
 
 def import_batches(store, reader):
     """Store every answer that passes, for each batch that has an output file. What fails goes back in the queue."""
-    left = []
+    left, unsorted = [], collections.defaultdict(list)
+    for r in store.all('SELECT key, title FROM jobs WHERE title_ok IS NULL'):
+        unsorted[titles.clean(r['title'])].append(r['key'])
     for b in store.all('SELECT * FROM batches WHERE done IS NULL ORDER BY id'):
         got = load_answers(os.path.join(folder('out'), f'{b["id"]}.json'))
         if got is None:
@@ -252,7 +269,7 @@ def import_batches(store, reader):
                 elif b['kind'] == 'places':
                     result = accept_place(store, item['keys'][0], a, reader)
                 elif b['kind'] == 'titles':
-                    result = accept_title(store, item['keys'][0], a, reader)
+                    result = accept_title(store, item['keys'][0], a, reader, unsorted)
                 else:
                     result = accept_job(store, item, a, reader, 'second' if b['kind'] == 'second' else 'main')
                 tally[result] += 1
@@ -264,16 +281,15 @@ def import_batches(store, reader):
     return left
 
 
-def accept_title(store, title, a, reader):
+def accept_title(store, title, a, reader, unsorted):
     if not isinstance(a.get('ok'), bool):
         store.event('answer.refused', f'title:{title}', why='ok is not true or false', reader=reader)
         return 'refused'
     why = str(a.get('why') or 'sorted by an agent')[:100]
     store.do('INSERT OR REPLACE INTO titles (title, ok, why, reader, at) VALUES (?, ?, ?, ?, ?)', title, a['ok'], why, reader, now())
-    for r in store.all('SELECT key, title FROM jobs WHERE title_ok IS NULL'):
-        if titles.clean(r['title']) == title:
-            store.do('UPDATE jobs SET title_ok = ? WHERE key = ?', a['ok'], r['key'])
-            store.event('title.sorted', r['key'], ok=a['ok'], why=why, reader=reader)
+    for k in unsorted.get(title, ()):
+        store.do('UPDATE jobs SET title_ok = ? WHERE key = ?', a['ok'], k)
+        store.event('title.sorted', k, ok=a['ok'], why=why, reader=reader)
     return 'accepted'
 
 

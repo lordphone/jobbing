@@ -1,30 +1,57 @@
 {
- "company": "OneStream",
- "tier": 5,
- "checked": "2026-11-20",
- "status": "open",
- "postings": [
-  {
-   "title": "AI Engineer",
-   "url": "https://job-boards.greenhouse.io/onestream/jobs/4424953009",
-   "location": "Birmingham (state not listed); Chicago, IL; Fort Lauderdale, FL; New York, NY",
-   "opened": "2026-10-01",
-   "date_source": "greenhouse first_published",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "unlabeled",
-   "level_basis": "Required: 1-3 years ML solutions or similar experience, bachelor degree; no mentoring or team-lead duties; pay tops $148,000",
-   "no_sponsorship": true
-  }
- ],
- "dropped": [],
- "last_cycle_opened": null,
- "last_cycle_basis": "No tracker history found; unknown.",
- "excluded_reason": null,
- "no_sponsorship": true,
- "jobs_page": "https://job-boards.greenhouse.io/onestream",
- "jobs_spec": "gh:onestream",
- "evidence": "Greenhouse full board (61) read 2026-11-20. AI Engineer (1-3 yrs, $114-148K, Birmingham/Chicago/Fort Lauderdale/NYC, first published 2026-10-01) still live via API, kept as earlier counted. AI Demo Engineer and eLearning Developer not SWE. No sponsorship.",
- "confidence": "medium"
+  "checked": "2026-12-27",
+  "postings": [
+    {
+      "title": "AI Engineer",
+      "url": "https://job-boards.greenhouse.io/onestream/jobs/4424953009",
+      "location": "Birmingham; Chicago; Fort Lauderdale; New York",
+      "opened": "2026-10-01",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "requires 1+ years at most: \"1-3 years of strong programming experience with one of the following: Python, C++, C, C#,\"",
+      "no_sponsorship": true
+    },
+    {
+      "title": "SysOps Engineer",
+      "url": "https://job-boards.greenhouse.io/onestream/jobs/4552447009",
+      "location": "United States",
+      "opened": "2026-12-18",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "Infrastructure/cloud operations; '1-5 years cloud operations and infrastructure engineering experience'",
+      "no_sponsorship": true
+    },
+    {
+      "title": "SysOps Engineer",
+      "url": "https://job-boards.greenhouse.io/onestream/jobs/4552449009",
+      "location": "United States",
+      "opened": "2026-12-21",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "Infrastructure/cloud operations; '1-5 years cloud operations and infrastructure engineering experience'",
+      "no_sponsorship": true
+    }
+  ],
+  "dropped": [],
+  "last_cycle_opened": null,
+  "last_cycle_basis": "No tracker history found; unknown.",
+  "excluded_reason": null,
+  "no_sponsorship": true,
+  "company": "OneStream",
+  "tier": 5,
+  "status": "open",
+  "jobs_page": "https://job-boards.greenhouse.io/onestream",
+  "jobs_spec": "gh:onestream",
+  "evidence": "2026-12-27 sweep of gh:onestream: read all 55. 4 possible software jobs, 3 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "gh:onestream is the board its careers page uses"
 }

@@ -1,16 +1,31 @@
 {
-  "company": "Schneider Electric",
-  "tier": 5,
-  "status": "no_program_found",
-  "jobs_page": "https://careers.se.com/united-states",
-  "jobs_spec": null,
-  "evidence": "se.jibeapply.com/api/jobs read for US and Canada (908 jobs, all pages) 2026-11-20: US software roles are Senior/Principal SWE, Software Test Engineer (lead), and building-controls Engineer II, Software (Austin, 2-4 yrs) / Application Engineer I Digital Systems Design (control systems), not SWE. Energy Tech Accelerator Graduate Program is a business rotation. No entry-level SWE.",
-  "confidence": "medium",
-  "checked": "2026-11-20",
-  "postings": [],
-  "dropped": [],
-  "last_cycle_opened": null,
-  "last_cycle_basis": "none found",
-  "excluded_reason": null,
-  "no_sponsorship": false
+ "company": "Schneider Electric",
+ "tier": 5,
+ "checked": "2026-12-27",
+ "status": "unknown",
+ "postings": [
+  {
+   "title": "Engineer I, Software",
+   "url": "https://se.jibeapply.com/jobs/141336?icims=1&lang=en-us",
+   "location": "Chicago, IL; Westmont, IL",
+   "opened": "2026-11-18",
+   "date_source": "tracker first seen",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "no",
+   "level": "new-grad title",
+   "level_basis": "board tag 'Fresh Graduate'; Engineer I",
+   "no_sponsorship": true
+  }
+ ],
+ "dropped": [],
+ "last_cycle_opened": null,
+ "last_cycle_basis": "tracker history shows only Engineer I - Software first seen 2026-11-18; no earlier cycle data",
+ "excluded_reason": null,
+ "no_sponsorship": false,
+ "jobs_page": "https://careers.se.com/united-states",
+ "jobs_spec": null,
+ "jobs_spec_basis": "careers.se.com job links go to se.jibeapply.com (no jobs.py spec; site down 2026-12-20)",
+ "evidence": "careers.se.com returned 503 (origin timeout) and se.jibeapply.com did not answer. Kept Engineer I, Software 141336 unverified; a tracker marks it closed, which is not proof.",
+ "confidence": "low"
 }

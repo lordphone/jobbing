@@ -1,22 +1,17 @@
 {
- "company": "NinjaOne",
- "tier": 4,
- "checked": "2026-11-17",
- "postings": [],
- "dropped": [
-  {
-   "url": "https://jobs.jobvite.com/ninjaone/job/orHuAfwW",
-   "reason": "gone: posting URL and the Jobvite list now redirect to jobvite.com; not in the company's open-opportunities list"
-  }
- ],
- "last_cycle_opened": null,
- "last_cycle_basis": "no tracker history found",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://www.ninjaone.com/careers/open-opportunities/",
- "jobs_spec": null,
- "status": "closed",
- "evidence": "2026-11-17: Jobvite board and orHuAfwW now redirect away. ninjaone.com/careers/open-opportunities lists only Senior/Staff/Manager engineering roles (and Indonesia). The earlier C++ Software Engineer (1-3 yrs) is gone, so closed.",
- "confidence": "medium",
- "jobs_spec_basis": "Jobvite URL stopped working; company's own open-opportunities page lists all roles."
+  "company": "NinjaOne",
+  "tier": 4,
+  "status": "no_program_found",
+  "last_cycle_opened": null,
+  "last_cycle_basis": "no new-grad SWE tracker history",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://www.ninjaone.com/careers/open-opportunities/",
+  "jobs_spec": "gh:ninjaone",
+  "jobs_spec_basis": "saved board confirmed; full Greenhouse board (152) read 2026-12-18",
+  "evidence": "2026-12-23 sweep of gh:ninjaone: read all 157. 1 possible software jobs, 0 counted.",
+  "confidence": "high",
+  "checked": "2026-12-23",
+  "dropped": [],
+  "postings": []
 }

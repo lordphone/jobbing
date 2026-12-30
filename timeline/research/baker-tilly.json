@@ -1,16 +1,44 @@
 {
- "postings": [],
- "dropped": [],
- "last_cycle_opened": null,
- "last_cycle_basis": "tracker shows only RPA Developer - Consultant (2026-01-21) and Associate Data Engineer (2026-07), not entry-level SWE postings",
- "excluded_reason": null,
- "no_sponsorship": false,
- "checked": "2026-11-20",
- "company": "Baker Tilly",
- "tier": 5,
- "status": "no_program_found",
- "jobs_page": "https://bakertilly.wd5.myworkdayjobs.com/BTCareers",
- "jobs_spec": "wd:bakertilly/wd5/BTCareers",
- "evidence": "Workday board (60, full) read 2026-11-20: Senior, III and Principal Full Stack Engineer AI Products roles only; no entry-level SWE or new-grad program.",
- "confidence": "medium"
+  "company": "Baker Tilly",
+  "tier": 5,
+  "checked": "2026-12-27",
+  "status": "open",
+  "postings": [
+    {
+      "title": "Associate Data Engineer",
+      "url": "https://bakertilly.wd5.myworkdayjobs.com/BTCareers/job/Madison-WI/Associate-Data-Engineer_JR108679",
+      "location": "Madison, WI; USA FL Remote; USA WI Milwaukee; USA IL Remote; USA IL Chicago 800 W Fulton",
+      "opened": "2026-12-08",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "new-grad title",
+      "level_basis": null,
+      "no_sponsorship": false
+    },
+    {
+      "title": "DevSecOps Engineer",
+      "url": "https://bakertilly.wd5.myworkdayjobs.com/BTCareers/job/USA-IL-Chicago-800-W-Fulton/DevSecOps-Engineer_JR109575",
+      "location": "USA IL Chicago 800 W Fulton; USA FL Remote; USA TX Houston 500 Dallas St; USA WI Milwaukee; USA PA Remote; USA Remote; USA TX Remote; USA OR Portland; USA TX Frisco; Madison, WI",
+      "opened": "2026-12-24",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "\"1-2+ years of relevant experience\"",
+      "no_sponsorship": false
+    }
+  ],
+  "dropped": [],
+  "last_cycle_opened": null,
+  "last_cycle_basis": null,
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://bakertilly.wd5.myworkdayjobs.com/BTCareers",
+  "jobs_spec": "wd:bakertilly/wd5/BTCareers",
+  "jobs_spec_basis": "saved board unflagged; full board read via API (640)",
+  "evidence": "2026-12-27 sweep of wd:bakertilly/wd5/BTCareers: read all 640. 4 possible software jobs, 2 counted.",
+  "confidence": "high"
 }

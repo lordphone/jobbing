@@ -1,85 +1,20 @@
 {
   "company": "CrossCountry Consulting",
   "tier": 5,
-  "checked": "2026-11-17",
+  "checked": "2026-12-23",
   "status": "open",
   "postings": [
-    {
-      "title": "Forward Deployed Software Engineer (Recent Graduate) - Chicago",
-      "url": "https://jobs.lever.co/crosscountry-consulting/10ecb553-0393-4e7b-af5a-88a1947a0769",
-      "location": "Chicago, IL",
-      "opened": "2026-10-27",
-      "date_source": "page text",
-      "deadline": null,
-      "grad_window": "Must complete degree program by January 2027",
-      "live_verified": "browser",
-      "level": "new-grad title",
-      "level_basis": "Title '(Recent Graduate)'; up to 1 year experience; $95K-$125K",
-      "no_sponsorship": false
-    },
-    {
-      "title": "Forward Deployed Software Engineer (Recent Graduate) - DC Metro",
-      "url": "https://jobs.lever.co/crosscountry-consulting/eb6ab6cf-6f93-486f-b4bf-6137bc67feb7",
-      "location": "McLean, VA",
-      "opened": "2026-10-27",
-      "date_source": "page text",
-      "deadline": null,
-      "grad_window": "Must complete degree program by January 2027",
-      "live_verified": "browser",
-      "level": "new-grad title",
-      "level_basis": "Title '(Recent Graduate)'; up to 1 year experience; $95K-$125K",
-      "no_sponsorship": false
-    },
-    {
-      "title": "Forward Deployed Software Engineer (Recent Graduate) - New York",
-      "url": "https://jobs.lever.co/crosscountry-consulting/f294b6dd-b2dc-46c5-9139-9ba93163ba5c",
-      "location": "New York, NY",
-      "opened": "2026-10-26",
-      "date_source": "page text",
-      "deadline": null,
-      "grad_window": "Must complete degree program by January 2027",
-      "live_verified": "browser",
-      "level": "new-grad title",
-      "level_basis": "Title '(Recent Graduate)'; up to 1 year experience; $95K-$125K",
-      "no_sponsorship": false
-    },
-    {
-      "title": "Jr. Forward Deployed Software Engineer - (PA)",
-      "url": "https://jobs.lever.co/crosscountry-consulting/5f8a920b-77ed-4200-b37d-1f5d68c1bc21",
-      "location": "Philadelphia, PA",
-      "opened": "2026-11-13",
-      "date_source": "lever createdAt",
-      "deadline": null,
-      "grad_window": "Degree completed by January 2027 (May/June 2027 grads not considered); start Jan 2027",
-      "live_verified": "api",
-      "level": "new-grad title",
-      "level_basis": "Jr. title; '0-2 years of professional experience'",
-      "no_sponsorship": true
-    },
     {
       "title": "Jr. Forward Deployed Software Engineer - (VA)",
       "url": "https://jobs.lever.co/crosscountry-consulting/80bd96d8-b824-40ef-9cfe-01860583c4fe",
       "location": "McLean, VA",
       "opened": "2026-11-16",
-      "date_source": "lever createdAt",
+      "date_source": "job board",
       "deadline": null,
       "grad_window": "Degree completed by January 2027 (May/June 2027 grads not considered); start Jan 2027",
       "live_verified": "api",
       "level": "new-grad title",
-      "level_basis": "Jr. title; '0-2 years of professional experience'",
-      "no_sponsorship": true
-    },
-    {
-      "title": "Jr. Forward Deployed Software Engineer - (GA)",
-      "url": "https://jobs.lever.co/crosscountry-consulting/dc96666d-77b0-4bc8-b209-a0b9250324a0",
-      "location": "Georgia (no city listed)",
-      "opened": "2026-11-16",
-      "date_source": "lever createdAt",
-      "deadline": null,
-      "grad_window": "Degree completed by January 2027 (May/June 2027 grads not considered); start Jan 2027",
-      "live_verified": "api",
-      "level": "new-grad title",
-      "level_basis": "Jr. title; '0-2 years of professional experience'",
+      "level_basis": null,
       "no_sponsorship": true
     }
   ],
@@ -90,6 +25,7 @@
   "no_sponsorship": false,
   "jobs_page": "https://www.crosscountry-consulting.com/careers/open-positions/",
   "jobs_spec": "lever:crosscountry-consulting",
-  "evidence": "Lever board (105, full) read 2026-11-17: Jr. FDSE postings (PA, VA, GA; 0-2 yrs) listed. Three Recent Graduate FDSE postings are not in the API list but their Lever pages load live 2026-11-17 with full description and Apply, so kept.",
-  "confidence": "medium"
+  "jobs_spec_basis": "saved lever board confirmed via jobs.py board today",
+  "evidence": "2026-12-23 sweep of lever:crosscountry-consulting: read all 81. 2 possible software jobs, 1 counted.",
+  "confidence": "high"
 }

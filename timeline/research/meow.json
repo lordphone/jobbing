@@ -1,30 +1,36 @@
 {
- "company": "Meow",
- "tier": 4,
- "status": "excluded",
- "excluded_reason": "green card",
- "no_sponsorship": true,
- "postings": [
-  {
-   "title": "Software Engineer - December 2026 Graduates",
-   "url": "https://jobs.ashbyhq.com/meow/56e3b840-11a0-4e98-baca-44e8e26b5218",
-   "location": "New York, NY",
-   "opened": "2026-09-17",
-   "date_source": "ashby publishedAt",
-   "deadline": null,
-   "grad_window": "December 2026",
-   "live_verified": "api",
-   "level": "new-grad title",
-   "level_basis": null,
-   "no_sponsorship": true
-  }
- ],
- "last_cycle_opened": null,
- "last_cycle_basis": "none found; tracker first seen 2026-09-17 is this cycle",
- "jobs_page": "https://jobs.ashbyhq.com/meow",
- "jobs_spec": "ashby:meow",
- "evidence": "Ashby full board (10) read 2026-11-16. New-grad SWE (NYC, 2026-09-17, December 2026 grads) still live; detail says \"U.S. citizenship or permanent residency is required\" and \"without sponsorship\". Experienced Software Engineer posting has the same lines.",
- "confidence": "high",
- "checked": "2026-11-16",
- "dropped": []
+  "company": "Meow",
+  "tier": 4,
+  "checked": "2026-12-27",
+  "status": "excluded",
+  "postings": [
+    {
+      "title": "Software Engineer - December 2026 Graduates",
+      "url": "https://jobs.ashbyhq.com/meow/9e4b85dc-904e-4051-a2e0-83c1ede1fd8f",
+      "location": "New York, NY",
+      "opened": "2026-09-17",
+      "date_source": "ashby publishedAt",
+      "deadline": null,
+      "grad_window": "December 2026",
+      "live_verified": "api",
+      "level": "new-grad title",
+      "level_basis": "title names December 2026 graduates; requires recent graduates",
+      "no_sponsorship": true
+    }
+  ],
+  "dropped": [
+    {
+      "url": "https://jobs.ashbyhq.com/meow/56e3b840-11a0-4e98-baca-44e8e26b5218",
+      "reason": "reposted: https://jobs.ashbyhq.com/meow/9e4b85dc-904e-4051-a2e0-83c1ede1fd8f"
+    }
+  ],
+  "last_cycle_opened": null,
+  "last_cycle_basis": "none found; tracker first seen 2026-09-17 is this cycle",
+  "excluded_reason": "green card",
+  "no_sponsorship": true,
+  "jobs_page": "https://jobs.ashbyhq.com/meow",
+  "jobs_spec": "ashby:meow",
+  "evidence": "2026-12-27 sweep of ashby:meow: read all 11. 3 possible software jobs, 1 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "ashby:meow is the board its careers page uses"
 }

@@ -1,17 +1,17 @@
 {
  "company": "Joby Aviation",
  "tier": 4,
+ "checked": "2026-12-23",
  "status": "excluded",
  "postings": [],
- "excluded_reason": "us person / itar",
+ "dropped": [],
+ "last_cycle_opened": null,
  "last_cycle_basis": "no new-grad SWE posting found",
+ "excluded_reason": "us person / itar",
+ "no_sponsorship": false,
  "jobs_page": "https://careers-jobyaviation.icims.com/jobs/intro",
  "jobs_spec": null,
- "evidence": "2026-11-17: iCIMS list (156 jobs over HTTP paging) re-read: no entry-labeled SWE. Software roles (Autonomy UI 5398 asks 5+ yrs, Software Integration 5189 asks 2+ yrs and embedded, Autonomy Embedded 5424, Flight Research Navigation 4828) quote 'candidate must qualify as a US Person as defined by 22 CFR' export-control requirement. Embedded SWE 5328 architect-level; rest senior.",
- "confidence": "medium",
- "checked": "2026-11-17",
- "dropped": [],
- "no_sponsorship": false,
- "last_cycle_opened": null,
- "jobs_spec_basis": "iCIMS has no API; jobs_page list read over HTTP"
+ "evidence": "2026-12-23 careers-jobyaviation.icims.com still does not resolve; board unread. Kept 2026-12-07 read: Autonomy UI Engineer 5398 states US Person means citizens, LPRs, refugees or asylees (ITAR).",
+ "confidence": "low",
+ "jobs_spec_basis": "jobyaviation.com/careers 'View open roles' links to careers-jobyaviation.icims.com; iCIMS has no API"
 }

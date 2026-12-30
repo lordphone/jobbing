@@ -1,43 +1,17 @@
 {
-  "status": "open",
-  "postings": [
-    {
-      "title": "Product Software Engineer",
-      "url": "https://wk.wd3.myworkdayjobs.com/External/job/USA---Waltham-MA/Product-Software-Engineer_R0061394",
-      "location": "Waltham, MA",
-      "opened": "2026-11-12",
-      "date_source": "workday startDate",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "unlabeled",
-      "level_basis": "Full-time; requires 'Currently pursuing a bachelor's or master's degree' and foundational programming skills, no years asked; pay $89,600; works alongside experienced engineers",
-      "no_sponsorship": false
-    },
-    {
-      "title": "Enterprise Software Engineer",
-      "url": "https://wk.wd3.myworkdayjobs.com/External/job/USA---Waltham-MA/Enterprise-Software-Engineer_R0061393",
-      "location": "Waltham, MA",
-      "opened": "2026-11-12",
-      "date_source": "workday startDate",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "unlabeled",
-      "level_basis": "Full-time cloud/SRE-style role; requires 'Currently pursuing a bachelor's or master's degree', no years asked; learning-oriented duties",
-      "no_sponsorship": false
-    }
-  ],
-  "evidence": "Workday board (475, full) read 2026-11-17 by API; Product Software Engineer and Enterprise Software Engineer (Waltham) still listed, canApply true, degree-in-progress and no years, kept as unlabeled. Other US SWE roles are Lead, Senior or Manager.",
-  "confidence": "medium",
   "company": "Wolters Kluwer",
   "tier": 5,
-  "checked": "2026-11-17",
+  "status": "closed",
   "dropped": [],
   "last_cycle_opened": "2025-11-26",
   "last_cycle_basis": "jobs.py history: Associate Product Software Engineer, Waltham MA first seen 2025-11-26",
+  "jobs_page": "https://wk.wd3.myworkdayjobs.com/External",
+  "jobs_spec": "wd:wk/wd3/External",
+  "evidence": "2026-12-23 sweep of wd:wk/wd3/External: read all 472. 15 possible software jobs, 0 counted.",
+  "confidence": "high",
+  "checked": "2026-12-23",
+  "postings": [],
   "excluded_reason": null,
   "no_sponsorship": false,
-  "jobs_page": "https://wk.wd3.myworkdayjobs.com/External",
-  "jobs_spec": "wd:wk/wd3/External"
+  "jobs_spec_basis": "saved board confirmed; Workday wk External read via API"
 }

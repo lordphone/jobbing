@@ -1,43 +1,26 @@
 {
- "company": "Lumos",
- "tier": 4,
- "checked": "2026-11-20",
- "status": "open",
- "postings": [
-  {
-   "title": "Software Engineer, AI Agent Governance",
-   "url": "https://jobs.ashbyhq.com/lumos/37ecfa5a-f047-4b70-a29b-79cc885df706",
-   "location": "United States (remote, no city listed)",
-   "opened": "2026-10-27",
-   "date_source": "ashby publishedAt",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "unlabeled",
-   "level_basis": "requires '1+ years of professional software engineering experience, or an equivalent track record of shipping real products'; $133,500 - $150,000; no lead or mentor duties",
-   "no_sponsorship": false
-  },
-  {
-   "title": "Software Engineer, NHI Platform",
-   "url": "https://jobs.ashbyhq.com/lumos/52e98603-8302-4bf1-9bdb-6ab829c8e701",
-   "location": "United States (remote, no city listed)",
-   "opened": "2026-10-27",
-   "date_source": "ashby publishedAt",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "unlabeled",
-   "level_basis": "requires '1+ years of professional backend or platform engineering experience'; $133,500 - $150,000; no lead or mentor duties",
-   "no_sponsorship": false
-  }
- ],
- "dropped": [],
- "last_cycle_opened": null,
- "last_cycle_basis": "no tracker history for Lumos (the identity-governance company) and no dated new-grad source found",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://jobs.ashbyhq.com/lumos",
- "jobs_spec": "ashby:lumos",
- "evidence": "Ashby full board (9) 2026-11-20: both Software Engineer postings still listed, 1+ yrs, $133.5-150K, no lead duties, counted as unlabeled entry. Published 2026-10-27.",
- "confidence": "medium"
+  "company": "Lumos",
+  "tier": 4,
+  "checked": "2026-12-27",
+  "status": "closed",
+  "postings": [],
+  "dropped": [
+    {
+      "url": "https://jobs.ashbyhq.com/lumos/37ecfa5a-f047-4b70-a29b-79cc885df706",
+      "reason": "gone: posting URL returns HTTP 404 and it is not on the Ashby board"
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/lumos/52e98603-8302-4bf1-9bdb-6ab829c8e701",
+      "reason": "gone: posting URL returns HTTP 404 and it is not on the Ashby board"
+    }
+  ],
+  "last_cycle_opened": null,
+  "last_cycle_basis": "no tracker history for Lumos (the identity-governance company) and no dated new-grad source found",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://jobs.ashbyhq.com/lumos",
+  "jobs_spec": "ashby:lumos",
+  "evidence": "2026-12-27 sweep of ashby:lumos: read all 5. 1 possible software jobs, 0 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "ashby:lumos is the board its careers page uses"
 }

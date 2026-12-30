@@ -1,17 +1,22 @@
 {
  "company": "Confluent",
  "tier": 3,
- "status": "no_program_found",
- "last_cycle_opened": null,
- "last_cycle_basis": "tracker: New Grad 2025 Software Engineer 2024-07-31 (two cycles ago); nothing in 2025-07..2026-01 window",
+ "checked": "2026-12-27",
+ "status": "closed",
+ "postings": [],
+ "dropped": [
+  {
+   "url": "https://careers.ibm.com/careers/JobDetail?jobId=147730",
+   "reason": "gone: page redirects to /closedjob, 'this job is closed and we are no longer accepting applications'"
+  }
+ ],
+ "last_cycle_opened": "2024-07-31",
+ "last_cycle_basis": "tracker: New Grad 2025 Software Engineer first seen 2024-07-31 (two cycles ago); nothing in 2025-07..2026-01 window",
+ "excluded_reason": null,
+ "no_sponsorship": false,
  "jobs_page": "https://www.ibm.com/careers/search?q=confluent",
  "jobs_spec": null,
- "jobs_spec_basis": "Confluent postings now live on IBM careers search API (www-api.ibm.com/search/api/v2); no jobs.py spec",
- "evidence": "IBM careers search 'confluent' (75 results via the site's search API) read 2026-11-20: US software roles are Senior, Staff, Principal; Distributed Systems SWE (WarpStream) needs 5+ yrs. Only entry-tagged role is Software Developer - Intern Conversion (Canada, returning interns only, not counted).",
- "confidence": "medium",
- "checked": "2026-11-20",
- "postings": [],
- "dropped": [],
- "excluded_reason": null,
- "no_sponsorship": false
+ "evidence": "IBM search for Confluent: no Entry Level posting. 147730 now closed. 149376 (Professional, no years, C$128K-175K) left out.",
+ "confidence": "high",
+ "jobs_spec_basis": "Confluent roles post on IBM careers after acquisition; IBM search API and posting pages used"
 }

@@ -1,17 +1,17 @@
 {
  "company": "Wyze Labs",
  "tier": 5,
- "status": "no_program_found",
+ "checked": "2026-12-27",
+ "status": "unknown",
  "postings": [],
  "dropped": [],
  "last_cycle_opened": null,
- "last_cycle_basis": "no tracker history or recruiting page found",
+ "last_cycle_basis": "none found",
  "excluded_reason": null,
  "no_sponsorship": false,
  "jobs_page": "https://jobs.gem.com/wyzecam-com",
- "jobs_spec": null,
- "jobs_spec_basis": "Gem board linked from wyze.com careers; API api.gem.com/job_board/v0/wyzecam-com",
- "evidence": "Gem board API read 2026-11-20: 8 postings, all Kirkland WA, none software engineering (product, program, supply chain, TikTok Shop, channel, DTC). No entry SWE, none known last cycle.",
- "confidence": "high",
- "checked": "2026-11-20"
+ "jobs_spec": "gem:wyzecam-com",
+ "jobs_spec_basis": "wyze.com/pages/careers links to jobs.gem.com/wyzecam-com",
+ "evidence": "Gem board and API returned HTTP 503 (Application Error) all run; board unread. 2026-12-23 read of all 10 jobs found no software role.",
+ "confidence": "low"
 }

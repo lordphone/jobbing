@@ -1,17 +1,17 @@
 {
   "company": "Broad Institute",
   "tier": 4,
+  "checked": "2026-12-23",
   "status": "no_program_found",
-  "last_cycle_opened": null,
-  "last_cycle_basis": "none found; tracker history only lists New Grad: Computational Research 2024-09",
-  "jobs_page": "https://broadinstitute.avature.net/careers/SearchJobs",
-  "jobs_spec": null,
-  "evidence": "Avature list (32 jobs) read 2026-11-17 via WebFetch (keyword search plus paging): only software role is Principal Software Engineer GATK. Computational Scientist I (McCarroll Lab) and postdocs are research roles, not SWE. Earlier run's Early Career Researchers Computational Associate I judged research data analysis. No entry SWE.",
-  "confidence": "medium",
-  "checked": "2026-11-17",
-  "dropped": [],
   "postings": [],
+  "dropped": [],
+  "last_cycle_opened": null,
+  "last_cycle_basis": "tracker history only lists New Grad: Computational Research 2024-09 (not SWE)",
   "excluded_reason": null,
   "no_sponsorship": false,
-  "jobs_spec_basis": "no API board; read the careers site directly"
+  "jobs_page": "https://broadinstitute.avature.net/careers/SearchJobs",
+  "jobs_spec": "avt:broadinstitute.avature.net/careers",
+  "evidence": "2026-12-23 sweep of avt:broadinstitute.avature.net/careers: read all 33. 0 possible software jobs, 0 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "avt:broadinstitute.avature.net/careers is the board its careers page uses"
 }

@@ -1,20 +1,33 @@
 {
   "company": "ResMed",
   "tier": 5,
-  "checked": "2026-11-17",
+  "checked": "2026-12-23",
   "status": "open",
   "postings": [
     {
       "title": "Associate Android Developer",
       "url": "https://resmed.wd3.myworkdayjobs.com/ResMed_External_Careers/job/San-Diego-CA-United-States/Associate-Android-Developer_JR_053888-1",
-      "location": "San Diego, CA",
+      "location": "San Diego, CA, United States",
       "opened": "2026-11-11",
-      "date_source": "workday postedOn",
+      "date_source": "job board",
       "deadline": "2026-12-31",
       "grad_window": null,
       "live_verified": "api",
       "level": "new-grad title",
-      "level_basis": "Associate title; 'ideal if you are early in your career'; experience may come from internships or projects; pay $90,000-$136,000",
+      "level_basis": null,
+      "no_sponsorship": false
+    },
+    {
+      "title": "Software Engineer, Platform Engineering",
+      "url": "https://resmed.wd3.myworkdayjobs.com/ResMed_External_Careers/job/San-Diego-CA-United-States/Software-Engineer--Platform-Engineering_JR_036564",
+      "location": "San Diego, CA, United States",
+      "opened": "2024-09-24",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "requires 2+ years at most: \"2+ years of professional software development experience.\"",
       "no_sponsorship": false
     }
   ],
@@ -25,6 +38,7 @@
   "no_sponsorship": false,
   "jobs_page": "https://resmed.wd3.myworkdayjobs.com/ResMed_External_Careers",
   "jobs_spec": "wd:resmed/wd3/ResMed_External_Careers",
-  "evidence": "Workday full board (263) listed via API 2026-11-17: Associate Android Developer (San Diego, posted 2026-11-11, endDate 2026-12-31) live and early-career. Atlanta Engineer Software Engineering asks 4+ yrs; San Diego Platform Engineering SWE is a 2024 req asking 2+ yrs, architecture-driving, left out.",
-  "confidence": "high"
+  "evidence": "2026-12-23 sweep of wd:resmed/wd3/ResMed_External_Careers: read all 225. 12 possible software jobs, 2 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "wd:resmed/wd3/ResMed_External_Careers is the board its careers page uses"
 }

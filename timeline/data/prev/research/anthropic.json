@@ -1,16 +1,44 @@
 {
- "company": "Anthropic",
- "tier": 1,
- "postings": [],
- "dropped": [],
- "last_cycle_opened": null,
- "last_cycle_basis": "no tracker or board history",
- "excluded_reason": null,
- "no_sponsorship": false,
- "status": "no_program_found",
- "jobs_page": "https://job-boards.greenhouse.io/anthropic",
- "jobs_spec": "gh:anthropic",
- "evidence": "gh:anthropic full board (659) read and 103 engineer postings screened 2026-11-17: no new-grad title; US roles ask 3+ to 10+ years, are senior, or (Research Productivity, Sandboxing, Front End Marketing) need experienced owners. No entry-level SWE.",
- "confidence": "medium",
- "checked": "2026-11-17"
+  "company": "Anthropic",
+  "tier": 1,
+  "checked": "2026-12-23",
+  "status": "open",
+  "postings": [
+    {
+      "title": "Anthropic Fellows Program, AI Safety & Security",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5183044008",
+      "location": "London, UK; Ontario, CAN; Remote-Friendly, United States; San Francisco, CA",
+      "opened": "2026-04-09",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "Research fellowship in US; \"Direct mentorship\", \"Fluent in Python\", no years; mentored duties",
+      "no_sponsorship": true
+    },
+    {
+      "title": "Associate Applied AI, Rotational Program",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5446014008",
+      "location": "San Francisco, CA",
+      "opened": "2026-12-18",
+      "date_source": "job board",
+      "deadline": "2027-01-03",
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "new-grad title",
+      "level_basis": null,
+      "no_sponsorship": false
+    }
+  ],
+  "dropped": [],
+  "last_cycle_opened": null,
+  "last_cycle_basis": "no tracker or board history",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://job-boards.greenhouse.io/anthropic",
+  "jobs_spec": "gh:anthropic",
+  "evidence": "2026-12-23 sweep of gh:anthropic: read all 735. 83 possible software jobs, 2 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "saved board confirmed: careers page Apply links go to greenhouse anthropic"
 }

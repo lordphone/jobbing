@@ -1,22 +1,17 @@
 {
   "company": "OKX",
   "tier": 4,
-  "checked": "2026-11-17",
   "status": "not_yet",
   "postings": [],
-  "dropped": [
-    {
-      "url": "https://job-boards.greenhouse.io/okx/jobs/8201140003",
-      "reason": "ruled out: title now reads Staff Machine Learning Engineer — Risk & AI (retitled after 2026-11-16; Greenhouse API title and updated_at 2026-11-16)"
-    }
-  ],
   "last_cycle_opened": "2025-09-22",
   "last_cycle_basis": "tracker: Software Engineer - New Grad - Backend, San Jose, first seen 2025-09-22; https://job-boards.greenhouse.io/okx/jobs/7384630003",
-  "excluded_reason": null,
-  "no_sponsorship": false,
   "jobs_page": "https://job-boards.greenhouse.io/okx/jobs/",
   "jobs_spec": "gh:okx",
-  "evidence": "gh:okx full board (395) read 2026-11-17. The ML Engineer Risk & AI posting counted earlier is now titled Staff Machine Learning Engineer, so dropped. Other US roles are Senior/Staff/Principal/Director; entry roles are Asia-only. Status changed from open for that reason.",
-  "confidence": "medium",
-  "jobs_spec_basis": "saved board gh:okx confirmed, lists full OKX board"
+  "jobs_spec_basis": "Greenhouse board read in full and confirmed",
+  "evidence": "2026-12-23 sweep of gh:okx: read all 422. 0 possible software jobs, 0 counted.",
+  "confidence": "high",
+  "checked": "2026-12-23",
+  "dropped": [],
+  "excluded_reason": null,
+  "no_sponsorship": false
 }

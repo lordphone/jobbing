@@ -1,22 +1,31 @@
 {
- "company": "Credo Technology Group",
- "tier": 4,
- "checked": "2026-11-20",
- "status": "closed",
- "postings": [],
- "dropped": [
-  {
-   "url": "https://credo.careers.hibob.com/jobs/216f785c",
-   "reason": "gone: not in HiBob job-ad list of all open ads"
-  }
- ],
- "last_cycle_opened": null,
- "last_cycle_basis": "no new-grad SWE found",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://credosemi.com/about-credo/careers/",
- "jobs_spec": null,
- "evidence": "HiBob job-ad API (credo.careers.hibob.com, 21 open ads) read 2026-11-20 (credosemi.com page is Cloudflare-blocked): no software roles; earlier-counted Software Engineer (216f785c) still absent. Others are hardware, design, application, security, IT, finance or sales.",
- "confidence": "medium",
- "jobs_spec_basis": "credosemi.com careers Apply links go to credo.careers.hibob.com; HiBob job-ad API read directly"
+  "company": "Credo Technology Group",
+  "tier": 4,
+  "checked": "2026-12-27",
+  "status": "open",
+  "postings": [
+    {
+      "title": "Field Application Engineer",
+      "url": "https://jobs.ashbyhq.com/credo/d92e4f38-f96c-4b21-bc4f-9fe4cb259f57",
+      "location": "Credo HQ - San Jose, CA",
+      "opened": "2026-12-18",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "requires 1+ years at most: \"Engineering, Computer Engineering, or a related major with one or more years of experience, and strong customer-facing s\"",
+      "no_sponsorship": false
+    }
+  ],
+  "dropped": [],
+  "last_cycle_opened": null,
+  "last_cycle_basis": "none found",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://credosemi.com/about-credo/careers/",
+  "jobs_spec": "ashby:credo",
+  "jobs_spec_basis": "careers page uses HiBob board credo.careers.hibob.com; no jobs.py spec",
+  "evidence": "2026-12-27 sweep of ashby:credo: read all 25. 6 possible software jobs, 1 counted.",
+  "confidence": "high"
 }

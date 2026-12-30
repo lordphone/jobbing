@@ -1,17 +1,17 @@
 {
   "company": "NextEra Energy",
   "tier": 5,
-  "status": "closed",
-  "last_cycle_opened": "2025-09-22",
-  "last_cycle_basis": "tracker last-cycle first seen 2025-09-22",
-  "jobs_page": "https://jobs.nexteraenergy.com/search-jobs",
-  "jobs_spec": null,
-  "jobs_spec_basis": "SuccessFactors/Radancy-style site, no jobs.py spec; searched via /search/?q= in browser",
-  "evidence": "jobs.nexteraenergy.com keyword searches (software, developer, data, AI, analytics, programmer, graduate, early career, associate, digital, engineer I, machine learning) read 2026-11-20: software roles are Prin Software Development Eng; Associate Programmer Analyst - QA/Cloud (new title, same cloud admin plus test automation role, left out as not SWE); SCADA controls. Last cycle's entry role is gone.",
-  "confidence": "medium",
-  "checked": "2026-11-20",
+  "checked": "2026-12-27",
+  "status": "not_yet",
   "postings": [],
   "dropped": [],
+  "last_cycle_opened": "2025-09-22",
+  "last_cycle_basis": "tracker last-cycle first seen 2025-09-22",
+  "excluded_reason": null,
   "no_sponsorship": false,
-  "excluded_reason": null
+  "jobs_page": "https://jobs.nexteraenergy.com/search-jobs",
+  "jobs_spec": "sf:jobs.nexteraenergy.com",
+  "evidence": "2026-12-27 sweep of sf:jobs.nexteraenergy.com: read all 342. 10 possible software jobs, 0 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "No API; careers search list paged over HTTP"
 }

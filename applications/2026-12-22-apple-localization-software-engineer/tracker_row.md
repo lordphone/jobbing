@@ -1,0 +1,1 @@
+| 2026-12-22 | Apple | Localization Software Engineer | https://jobs.apple.com/en-us/details/200698326/localization-software-engineer | draft | — | 2026-12-22-apple-localization-software-engineer | iOS Engineer Intern | 200698326; Cupertino; $103.2–201.4K; Objective-C and localization tooling (XLIFF, ICU) not in inventory; Mandarin listed as fluent (JD prefers native-level) |

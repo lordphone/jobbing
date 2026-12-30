@@ -1,16 +1,22 @@
 {
- "company": "Bose",
- "tier": 5,
- "status": "no_program_found",
- "last_cycle_opened": "2024-08-14",
- "last_cycle_basis": "tracker first seen 2024-08-14 (jobs.py history)",
- "jobs_page": "https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers",
- "jobs_spec": "wd:boseallaboutme/wd503/Bose_Careers",
- "evidence": "Workday cxs board (103 postings) read 2026-11-17: US roles are co-ops and interns (DSP/ML, Agentic AI), Senior/Architect roles, DSP and acoustics engineers; no entry-level SWE in US. Last new-grad track seen 2024.",
- "confidence": "medium",
- "checked": "2026-11-17",
- "dropped": [],
- "excluded_reason": null,
- "no_sponsorship": false,
- "postings": []
+  "company": "Bose",
+  "tier": 5,
+  "checked": "2026-12-23",
+  "status": "closed",
+  "postings": [],
+  "dropped": [
+    {
+      "url": "https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers/job/US-MA---Framingham/Portfolio-Software-Architect---Auto-Tech_R29179",
+      "reason": "gone: detail says CLOSED (no longer taking applications) and it is not in the board list"
+    }
+  ],
+  "last_cycle_opened": "2024-08-14",
+  "last_cycle_basis": "tracker first seen",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://boseallaboutme.wd503.myworkdayjobs.com/Bose_Careers",
+  "jobs_spec": "wd:boseallaboutme/wd503/Bose_Careers",
+  "evidence": "2026-12-23 sweep of wd:boseallaboutme/wd503/Bose_Careers: read all 92. 9 possible software jobs, 0 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "saved Workday board read in full via API"
 }

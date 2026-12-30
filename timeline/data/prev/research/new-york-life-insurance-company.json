@@ -1,46 +1,17 @@
 {
- "company": "New York Life Insurance Company",
- "tier": 5,
- "checked": "2026-11-17",
- "status": "open",
+ "checked": "2026-12-23",
  "postings": [
   {
-   "title": "Associate - Full-Stack AI Engineer",
-   "url": "https://careers.newyorklife.com/careers/job/44173452",
+   "title": "Associate - Workforce Data & AI Engineer",
+   "url": "https://careers.newyorklife.com/careers/job/44417724",
    "location": "New York, NY",
-   "opened": "2026-08-26",
-   "date_source": "page text",
+   "opened": "2026-09-08",
+   "date_source": "careers position API creationTs (postedTs 2026-12-14)",
    "deadline": null,
    "grad_window": null,
    "live_verified": "browser",
    "level": "unlabeled",
-   "level_basis": "Associate title, level PF2, \"alongside senior engineers\"; requires 1-3 years; $81,000-$115,500",
-   "no_sponsorship": false
-  },
-  {
-   "title": "Associate - Full-Stack Software Developer",
-   "url": "https://careers.newyorklife.com/careers/job/45404606",
-   "location": "New York, NY",
-   "opened": "2026-11-06",
-   "date_source": "careers position API t_create",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "browser",
-   "level": "unlabeled",
-   "level_basis": "Associate title; \"1-2 years of professional software development experience\", \"under the guidance of senior developers\"; $81,000-$115,500",
-   "no_sponsorship": false
-  },
-  {
-   "title": "Associate - Full Stack Developer",
-   "url": "https://careers.newyorklife.com/careers/job/42989249",
-   "location": "New York, NY",
-   "opened": "2026-07-07",
-   "date_source": "page text",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "browser",
-   "level": "unlabeled",
-   "level_basis": "Associate title; requires \"1+ years\" of integration/API development; $66,500-$95,500",
+   "level_basis": "Associate (LEVELPF2) title; \"1 - 4 years of experience in software development, data engineering\"; Bachelor's or Master's; $81,000-$115,500, same band as the earlier counted Associate developer roles",
    "no_sponsorship": false
   }
  ],
@@ -49,8 +20,12 @@
  "last_cycle_basis": "none found",
  "excluded_reason": null,
  "no_sponsorship": false,
+ "company": "New York Life Insurance Company",
+ "tier": 5,
  "jobs_page": "https://careers.newyorklife.com/careers",
- "jobs_spec": null,
- "evidence": "Eightfold careers site read in browser 2026-11-17: the three Associate full-stack postings (95354, 44173452, 42989249) still load 200 with Apply (1-3, 1-2, 1+ yrs), kept as unlabeled. Full-Stack Software Engineer 94817 asks 3-5 yrs, left out.",
- "confidence": "medium"
+ "jobs_spec": "eightfold:careers.newyorklife.com/newyorklife.com",
+ "jobs_spec_basis": "careers.newyorklife.com job URLs are Eightfold; board API read 291 US/Canada postings in full",
+ "status": "open",
+ "confidence": "medium",
+ "evidence": "Eightfold board (291, full): Associate - Workforce Data & AI Engineer live with Apply (1-4 years, kept). Technology Data Analyst asks 3-5 years; other tech roles senior or Corporate VP."
 }

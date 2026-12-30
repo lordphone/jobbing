@@ -1,7 +1,7 @@
 {
  "company": "Amphenol",
  "tier": 5,
- "checked": "2026-11-17",
+ "checked": "2026-12-23",
  "status": "unknown",
  "postings": [],
  "dropped": [],
@@ -9,8 +9,9 @@
  "last_cycle_basis": null,
  "excluded_reason": null,
  "no_sponsorship": false,
- "jobs_page": "https://www.amphenol.com/careers",
+ "jobs_page": "https://amphenol-tcs.acquiretm.com/search_clean.aspx",
  "jobs_spec": null,
- "evidence": "2026-11-17: amphenol.com/careers only links to about 150 separate business-unit career sites; no company-wide job list or API (jobs.py workday/guess found none). Web search shows only hardware entry-level engineer programs (Class of 2026) in business units, no software. Unread boards, not closed.",
+ "jobs_spec_basis": "no company-wide board; searched the High Speed group's AcquireTM board over HTTP",
+ "evidence": "Searched High Speed group AcquireTM board (about 400 jobs): no entry-level SWE; AI, data science and app-build roles ask 3+ years, Entry Level Engineer is hardware. About 150 other unit sites unread.",
  "confidence": "low"
 }

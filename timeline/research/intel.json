@@ -1,79 +1,101 @@
 {
- "company": "Intel",
- "tier": 4,
- "status": "open",
- "postings": [
-  {
-   "title": "CAD/EDA Tools Automation Engineer",
-   "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/CAD-EDA-Tools-Automation-Engineer_JR0286757",
-   "location": "Hillsboro, OR",
-   "opened": "2026-09-04",
-   "date_source": "workday startDate",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "new-grad title",
-   "level_basis": "Workday Job Type: College Grad",
-   "no_sponsorship": false
-  },
-  {
-   "title": "CAD/EDA Tools Automation Engineer",
-   "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/CAD-EDA-Tools-Automation-Engineer_JR0284432-1",
-   "location": "Hillsboro, OR",
-   "opened": "2026-10-19",
-   "date_source": "workday startDate",
-   "deadline": "2027-01-19",
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "new-grad title",
-   "level_basis": "Workday Job Type: College Grad",
-   "no_sponsorship": false
-  },
-  {
-   "title": "Compiler Engineer for AI Tile-based DSL",
-   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Canada-Toronto/Compiler-Engineer-for-AI-Tile-based-DSL_JR0288443",
-   "location": "Toronto, ON, Canada",
-   "opened": "2026-11-04",
-   "date_source": "workday startDate",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "new-grad title",
-   "level_basis": "Workday Job Type: College Grad",
-   "no_sponsorship": true
-  },
-  {
-   "title": "Compiler Engineer - Triton and DSLs",
-   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Canada-Toronto/Compiler-Engineer---Triton-and-DSLs_JR0288432",
-   "location": "Toronto, ON, Canada",
-   "opened": "2026-10-27",
-   "date_source": "workday startDate",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "unlabeled",
-   "level_basis": "Bachelor 1+ years OR Master 0+ years; duties are implement/debug compiler features, no lead role",
-   "no_sponsorship": false
-  }
- ],
- "dropped": [
-  {
-   "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-California-Santa-Clara/Compiler-Engineer-for-AI-DSLs_JR0288433",
-   "reason": "gone: Workday CXS job path returns 404 and search for JR0288433 returns 0 (2026-11-20)"
-  },
-  {
-   "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/Software-Performance-Engineer_JR0288983",
-   "reason": "gone: Workday CXS job path 404 on 2026-11-17 and unlisted"
-  }
- ],
- "last_cycle_opened": "2025-11-01",
- "last_cycle_basis": "tracker first seen: Software Application Development Engineer (Phoenix, AZ), active 2025-11-01",
- "jobs_page": "https://intel.wd1.myworkdayjobs.com/External",
- "jobs_spec": "wd:intel/wd1/External",
- "jobs_spec_basis": "saved wd board works; searched by keyword, board lists only 40 postings via board command",
- "evidence": "2026-11-20 Workday CXS keyword searches (college grad, new grad, 2027, entry) plus detail reads: three College Grad postings live (two CAD/EDA, Toronto Tile DSL compiler) plus Toronto Triton compiler (Master 0+ yrs) as unlabeled. Compiler AI DSLs JR0288433 now 404. Phoenix SWE app dev requires US citizenship/TS clearance. 2027 interns are PhD.",
- "confidence": "high",
- "checked": "2026-11-20",
- "excluded_reason": null,
- "no_sponsorship": false
+  "company": "Intel",
+  "tier": 4,
+  "status": "open",
+  "postings": [
+    {
+      "title": "AI Frameworks Engineer",
+      "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-California-Folsom/AI-Frameworks-Engineer_JR0289178",
+      "location": "US, California, Folsom; US, Oregon, Hillsboro",
+      "opened": "2026-12-18",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "Bachelor's with 1+ years \"OR Master's degree in relevant field\"",
+      "no_sponsorship": false
+    },
+    {
+      "title": "AI Solutions Engineer",
+      "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-California-Santa-Clara/AI-Solutions-Engineer_JR0290172-1",
+      "location": "US, California, Santa Clara",
+      "opened": "2026-12-17",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "\"1-3 years of experience\"; builds AI tools and agents",
+      "no_sponsorship": false
+    },
+    {
+      "title": "CAD/EDA Tools Automation Engineer",
+      "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/CAD-EDA-Tools-Automation-Engineer_JR0286757",
+      "location": "US, Oregon, Hillsboro",
+      "opened": "2026-09-04",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "Master's with \"6+ months of experience\", \"College Grad\"",
+      "no_sponsorship": false
+    },
+    {
+      "title": "Development Tools Software Engineer",
+      "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/Development-Tools-Software-Engineer_JR0289621",
+      "location": "US, Oregon, Hillsboro; US, California, Santa Clara",
+      "opened": "2026-11-30",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "requires 2+ years at most: \"Bachelor's degree with at least 2 years of relevant industry experience in Electrical Engineering, Computer Engineering\"",
+      "no_sponsorship": false
+    },
+    {
+      "title": "LTD RET Software/Research Engineer",
+      "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/LTD-RET-Software-Research-Engineer_JR0289897",
+      "location": "US, Oregon, Hillsboro",
+      "opened": "2026-12-09",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "\"Master's degree in a related field with 2+ years\"",
+      "no_sponsorship": false
+    },
+    {
+      "title": "Operations Research Engineer",
+      "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-Arizona-Phoenix/Operations-Research-Engineer_JR0286351",
+      "location": "US, Arizona, Phoenix",
+      "opened": "2026-08-13",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "\"Master's degree in a relevant field with 2+ years\"",
+      "no_sponsorship": false
+    }
+  ],
+  "dropped": [
+    {
+      "url": "https://intel.wd1.myworkdayjobs.com/External/job/US-California-Folsom/GPU-Software-Development-Engineer_JR0290324",
+      "reason": "gone: the board says missing"
+    }
+  ],
+  "last_cycle_opened": "2025-11-01",
+  "last_cycle_basis": "tracker first seen: Software Application Development Engineer (Phoenix, AZ), active 2025-11-01",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://intel.wd1.myworkdayjobs.com/External/External",
+  "jobs_spec": "wd:intel/wd1/External",
+  "jobs_spec_basis": "saved wd board works over cxs API; board list and keyword searches combined",
+  "evidence": "2026-12-27 sweep of wd:intel/wd1/External: read all 805. 140 possible software jobs, 6 counted.",
+  "confidence": "high",
+  "checked": "2026-12-27"
 }

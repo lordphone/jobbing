@@ -1,16 +1,57 @@
 {
   "company": "Expedia Group",
   "tier": 4,
-  "status": "closed",
+  "checked": "2026-12-27",
+  "status": "open",
+  "postings": [
+    {
+      "title": "Software Development Engineer II",
+      "url": "https://expedia.wd108.myworkdayjobs.com/search/job/Washington---Seattle-Campus/Software-Development-Engineer-II_R-111927",
+      "location": "Washington - Seattle Campus",
+      "opened": "2026-12-15",
+      "date_source": "job board",
+      "deadline": "2027-01-14",
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "\"0–2 years with a relevant master’s degree\"",
+      "no_sponsorship": false
+    },
+    {
+      "title": "Software Development Engineer II - Marketplace Technology",
+      "url": "https://expedia.wd108.myworkdayjobs.com/search/job/Washington---Seattle-Campus/Software-Development-Engineer-II---Marketplace-Technology_R-111891",
+      "location": "Washington - Seattle Campus",
+      "opened": "2026-12-14",
+      "date_source": "job board",
+      "deadline": "2027-01-14",
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "\"2+ years of relevant professional software development experience\"",
+      "no_sponsorship": false
+    },
+    {
+      "title": "iOS Engineer II - Search Entry",
+      "url": "https://expedia.wd108.myworkdayjobs.com/search/job/Washington---Seattle-Campus/iOS-Engineer-II---Search-Entry_R-109973-1",
+      "location": "Washington - Seattle Campus",
+      "opened": "2026-12-14",
+      "date_source": "job board",
+      "deadline": "2027-01-11",
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "new-grad title",
+      "level_basis": null,
+      "no_sponsorship": false
+    }
+  ],
+  "dropped": [],
   "last_cycle_opened": "2025-09-12",
-  "last_cycle_basis": "tracker first seen 2025-09-12 (Expedia new-grad SDE posting); jobs.py history",
+  "last_cycle_basis": "tracker first seen 2025-09-12 (Expedia SDE 1 postings); jobs.py history",
+  "excluded_reason": null,
+  "no_sponsorship": false,
   "jobs_page": "https://expedia.wd108.myworkdayjobs.com/search",
   "jobs_spec": "wd:expedia/wd108/search",
-  "evidence": "Workday board read in full 2026-11-20 (118 postings): no SDE I or new-grad SWE in US/Canada; US SDE roles are Senior/Principal/III/Manager. Tracker-seen SDE 1 postings (Seattle Aug 2026, Vancouver Oct 2026) are no longer on the board, so closed.",
-  "confidence": "medium",
-  "postings": [],
-  "dropped": [],
-  "checked": "2026-11-20",
-  "excluded_reason": null,
-  "no_sponsorship": false
+  "evidence": "2026-12-27 sweep of wd:expedia/wd108/search: read all 101. 5 possible software jobs, 3 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "wd:expedia/wd108/search is the board its careers page uses"
 }

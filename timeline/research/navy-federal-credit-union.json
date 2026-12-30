@@ -1,16 +1,44 @@
 {
- "company": "Navy Federal Credit Union",
- "tier": 5,
- "status": "closed",
- "last_cycle_opened": null,
- "last_cycle_basis": "Associate Application Engineer 32116 (tracker first seen 2026-08-26) this cycle, now gone",
- "jobs_page": "https://jobs.navyfederal.org/hcmUI/CandidateExperience/en/sites/nfcu/jobs",
- "jobs_spec": "oracle:jobs.navyfederal.org/nfcu",
- "evidence": "2026-11-20: Oracle board (150, full) read. Associate Application Engineer 32116 (seen 2026-08-26) still not on the board. Live tech roles: Application Engineer (8-10 yrs), AI Engineer (2-5 to 7+ yrs), API Systems Engineer (expert Java), senior/principal; rest are internships. No entry SWE.",
- "confidence": "high",
- "checked": "2026-11-20",
- "dropped": [],
- "postings": [],
- "excluded_reason": null,
- "no_sponsorship": false
+  "company": "Navy Federal Credit Union",
+  "tier": 5,
+  "checked": "2026-12-27",
+  "status": "open",
+  "postings": [
+    {
+      "title": "AI Engineer (Agentic AI)",
+      "url": "https://jobs.navyfederal.org/hcmUI/CandidateExperience/en/sites/nfcu/job/33120",
+      "location": "Vienna, VA, United States",
+      "opened": "2026-12-17",
+      "date_source": "job board",
+      "deadline": "2027-01-16",
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "requires 2+ years at most: \"2-5 years of hands-on experience in building AI solutions, including AI agents and chatbo\"",
+      "no_sponsorship": true
+    },
+    {
+      "title": "Associate AI Engineer",
+      "url": "https://jobs.navyfederal.org/hcmUI/CandidateExperience/en/sites/nfcu/job/34618",
+      "location": "Vienna, VA, United States",
+      "opened": "2026-12-07",
+      "date_source": "job board",
+      "deadline": "2027-01-08",
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "new-grad title",
+      "level_basis": null,
+      "no_sponsorship": true
+    }
+  ],
+  "dropped": [],
+  "last_cycle_opened": null,
+  "last_cycle_basis": "none found for 2025-07 to 2026-01; Associate Application Engineer 32116 (first seen 2026-08) was this cycle, now gone",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://jobs.navyfederal.org/hcmUI/CandidateExperience/en/sites/nfcu/jobs",
+  "jobs_spec": "oracle:jobs.navyfederal.org/nfcu",
+  "evidence": "2026-12-27 sweep of oracle:jobs.navyfederal.org/nfcu: read all 124. 3 possible software jobs, 2 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "oracle:jobs.navyfederal.org/nfcu is the board its careers page uses"
 }

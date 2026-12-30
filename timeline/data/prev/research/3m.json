@@ -1,31 +1,31 @@
 {
   "company": "3M",
   "tier": 5,
+  "checked": "2026-12-23",
   "status": "open",
   "postings": [
     {
-      "title": "AI/Machine Learning Engineer (posting text: AI Software Developer, Early Career)",
+      "title": "AI/Machine Learning Engineer",
       "url": "https://3m.wd1.myworkdayjobs.com/Search/job/US-Minnesota-Maplewood/AI-Machine-Learning-Engineer_R01170506",
-      "location": "Maplewood, MN",
+      "location": "US, Minnesota, Maplewood",
       "opened": "2026-09-04",
-      "date_source": "workday startDate",
+      "date_source": "job board",
       "deadline": null,
       "grad_window": null,
       "live_verified": "api",
       "level": "unlabeled",
-      "level_basis": "'As an AI Software Developer, Early Career... you will join an internal incubator'; clearly scoped assignments with senior developers; Bachelor's path, though text also lists 5 yrs Python programming ability. Kept because an earlier run counted it and nothing new rules it out",
+      "level_basis": "\"AI Software Developer, Early Career\"",
       "no_sponsorship": true
     }
   ],
+  "dropped": [],
   "last_cycle_opened": null,
   "last_cycle_basis": "no US Jul 2025-Jan 2026 entry SWE record found in tracker history",
+  "excluded_reason": null,
+  "no_sponsorship": true,
   "jobs_page": "https://3m.wd1.myworkdayjobs.com/Search",
   "jobs_spec": "wd:3m/wd1/Search",
-  "jobs_spec_basis": "saved board confirmed; Workday CXS via curl works",
-  "evidence": "Workday CXS searches 2026-11-17: AI/ML Engineer R01170506 (Early Career wording) still live, canApply true, no visa sponsorship. Senior/lead SWE, Data Engineer (5 yrs), FA&A Developer, test and India/Brazil roles not counted. Status unchanged.",
-  "confidence": "medium",
-  "checked": "2026-11-17",
-  "dropped": [],
-  "no_sponsorship": false,
-  "excluded_reason": null
+  "evidence": "2026-12-23 sweep of wd:3m/wd1/Search: read all 694. 24 possible software jobs, 1 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "Workday board read in full via API"
 }

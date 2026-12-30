@@ -1,16 +1,16 @@
 {
  "company": "HSBC",
  "tier": 5,
- "checked": "2026-11-20",
+ "checked": "2026-12-27",
  "status": "no_program_found",
  "postings": [],
  "dropped": [],
  "last_cycle_opened": null,
- "last_cycle_basis": "none found",
+ "last_cycle_basis": "tracker shows only a UK Data Graduate; no US/Canada grad SWE",
  "excluded_reason": null,
  "no_sponsorship": false,
- "jobs_page": "https://www.hsbc.com/careers/students-and-graduates/find-a-programme",
- "jobs_spec": null,
- "evidence": "HSBC find-a-programme page (32 programmes, all loaded) read in browser 2026-11-20: locations are UAE, UK, Poland, Hong Kong and Singapore only; engineering graduate programmes are Sheffield and Krakow. No US or Canada software graduate programme.",
+ "jobs_page": "https://portal.careers.hsbc.com/careers",
+ "jobs_spec": "eightfold:portal.careers.hsbc.com/hsbc.com",
+ "evidence": "API gave 403; browser read all 48 US and 1 Canada jobs: none entry-level software (Toronto role asks technical leadership). Emerging-talent site: no US technology programme, no Canada jobs.",
  "confidence": "medium"
 }

@@ -1,21 +1,44 @@
 {
- "company": "Quest Diagnostics",
- "tier": 5,
- "checked": "2026-11-20",
- "status": "closed",
- "postings": [],
- "dropped": [
-  {
-   "url": "https://careers.questdiagnostics.com/job/marlborough/full-stack-software-workflow-engineer-php/38852/100765746112",
-   "reason": "gone: browser page shows 'Job Not Found, this job post no longer exists' (404), 2026-11-20"
-  }
- ],
- "last_cycle_opened": null,
- "last_cycle_basis": "no tracker history; no new-grad SWE found.",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://careers.questdiagnostics.com/search-jobs/software%20engineer",
- "jobs_spec": null,
- "evidence": "Full Stack PHP workflow engineer posting (Marlborough, 1+ yrs, 2026-09-17) now shows 'Job Not Found: this job post no longer exists' (HTTP 404, browser 2026-11-20). Sitemap scan: other software roles are Hyderabad, Sr, Lead, III. No live entry SWE; closed.",
- "confidence": "medium"
+  "company": "Quest Diagnostics",
+  "tier": 5,
+  "checked": "2026-12-27",
+  "status": "open",
+  "postings": [
+    {
+      "title": "Full Stack Software Workflow Engineer (PHP)",
+      "url": "https://hdox.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/69247",
+      "location": "Marlborough, MA, United States",
+      "opened": "2026-12-16",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "\"1+ Years of Relevant Experience\"",
+      "no_sponsorship": false
+    },
+    {
+      "title": "LIMS/LIS Software Engineer",
+      "url": "https://hdox.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/76137",
+      "location": "Marlborough, MA, United States",
+      "opened": "2026-12-08",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "\"1+ Years of Relevant Experience\"",
+      "no_sponsorship": false
+    }
+  ],
+  "dropped": [],
+  "last_cycle_opened": null,
+  "last_cycle_basis": "no tracker history; no new-grad SWE found.",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://careers.questdiagnostics.com/search-jobs/software%20engineer",
+  "jobs_spec": "oracle:hdox.fa.us6.oraclecloud.com/CX_1",
+  "evidence": "2026-12-27 sweep of oracle:hdox.fa.us6.oraclecloud.com/CX_1: read all 1989. 7 possible software jobs, 2 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "oracle:hdox.fa.us6.oraclecloud.com/CX_1 is the board its careers page uses"
 }

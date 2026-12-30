@@ -1,17 +1,22 @@
 {
- "company": "Ursa Major",
- "tier": 4,
- "checked": "2026-11-20",
- "status": "excluded",
- "postings": [],
- "dropped": [],
- "last_cycle_opened": "2025-10-09",
- "last_cycle_basis": "tracker first seen: Software Engineer, Loveland CO",
- "excluded_reason": "us person / itar",
- "no_sponsorship": false,
- "jobs_page": "https://job-boards.greenhouse.io/ursamajor",
- "jobs_spec": "gh:ursamajor",
- "jobs_spec_basis": "saved board read in full and still lists this company's postings",
- "evidence": "Greenhouse full board (134) read 2026-11-20: only software roles are Senior Embedded and Senior Test Software (Longmont, CO). Posting 4722637005 quote: Must be a U.S. Person with the ability to perform work subject to ITAR/EAR.",
- "confidence": "high"
+  "company": "Ursa Major",
+  "tier": 4,
+  "checked": "2026-12-27",
+  "status": "closed",
+  "postings": [],
+  "dropped": [
+    {
+      "url": "https://ursamajor.com/careers/?gh_jid=4762627005",
+      "reason": "ruled out: needs US citizenship or a clearance: \"pply for this role. Must be a U.S. Person (this includes U.S. Citizens and Perman\""
+    }
+  ],
+  "last_cycle_opened": "2025-10-09",
+  "last_cycle_basis": "tracker first seen: Software Engineer, Loveland CO",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://job-boards.greenhouse.io/ursamajor",
+  "jobs_spec": "gh:ursamajor",
+  "jobs_spec_basis": "saved board unflagged; full board read",
+  "evidence": "2026-12-27 sweep of gh:ursamajor: read all 121. 14 possible software jobs, 0 counted.",
+  "confidence": "high"
 }

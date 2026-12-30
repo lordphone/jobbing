@@ -1,14 +1,15 @@
 {
   "company": "Fidelity Investments",
   "tier": 5,
-  "checked": "2026-11-20",
+  "checked": "2026-12-27",
+  "status": "open",
   "postings": [
     {
       "title": "April 2027 - Leap Software Engineer",
       "url": "https://fmr.wd1.myworkdayjobs.com/targeted/job/Westlake-TX/April-2027---Leap-Software-Engineer_2133870",
       "location": "Westlake, TX; Boston, MA; Durham, NC; Merrimack, NH",
       "opened": "2026-08-14",
-      "date_source": "workday startDate; tracker first seen 2026-08-13",
+      "date_source": "job board",
       "deadline": null,
       "grad_window": "Bachelor's earned or on track by the 2027 start date",
       "live_verified": "api",
@@ -17,11 +18,37 @@
       "no_sponsorship": true
     },
     {
+      "title": "April 2027 - Leap Software Engineer",
+      "url": "https://fmr.wd1.myworkdayjobs.com/fidelitycareers/job/Westlake-TX/April-2027---Leap-Software-Engineer_2133870-1",
+      "location": "Westlake, TX; Boston, MA; Durham, NC; Merrimack, NH",
+      "opened": "2026-11-30",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "new-grad title",
+      "level_basis": null,
+      "no_sponsorship": true
+    },
+    {
+      "title": "Full Stack Engineer (backend API, AWS)",
+      "url": "https://fmr.wd1.myworkdayjobs.com/targeted/job/Durham-NC/Full-Stack-Engineer--backend-API--AWS-_2137360",
+      "location": "Durham, NC",
+      "opened": "2026-11-13",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "\"1 plus years of programming experience\"",
+      "no_sponsorship": true
+    },
+    {
       "title": "July 2027 - Leap Software Engineer",
       "url": "https://fmr.wd1.myworkdayjobs.com/targeted/job/Westlake-TX/July-2027---Leap-Software-Engineer_2133877",
       "location": "Westlake, TX; Boston, MA; Durham, NC; Merrimack, NH",
       "opened": "2026-08-14",
-      "date_source": "workday startDate; tracker first seen 2026-08-13",
+      "date_source": "job board",
       "deadline": null,
       "grad_window": "Bachelor's earned or on track by the 2027 start date",
       "live_verified": "api",
@@ -34,7 +61,7 @@
       "url": "https://fmr.wd1.myworkdayjobs.com/targeted/job/Westlake-TX/October-2027---Leap-Software-Engineer_2133884",
       "location": "Westlake, TX; Boston, MA; Durham, NC; Merrimack, NH",
       "opened": "2026-08-25",
-      "date_source": "workday startDate; tracker first seen 2026-08-20",
+      "date_source": "job board",
       "deadline": null,
       "grad_window": "Bachelor's earned or on track by the 2027 start date",
       "live_verified": "api",
@@ -43,29 +70,16 @@
       "no_sponsorship": true
     },
     {
-      "title": "Full Stack Engineer (backend API, AWS)",
-      "url": "https://fmr.wd1.myworkdayjobs.com/targeted/job/Durham-NC/Full-Stack-Engineer--backend-API--AWS-_2137360",
-      "location": "Durham, NC",
-      "opened": "2026-11-13",
-      "date_source": "workday startDate",
+      "title": "Software Engineer, Python",
+      "url": "https://fmr.wd1.myworkdayjobs.com/fidelitycareers/job/Covington-KY/Software-Engineer--Python_2137843-2",
+      "location": "Covington, KY",
+      "opened": "2026-12-07",
+      "date_source": "job board",
       "deadline": null,
       "grad_window": null,
       "live_verified": "api",
       "level": "unlabeled",
-      "level_basis": "requires 1 plus years programming experience; no senior or lead duties; foundational CS fundamentals",
-      "no_sponsorship": true
-    },
-    {
-      "title": "Platform Engineer (AWS, GO, API)",
-      "url": "https://fmr.wd1.myworkdayjobs.com/targeted/job/Durham-NC/Platform-Engineer--AWS--GO--API-_2137307",
-      "location": "Durham, NC",
-      "opened": "2026-11-13",
-      "date_source": "workday startDate",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "unlabeled",
-      "level_basis": "requires 2+ years of programming experience in Go; Bachelor's degree",
+      "level_basis": "requires 2+ years at most: \"You Bring 2–4 years of software engineering experience, with strong Python development skills acros\"",
       "no_sponsorship": true
     }
   ],
@@ -76,8 +90,7 @@
   "no_sponsorship": false,
   "jobs_page": "https://fmr.wd1.myworkdayjobs.com/targeted",
   "jobs_spec": "wd:fmr/wd1/targeted",
-  "status": "open",
-  "evidence": "Workday board (161, full) read 2026-11-20 via cxs: Apr, Jul, Oct 2027 Leap Software Engineer live (start dates Apr/Jul/Oct 2027, Westlake/Boston/Durham/Merrimack, no sponsorship). Full Stack Engineer (Go, 1+ yrs) and Platform Engineer (2+ yrs Go) counted as unlabeled. Software Engineer Python (2-4 yrs) left out. 2026 Leap Jersey City is last-cycle leftover.",
-  "confidence": "high",
-  "jobs_spec_basis": "board unflagged; saved wd:fmr/wd1/targeted lists the Leap postings"
+  "jobs_spec_basis": "board unflagged; full wd:fmr/wd1/targeted board (143) read via API",
+  "evidence": "2026-12-27 sweep of wd:fmr/wd1/targeted: read all 141; wd:fmr/wd1/fidelitycareers: read all 853. 27 possible software jobs, 6 counted.",
+  "confidence": "high"
 }

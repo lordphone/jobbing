@@ -1,16 +1,30 @@
 {
-  "company": "PowerSchool",
-  "tier": 5,
-  "status": "closed",
-  "postings": [],
-  "dropped": [],
-  "last_cycle_opened": null,
-  "last_cycle_basis": "no last-cycle posting found in tracker history or board",
-  "excluded_reason": null,
-  "no_sponsorship": false,
-  "jobs_page": "https://careers-powerschool.icims.com",
-  "jobs_spec": null,
-  "evidence": "iCIMS search (careers-powerschool, all 2 pages, 24 jobs) read over HTTP 2026-11-20: no software engineer roles (sales, PM, security, IAM, network, VP, architect). Earlier Associate Software Engineer IC1 and Software Engineer reqs remain gone.",
-  "confidence": "medium",
-  "checked": "2026-11-20"
+ "company": "PowerSchool",
+ "tier": 5,
+ "checked": "2026-12-27",
+ "status": "unknown",
+ "postings": [
+  {
+   "title": "Associate Software Engineer",
+   "url": "https://careers-powerschool.icims.com/jobs/53182/job",
+   "location": "Plano, TX",
+   "opened": "2026-12-01",
+   "date_source": "page JSON-LD datePosted",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "no",
+   "level": "unlabeled",
+   "level_basis": "Associate Software Engineer - IC1; 'Minimum Qualifications 1 year or less of relevant and related work experience'",
+   "no_sponsorship": false
+  }
+ ],
+ "dropped": [],
+ "last_cycle_opened": null,
+ "last_cycle_basis": "no last-cycle posting found in tracker history or board",
+ "excluded_reason": null,
+ "no_sponsorship": false,
+ "jobs_page": "https://careers-powerschool.icims.com",
+ "jobs_spec": null,
+ "evidence": "2026-12-27: official careers page links to careers-powerschool.icims.com, which does not resolve (curl, WebFetch); board unread. Previous Associate Software Engineer kept, not verified live.",
+ "confidence": "low"
 }

@@ -1,17 +1,17 @@
 {
  "company": "GitHub",
  "tier": 3,
- "status": "not_yet",
+ "status": "unknown",
  "last_cycle_opened": "2024-08-27",
- "last_cycle_basis": "tracker: New Grad Software Engineer I first seen 2024-08-27 (githubinc.jibeapply.com/jobs/3041)",
+ "last_cycle_basis": "tracker first seen 2024-08-27 (2 yrs ago); tracker lead Software Engineer I - Managed Identity first seen 2026-12-16 (job 9615), not confirmed on the board",
  "jobs_page": "https://www.github.careers/early-in-profession",
  "jobs_spec": null,
- "jobs_spec_basis": "saved page confirmed; github.careers /api/jobs lists the full board, Apply links go to careers-githubinc.icims.com",
- "evidence": "github.careers /api/jobs read 2026-11-17 (102 postings, full): US/Canada SWE roles are Software Engineer II (2+ yrs, Enterprise Server, posted today, level II), III (2-4+ yrs), Senior, Staff or Principal. No SWE I or new-grad title live.",
- "confidence": "medium",
- "checked": "2026-11-17",
- "dropped": [],
+ "jobs_spec_basis": "careers site is Jibe-hosted; no API board in jobs.py",
+ "evidence": "2026-12-23: github.careers (early careers, job 9615, jobs API) still redirects to GitHub careers-site-unavailable notice; jibeapply and iCIMS hosts do not resolve. Board unreadable; tracker lead SWE I unverified.",
+ "confidence": "low",
+ "checked": "2026-12-23",
  "postings": [],
- "excluded_reason": null,
- "no_sponsorship": false
+ "dropped": [],
+ "no_sponsorship": false,
+ "excluded_reason": null
 }

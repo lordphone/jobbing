@@ -1,17 +1,31 @@
 {
- "company": "Capital Group",
- "tier": 5,
- "checked": "2026-11-20",
- "status": "no_program_found",
- "postings": [],
- "dropped": [],
- "last_cycle_opened": null,
- "last_cycle_basis": "none found; tracker history matched only other companies",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://capgroup.wd1.myworkdayjobs.com/capitalgroupcareers",
- "jobs_spec": "wd:capgroup/wd1/capitalgroupcareers",
- "jobs_spec_basis": "saved board unflagged; confirmed via API",
- "evidence": "2026-11-20 Workday board (40, full) read: US tech roles are Platform/Infosec Engineer III/Lead, AI Engineer Lead, Senior ML Engineer, AI Scientist IV; no entry-level SWE or early-career program.",
- "confidence": "high"
+  "company": "Capital Group",
+  "tier": 5,
+  "checked": "2026-12-27",
+  "status": "open",
+  "postings": [
+    {
+      "title": "Solutions Engineer II",
+      "url": "https://capgroup.wd1.myworkdayjobs.com/capitalgroupcareers/job/Irvine/Solutions-Engineer-II_JR7735",
+      "location": "Irvine",
+      "opened": "2026-12-16",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "\"at least two years in software engineering, solutions engineering\"",
+      "no_sponsorship": false
+    }
+  ],
+  "dropped": [],
+  "last_cycle_opened": null,
+  "last_cycle_basis": "tracker first seen 2026-09-29: Capital Group Rotational Program Data & Tech Track (LA, Charlotte, NYC), closed; not clearly SWE",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://capgroup.wd1.myworkdayjobs.com/capitalgroupcareers",
+  "jobs_spec": "wd:capgroup/wd1/capitalgroupcareers",
+  "evidence": "2026-12-27 sweep of wd:capgroup/wd1/capitalgroupcareers: read all 153. 2 possible software jobs, 1 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "board answered in full via jobs.py board"
 }

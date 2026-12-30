@@ -1,16 +1,31 @@
 {
- "company": "DuCharme, McMillen & Associates",
- "tier": 5,
- "checked": "2026-11-17",
- "postings": [],
- "dropped": [],
- "last_cycle_opened": "2025-10-24",
- "last_cycle_basis": "tracker first seen Associate Software Engineer, Fort Wayne IN, https://dmainc.wd5.myworkdayjobs.com/en-US/dma/job/Fort-Wayne-IN/Associate-Software-Engineer_REQ206",
- "excluded_reason": null,
- "no_sponsorship": true,
- "jobs_page": "https://dmainc.wd5.myworkdayjobs.com/DMA",
- "jobs_spec": "wd:dmainc/wd5/DMA",
- "status": "not_yet",
- "evidence": "Workday board (searched 2026-11-17 via API): Senior Software Engineer (5+ yrs), Data Engineer REQ779 (2-5 yrs), Associate Software Support REQ691 (support, not SWE), IT QA internships. No entry SWE live; last cycle had Associate Software Engineer (Fort Wayne). Postings say no visa sponsorship.",
- "confidence": "medium"
+  "company": "DuCharme, McMillen & Associates",
+  "tier": 5,
+  "status": "open",
+  "postings": [
+    {
+      "title": "Data Engineer",
+      "url": "https://dmainc.wd5.myworkdayjobs.com/DMA/job/Fort-Wayne-IN/Data-Engineer_REQ779",
+      "location": "Fort Wayne, IN; Indianapolis, IN",
+      "opened": "2026-11-02",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "requires 2+ years at most: \"2 to 5 years’ experience as a data engineering role\"",
+      "no_sponsorship": true
+    }
+  ],
+  "dropped": [],
+  "last_cycle_opened": "2025-10-24",
+  "last_cycle_basis": "tracker first seen 2025-10-24: Associate Software Engineer, Fort Wayne IN (dmainc Workday REQ206)",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://dmainc.wd5.myworkdayjobs.com/DMA",
+  "jobs_spec": "wd:dmainc/wd5/DMA",
+  "evidence": "2026-12-23 sweep of wd:dmainc/wd5/DMA: read all 62. 3 possible software jobs, 1 counted.",
+  "confidence": "high",
+  "checked": "2026-12-23",
+  "jobs_spec_basis": "wd:dmainc/wd5/DMA is the board its careers page uses"
 }

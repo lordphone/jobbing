@@ -1,16 +1,17 @@
 {
  "company": "The ODP Corporation (Office Depot)",
  "tier": 5,
+ "checked": "2026-12-23",
  "status": "no_program_found",
+ "postings": [],
+ "dropped": [],
  "last_cycle_opened": null,
  "last_cycle_basis": "none found",
- "jobs_page": "https://careers.officedepot.com/search/jobs",
- "jobs_spec": null,
- "evidence": "careers.officedepot.com keyword search in browser 2026-11-17: engineer returns 0 jobs; earlier run found developer 0 and software 9 merchandising/marketing/retail roles. No SWE or new-grad program.",
- "confidence": "medium",
- "checked": "2026-11-17",
- "dropped": [],
  "excluded_reason": null,
  "no_sponsorship": false,
- "postings": []
+ "jobs_page": "https://careers.officedepot.com/search/jobs",
+ "jobs_spec": null,
+ "evidence": "careers.officedepot.com browser search: software 9 results, developer 0, engineer 1 (Lead Data Engineer, Boca Raton); others are merchants or managers. No entry-level software role.",
+ "confidence": "medium",
+ "jobs_spec_basis": "no API board; careers.officedepot.com keyword search read in browser"
 }

@@ -1,17 +1,31 @@
 {
   "company": "Thorlabs",
   "tier": 5,
-  "status": "not_yet",
-  "postings": [],
+  "checked": "2026-12-27",
+  "status": "open",
+  "postings": [
+    {
+      "title": "Analytics Engineer I",
+      "url": "https://apply.workable.com/thorlabs/j/40BC2A67B2/",
+      "location": "Newton, New Jersey, United States",
+      "opened": "2026-12-08",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "new-grad title",
+      "level_basis": null,
+      "no_sponsorship": false
+    }
+  ],
   "dropped": [],
   "last_cycle_opened": "2025-09-10",
   "last_cycle_basis": "jobs.py history (tracker): Software Engineer I, Jessup MD first seen 2025-09-10 on apply.workable.com/thorlabs",
   "excluded_reason": null,
   "no_sponsorship": false,
   "jobs_page": "https://apply.workable.com/thorlabs/",
-  "jobs_spec": null,
-  "jobs_spec_basis": "Workable is Thorlabs' own board; no jobs.py spec for Workable, read via its public API",
-  "evidence": "Workable API (89 jobs, all pages) read 2026-11-20: no software engineer titles; engineering roles are test, mechanical, electrical, photonics; Summer 2027 IT and engineering internships only; Application Development Manager and Data Analyst I not entry software. Last cycle had Software Engineer I.",
-  "confidence": "medium",
-  "checked": "2026-11-20"
+  "jobs_spec": "wk:thorlabs",
+  "jobs_spec_basis": "Workable widget API answers for thorlabs; jobs.py was rate-limited (429)",
+  "evidence": "2026-12-27 sweep of wk:thorlabs: read all 79. 5 possible software jobs, 1 counted.",
+  "confidence": "high"
 }

@@ -1,16 +1,22 @@
 {
- "company": "Western Alliance",
- "tier": 5,
- "checked": "2026-11-17",
- "status": "not_yet",
- "postings": [],
- "dropped": [],
- "last_cycle_opened": "2025-09-25",
- "last_cycle_basis": "tracker first seen: Engineer I - AI Business Engineer, Phoenix",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://westernalliancebank.wd5.myworkdayjobs.com/WAB",
- "jobs_spec": "wd:westernalliancebank/wd5/WAB",
- "evidence": "Workday WAB searches (engineer, software, engineer I, analyst) read 2026-11-17 via cxs API. 2027 Development Program roles are credit analyst; Summer 2027 interns only; no Engineer I live (rest Principal, Staff, Senior, Lead). Engineer I - AI Business Engineer (Phoenix) opened 2025-09 per tracker history, so a track exists.",
- "confidence": "medium"
+  "company": "Western Alliance",
+  "tier": 5,
+  "checked": "2026-12-23",
+  "status": "closed",
+  "postings": [],
+  "dropped": [
+    {
+      "url": "https://westernalliancebank.wd5.myworkdayjobs.com/WAB/job/Columbus-OH/Engineer-I_R14252",
+      "reason": "gone: the board says closed"
+    }
+  ],
+  "last_cycle_opened": "2025-09-25",
+  "last_cycle_basis": "tracker first seen: Engineer I - AI Business Engineer, Phoenix (2025-09-25)",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://westernalliancebank.wd5.myworkdayjobs.com/WAB",
+  "jobs_spec": "wd:westernalliancebank/wd5/WAB",
+  "evidence": "2026-12-23 sweep of wd:westernalliancebank/wd5/WAB: read all 125. 0 possible software jobs, 0 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "wd:westernalliancebank/wd5/WAB is the board its careers page uses"
 }

@@ -1,6 +1,7 @@
 {
   "company": "Wellington Management",
   "tier": 5,
+  "checked": "2026-12-27",
   "status": "closed",
   "postings": [],
   "dropped": [],
@@ -10,7 +11,7 @@
   "no_sponsorship": false,
   "jobs_page": "https://wellington.wd5.myworkdayjobs.com/Campus",
   "jobs_spec": "wd:wellington/wd5/Campus",
-  "evidence": "2026-11-20: Campus board (6) and External board (128) read via Workday API: no US software role; Boston Technology Associate R94786-1 (first seen 2026-09-08) detail says CLOSED, so closed. Others are co-op, non-US, business, Quality Engineering Analyst.",
-  "confidence": "medium",
-  "checked": "2026-11-20"
+  "jobs_spec_basis": "saved Workday Campus board confirmed; External board also read",
+  "evidence": "2026-12-27 sweep of wd:wellington/wd5/Campus: read all 1; wd:wellington/wd5/External: read all 122. 1 possible software jobs, 0 counted.",
+  "confidence": "high"
 }

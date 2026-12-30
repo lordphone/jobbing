@@ -1,26 +1,31 @@
 {
   "company": "Databricks",
   "tier": 1,
-  "status": "closed",
-  "postings": [],
-  "dropped": [
+  "checked": "2026-12-27",
+  "status": "open",
+  "postings": [
     {
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=6865698002",
-      "reason": "gone: gh API 404 and the careers page redirects to the open-positions list (browser 2026-11-20)"
-    },
-    {
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=6865704002",
-      "reason": "gone: gh API 404, not in the 898-job board, careers page redirects to the open-positions list"
+      "title": "Solutions Engineer",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8886944002",
+      "location": "Chicago, Illinois",
+      "opened": "2026-10-15",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "'2+ years of technical experience in a customer-facing solutions engineering role'",
+      "no_sponsorship": false
     }
   ],
+  "dropped": [],
   "last_cycle_opened": "2025-08-08",
   "last_cycle_basis": "jobs.py history: New Grad 2026: Software Engineer first seen 2025-08-08 (Bellevue, Mountain View, San Francisco)",
   "excluded_reason": null,
   "no_sponsorship": false,
   "jobs_page": "https://job-boards.greenhouse.io/databricks",
   "jobs_spec": "gh:databricks",
-  "evidence": "gh:databricks full board (898) read 2026-11-20: the US/Vancouver Software Engineer New Grad (2027 Start) reqs 6865698002 and 6865704002 seen live 2026-11-17 are gone (API 404, careers page redirects to list). Only EU new-grad SWE (Aarhus, Amsterdam, Berlin, London) and US Product Design New Grad remain; Infrastructure and Web Products SWE need 3+ yrs.",
+  "evidence": "2026-12-27 sweep of gh:databricks: read all 716. 11 possible software jobs, 1 counted.",
   "confidence": "high",
-  "checked": "2026-11-20",
-  "jobs_spec_basis": "saved board confirmed; careers page job links are Greenhouse gh_jid"
+  "jobs_spec_basis": "gh:databricks is the board its careers page uses"
 }

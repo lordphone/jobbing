@@ -1,16 +1,40 @@
 {
- "company": "CIBC",
- "tier": 5,
- "checked": "2026-11-20",
- "status": "closed",
- "postings": [],
- "dropped": [],
- "last_cycle_opened": "2026-03-25",
- "last_cycle_basis": "tracker 'Associate Technology Graduate Rotational Program' Toronto 2026-03-25 (TGRP is for former CIBC co-ops); TGRP Toronto reposted 2026-08-05 and 2026-08-24 on the campus board; Chicago Software Engineer I 2026-04-07 and SWE Apprentice 2026-03-23 (no sponsorship)",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://cibc.wd3.myworkdayjobs.com/search",
- "jobs_spec": "wd:cibc/wd3/search",
- "evidence": "Workday full board (581) and API searches re-run 2026-11-20 (software engineer, graduate, developer, 2027, ML): TLAP Associate AI Scientist (Toronto) still gone. Remaining engineering roles are Senior/Sr Consultant or Chicago Sr Software Engineer; 2027 postings are summer internships. No entry SWE open.",
- "confidence": "medium"
+  "company": "CIBC",
+  "tier": 5,
+  "status": "open",
+  "last_cycle_opened": "2026-03-25",
+  "last_cycle_basis": "tracker 'Associate Technology Graduate Rotational Program' Toronto 2026-03-25 (TGRP is for former CIBC co-ops); Chicago Software Engineer I 2026-04-07 and SWE Apprentice 2026-03-23 (no sponsorship)",
+  "jobs_page": "https://cibc.wd3.myworkdayjobs.com/search",
+  "jobs_spec": "wd:cibc/wd3/search",
+  "jobs_spec_basis": "saved board confirmed; full search board read 2026-12-20",
+  "evidence": "2026-12-27 sweep of wd:cibc/wd3/search: read all 630; wd:cibc/wd3/Campus: read all 21. 10 possible software jobs, 1 counted.",
+  "confidence": "high",
+  "checked": "2026-12-27",
+  "dropped": [
+    {
+      "url": "https://cibc.wd3.myworkdayjobs.com/search/job/Toronto-ON/Java-Application-Developer_2625655",
+      "reason": "gone: the board says closed"
+    },
+    {
+      "url": "https://cibc.wd3.myworkdayjobs.com/search/job/Toronto-ON/Java-Application-Developer_2625656",
+      "reason": "gone: the board says closed"
+    }
+  ],
+  "postings": [
+    {
+      "title": "Data Security Engineer",
+      "url": "https://cibc.wd3.myworkdayjobs.com/search/job/Toronto-ON/Data-Security-Engineer_2625263",
+      "location": "Toronto, ON",
+      "opened": "2026-12-14",
+      "date_source": "job board",
+      "deadline": "2026-12-28",
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "\"2-3 years of experience in Java or Python\"",
+      "no_sponsorship": false
+    }
+  ],
+  "excluded_reason": null,
+  "no_sponsorship": false
 }

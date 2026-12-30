@@ -1,17 +1,70 @@
 {
   "company": "Jack Henry & Associates",
   "tier": 5,
-  "checked": "2026-11-17",
-  "status": "closed",
-  "postings": [],
+  "checked": "2026-12-23",
+  "status": "open",
+  "postings": [
+    {
+      "title": "Early Career Software Engineer (Hybrid position)",
+      "url": "https://careers.jackhenry.com/job/monett/software-engineer-early-career/42859/104784225472",
+      "location": "Monett, Missouri, United States; Springfield, Missouri, United States",
+      "opened": "2026-12-17",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "new-grad title",
+      "level_basis": null,
+      "no_sponsorship": true
+    },
+    {
+      "title": "Install Programmer Analyst (Traveling)",
+      "url": "https://careers.jackhenry.com/job/springfield/install-programmer-analyst-traveling/42859/104480299904",
+      "location": "Springfield, Missouri, United States; Allen, Texas, United States; Birmingham, Alabama, United States; Cedar Falls, Iowa, United States; Charlotte, North Carolina, United States; Lenexa, Kansas, United States; Louisville, Kentucky, United States; Monett, Missouri, United States",
+      "opened": "2026-12-11",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "Programmer analyst, \"Minimum 18 months\" programming through education or job",
+      "no_sponsorship": false
+    },
+    {
+      "title": "Software Engineer",
+      "url": "https://careers.jackhenry.com/job/monett/software-engineer/42859/104771172128",
+      "location": "Monett, MO; Allen, TX; Birmingham, AL; Cedar Falls, IA; Charlotte, NC; Louisville, KY; Springfield, MO; Overland Park, KS",
+      "opened": "2026-12-17",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "\"Recent college graduates with a bachelor's degree ... OR a minimum of 2 years\"",
+      "no_sponsorship": true
+    },
+    {
+      "title": "UI Software Engineer II",
+      "url": "https://careers.jackhenry.com/job/springfield/ui-software-engineer-ii/42859/104449253232",
+      "location": "Springfield, Missouri, United States; Allen, Texas, United States; Birmingham, Alabama, United States; Cedar Falls, Iowa, United States; Charlotte, North Carolina, United States; Louisville, Kentucky, United States; Monett, Missouri, United States",
+      "opened": "2026-12-10",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "'completed bachelor's degree ... or a minimum of 2 years'",
+      "no_sponsorship": true
+    }
+  ],
   "dropped": [],
   "last_cycle_opened": "2026-05",
-  "last_cycle_basis": "tracker: Software Engineer Entry Level posted 2026-05-12; Software Engineer I remote 2026-07-05; posts entry-level ad hoc",
+  "last_cycle_basis": "tracker 2026-05: Software Engineer Entry Level posted 2026-05-12; Software Engineer I remote 2026-07-05; posts entry-level ad hoc",
   "excluded_reason": null,
   "no_sponsorship": false,
   "jobs_page": "https://careers.jackhenry.com",
-  "jobs_spec": null,
-  "evidence": "careers.jackhenry.com searches (software engineer, developer, associate, entry level, early career, graduate) read over HTTP 2026-11-17: titles are Staff, Senior, II (2+ yrs, level II), III, Manager, C#/SQL (4+ yrs). No entry-level SWE live; tracker Software Engineer I (2026-07-05) is gone, so closed.",
-  "confidence": "medium",
-  "jobs_spec_basis": "no API board; careers.jackhenry.com (TalentBrew) search pages read over HTTP"
+  "jobs_spec": "tb:careers.jackhenry.com",
+  "jobs_spec_basis": "no API; careers.jackhenry.com TalentBrew site read over HTTP",
+  "evidence": "2026-12-23 sweep of tb:careers.jackhenry.com: read all 80. 14 possible software jobs, 4 counted.",
+  "confidence": "high"
 }

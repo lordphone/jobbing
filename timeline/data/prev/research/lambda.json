@@ -1,16 +1,31 @@
 {
- "company": "Lambda",
- "tier": 3,
- "checked": "2026-11-17",
- "status": "no_program_found",
- "postings": [],
- "dropped": [],
- "last_cycle_opened": null,
- "last_cycle_basis": "no new-grad SWE found; tracker 2025-10 postings were Cloud Support Engineer I (support, not SWE)",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://jobs.ashbyhq.com/lambda",
- "jobs_spec": "ashby:lambda",
- "evidence": "2026-11-17 Ashby full board (97) read. Software Engineer - Data Center Tooling (posted 11-14) asks 5+ years; Security Engineer 5+. Unlabeled engineers are security and data-center operations. No entry-level SWE.",
- "confidence": "high"
+  "company": "Lambda",
+  "tier": 3,
+  "checked": "2026-12-23",
+  "status": "open",
+  "postings": [
+    {
+      "title": "Software Engineer – Identity & Access Management",
+      "url": "https://jobs.ashbyhq.com/Lambda/9f67b0c1-e5ff-4478-943a-f9d640bd0e1a",
+      "location": "Bellevue Office; San Jose Office (First St); San Francisco Office (Fremont St)",
+      "opened": "2026-12-18",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "\"2+ years of backend or platform engineering\"; learning and mentoring duties",
+      "no_sponsorship": false
+    }
+  ],
+  "dropped": [],
+  "last_cycle_opened": null,
+  "last_cycle_basis": "tracker history: only Cloud Support Engineer I (2025-09), not SWE",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://jobs.ashbyhq.com/lambda",
+  "jobs_spec": "ashby:lambda",
+  "evidence": "2026-12-23 sweep of ashby:lambda: read all 116. 4 possible software jobs, 1 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "ashby:lambda is the board its careers page uses"
 }

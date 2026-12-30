@@ -1,30 +1,57 @@
 {
- "company": "Centific",
- "tier": 5,
- "checked": "2026-11-17",
- "status": "open",
- "postings": [
-  {
-   "title": "SDE2-2",
-   "url": "https://centific.wd1.myworkdayjobs.com/Centific_Global/job/Remote-Work-USA/SDE2-2_JR107318-1",
-   "location": "Remote (US)",
-   "opened": "2026-05-19",
-   "date_source": "workday startDate",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "unlabeled",
-   "level_basis": "'Entry-level position' in posting text; Salary: $80K - $110K annually",
-   "no_sponsorship": false
-  }
- ],
- "dropped": [],
- "last_cycle_opened": null,
- "last_cycle_basis": "no entry-level SWE posting between 2025-07 and 2026-01 in tracker history",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://centific.wd1.myworkdayjobs.com/Centific_Global",
- "jobs_spec": "wd:centific/wd1/Centific_Global",
- "evidence": "Workday searches (software, engineer, developer) read 2026-11-17 via cxs API: SDE2-2 (Remote US, startDate 2026-05-19) live, canApply true, text says Entry-level position, $80K-$110K. AI Engineer (no entry label, PhD preferred) and Applied RL Engineer (3+ yrs) not counted; others Asia or senior.",
- "confidence": "medium"
+  "checked": "2026-12-23",
+  "postings": [
+    {
+      "title": "AI Research Engineer: Vision AI / VLM / Physical AI",
+      "url": "https://centific.wd1.myworkdayjobs.com/Centific_Global/job/Remote-Work-USA/AI-Research-Engineer--Vision-AI---VLM---Physical-AI_JR107045",
+      "location": "Remote Work( USA)",
+      "opened": "2026-11-17",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "\"Masters/Ph.D\", \"Mentorship\" from senior engineers, $90K",
+      "no_sponsorship": false
+    },
+    {
+      "title": "Cloud infrastructure Engineer",
+      "url": "https://centific.wd1.myworkdayjobs.com/Centific_Global/job/Redmond-Washington/Cloud-infrastructure-Engineer_JR108792-1",
+      "location": "Redmond, Washington",
+      "opened": "2026-12-23",
+      "date_source": "job board",
+      "deadline": "2026-12-28",
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "\"Bachelor's Degree or Diploma\", \"Strong learning ability\", \"$82K/yr\" entry pay",
+      "no_sponsorship": false
+    },
+    {
+      "title": "SDE2-2",
+      "url": "https://centific.wd1.myworkdayjobs.com/Centific_Global/job/Remote-Work-USA/SDE2-2_JR107318-1",
+      "location": "Remote Work( USA)",
+      "opened": "2026-05-19",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "'Entry-level position'",
+      "no_sponsorship": false
+    }
+  ],
+  "dropped": [],
+  "last_cycle_opened": null,
+  "last_cycle_basis": "no entry-level SWE posting between 2025-07 and 2026-01 in tracker history",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "company": "Centific",
+  "tier": 5,
+  "status": "open",
+  "jobs_page": "https://centific.wd1.myworkdayjobs.com/Centific_Global",
+  "jobs_spec": "wd:centific/wd1/Centific_Global",
+  "evidence": "2026-12-23 sweep of wd:centific/wd1/Centific_Global: read all 60. 5 possible software jobs, 3 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "wd:centific/wd1/Centific_Global is the board its careers page uses"
 }

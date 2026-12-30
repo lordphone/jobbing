@@ -1,16 +1,17 @@
 {
  "company": "CBRE Group",
  "tier": 5,
- "checked": "2026-11-17",
+ "checked": "2026-12-23",
  "status": "no_program_found",
  "postings": [],
  "dropped": [],
  "last_cycle_opened": null,
- "last_cycle_basis": null,
+ "last_cycle_basis": "no tracker history found",
  "excluded_reason": null,
  "no_sponsorship": false,
  "jobs_page": "https://careers.cbre.com/en_US/careers/SearchJobs",
  "jobs_spec": null,
- "evidence": "careers.cbre.com software engineer search in browser 2026-11-17 (154): US roles Software Sr Engineer Richardson, Software Engineer Analyst HVAC Controls; entry roles India only. No entry SWE.",
- "confidence": "medium"
+ "jobs_spec_basis": "careers.cbre.com is CBRE own Avature site; blocks scripts, read in browser",
+ "evidence": "Browser read of all 147 software engineer results: software titles are India; US hits are director/manager, HVAC controls and automation. Application Developer is building-controls support, not software engineering.",
+ "confidence": "high"
 }

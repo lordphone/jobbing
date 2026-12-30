@@ -1,8 +1,8 @@
 {
  "company": "RealPage",
  "tier": 5,
- "checked": "2026-11-17",
- "status": "no_program_found",
+ "checked": "2026-12-23",
+ "status": "unknown",
  "postings": [],
  "dropped": [],
  "last_cycle_opened": null,
@@ -11,6 +11,6 @@
  "no_sponsorship": false,
  "jobs_page": "https://careers-realpagepms.icims.com/jobs/search",
  "jobs_spec": null,
- "evidence": "iCIMS list (40 jobs, in_iframe HTTP view, all pages) read 2026-11-17. Tech roles: Platform Engineer, Agentic AI Developer IV, Agentic AI Architect I (architecture duties), Developer Analyst II, Forward Deployed Engineer (14684, no years, senior client-facing, left out as unclear). No entry-level SWE or new-grad title.",
- "confidence": "medium"
+ "evidence": "realpage.com/careers links to careers-realpagepms.icims.com, which does not resolve (curl, WebFetch, browser). A search hit for AI Engineer I is unverified.",
+ "confidence": "low"
 }

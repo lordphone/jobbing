@@ -1,61 +1,57 @@
 {
   "company": "MuleSoft",
   "tier": 5,
-  "checked": "2026-11-17",
+  "checked": "2026-12-23",
   "status": "open",
   "postings": [
     {
+      "title": "AI Builder, Emerging Talent",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/AI-Builder--Emerging-Talent_JR370378-1",
+      "location": "California - San Francisco; Illinois - Chicago; New York - New York",
+      "opened": "2026-12-09",
+      "date_source": "job board",
+      "deadline": "2027-01-01",
+      "grad_window": "Start Summer 2027",
+      "live_verified": "api",
+      "level": "new-grad title",
+      "level_basis": null,
+      "no_sponsorship": false
+    },
+    {
       "title": "AI Labs Rotational Fellowship, Emerging Talent",
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/AI-Labs-Rotational-Fellowship--Emerging-Talent_JR367643-1",
-      "location": "San Francisco, CA; Seattle, WA; New York, NY",
+      "location": "California - San Francisco; Washington - Seattle; New York - New York",
       "opened": "2026-11-12",
-      "date_source": "workday startDate",
+      "date_source": "job board",
       "deadline": null,
       "grad_window": "Cohort start July 6, 2027",
       "live_verified": "api",
       "level": "new-grad title",
-      "level_basis": "Futureforce University Recruiting, Software Engineering category, new graduates, cohort start July 2027",
+      "level_basis": null,
       "no_sponsorship": false
     },
     {
       "title": "Software Engineering AMTS (College Grad)",
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Software-Engineering-AMTS--College-Grad-_JR368047-1",
-      "location": "San Francisco, CA; Palo Alto, CA; New York, NY; Seattle, WA; Bellevue, WA; Dallas, TX; Indianapolis, IN",
+      "location": "California - San Francisco; California - Palo Alto; New York - New York; Washington - Seattle; Washington - Bellevue; Texas - Dallas; Indiana - Indianapolis",
       "opened": "2026-08-05",
-      "date_source": "workday postedOn (earlier run, old req JR355250-1); this repost startDate 2026-11-11",
+      "date_source": "job board",
       "deadline": null,
       "grad_window": null,
       "live_verified": "api",
       "level": "new-grad title",
-      "level_basis": "AMTS (College Grad) title; year-long graduate program for college graduates",
+      "level_basis": null,
       "no_sponsorship": false
     }
   ],
-  "dropped": [
-    {
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Software-Engineering-AMTS--College-Grad-_JR355250-1",
-      "reason": "reposted: https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Software-Engineering-AMTS--College-Grad-_JR368047-1"
-    },
-    {
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/AI-Labs-Rotational-Fellowship--Emerging-Talent_JR363678-1",
-      "reason": "gone: Workday detail answers 403 permission denied (req taken down) on 2026-11-17 and it is absent from the board"
-    },
-    {
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Washington-DC---Remote/Missionforce---Associate-Forward-Deployed-Engineer--FDE---Public-Sector_JR333171",
-      "reason": "ruled out: \"Must be a U.S. citizen\" and 3-7 years of experience"
-    },
-    {
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Value-Acceleration-Engineer-MTS_JR360493-1",
-      "reason": "gone: Workday detail answers 403 permission denied (req taken down) on 2026-11-17 and it is absent from the board"
-    }
-  ],
+  "dropped": [],
   "last_cycle_opened": "2025-08-12",
   "last_cycle_basis": "Salesforce-wide Software Engineering AMTS New Grad first seen 2025-08-12 (jobs.py history Salesforce); not company-specific",
   "excluded_reason": null,
   "no_sponsorship": false,
   "jobs_page": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site",
   "jobs_spec": "wd:salesforce/wd12/External_Career_Site",
-  "evidence": "2026-11-17 Salesforce Workday (1565) searched via cxs API (college grad, AMTS, new grad, early career, fellowship, 2027 and more): AMTS College Grad JR368047-1 and AI Labs Rotational Fellowship JR367643-1 live (canApply true). Forward Deployment Engineer MTS JR360493-1 is gone (403, off the board). Other MTS roles ask 3+ yrs.",
-  "confidence": "medium",
-  "jobs_spec_basis": "Salesforce parent board; MuleSoft posts under Salesforce Workday; jobs.py errored so read cxs API directly"
+  "evidence": "2026-12-23 sweep of wd:salesforce/wd12/External_Career_Site: read all 1176. 0 possible software jobs, 3 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "wd:salesforce/wd12/External_Career_Site is the board its careers page uses"
 }

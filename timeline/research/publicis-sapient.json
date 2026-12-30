@@ -1,21 +1,17 @@
 {
-  "company": "Publicis Sapient",
-  "tier": 5,
-  "checked": "2026-11-20",
-  "status": "closed",
-  "postings": [],
-  "dropped": [
-    {
-      "url": "https://careers.publicissapient.com/job-details/2026-174321-java-application-support-engineer-boston",
-      "reason": "gone: posting page says it can't find the job; not in site search API"
-    }
-  ],
-  "last_cycle_opened": null,
-  "last_cycle_basis": "no first-party or tracker history found",
-  "excluded_reason": null,
-  "no_sponsorship": false,
-  "jobs_page": "https://careers.publicissapient.com/job-search",
-  "jobs_spec": null,
-  "evidence": "Site search API (100 US jobs) 2026-11-20: Java Application Support Engineer (Boston) is gone, page shows job not found. Other US tech roles are .NET, AI/ML or data and Senior or Associate Level asking 4+ yrs (read earlier).",
-  "confidence": "medium"
+ "company": "Publicis Sapient",
+ "tier": 5,
+ "checked": "2026-12-27",
+ "status": "not_yet",
+ "postings": [],
+ "dropped": [],
+ "last_cycle_opened": null,
+ "last_cycle_basis": "no entry-level SWE posting found in tracker history",
+ "excluded_reason": null,
+ "no_sponsorship": false,
+ "jobs_page": "https://careers.publicissapient.com/job-search",
+ "jobs_spec": null,
+ "evidence": "Browser read all 74 US titles (Canada: 4, none engineering entry). Non-senior engineering titles unchanged (SDE II, FDE AI, .NET, AI/ML, DevOps), previously read as 4+ years or not entry-level.",
+ "confidence": "medium",
+ "jobs_spec_basis": "company job-search page; read in browser, no API spec"
 }

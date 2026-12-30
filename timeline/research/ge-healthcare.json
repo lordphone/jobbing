@@ -1,22 +1,17 @@
 {
- "postings": [],
- "dropped": [
-  {
-   "url": "https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/Waukesha/Edison-Engineering-Development-Program_R4043922-1",
-   "reason": "gone: Workday posting API 404 and req not on the board (rechecked 2026-11-20)"
-  }
- ],
- "last_cycle_opened": "2025-11-25",
- "last_cycle_basis": "tracker: Software Engineer 1 - MIM Platform (Orange, OH) first seen 2025-11-25",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_spec": "wd:gehc/wd5/GEHC_ExternalSite",
- "confidence": "medium",
- "checked": "2026-11-20",
- "company": "GE HealthCare",
- "tier": 5,
- "status": "closed",
- "jobs_page": "https://careers.gehealthcare.com/global/en/search-results",
- "jobs_spec_basis": "saved board confirmed; careers page search results come from gehc Workday",
- "evidence": "Workday cxs searches (software engineer, early career, graduate, software developer) read 2026-11-20: US software roles are Senior/Staff/Manager or firmware; entry-level SWE roles are Bengaluru/Europe. Edison EDP Waukesha R4043922 still gone, so closed."
+  "company": "GE HealthCare",
+  "tier": 5,
+  "status": "not_yet",
+  "last_cycle_opened": "2025-11-25",
+  "last_cycle_basis": "tracker first seen 2025-11-25: Software Engineer 1 - MIM Platform (Orange, OH); Software Engineer 1 reposted 2026-01-23 and 2026-04-28",
+  "jobs_page": "https://careers.gehealthcare.com/global/en/search-results",
+  "jobs_spec": "wd:gehc/wd5/GEHC_ExternalSite",
+  "jobs_spec_basis": "board read in full via API (1106 postings)",
+  "evidence": "2026-12-27 sweep of wd:gehc/wd5/GEHC_ExternalSite: read all 1067. 50 possible software jobs, 0 counted.",
+  "confidence": "high",
+  "checked": "2026-12-27",
+  "postings": [],
+  "dropped": [],
+  "excluded_reason": null,
+  "no_sponsorship": false
 }

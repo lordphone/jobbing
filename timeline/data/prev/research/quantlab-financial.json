@@ -1,7 +1,8 @@
 {
  "company": "Quantlab Financial",
  "tier": 3,
- "checked": "2026-11-17",
+ "checked": "2026-12-23",
+ "status": "no_program_found",
  "postings": [],
  "dropped": [],
  "last_cycle_opened": null,
@@ -10,8 +11,7 @@
  "no_sponsorship": false,
  "jobs_page": "https://jobs.jobvite.com/quantlab/?nl=1&fr=false",
  "jobs_spec": null,
- "status": "no_program_found",
- "evidence": "Jobvite careers page read 2026-11-17 says there are currently no open jobs. quantlab.com careers only embeds that list; no campus or new-grad page.",
- "confidence": "medium",
- "jobs_spec_basis": "No API; Jobvite page read over HTTP."
+ "jobs_spec_basis": "careers page is the Jobvite board; listing page read directly",
+ "evidence": "jobs.jobvite.com/quantlab says there are currently no open jobs; no campus program or tracker history found.",
+ "confidence": "medium"
 }

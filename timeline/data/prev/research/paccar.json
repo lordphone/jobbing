@@ -1,16 +1,31 @@
 {
- "company": "PACCAR",
- "tier": 5,
- "checked": "2026-11-17",
- "status": "not_yet",
- "postings": [],
- "dropped": [],
- "last_cycle_opened": "2025-10",
- "last_cycle_basis": "2025-10 tracker history: PACCAR entry-level software/IT roles first seen 2025-10",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://jobs.paccar.com",
- "jobs_spec": null,
- "evidence": "jobs.paccar.com search read over HTTP 2026-11-17: US software roles need 5+ yrs (Robotics SWE 1, Embedded Application SWE, Software Integration Test, Embedded Systems) or 7+ (Data & Engineering Applications); Associate Data Scientist needs 5+. Associate SWE roles are Pune. Purchasing Data Engineer Bellevue is analytics, left out. US entries are interns.",
- "confidence": "medium"
+  "company": "PACCAR",
+  "tier": 5,
+  "status": "open",
+  "last_cycle_opened": "2025-10",
+  "last_cycle_basis": "tracker first seen 2025-10",
+  "jobs_page": "https://jobs.paccar.com",
+  "jobs_spec": "sf:jobs.paccar.com",
+  "evidence": "2026-12-23 sweep of sf:jobs.paccar.com: read all 231. 29 possible software jobs, 1 counted.",
+  "confidence": "high",
+  "checked": "2026-12-23",
+  "dropped": [],
+  "postings": [
+    {
+      "title": "Robotics Software Engineer 1",
+      "url": "https://jobs.paccar.com/job/Chillicothe-Robotics-Software-Engineer-1-OH-45601-8829/1419447833/",
+      "location": "Chillicothe, OH, US, 45601-8829",
+      "opened": "2026-12-12",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "new-grad title",
+      "level_basis": null,
+      "no_sponsorship": false
+    }
+  ],
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_spec_basis": "sf:jobs.paccar.com is the board its careers page uses"
 }

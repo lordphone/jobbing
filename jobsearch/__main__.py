@@ -12,11 +12,6 @@ from .decide import preferences
 TOKENS = 4200  # what reading one posting cost on average in the December 25 trial
 
 
-def tiers(s):
-    lo, _, hi = s.partition('-')
-    return int(lo), int(hi or lo)
-
-
 def parser():
     p = argparse.ArgumentParser(prog='jobsearch', description=__doc__)
     sub = p.add_subparsers(dest='command', required=True)
@@ -24,22 +19,25 @@ def parser():
     def add(name, text):
         return sub.add_parser(name, help=text, description=text)
     c = add('collect', 'read the boards that are due')
-    c.add_argument('--tier', type=tiers, default=(1, 5))
     c.add_argument('--only', help='company names, separated by |')
-    c.add_argument('--force', action='store_true', help='also try boards still waiting after a failure')
-    c.add_argument('--seconds', type=int, default=3600)
+    c.add_argument('--seconds', type=int, help='stop after this long; without it, every board is read')
     sn = add('seen', 'save a board an agent read in the browser')
-    sn.add_argument('spec', choices=sorted(sources.BROWSER))
+    sn.add_argument('spec', help='the board, as sites-to-open names it')
     sn.add_argument('file', help='a JSON list of {title, loc, url, text?, date?}')
     sn.add_argument('--full', action='store_true', help='every page of the list was read')
     tx = add('texts', 'save descriptions an agent copied in the browser')
     tx.add_argument('file', help='JSON: {link: text}')
+    nr = add('not-read', 'record a board the browser could not read either')
+    nr.add_argument('spec')
+    nr.add_argument('outcome', choices=('blocked', 'failed'), help='blocked: refused us, a CAPTCHA or a sign-in; failed: down or broken')
+    nr.add_argument('why', nargs='+')
+    add('sites-to-open', 'list the job boards an agent has to read in the browser')
     op = add('to-open', 'list the pages an agent has to open in the browser')
     op.add_argument('--limit', type=int)
     pg = add('pages', "save the postings agents opened, copied from the agents' logs")
     pg.add_argument('logs', nargs='+')
     d = add('describe', 'fetch missing and old descriptions')
-    d.add_argument('--seconds', type=int, default=1800)
+    d.add_argument('--seconds', type=int, help='stop after this long; without it, every page is opened')
     d.add_argument('--limit', type=int)
     dd = add('describe-dropped', 'fetch the text of recent postings the rules dropped, to measure what they lose')
     dd.add_argument('--since', required=True, help='posted on or after this day, YYYY-MM-DD')
@@ -85,7 +83,7 @@ def parser():
 def run(store, a):
     """Commands that change something: recorded, one at a time."""
     if a.command == 'collect':
-        collect.collect(store, sources.boards(), tiers=a.tier, only=set(a.only.split('|')) if a.only else None, force=a.force, seconds=a.seconds)
+        collect.collect(store, sources.boards(), only=set(a.only.split('|')) if a.only else None, seconds=a.seconds)
         collect.reconsider(store, preferences())
     elif a.command == 'seen':
         with open(a.file) as f:
@@ -93,6 +91,10 @@ def run(store, a):
     elif a.command == 'texts':
         with open(a.file) as f:
             collect.texts(store, json.load(f))
+    elif a.command == 'not-read':
+        collect.not_read(store, sources.boards(), a.spec, a.outcome, ' '.join(a.why))
+    elif a.command == 'sites-to-open':
+        print('\n'.join(collect.sites_to_open(store, sources.boards(), sources.pages())))
     elif a.command == 'to-open':
         print('\n'.join(collect.to_open(store, limit=a.limit)))
     elif a.command == 'pages':
@@ -164,25 +166,19 @@ def show(store, a):
         print('\n'.join(bad) or 'every answer passes')
         return int(bool(bad))
     elif a.command == 'sheet':
-        for r in measure.sheet(store, preferences(), a.n):
+        for r in measure.sheet(store, a.n):
             print(f'- [{r["company"]}: {r["title"]}]({r["url"]}) {r["loc"]}')
     elif a.command == 'queue':
         prefs = preferences()
         todo = reading.waiting(store, prefs=prefs)
         read = len({(r['company'], r['title'].lower(), r['desc_hash']) for r in todo})
         where, names = len(reading.waiting_places(store, prefs)), len(reading.waiting_titles(store, prefs))
-        blank = sum(places.worth_reading(store, r['loc']) for r in store.db.execute(
-            f'SELECT loc FROM jobs WHERE closed IS NULL AND title_ok = 1 AND desc_hash IS NULL {reading.in_window(prefs)}', collect.window(prefs)))
-        print(f'waiting, posted since {prefs["since"]}:')
+        blank = sum(places.worth_reading(store, r['loc']) for r in reading.open_jobs(store, 'title_ok = 1 AND desc_hash IS NULL', prefs))
+        print(f'waiting, posted since {prefs["since"]}:' if prefs['since'] else 'waiting, any posting date:')
         print(f'  locations to sort: {where:,}\n  titles to sort: {names:,}\n  descriptions to fetch: {blank:,}')
         print(f'  postings to read: {read:,}, about {read * TOKENS / 1e6:.1f} million tokens')
-        print(f'older or outside his areas, not read unless he asks: {len(reading.waiting(store)) - len(todo):,}')
-        for r in measure.needs_him(store):
-            print(f'  needs a browser: tier {r["tier"]} {r["company"]} ({r["spec"]}): {r["last_outcome"]}, {r["last_note"]}')
-        by = {}
-        for company, t, page in sources.unscripted():
-            by.setdefault(t, []).append(company)
-        print('companies with no board a script reads: ' + ', '.join(f'tier {t}: {len(c)}' for t, c in sorted(by.items())))
+        print(f'{"older or " if prefs["since"] else ""}outside his areas, not read unless he asks: {len(reading.waiting(store)) - len(todo):,}')
+        print('\n'.join(measure.unread_boards(store)))
     return 0
 
 

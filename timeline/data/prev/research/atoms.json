@@ -1,36 +1,70 @@
 {
- "company": "Atoms",
- "tier": 4,
- "checked": "2026-11-17",
- "status": "open",
- "postings": [
-  {
-   "title": "AI Researcher - New Grad (BS/MS)",
-   "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8948844002",
-   "location": "San Francisco, CA; Mountain View, CA",
-   "opened": "2026-11-17",
-   "date_source": "greenhouse first_published",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "new-grad title",
-   "level_basis": "title AI Researcher - New Grad (BS/MS); recent graduate or completing a Bachelor's or Master's; trains and fine-tunes ML models, Python/C++; $170,000",
-   "no_sponsorship": false
-  }
- ],
- "dropped": [
-  {
-   "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8687930002",
-   "reason": "gone: Greenhouse API 404 and the job page redirects to the board with error=true; not on the full board"
-  }
- ],
- "last_cycle_opened": null,
- "last_cycle_basis": "none found; tracker 2025-07 Berkeley SWE posting was a different role",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://atoms.co/openroles",
- "jobs_spec": "gh:cssmerge",
- "jobs_spec_basis": "previous run confirmed gh:cssmerge is this company; board lists the New Grad SWE role",
- "evidence": "gh:cssmerge full board (347) read 2026-11-17. Software Engineer - New Grad (8687930002) is gone (API 404, page redirects to board). New AI Researcher - New Grad (BS/MS), SF/Mountain View, first published 2026-11-17, counted as an ML role; PhD version not counted. Other US SWE roles ask 2-3+ yrs or are senior pay.",
- "confidence": "medium"
+  "company": "Atoms",
+  "tier": 4,
+  "checked": "2026-12-23",
+  "status": "open",
+  "postings": [
+    {
+      "title": "AI Researcher - New Grad (BS/MS)",
+      "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8980549002",
+      "location": "San Francisco, CA",
+      "opened": "2026-11-17",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "new-grad title",
+      "level_basis": null,
+      "no_sponsorship": false
+    },
+    {
+      "title": "Full Stack Engineer",
+      "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8982048002",
+      "location": "San Francisco, CA",
+      "opened": "2026-12-11",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "\"2+ years building fullstack systems\"",
+      "no_sponsorship": false
+    },
+    {
+      "title": "Robotics Controls Engineer",
+      "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8980473002",
+      "location": "San Francisco, CA",
+      "opened": "2026-12-11",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "\"2+ years of professional (non-internship) software development experience\"",
+      "no_sponsorship": false
+    },
+    {
+      "title": "Robotics Planning Engineer",
+      "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8980437002",
+      "location": "San Francisco, CA",
+      "opened": "2026-12-11",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "\"2+ years of professional (non-internship) software development experience\"",
+      "no_sponsorship": false
+    }
+  ],
+  "dropped": [],
+  "last_cycle_opened": null,
+  "last_cycle_basis": "none found; tracker 2025-07 Berkeley SWE posting was a different role",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://atoms.co/openroles",
+  "jobs_spec": "gh:cssmerge",
+  "evidence": "2026-12-23 sweep of gh:cssmerge: read all 299. 22 possible software jobs, 4 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "saved board unchanged; board is gh:cssmerge"
 }

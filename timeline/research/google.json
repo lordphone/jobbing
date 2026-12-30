@@ -1,31 +1,57 @@
 {
- "company": "Google",
- "tier": 1,
- "checked": "2026-11-20",
- "status": "open",
- "postings": [
-  {
-   "title": "Software Engineer II, Early Career",
-   "url": "https://www.google.com/about/careers/applications/jobs/results/109116638069957318-software-engineer-ii-early-career",
-   "location": "Mountain View, CA; Kirkland, WA; Los Angeles, CA; Madison, WI; New York, NY; Palo Alto, CA; Pittsburgh, PA; Raleigh, NC; Durham, NC; San Bruno, CA; Seattle, WA; Sunnyvale, CA",
-   "opened": "on or before 2026-11-03",
-   "date_source": "page text (no posted date shown); tracker first seen 2026-11-01",
-   "deadline": "at least 2026-11-27",
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "new-grad title",
-   "level_basis": "Title says Early Career, target_level=EARLY; min quals Bachelors + 1 year software development",
-   "no_sponsorship": false
-  }
- ],
- "dropped": [],
- "last_cycle_opened": "2025-09-30",
- "last_cycle_basis": "tracker first-seen 2025-09-30, New Grad 2026: Software Engineer",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://www.google.com/about/careers/applications/jobs/results/?target_level=EARLY&location=United%20States",
- "jobs_spec": null,
- "evidence": "Google careers HTML (EARLY level, US, pages 1-5, plus q=software engineer) and the posting page re-read 2026-11-20 via HTTP. SWE II Early Career (1 yr min, Apply loaded, window open until at least 2026-11-27) live. Tracker lead 84680705375642310 is the PhD-only Early Career SWE, ruled out. Other EARLY roles are not SWE.",
- "confidence": "medium",
- "jobs_spec_basis": "no API; google.com/about/careers is Google's own site"
+  "company": "Google",
+  "tier": 1,
+  "status": "open",
+  "last_cycle_opened": "2025-09-30",
+  "last_cycle_basis": "tracker first-seen 2025-09-30, New Grad 2026: Software Engineer",
+  "jobs_page": "https://www.google.com/about/careers/applications/jobs/results/?target_level=EARLY&location=United%20States",
+  "jobs_spec": "google:",
+  "jobs_spec_basis": "no API; google.com/about/careers is Google's own site; results page HTML read directly",
+  "evidence": "2026-12-27 sweep of google:: read all 79 (Early and apprentice levels, US and Canada). 7 possible software jobs, 3 counted.",
+  "confidence": "high",
+  "checked": "2026-12-27",
+  "postings": [
+    {
+      "title": "Ads Solutions Engineer, gTech Agency and Partner Engineering",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/101995583366931142-ads-solutions-engineer-gtech-agency-and-partner-engineering",
+      "location": "Chicago, IL, USA; New York, NY, USA; Sunnyvale, CA, USA",
+      "opened": "on or before 2026-12-23",
+      "date_source": "first seen",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "No required years; page level 'Early'; pay '$102000 - $144000'",
+      "no_sponsorship": false
+    },
+    {
+      "title": "Associate Partner Solutions Engineer, gTech Ads Sellside",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/76400863932752582-associate-partner-solutions-engineer-gtech-ads-sellside",
+      "location": "San Francisco, CA, USA; New York, NY, USA",
+      "opened": "on or before 2026-12-23",
+      "date_source": "first seen",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "new-grad title",
+      "level_basis": null,
+      "no_sponsorship": false
+    },
+    {
+      "title": "Customer Solutions Engineer, AI Infrastructure, Google Cloud",
+      "url": "https://www.google.com/about/careers/applications/jobs/results/134024962674434758-customer-solutions-engineer-ai-infrastructure-google-cloud",
+      "location": "Kirkland, WA, USA",
+      "opened": "on or before 2026-12-23",
+      "date_source": "first seen",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "Page level 'Early'; no required years; pay '$102000 - $144000'",
+      "no_sponsorship": false
+    }
+  ],
+  "dropped": [],
+  "excluded_reason": null,
+  "no_sponsorship": false
 }

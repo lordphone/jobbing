@@ -1,17 +1,17 @@
 {
- "checked": "2026-11-17",
+ "company": "STMicroelectronics",
+ "tier": 5,
+ "checked": "2026-12-23",
+ "status": "no_program_found",
  "postings": [],
  "dropped": [],
  "last_cycle_opened": null,
- "last_cycle_basis": "no tracker history; none found",
+ "last_cycle_basis": null,
  "excluded_reason": null,
  "no_sponsorship": false,
- "company": "STMicroelectronics",
- "tier": 5,
- "status": "no_program_found",
  "jobs_page": "https://stmicroelectronics.eightfold.ai/careers",
  "jobs_spec": "eightfold:stmicroelectronics.eightfold.ai/stmicroelectronics.com",
- "jobs_spec_basis": "jobs.py board failed; apply API at stmicroelectronics.eightfold.ai answers directly for domain stmicroelectronics.com",
- "evidence": "Eightfold careers page read in browser 2026-11-17 (query software, United States; PCSX API disabled so board spec cannot be read by script): software-related roles are only Santa Clara interns (not counted); rest are FAE, sales, ops, marketing. No entry-level SWE.",
- "confidence": "medium"
+ "evidence": "API blocked (403); browser shows 25 US jobs, newest is an experienced MEMS modeling role, rest interns, FAE and others seen 2026-12-22. No entry-level software role.",
+ "confidence": "medium",
+ "jobs_spec_basis": "saved Eightfold board confirmed in browser"
 }

@@ -1,16 +1,31 @@
 {
- "company": "Remitly",
- "tier": 4,
- "status": "closed",
- "postings": [],
- "dropped": [],
- "last_cycle_opened": "2026-04-24",
- "last_cycle_basis": "tracker history: SDE 1 postings year-round (2024-10-25, 2025-01/03/05, 2026-04-24, 2026-07-28); none inside the 2025-07..2026-01 window",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://remitly.wd5.myworkdayjobs.com/Remitly_Careers",
- "jobs_spec": "wd:remitly/wd5/Remitly_Careers",
- "evidence": "Workday CXS board (165, full) read 2026-11-17 via curl. AI Native SWE I R_106966 (tracker first seen 2026-09-24) is gone, so closed. Remaining engineering roles are SDE II / AI Native SWE II or Senior+; no entry-level title.",
- "confidence": "medium",
- "checked": "2026-11-17"
+  "company": "Remitly",
+  "tier": 4,
+  "checked": "2026-12-23",
+  "status": "open",
+  "postings": [
+    {
+      "title": "Software Development Engineer II",
+      "url": "https://remitly.wd5.myworkdayjobs.com/Remitly_Careers/job/Burnaby-British-Columbia-Canada/Software-Development-Engineer-II_R_107240",
+      "location": "Burnaby, British Columbia, Canada",
+      "opened": "2026-12-14",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "\"2+ years of experience in software engineering\"",
+      "no_sponsorship": false
+    }
+  ],
+  "dropped": [],
+  "last_cycle_opened": "2026-04-24",
+  "last_cycle_basis": "tracker history: SDE 1 postings year-round (2024-10-25, 2025-01/03/05, 2026-04-24, 2026-07-28); none inside 2025-07..2026-01 window",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://remitly.wd5.myworkdayjobs.com/Remitly_Careers",
+  "jobs_spec": "wd:remitly/wd5/Remitly_Careers",
+  "jobs_spec_basis": "saved board confirmed; full listing read",
+  "evidence": "2026-12-23 sweep of wd:remitly/wd5/Remitly_Careers: read all 120. 11 possible software jobs, 1 counted.",
+  "confidence": "high"
 }

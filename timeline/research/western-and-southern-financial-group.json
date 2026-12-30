@@ -1,17 +1,17 @@
 {
  "company": "Western & Southern Financial Group",
  "tier": 5,
- "checked": "2026-11-20",
- "status": "no_program_found",
+ "checked": "2026-12-27",
+ "status": "unknown",
+ "postings": [],
+ "dropped": [],
  "last_cycle_opened": null,
  "last_cycle_basis": "no new-grad SWE found on iCIMS board or in tracker history",
- "jobs_page": "https://careers-westernsouthern.icims.com/jobs/search",
- "jobs_spec": null,
- "evidence": "iCIMS list read over HTTP 2026-11-20 (116 jobs). Only 2027 interns (software developer, cloud, investment IT). Software Developer II/III, AI Developer III and Automation Engineer II carry a higher level; Junior Technical Analyst (Mainframe) is support. No entry SWE.",
- "confidence": "medium",
- "dropped": [],
- "postings": [],
  "excluded_reason": null,
  "no_sponsorship": false,
- "jobs_spec_basis": "iCIMS list pages read directly; no jobs.py spec"
+ "jobs_page": "https://careers-westernsouthern.icims.com/jobs/search",
+ "jobs_spec": null,
+ "evidence": "Dec 27: westernsouthern.com/careers links careers-westernsouthern.icims.com, which does not resolve (curl, WebFetch). Board unread; tracker lead Software Developer 1 (25098) unverified.",
+ "confidence": "low",
+ "jobs_spec_basis": "westernsouthern.com/careers links careers-westernsouthern.icims.com; iCIMS, no API"
 }

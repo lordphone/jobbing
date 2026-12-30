@@ -1,30 +1,17 @@
 {
- "company": "Tavern Research",
- "tier": 5,
- "checked": "2026-11-17",
- "status": "open",
- "postings": [
-  {
-   "title": "Engineer I, Digital Engagement",
-   "url": "https://ats.rippling.com/tavernresearch/jobs/328ac66c-4c82-4598-8101-3d9fa64bd436",
-   "location": "Chicago, IL",
-   "opened": "2026-07-28",
-   "date_source": "rippling createdOn",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "unlabeled",
-   "level_basis": "Qualifications: 0-2+ years of relevant experience; $85K-$120K",
-   "no_sponsorship": false
-  }
- ],
- "dropped": [],
- "last_cycle_opened": null,
- "last_cycle_basis": "no earlier-cycle postings found; trackers first saw Engineer 1 roles 2026-07-20/28 (this cycle)",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://ats.rippling.com/tavernresearch/jobs",
- "jobs_spec": null,
- "evidence": "Rippling board API (6 jobs) and posting page read 2026-11-17: Engineer I, Digital Engagement (Chicago) still listed with full description, 0-2+ yrs, no sponsorship ban. Engineer II, Data Scientist I/II and Senior Researcher left out.",
- "confidence": "high"
+  "company": "Tavern Research",
+  "tier": 5,
+  "checked": "2026-12-23",
+  "status": "closed",
+  "postings": [],
+  "dropped": [],
+  "last_cycle_opened": null,
+  "last_cycle_basis": "no earlier-cycle postings found; trackers first saw Engineer 1 roles 2026-07-20/28 (this cycle)",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://ats.rippling.com/tavernresearch/jobs",
+  "jobs_spec": "rip:tavernresearch",
+  "evidence": "2026-12-23 sweep of rip:tavernresearch: read all 3. 0 possible software jobs, 0 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "no jobs.py spec; read via Rippling public API api.rippling.com/platform/api/ats/v1/board/tavernresearch/jobs"
 }

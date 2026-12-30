@@ -1,16 +1,31 @@
 {
   "company": "athenahealth",
   "tier": 5,
-  "status": "not_yet",
+  "checked": "2026-12-27",
+  "status": "open",
+  "postings": [
+    {
+      "title": "Associate Application Security Engineer",
+      "url": "https://athenahealth.wd1.myworkdayjobs.com/External/job/Remote---MA/Associate-Application-Security-Engineer_R15689",
+      "location": "Remote - MA; Remote USA",
+      "opened": "2026-11-23",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "new-grad title",
+      "level_basis": null,
+      "no_sponsorship": true
+    }
+  ],
+  "dropped": [],
   "last_cycle_opened": "2025-12-10",
   "last_cycle_basis": "GitHub tracker first seen 2025-12-10 Software Developer AMTS Boston (not first-party)",
+  "excluded_reason": null,
+  "no_sponsorship": false,
   "jobs_page": "https://athenahealth.wd1.myworkdayjobs.com/External",
   "jobs_spec": "wd:athenahealth/wd1/External",
-  "evidence": "2026-11-20: Workday board (60, full) read. US engineering roles are Senior/Lead/Principal/Manager; MTS roles are India only; Salesforce AI Engineer (Remote USA) is prompt/low-code Senior Associate cohort, not SWE. No entry-level US SWE live.",
-  "confidence": "high",
-  "checked": "2026-11-20",
-  "postings": [],
-  "dropped": [],
-  "excluded_reason": null,
-  "no_sponsorship": false
+  "jobs_spec_basis": "saved board confirmed: API lists 70 jobs in full; careers page loads same Workday site",
+  "evidence": "2026-12-27 sweep of wd:athenahealth/wd1/External: read all 83. 2 possible software jobs, 1 counted.",
+  "confidence": "high"
 }

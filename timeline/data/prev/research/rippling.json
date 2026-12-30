@@ -1,16 +1,17 @@
 {
-  "status": "not_yet",
-  "postings": [],
-  "evidence": "Rippling ATS API (412 distinct jobs, full) 2026-11-17: US engineering roles are Summer/Winter 2027 interns, Software Engineer II (SF/NY/Seattle), Senior/Staff, managers. Software Engineer I roles are Bangalore only. No US new-grad SWE yet.",
-  "confidence": "high",
   "company": "Rippling",
   "tier": 2,
-  "checked": "2026-11-17",
+  "checked": "2026-12-23",
+  "status": "not_yet",
+  "postings": [],
   "dropped": [],
   "last_cycle_opened": "2025-08-13",
   "last_cycle_basis": "tracker first seen 2025-08-13: New Grad 2025: Software Engineer, New York NY",
   "excluded_reason": null,
   "no_sponsorship": false,
   "jobs_page": "https://ats.rippling.com/rippling/jobs",
-  "jobs_spec": null
+  "jobs_spec": "rip:rippling",
+  "jobs_spec_basis": "Rippling's own ATS (ats.rippling.com/rippling) read via its JSON API; no jobs.py spec",
+  "evidence": "2026-12-23 sweep of rip:rippling: read all 430. 6 possible software jobs, 0 counted.",
+  "confidence": "high"
 }

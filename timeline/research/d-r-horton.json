@@ -1,15 +1,15 @@
 {
   "company": "D.R. Horton",
   "tier": 5,
-  "checked": "2026-11-20",
+  "checked": "2026-12-27",
   "status": "open",
   "postings": [
     {
       "title": "Application Developer I",
       "url": "https://drhorton.taleo.net/careersection/2/jobdetail.ftl?job=2605503",
       "location": "Arlington, TX",
-      "opened": "2026-09-25",
-      "date_source": "earlier run: taleo posting date of the same job under the old link; new link dated 2026-11-09",
+      "opened": "2026-11-09",
+      "date_source": "page text (Taleo Job Posting Nov 9, 2026)",
       "deadline": null,
       "grad_window": null,
       "live_verified": "browser",
@@ -25,6 +25,7 @@
   "no_sponsorship": false,
   "jobs_page": "https://drhorton.taleo.net/careersection/2/jobsearch.ftl?lang=en",
   "jobs_spec": null,
-  "evidence": "Taleo search REST (portal 101430233) and posting 2605503 page data read 2026-11-20: Application Developer I (Arlington TX, 0-1 yrs .Net) still listed (reposted 2026-11-09, earlier 2026-09-25 date kept). Application Developer II is level II, not counted; other tech roles are Senior/Lead/Principal.",
-  "confidence": "medium"
+  "evidence": "Browser Taleo search: Application Developer I (0-1 years) still live with Quick Apply. Developer II needs 4+ years; AI/data platform engineers 5+; Network Engineer II is hardware networking.",
+  "confidence": "high",
+  "jobs_spec_basis": "Taleo careersection has no API; list read in browser pane"
 }

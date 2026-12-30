@@ -1,30 +1,43 @@
 {
-  "company": "Wendy's",
-  "tier": 5,
-  "status": "open",
-  "postings": [
-    {
-      "title": "Engineer – Reliability & Configuration",
-      "url": "https://www.wendys-talent.com/jobs/46088",
-      "location": "Dublin, OH (primarily remote)",
-      "opened": "2026-08-17",
-      "date_source": "jibe API create_date",
-      "deadline": null,
-      "grad_window": null,
-      "live_verified": "api",
-      "level": "unlabeled",
-      "level_basis": "'This entry level position will assist in the development, deployment and maintenance of configuration management'; requires 2+ yrs system design and development",
-      "no_sponsorship": false
-    }
-  ],
-  "last_cycle_basis": "none found",
-  "jobs_page": "https://www.wendys-talent.com/jobs/categories/Information+Technology",
-  "jobs_spec": null,
-  "evidence": "Wendy's Jibe API (75 jobs, full) read 2026-11-20: Engineer - Reliability & Configuration (Dublin OH, req 46088) live (page 200), entry level position, 2+ yrs. Cloud Foundations needs 3+, Lead Engineer Agentic AI senior; rest finance, ops or management.",
-  "confidence": "medium",
-  "checked": "2026-11-20",
-  "dropped": [],
-  "last_cycle_opened": null,
-  "excluded_reason": null,
-  "no_sponsorship": false
+ "company": "Wendy's",
+ "tier": 5,
+ "checked": "2026-12-27",
+ "status": "unknown",
+ "postings": [
+  {
+   "title": "Engineer - Agent Solutions",
+   "url": "https://www.wendys-talent.com/jobs/51544",
+   "location": "Columbus, OH (fully remote)",
+   "opened": "2026-11-20",
+   "date_source": "page text",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "no",
+   "level": "unlabeled",
+   "level_basis": "BS with 1-2 years of software engineering or data solutions experience; builds agent solutions 'under the direction of senior team members'; pay $74K-$126K",
+   "no_sponsorship": false
+  },
+  {
+   "title": "Engineer – Reliability & Configuration",
+   "url": "https://www.wendys-talent.com/jobs/46088",
+   "location": "Dublin, OH (primarily remote)",
+   "opened": "2026-08-17",
+   "date_source": "page text",
+   "deadline": null,
+   "grad_window": null,
+   "live_verified": "no",
+   "level": "unlabeled",
+   "level_basis": "'This entry level position will assist in the development, deployment and maintenance of configuration management'; requires 2+ yrs system design and development",
+   "no_sponsorship": false
+  }
+ ],
+ "dropped": [],
+ "last_cycle_opened": null,
+ "last_cycle_basis": "none found",
+ "excluded_reason": null,
+ "no_sponsorship": false,
+ "jobs_page": "https://www.wendys-talent.com/jobs/categories/Information+Technology",
+ "jobs_spec": null,
+ "evidence": "wendys-talent.com did not answer in browser, curl or WebFetch today. Both earlier postings kept from the 2026-12-07 read, not re-verified live.",
+ "confidence": "low"
 }

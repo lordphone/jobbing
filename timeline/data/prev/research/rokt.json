@@ -1,30 +1,31 @@
 {
- "checked": "2026-11-17",
+ "company": "Rokt",
+ "tier": 4,
+ "checked": "2026-12-23",
+ "status": "open",
  "postings": [
   {
    "title": "Junior Software Engineer - Rokt Residency",
    "url": "https://apply.workable.com/rokt/j/616F2D0286/",
    "location": "New York, NY",
    "opened": "2026-10-22",
-   "date_source": "workable created_at",
+   "date_source": "workable published date",
    "deadline": null,
-   "grad_window": null,
+   "grad_window": "Residency Jan 12 to May 14 2027",
    "live_verified": "api",
    "level": "new-grad title",
-   "level_basis": "'Junior Software Engineer'; 18-week paid early-career residency, Jan 12 to May 14 2027, full-time offer possible",
+   "level_basis": "Junior Software Engineer; paid early-career residency program",
    "no_sponsorship": false
   }
  ],
  "dropped": [],
  "last_cycle_opened": "2026-04-16",
- "last_cycle_basis": "previous research file",
+ "last_cycle_basis": "tracker first seen 2026-04-16 (spring residency posting, outside the Jul-Jan window)",
  "excluded_reason": null,
  "no_sponsorship": false,
- "company": "Rokt",
- "tier": 4,
- "status": "open",
  "jobs_page": "https://apply.workable.com/rokt/",
- "jobs_spec": null,
- "evidence": "Workable widget API (9 jobs) re-read 2026-11-17: Junior Software Engineer - Rokt Residency (NYC, created 2026-10-22, cohort Jan 12 to May 14 2027) still listed and its posting loads. AI Operations residency is ops, not counted; other roles sales or non-US.",
- "confidence": "high"
+ "jobs_spec": "wk:rokt",
+ "evidence": "Workable widget API: Junior Software Engineer - Rokt Residency (New York, Jan 12 to May 14 2027) still published with full description. AI Operations residency is ops; other roles non-software or senior.",
+ "confidence": "medium",
+ "jobs_spec_basis": "Workable account rokt widget API returns Rokt's own jobs (v3 rate-limited today)"
 }

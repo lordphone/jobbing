@@ -1,16 +1,31 @@
 {
- "company": "HCA Healthcare",
- "tier": 5,
- "checked": "2026-11-20",
- "status": "closed",
- "postings": [],
- "dropped": [],
- "last_cycle_opened": null,
- "last_cycle_basis": "no HCA new-grad SWE program found",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://careers.hcahealthcare.com/search/jobs?q=software%20engineer",
- "jobs_spec": null,
- "evidence": "Browser 2026-11-20: careers.hcahealthcare.com search software engineer (261) and associate developer show only Senior, Staff, Consulting IT roles, facilities and other non-software jobs. No entry-level software role. Plain HTTP is 403 blocked.",
- "confidence": "medium"
+  "company": "HCA Healthcare",
+  "tier": 5,
+  "checked": "2026-12-27",
+  "status": "open",
+  "postings": [
+    {
+      "title": "Associate Network Engineer",
+      "url": "https://careers.hcahealthcare.com/jobs/18589589-associate-network-engineer",
+      "location": "Nashville, TN",
+      "opened": "on or before 2026-12-27",
+      "date_source": "page text",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "browser",
+      "level": "new-grad title",
+      "level_basis": null,
+      "no_sponsorship": false
+    }
+  ],
+  "dropped": [],
+  "last_cycle_opened": null,
+  "last_cycle_basis": null,
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://careers.hcahealthcare.com/search/jobs?q=software%20engineer",
+  "jobs_spec": null,
+  "jobs_spec_basis": "careers.hcahealthcare.com search; no API board",
+  "evidence": "Browser searches (software engineer, associate engineer, associate developer): Associate Software Engineer stays gone; Associate Network Engineer (NOC, 6 months experience) is live and counts as infrastructure.",
+  "confidence": "medium"
 }

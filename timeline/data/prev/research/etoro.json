@@ -1,17 +1,16 @@
 {
  "company": "eToro",
  "tier": 4,
- "checked": "2026-11-17",
+ "checked": "2026-12-23",
  "status": "no_program_found",
  "postings": [],
  "dropped": [],
  "last_cycle_opened": null,
- "last_cycle_basis": null,
+ "last_cycle_basis": "none found",
  "excluded_reason": null,
  "no_sponsorship": false,
  "jobs_page": "https://www.etoro.com/about/careers/",
  "jobs_spec": null,
- "jobs_spec_basis": "no API; careers page listing read via WebFetch",
- "evidence": "Careers page read 2026-11-17: engineering roles are Cyprus (BizOps Developer, Senior DevOps) and Israel. No US, Toronto or Vancouver SWE.",
- "confidence": "medium"
+ "evidence": "2026-12-23 careers page (16 roles) read over HTTP: UK, Cyprus and Israel roles only; no US, Toronto or Vancouver role.",
+ "confidence": "high"
 }

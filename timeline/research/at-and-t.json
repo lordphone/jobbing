@@ -1,21 +1,17 @@
 {
   "company": "AT&T",
   "tier": 5,
-  "checked": "2026-11-20",
   "status": "closed",
   "postings": [],
-  "dropped": [
-    {
-      "url": "https://att.wd1.myworkdayjobs.com/attcollege/job/Dallas-Texas/AT-T-Technology-Development-Program_R-121905-1",
-      "reason": "gone: Workday cxs answers permission denied (req taken down); not on the attcollege board list (7 postings, all internships or sales program), deadline 2026-11-14 passed"
-    }
-  ],
   "last_cycle_opened": "2024-10-18",
   "last_cycle_basis": "Tracker history: New Grad 2025 Technology Development Program (Atlanta) first seen 2024-10-18; no 2025-26 TDP seen",
-  "excluded_reason": null,
-  "no_sponsorship": true,
   "jobs_page": "https://att.wd1.myworkdayjobs.com/attcollege",
   "jobs_spec": "wd:att/wd1/attcollege",
-  "evidence": "Workday attcollege board (7) read 2026-11-20: TDP Software Engineer track (R-121905-1, endDate 2026-11-14) is not listed and jobs.py detail says CLOSED (req taken down). Remaining postings are internships and a sales program.",
-  "confidence": "high"
+  "evidence": "2026-12-27 sweep of wd:att/wd1/attcollege: read all 6. 0 possible software jobs, 0 counted.",
+  "confidence": "high",
+  "checked": "2026-12-27",
+  "dropped": [],
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_spec_basis": "wd:att/wd1/attcollege is the board its careers page uses"
 }

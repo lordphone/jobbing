@@ -2,16 +2,15 @@
  "company": "UBS",
  "tier": 5,
  "status": "not_yet",
+ "postings": [],
+ "dropped": [],
+ "last_cycle_opened": null,
  "last_cycle_basis": "UBS says US and Canada Graduate Talent Program applications typically open in September (graduate-talent-program page); no tracker history hit for a UBS new-grad SWE.",
+ "excluded_reason": null,
+ "no_sponsorship": false,
  "jobs_page": "https://jobs.ubs.com",
  "jobs_spec": null,
- "jobs_spec_basis": "early-careers page Search and apply goes to jobs.ubs.com graduate board siteid=5131 (BrassRing, no API); needs a browser",
- "evidence": "Browser read 2026-11-17 of the UBS graduate board (BrassRing, no API, 76 listings): keyword 'engineer' returns 4 results, all Zurich (2027 Internship, Graduate Talent Program AI Engineer, SWE (AI), SWE). No US/Canada SWE seen; US Graduate Talent Program typically opens in September, none listed.",
+ "evidence": "Browser: graduate board (41, all read) has one US role, GIC consulting, none in Canada; professional board (78) has two US client associate roles. No US/Canada entry-level software role.",
  "confidence": "medium",
- "checked": "2026-11-17",
- "dropped": [],
- "postings": [],
- "no_sponsorship": false,
- "excluded_reason": null,
- "last_cycle_opened": null
+ "checked": "2026-12-23"
 }

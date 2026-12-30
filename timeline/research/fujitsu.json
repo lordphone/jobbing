@@ -1,16 +1,31 @@
 {
   "company": "Fujitsu",
   "tier": 5,
-  "checked": "2026-11-20",
-  "postings": [],
+  "checked": "2026-12-27",
+  "status": "open",
+  "postings": [
+    {
+      "title": "Data Analytics Engineer II",
+      "url": "https://www.jobs.global.fujitsu.com/job/Data-Analytics-Engineer-II/15915-en_US",
+      "location": "Dallas, TX",
+      "opened": "2026-12-02",
+      "date_source": "page text",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "\"2+ years of experience in automation engineering, software engineering, DevOps, IT Operations\"",
+      "no_sponsorship": false
+    }
+  ],
   "dropped": [],
   "last_cycle_opened": null,
-  "last_cycle_basis": "none found",
+  "last_cycle_basis": null,
   "excluded_reason": null,
   "no_sponsorship": false,
   "jobs_page": "https://www.jobs.global.fujitsu.com/search/",
   "jobs_spec": null,
-  "status": "no_program_found",
-  "evidence": "Sitemap of jobs.global.fujitsu.com (712 URLs) read 2026-11-20, titles only: US items are Oracle/SAP/ServiceNow consultants, Dallas Support Eng II, executives, senior researchers; Canada items are Ottawa (outside Toronto/Vancouver) testing developer, scrum and UX roles. No entry-level SWE in scope. Search pages are JS-rendered and were not paged.",
-  "confidence": "medium"
+  "evidence": "Search API read in full (276 jobs). 1Finity (Fujitsu company) Data Analytics Engineer II needs 2+ years; other US/Canada engineering reqs are level III, senior, 8+ years or unclear.",
+  "confidence": "medium",
+  "jobs_spec_basis": "no jobs.py spec; SuccessFactors search API (/services/recruiting/v1/jobs) read over HTTP"
 }

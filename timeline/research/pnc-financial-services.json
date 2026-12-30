@@ -1,37 +1,44 @@
 {
   "company": "PNC Financial Services",
   "tier": 5,
-  "status": "closed",
-  "postings": [],
-  "dropped": [
+  "checked": "2026-12-27",
+  "status": "open",
+  "postings": [
     {
-      "url": "https://pnc.wd5.myworkdayjobs.com/External/job/PA---Pittsburgh-15222/Technology-Development-Program-Analyst-Associate_R231442-1",
-      "reason": "gone: jobs.py detail says CLOSED (Workday took the req down), not in the board"
+      "title": "Software Engineer Associate (Python, APIs, OCP/Kubernetes, Nvidia GPUs)",
+      "url": "https://pnc.wd5.myworkdayjobs.com/External/job/PA---Pittsburgh-15222/Software-Engineer-Associate--Python--APIs--OCP-Kubernetes--Nvidia-GPUs-_R244868",
+      "location": "PA - Pittsburgh (15222)",
+      "opened": "2026-12-22",
+      "date_source": "job board",
+      "deadline": "2026-12-24",
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "new-grad title",
+      "level_basis": null,
+      "no_sponsorship": true
     },
     {
-      "url": "https://pnc.wd5.myworkdayjobs.com/External/job/PA---Pittsburgh-15219/Software-Engineer--Python--APIs--OCP-Kubernetes--Nvidia-GPUs-_R240018-1",
-      "reason": "gone: Workday CXS answers 'permission denied' (req taken down) and keyword searches no longer list it, 2026-11-17"
-    },
-    {
-      "url": "https://pnc.wd5.myworkdayjobs.com/External/job/PA---Pittsburgh-15222/Artificial-Intelligence-Software-Engineer_R240296-1",
-      "reason": "gone: Workday CXS answers 'permission denied' (req taken down) and keyword searches no longer list it, 2026-11-17"
-    },
-    {
-      "url": "https://pnc.wd5.myworkdayjobs.com/External/job/PA---Pittsburgh-15222/Software-Engineer---AI_R240299-1",
-      "reason": "gone: Workday CXS answers 'permission denied' (req taken down) and keyword searches no longer list it, 2026-11-17"
-    },
-    {
-      "url": "https://pnc.wd5.myworkdayjobs.com/External/job/PA---Pittsburgh-15222/Software-Engineer---AI-Agents---Generative-AI_R240298-1",
-      "reason": "gone: Workday CXS answers 'permission denied' (req taken down) and keyword searches no longer list it, 2026-11-17"
+      "title": "Software Engineer-Linux/Kubernetes",
+      "url": "https://pnc.wd5.myworkdayjobs.com/External/job/PA---Pittsburgh-15222/Software-Engineer-Linux-Kubernetes_R237838-1",
+      "location": "PA - Pittsburgh (15222); OH - Cleveland",
+      "opened": "2026-12-07",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "\"2+ years of relevant professional experience\"",
+      "no_sponsorship": true
     }
   ],
+  "dropped": [],
   "last_cycle_opened": "2025-11-04",
   "last_cycle_basis": "tracker first seen: 'Technology Development Program' 2025-11-04 (R196707)",
   "excluded_reason": null,
-  "no_sponsorship": true,
+  "no_sponsorship": false,
   "jobs_page": "https://pnc.wd5.myworkdayjobs.com/External",
   "jobs_spec": "wd:pnc/wd5/External",
-  "evidence": "2026-11-20 Workday board (full) read: only Senior/Principal/Lead/Manager software and data roles. The four SWE/AI postings and the TDP Analyst posting counted earlier all return CLOSED (req taken down) in jobs.py detail, so closed.",
+  "evidence": "2026-12-27 sweep of wd:pnc/wd5/External: searched only: 1318 found with 21 searches; the board has 2000. 4 possible software jobs, 2 counted.",
   "confidence": "medium",
-  "checked": "2026-11-20"
+  "jobs_spec_basis": "saved board confirmed; Workday API lists postings"
 }

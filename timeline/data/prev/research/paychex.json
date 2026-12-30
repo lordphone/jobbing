@@ -1,16 +1,16 @@
 {
  "company": "Paychex",
  "tier": 5,
- "checked": "2026-11-17",
- "status": "no_program_found",
+ "status": "unknown",
  "postings": [],
  "dropped": [],
  "last_cycle_opened": null,
- "last_cycle_basis": "tracker history empty",
+ "last_cycle_basis": null,
  "excluded_reason": null,
  "no_sponsorship": false,
  "jobs_page": "https://careers.paychex.com/careers/jobs",
  "jobs_spec": null,
- "evidence": "careers.paychex.com jobs API read 2026-11-17 (467 jobs, all pages). US tech roles are Systems Engineer II (Chicago) and Manager, Software Engineering I; Python/DB roles are Belgrade. No entry-level US SWE.",
- "confidence": "medium"
+ "evidence": "2026-12-23 careers.paychex.com timed out from curl, WebFetch and the browser pane; board unread. Earlier 2026-12-07 API read of 446 jobs found no entry-level SWE.",
+ "confidence": "low",
+ "checked": "2026-12-23"
 }

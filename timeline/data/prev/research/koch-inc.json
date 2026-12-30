@@ -1,43 +1,49 @@
 {
   "company": "Koch Inc. (Koch Industries)",
   "tier": 5,
+  "checked": "2026-12-23",
   "status": "open",
   "postings": [
     {
-      "title": "Software Engineer (Flint Hills Resources, HIPE team)",
-      "url": "https://koch.avature.net/en_US/careers/JobDetail/United-States-Software-Engineer/195062",
-      "location": "Wichita, KS",
-      "opened": "on or before 2026-10-07",
-      "date_source": "tracker first seen",
+      "title": "Software Engineer",
+      "url": "https://koch.avature.net/en_US/careers/JobDetail/United-States-Software-Engineer/198089",
+      "location": "Fremont, CA",
+      "opened": "on or before 2026-12-22",
+      "date_source": "job board",
       "deadline": null,
       "grad_window": null,
-      "live_verified": "browser",
+      "live_verified": "api",
       "level": "unlabeled",
-      "level_basis": "Requires 2+ years professional software engineering; no senior duties; not eligible for visa sponsorship",
-      "no_sponsorship": true
+      "level_basis": "BS/MS with 'strong foundation in software engineering' and 'willingness to learn'; no years required; $120,000 - $130,000",
+      "no_sponsorship": false
     },
     {
-      "title": "AI Data Analytics Engineer (Molex)",
-      "url": "https://koch.avature.net/en_US/careers/JobDetail/United-States-AI-Data-Analytics-Engineer/193720",
-      "location": "Lisle, IL",
-      "opened": "on or before 2026-10-08",
-      "date_source": "tracker first seen",
+      "title": "Software Engineer (AI Agents)",
+      "url": "https://koch.avature.net/en_US/careers/JobDetail/197657",
+      "location": "Fremont, CA",
+      "opened": "on or before 2026-11-19",
+      "date_source": "job board",
       "deadline": null,
       "grad_window": null,
-      "live_verified": "browser",
+      "live_verified": "api",
       "level": "unlabeled",
-      "level_basis": "Requires 2+ years building production software, data systems or analytics platforms; hands-on, no leading duties",
+      "level_basis": "Page says role is 'open to recent graduates and early-career professionals'; no years required; no senior duties",
       "no_sponsorship": false
     }
   ],
-  "last_cycle_basis": "not found; tracker shows only data analyst roles (Aug 2026) and AI Solutions Engineer (2026-10-02)",
-  "jobs_page": "https://koch.avature.net/en_US/careers/SearchJobs",
-  "jobs_spec": null,
-  "evidence": "Avature pages read via WebFetch 2026-11-17: 195062 (Wichita, 2+ yrs, no visa sponsorship) and 193720 (Lisle, 2+ yrs) still show Apply now. Wichita 197747 asks only unspecified professional experience, left out as unclear. Conway 195825 needs 3+ yrs, Atlanta Full-Stack 194159 needs 5+ (earlier read). Only first search page readable; dates are tracker bounds.",
-  "confidence": "medium",
-  "dropped": [],
-  "checked": "2026-11-17",
+  "dropped": [
+    {
+      "url": "https://koch.avature.net/en_US/careers/JobDetail/United-States-Software-Engineer/195062",
+      "reason": "gone: not on its board, or closed there, in the 2026-12-23 read"
+    }
+  ],
   "last_cycle_opened": null,
+  "last_cycle_basis": "not found; tracker shows only data analyst roles (Aug 2026) and AI Solutions Engineer (2026-10-02)",
   "excluded_reason": null,
-  "no_sponsorship": false
+  "no_sponsorship": false,
+  "jobs_page": "https://koch.avature.net/en_US/careers/SearchJobs",
+  "jobs_spec": "avt:koch.avature.net/en_US/careers",
+  "jobs_spec_basis": "careers page is koch.avature.net; no API, read via fetch",
+  "evidence": "2026-12-23 sweep of avt:koch.avature.net/en_US/careers: read all 960. 102 possible software jobs, 2 counted.",
+  "confidence": "high"
 }

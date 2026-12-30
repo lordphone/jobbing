@@ -1,16 +1,31 @@
 {
- "company": "TE Connectivity",
- "tier": 5,
- "checked": "2026-11-20",
- "status": "no_program_found",
- "postings": [],
- "dropped": [],
- "last_cycle_opened": null,
- "last_cycle_basis": "none found",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://careers.te.com",
- "jobs_spec": null,
- "evidence": "careers.te.com sitemap title scan (2429 postings) 2026-11-20: US software titles are Rochester Software Engineer MPDE (Eng II 3-5 yrs), Middletown Sr Software Engineer, Staff ML Engineer, Harrisburg Embedded Software Test Engineer, Pricing Automation AI Agent Specialist, and a Software Engineering Intern. None entry-level SWE. Rotation programs are India.",
- "confidence": "medium"
+  "company": "TE Connectivity",
+  "tier": 5,
+  "checked": "2026-12-27",
+  "status": "open",
+  "postings": [
+    {
+      "title": "Information Security Engineer",
+      "url": "https://careers.te.com/job/Wayne-INFORMATION-SECURITY-ENGINEER-PA-19087/1456006600/",
+      "location": "Wayne, PA",
+      "opened": "on or before 2026-12-27",
+      "date_source": "page text",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "\"2+ years of hands-on experience administering or supporting next-generation antivirus (NGAV), endpoint detection and response (EDR)\"",
+      "no_sponsorship": false
+    }
+  ],
+  "dropped": [],
+  "last_cycle_opened": null,
+  "last_cycle_basis": "no tracker history found",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://careers.te.com",
+  "jobs_spec": null,
+  "evidence": "Screened careers.te.com sitemap (2587 jobs) by title and opened candidates. Information Security Engineer (Wayne, PA) requires 2+ years; Rochester Software Engineer needs 3+ years.",
+  "confidence": "medium",
+  "jobs_spec_basis": "careers.te.com is TE's SuccessFactors board; full sitemap (2587 urls) read"
 }

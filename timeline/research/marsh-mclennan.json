@@ -1,16 +1,31 @@
 {
   "company": "Marsh McLennan",
   "tier": 5,
-  "status": "not_yet",
-  "postings": [],
+  "status": "open",
   "last_cycle_opened": "2025-08-23",
-  "last_cycle_basis": "tracker first seen 2025-08-23 (Technical Analyst - College Rotation Generalist)",
-  "excluded_reason": null,
-  "no_sponsorship": false,
+  "last_cycle_basis": "tracker first seen 2025-08-23 (college program)",
   "jobs_page": "https://mmc.wd1.myworkdayjobs.com/mmc",
   "jobs_spec": "wd:mmc/wd1/mmc",
-  "evidence": "Workday mmc searched by keyword 2026-11-20 (software engineer, graduate, early careers, new graduate). US/Canada tech roles are senior (Oliver Wyman Vector Seattle SWE Senior Lead). 2027 Marsh Risk Early Career Program (Toronto, Vancouver) is Associate Broker/Risk Analyst, not SWE. No entry-level SWE live.",
-  "confidence": "medium",
+  "jobs_spec_basis": "saved board unchanged; board read returned the 2000-posting cap",
+  "evidence": "2026-12-27 sweep of wd:mmc/wd1/mmc: read all 1989. 30 possible software jobs, 1 counted.",
+  "confidence": "high",
+  "checked": "2026-12-27",
+  "postings": [
+    {
+      "title": "Associate FinOps Engineer",
+      "url": "https://mmc.wd1.myworkdayjobs.com/mmc/job/Louisville---West-Market/Applications-Developer_R_355944",
+      "location": "Louisville - West Market; Phoenix - High; Austin - Lakeline",
+      "opened": "2026-10-29",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "new-grad title",
+      "level_basis": null,
+      "no_sponsorship": false
+    }
+  ],
   "dropped": [],
-  "checked": "2026-11-20"
+  "no_sponsorship": false,
+  "excluded_reason": null
 }

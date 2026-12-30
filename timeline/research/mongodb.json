@@ -1,16 +1,44 @@
 {
- "company": "MongoDB",
- "tier": 3,
- "status": "not_yet",
- "last_cycle_opened": null,
- "last_cycle_basis": "none confirmed; history shows only 2024-06/07 NYC SWE postings (two cycles ago)",
- "jobs_page": "https://job-boards.greenhouse.io/mongodb",
- "jobs_spec": "gh:mongodb",
- "evidence": "gh:mongodb full board (413) read 2026-11-20. US SWE roles are Senior/Principal; Software Engineer 8065483 is experienced (earlier read: US citizenship required); only 2027 SWE role is Software Engineering Intern. Toronto Associate Technical Services Engineer is support. No entry SWE live.",
- "confidence": "medium",
- "checked": "2026-11-20",
- "postings": [],
- "dropped": [],
- "excluded_reason": null,
- "no_sponsorship": false
+  "company": "MongoDB",
+  "tier": 3,
+  "checked": "2026-12-27",
+  "status": "open",
+  "postings": [
+    {
+      "title": "Associate Technical Services Engineer",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=8474124",
+      "location": "Vancouver",
+      "opened": "2026-12-23",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "new-grad title",
+      "level_basis": null,
+      "no_sponsorship": false
+    },
+    {
+      "title": "Software Engineer 2, Atlas Growth Partner Integrations",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=8383896",
+      "location": "New York City",
+      "opened": "2026-12-15",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "called \"associate-level Software Engineer\"",
+      "no_sponsorship": false
+    }
+  ],
+  "dropped": [],
+  "last_cycle_opened": null,
+  "last_cycle_basis": "history shows only 2024-06/07 NYC SWE postings (two cycles ago); none confirmed for 2025-26",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://job-boards.greenhouse.io/mongodb",
+  "jobs_spec": "gh:mongodb",
+  "evidence": "2026-12-27 sweep of gh:mongodb: read all 441. 4 possible software jobs, 2 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "gh:mongodb is the board its careers page uses"
 }

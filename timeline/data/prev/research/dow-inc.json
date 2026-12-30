@@ -1,17 +1,31 @@
 {
- "company": "Dow Inc.",
- "tier": 5,
- "checked": "2026-11-17",
- "status": "no_program_found",
- "postings": [],
- "dropped": [],
- "last_cycle_opened": null,
- "last_cycle_basis": "tracker last cycle 2025-10-30 to 2026-02 (Campus Graduate R&D BS/MS, not software engineering)",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://dow.wd1.myworkdayjobs.com/ExternalCareers",
- "jobs_spec": "wd:dow/wd1/ExternalCareers",
- "jobs_spec_basis": "saved board confirmed; read in full 2026-11-17",
- "evidence": "Workday full board (208) read 2026-11-17 via API: US IT roles are leaders, architects or analysts, 2026-2027 Campus Graduate roles are R&D BS/MS (not software) and a PhD IT/Information Systems one. No entry-level SWE.",
- "confidence": "high"
+  "company": "Dow Inc.",
+  "tier": 5,
+  "checked": "2026-12-23",
+  "status": "open",
+  "postings": [
+    {
+      "title": "Associate Software Engineer",
+      "url": "https://dow.wd1.myworkdayjobs.com/ExternalCareers/job/Midland-MI-USA/Associate-Software-Engineer_R2069479",
+      "location": "Midland (MI, USA); Houston (TX, USA)",
+      "opened": "2026-12-22",
+      "date_source": "job board",
+      "deadline": "2027-01-13",
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "new-grad title",
+      "level_basis": null,
+      "no_sponsorship": true
+    }
+  ],
+  "dropped": [],
+  "last_cycle_opened": null,
+  "last_cycle_basis": "none found; no tracker history",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://dow.wd1.myworkdayjobs.com/ExternalCareers",
+  "jobs_spec": "wd:dow/wd1/ExternalCareers",
+  "evidence": "2026-12-23 sweep of wd:dow/wd1/ExternalCareers: read all 242. 21 possible software jobs, 1 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "wd:dow/wd1/ExternalCareers is the board its careers page uses"
 }

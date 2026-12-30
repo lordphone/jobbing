@@ -1,21 +1,17 @@
 {
   "company": "Memorial Sloan Kettering Cancer Center",
   "tier": 5,
-  "checked": "2026-11-17",
-  "status": "closed",
+  "checked": "2026-12-23",
+  "status": "no_program_found",
   "postings": [],
-  "dropped": [
-    {
-      "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Bioinformatics-Software-Engineer-II--Integrated-Genomics_94268-1",
-      "reason": "gone: not on full Workday board (123) and detail says CLOSED (canApply false)"
-    }
-  ],
+  "dropped": [],
   "last_cycle_opened": null,
-  "last_cycle_basis": "no tracker history found",
+  "last_cycle_basis": "none found",
   "excluded_reason": null,
   "no_sponsorship": false,
   "jobs_page": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary",
   "jobs_spec": "wd:msk/wd108/MSKCC_Careers_Primary",
-  "evidence": "Workday searched via API 2026-11-17 (software, developer): only SWE is 103606 needing 5 years C#, not entry-level. Earlier Bioinformatics Software Engineer II is off the board, so closed.",
-  "confidence": "medium"
+  "evidence": "2026-12-23 sweep of wd:msk/wd108/MSKCC_Careers_Primary: read all 113. 1 possible software jobs, 0 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "wd:msk/wd108/MSKCC_Careers_Primary is the board its careers page uses"
 }

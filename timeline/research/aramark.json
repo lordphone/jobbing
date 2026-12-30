@@ -1,16 +1,17 @@
 {
  "company": "Aramark",
  "tier": 5,
- "checked": "2026-11-20",
- "status": "closed",
+ "checked": "2026-12-27",
+ "status": "no_program_found",
  "postings": [],
  "dropped": [],
  "last_cycle_opened": null,
- "last_cycle_basis": "no tracker history for an entry SWE; none found",
+ "last_cycle_basis": "no tracker history for a new-grad SWE role",
  "excluded_reason": null,
  "no_sponsorship": false,
  "jobs_page": "https://aramarkcareers.com/UnitedStates/search/",
  "jobs_spec": null,
- "evidence": "aramarkcareers.com search (browser, engineer, software queries) read 2026-11-20: Senior Software Engineer - Full-Stack AI (Philadelphia) and Data Engineer (Philadelphia, 5-7 yrs per earlier read) are the only tech engineering roles; rest food service, facilities, IT coordinator, analyst. Earlier Junior Data Engineer 677288 stays absent, so the past entry-level role is closed.",
- "confidence": "medium"
+ "evidence": "Sitemap (6759 job URLs, 5595 US) searched by URL title: no software, developer or ML engineer posting; only food-service, controls, data analyst and data administrator roles.",
+ "confidence": "medium",
+ "jobs_spec_basis": "SuccessFactors-style board with no API; read via sitemap.xml"
 }

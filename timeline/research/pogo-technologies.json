@@ -1,17 +1,44 @@
 {
   "company": "Pogo Technologies",
   "tier": 5,
-  "checked": "2026-11-20",
-  "status": "no_program_found",
-  "postings": [],
-  "dropped": [],
+  "status": "open",
+  "postings": [
+    {
+      "title": "Full Stack Engineer",
+      "url": "https://jobs.ashbyhq.com/joinpogo/fcac7c25-5320-4c03-907c-d2d40fd0ffaf",
+      "location": "United States/Canada; Remote",
+      "opened": "2026-11-11",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "requires 2+ years at most: \"Likely have 2-4 years of professional full-stack software development experience\"",
+      "no_sponsorship": false
+    },
+    {
+      "title": "GTM Engineer",
+      "url": "https://jobs.ashbyhq.com/joinpogo/f1ce7a4b-ad61-48d7-afc7-0088da404b81",
+      "location": "United States/Canada; Remote",
+      "opened": "2026-10-22",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "Builds internal software tools and agents; 'Likely 2-5 years' software experience",
+      "no_sponsorship": false
+    }
+  ],
   "last_cycle_opened": null,
-  "last_cycle_basis": "no tracker history",
+  "last_cycle_basis": "none found",
   "excluded_reason": null,
   "no_sponsorship": false,
   "jobs_page": "https://jobs.ashbyhq.com/joinpogo",
   "jobs_spec": "ashby:joinpogo",
-  "evidence": "ashby:joinpogo full board (11) read 2026-11-20. Full Stack Engineer says likely 2-4 years; GTM Engineer 2-5 yrs. No entry-level SWE or new-grad program.",
+  "evidence": "2026-12-27 sweep of ashby:joinpogo: read all 8. 2 possible software jobs, 2 counted.",
   "confidence": "high",
-  "jobs_spec_basis": "saved board confirmed via Ashby API 2026-11-20"
+  "dropped": [],
+  "checked": "2026-12-27",
+  "jobs_spec_basis": "ashby:joinpogo is the board its careers page uses"
 }

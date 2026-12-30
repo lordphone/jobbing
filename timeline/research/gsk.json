@@ -1,17 +1,31 @@
 {
- "company": "GSK",
- "tier": 5,
- "status": "closed",
- "postings": [],
- "dropped": [],
- "last_cycle_opened": null,
- "last_cycle_basis": "no SWE new-grad posting found; tracker history none",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://gsk.wd5.myworkdayjobs.com/GSKCareers",
- "jobs_spec": "wd:gsk/wd5/GSKCareers",
- "evidence": "2026-11-20 Workday board (740, full) read: Engineer I FDE 450885 still not listed, so closed. Engineer I roles listed are London/Bengaluru only. US software-like roles are Senior AI/ML, Staff FDE and Site FDE (6+ yrs). US 2027 programs are apprentices in manufacturing and quality.",
- "confidence": "high",
- "checked": "2026-11-20",
- "jobs_spec_basis": "saved board unflagged; confirmed via API"
+  "company": "GSK",
+  "tier": 5,
+  "checked": "2026-12-27",
+  "status": "open",
+  "postings": [
+    {
+      "title": "AI/ML Engineer, Foundation Models of Medicine",
+      "url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/USA---California---San-Francisco/AI-ML-Engineer----Foundation-Models-of-Medicine_453077",
+      "location": "USA - California - San Francisco; Cambridge 300 Technology Square",
+      "opened": "2026-12-16",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "unlabeled",
+      "level_basis": "\"MS plus 2+ years\" path; guided by experienced engineers",
+      "no_sponsorship": false
+    }
+  ],
+  "dropped": [],
+  "last_cycle_opened": null,
+  "last_cycle_basis": "no SWE new-grad posting found; tracker history none",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://gsk.wd5.myworkdayjobs.com/GSKCareers",
+  "jobs_spec": "wd:gsk/wd5/GSKCareers",
+  "evidence": "2026-12-27 sweep of wd:gsk/wd5/GSKCareers: read all 817. 11 possible software jobs, 1 counted.",
+  "confidence": "high",
+  "jobs_spec_basis": "wd:gsk/wd5/GSKCareers is the board its careers page uses"
 }

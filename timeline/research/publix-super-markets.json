@@ -1,21 +1,17 @@
 {
  "company": "Publix Super Markets",
  "tier": 5,
- "checked": "2026-11-20",
- "status": "closed",
+ "checked": "2026-12-27",
+ "status": "unknown",
  "postings": [],
- "dropped": [
-  {
-   "url": "https://jobs.publix.com/job-opening/software-engineer-pos-software-engineering-2-hybrid/",
-   "reason": "gone: posting page now returns HTTP 404 Not Found and is absent from the technology job list"
-  }
- ],
+ "dropped": [],
  "last_cycle_opened": null,
  "last_cycle_basis": "unknown; no new-grad history found",
  "excluded_reason": null,
  "no_sponsorship": false,
  "jobs_page": "https://jobs.publix.com/jobs/?department_type_slug=publix-technology",
  "jobs_spec": null,
- "evidence": "Read 2026-11-20: POS Software Engineering 2 posting (posted 2026-09-08) now 404 and not in technology list (28 jobs read over 3 pages). Remaining software roles ask 3+ yrs or are Intermediate/Senior/Lead; QA Automation Engineer is testing, not counted.",
- "confidence": "medium"
+ "jobs_spec_basis": "company own careers site; no API",
+ "evidence": "jobs.publix.com again shows only the outside-US block page. Search finds Associate Software Engineer pages (Lakeland, FL), liveness unverified. Retry from a US connection.",
+ "confidence": "low"
 }

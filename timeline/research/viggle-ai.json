@@ -1,23 +1,9 @@
 {
  "company": "Viggle AI",
  "tier": 4,
- "status": "open",
- "confidence": "high",
- "postings": [
-  {
-   "title": "Full-Stack Software Engineer (new graduate)",
-   "url": "https://jobs.ashbyhq.com/viggle/98352e43-0f84-4df8-9f17-88520fe8314a",
-   "location": "Toronto, ON",
-   "opened": "2026-09-16",
-   "date_source": "ashby publishedAt",
-   "deadline": null,
-   "grad_window": null,
-   "live_verified": "api",
-   "level": "new-grad title",
-   "level_basis": "posting heading reads 'Full-Stack Software Engineer new graduate'; skills via coursework or personal projects",
-   "no_sponsorship": false
-  }
- ],
+ "checked": "2026-12-22",
+ "status": "closed",
+ "postings": [],
  "dropped": [],
  "last_cycle_opened": null,
  "last_cycle_basis": "no earlier cycle found",
@@ -25,6 +11,7 @@
  "no_sponsorship": false,
  "jobs_page": "https://jobs.ashbyhq.com/viggle",
  "jobs_spec": "ashby:viggle",
- "evidence": "Ashby board (5, full) read 2026-11-20: Full-Stack Software Engineer, Toronto, published 2026-09-16 and still live. Its text says new graduate and asks for coursework or project experience. Design Engineer is design-focused, left out.",
- "checked": "2026-11-20"
+ "evidence": "Ashby API returns 0 jobs; the Toronto new-grad posting (98352e43) returns 404, as do two job links on viggle.ai/about-us. Posting first seen 2026-09-15 is gone, so closed.",
+ "confidence": "high",
+ "jobs_spec_basis": "viggle.ai careers links go to jobs.ashbyhq.com/viggle; API lists 0 jobs"
 }

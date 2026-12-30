@@ -1,17 +1,31 @@
 {
- "company": "KKR",
- "tier": 5,
- "checked": "2026-11-17",
- "status": "no_program_found",
- "postings": [],
- "dropped": [],
- "last_cycle_opened": null,
- "last_cycle_basis": "no tracker or careers-page evidence of a new-grad software program",
- "excluded_reason": null,
- "no_sponsorship": false,
- "jobs_page": "https://www.kkr.com/careers/career-opportunities",
- "jobs_spec": "gh:stage",
- "evidence": "Greenhouse stage board (132, full) read 2026-11-17, bodies via API: Associate Data Engineer 3-5 yrs, SWE Investment Systems 5+ (SF), Reference Data 4-7 with mentoring. Forward Deployed Engineer body not returned by API, previously read as senior. No 2027 grad SWE.",
- "confidence": "high",
- "jobs_spec_basis": "kkr.com career-opportunities pages use Greenhouse board stage (gh_jid links)"
+  "company": "KKR",
+  "tier": 5,
+  "checked": "2026-12-23",
+  "status": "open",
+  "postings": [
+    {
+      "title": "Insurance Risk - Data Engineer - Associate",
+      "url": "https://www.kkr.com/careers/career-opportunities/post?gh_jid=6226589004",
+      "location": "New York, New York, United States",
+      "opened": "2026-10-16",
+      "date_source": "job board",
+      "deadline": null,
+      "grad_window": null,
+      "live_verified": "api",
+      "level": "new-grad title",
+      "level_basis": null,
+      "no_sponsorship": false
+    }
+  ],
+  "dropped": [],
+  "last_cycle_opened": null,
+  "last_cycle_basis": "none found",
+  "excluded_reason": null,
+  "no_sponsorship": false,
+  "jobs_page": "https://www.kkr.com/careers/career-opportunities",
+  "jobs_spec": "gh:stage",
+  "jobs_spec_basis": "saved board confirmed; careers page job posts use gh_jid on gh:stage",
+  "evidence": "2026-12-23 sweep of gh:stage: read all 125. 5 possible software jobs, 1 counted.",
+  "confidence": "high"
 }
