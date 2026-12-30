@@ -10,26 +10,38 @@ description: >-
 
 # Apply in batches
 
-This skill coordinates. `new-application` builds each resume and `submit-application` fills each form. Follow both of those skills for everything they cover. This skill only sets the order, the parallel rules and the reporting.
+This skill coordinates. `new-application` sets up each application, `resume` writes its resume, and `submit-application` fills each form. Follow those skills for everything they cover. This skill only sets the order, the parallel rules and the reporting.
 
 `AB=.agents/skills/apply-batch/scripts`, run from the repo root.
 
 ## 1. Build the queue
 
 Run `python3 $AB/queue.py targets --exclude "<companies he ruled out>" -- <recent.py args>`.
-- It reads the `recent.py` table, drops excluded companies and anything already in `TRACKER.md`, labels each posting by application system, and numbers the postings: deadline first, then tier.
-- Postings he can't legally hold go to `skipped` with the reason, using `queue.py set ID skipped "<reason>"`. Examples: ITAR or US-person-only roles (he is a Canadian citizen), and clearance-required roles.
+- It reads the `recent.py` table, drops excluded companies, labels each posting by application system, and numbers the postings: deadline first, then tier. Every posting starts as `check`.
+- **An agent decides what he already applied to, never a script** (his rule, 2026-12-29). A script that looked for ID numbers in links skipped jobs he had never applied to. Nothing marked `check` gets a resume or a form.
+  - Start one agent per 60 or so `check` entries, keeping each company's postings together. Give it the entries (ID, company, role, location, link). It may use any command to look things up (search `applications/TRACKER.md` for a company, its parent or its former names, open a posting or a `jd.md`), but the verdict is its own reading of the rows, never a command's match. It changes no file, and returns a verdict, the matching row and a one-line reason for every entry.
+  - **Same job:** the same posting, or the same role at the same company posted again under a new link. Company names can differ (a parent company, "formerly", a recruiter's client).
+  - **Not the same job:** another role, team, level or location at that company. Shared numbers in two links prove nothing: they are often the ID of the whole careers site. When title and location leave doubt, it opens both postings (or the folder's `jd.md`) and compares them.
+  - Record each verdict yourself, so two agents never write the queue at once:
+    - not applied → `queue.py set ID new`
+    - a `draft` row → `queue.py draft ID SLUG`, which resumes that folder
+    - any other status → `queue.py set ID skipped "already applied: <date>, <role>, <status>: <reason>"`
+    - unsure → `queue.py set ID blocked "Same job as <date>, <role>? <what differs>"`, and ask him. Never skip on a guess.
+  - Show him every skip with the application it matched.
+- Postings that `inventory/job-rules.md` rules out, above all on eligibility, go to `skipped` with the reason, using `queue.py set ID skipped "<reason>"`.
 - Reply with the counts, what was excluded and why, and the "Sign in first" list from `applications/QUEUE.md`. He can sign in to those portals while the resumes build.
+
+- **Application limits** (his rule, 2026-12-22): check every posting as in `submit-application`, **Application limits**. Mark each limited one `queue.py set ID blocked "LIMIT: <limit>, <used> used: needs his OK"` and send him all the warnings in one message. Carry on with the rest. The batch request is not his OK for these. Don't build a resume or start a form for one while it waits. After his yes, set it back to `new` (no resume yet), `signin` or `built`. Count the batch's own postings too: several roles at one company share its slots.
 
 ## 2. Build resumes in parallel
 
 - Split the `new` entries into batches of about 5 postings, keeping the same company in one batch. Start one background agent per batch.
-- Each agent follows `new-application` steps 1–7 and 9, with these changes, because other agents run at the same time:
+- Each agent follows `new-application` steps 1, 2 and 4 (step 2 runs the `resume` skill), with these changes, because other agents run at the same time:
   - **Tracker:** don't edit `TRACKER.md` and don't commit. Write the row you would have added to `applications/<slug>/tracker_row.md` (status `draft`).
   - **Fetching JDs:** don't use a browser, because the form agents own Chrome. Use `.agents/skills/new-grad-timeline/scripts/jobs.py detail <url>`, the ATS JSON APIs, then curl or WebFetch.
   - **Dead postings:** if a posting is filled, gone, a shell, or blocked by a bot check, skip it and report why.
   - **Shared files:** keep any helper scripts in your own scratch folder, not a shared one.
-- As each resume agent reports back, run `queue.py built`, and mark skipped postings with `queue.py set`.
+- Give each agent its entries' queue IDs, and have it report the folder it made for each ID. As it reports back, run `queue.py built ID SLUG` for each one, and mark skipped postings with `queue.py set`.
 - Postings whose application system needs a sign-in (Workday, iCIMS, Oracle, Avature) land in `signin`.
 - **Check before asking him to sign in** (his rule, 2026-11-12). The ATS label is only a guess: some Workday tenants (Robert Half) take guest applications, and Oracle may need only an email and a code. For each `signin` entry, open the posting in its own Chrome tab and click through Apply / Apply Manually until the page actually demands a sign-in or account. If the form opens without one, move the entry back to `built`. Ask him to sign in only for tabs that really stopped at a sign-in page, and name each by its tab title.
 
@@ -40,7 +52,7 @@ Run `python3 $AB/queue.py targets --exclude "<companies he ruled out>" -- <recen
   - As soon as a form is submitted or skipped, close its tab (see **Tabs**) and start the next entry with `queue.py next 1`. Don't wait for the other forms.
   - A blocked form (code, CAPTCHA, sign-in, decision) keeps its tab open while it waits on him, so it still counts toward the 5.
 - Each form agent follows `submit-application` exactly, and works only in a Chrome tab it created.
-- **Always submit.** His request to run the batch is the approval to submit every form, written answers included. Form agents never stop for a review, and you never ask him to say "submit". The only stops are a sign-in, a CAPTCHA, a security code, a take-home or a missing required file.
+- **Always submit.** His request to run the batch is the approval to submit every form, written answers included. Form agents never stop for a review, and you never ask him to say "submit". The only stops are a sign-in, a CAPTCHA, a security code, a take-home, a missing required file, or an application limit he hasn't OK'd. Tell each form agent whether he has OK'd a limit for its posting.
 - Give each agent the folder and form URL, plus anything already known about the form:
   - the form URL when the company page wraps a Greenhouse form
   - a stale tab from an earlier attempt
@@ -54,6 +66,7 @@ Run `python3 $AB/queue.py targets --exclude "<companies he ruled out>" -- <recen
 - **Blocked:** run `queue.py set ID blocked "<exact action>"` and **notify him in chat right away**. Don't wait for other forms to finish (his rule, 2026-11-11). Name the company, the Chrome tab and the exact action.
   - **Written or behavioral answer:** not a blocker. The form agent drafts it from inventory and submits (`submit-application`, **Written questions**, his rule 2026-12-20). Show him each answer that went out.
   - **Blocked submit or consent click:** try the click yourself once from the main session. That isn't working around the block, because he asked for "always submit". If it's blocked again, ask him to click it.
+  - **Application limit found on the form:** send him the warning from `submit-application`, **Application limits**, and wait for his OK.
   - **Sign-in, CAPTCHA, take-home or missing file:** tell him exactly what to do and where.
 - After he acts on a blocker, finish that form in its open tab, or start an agent on it in the next free slot.
 

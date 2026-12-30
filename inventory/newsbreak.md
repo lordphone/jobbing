@@ -4,9 +4,9 @@
 - printed title: pick one from the list below to match the JD; do not invent another
   - Software Engineering Intern — default; general SWE / "software engineer" JDs. Print "SWE Intern" only if the JD itself says SWE.
   - Engineering Intern — official title; use when no other title fits (for example infra or mobile)
-  - Backend Engineer Intern — JD is backend, APIs, or services; he was the sole backend author and most of the work was backend
-  - Full-Stack Engineer Intern — JD is full-stack / fullstack; iOS + FastAPI from the first commit, primary iOS engineer and sole backend author
-  - iOS Engineer Intern — JD is iOS / Swift / SwiftUI; primary iOS engineer, ~69% of iOS commits, App Store, Live Activities
+  - Backend Engineer Intern — JD is backend, APIs, or services; he was the sole backend owner and most of the work was backend
+  - Full-Stack Engineer Intern — JD is full-stack / fullstack; iOS + FastAPI from the first commit, primary iOS engineer and sole backend owner
+  - iOS Engineer Intern — JD is iOS / Swift / SwiftUI; primary iOS engineer, App Store, Live Activities
   - AI Engineer Intern — JD is AI / ML / LLM / agents as product work; the intern work was written with AI
 - default printed title: Software Engineering Intern
 - team: Venture / NexBreak
@@ -20,7 +20,10 @@
 - DramaBreak App Store link: https://apps.apple.com/app/id6758861738 — when a resume names DramaBreak, hyperlink the name to this page (`\href{https://apps.apple.com/app/id6758861738}{DramaBreak}`)
 - stack: Python 3.12, FastAPI, MongoDB/Motor, Pydantic, Swift/SwiftUI, Firebase, APNs, Amplitude, AppLovin MAX, Kubernetes/EKS, Helm, Jenkins, Docker, GitHub Actions, Langfuse, Prometheus, Grafana, RAG
 - grew the app with the team
-- believability (resume bullets): one or two headline numbers per bullet, not five. Show a denominator instead of a bare "100%" (20/20, not 0% → 100% P@1). Never print a ratio without what it compares (13.2 MB → 10.9 MB "78×" reads as a math error unless "per user" is explicit). Leave precision trivia (0.17 s, 1:1 line ratio, 27 routers, 11,745 user-days, 340/344 PRs) for interviews. Do not pair 1.4K App Store ratings with ~6,000 installs in one line: the ratings were counted after the internship and the ratio looks implausible side by side.
+- numbers on resumes (the general rule is in `.agents/skills/resume/SKILL.md`):
+  - fine to print: ~6,000 installs, 1,119 peak daily users, 89 REST endpoints, 25–30 requests → 1, 11 days of shadow testing, ~5,000 digest users, nine integrations
+  - interview-only: 20/20 and every other search test score, cache sizes and 78×, test counts and run time, line / view / router / PR / commit counts, token counts, filler percentages, binary sizes, latency in ms or µs
+  - do not pair 1.4K App Store ratings with ~6,000 installs or the daily users: the ratings were counted after the internship and the ratio looks implausible
 
 ---
 
@@ -31,17 +34,15 @@
 tags: leadership, fullstack
 facts:
 - sole full-time engineer on SportsBreak iOS + backend from ~2026-06-12 (Vivek last activity) until Khalil joined ~2026-07-01; onboarded Khalil
-- primary iOS engineer (correction from Lordphone, 2026-10-22; replaces "sole SwiftUI engineer")
-- sole backend author (correction from Lordphone, 2026-10-22; replaces "primary backend author")
-- ~69% of iOS commits (429/621); ~83% of backend (397/475)
+- primary iOS engineer and majority owner of the iOS app (his corrections, 2026-10-22 and 2026-12-28)
+- sole backend owner (his words, 2026-12-28; replaces "sole backend author")
 - team of ~6
 - authored 344 PRs across 5 repos, 340 merged
 - opened backend repo with first commit on 2026-05-12
 - iOS 43,695 lines / 222 Swift files; backend 61,661 lines / 257 py files
 approved:
-- default: Primary iOS engineer (69% of iOS commits) and sole backend author (opened the backend with its first commit); authored 344 pull requests across five repositories (340 merged).
-- window: Sole full-time engineer on SportsBreak iOS + backend between one engineer rolling off and the next joining, whom I onboarded.
-- believable: Shipped SportsBreak to the App Store as the team's primary iOS engineer and sole backend author; the app reached ~6,000 installs and 1,119 peak daily active users.
+- default: Shipped SportsBreak to the App Store as the team's primary iOS engineer and sole backend owner; the app reached ~6,000 installs and 1,119 peak daily active users.
+- onboarding: Kept SportsBreak's iOS app and backend moving as its only full-time engineer for nearly three weeks, then onboarded the next engineer.
 
 ---
 
@@ -65,11 +66,8 @@ facts:
 - ruff + pyright (pinned 1.1.410) + pytest CI gate
 - 99.7% return-type / 99.5% parameter annotation coverage
 approved:
-- default: Built the FastAPI backend from the first commit to 89 MongoDB endpoints on EKS, with ~1,450 fully-offline tests (1:1 vs. production lines).
-- detailed: Opened a production FastAPI service with its first commit and grew it to 89 endpoints across 27 routers, ~62k lines, and ~1,450 fully-offline tests (0.17s) behind a ruff / pyright / pytest gate.
-- with-cache: Built the FastAPI / MongoDB backend from the first commit to 89 endpoints, with ~1,450 fully-offline tests, and replaced a 25–30 request client fan-out with one backend call.
-- believable: Built the FastAPI and MongoDB backend from its first commit to 89 REST endpoints and 7 Kubernetes CronJobs on AWS EKS, with ~1,450 offline tests gating every merge in CI (ruff, pyright, pytest).
-- regression: Grew the suite to ~1,450 fully-offline tests (0.17s) against a Motor fake that reproduces the production cluster's pre-4.4 `$meta` failure — the raise is the regression guard.
+- default: Built the app's FastAPI and MongoDB backend from its first commit to 89 REST endpoints on AWS Kubernetes (EKS), with automated tests, linting, and type checks in CI.
+- testing: Built a test suite for the backend that runs without a database or network, and made it reproduce a production database error that had silently broken part of search.
 
 ## nb-eks-standup
 
@@ -82,9 +80,10 @@ facts:
 - two-stage amd64 image (pymongo bson C extension SIGILLs on arm64)
 - ruff / pyright / pytest GitHub Actions gate added after two tests had been red on `main` (Jenkins previously only built the image)
 - Helm 689-line values against an external org chart
+- unconfirmed: whether he created the EKS cluster or deployed to an existing one; say "deployed", not "stood up"
 approved:
-- default: Stood up production EKS (Helm, Jenkins) on day 3: 7 CronJobs, a two-stage amd64 image, and a ruff / pyright / pytest gate.
-- day3: Stood up the service on production EKS on day 3, then diagnosed a DNS → TLS → admission-policy chain that blocked iOS clients on public networks and drove a public-domain fix.
+- default: Deployed the backend to production on AWS Kubernetes (EKS) in the first week using Helm and Jenkins, and later added automated tests, linting, and type checks to CI.
+- networking: Traced a chain of DNS, TLS, and cluster-policy problems that blocked iOS users on public networks, and fixed it by moving the API to a public domain.
 
 ## nb-third-party-proxy
 
@@ -94,7 +93,7 @@ facts:
 - iOS binary ships zero third-party API credentials
 - ESPN proxy rolled back 2.5 hours later — ESPN public API has no key, so the proxy added latency and a health dependency for nothing
 approved:
-- default: Migrated nine third-party integrations server-side so the iOS binary ships zero third-party API credentials.
+- default: Moved nine third-party integrations to the backend so the iOS app ships with no third-party API keys.
 
 ## nb-catalog-cache
 
@@ -110,9 +109,9 @@ facts:
 - 168 of 206 topics previously unreachable without paging
 - cache code was written by an AI agent; the code was clean and he wrote tests for it
 - found the per-user key after the pod's memory climbed toward the 512 MiB limit as the app grew (not caught before production)
+- unconfirmed: whether the per-user cache shipped in his own code; do not present it as someone else's bug
 approved:
-- default: Cut the World feed from 25–30 client requests to one backend call, and fixed a cache that never hit because it was keyed per user (13.2 MB each) by sharing one 10.9 MB copy as the pod neared its memory limit.
-- redesign: Redesigned a cache that could not hit: 13.2 MB per user (structurally-zero hit rate) → 10.9 MB shared (78×), after pod memory climbed toward its 512 MiB limit.
+- default: Cut loading the World feed from 25–30 network requests to one backend call, and replaced per-user cached copies with one shared copy so memory no longer grew with every user.
 
 ## nb-cronjob-outage
 
@@ -123,7 +122,7 @@ facts:
 - fixed with paired Job `activeDeadlineSeconds` and scheduler `startingDeadlineSeconds` (SVC#93)
 - fixed the mechanism, not the detection (no cron success/duration metrics)
 approved:
-- default: Diagnosed a 5-day silent Live Activity CronJob outage (non-terminal ImagePullBackOff + Forbid concurrency) and fixed it with paired job and scheduler deadlines.
+- default: Found why Live Activity updates had silently stopped for five days (one stuck Kubernetes job blocked every later run) and added time limits so it cannot block the schedule again.
 
 ## nb-observability
 
@@ -145,7 +144,7 @@ approved:
 
 tags: mobile, frontend, fullstack
 facts:
-- primary iOS engineer (~69% of commits)
+- primary iOS engineer
 - 43,695 lines, 233 views, 12 view models, 26 service types, 196 previews
 - iOS 18+, iPhone-only, 28 SwiftPM pins, no CocoaPods
 - Firebase auth: Google + Apple + email/password; guest-first anonymous sessions upgraded via `link()`
@@ -157,9 +156,9 @@ facts:
 - 1.4K App Store ratings as of 2026-10-01 (public listing; after the internship ended)
 - grew the app with the team
 - no iOS test target and no CI
+- unconfirmed: why 5,999 installs and 6,215 lifetime users (nb-morning-digest) differ
 approved:
-- default: Primary iOS engineer for SportsBreak (1.4K App Store ratings; peak DAU 1,119); shipped Firebase auth, a 72-event analytics catalog, and a binary with zero third-party API keys.
-- scale: Shipped a 43,695-line SwiftUI app (233 views, 196 previews) to the App Store; iOS has no test target — 196 previews and a device/simulator protocol were the substitutes.
+- default: Primary iOS engineer for SportsBreak, a SwiftUI app with ~6,000 installs; built sign-in with Google, Apple, and email, plus product analytics.
 
 ## nb-server-driven-ui
 
@@ -171,21 +170,22 @@ facts:
 - unknown widget/section kinds dropped rather than failing a page
 - a new catalog surface does not require an App Store release
 approved:
-- default: Built server-driven UI over 27 widget types so a new catalog surface ships without an App Store release; unknown kinds drop instead of failing a page.
-- paging: Built World-feed paging and search sections so unknown kinds drop instead of failing a page — a new catalog surface does not require an App Store release.
+- default: Built a server-driven UI so new content sections can go live in the iOS app without an App Store release.
 
 ## nb-app-store
 
 tags: mobile
 facts:
-- launched 2026-06-17 after 3+ FIFA/World Cup trademark rejections (06-10, 06-12, 06-15)
+- live to users ~20 days into the internship (~2026-05-31; correction from Lordphone, 2026-11-20 — replaces "launched 2026-06-17")
+- 3+ FIFA/World Cup trademark rejections (06-10, 06-12, 06-15); a release was approved 2026-06-17 — unclear which release these were
 - cut the hero World Cup feature to launch at all
 - worked with legal for guidance while stuck on the trademark rejections (see nb-cross-dept)
 - ATT rejection: SwiftUI `.onChange` does not fire for its initial value, so cold launch skipped the prompt; moved to `didBecomeActive`
 - custom product page ASO approved 2026-07-15 after one rejection
 - #129 App Store Sports chart
+- unconfirmed: whether the World Cup feature was cut for the first launch (~2026-05-31) or the 2026-06-17 release
 approved:
-- default: Shipped to the App Store on 2026-06-17 through three trademark rejections, cutting the hero World Cup feature to launch at all.
+- default: Got SportsBreak live on the App Store about three weeks into the internship, and worked with legal through later trademark rejections.
 
 ## nb-live-activities
 
@@ -197,7 +197,7 @@ facts:
 - went down a rabbit hole of irrelevant leads before finding the real cause (APNs 200 meant logs showed no problem)
 - general, across his debugging: AI tools have repeatedly claimed with confidence to have found a bug's cause, then contradicted themselves one turn later after reading log output
 approved:
-- default: Shipped ActivityKit Live Activities and a shared scoreboard widget; found that iOS drops a start push with no `aps.alert` while APNs returns 200.
+- default: Shipped live scores on the lock screen with ActivityKit, and fixed remote start, which had never worked because iOS silently drops start pushes that have no alert text.
 
 ## nb-ads-max
 
@@ -209,8 +209,8 @@ facts:
 - native fill 1/3 → 5/0 in one session
 - `app-ads.txt` SportsBreak 62 → 1,332 records, recovering three days of silently discarded Liftoff bids
 approved:
-- default: Migrated the ad stack to AppLovin MAX; root-caused dead-stripped mediation adapters to `NSClassFromString` and proved the `-ObjC` fix with a +7.5 MB binary delta and 0 → 2 adapter symbols.
-- app-ads: Expanded `app-ads.txt` from 62 → 1,332 records, recovering three days of silently discarded bids.
+- default: Migrated the app's ads to AppLovin MAX and found why partner ad networks failed to load: the build was stripping out their code.
+- app-ads: Fixed the app's list of authorized ad sellers (app-ads.txt), recovering bids that had been silently discarded for three days.
 
 ## nb-morning-digest
 
@@ -222,9 +222,8 @@ facts:
 - digest bullets use a cluster `source` index (10/10 bullets linked vs 0/6 → 5/6 on the old sourceless markdown)
 - SWR caching on the digest path
 approved:
-- llm: Shipped a personalized LLM morning digest to 5,026 users (~81% of the base).
-- mobile: Shipped a personalized morning digest to 5,026 users (~81% of the base), plus ActivityKit Live Activities and a shared scoreboard widget.
-- citations: Re-sourced the morning digest onto nbot highlight clusters so bullets carry a source index (10/10 linked); reached 5,026 users (~81% of the base).
+- default: Shipped a personalized LLM morning digest of sports news, seen by ~5,000 users.
+- citations: Shipped a personalized LLM morning digest seen by ~5,000 users, and linked its bullets to their source articles.
 
 ## nb-manual-broadcast
 
@@ -233,8 +232,9 @@ facts:
 - manual segment-broadcast tool, live
 - World Cup notifications were faster than other sports apps (Real Sports) and arrived a minute before FOX broadcasted a goal
 - LeBron-to-76ers 2026-07-24: 117 people, 90 phones buzzed
+- unconfirmed: how often alerts beat FOX and how it was timed
 approved:
-- default: Built a live manual segment-broadcast tool used during the World Cup; notifications beat other sports apps and arrived a minute before FOX broadcasted a goal.
+- default: Built a tool for sending push alerts to chosen groups of users, used live during the World Cup.
 
 ---
 
@@ -251,7 +251,7 @@ facts:
 - deleted the detector, 1,003-line calibration harness, and tests — net −882 lines — 2 days 1 hour after writing them
 - kept corroboration as offline ground truth ("useless at t=0, useful at t+15h")
 approved:
-- default: Retired my own corroboration-based detector after 19 hours of production data showed it was structurally 15 hours too slow (901 min p50 from a story's first article vs 1.8 min pipeline latency), net −882 lines.
+- default: Tested my first breaking-news detector on production traffic, found it flagged stories hours too late, and replaced it with LLM scoring of each article on arrival.
 
 ## nb-llm-pipeline
 
@@ -285,14 +285,13 @@ facts:
 - live send rate: 1.8 median/day, cap 2/day and 1/topic, all users
 - 2/day cap held over 11,745 user-days with zero violations
 - quiet hours shipped 2026-08-10 (`SVC#152`); dedupe threshold stayed 0.78
+- the point is that he fixed the bad alerts; live vs shadow does not matter to him (2026-12-28). Say the fix in words, and do not claim the filler percentages or 1.8 sends/day were measured on live sends
+- unconfirmed: dedupe "stayed 0.78" vs the 0.84 / 0.70 cutoffs
 approved:
-- believable: Built a personalized breaking-news alert pipeline (embeddings, LLM scoring, LLM duplicate check); ran it in shadow mode on production traffic for 11 days before launch, cutting filler alerts from 34% to 4%.
-- llm: Designed and shipped a personalized breaking-news pipeline: embed with bge, LLM-score each article on arrival, gate on per-topic 7-day percentile, then an LLM same-story judge so users do not get two alerts for one event; cut filler 34% → 4% by count, 29% → 3% device-weighted.
-- design: Designed ingest → embed → LLM-score → select → LLM same-story dedupe → APNs in one CronJob (~2 min): bge shortlists near-duplicates, DeepSeek scores (model never sees topic), percentile vs the topic's 7-day distribution (90th if a user has been quiet 20h), quiet hours that drop not defer, a trending path for users who follow nothing, then a final LLM judge so a user does not see two of the same notification.
-- backend: Built a personalized LLM alert pipeline as a Kubernetes CronJob, calibrated it in production shadow, then shipped it live at 1.8 median sends/day (cap 2/day and 1/topic); filler 29% → 3% of devices.
-- cut: Built a personalized breaking-news scorer, calibrated it in production shadow, and shipped it; cut filler 29% → 3% after corroboration lagged 15h.
-- shadow: Designed a personalized LLM-judged breaking-news pipeline, calibrated it in production shadow on 4,100+ decision rows, then shipped it live at 1.8 median sends/day (cap 2/day and 1/topic); filler 34% → 4% by count, 29% → 3% device-weighted.
-- gate: Hand-graded alerts and found filler and fact both scored 89–90, so added a categorical gate; filler 34% → 4% by count, 29% → 3% device-weighted.
+- default: Built a personalized breaking-news alert pipeline that scores articles with an LLM and filters out duplicate stories; tested it on production traffic for 11 days before sending alerts to users.
+- design: Designed a news-alert pipeline that judges each article against its topic's recent history, limits each user to two alerts a day, and uses an LLM to avoid alerting twice on the same story.
+- backend: Built a scheduled Kubernetes job that scores new articles with an LLM, picks the ones worth sending to each user, and delivers push notifications.
+- quality: Fixed a news-alert pipeline that kept picking low-value alerts: importance scores alone could not separate real events from articles where nothing had happened, so I added a check that filters those out.
 
 ## nb-agentic-search
 
@@ -321,12 +320,12 @@ facts:
 - 0.4 ms per resolve
 - rejected embeddings: cosine returns one blurry neighbour where span matching returns both teams
 - eval harness runs against the real committed catalog, not a fixture
+- unconfirmed: whether the 20 test queries were picked before or after building the resolver
 approved:
-- default: Built an LLM search API with fixed RAG retrieval on the first question and a capped tool-calling agent on follow-ups; new entity resolution got 20/20 logged queries right that used to return nothing.
-- with-followups: Shipped an LLM search agent with server-resolved citations and entity resolution; got 20/20 real logged queries right that used to return nothing, and enabled multi-turn conversations with suggested follow-ups.
-- grounded: Built agentic search — one endpoint, two modes — with server-resolved citations (the model emits only an index, so it cannot author a URL), a bounded tool loop (≤3 hops, 45s), and SSE streaming.
-- design: Designed one SSE search-answer endpoint with two modes: turn 1 is deterministic RAG (code retrieves, model never gets tools), turn 2+ is a bounded agent (≤3 hops, 5 tools); hybrid RRF retrieval, entity resolver as the query rewriter, a question-shaped gate so bare lookups skip the LLM, and server-resolved `[n]` citations the model cannot author.
-- entities: Got 20/20 real logged search queries right that used to return nothing, with deterministic entity resolution at 0.4 ms over a 206-entity catalog, after rejecting embeddings with measurements.
+- default: Built an LLM search feature that answers sports questions with cited sources and handles follow-ups; combined keyword and vector search, and matched team names so plain-English questions find the right articles.
+- agent: Built the follow-up mode of an LLM search feature, where the model chooses among five tools for articles, games, scores, and standings, with limits on steps and time.
+- citations: Designed LLM search answers so the server looks up every cited source, which keeps the model from inventing links.
+- entities: Added team and topic name matching to search, so plain-English questions that used to return nothing now find the right articles.
 
 ## nb-llm-failure
 
@@ -345,10 +344,7 @@ facts:
 - timeout raise labeled a band-aid in the PR body with a pre-registered falsification test
 - no post-deploy confirmation that the failure rate dropped
 approved:
-- llm: Diagnosed a 65% failure rate in a shared LLM pipeline, via Langfuse traces, as an unbounded reasoning loop (p95 1,197 tokens vs runaways at 16,384).
-- backend: Diagnosed a 65% failure rate in another team's LLM pipeline, via Langfuse traces, as an unbounded reasoning loop hitting a 16,384-token ceiling.
-- infra: Root-caused a 65% failure rate in another team's LLM workers via Langfuse traces and a Helm env shadowing the code default; scoped the token cap to the failing call path.
-- honest: Diagnosed a 65% failure rate in a shared LLM pipeline as an unbounded reasoning loop at a 16,384-token ceiling, sized a 2048-token cap against p95 1,197, and modeled 49–66% vs observed 65%. No post-deploy confirmation — I left before the follow-up.
+- default: Helped debug another team's LLM pipeline in which about 65% of runs were failing; used Langfuse traces to find a reasoning loop with no output limit.
 
 ---
 
@@ -383,7 +379,7 @@ facts:
 - native feed ads stayed on MSP after the MAX migration
 - ran an A/B test: showed users different menu options and read click-through rate in Amplitude on DramaBreak (winner, lift, and sample size not recorded)
 approved:
-- default: On DramaBreak, migrated ads to AppLovin MAX and diagnosed a post-rewarded-ad black screen as AVPlayer resource contention in a mature two-repo codebase.
+- default: On DramaBreak, helped migrate ads to AppLovin MAX and traced a black screen after rewarded ads to a video-player resource conflict.
 
 ## nb-dramabreak-stripe
 
@@ -392,7 +388,7 @@ facts:
 - Stripe web checkout shipped (backend +389, iOS +194)
 - signature-verified webhook as only trusted fulfillment; idempotent with 60s stale-pending reclaim; US-gated
 approved:
-- default: Shipped a Stripe web-checkout path (signature-verified webhook, idempotent fulfillment).
+- default: Shipped Stripe web checkout with verified webhooks, built so a repeated payment event cannot fulfill the same order twice.
 
 ## nb-jira-process
 
@@ -404,8 +400,8 @@ facts:
 - 34–35 contract-first API wire specs; ~10,180 lines of documentation he authored
 - onboarded the team's second engineer (Khalil Ibrahim) end to end
 approved:
-- default: Introduced the team's Jira backlog unprompted, wrote 34 contract-first API specs and ~10,000 lines of engineering docs, and onboarded the second engineer.
-- audit: Spot-checked two closed security tickets against the code, found the fixes absent, reopened them with evidence, and wrote "a status field is not evidence of a code change" into the team doc.
+- default: Set up the team's Jira backlog unprompted, wrote API specs before implementation, and onboarded the second engineer.
+- audit: Checked two closed security tickets against the code, found the fixes missing, and reopened them with evidence.
 
 ## nb-coaching-marketplace
 
@@ -415,4 +411,4 @@ facts:
 - flag-disabled for App Store submission and never turned back on
 - verified no deep link or notification could open a coaching screen behind the flag
 approved:
-- default: Built a coaching marketplace (~5,500 lines) and left it behind a flag with no leak via deep link or notification.
+- default: Built a coaching marketplace with profiles, reviews, and booking across the iOS app and backend, kept behind a feature flag and not released.

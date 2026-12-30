@@ -19,7 +19,7 @@ posting is judged once. It is judged again only when its title or its requiremen
 timeline/data/ledger.json    {key: record}; see `new_record`. Verdict `v`: yes, no, or ask (waiting for an agent).
 timeline/data/coverage.json  {spec: how much of the board the last read got}. A board counts as read only when full.
 """
-import csv, glob, hashlib, json, os, re, sys, threading, time, concurrent.futures as cf
+import csv, glob, hashlib, json, os, re, sys, time, concurrent.futures as cf
 from common import *
 import boardread as B
 
@@ -465,72 +465,72 @@ def cmd_read():
     refused = {}
     new = seen = skipped = 0
     # one queue per job system, so boards waiting on a busy host's limit don't hold up everyone else's
-    pools, futs = {}, []
+    pools, futs = {}, set()
     for s in order:
         kind = s.split(':')[0]
         if kind == 'wd' and (cov.get(s, {}).get('secs') or 0) > 60:
             kind = 'wd, giant'  # their own small queue, so 12 of them can't hold up 600 ordinary boards
         ex = pools.setdefault(kind, cf.ThreadPoolExecutor(WORKERS.get(kind, 6)))
-        futs.append(ex.submit(one, s))
+        futs.add(ex.submit(one, s))
     of_spec = {}
     for k, e in led.items():
         of_spec.setdefault(e['spec'], set()).add(k)
     saved = time.time()
-    if True:
-        for fut in cf.as_completed(futs):
-            if time.time() - saved > 60:  # a stopped run keeps what it read
-                save(LEDGER, led)
-                save(COVER, cov)
-                saved = time.time()
-            s, r, *sec = fut.result()
-            if r == 'time':
-                skipped += 1
-                continue
-            if isinstance(r, Exception):
-                cov[s] = {**{k: v for k, v in cov.get(s, {}).items() if k == 'last_full'}, 'date': DAY, 'full': False, 'read': 0, 'total': None,
-                          'note': ('refuses automated reading: ' if isinstance(r, B.Blocked) else 'failed: ') + str(r)[:120], 'secs': sec[0]}
-                continue
-            if '--cached' in sys.argv:  # an old listing under new title rules: it only adds candidates and says nothing about today
-                for j in r.jobs:
-                    k = pkey(j['url'])
-                    if k in led:
-                        seen += 1
-                    elif not title_verdict(j['title']) and place(j['loc']) != 'no':
-                        led[k] = {**new_record(todo[s][0], s, j), 'last': cov.get(s, {}).get('date', '')} | ({'label': j['label']} if j.get('label') else {})
-                        new += 1
-                continue
-            # an empty answer from a board that had jobs is more often an error than a hiring freeze
-            empty = not r.jobs and (cov.get(s, {}).get('read') or 0) > 3
-            cov[s] = {'date': DAY, 'full': r.full and not empty, 'read': len(r.jobs), 'total': r.total, 'note': 'empty, but it had jobs before' if empty else r.note,
-                      'secs': sec[0], 'last_full': DAY if r.full and not empty else cov.get(s, {}).get('last_full', '')}
-            # the listing itself, so a change to the title rules can be applied with `read --cached`
-            json.dump([{k: v for k, v in j.items() if k in ('title', 'loc', 'date', 'url', 'label')} for j in r.jobs], open(listing(s), 'w'))
-            live = set()
+    for fut in cf.as_completed(futs):
+        futs.discard(fut)  # or every board's postings stay in memory until the run ends
+        if time.time() - saved > 60:  # a stopped run keeps what it read
+            save(LEDGER, led)
+            save(COVER, cov)
+            saved = time.time()
+        s, r, *sec = fut.result()
+        if r == 'time':
+            skipped += 1
+            continue
+        if isinstance(r, Exception):
+            cov[s] = {**{k: v for k, v in cov.get(s, {}).items() if k == 'last_full'}, 'date': DAY, 'full': False, 'read': 0, 'total': None,
+                      'note': ('refuses automated reading: ' if isinstance(r, B.Blocked) else 'failed: ') + str(r)[:120], 'secs': sec[0]}
+            continue
+        if '--cached' in sys.argv:  # an old listing under new title rules: it only adds candidates and says nothing about today
             for j in r.jobs:
                 k = pkey(j['url'])
-                live.add(k)
-                e = led.get(k)
-                if e is None:
-                    if title_verdict(j['title']) or place(j['loc']) == 'no':
-                        continue
-                    e = led[k] = new_record(todo[s][0], s, j)
+                if k in led:
+                    seen += 1
+                elif not title_verdict(j['title']) and place(j['loc']) != 'no':
+                    led[k] = {**new_record(todo[s][0], s, j), 'last': cov.get(s, {}).get('date', '')} | ({'label': j['label']} if j.get('label') else {})
                     new += 1
-                elif e['t'] != j['title'] and e['by'] != 'prior':
-                    e.update(v='ask', why='', by='', h='')
-                e.update(last=DAY, gone='', spec=s, t=j['title'], url=j['url'], c=todo[s][0], loc=j['loc'] if place(j['loc']) != 'maybe' or not e['loc'] else e['loc'])
-                e['posted'] = e['posted'] or j['date']
-                if j.get('label'):
-                    e['label'] = j['label']
-                seen += 1
-                if j.get('about') and len(j['about']) > 1500:
-                    j['text'] = j['about']
-                if j.get('text'):
-                    json.dump({'text': j['text'], 'day': DAY}, open(tcache(k), 'w'))
-            json.dump(sorted(live), open(os.path.join(CACHE_DIR, 'live-' + hashlib.sha1(s.encode()).hexdigest() + '.json'), 'w'))
-            if cov[s]['full']:
-                for k in of_spec.get(s, ()):
-                    if k not in live and not led[k]['gone'] and board_of(led[k]['url']).lower() in ('', s.lower()):
-                        led[k]['gone'] = DAY
+            continue
+        # an empty answer from a board that had jobs is more often an error than a hiring freeze
+        empty = not r.jobs and (cov.get(s, {}).get('read') or 0) > 3
+        cov[s] = {'date': DAY, 'full': r.full and not empty, 'read': len(r.jobs), 'total': r.total, 'note': 'empty, but it had jobs before' if empty else r.note,
+                  'secs': sec[0], 'last_full': DAY if r.full and not empty else cov.get(s, {}).get('last_full', '')}
+        # the listing itself, so a change to the title rules can be applied with `read --cached`
+        json.dump([{k: v for k, v in j.items() if k in ('title', 'loc', 'date', 'url', 'label')} for j in r.jobs], open(listing(s), 'w'))
+        live = set()
+        for j in r.jobs:
+            k = pkey(j['url'])
+            live.add(k)
+            e = led.get(k)
+            if e is None:
+                if title_verdict(j['title']) or place(j['loc']) == 'no':
+                    continue
+                e = led[k] = new_record(todo[s][0], s, j)
+                new += 1
+            elif e['t'] != j['title'] and e['by'] != 'prior':
+                e.update(v='ask', why='', by='', h='')
+            e.update(last=DAY, gone='', spec=s, t=j['title'], url=j['url'], c=todo[s][0], loc=j['loc'] if place(j['loc']) != 'maybe' or not e['loc'] else e['loc'])
+            e['posted'] = e['posted'] or j['date']
+            if j.get('label'):
+                e['label'] = j['label']
+            seen += 1
+            if j.get('about') and len(j['about']) > 1500:
+                j['text'] = j['about']
+            if j.get('text'):
+                json.dump({'text': j['text'], 'day': DAY}, open(tcache(k), 'w'))
+        json.dump(sorted(live), open(os.path.join(CACHE_DIR, 'live-' + hashlib.sha1(s.encode()).hexdigest() + '.json'), 'w'))
+        if cov[s]['full']:
+            for k in of_spec.get(s, ()):
+                if k not in live and not led[k]['gone'] and board_of(led[k]['url']).lower() in ('', s.lower()):
+                    led[k]['gone'] = DAY
     save(LEDGER, led)
     save(COVER, cov)
     print(f'{len(order) - skipped} boards read in {time.time() - t0:.0f}s ({skipped} left: run again with --resume); {new} new candidates, {seen} seen live, {len(led)} in the ledger')
@@ -560,7 +560,7 @@ def text_of(e):
         return p, {}
     if p == 'failed':
         return None, {}
-    host, sub = norm_url(e['url']).split('/')[0], e['spec'].partition(':')[2]
+    sub = e['spec'].partition(':')[2]
     kind = e['spec'].split(':')[0]
     try:
         if kind == 'eightfold':
@@ -591,7 +591,7 @@ def text_of(e):
     return (p['text'], {'loc': '; '.join(p['locations']), 'ends': p['ends'], 'posted': p['date']}) if p else (None, {})
 
 
-def settle(e, k, t):
+def settle(e, t):
     if e['h'] in ('title', 'eligibility') and e['v'] == 'no':  # settled by its title, place or label; read() reopens it if the title changes
         return
     h = req_hash(e['t'], t)
@@ -678,32 +678,31 @@ def cmd_texts():
     for k in need:
         kind = led[k]['spec'].split(':')[0]
         futs.append(pools.setdefault(kind, cf.ThreadPoolExecutor({'wd': 5, 'oracle': 5, 'sr': 4, 'gh': 4, 'apple': 4, 'wk': 1}.get(kind, 6))).submit(one, k))
-    if True:
-        for f in cf.as_completed(futs):
-            k, t, x = f.result()
-            e = led[k]
-            if time.time() - saved > 60:
-                save(LEDGER, led)
-                saved = time.time()
-            if t == 'time':
-                c['left'] += 1
-            elif t in ('closed', 'missing'):
-                e['gone'] = DAY
-                c['gone'] += 1
-            elif not t or len(t) < 80:
-                if not os.path.exists(tcache(k)):  # an older copy still stands
-                    e['unread'] = DAY
-                c['unreadable'] += 1
-            else:
-                json.dump({'text': t, 'day': DAY}, open(tcache(k), 'w'))
-                e.pop('unread', None)
-                if x.get('loc'):
-                    e['loc'] = x['loc']
-                if x.get('ends'):
-                    e['ends'] = x['ends']
-                if x.get('posted') and (not e['posted'] or e['posted'].startswith('on or')):
-                    e['posted'] = x['posted']
-                c['read'] += 1
+    for f in cf.as_completed(futs):
+        k, t, x = f.result()
+        e = led[k]
+        if time.time() - saved > 60:
+            save(LEDGER, led)
+            saved = time.time()
+        if t == 'time':
+            c['left'] += 1
+        elif t in ('closed', 'missing'):
+            e['gone'] = DAY
+            c['gone'] += 1
+        elif not t or len(t) < 80:
+            if not os.path.exists(tcache(k)):  # an older copy still stands
+                e['unread'] = DAY
+            c['unreadable'] += 1
+        else:
+            json.dump({'text': t, 'day': DAY}, open(tcache(k), 'w'))
+            e.pop('unread', None)
+            if x.get('loc'):
+                e['loc'] = x['loc']
+            if x.get('ends'):
+                e['ends'] = x['ends']
+            if x.get('posted') and (not e['posted'] or e['posted'].startswith('on or')):
+                e['posted'] = x['posted']
+            c['read'] += 1
     for k, e in led.items():
         if e['gone']:
             continue
@@ -719,7 +718,7 @@ def cmd_texts():
             continue
         d = load(tcache(k), None)
         if d:
-            settle(e, k, d['text'])
+            settle(e, d['text'])
     save(LEDGER, led)
     print(f'{len(need)} descriptions needed: {c}; {time.time() - t0:.0f}s')
     cmd_report()
@@ -790,33 +789,9 @@ def cmd_verdicts():
     print(f'stored {n}' + (f'; batches to run again: {", ".join(bad)}' if bad else '; every batch answered'))
 
 
-def cmd_seed():
-    """First run only: what earlier runs counted starts as yes and what they ruled out with a quote starts as no."""
-    led, n = load(LEDGER, {}), 0
-    src = {r['Company']: r['jobs.py spec'] for r in csv.DictReader(open(f'{TIMELINE}/sources.csv'))}
-    for f in glob.glob(f'{TIMELINE}/research/*.json'):
-        d = load(f, {})
-        if d.get('status') != 'open':
-            continue
-        for p in d.get('postings') or []:
-            k = pkey(p.get('url'))
-            m = re.search(r'/(\d{7,10})/?$', p.get('url') or '')
-            if m and src.get(d['company'], '').startswith('gh:') and not k.startswith('gh:'):
-                k = 'gh:' + m[1]
-            if p.get('url') and k not in led:
-                r = new_record(d['company'], src.get(d['company'], ''), {'title': p['title'], 'loc': p.get('location') or '', 'url': p['url'], 'date': opened_value(p.get('opened'))})
-                r.update(v='yes', by='prior', prior=True, why=p.get('level_basis') or p.get('level') or '', level=p.get('level') or '')
-                if p.get('no_sponsorship'):
-                    r['nospon'] = True
-                led[k] = r
-                n += 1
-    save(LEDGER, led)
-    print(f'{n} postings from earlier runs added to the ledger')
-
-
 if __name__ == '__main__':
     a = sys.argv[1] if len(sys.argv) > 1 else ''
-    if a in ('boards', 'campus', 'read', 'texts', 'batches', 'verdicts', 'report', 'seed'):
+    if a in ('boards', 'campus', 'read', 'texts', 'batches', 'verdicts', 'report'):
         globals()['cmd_' + a]()
     elif a == 'apply':
         import sweep_apply

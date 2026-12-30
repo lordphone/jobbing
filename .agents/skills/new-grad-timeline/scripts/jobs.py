@@ -2,8 +2,7 @@
 """First-party job-board lookups for new-grad research. Standard library only.
 
   jobs.py board SPEC             list EVERY posting on the board (title | location | date | url), each with a hint tag
-                                 from its title. Workday / Oracle / Eightfold boards over 3000 postings, and Amazon,
-                                 can only be searched: the Coverage line says so.
+                                 from its title. Read by boardread.py; the Coverage line says when it isn't the full board.
   jobs.py screen SPEC | URL...   open postings and print their years / level / pay lines. SPEC screens the ones
                                  tagged new-grad title or unlabeled eng; pass URLs to screen any others you pick.
   jobs.py guess NAME [SLUG...]   try Greenhouse / Lever / Ashby / SmartRecruiters slugs for a company
@@ -33,7 +32,6 @@ YEARS = re.compile(r'[^.;]{0,90}\b\d{1,2}\s*(?:\+|(?:-|–|to)\s*\d{1,2}\+?)?\s*
 LEVEL = re.compile(r'[^.;]{0,90}(new grad|recent grad|recent college|early.career|entry.level|junior|university grad|'
                    r'graduat(?:e|ing) (?:in|by|between)|class of 202|level (?:i|1)\b|0-\d years)[^.;]{0,90}', re.I)
 PAY = re.compile(r'\$\s?\d{2,3}(?:,\d{3}|k|\.\d+k?)?\s*(?:-|–|to)\s*\$?\s?\d{2,3}(?:,\d{3}|k|\.\d+k?)?', re.I)
-ROLEQ = ('software', 'engineer', 'developer', 'machine learning', 'data engineer', 'technical staff', 'AMTS', 'MTS')
 FLAGS = re.compile(r'[^.]{0,140}(u\.?s\.? citizen|citizenship|security clearance|clearance|green card|permanent resident|'
                    r'u\.?s\.? person|itar|export control|sponsor|work authori[sz]ation|graduat|years of experience|'
                   r'deadline|apply by|applications? (?:close|due)|closing date|accepting applications until)'
@@ -89,18 +87,10 @@ def b_ashby(slug):
     return [(j['title'], j.get('location', ''), (j.get('publishedAt') or '')[:10], j.get('jobUrl')) for j in d['jobs']]
 
 
-# Boards that only answer searches (Workday, Oracle, Eightfold) are paged in full when they hold at most FULL_MAX
-# postings. Bigger ones, and Amazon, are searched with new-grad and role keywords instead; COVERAGE says which.
-FULL_MAX = 3000
-COVERAGE = {}  # spec kind -> 'full' or a note on what was searched
-NEWGRAD_Q = ('new grad', 'university', 'early career', 'college graduate', 'entry level', 'graduate', '2027',
-             'associate', 'junior', 'software engineer I')
-
-
-def b_sr(cid, q=''):
+def b_sr(cid):
     out, off = [], 0
     while True:
-        d = get(f'https://api.smartrecruiters.com/v1/companies/{cid}/postings?limit=100&offset={off}&q={urllib.parse.quote(q)}')
+        d = get(f'https://api.smartrecruiters.com/v1/companies/{cid}/postings?limit=100&offset={off}')
         if not d or not d.get('content'):
             break
         for j in d['content']:
@@ -113,99 +103,6 @@ def b_sr(cid, q=''):
     return out or None
 
 
-def searched(fetch, queries, kind, total):
-    """Run each keyword search through `fetch(q)` (a list of postings or None); de-duplicate by URL."""
-    out, seen, ok = [], set(), False
-    for q in queries:
-        r = fetch(q)
-        if r is None:
-            continue
-        ok = True
-        for j in r:
-            if j[3] not in seen:
-                seen.add(j[3])
-                out.append(j)
-    COVERAGE[kind] = (f'SEARCHED, NOT THE FULL BOARD: {total if total else "too many"} postings, so only these '
-                      f'searches were run: {", ".join(queries)}. Search the careers page for anything else.')
-    return out if ok else None
-
-
-def b_wd(spec):
-    tenant, pod, site = spec.split('/')
-    base = f'https://{tenant}.{pod}.myworkdayjobs.com'
-
-    def page(q, cap):
-        out, total = [], None
-        for off in range(0, cap, 20):
-            d = get(f'{base}/wday/cxs/{tenant}/{site}/jobs', {'appliedFacets': {}, 'limit': 20, 'offset': off, 'searchText': q})
-            if d is None:
-                return (None, None) if off == 0 else (out, total)
-            if total is None:
-                total = d.get('total') or 0  # Workday only reports the total on the first page
-            for j in d.get('jobPostings', []):
-                p = j.get('externalPath', '')
-                out.append((j.get('title', ''), j.get('locationsText', ''), j.get('postedOn', ''), f'{base}/{site}{p}'))
-            if off + 20 >= total or not d.get('jobPostings'):
-                break
-        return out, total
-
-    first, total = page('', 20)
-    if first is None:
-        return None
-    if total <= FULL_MAX:
-        COVERAGE['wd'] = 'full'
-        return page('', FULL_MAX)[0]
-    return searched(lambda q: page(q, 2000)[0], NEWGRAD_Q + ROLEQ, 'wd', total)
-
-
-def b_oracle(spec):
-    host, site = spec.rsplit('/', 1)
-
-    def page(q, cap):
-        out, total = [], None
-        for off in range(0, cap, 50):
-            u = (f'https://{host}/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true'
-                 f'&expand=requisitionList.secondaryLocations&finder=findReqs;siteNumber={site},limit=50,offset={off},'
-                 f'keyword={urllib.parse.quote(q)},sortBy=POSTING_DATES_DESC')
-            d = get(u)
-            if not d or not d.get('items'):
-                return (None, None) if off == 0 else (out, total)
-            item = d['items'][0]
-            if total is None:
-                total = item.get('TotalJobsCount') or 0
-            reqs = item.get('requisitionList', [])
-            out += [(r['Title'], r.get('PrimaryLocation', ''), r.get('PostedDate', ''),
-                     f'https://{host}/hcmUI/CandidateExperience/en/sites/{site}/job/{r["Id"]}') for r in reqs]
-            if len(reqs) < 50:
-                break
-        return out, total
-
-    first, total = page('', 50)
-    if first is None:
-        return None
-    if total <= FULL_MAX:
-        COVERAGE['oracle'] = 'full'
-        return page('', FULL_MAX)[0]
-    return searched(lambda q: page(q, 2000)[0], NEWGRAD_Q + ROLEQ, 'oracle', total)
-
-
-def b_amazon(_=''):
-    """Amazon has tens of thousands of postings: always searched."""
-    def fetch(q):
-        out = []
-        for off in range(0, 1000, 100):
-            d = get(f'https://www.amazon.jobs/en/search.json?base_query={urllib.parse.quote(q)}&country=USA'
-                    f'&result_limit=100&offset={off}')
-            jobs = (d or {}).get('jobs', [])
-            out += [(j['title'], j.get('normalized_location', ''), j.get('posted_date', ''),
-                     'https://www.amazon.jobs' + j['job_path']) for j in jobs]
-            if len(jobs) < 100:
-                break
-        return out
-    return searched(fetch, ('new grad', 'university graduate', 'early career', '2027', 'software development engineer I')
-                    + ROLEQ, 'amazon', None)
-
-
 def b_pinpoint(sub):
     d = get(f'https://{sub}.pinpointhq.com/postings.json')
     if not d or not d.get('data'):
@@ -214,37 +111,7 @@ def b_pinpoint(sub):
             for j in d['data']]
 
 
-def b_eightfold(spec):
-    host, domain = spec.split('/')
-
-    def page(q, cap):
-        out, start = [], 0
-        while start < cap:
-            d = get(f'https://{host}/api/pcsx/search?domain={domain}&query={urllib.parse.quote(q)}'
-                    f'&location=United%20States&start={start}')
-            if not d or not isinstance(d.get('data'), dict):
-                return None if start == 0 else out
-            positions = d['data'].get('positions', [])
-            for p in positions:
-                ts = p.get('postedTs') or p.get('creationTs')
-                out.append((p['name'], ';'.join(p.get('standardizedLocations') or p.get('locations') or []),
-                            dt.date.fromtimestamp(ts).isoformat() if ts else '', f"https://{host}{p.get('positionUrl', '')}"))
-            if not positions:
-                break
-            start += len(positions)
-        return out
-
-    full = page('', FULL_MAX + 1)
-    if full is None:
-        return None
-    if len(full) <= FULL_MAX:
-        COVERAGE['eightfold'] = 'full (US locations)'
-        return full
-    return searched(lambda q: page(q, 2000), NEWGRAD_Q + ROLEQ, 'eightfold', f'over {FULL_MAX}')
-
-
-BOARDS = {'amazon': b_amazon, 'levereu': lambda s: b_lever(s, 'api.eu.lever.co'), 'pinpoint': b_pinpoint,
-          'eightfold': b_eightfold, 'gh': b_gh, 'lever': b_lever, 'ashby': b_ashby, 'sr': b_sr, 'wd': b_wd, 'oracle': b_oracle}
+BOARDS = {'gh': b_gh, 'ashby': b_ashby, 'lever': b_lever, 'sr': b_sr}  # the ones `guess` tries
 
 
 def tag(title):
@@ -272,7 +139,7 @@ def full_read(spec):
 ORDER = ('new-grad title', 'unlabeled eng', 'senior/intern?', 'other')
 
 
-def board(spec, show_all=True):
+def board(spec):
     jobs, cov = full_read(spec)
     if jobs is None:
         print(f'{spec}: not found / no response')
@@ -370,8 +237,7 @@ def posting(url):
     if unsupported."""
     u = urllib.parse.urlparse(url)
     t, title, dates, locs, resp, closed = '', '', '', [], {}, False
-    m = re.search(r'greenhouse\.io/(?:embed/job_app\?for=)?([\w-]+)/jobs/(\d+)', url) or \
-        (re.search(r'gh_jid=(\d+)', url) and None)
+    m = re.search(r'greenhouse\.io/(?:embed/job_app\?for=)?([\w-]+)/jobs/(\d+)', url)
     if m:
         j = resp = get(f'https://boards-api.greenhouse.io/v1/boards/{m.group(1)}/jobs/{m.group(2)}?content=true')
         j = j or {}

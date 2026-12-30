@@ -5,7 +5,7 @@ Reads timeline/data/merged.json (run merge.py first). Companies that already hav
 are skipped unless --redo is given. Order is tier, then list order, then (more than 20 companies) regrouped into
 balanced batches, the costliest first; see the batching block below.
 
-  worklist.py [--status open,tracker_lead,unknown,...] [--source first-pass,tracker,api,none]
+  worklist.py [--status open,tracker_lead,unknown,...] [--source tracker,api,none]
               [--tier 1-5] [--names "A|B|C"] [--limit 100] [--redo] [--blind] [--skip-unchanged]
 
 --blind leaves out previous_result, so a second-opinion run (the top-tier check) researches without the last answer.
@@ -22,7 +22,7 @@ by searching a very large one for software words): its postings
 are already in the ledger with a verdict each, so an agent would only repeat the read. Agents get the rest: boards that
 need a browser, refuse scripts, or were read in part.
 
---source picks by where the current answer came from: first-pass (first-pass agents), tracker (tracker only),
+--source picks by where the current answer came from: tracker (tracker only),
 api (job-board API check), research (timeline/research files; implies --redo), none.
 
 Prints a summary and writes timeline/data/workflow_args.json, the `args` for the saved workflow
@@ -39,8 +39,6 @@ def source_kind(src):
         return 'api'
     if src.startswith('tracker'):
         return 'tracker'
-    if src == 'first-pass agent':
-        return 'first-pass'
     return 'none'
 
 
@@ -88,9 +86,8 @@ if os.path.exists(f'{TIMELINE}/sources.csv'):
 flags = json.load(open(f'{DATA}/source_flags.json')) if os.path.exists(f'{DATA}/source_flags.json') else {}
 
 CARRY_DAYS = 6
-NO_PANE = re.compile(r'tab cap|no free tab|(browser pane|browser|pane) (was |is |were )?(unavailable|not available)', re.I)
-last_errors = (json.load(open(f'{DATA}/validation.json')).get('errors', {})
-               if os.path.exists(f'{DATA}/validation.json') else {})
+val = json.load(open(f'{DATA}/validation.json')) if os.path.exists(f'{DATA}/validation.json') else {}
+last_errors = val.get('errors', {})
 
 
 def unchanged(r, prints):
@@ -130,8 +127,7 @@ pick = pick[:limit]
 # (the snapshot). Without them a rerun only sees the first pass's file, so it could never fix "a posting from the
 # previous file left out", and 8 companies failed the check twice for that.
 snap_time = os.path.getmtime(f'{DATA}/prev/status.csv') if os.path.exists(f'{DATA}/prev/status.csv') else None
-val = json.load(open(f'{DATA}/validation.json')) if os.path.exists(f'{DATA}/validation.json') else {}
-check_errors = val.get('errors', {}) if snap_time and val.get('run_start') == snap_time else {}
+check_errors = last_errors if snap_time and val.get('run_start') == snap_time else {}
 
 
 def snapshot_postings(sl):

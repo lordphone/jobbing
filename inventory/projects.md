@@ -94,6 +94,7 @@ approved:
 ## pj-jobbing
 
 tags: llm, agents, personal
+resume: leave off every resume unless it becomes impressive; he decides when (his rule, 2026-12-30).
 facts:
 - https://github.com/lordphone/jobbing (public), started 2026-09-14
 - personal job-search system built and run with Claude Code: agent skills plus Python scripts

@@ -35,10 +35,9 @@ for x in work:
         old = json.load(open(f'{PREV}/{x["slug"]}.json')).get('postings') or []
     except (OSError, ValueError):
         old = []
-    tk = lambda t: re.sub(r'[^a-z0-9]+', ' ', str(t).lower()).strip()
-    titles = {tk(q.get('title')) for q in d.get('postings') or [] if isinstance(q, dict)}
+    titles = {norm_title(q.get('title')) for q in d.get('postings') or [] if isinstance(q, dict)}
     for q in old:  # a same-titled posting in the new file is a repost under a new link (MITRE), not an omission
-        if isinstance(q, dict) and q.get('url') and tk(q.get('title')) not in titles \
+        if isinstance(q, dict) and q.get('url') and norm_title(q.get('title')) not in titles \
                 and not any(same_posting(q['url'], k) for k in kept):
             todo.append((x['slug'], {'url': q['url'], 'left_out': True}))
 

@@ -11,23 +11,18 @@ description: >-
 One run does every step below, in order, and isn't done until the list is updated (step 6). The program is `jobsearch/`
 (`jobsearch/DESIGN.md` explains it). Run every command from the repository's folder as `python3 -W ignore -m jobsearch <command>`.
 
-He never opens pages, fixes links or finishes a step himself. What a script can't do goes to an agent; what an agent can't do is
-reported as not done.
+**If a script can't read something, an agent reads it in the browser.** This holds for any site, job list or posting, whatever the
+reason: it refuses scripts, it is down, or there is no script for it. Only what the browser can't read either (a CAPTCHA, a block
+page, a sign-in, a site that is down) is reported as not done. He never opens pages, fixes links or finishes a step himself.
 
 ## Options
 
-- **"Top tier only"** or "tiers 1-3": add `--tier 1-3` to `collect` in step 1. The other steps are the same.
+- **Tiers don't matter to a run:** every company is read, opened and judged the same way.
 - **"How much is waiting?"**: run `queue` and answer. Don't start anything.
 - **Which judging:** `judging` in `jobsearch/settings.json`. `fit`: the agent answers good, stretch or no
   (`prompts/jobs-fit.md`). `rules`: the older fixed rules (`prompts/jobs.md`). Every job judged under `fit` keeps both answers, so
   switching back costs nothing. Change it only when he asks.
-- **Older postings:** agents read postings from `since` in the same file onward. Go further back only when he asks, after telling him the size.
-
-## Cost
-
-Agents cost him tokens; scripts don't. After step 3, `queue` shows how many postings are waiting and the estimate. Up to
-**500 postings** in a run: go on. More than that: tell him the number and the estimate and ask first. If nobody can answer
-(a scheduled run), read the first 500, which are the best companies and newest postings, and say how many are left.
+- **Older postings:** there is no date cutoff. Every open posting in his areas gets read, however old. Don't add a cutoff unless he asks.
 
 ## Agents
 
@@ -44,14 +39,18 @@ Never write or fix an answer yourself to make it pass.
 
 ## Steps
 
-1. **Read the boards.** `collect --seconds 7200`, in the background (up to 90 minutes; the Mac must stay awake). It marks jobs new,
+1. **Read the boards.** `collect`, in the background, started with `caffeinate -i` (several hours: every board is read to the end). It marks jobs new,
    still open or closed; a job closes only after two full reads without it. Run nothing else that calls job boards meanwhile.
-2. **Sort.** Kind `places` (`--limit 6000`), then kind `titles` (`--limit 4000`). Locations first: a title is sorted only when the place could suit him.
-3. **Get the descriptions.** `describe --seconds 3600`, in the background. It opens every listed job's page to see that it is still
-   open, then fetches new descriptions. Then `to-open --limit 80`: if it prints files, give each to one Sonnet agent (at most 3 at a time) with
+   **Then the boards no script could read:** `sites-to-open` writes them all as lists. Give each list to one
+   Sonnet agent (at most 3 at a time) with `jobsearch/prompts/browser.md`. Save each site it read with `seen <spec> <file>`, adding
+   `--full` only when it read every page. For each site it couldn't read: `not-read <spec> blocked|failed "<what it showed>"`.
+2. **Sort.** Kind `places` (`--limit 500000`), then kind `titles` (`--limit 500000`). Locations first: a title is sorted only when the place could suit him.
+   Agents sort every title; keywords turn none down. Each different title is sorted once, ever.
+3. **Get the descriptions.** `describe`, in the background. It opens every listed job's page to see that it is still
+   open, then fetches new descriptions. Then `to-open`: if it prints files, give each to one Sonnet agent (at most 3 at a time) with
    `jobsearch/prompts/pages.md`, and save what they opened with `pages <their logs>`. At most one agent per site, about one page
-   a minute, and stop that site at its first refusal or CAPTCHA. IBM and Tesla have blocked us: leave them out unless he asks.
-4. **Read and judge.** `queue`, check the cost rule above, then kind `jobs`.
+   a minute, and stop that site at its first refusal or CAPTCHA; the next run tries it again.
+4. **Read and judge.** `queue`, then kind `jobs` with a `--limit` that covers everything waiting. Don't stop to ask about cost.
 5. **Sort the places the postings gave.** Kind `places` again: postings with a vague location now have the place their text names. Usually a few.
 6. **Update the list.** `publish`. If it says `Held`, too many jobs would vanish at once: find out why with `report` and tell him. Don't use `--force` on your own.
 7. **Check.** `summary`, then `health`. A command that failed is fixed or reported, never left out of the reply.
@@ -64,6 +63,8 @@ Short and plain:
 - how many new jobs are on the list, and the new good fits as the table from `jobsearch/LIST.md` (Posted, Discovered, Company, Role, Tier,
   Location, Deadline, Why), at most 20 rows, with a link to the list for the rest;
 - how many jobs closed;
-- what failed or is left: boards not read (name tier 1-3), postings not read, any `FAIL` in `health`.
+- **every company that blocked us, always, by name**, with the reason and a link to its careers page, so he can search it himself.
+  `summary` lists them. Then, separately, the companies whose site was down, and those whose list was read but not some job pages;
+- what else failed or is left: postings not read, any `FAIL` in `health`.
 
 Don't commit.

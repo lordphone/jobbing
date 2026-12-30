@@ -122,6 +122,21 @@ ROLE = re.compile(r'software|embedded|robotic|\bqa\b|quality assurance|\btest(?:
 ENG = re.compile(r'engineer|\bsdet\b|developer|\bsde\b|\bswe\b|programmer|technical staff|\ba?mts\b|technologist', re.I)
 SENIOR = re.compile(r'\b(senior|sr\.?|[slp]mts|(?<!technical )staff|principal|lead|manager|director|head of|intern|internship|co-?op|'
                     r'iii|iv|3)\b', re.I)
+def norm_title(t):
+    """A title for comparing: two postings with the same one are the same job."""
+    return re.sub(r'[^a-z0-9]+', ' ', (t or '').lower()).strip()
+
+
+def short_day(v):
+    """'≤ Dec 3' for 'on or before 2026-12-03'."""
+    if not v:
+        return '—'
+    d = dt.date.fromisoformat(v[-10:])
+    return ('≤ ' if v.startswith('on or') else '') + f'{d:%b} {d.day}'
+
+
+# the words agents write when the shared browser pane had no free tab (the workflow prompt asks for the first form)
+NO_PANE = re.compile(r'tab cap|no free tab|(browser pane|browser|pane) (was |is |were )?(unavailable|not available)', re.I)
 EXCL_ROLE = re.compile(r'hardware|electrical|mechanical|analog|asic|fpga|rtl|verification|manufactur|'
                        r'civil|chemical|process engineer|field service|'
                        r'test technician|physical design|circuit|firmware|rf ', re.I)
@@ -129,10 +144,6 @@ NEWGRAD = re.compile(r'new grad|new college|university|graduate|early career|ent
                      r'associate|junior|\bi\b|\b1\b|rotational|residency|fellow|emerging talent|class of|'
                      r'college grad|\bamts\b', re.I)
 CLEAR = re.compile(r'clearance|cleared|\bts/sci\b|top secret|\bsecret\b|polygraph|\bsci\b|u\.?s\.? citizen', re.I)
-
-STATES = set('AL AK AZ AR CA CO CT DE FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM NY NC '
-             'ND OH OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY DC'.split())
-
 
 def is_us(locs):
     if not locs:
@@ -142,7 +153,7 @@ def is_us(locs):
                 r'canada|uk|india|europe|mexico', l, re.I):
             return True
         m = re.search(r',\s*([A-Z]{2})\b', l)
-        if m and m.group(1) in STATES:
+        if m and m.group(1) in CODES:
             return True
         if re.search(r'alabama|alaska|arizona|arkansas|california|colorado|connecticut|delaware|florida|georgia|hawaii|idaho|illinois|indiana|iowa|kansas|kentucky|louisiana|maine|maryland|massachusetts|michigan|minnesota|mississippi|missouri|montana|nebraska|nevada|new hampshire|new jersey|new mexico|north carolina|north dakota|ohio|oklahoma|oregon|pennsylvania|rhode island|south carolina|south dakota|tennessee|texas|utah|vermont|virginia|washington|wisconsin|wyoming', l, re.I):
             return True
@@ -152,7 +163,12 @@ def is_us(locs):
 
 
 # The rules he sets live in inventory/job-rules.md; its json block holds the ones scripts read.
-RULES = json.loads(re.search(r'```json\n(.*?)```', open(os.path.join(REPO, 'inventory', 'job-rules.md')).read(), re.S)[1])
+def read_rules(path=os.path.join(REPO, 'inventory', 'job-rules.md')):
+    with open(path) as f:
+        return json.loads(re.search(r'```json\n(.*?)```', f.read(), re.S)[1])
+
+
+RULES = read_rules()
 
 # Metro areas, not just the city: the New York area takes in New Jersey, Long Island, Westchester and Fairfield County
 # CT; Seattle the Puget Sound (Bellevue, Redmond, Bothell...); LA the whole region (Orange County, Ventura County, the

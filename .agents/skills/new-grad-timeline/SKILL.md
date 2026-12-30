@@ -2,7 +2,7 @@
 name: new-grad-timeline
 description: >-
   Researches one company's 2027 new-grad software / backend / full-stack / ML / AI engineer
-  hiring in the US (plus Toronto and Vancouver): is the role open now, when it opened, when it opened last cycle, and
+  hiring in the US (plus the Toronto, Vancouver and Quebec areas): is the role open now, when it opened, when it opened last cycle, and
   whether it needs citizenship / green card / clearance or won't sponsor. Finds the posting on
   the company's own job board and records where the job list lives. Use for any company in
   timeline/COMPANY_LIST.md, when refreshing timeline/status.csv, or when he asks "is X hiring
@@ -28,7 +28,7 @@ Files:
   - A posting counts as applied only when a `applications/TRACKER.md` row matches it by link, posting ID (from the link or Notes), or exact title. Applying to one posting never hides a company's other open postings from "Apply now".
   - `CHANGES.md` compares postings by link with the last run: new, removed, changed (deadline, title, location, posted date), reposted under a new link (same title), and possible reposts (similar title) for him to check.
 - `timeline/research/<company-slug>.json`: one first-party result file per company. The research step writes these, and they beat every other source.
-- `timeline/data/`: intermediate files. It holds `trackers.json`, `boards.json`, `worklist.json`, `workflow_args.json` and `merged.json`, plus `first_pass_agents/*.jsonl`, the 2026-09-24 first-pass results kept as a lower-priority source.
+- `timeline/data/`: intermediate files. It holds `trackers.json`, `boards.json`, `worklist.json`, `workflow_args.json` and `merged.json`.
   - `board_prints.json` (from `board_prints.py`): a fingerprint of each saved board that can be read in full, and the day that fingerprint first appeared. `worklist.py --skip-unchanged` uses it to leave out companies whose board hasn't changed since their research file was written, and lists them in `carried.json`.
   - The full search adds `prev/`, its before-run snapshot of `status.csv`, `postings.csv`, `COMPANY_LIST.md` and `research/`; `list_notes.md`, its company-list edits; `restored.json`, from `verify_dropped.py`; and `validation.json`, from `validate.py`.
 - `timeline/CHANGES.md`: what changed since the last full search. Written by `.agents/skills/full-search/scripts/changes.py`.
@@ -38,22 +38,14 @@ Files:
 
 ## What counts
 
-- **Role:** software, SDE, backend, full-stack, front-end, platform, ML, AI or forward-deployed engineer. Also named programs whose track is software engineering (e.g. Technology Development Program, Engineering Analyst, AMTS, "Software Engineer I", "Associate Software Engineer").
-- **Years of experience don't disqualify an entry-level role.** A "1+", "2+" or "3+ years" ask on an entry-level posting is usually not enforced, and he applies with a master's. Judge the level by the title and posting (entry-level, I, Associate, Junior), not the years line.
-- **The board's own entry-level label counts like one in the title.** A job type, category or site that the job board itself labels entry-level ("College Grad", "Entry Level", "University", "Early Career", "Graduate") makes the posting entry-level, so its years line doesn't rule it out (Intel's Workday job type "College Grad" with "3+ years"). Record it as `"level": "new-grad title"` with `level_basis` quoting the label. The 2-year limit below is only for postings with no entry-level label anywhere.
-- **Unlabeled titles count when the posting reads entry-level.** Many entry-level roles are just "Software Engineer" or "AI Engineer", with no level, year or "new grad" in the title. Read each one's posting (`jobs.py screen`) and count it if all of these hold:
-  - the **required** qualifications ask for at most 2 years of experience, or say entry-level / recent graduates / early career (preferred qualifications don't count against it);
-  - the duties aren't senior: no leading a team, mentoring others, or owning a system's architecture;
-  - the title carries no higher level (II, III, Senior, Staff, Lead) and the posting names no higher internal level.
-  Pay can back this up (a range starting near the company's new-grad pay), but don't decide on pay alone. Record these with `"level": "unlabeled"` and a `level_basis` quote (e.g. "requires 1+ years; $120K–$195K"). If the requirements are unclear, leave it out and mention it in `evidence`.
-- **Not counted:** internships, co-ops, and senior / staff / lead or other clearly non-entry-level roles. "Member of Technical Staff" is a common entry-level title at AI companies, not a staff-level role.
-- **The MTS ladder** (Salesforce, Oracle, VMware, Nutanix and others): AMTS (Associate Member of Technical Staff) and MTS are entry / early level and count, judged like any title. SMTS, LMTS and PMTS (Senior, Lead, Principal) are senior and don't.
-- **PhD-only roles are not counted.** He applies with a master's. Leave out a role whose title or required qualifications need a PhD ("PhD New Grad", "PhD required"). A role open to BS / MS / PhD counts. Also returning-intern-only roles, and hardware / electrical / firmware / test / sales-engineer roles.
-- **Location:** anywhere in the US, including US-remote, plus Toronto and Vancouver (Canada). Research every company regardless of city; his preferred areas (`scripts/areas.json`) only decide what `SUMMARY.md` lists first.
-- **This cycle** means he can apply to it now as a 2027 grad. Clues: "2027" in the title, a graduation window that includes 2027 (e.g. "Graduating Dec 2026 – Aug 2027"), a 2027 start date, or a first-published date on or after 2026-07-01. These are clues, not requirements: a live posting open to recent or upcoming grads with no class year (evergreen or rolling, like Epic or Infosys) counts too, whenever it was first published.
-  - "2026" in the title, or a grad window ending in 2026, means a **last-cycle leftover**. Record it, but not as open.
-- **Excluded:** requires US citizenship, a green card / permanent residency, a security clearance, or "U.S. person" / ITAR eligibility. Mark it `excluded`. This applies to most defense, space and national-lab roles.
-- **No sponsorship:** "will not sponsor", "permanent work authorization required". **Keep** the role. Set the posting's own `no_sponsorship` (`true` if that posting says it, `false` if it says it sponsors or says nothing), and the company-level `no_sponsorship: true` only when the company says it for all its roles.
+**`inventory/job-rules.md` decides which jobs count.** Read it before judging any posting; "What counts" below and in the scripts means that file. This section only says how to record the answer.
+
+- **Entry-level by title, posting or board label:** `"level": "new-grad title"`. When only the board's own label says it (Intel's Workday job type "College Grad"), quote the label in `level_basis`.
+- **Counted on its required years or duties:** `"level": "unlabeled"` with a `level_basis` quote ("requires 1+ years; $120K–$195K"). If the requirements are unclear, leave it out and say so in `evidence`.
+- **This cycle or last:** a first-published date on or after 2026-07-01 is a clue for this cycle, not a requirement. A live posting with no class year counts whenever it was published. Record a last-cycle leftover, but not as open.
+- **Ruled out on eligibility:** status `excluded`, with the quote.
+- **No sponsorship:** set the posting's own `no_sponsorship` (`true` if that posting says it, else `false`), and the company-level `no_sponsorship: true` only when the company says it for all its roles.
+- Research every company whatever its city. `show_areas` in the rules file only decides what is listed first.
 
 ## Procedure (cheapest and most first-party first)
 
@@ -62,8 +54,8 @@ Files:
    - **If your entry has a `board_flag`**, a script found the saved board doubtful (it errored, lists 0 jobs, or carries another company's name). Open the careers page and see where its job links go. Then either confirm the saved board or switch to the right one (step 2), test it with `jobs.py board <spec>`, and write the reason in `jobs_spec_basis`. If there is no API board, set `jobs_spec` to `null` and keep `jobs_page`. A timeout is not a reason to drop a board; retry it.
    - If `jobs.py spec` is set, run `python3 scripts/jobs.py board <spec>`. It prints **every posting on the board**, each with a hint tag from its title (`new-grad title`, `unlabeled eng`, `senior/intern?`, `other`). The tags never hide anything and can be wrong: read the whole list and decide yourself which postings could be entry-level software roles, including oddly named programs ("Technology Development Program").
    - **Check the Coverage line.** `full` means you have the whole board. Workday, Oracle and Eightfold boards with over 3000 postings, and Amazon, can only be searched with new-grad and role keywords; Coverage then says `SEARCHED, NOT THE FULL BOARD`. In that case also search the careers page (browser pane) with other words the company might use before concluding nothing is open.
-   - Then run `python3 scripts/jobs.py screen <spec>`. It opens the postings tagged `new-grad title` or `unlabeled eng` and prints their years, level and pay lines. For any other posting you think could qualify, run `screen <url> <url> ...`. Judge each with "Unlabeled titles" in What counts, and open the full posting with `detail` when the lines don't settle it.
-   - **No API (browser boards):** scan the whole US engineering list, not only a "new grad" search. Filter by location (US, Toronto, Vancouver) and by engineering / software category, page through every result, and open each unlabeled title that isn't senior.
+   - Then run `python3 scripts/jobs.py screen <spec>`. It opens the postings tagged `new-grad title` or `unlabeled eng` and prints their years, level and pay lines. For any other posting you think could qualify, run `screen <url> <url> ...`. Judge each by `inventory/job-rules.md`, and open the full posting with `detail` when the lines don't settle it.
+   - **No API (browser boards):** scan the whole US engineering list, not only a "new grad" search. Filter by location (the saved places in `inventory/job-rules.md`) and by engineering / software category, page through every result, and open each unlabeled title that isn't senior.
    - Specs: `gh:`, `lever:`, `levereu:`, `ashby:`, `sr:`, `wd:TENANT/wdN/SITE`, `oracle:HOST/SITE`, `pinpoint:SUBDOMAIN`, `eightfold:HOST/DOMAIN`, `amazon:`.
 2. **No spec? Find the job board.**
    - Open the careers page (browser pane or WebFetch) and follow the "Search jobs" / "Early careers" link. The URL tells you the job-board software:
@@ -98,7 +90,7 @@ Files:
    - If you find nothing, say unknown. Don't guess.
 6. **Record every qualifying posting.** A company can have several open new-grad or entry-level roles (different teams, titles, or cities). Put each one in `postings`, not just the best one. Same title in several cities as separate postings → one entry each.
 7. **Decide status.**
-   - `open`: a live, this-cycle, US / Toronto / Vancouver, qualifying posting that you opened yourself in this run. If you couldn't read the posting or the board, the status is `unknown`, not `open`.
+   - `open`: a live posting that counts under `inventory/job-rules.md`, that you opened yourself in this run. If you couldn't read the posting or the board, the status is `unknown`, not `open`.
    - `not_yet`: has a new-grad track, nothing live yet.
    - `closed`: a this-cycle posting existed and is gone.
    - `leftover_2026`: only last-cycle postings are live.
@@ -161,10 +153,12 @@ All scripts are in this skill's `scripts/` folder. They use only the standard li
    - Check `timeline/data/unmatched_tracker_names.txt` (sorted by live US software roles, each name with its newest roles) for companies that didn't match a list name. Add real matches to `scripts/overrides.json` as tracker name (normalized) → exact list name.
 2. `probe.py`: checks every company's own Greenhouse / Lever / Ashby / Workday board and writes `timeline/data/boards.json`. Takes about 6 minutes for all companies. Use `probe.py --only "Name" ...` to redo a few companies.
 3. `merge.py`: builds `status.csv`, `SUMMARY.md`, `sources.csv` and `timeline/data/merged.json`. Then `check_sources.py` (about a minute) tests every saved API board and writes doubtful ones to `timeline/data/source_flags.json`; `worklist.py` hands each flag to that company's research agent.
+   - **Boards by script.** `boardread.py` is the one reader for every job system (`python3 boardread.py SPEC` tests a board; the spec kinds are at its top), and `jobs.py board` / `screen` use it. `find_reader.py` matches companies with no spec to a reader. `sweep.py` (`read`, `texts`, `batches`, `verdicts`, `apply`, `report`; the order is in the full-search skill, step 5) reads every board in full, keeps each possible job and its verdict in `timeline/data/ledger.json`, and writes the research files for those companies. To overturn a verdict, set the record's `v`, `why` and `by` in the ledger, then run `sweep.py apply` and `merge.py`.
+  - **Changing a rule.** Change `inventory/job-rules.md` first. Then add the title or wording that went wrong to `test_sweep.py`, run it, then `sweep.py read --cached` and `sweep.py texts --rejudge` (redoes every rule verdict from the saved pages, keeps the agents' verdicts), and judge what is left with `sweep.py batches`.
 4. `worklist.py`: picks the companies to research and writes `timeline/data/worklist.json` and `timeline/data/workflow_args.json`. It prints the count; **tell him the count and get his OK before running.** Examples:
-   - `worklist.py --status open,tracker_lead --source tracker,first-pass`: confirm open roles that aren't first-party yet.
-   - `worklist.py --tier 1-3 --source first-pass --limit 100`: redo weak first-pass results, top tiers first.
+   - `worklist.py --status open,tracker_lead --source tracker`: confirm open roles that aren't first-party yet.
    - `worklist.py --names "Google|Meta"`: specific companies.
+   - `worklist.py --redo --skip-swept`: every company whose board a script didn't read in full today.
    - Companies that already have a research file are skipped unless you pass `--redo`.
 5. Put his request, quoted, into the `approval` field of `workflow_args.json`. Then call the Workflow tool with `scriptPath: <repo>/.claude/workflows/new-grad-research.js` and those contents as `args`.
    - In a new session it may also run by name as `new-grad-research`. Sessions only pick up saved workflows at startup, so use `scriptPath` if the name isn't found.

@@ -15,11 +15,11 @@ Selected Coursework: Algorithms, Operating Systems, Software Engineering, Comput
 \section{Work Experience}
 \role{NewsBreak}{Software Engineering Intern}{May -- August 2026}{Mountain View, CA}
 \begin{itemize}
-  \item Shipped \href{https://apps.apple.com/app/id6762649287}{SportsBreak} to the App Store as the team's primary iOS engineer and sole backend author; the app reached $\sim$6{,}000 installs and 1{,}119 peak daily active users.
-  \item Built the FastAPI and MongoDB backend from its first commit to 89 REST endpoints and 7 Kubernetes CronJobs on AWS EKS, with $\sim$1{,}450 offline tests gating every merge in CI (ruff, pyright, pytest).
-  \item Cut the World feed from 25--30 client requests to one backend call, and fixed a cache that never hit because it was keyed per user (13.2\,MB each) by sharing one 10.9\,MB copy as the pod neared its memory limit.
-  \item Built a personalized breaking-news alert pipeline (embeddings, LLM scoring, LLM duplicate check); ran it in shadow mode on production traffic for 11 days before launch, cutting filler alerts from 34\% to 4\%.
-  \item Built an LLM search API with fixed RAG retrieval on the first question and a capped tool-calling agent on follow-ups; new entity resolution got 20/20 logged queries right that used to return nothing.
+  \item Shipped \href{https://apps.apple.com/app/id6762649287}{SportsBreak} to the App Store as the team's primary iOS engineer and sole backend owner; the app reached $\sim$6{,}000 installs and 1{,}119 peak daily active users.
+  \item Built the app's FastAPI and MongoDB backend from its first commit to 89 REST endpoints on AWS Kubernetes (EKS), with automated tests, linting, and type checks in CI.
+  \item Cut loading the World feed from 25--30 network requests to one backend call, and replaced per-user cached copies with one shared copy so memory no longer grew with every user.
+  \item Built a personalized breaking-news alert pipeline that scores articles with an LLM and filters out duplicate stories; tested it on production traffic for 11 days before sending alerts to users.
+  \item Built an LLM search feature that answers sports questions with cited sources and handles follow-ups; combined keyword and vector search, and matched team names so plain-English questions find the right articles.
 \end{itemize}
 
 \vspace{1pt}

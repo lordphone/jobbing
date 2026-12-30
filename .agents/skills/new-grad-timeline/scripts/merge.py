@@ -4,7 +4,6 @@ status.csv has one row per company (its timeline). postings.csv has one row per 
 have several, and marks each one applied only if a TRACKER.md row matches that posting (link, posting ID, or title).
 
 Priority (highest first): timeline/research/*.json (one first-party check per company, newest)
-  > first-pass agent results (timeline/data/first_pass_agents/, 2026-09-24)
   > job-board API check (timeline/data/boards.json)
   > community trackers (timeline/data/trackers.json).
 A tracker listing never makes a company "open" by itself. If the company's own board was read and shows no
@@ -22,7 +21,6 @@ p0 = {o['name']: o for o in _p0}
 p1 = {(_p0[int(k)]['name'] if k.isdigit() else k): v for k, v in json.load(open(f'{DATA}/boards.json')).items()}
 EMPTY = {'open': [], 'open_count': 0, 'open_restricted_count': 0, 'no_sponsor': False, 'cycle_first_posted': None,
          'last_first_newgrad': None, 'last_first_any': None, 'prev_first': None, 'last_example': None, 'ats': []}
-agent = {}
 research = {}
 for f in glob.glob(f'{TIMELINE}/research/*.json'):
     x = json.load(open(f))
@@ -31,26 +29,13 @@ for f in glob.glob(f'{TIMELINE}/research/*.json'):
         m = match(idx, x.get('company', ''))
     if m is not None:
         research[m] = x
-for f in sorted(glob.glob(f'{DATA}/first_pass_agents/*.jsonl')):
-    for line in open(f):
-        line = line.strip()
-        if not line:
-            continue
-        try:
-            x = json.loads(line)
-            agent[x.get('name') or _p0[int(x['id'])]['name']] = x
-        except Exception:
-            pass
+
 
 def job_ids(s):
     """Posting IDs in a URL or note: long numbers, UUIDs, and req codes like JR26091743 or R-12345."""
     s = s or ''
     return set(re.findall(r'[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}', s, re.I)) | \
         set(re.findall(r'(?<![\w-])(?:[A-Z]{1,3}-?)?\d{5,}(?:-\d+)?', s)) - {''}
-
-
-def norm_title(t):
-    return re.sub(r'[^a-z0-9]+', ' ', (t or '').lower()).strip()
 
 
 # applications from TRACKER.md, a list per company (he may apply to several postings at one company)
@@ -120,7 +105,7 @@ rows = []
 postings = []  # one row per open posting; a company can have several
 for c in companies:
     cid = c['id']
-    o, boards, a = p0.get(c['name'], EMPTY), p1.get(c['name'], []), agent.get(c['name'])
+    o, boards = p0.get(c['name'], EMPTY), p1.get(c['name'], [])
     r = {'Company': c['name'], 'Tier': c['tier'], 'Industry': c['industry'], 'Status': 'unknown', 'Role': '', 'Link': '', 'Opened': '', 'Deadline': '', 'Areas': '',
          'Last year opened': '', 'Expected open': '', 'Applied': applied_str(cid), 'Sponsorship': '', 'Notes': '',
          'Confidence': '', 'Source': '', 'Job board': '', 'Tracker lead': ''}
@@ -147,7 +132,7 @@ for c in companies:
                       'new-grad title', None) for h in hits_ok]
         if len(hits_ok) > 1:
             notes.append(f'{len(hits_ok)} matching postings')
-    elif hits and not hits_ok:
+    elif hits:
         excluded = True
         notes.append('only open roles need clearance/citizenship')
     # 2) trackers: a lead only, never proof of open
@@ -178,37 +163,13 @@ for c in companies:
     elif o['prev_first']:
         r['Last year opened'] = ''
         notes.append(f"2 yrs ago opened {o['prev_first']}")
-    # 3) agent
-    if a:
-        if a.get('excluded'):
-            excluded = True
-            notes.append(f"requires {a.get('excluded_reason') or 'citizenship/clearance'}")
-        if r['Status'] == 'open' and a.get('status') in ('not_yet', 'closed', 'no_program'):
-            if a.get('confidence') in ('medium', 'high'):
-                notes.append(f"research overrode {r['Source']} open result ({r['Role'][:40]})")
-                r.update(Status=a['status'], Role=a.get('role') or '', Link=a.get('link') or '',
-                         Opened=a.get('opened') or '', Source='first-pass agent', Confidence=a.get('confidence', ''))
-            else:
-                notes.append('research doubts this is a new-grad role')
-                r['Confidence'] = 'low'
-        elif r['Status'] != 'open' and a.get('status') and a['status'] != 'unknown':
-            r.update(Status=a['status'], Role=a.get('role') or '', Link=a.get('link') or '',
-                     Opened=a.get('opened') or '', Source='first-pass agent', Confidence=a.get('confidence', ''))
-        if a.get('last_year_opened') and not r['Last year opened']:
-            r['Last year opened'] = a['last_year_opened']
-            if a.get('last_year_basis'):
-                notes.append('last yr: ' + a['last_year_basis'][:60])
-        if a.get('notes'):
-            notes.append(a['notes'])
-        if a.get('ats') and not r['Job board']:
-            r['Job board'] = a['ats']
-    if excluded and (r['Status'] != 'open' or (a and a.get('excluded'))):
+    if excluded and r['Status'] != 'open':
         r['Status'] = 'excluded'
     # sponsorship flag (kept, not excluded)
     txt = ' '.join([r['Notes'] if isinstance(r['Notes'], str) else '', ' '.join(notes)])
     if o.get('no_sponsor') or NOSPON.search(txt) or any(NOSPON.search(x['notes']) for x in applied.get(cid, [])):
         r['Sponsorship'] = 'no sponsorship'
-    # 4) per-company research (first-party, newest) overrides everything above
+    # 3) per-company research (first-party, newest) overrides everything above
     rs = research.get(cid)
     if rs:
         st = {'no_program_found': 'no_program', 'leftover_2026': 'not_yet'}.get(rs['status'], rs['status'])
@@ -398,26 +359,7 @@ print('summary', len(apply_now), len(soon), len(later), len(nop), len(exc))
 
 
 # ---- sources.csv: where each company's job list lives ----
-def spec_of(raw):
-    raw = (raw or '').strip()
-    for pat, kind in ((r'(?:greenhouse|gh):([\w-]+)$', 'gh'), (r'lever:([\w.-]+)$', 'lever'),
-                      (r'ashby:([\w.%-]+)$', 'ashby'), (r'(?:smartrecruiters|sr):([\w-]+)$', 'sr')):
-        m = re.match(pat, raw, re.I)
-        if m:
-            return f'{kind}:{m.group(1)}'
-    m = re.match(r'workday:([\w-]+)/(wd\d+)/([\w-]+)', raw, re.I)
-    if m:
-        return f'wd:{m.group(1)}/{m.group(2)}/{m.group(3)}'
-    m = re.match(r'oracle[\w-]*:([\w.-]+)/([\w-]+)$', raw, re.I)
-    if not m:
-        return ''
-    h = m.group(1)
-    if not h.endswith('oraclecloud.com'):  # agents often wrote the short host
-        h += '.fa.ocs.oraclecloud.com' if 'saasfaprod' in h else '.oraclecloud.com'
-    return f'oracle:{h}/{m.group(2)}'
-
-
-def page_of(spec, raw=''):
+def page_of(spec):
     k, _, v = spec.partition(':')
     if k == 'gh':
         return f'https://job-boards.greenhouse.io/{v}'
@@ -439,8 +381,7 @@ def page_of(spec, raw=''):
         return f"https://{v.split('/')[0]}/careers"
     if k == 'amazon':
         return 'https://www.amazon.jobs'
-    m = re.search(r'https?://[^\s,;)]+|[\w-]+(\.[\w-]+)*\.[a-z]{2,}(/[\w./-]*)?', re.sub(r'^[\w -]+:(?!//)', '', raw or ''))
-    return (m.group(0) if m.group(0).startswith('http') else 'https://' + m.group(0)) if m else ''
+    return ''
 
 
 VALID_SPEC = re.compile(r'(gh|lever|levereu|ashby|sr|amazon|pinpoint|wk|rip|gem|bamboo|breezy|recruitee|atj|jv|tb|sf|apple|google|ibm|tiktok):[\w.%-]*$|'
@@ -467,7 +408,7 @@ ATSNAME = {'gh': 'greenhouse', 'wd': 'workday', 'sr': 'smartrecruiters', 'levere
 src_rows = []
 for c in companies:
     cid = c['id']
-    rs, a, boards, o = research.get(cid) or {}, agent.get(c['name']) or {}, p1.get(c['name'], []), p0.get(c['name'], EMPTY)
+    rs, boards, o = research.get(cid) or {}, p1.get(c['name'], []), p0.get(c['name'], EMPTY)
     spec = page = by = ''
     trusted = [b for b in boards if not b['guessed']]
     if rs.get('jobs_spec') or rs.get('jobs_page'):
@@ -478,17 +419,12 @@ for c in companies:
     elif trusted:
         b = trusted[0]
         spec, by = f"{KSHORT[b['kind']]}:{b['slug']}", 'board URL in tracker postings'
-    elif spec_of(a.get('ats')):
-        spec, by = spec_of(a['ats']), 'first-pass agent'
     elif boards and boards[0]['kind'] in ('greenhouse', 'workday'):
         spec, by = f"{KSHORT[boards[0]['kind']]}:{boards[0]['slug']}", 'slug guess (name-checked)'
-    raw = a.get('ats') or ''
     if not spec and c['name'] in READER:
         spec, by = READER[c['name']], 'find_reader.py'
     if not page:
-        page = page_of(spec, raw if raw.lower() not in ('none', 'unknown', 'null') else '')
-        if page and not by:
-            by = 'first-pass agent'
+        page = page_of(spec)
     if not page:
         urls = [x['url'] for x in o['open']] + ([o['last_example']['url']] if o.get('last_example') else [])
         urls = [u for u in urls if u and not re.search(r'simplify\.jobs|linkedin\.com|indeed|builtin|jobright', u)]
@@ -496,7 +432,7 @@ for c in companies:
         if m:
             page, by = m.group(0), 'host of a tracker posting'
     k = spec.split(':')[0] if spec else ''
-    ats = ATSNAME.get(k, k) or (re.match(r'[\w-]+', raw).group(0).lower() if raw and raw.lower() not in ('none', 'unknown', 'null') else '')
+    ats = ATSNAME.get(k, k)
     src_rows.append({'Company': c['name'], 'Tier': c['tier'], 'ATS': ats, 'Jobs page': page, 'jobs.py spec': spec,
                      'Found by': by})
 with open(f'{OUT}/sources.csv', 'w', newline='') as f:

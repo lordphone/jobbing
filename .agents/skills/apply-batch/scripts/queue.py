@@ -3,27 +3,28 @@
 applications/QUEUE.md (rewritten on every command). Run from the repo root.
 
   queue.py targets [--exclude "Apple,Microsoft"] [--drafts-since YYYY-MM-DD] [-- recent.py args]
-        build the queue from recent.py's table: drop excluded companies and postings already in TRACKER.md
-        (drafts are kept and resumed), classify each posting's application system, and number them (deadline
-        first, then tier). --drafts-since also queues every TRACKER.md draft dated that day or later, so a
+        build the queue from recent.py's table: drop excluded companies, classify each posting's application
+        system, and number them (deadline first, then tier). Every posting starts as `check`: this script never
+        decides that he already applied, an agent does (SKILL.md, step 1). --drafts-since also queues every TRACKER.md draft dated that day or later, so a
         resumed run keeps postings that have aged out of recent.py's window
-  queue.py built          match each folder's tracker_row.md to its queue entry, add the draft row to TRACKER.md
+  queue.py draft ID SLUG  the posting has a draft in TRACKER.md: resume that folder instead of building a new one
+  queue.py built ID SLUG  the entry's resume is in applications/SLUG: add its tracker_row.md to TRACKER.md
   queue.py next [N]       print the next N entries ready for a form agent (built, guest form), default 5
-  queue.py set ID STATE [NOTE]   STATE: new building built signin running blocked submitted skipped
+  queue.py set ID STATE [NOTE]   STATE: check new building built signin running blocked submitted skipped
   queue.py sync           copy `applied` from each folder's tracker_row.md into TRACKER.md and the queue, and
                           print the tabs of newly submitted entries so they get closed
   queue.py tab ID TABID [TITLE]   record the Chrome tab an entry's form is in ('-' clears it)
   queue.py tabs           list every tab the run still owns
   queue.py render         rewrite applications/QUEUE.md
 """
-import json, os, re, subprocess, sys, glob
+import json, os, re, subprocess, sys
 
 REPO = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', '..', '..'))
 Q = os.path.join(REPO, 'applications', 'queue.json')
 MD = os.path.join(REPO, 'applications', 'QUEUE.md')
 TRACKER = os.path.join(REPO, 'applications', 'TRACKER.md')
 RECENT = os.path.join(REPO, '.agents', 'skills', 'full-search', 'scripts', 'recent.py')
-STATES = ['new', 'building', 'built', 'signin', 'running', 'blocked', 'submitted', 'skipped']
+STATES = ['check', 'new', 'building', 'built', 'signin', 'running', 'blocked', 'submitted', 'skipped']
 
 # Application systems. Guest forms an agent can finish alone; sign-in systems need his account first.
 ATS = [('greenhouse', r'greenhouse|gh_jid|careerpuck'), ('ashby', r'ashbyhq'), ('lever', r'lever\.co'),
@@ -38,10 +39,6 @@ def ats(url):
     return next(k for k, p in ATS if re.search(p, url, re.I))
 
 
-def ids(url):
-    return [i for i in re.findall(r'[0-9a-f]{8}-[0-9a-f-]{27}|[A-Z]*\d{5,}', url) if len(i) >= 5]
-
-
 def load():
     return json.load(open(Q)) if os.path.exists(Q) else []
 
@@ -51,11 +48,25 @@ def save(q):
     render(q)
 
 
+def cells(line):
+    """The cells of one markdown table row."""
+    return [x.strip() for x in line.strip().strip('|').split('|')]
+
+
+def ready_state(system):
+    """Where an entry waits once its resume is built."""
+    return 'signin' if system in SIGNIN else 'built'
+
+
+def entry(q, i):
+    return next(r for r in q if str(r['id']) == str(i) or r['slug'] == i)
+
+
 def tracker_rows():
     rows = {}
     for l in open(TRACKER).read().split('\n'):
         if l.startswith('| 20'):
-            c = [x.strip() for x in l.strip().strip('|').split('|')]
+            c = cells(l)
             rows[c[6]] = c
     return rows
 
@@ -68,12 +79,11 @@ def cmd_targets(args):
     if '--exclude' in args:
         excl = [x.strip().lower() for x in args[args.index('--exclude') + 1].split(',') if x.strip()]
     out = subprocess.run([sys.executable, RECENT] + rest, capture_output=True, text=True, check=True).stdout
-    rows = tracker_rows()
     q = []
     for l in out.split('\n'):
         if not l.startswith('| ') or l.startswith('| Posted'):
             continue
-        c = [x.strip() for x in l.strip().strip('|').split('|')]
+        c = cells(l)
         m = re.match(r'\[(.*)\]\((.*)\)', c[3])
         if not m:
             continue
@@ -81,65 +91,50 @@ def cmd_targets(args):
         company = c[2]
         if any(e in company.lower() for e in excl):
             continue
-        # Already in the tracker: skip it, unless it is still a draft (resume built, not applied), which is resumed.
-        hit = next((t for t in rows.values()
-                    if url.split('?')[0] in t[3] or any(i in t[3] for i in ids(url))), None)
-        if hit and hit[4] != 'draft':
-            continue
         r = {'company': company, 'role': role, 'url': url, 'tier': int(c[4]), 'location': c[5],
-             'deadline': c[6] if c[6] != '—' else '', 'ats': ats(url), 'state': 'new', 'slug': '', 'note': ''}
-        if hit:
-            r['slug'] = hit[6]
-            r['state'] = 'signin' if r['ats'] in SIGNIN else 'built'
+             'deadline': c[6] if c[6] != '—' else '', 'ats': ats(url), 'state': 'check', 'slug': '', 'note': ''}
         q.append(r)
     if '--drafts-since' in args:
         since = args[args.index('--drafts-since') + 1]
-        queued = {r['slug'] for r in q}
-        for t in rows.values():
-            if t[4] == 'draft' and t[0] >= since and t[6] not in queued and not any(e in t[1].lower() for e in excl):
+        for t in tracker_rows().values():
+            if t[4] == 'draft' and t[0] >= since and not any(e in t[1].lower() for e in excl):
                 a = ats(t[3])
                 q.append({'company': t[1], 'role': t[2], 'url': t[3], 'tier': 9, 'location': '', 'deadline': '',
-                          'ats': a, 'state': 'signin' if a in SIGNIN else 'built', 'slug': t[6], 'note': ''})
+                          'ats': a, 'state': ready_state(a), 'slug': t[6], 'note': ''})
     q.sort(key=lambda r: (r['deadline'] or '9999', r['tier']))
     for i, r in enumerate(q, 1):
         r['id'] = i
     save(q)
-    print(f'{len(q)} postings queued -> {os.path.relpath(Q, REPO)}')
+    print(f'{len(q)} postings queued -> {os.path.relpath(Q, REPO)}. '
+          f'{sum(r["state"] == "check" for r in q)} to check against TRACKER.md before anything is built')
     for r in q:
         print(r['id'], r['deadline'] or '-', r['tier'], r['ats'], r['company'], '|', r['role'])
 
 
-def cmd_built():
-    q = load()
-    taken = {r['slug'] for r in q if r['slug']}
-    rows = tracker_rows()
-    lines = open(TRACKER).read().split('\n')
-    added = 0
-    for f in sorted(glob.glob(os.path.join(REPO, 'applications', '*', 'tracker_row.md'))):
-        slug = f.split(os.sep)[-2]
-        if slug in taken:
-            continue
-        row = next((l for l in open(f).read().splitlines() if l.startswith('| 20')), None)
-        jd = os.path.join(os.path.dirname(f), 'jd.md')
-        head = open(jd).read(800) if os.path.exists(jd) else ''
-        hay = (row or '') + ' ' + head
-        for r in q:
-            if r['slug'] or r['state'] not in ('new', 'building'):
-                continue
-            if r['url'].split('?')[0] in hay or any(i in hay for i in ids(r['url'])):
-                r['slug'] = slug
-                m = re.search(r'https?://\S+', head)
-                if m:
-                    r['ats'] = ats(m.group(0) + ' ' + r['url'])
-                r['state'] = 'signin' if r['ats'] in SIGNIN else 'built'
-                if row and slug not in rows:
-                    i = next(k for k, l in enumerate(lines) if l.startswith('|------'))
-                    lines.insert(i + 1, row)
-                    added += 1
-                break
-    open(TRACKER, 'w').write('\n'.join(lines))
+def cmd_draft(i, slug):
+    q, row = load(), tracker_rows().get(slug)
+    assert row and row[4] == 'draft', f'{slug} is not a draft in TRACKER.md'
+    r = entry(q, i)
+    r['slug'], r['state'], r['note'] = slug, ready_state(r['ats']), ''
+    save([x for x in q if x is r or x['slug'] != slug])  # --drafts-since may have queued the same draft
+
+
+def cmd_built(i, slug):
+    q, folder = load(), os.path.join(REPO, 'applications', slug)
+    r = entry(q, i)
+    assert r['state'] in ('new', 'building'), f'entry {i} is {r["state"]}'
+    assert not any(x['slug'] == slug for x in q), f'{slug} already belongs to another entry'
+    row = next(l for l in open(os.path.join(folder, 'tracker_row.md')).read().splitlines() if l.startswith('| 20'))
+    assert cells(row)[6] == slug, f'tracker_row.md names the folder {cells(row)[6]}'
+    m = re.search(r'https?://\S+', open(os.path.join(folder, 'jd.md')).read(800))
+    r['slug'], r['ats'] = slug, ats(f'{m[0] if m else ""} {r["url"]}')
+    r['state'] = ready_state(r['ats'])
+    if slug not in tracker_rows():
+        lines = open(TRACKER).read().split('\n')
+        lines.insert(next(k for k, l in enumerate(lines) if l.startswith('|------')) + 1, row)
+        open(TRACKER, 'w').write('\n'.join(lines))
     save(q)
-    print(f'{sum(1 for r in q if r["slug"])} matched to folders, {added} tracker rows added')
+    print(f'{r["id"]} {r["company"]} | {r["role"]} -> {slug} ({r["state"]})')
 
 
 def cmd_next(n=5):
@@ -152,7 +147,7 @@ def cmd_next(n=5):
 def cmd_set(i, state, note=''):
     assert state in STATES, state
     q = load()
-    r = next(r for r in q if str(r['id']) == str(i) or r['slug'] == i)
+    r = entry(q, i)
     r['state'] = state
     r['note'] = note
     save(q)
@@ -161,7 +156,7 @@ def cmd_set(i, state, note=''):
 def cmd_tab(i, tab, title=''):
     """Record which Chrome tab an entry's form is in ('-' clears it once the tab is closed)."""
     q = load()
-    r = next(r for r in q if str(r['id']) == str(i) or r['slug'] == i)
+    r = entry(q, i)
     r['tab'] = '' if tab == '-' else tab
     r['tab_title'] = '' if tab == '-' else title
     save(q)
@@ -180,18 +175,18 @@ def cmd_sync():
     idx = {}
     for k, l in enumerate(lines):
         if l.startswith('| 20'):
-            idx[[x.strip() for x in l.strip().strip('|').split('|')][6]] = k
+            idx[cells(l)[6]] = k
     n = 0
     for r in q:
         f = os.path.join(REPO, 'applications', r['slug'], 'tracker_row.md') if r['slug'] else ''
         if not f or not os.path.exists(f):
             continue
         row = next((l for l in open(f).read().splitlines() if l.startswith('| 20')), '')
-        c = [x.strip() for x in row.strip().strip('|').split('|')]
+        c = cells(row)
         if len(c) > 4 and c[4] == 'applied':
             if r['slug'] in idx:
                 k = idx[r['slug']]
-                t = [x.strip() for x in lines[k].strip().strip('|').split('|')]
+                t = cells(lines[k])
                 if t[4] != 'applied':
                     t[0], t[4] = c[0], 'applied'
                     lines[k] = '| ' + ' | '.join(t) + ' |'
@@ -215,9 +210,9 @@ def render(q):
            'Rewritten by `.agents/skills/apply-batch/scripts/queue.py`. Edit queue.json through the script, not by hand.', '',
            f"Submitted {len(by['submitted'])} · Running {len(by['running'])} · Needs you "
            f"{len(by['blocked']) + len(by['signin'])} · Ready {len(by['built'])} · "
-           f"To build {len(by['new']) + len(by['building'])} · Skipped {len(by['skipped'])}", '']
+           f"To check {len(by['check'])} · To build {len(by['new']) + len(by['building'])} · Skipped {len(by['skipped'])}", '']
     for title, states in [('Needs you', ['blocked']), ('Sign in first', ['signin']), ('Running', ['running']),
-                          ('Ready to apply', ['built']), ('Resume not built yet', ['new', 'building']),
+                          ('Ready to apply', ['built']), ('Not checked against past applications yet', ['check']), ('Resume not built yet', ['new', 'building']),
                           ('Submitted', ['submitted']), ('Skipped', ['skipped'])]:
         rows = [r for s in states for r in by[s]]
         if not rows:
@@ -236,7 +231,9 @@ if __name__ == '__main__':
     if cmd == 'targets':
         cmd_targets(a[1:])
     elif cmd == 'built':
-        cmd_built()
+        cmd_built(a[1], a[2])
+    elif cmd == 'draft':
+        cmd_draft(a[1], a[2])
     elif cmd == 'next':
         cmd_next(int(a[1]) if len(a) > 1 else 5)
     elif cmd == 'set':

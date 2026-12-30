@@ -25,6 +25,7 @@ This repo generates one-page LaTeX resumes from an experience bank.
 ## Skills
 
 - He pastes a job description, a posting URL, or both → `.agents/skills/new-application/SKILL.md`
+- He asks to redo a resume, refresh the default resume, or change resume bullets → `.agents/skills/resume/SKILL.md` (the only place for resume-writing rules)
 - He asks to apply / submit an application, or pastes an application-form URL to fill → `.agents/skills/submit-application/SKILL.md`
 - He asks to apply to several postings at once (a list, "all of them", every recent posting) → `.agents/skills/apply-batch/SKILL.md`
 - He pastes an application email or reports a status or outreach → `.agents/skills/update-application/SKILL.md`

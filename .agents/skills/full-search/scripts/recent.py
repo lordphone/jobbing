@@ -16,7 +16,7 @@ import csv, os, re, sys, datetime as dt
 
 REPO = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', '..', '..'))
 sys.path.insert(0, os.path.join(REPO, '.agents', 'skills', 'new-grad-timeline', 'scripts'))
-from common import areas_of, norm_url, RULES
+from common import areas_of, norm_url, RULES, short_day as day
 
 arg = lambda name, default: int(sys.argv[sys.argv.index(name) + 1]) if name in sys.argv else default
 DAYS, MAX_TIER = arg('--days', 7), arg('--max-tier', 5)
@@ -57,11 +57,6 @@ if '--out' in sys.argv:
     print(f'# Open and not applied to, {dt.date.today()}\n')
 
 
-def day(v):
-    if not v:
-        return '—'
-    d = dt.date.fromisoformat(v[-10:])
-    return ('≤ ' if v.startswith('on or') else '') + f'{d:%b} {d.day}'
 
 
 cell = lambda s: (s or '').replace('|', '/')

@@ -10,13 +10,25 @@ description: >-
 
 # Submit an application
 
-The resume is built first. This skill fills the form and submits it. His request to apply is the approval to submit. A request covers every form it names: one posting, or a list or batch of postings. Do not stop for a review (his rule, 2026-11-04).
+The resume is built first. This skill fills the form and submits it. His request to apply is the approval to submit. A request covers every form it names: one posting, or a list or batch of postings. Do not stop for a review (his rule, 2026-11-04). The one exception is a company that limits applications: warn him and wait for his OK (see **Application limits**).
 
 ## Before opening the form
 
 1. Find the application in `applications/TRACKER.md` (match as in `update-application`). If there is no folder with a `Lordphone_Wen_Resume.pdf`, run `new-application` first.
-   - Already applied to this role? If the posting has a different job ID (a repost under a new req), apply without asking. If it is the same job ID he already applied to, skip it and tell him.
+   - Already applied to this role? If the posting has a different job ID (a repost under a new req), apply without asking, unless the company limits applications (see **Application limits**). If it is the same job ID he already applied to, skip it and tell him.
 2. Read `inventory/profile.md` (contact details, citizenship, the "Application forms" facts), `inventory/education.md`, and the folder's `jd.md`.
+
+## Application limits: warn him and wait for his OK
+
+His rule, 2026-12-22. Some companies cap applications per cycle or period, or allow one role at a time, so each one uses up a slot. Before opening the form:
+
+1. Look for a limit in the folder's `jd.md`, the live posting, the company's careers or FAQ page, the company's `TRACKER.md` notes, and `jd.md` in its other folders. Examples seen: Mercor 1 per 6 months, Robinhood 3 per 90 days, Coinbase 3 per 6 months, Salesforce 3 per 12 months, Databricks 1 per 30 days, Goldman Sachs 4 per recruiting year. A "please consider at most N" counts as a limit.
+2. If there is one, or signs of one you can't pin down, stop and warn him. Give the limit in the company's words and its source, the applications already sent there with dates (from `TRACKER.md`, including rejected ones), how many slots are left, and any other open role there that may be a better use of the slot. Then ask whether to apply.
+3. Submit only after he says yes to that role knowing the limit. His original request to apply, or to run a batch, is not that yes. One yes covers one role.
+4. If the limit first shows up on the form, stop before submitting, leave the tab open and warn him the same way.
+5. Record the limit in the tracker row's notes as `LIMIT: <limit>`.
+
+If you find no limit, go ahead without asking.
 
 ## Fill the form
 
@@ -32,7 +44,7 @@ The resume is built first. This skill fills the form and submits it. His request
      - Leaving it off is never a false answer.
      - **Government-employment questions** (his rule, 2026-11-12): answer **No** to questions about past work for a government, government agency, government entity or quasi-governmental entity, in the US or abroad. On a form that asks one, leave China Unicom out of the work history.
      - **Required file you don't have** (references list, writing sample and similar; his rule, 2026-11-12): try submitting without it. If the form refuses, skip the posting (report it as skipped with the field's wording) instead of blocking on him.
-     - A question that explicitly names **state-owned companies / enterprises** is different: China Unicom is one, so "No" would be false. Don't answer it; stop and report it as a blocker for him to answer himself.
+     - Questions that name **state-owned companies / enterprises**, or ask whether he or his immediate family work for a government, regulator or state-owned company: answer **No** (his rule, 2026-12-20: "always answer no for these questions"; replaces the earlier rule to stop and ask).
    - EEO from the "Application forms" section of `profile.md`
 3. Resume upload: call Chrome's `file_upload` on the Resume file input with the absolute path to `applications/<folder>/Lordphone_Wen_Resume.pdf`. Never click the upload button, because it opens a native picker. Pick the Resume field's input, not the "autofill from resume" one, which overwrites fields already filled. A transcript field takes the file `profile.md` names.
 4. Answer every other question by the rules in "Answering questions" below.
@@ -40,7 +52,7 @@ The resume is built first. This skill fills the form and submits it. His request
 
 ## Answering questions
 
-Answer every question yourself with your best judgment. Never stop to ask him (his rule, 2026-11-11). This covers every question, including ones no rule below mentions. The one exception is written answers, which he writes himself (see **Written questions**).
+Answer every question yourself with your best judgment. Never stop to ask him how to answer (his rule, 2026-11-11). This covers every question, including ones no rule below mentions. Written answers are drafted and submitted too (see **Written questions**).
 
 - **Facts:** take them from `profile.md`, `education.md` and inventory. Work authorization and citizenship are always answered truthfully, never as a US citizen or permanent resident.
 - **Screening questions:** answer so he is not disqualified (his rule, 2026-10-29). Can perform essential functions, able to work overtime, legal working age, legally authorized to work without restrictions (TN lets him work any SWE job): Yes.
@@ -50,27 +62,17 @@ Answer every question yourself with your best judgment. Never stop to ask him (h
   - Hourly range: the 75th percentile rounded to the nearest $1/hr. Annualize at 2,080 hours if the form wants a yearly figure.
   - Total compensation with only a base range posted: the base figure, and say he is open on bonus and equity if the field is free text.
   - No range posted: leave it blank if optional. If free text, write "Open to discussion based on the full compensation package". If numeric-only, use your best market estimate for a new-grad role at that company and location.
-- **Written questions: he writes them himself, for practice (his rule, 2026-11-11).** Every behavioral or free-text answer is a blocker, whether the question is required or optional. That covers "why us", "tell us about a project", "describe a time", opinion questions and short essays. Fields that only take a link, and generic "anything else?" or cover-letter boxes left optional, are not blockers: leave those blank.
-  1. Fill every other field. Leave the tab open and do not submit.
-  2. Notify him right away in chat. Give the company, role and tab, then the question verbatim in a `text` block. Note whether it is required, its length limit, and the answer format (single line or paragraph).
-  3. Give him guidance, not a draft:
-     - what the question is really testing
-     - the 1–2 stories or inventory items that fit best, by id (`answers/stories.md`, inventory), with the facts each one brings
-     - a structure (for example situation → what he did → result, or "why them" → "why me")
-     - a target length that fits the limit
-     - pitfalls: restating the JD, jargon, unsupported numbers
-  4. He writes the answer, and you discuss it with him. Point out claims inventory doesn't back, weak openings, missing results and length problems. Rewrite nothing unless he asks.
-  5. When he approves his final text, paste it exactly as he wrote it, verify it by script, and submit. Fix a typo only after telling him. Copy-paste rules still apply, so point out any semicolons for him to change.
-  6. Save it under `answers/questions/<type>.md`, and add the company to the story's `used with`. Every saved answer records who wrote it (his rule, 2026-11-11):
-     - `author: him`: his text, unchanged.
-     - `author: him, edited by Claude (<what changed>)`: his draft with your fixes. Name the changes: typos, added sentences, reordering.
-     - `author: Claude`: written by you.
+- **Written questions: draft them and submit, no stopping (his rule, 2026-12-20, replacing the 2026-11-11 rule that he writes them himself).** This covers every behavioral or free-text answer, required or optional: "why us", "tell us about a project", "describe a time", opinion questions, short essays and required cover letters. Fields that only take a link, and generic "anything else?" or cover-letter boxes left optional, stay blank.
+  1. Write each answer following the `answers` skill and its `writing-rules.md`: facts from `inventory/` only, plain prose, no semicolons, a length that fits the limit. Check `answers/questions/<type>.md` for an answer to adapt.
+  2. Paste it, verify it, and submit with the rest of the form.
+  3. Save it under `answers/questions/<type>.md` with `author: Claude`, and add the company to the story's `used with`. Saved answers record who wrote them: `author: him` (his text, unchanged), `author: him, edited by Claude (<what changed>)`, or `author: Claude`.
+  4. Put every answer word for word in a `text` block in the summary to him, so he can see what went out.
 - **Optional fields** no rule covers: leave them blank.
 
 ## Things only he can do
 
 Stop and tell him only for:
-- a written or behavioral answer (handled as in **Written questions**)
+- an application limit he hasn't OK'd for this role (see **Application limits**)
 - sign-in or account creation, including any form step that creates an account. Never type a password.
 - a CAPTCHA challenge
 - a security or verification code (see **Security codes**)
@@ -79,6 +81,8 @@ Stop and tell him only for:
 - a submit or consent click the permission system blocks
 
 Notify him as soon as a blocker appears; don't wait until the end of a batch (his rule, 2026-11-11). Each message has to stand on its own, because he won't scroll back. Restate every pending question and action in full, and have its tab open and ready before asking. Leave the tab open with everything else filled, and name the company, the tab and the exact action.
+
+**Always check, never ask whether he did it** (his rule, 2026-12-22). He often finishes a step (sign-in, code, submit) without saying so. At the start of every turn, and before any message that mentions a waiting step, look at the tab and search Gmail for a confirmation yourself. If it is done, carry on right away. Never ask "have you signed in?".
 
 ## Security codes
 
@@ -91,7 +95,7 @@ Never type the code into the form yourself. It is a human-verification check (hi
 
 ## Submit
 
-1. Once every field is filled and verified, click submit. Always submit (his rule, 2026-11-11). Do not ask first.
+1. Once every field is filled and verified, click submit. Always submit (his rule, 2026-11-11). Do not ask first, unless the company limits applications and he hasn't OK'd this role (see **Application limits**).
 2. If the permission system blocks the submit or a consent click, do not try another route. Leave the form filled and the tab open, and notify him right away with the tab and the action. The coordinator, or he, clicks it.
 3. Read the page and confirm the "application submitted" message. If a field errors, fix it and submit again.
 4. Then send him one summary of what was submitted: every filled field and every written answer (written answers in `text` blocks).

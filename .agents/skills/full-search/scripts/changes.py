@@ -7,6 +7,9 @@
 import csv, glob, json, os, re, shutil, sys, datetime as dt
 
 REPO = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', '..', '..'))
+sys.path.insert(0, os.path.join(REPO, '.agents', 'skills', 'new-grad-timeline', 'scripts'))
+from common import norm_title as title_key
+
 T = os.path.join(REPO, 'timeline')
 PREV = os.path.join(T, 'data', 'prev')
 
@@ -62,7 +65,6 @@ for c, r in sorted(new.items(), key=lambda x: (int(x[1]['Tier']), x[0])):
 
 # Postings: compare the open postings before and after, matched by link (a company can have several)
 key = lambda r: r['Link'] or f"{r['Company']}|{r['Role']}"
-title_key = lambda t: re.sub(r'[^a-z0-9]+', ' ', (t or '').lower()).strip()
 had_postings = os.path.exists(f'{PREV}/postings.csv')
 read = lambda p: {key(r): r for r in csv.DictReader(open(p))} if os.path.exists(p) else {}
 old_p, new_p = read(f'{PREV}/postings.csv'), read(f'{T}/postings.csv')
