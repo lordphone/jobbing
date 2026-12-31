@@ -4,7 +4,7 @@ import json
 import random
 import sys
 
-from . import collect, legacy, listing, measure, paths, places, reading, sources, titles
+from . import applied, collect, legacy, listing, measure, paths, places, reading, sources, titles
 from .db import Busy, Store
 from .decide import preferences
 
@@ -163,10 +163,10 @@ def run(store, a):
         listing.publish(store, preferences(), force=a.force)
     elif a.command == 'applied-to-check':
         listing.redecide(store, preferences())  # jobs agents read since the last list count too
-        print('\n'.join(listing.to_check(store)))
+        print('\n'.join(applied.to_check(store, listing.listed(store, applied.Applications()))))
     elif a.command == 'compared':
         for name in a.files:
-            listing.compared(store, name)
+            applied.compared(store, name)
     elif a.command == 'label':
         if not measure.label(store, a.url, a.good == 'yes', ' '.join(a.reason)):
             print('this posting was never saved' + (', so it counts as a miss' if a.good == 'yes' else ''))

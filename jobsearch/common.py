@@ -10,10 +10,12 @@ STOP = {'inc', 'llc', 'ltd', 'corp', 'corporation', 'co', 'company', 'the', 'hol
         'plc', 'lp', 'llp', 'sa', 'ag', 'nv', 'us', 'usa', 'america', 'americas', 'north'}
 
 
+POSTING_ID = r'[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}|(?<![\w-])(?:[A-Z]{1,3}-?)?\d{5,}(?:-\d+)?'
+
+
 def url_id(u):
     """The posting's own ID: the last ID in the URL path (earlier ones are often a site or board ID)."""
-    ids = [m.group(0) for m in re.finditer(r'[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}|'
-                                           r'(?<![\w-])(?:[A-Z]{1,3}-?)?\d{5,}(?:-\d+)?', re.sub(r'[?#].*', '', u or ''), re.I)]
+    ids = [m.group(0) for m in re.finditer(POSTING_ID, re.sub(r'[?#].*', '', u or ''), re.I)]
     return {ids[-1]} if ids else set()
 
 
@@ -30,14 +32,11 @@ def norm(s):
 
 
 def load_companies():
-    out, tier, tiername, industry = [], None, None, None
+    out, tier = [], None
     for line in open(os.path.join(paths.COMPANIES, 'COMPANY_LIST.md')):
         m = re.match(r'## (\d+)\. (.*) \(\d+\)', line)
         if m:
-            tier, tiername = int(m.group(1)), m.group(2)
-            continue
-        if line.startswith('### '):
-            industry = line[4:].strip()
+            tier = int(m.group(1))
             continue
         if not line.startswith('- '):
             continue
@@ -54,8 +53,7 @@ def load_companies():
                 aliases.add(part)
         aliases.add(base)
         keys = {norm(a) for a in aliases if norm(a)}
-        out.append({'id': len(out), 'tier': tier, 'tier_name': tiername, 'industry': industry, 'name': name,
-                    'aliases': sorted(aliases), 'keys': sorted(keys)})
+        out.append({'id': len(out), 'tier': tier, 'name': name, 'keys': sorted(keys)})
     return out
 
 
@@ -86,8 +84,6 @@ def match(idx, name):
         return OVR[k]
     if k.replace(' ', '') in NS.get(id(idx), {}):
         return NS[id(idx)][k.replace(' ', '')]
-    if k in idx:
-        return idx[k]
     # try dropping trailing generic words
     for suf in (' technologies', ' technology', ' labs', ' ai', ' systems', ' software', ' financial',
                 ' bank', ' inc', ' international', ' global', ' services', ' solutions'):
@@ -108,6 +104,11 @@ SENIOR = re.compile(r'\b(senior|sr\.?|[slp]mts|(?<!technical )staff|principal|le
 def norm_title(t):
     """A title for comparing: two postings with the same one are the same job."""
     return re.sub(r'[^a-z0-9]+', ' ', (t or '').lower()).strip()
+
+
+def posted_or_found(job):
+    """The day a job was posted, or the day we found it when it has no date."""
+    return (job['posted'] or job['first_seen'][:10])[-10:]
 
 
 def short_day(v):

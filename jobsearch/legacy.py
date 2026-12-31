@@ -6,7 +6,7 @@ import os
 
 from . import paths, sources, titles
 from .collect import save_description, sync_boards
-from .listing import Applications
+from .applied import Applications
 
 
 OLD = os.path.join(paths.REPO, 'timeline', 'data')

@@ -233,9 +233,7 @@ def text_of(e):
     """(text, extra facts) for a posting, from its board's API or its public page. None if it couldn't be read."""
     p = jobpage.posting(e['url']) if e['spec'].split(':')[0] in ('wd', 'oracle', 'sr', 'gh', 'lever', 'levereu', 'ashby') else 'noapi'
     if isinstance(p, dict):
-        m = re.search(r'(?:endDate|ends)=(\d{4}-\d{2}-\d{2})', p['dates'])
-        s = re.search(r'(?:startDate|posted|releasedDate)=(\d{4}-\d{2}-\d{2})', p['dates'])
-        return p['text'], {'loc': '; '.join(p['locations']), 'ends': m[1] if m else '', 'posted': s[1] if s else ''}
+        return p['text'], {'loc': '; '.join(p['locations']), 'ends': p['ends'], 'posted': p['posted']}
     if p in ('closed', 'missing'):
         return p, {}
     if p == 'failed':
@@ -289,4 +287,4 @@ def owner(spec, cs):
     """Which company a shared board's postings belong to (Salesforce's board also carries Slack and Tableau)."""
     key = re.sub(r'[^a-z0-9]', '', spec.partition(':')[2].lower())
     hit = [c for c in cs if re.sub(r'[^a-z0-9]', '', norm(re.sub(r'\(.*?\)|/.*', '', c)))[:9] in key]
-    return min(hit or cs, key=lambda c: (cs.index(c)))
+    return (hit or cs)[0]

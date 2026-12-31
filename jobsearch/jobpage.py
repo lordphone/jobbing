@@ -1,5 +1,4 @@
 """One posting, read through its job system's API."""
-import datetime as dt
 import html
 import json
 import re
@@ -25,8 +24,10 @@ def text(h):
     return re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', ' ', html.unescape(h or ''))))
 
 
-def ms(t):
-    return dt.date.fromtimestamp(t / 1000).isoformat() if t else ''
+def day(t):
+    """The date an API's timestamp starts with, or ''."""
+    m = re.match(r'\d{4}-\d{2}-\d{2}', str(t))
+    return m[0] if m else ''
 
 
 def wd_unposted(api):
@@ -44,18 +45,17 @@ def wd_unposted(api):
 
 
 def posting(url):
-    """One posting via its job-board API: dict(title, text, dates, locations); 'closed' if the board returned it
+    """One posting via its job-board API: dict(title, text, posted, ends, locations); 'closed' if the board returned it
     marked as no longer taking applications (SmartRecruiters active=false, Workday canApply/posted false); 'missing'
     if the board answered without it; 'failed' if the lookup itself failed (says nothing about open/closed); 'noapi'
     if unsupported."""
     u = urllib.parse.urlparse(url)
-    t, title, dates, locs, resp, closed = '', '', '', [], {}, False
+    t, title, posted, ends, locs, resp, closed = '', '', '', '', [], {}, False
     m = re.search(r'greenhouse\.io/(?:embed/job_app\?for=)?([\w-]+)/jobs/(\d+)', url)
     if m:
         j = resp = get(f'https://boards-api.greenhouse.io/v1/boards/{m.group(1)}/jobs/{m.group(2)}?content=true')
         j = j or {}
         title, t = j.get('title', ''), text(j.get('content'))
-        dates = f"first_published={j.get('first_published')} updated={j.get('updated_at')}"
         locs = [(j.get('location') or {}).get('name', '')] + [o.get('name', '') for o in j.get('offices') or []]
     elif 'myworkdayjobs.com' in u.netloc:
         tenant = u.netloc.split('.')[0].replace('-', '_')  # osv-rubicon's API name is osv_rubicon
@@ -70,7 +70,7 @@ def posting(url):
         j = (resp or {}).get('jobPostingInfo', {})
         title, t = j.get('title', ''), text(j.get('jobDescription'))
         closed = j.get('canApply') is False or j.get('posted') is False
-        dates = f"postedOn={j.get('postedOn')} startDate={j.get('startDate')} endDate={j.get('endDate')} timeType={j.get('timeType')}"
+        posted, ends = day(j.get('startDate')), day(j.get('endDate'))
         locs = [j.get('location', '')] + list(j.get('additionalLocations') or [])
     elif 'lever.co' in u.netloc:
         slug, jid = [p for p in u.path.split('/') if p][:2]
@@ -79,7 +79,6 @@ def posting(url):
         j = j or {}
         title = j.get('text', '')
         t = text(j.get('description', '') + ' '.join(x.get('content', '') for x in j.get('lists', [])) + j.get('additional', ''))
-        dates = f"createdAt={ms(j.get('createdAt'))}"
         c = j.get('categories') or {}
         locs = list(c.get('allLocations') or []) or [c.get('location', '')]
     elif 'ashbyhq.com' in u.netloc:
@@ -87,7 +86,7 @@ def posting(url):
         resp = get(f'https://api.ashbyhq.com/posting-api/job-board/{slug}')
         for j in (resp or {}).get('jobs', []):
             if jid in (j.get('jobUrl') or '') or j.get('id') == jid:
-                title, t, dates = j['title'], j.get('descriptionPlain', ''), f"publishedAt={j.get('publishedAt')}"
+                title, t = j['title'], j.get('descriptionPlain', '')
                 locs = [j.get('location', '')] + [x.get('location', '') for x in j.get('secondaryLocations') or []]
                 if j.get('workplaceType') == 'Remote':  # isRemote is also true for hybrid jobs
                     locs.append('Remote')
@@ -99,7 +98,7 @@ def posting(url):
         title = j.get('name', '')
         closed = j.get('active') is False
         t = text(' '.join(s.get('text', '') for s in ((j.get('jobAd') or {}).get('sections') or {}).values()))
-        dates = f"releasedDate={j.get('releasedDate')}"
+        posted = day(j.get('releasedDate'))
         lo = j.get('location') or {}
         locs = [lo.get('fullLocation') or ', '.join(x for x in (lo.get('city'), lo.get('region'), lo.get('country')) if x)]
         if lo.get('remote'):
@@ -115,7 +114,7 @@ def posting(url):
         title = j.get('Title', '')
         t = text(''.join(j.get(k) or '' for k in ('ExternalDescriptionStr', 'ExternalQualificationsStr',
                                                   'ExternalResponsibilitiesStr')))
-        dates = f"posted={j.get('ExternalPostedStartDate')} ends={j.get('ExternalPostedEndDate')}"
+        posted, ends = day(j.get('ExternalPostedStartDate')), day(j.get('ExternalPostedEndDate'))
         locs = [j.get('PrimaryLocation', '')] + [x.get('Name', '') for x in j.get('secondaryLocations') or []]
     else:
         return 'noapi'
@@ -123,4 +122,4 @@ def posting(url):
         return 'failed' if resp is None else 'missing'
     if closed:
         return 'closed'
-    return {'title': title, 'text': t, 'dates': dates, 'locations': list(dict.fromkeys(x.strip() for x in locs if x and x.strip()))}
+    return {'title': title, 'text': t, 'posted': posted, 'ends': ends, 'locations': list(dict.fromkeys(x.strip() for x in locs if x and x.strip()))}

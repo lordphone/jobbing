@@ -5,7 +5,6 @@ A company's own board always wins: collect.from_list leaves out what that board 
 import datetime as dt
 import html
 import json
-import os
 import re
 import urllib.error
 import urllib.request
@@ -255,26 +254,6 @@ def clean_link(url):
     return base + mark + rest if rest else base
 
 
-def found_before(new=None):
-    """{short link: where it leads}, kept so that each is looked up once."""
-    path = os.path.join(paths.VAR, 'short_links.json')
-    try:
-        with open(path) as f:
-            have = json.load(f)
-    except FileNotFoundError:
-        have = {}
-    if new:
-        save('short_links.json', {**have, **new})
-    return have
-
-
-def save(name, data):
-    path = os.path.join(paths.VAR, name)
-    with open(path + '.tmp', 'w') as f:
-        json.dump(data, f, indent=0)
-    os.replace(path + '.tmp', path)
-
-
 def github(known, resolve=final_link):
     out, names = {}, set()
 
@@ -293,7 +272,7 @@ def github(known, resolve=final_link):
         if link:
             add(text(m[1]), text(m[2]), [text(m[3])], (dt.date.today() - dt.timedelta(int(m[5]))).isoformat(), clean_link(html.unescape(link[1])))
     # this list hides its links behind a shortener, so only recent jobs the other two don't have are looked up, each once
-    links, new, unknown = found_before(), {}, 0
+    links, new, unknown = paths.load('short_links.json', {}), {}, 0
     for x in json.loads(get('shortlink', RAW + 'vanshb03/New-Grad-2027/dev/.github/scripts/listings.json') or '[]'):
         who = common.norm(x['company_name']), common.norm_title(x['title'])
         if not x.get('active') or not x.get('is_visible', True) or who in names or day(x.get('date_posted')) < since():
@@ -304,9 +283,14 @@ def github(known, resolve=final_link):
             add(x['company_name'], x['title'], x.get('locations') or [], day(x.get('date_posted')), clean_link(url))
         else:
             unknown += 1
-    found_before(new)
-    save('public_lists.json', [(j['company'], j['title'], j['url']) for j in out.values() if common.is_role(j['title'])])  # `health` checks our boards against them
+    paths.save('short_links.json', {**links, **new})
+    paths.save('public_lists.json', [(j['company'], j['title'], j['url']) for j in out.values() if common.is_role(j['title'])])  # `health` checks our boards against them
     return list(out.values()), f'read {len(out)}' + (f'; {unknown} short links led nowhere' if unknown else '')
+
+
+def public_jobs():
+    """Open jobs on the GitHub new-grad lists as `github` last read them: (company, title, url). An outside check on what we miss."""
+    return paths.load('public_lists.json', [])
 
 
 def last_week(jobs, note, known):

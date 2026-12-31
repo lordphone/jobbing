@@ -14,6 +14,22 @@ TRACKER = os.path.join(REPO, 'applications', 'TRACKER.md')
 COMPANIES = os.path.join(REPO, 'jobsearch', 'companies')  # this search's own company list and board addresses
 
 
+def load(name, default):
+    """What `save` last wrote to this file in the data folder."""
+    try:
+        with open(os.path.join(VAR, name)) as f:
+            return json.load(f)
+    except FileNotFoundError:
+        return default
+
+
+def save(name, data):
+    path = os.path.join(VAR, name)
+    with open(path + '.tmp', 'w') as f:
+        json.dump(data, f, indent=1)
+    os.replace(path + '.tmp', path)
+
+
 @functools.lru_cache(1)
 def settings():
     """How this program works: which judging it uses and from which day it reads postings. His rules are in RULES, not here."""

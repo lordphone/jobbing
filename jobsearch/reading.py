@@ -5,7 +5,7 @@ import json
 import os
 import re
 
-from . import collect, paths, places, sources, titles
+from . import collect, common, paths, places, sources, titles
 from .db import later, now, unpack
 
 PROMPT = 4            # raise it when a file in prompts/ changes what a field means
@@ -42,7 +42,7 @@ def in_flight(store):
 
 
 def rank(store, job):
-    return (not places.areas(store, job['loc']), [-ord(c) for c in (job['posted'] or job['first_seen'])[-10:]], job['key'])
+    return (not places.areas(store, job['loc']), [-ord(c) for c in common.posted_or_found(job)], job['key'])
 
 
 def open_jobs(store, where, prefs=None):

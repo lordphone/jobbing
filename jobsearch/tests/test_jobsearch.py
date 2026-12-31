@@ -8,7 +8,7 @@ import time
 import unittest
 from unittest import mock
 
-from jobsearch import collect as C, db, decide as D, listing as L, lists, measure as M, places as P, reading as R, sources, titles
+from jobsearch import applied as A, collect as C, db, decide as D, listing as L, lists, measure as M, places as P, reading as R, sources, titles
 from jobsearch.sources import Board
 
 PREFS = {**D.DEFAULTS, 'show_areas': ['New York', 'Remote']}
@@ -718,13 +718,13 @@ class Listing(Case):
     def compare(self, **answers):
         """An agent's round: {application id: same}."""
         with self.s.run('applied-to-check'):
-            made = L.to_check(self.s, self.tracker)
+            made = A.to_check(self.s, L.listed(self.s, A.Applications(self.tracker)))
         for name in made:
             pairs = json.load(open(name))
             with open(pairs[0]['save_to'], 'w') as f:
                 json.dump({p['id']: {'same': answers[p['application']['id']], 'why': 'read both'} for p in pairs if p['application']['id'] in answers}, f)
             with self.s.run('compared'):
-                L.compared(self.s, pairs[0]['save_to'])
+                A.compared(self.s, pairs[0]['save_to'])
         return made
 
     def test_a_script_never_decides_he_applied_under_another_link(self):
@@ -762,6 +762,30 @@ class Listing(Case):
         self.s.do('UPDATE published SET keys = ?', json.dumps([key(n) for n in range(40) if n != 8]))
         self.assertEqual({(r['key'], r['new']) for r in self.recent()[1]}, {(key(7), False), (key(8), True)})
         self.assertEqual(len(self.recent(everything=True)[1]), 39)
+
+    def test_a_run_that_publishes_twice_keeps_its_new_marks(self):
+        self.publish()
+        self.s.do("UPDATE published SET at = '2026-01-01 00:00:00', keys = ?", json.dumps([key(n) for n in range(40) if n != 8]))
+        for _ in range(2):
+            self.publish()
+            self.assertEqual([x.split('](')[1].split(')')[0] for x in self.text().splitlines() if x.startswith('| ') and '**new**' in x], [posting(8)['url']])
+        self.assertEqual(json.loads(self.s.one('SELECT stats FROM runs ORDER BY id DESC LIMIT 1')[0])['listed new'], 1)
+
+    def test_all_is_by_tier_then_newest_then_entry_level(self):
+        self.s.do("UPDATE jobs SET posted = '2026-12-01'")
+        self.s.do("UPDATE jobs SET posted = '2026-11-01', title = 'Software Engineer, New Grad' WHERE key = ?", key(5))
+        self.s.do("UPDATE jobs SET title = 'Software Engineer, New Grad' WHERE key = ?", key(6))
+        self.s.do("UPDATE jobs SET posted = '', first_seen = '2026-12-20 09:00:00' WHERE key = ?", key(7))
+        self.publish()
+        got = [r['key'] for r in self.recent(everything=True)[1]]
+        self.assertEqual((got[:2], got[-1]), ([key(7), key(6)], key(5)))
+
+    def test_agents_get_undated_jobs_by_the_day_they_were_found(self):
+        self.s.do("UPDATE jobs SET posted = '2026-12-10' WHERE key = ?", key(1))
+        self.s.do("UPDATE jobs SET posted = '', first_seen = '2026-12-20 01:00:00' WHERE key = ?", key(2))
+        self.s.do("UPDATE jobs SET posted = '', first_seen = '2026-12-01 23:59:59' WHERE key = ?", key(3))
+        rows = sorted((self.job(n) for n in (1, 2, 3)), key=lambda j: R.rank(self.s, j))
+        self.assertEqual([r['key'] for r in rows], [key(2), key(1), key(3)])
 
     def test_recent_says_how_many_stretches_it_leaves_out(self):
         self.publish()
@@ -864,7 +888,7 @@ class Measures(Case):
             self.s.do('UPDATE jobs SET desc_fails = 1 WHERE key = ?', key(1))
             self.s.event('description.failed', key(1), why='HTTP 500')
         self.assertEqual(sorted(w for _, w in M.undescribed(self.s)), ['failed 1 times: HTTP 500', 'not tried yet'])
-        with mock.patch.object(M, 'public_lists', return_value=[]):
+        with mock.patch.object(M, 'public_jobs', return_value=[]):
             m = next(m for m in M.health(self.s, PREFS) if m.name == 'Open jobs with a description')
         self.assertNotEqual(m.state, 'pass')
 
@@ -876,12 +900,12 @@ class Measures(Case):
             samples.save(self.s)
         n = self.s.one('SELECT id FROM dropped_samples')[0]
         M.judge_drop(self.s, n, True)
-        with mock.patch.object(M, 'public_lists', return_value=[]):
+        with mock.patch.object(M, 'public_jobs', return_value=[]):
             self.assertIn('too few', [m.state for m in M.health(self.s, PREFS)])
         self.assertRaises(KeyError, M.judge_drop, self.s, 999, True)
 
     def test_health_runs_on_an_empty_database(self):
-        with mock.patch.object(M, 'public_lists', return_value=[]):
+        with mock.patch.object(M, 'public_jobs', return_value=[]):
             self.assertEqual({m.state for m in M.health(self.s, PREFS)}, {'no data'})
 
     def test_samples_are_random_and_bounded(self):

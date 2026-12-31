@@ -9,7 +9,7 @@ import statistics
 from . import places, sources
 from .db import later, now
 from .decide import LISTED, decide
-from .listing import public_lists
+from .lists import public_jobs
 from .reading import facts_of
 
 Measure = collections.namedtuple('Measure', 'name state value target n note')
@@ -75,7 +75,7 @@ def outside_check(store):
     fresh = {r['spec'].lower() for r in store.all('SELECT spec FROM boards WHERE last_full > ?', later(-48))}
     have = {r['key'] for r in store.all('SELECT key, spec FROM jobs') if not sources.lists.is_list(r['spec'])}  # the lists can't vouch for themselves
     hit, missed, uncovered = 0, [], 0
-    for company, title, url in public_lists():
+    for company, title, url in public_jobs():
         spec = sources.postings.board_of(url).lower()
         if not spec or spec not in fresh:
             uncovered += 1

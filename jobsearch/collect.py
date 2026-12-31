@@ -575,9 +575,7 @@ def save_sites(store, boards, unfinished=False):
                 stopped = f'; {"blocked" if got["problem"] == "blocked" else "stopped"}: {got.get("why")}'[:200] if got.get('problem') else ''
                 seen(store, boards, board.spec, jobs, every, stopped)
             if page:  # the company list had the wrong page: use this one from now on
-                found = {**sources.found_pages(), board.spec: page}
-                with open(os.path.join(paths.VAR, 'pages.json'), 'w') as f:
-                    json.dump(found, f, indent=1)
+                paths.save('pages.json', {**sources.found_pages(), board.spec: page})
         except (ValueError, AttributeError, TypeError, KeyError) as e:
             bad.append(f'{path}: {e}')
             continue
@@ -602,6 +600,20 @@ def texts(store, found):
             store.count('descriptions closed' if text == 'CLOSED' else 'descriptions ok')
 
 
+def hand_out(name, items, size, answer=''):
+    """Write items as numbered lists in var/<name>, in place of the last ones. answer: how the file each agent saves to ends."""
+    folder, made = os.path.join(paths.VAR, name), []
+    os.makedirs(folder, exist_ok=True)
+    for old in os.listdir(folder):
+        os.remove(os.path.join(folder, old))
+    for i in range(0, len(items), size):
+        made.append(os.path.join(folder, f'{i // size + 1}.json'))
+        extra = {'save_to': made[-1][:-5] + answer} if answer else {}
+        with open(made[-1], 'w') as f:
+            json.dump([{**x, **extra} for x in items[i:i + size]], f, indent=1, ensure_ascii=False)
+    return made
+
+
 def to_open(store, size=40, limit=None):
     """Write lists of the pages an agent has to open: listed jobs whose page a script just couldn't check, then jobs without a
     description on sites that refuse scripts or that a script tried and couldn't read."""
@@ -613,37 +625,18 @@ def to_open(store, size=40, limit=None):
           AND (j.desc_fails > 0 OR b.last_outcome IN ('blocked', 'throttled', 'missing')
                OR j.spec IN (SELECT subject FROM events WHERE kind = 'system.stopped' AND ts > ?))""", run_start(store), later(-24))
              if areas(r['loc']) and r['spec'] not in sources.PAGES_NEED_BROWSER]
-    rows.sort(key=lambda r: (r['posted'] or r['first_seen'])[-10:], reverse=True)
+    rows.sort(key=common.posted_or_found, reverse=True)
     rows.sort(key=lambda r: not areas(r['loc']))
-    rows = check + rows
-    folder = os.path.join(paths.VAR, 'browser', 'todo')
-    os.makedirs(folder, exist_ok=True)
-    for old in os.listdir(folder):
-        os.remove(os.path.join(folder, old))
-    rows, made = rows[:limit], []
-    for i in range(0, len(rows), size):
-        made.append(os.path.join(folder, f'{i // size + 1}.json'))
-        with open(made[-1], 'w') as f:
-            json.dump([{'title': r['title'], 'url': r['url']} for r in rows[i:i + size]], f, indent=1, ensure_ascii=False)
+    rows = (check + rows)[:limit]
     store.count('pages to open', len(rows))
-    return made
+    return hand_out('browser/todo', [{'title': r['title'], 'url': r['url']} for r in rows], size)
 
 
 def leads(store, size=15, limit=None):
     """Write lists of the jobs we know only from newgrad-jobs.com, whose pages we may not read: an agent finds the employer's own posting."""
-    rows = [r for r in store.all("SELECT * FROM jobs WHERE closed IS NULL AND title_ok = 1 AND url LIKE 'https://jobright.ai/%' ORDER BY posted DESC") if places.worth_reading(store, r['loc'])]
-    folder, made = os.path.join(paths.VAR, 'browser', 'leads'), []
-    os.makedirs(folder, exist_ok=True)
-    for old in os.listdir(folder):
-        os.remove(os.path.join(folder, old))
-    rows = rows[:limit]
-    for i in range(0, len(rows), size):
-        made.append(os.path.join(folder, f'{i // size + 1}.json'))
-        with open(made[-1], 'w') as f:
-            json.dump([{'id': r['key'], 'company': r['company'], 'title': r['title'], 'location': r['loc'], 'save_to': made[-1][:-5] + '-found.json'}
-                       for r in rows[i:i + size]], f, indent=1, ensure_ascii=False)
+    rows = [r for r in store.all("SELECT * FROM jobs WHERE closed IS NULL AND title_ok = 1 AND url LIKE 'https://jobright.ai/%' ORDER BY posted DESC") if places.worth_reading(store, r['loc'])][:limit]
     store.count('leads to find', len(rows))
-    return made
+    return hand_out('browser/leads', [{'id': r['key'], 'company': r['company'], 'title': r['title'], 'location': r['loc']} for r in rows], size, '-found.json')
 
 
 def found(store, answers):

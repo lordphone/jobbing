@@ -107,11 +107,7 @@ def pages():
 
 def found_pages():
     """{board: careers page} for boards whose page in the company list was wrong and an agent found the right one."""
-    try:
-        with open(os.path.join(paths.VAR, 'pages.json')) as f:
-            return json.load(f)
-    except FileNotFoundError:
-        return {}
+    return paths.load('pages.json', {})
 
 
 def page_of(board, pages):

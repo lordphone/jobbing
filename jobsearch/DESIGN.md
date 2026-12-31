@@ -27,6 +27,7 @@ script can read it; an agent then reads its page in the browser.
 | `jobpage.py` | reads one posting through its job system |
 | `postings.py` | what a title, place, link or description says, by pattern; the boards there are |
 | `common.py` | company names, posting ids, areas |
+| `applied.py` | whether he applied to a job already |
 | `sources.py` | the network behind two calls |
 | `collect.py`, `reading.py`, `decide.py`, `listing.py`, `measure.py` | the steps below |
 
