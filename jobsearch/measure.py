@@ -73,7 +73,7 @@ def against_labels(store, prefs, source):
 def outside_check(store):
     """Jobs on the public lists whose board we read in full lately: do we have them?"""
     fresh = {r['spec'].lower() for r in store.all('SELECT spec FROM boards WHERE last_full > ?', later(-48))}
-    have = {r['key'] for r in store.all('SELECT key FROM jobs')}
+    have = {r['key'] for r in store.all('SELECT key, spec FROM jobs') if not sources.lists.is_list(r['spec'])}  # the lists can't vouch for themselves
     hit, missed, uncovered = 0, [], 0
     for company, title, url in public_lists():
         spec = sources.old.board_of(url).lower()
@@ -208,8 +208,9 @@ def to_check(store):
     from . import collect
     boards, pages = {b.spec: b for b in sources.boards()}, sources.pages()
     rows = store.all('SELECT * FROM boards WHERE active = 1 AND COALESCE(last_ok, \'\') < ? ORDER BY company', collect.run_start(store))
+    partway = store.all("SELECT * FROM boards WHERE active = 1 AND last_ok >= ? AND last_note LIKE '%; blocked: %' ORDER BY company", collect.run_start(store))
     out = []
-    for head, those in (('BLOCKED US', [r for r in rows if r['last_outcome'] in ('blocked', 'throttled')]),
+    for head, those in (('BLOCKED US', [r for r in rows if r['last_outcome'] in ('blocked', 'throttled')] + partway),
                         ('DOWN OR NOT READ', [r for r in rows if r['last_outcome'] not in ('blocked', 'throttled')])):
         out.append(f'{head}, for him to check himself: {len(those)}')
         out += [f'  {r["company"]}: {r["last_note"] or "not tried"}: {sources.page_of(boards[r["spec"]], pages) if r["spec"] in boards else ""}' for r in those]

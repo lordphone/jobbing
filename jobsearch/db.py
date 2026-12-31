@@ -6,6 +6,7 @@ import glob
 import json
 import os
 import sqlite3
+import time
 import traceback
 import zlib
 
@@ -108,11 +109,21 @@ def unpack(blob):
     return zlib.decompress(blob).decode()
 
 
+NETWORK = ('collect', 'describe', 'describe-dropped')  # these visit job boards, so only one of them runs at a time
+ALONE = ('handshake',)  # takes hours the first time and visits only its own site, so it runs beside everything else
+WAIT = 900  # seconds a short command waits for the one before it
+
+
+def lane(command):
+    """Commands with the same lock never overlap."""
+    return f'.{command}.lock' if command in ALONE else '.lock' if command in NETWORK else '.save.lock'
+
+
 class Store:
     def __init__(self, path=None):
         self.path = path or paths.DB
         os.makedirs(os.path.dirname(self.path), exist_ok=True)
-        self.db = sqlite3.connect(self.path, isolation_level=None, timeout=30)
+        self.db = sqlite3.connect(self.path, isolation_level=None, timeout=600)  # another command may be saving at the same time
         self.db.row_factory = sqlite3.Row
         self.db.execute('PRAGMA journal_mode = WAL')
         self.db.execute('PRAGMA foreign_keys = ON')
@@ -161,14 +172,22 @@ class Store:
     # ---- runs ----
     @contextlib.contextmanager
     def run(self, command, **args):
-        """One recorded run. Holds the lock, so two runs never write or hit the same job boards at once."""
-        with open(self.path + '.lock', 'w') as lock:
-            try:
-                fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
-            except BlockingIOError:
-                raise Busy('another run is in progress') from None
-            # holding the lock proves that any run still marked running is dead
-            for r in self.all("SELECT id FROM runs WHERE outcome = 'running'"):
+        """One recorded run. Two that visit job boards never overlap, except Handshake's, which has a lane of its own. The short ones
+        that hand out and save work can run beside them, one after another: each waits for the last."""
+        with open(self.path + lane(command), 'w') as lock:
+            give_up = time.monotonic() + (WAIT if lane(command) == '.save.lock' else 0)
+            while True:
+                try:
+                    fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+                    break
+                except BlockingIOError:
+                    if time.monotonic() >= give_up:
+                        raise Busy('another run is in progress') from None
+                    time.sleep(0.2)
+            # holding the lock proves that any run of the same sort still marked running is dead
+            for r in self.all("SELECT id, command FROM runs WHERE outcome = 'running'"):
+                if lane(r['command']) != lane(command):
+                    continue
                 self.do("UPDATE runs SET outcome = 'crashed', ended = ? WHERE id = ?", now(), r['id'])
             self.backup()
             self.stats = {}
@@ -188,6 +207,15 @@ class Store:
                         now(), outcome, error, json.dumps(self.stats), self.run_id)
                 self.run_id = None
 
+    def busy(self, command):
+        """Is this command running now, here or in another process?"""
+        with open(self.path + lane(command), 'a') as lock:
+            try:
+                fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+            except BlockingIOError:
+                return True
+        return False
+
     def backup(self, keep=7):
         """One copy a day, taken before that day's first run."""
         folder = os.path.join(os.path.dirname(self.path), 'backups')
@@ -195,11 +223,12 @@ class Store:
         if os.path.exists(target) or not self.one('SELECT 1 FROM runs LIMIT 1'):
             return
         os.makedirs(folder, exist_ok=True)
-        copy = sqlite3.connect(target + '.tmp')
+        half = f'{target}.{os.getpid()}.tmp'  # two commands may start at the same moment
+        copy = sqlite3.connect(half)
         try:
             self.db.backup(copy)
         finally:
             copy.close()
-        os.replace(target + '.tmp', target)
+        os.replace(half, target)
         for old in sorted(glob.glob(os.path.join(folder, 'jobs-*.db')))[:-keep]:
             os.remove(old)

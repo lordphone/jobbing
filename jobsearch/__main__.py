@@ -31,11 +31,19 @@ def parser():
     nr.add_argument('spec')
     nr.add_argument('outcome', choices=('blocked', 'failed'), help='blocked: refused us, a CAPTCHA or a sign-in; failed: down or broken')
     nr.add_argument('why', nargs='+')
-    add('sites-to-open', 'list the job boards an agent has to read in the browser')
+    so = add('sites-to-open', 'list the job boards an agent has to read in the browser')
+    so.add_argument('--failed', action='store_true', help='those a script just failed to read, after collect')
+    ss = add('save-sites', 'save the job boards agents have finished reading in the browser')
+    ss.add_argument('--unfinished', action='store_true', help='also what a stopped agent left; only when none is running')
+    ld = add('leads', 'list the newgrad-jobs.com jobs whose own posting an agent has to find')
+    ld.add_argument('--limit', type=int)
+    fd = add('found', 'save the postings agents found for leads')
+    fd.add_argument('files', nargs='+', help='JSON: {id: link, or "" when the company does not list it}')
     op = add('to-open', 'list the pages an agent has to open in the browser')
     op.add_argument('--limit', type=int)
     pg = add('pages', "save the postings agents opened, copied from the agents' logs")
     pg.add_argument('logs', nargs='+')
+    add('handshake', "read Handshake's postings of the last week, beside everything else")
     d = add('describe', 'fetch missing and old descriptions')
     d.add_argument('--seconds', type=int, help='stop after this long; without it, every page is opened')
     d.add_argument('--limit', type=int)
@@ -85,6 +93,9 @@ def run(store, a):
     if a.command == 'collect':
         collect.collect(store, sources.boards(), only=set(a.only.split('|')) if a.only else None, seconds=a.seconds)
         collect.reconsider(store, preferences())
+    elif a.command == 'handshake':
+        collect.handshake(store, sources.boards())
+        collect.reconsider(store, preferences())
     elif a.command == 'seen':
         with open(a.file) as f:
             collect.seen(store, sources.boards(), a.spec, json.load(f), a.full)
@@ -94,7 +105,15 @@ def run(store, a):
     elif a.command == 'not-read':
         collect.not_read(store, sources.boards(), a.spec, a.outcome, ' '.join(a.why))
     elif a.command == 'sites-to-open':
-        print('\n'.join(collect.sites_to_open(store, sources.boards(), sources.pages())))
+        print('\n'.join(collect.sites_to_open(store, sources.boards(), sources.pages(), a.failed)))
+    elif a.command == 'save-sites':
+        print('\n'.join(collect.save_sites(store, sources.boards(), a.unfinished)))
+    elif a.command == 'leads':
+        print('\n'.join(collect.leads(store, limit=a.limit)))
+    elif a.command == 'found':
+        for name in a.files:
+            with open(name) as f:
+                collect.found(store, json.load(f))
     elif a.command == 'to-open':
         print('\n'.join(collect.to_open(store, limit=a.limit)))
     elif a.command == 'pages':

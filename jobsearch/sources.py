@@ -11,7 +11,7 @@ import common
 import sweep as old
 from sweep_apply import owner
 
-from . import websites
+from . import eightfold, lists, websites
 
 boardread.DEEP = True  # this search reads every board to the end; the old one keeps its page limits
 
@@ -19,15 +19,28 @@ Board = collections.namedtuple('Board', 'spec company tier names', defaults=((),
 
 # Every customer of these sits behind one shared limit: one refusal speaks for all of them.
 SHARED = {'eightfold': 1, 'avt': 1, 'wd': 6, 'gh': 6, 'ashby': 6, 'lever': 6, 'sr': 6, 'oracle': 8}
-WORKERS = {'gh': 4, 'ashby': 4, 'lever': 4, 'sr': 3, 'wk': 1, 'rip': 2, 'gem': 2, 'eightfold': 1, 'avt': 1, 'wd': 8, 'oracle': 8}
+WORKERS = {'gh': 4, 'ashby': 4, 'lever': 4, 'sr': 3, 'wk': 1, 'rip': 2, 'gem': 2, 'eightfold': 1, 'avt': 1, 'wd': 8, 'oracle': 8,
+           'builtin': 1, 'jobright': 1, 'github': 4}
 
 
 def kind(spec):
     return spec.partition(':')[0]
 
 
+# job systems whose links tell jobs apart only after the "?": (address, the part that names the job)
+AFTER_MARK = ((r'workforcenow\.adp\.com/.*recruitment\.html', 'jobId'), (r'[\w.-]+\.(?:ultipro\.com|ukg\.net)/.*OpportunityDetail', 'opportunityId'),
+              (r'[\w.-]*brassring\.com/', 'jobid'), (r'recruitingbypaycor\.com/career/JobIntroduction', 'id'), (r'boards(?:\.eu)?\.greenhouse\.io/embed/job_app', 'token'))
+
+
 def key(url):
     """One key per posting, whichever link shows it. The old search's keys, except where they merged different postings."""
+    m = re.search(r'//(?:www\.)?([^?]+).*#job-([\w-]+)$', url or '')
+    if m:  # a page that lists jobs without a link of their own
+        return f'{m[1].rstrip("/").lower()}#{m[2]}'
+    for where, name in AFTER_MARK:
+        m = re.match(rf'https?://({where})[^?]*\?(?:.*&)?{name}=([\w-]+)', url or '', re.I)
+        if m:
+            return f'gh:{m[2]}' if name == 'token' else f'{m[1].split("/")[0].lower()}:{m[2].lower()}'
     m = re.search(r'//(?:www\.)?([^/]+)/[^?#]*\?(?:[^#]*&)?(?:job_id|selectedPosition)=(\w+)', url or '')
     if m:  # Valve and Renaissance tell jobs apart after the question mark
         return f'{m[1].lower()}:{m[2]}'
@@ -47,8 +60,8 @@ def key(url):
 
 
 def boards():
-    """Every board, with its company and tier: those a script reads, then the companies only a browser can read."""
-    return scripted() + [Board(browser_spec(c), c, t, (c,)) for c, t, page in unscripted() if page]
+    """Every board, with its company and tier: those a script reads, the public lists, then the companies only a browser can read."""
+    return scripted() + [Board(f'{k}:', name, 5, (name,)) for k, (name, _) in lists.SITES.items()] + [Board(browser_spec(c), c, t, (c,)) for c, t, page in unscripted() if page]
 
 
 def browser_spec(company):
@@ -100,8 +113,21 @@ def pages():
         return {r['Company']: r['Jobs page'] for r in csv.DictReader(f)}
 
 
+def found_pages():
+    """{board: careers page} for boards whose page in the company list was wrong and an agent found the right one."""
+    try:
+        with open(os.path.join(paths.VAR, 'pages.json')) as f:
+            return json.load(f)
+    except FileNotFoundError:
+        return {}
+
+
 def page_of(board, pages):
     """The page an agent opens to read a board in the browser, or ''."""
+    if lists.is_list(board.spec):
+        return lists.SITES[kind(board.spec)][1]
+    if board.spec in (better := found_pages()):
+        return better[board.spec]
     if board.spec in BROWSER:
         return BROWSER[board.spec][1]
     host = HOSTED.get(kind(board.spec))
@@ -118,9 +144,16 @@ def classify(err):
     return 'missing' if re.search('no such board', s, re.I) else 'failed'
 
 
+KNOWN = {}  # {Eightfold board: jobs already saved}, filled by collect: only new ones need a page
+
+
 def read_board(spec):
     """(outcome, jobs, note). Outcome is full, partial, or one of classify()'s. Never raises for a site's fault."""
     try:
+        if kind(spec) == 'eightfold':
+            return eightfold.read(spec, KNOWN.get(spec, {}))
+        if lists.is_list(spec):
+            return lists.read(spec, KNOWN.get(spec, {}))
         if kind(spec) == 'web':
             return ('full', *websites.read(spec.partition(':')[2]))
         r = boardread.read(spec)
@@ -168,7 +201,12 @@ def judge_page(body, title):
 def read_posting(url, spec, title=''):
     """(outcome, text, extra). Outcome is ok, closed or failed."""
     try:
-        text, extra = (websites.posting(url), {}) if kind(spec) == 'web' else old.text_of({'url': url, 'spec': spec})
+        if lists.is_list(spec) and re.match(r'https://(?:builtin\.com|app\.joinhandshake\.com)/', url):
+            text, extra = lists.posting(url)
+        elif lists.is_list(spec):  # the employer's own link: its address says which job system it is
+            text, extra = old.text_of({'url': url, 'spec': old.board_of(url) or 'gh:'})
+        else:
+            text, extra = (websites.posting(url), {}) if kind(spec) == 'web' else old.text_of({'url': url, 'spec': spec})
     except Exception as e:  # one odd page must not stop a run; the reason is logged with the job
         return 'failed', '', {'error': f'{type(e).__name__}: {str(e)[:150]}'}
     if text in ('closed', 'missing'):

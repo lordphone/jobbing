@@ -8,7 +8,8 @@ description: >-
 
 # Job search
 
-One run does every step below, in order, and isn't done until the list is updated (step 6). The program is `jobsearch/`
+One run does every step below and isn't done until the list is updated for the last time (step 6). **The steps overlap:** reading, sorting and
+judging go on side by side, and a normal run should give him his list within the hour. The program is `jobsearch/`
 (`jobsearch/DESIGN.md` explains it). Run every command from the repository's folder as `python3 -W ignore -m jobsearch <command>`.
 
 **If a script can't read something, an agent reads it in the browser.** This holds for any site, job list or posting, whatever the
@@ -24,9 +25,23 @@ page, a sign-in, a site that is down) is reported as not done. He never opens pa
   switching back costs nothing. Change it only when he asks.
 - **Older postings:** there is no date cutoff. Every open posting in his areas gets read, however old. Don't add a cutoff unless he asks.
 
+## Public job lists
+
+`collect` also reads three lists that cover many companies, and `handshake` reads a fourth (`jobsearch/lists.py`). **Only jobs posted in the last 7 days are taken from them** (his rule; companies' own
+boards have no cutoff). A repost counts by the day it was reposted; a job without a date is left out, and the board's note counts those. Their jobs are marked "via ..." in the list.
+- **Built In**: its entry-level engineering and data jobs.
+- **Handshake**: its public postings, without signing in. Each new one is opened once: about 3,000 a day, half an hour. The first run, or one after a week's gap,
+  opens the whole week: about 24,000, some 4 hours. It saves every 200 pages (about 2 minutes), so step 2's rounds can take what is there, and if it stops, running
+  `handshake` again goes on from there. It gives up after 15 pages in a row that don't load. Jobs shown only to his school aren't there.
+- **newgrad-jobs.com**: the newest 50 jobs per field. These are only leads: step 5 finds the employer's own posting.
+- **GitHub new-grad lists**: Simplify, speedyapply and vanshb03.
+
+A company's own board always wins: what it covers is left out, and `summary` counts how many. A job missing from a list is never closed for that; its own page decides.
+If a list refuses the script, report it. Don't give it to a browser agent.
+
 ## Agents
 
-Steps 2 and 4 hand work out the same way:
+Sorting and judging hand work out the same way, one **round** at a time per kind:
 
 1. `export <kind> --limit <n>`. It prints `workflow args: {...}`. An empty `batches` list means nothing is waiting: skip to the next step.
 2. Call the Workflow tool with `scriptPath: <repo>/.claude/workflows/read-jobs.js` and those args plus
@@ -39,23 +54,34 @@ Never write or fix an answer yourself to make it pass.
 
 ## Steps
 
-1. **Read the boards.** `collect`, in the background, started with `caffeinate -i` (several hours: every board is read to the end). It marks jobs new,
-   still open or closed; a job closes only after two full reads without it. Run nothing else that calls job boards meanwhile.
-   **Then the boards no script could read:** `sites-to-open` writes them all as lists. Give each list to one
-   Sonnet agent (at most 3 at a time) with `jobsearch/prompts/browser.md`. Save each site it read with `seen <spec> <file>`, adding
-   `--full` only when it read every page. For each site it couldn't read: `not-read <spec> blocked|failed "<what it showed>"`.
-2. **Sort.** Kind `places` (`--limit 500000`), then kind `titles` (`--limit 500000`). Locations first: a title is sorted only when the place could suit him.
-   Agents sort every title; keywords turn none down. Each different title is sorted once, ever.
-3. **Get the descriptions.** `describe`, in the background. It opens every listed job's page to see that it is still
-   open, then fetches new descriptions. Then `to-open`: if it prints files, give each to one Sonnet agent (at most 3 at a time) with
-   `jobsearch/prompts/pages.md`, and save what they opened with `pages <their logs>`. At most one agent per site, about one page
-   a minute, and stop that site at its first refusal or CAPTCHA; the next run tries it again.
-4. **Read and judge.** `queue`, then kind `jobs` with a `--limit` that covers everything waiting. Don't stop to ask about cost.
-5. **Sort the places the postings gave.** Kind `places` again: postings with a vague location now have the place their text names. Usually a few.
-6. **Update the list.** `publish`. If it says `Held`, too many jobs would vanish at once: find out why with `report` and tell him. Don't use `--force` on your own.
+1. **Start both readers at once.**
+   - Scripts: `collect`, in the background, started with `caffeinate -i`. It marks jobs new, still open or closed; a job closes only after two
+     full reads without it. Most boards take about 20 minutes together; a few slow systems go on longer in their own lanes. Nothing
+     waits for them. Run nothing else that calls job boards meanwhile (`describe` refuses to start until `collect` ends).
+   - Handshake: `handshake`, in the background too, a few seconds after `collect` (which must have started), also with `caffeinate -i`. **Nothing waits for it**, `describe` included.
+   - Browser: then, `sites-to-open`. Open the pane with `preview_start` on `https://example.com` and leave
+     that tab open. Then call the Workflow tool with `scriptPath: <repo>/.claude/workflows/read-sites.js` and `approval`, `repo` and `lists` (the
+     files it printed). It keeps 8 agents going, which is all the tabs the browser has.
+2. **Sort and judge while they read.** Every 10 minutes or so until the boards and the browser are done (and every half hour while only Handshake is left), and once more after: `save-sites`, then a round of `places`
+   (`--limit 500000`), a round of `titles` (`--limit 500000`) and a round of `jobs` (a limit that covers everything waiting). Places first: a title is
+   sorted only when the place could suit him. Agents sort every title; keywords turn none down. Don't stop to ask about cost.
+   `save-sites` prints any file it couldn't use: have an agent redo that site.
+3. **When `collect` ends:** `sites-to-open --failed` lists the boards a script just couldn't read. Give them to `read-sites.js` once the first call is done
+   (two at once would run out of tabs). Start `describe` in the background: it opens every listed job's page to see that it is still open, and
+   fetches new descriptions. Another round of `jobs` follows it.
+4. **Give him the list** with `publish` as soon as the quick boards, the browser sites and their jobs are through, or after an hour, whichever is first. Tell him
+   in a line what is still being read. If it says `Held`, too many jobs would vanish at once: find out why with `report` and tell him. Don't
+   use `--force` on your own.
+5. **Finish the rest.** When the browser agents are done, `save-sites --unfinished`. `to-open` lists postings only a browser can open: one Sonnet agent per
+   file (at most 3 at a time) with `jobsearch/prompts/pages.md`, then `pages <their logs>`. At most one agent per site, about one page a minute, and stop
+   that site at its first refusal or CAPTCHA; the next run tries it again. `leads` lists newgrad-jobs.com jobs that passed the title and place
+   checks: one Sonnet agent per file (at most 3 at a time) with `jobsearch/prompts/leads.md`, then `found <their files>` and `describe`. Then a last round of `places`, `titles` and `jobs`.
+6. **Update the list again.** `publish`. If Handshake is still going, tell him it is, and when it ends do one more `describe` (it skips Handshake's pages while `handshake`
+   runs), a round of `places`, `titles` and `jobs`, and `publish`.
 7. **Check.** `summary`, then `health`. A command that failed is fixed or reported, never left out of the reply.
 
 If a run is interrupted, start again at the step that didn't finish. Every step picks up what is left, and nothing is read twice.
+For the browser sites, that is `sites-to-open` again, without a new `collect`.
 
 ## Reply
 

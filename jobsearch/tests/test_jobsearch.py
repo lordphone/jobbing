@@ -8,7 +8,7 @@ import time
 import unittest
 from unittest import mock
 
-from jobsearch import collect as C, db, decide as D, listing as L, measure as M, places as P, reading as R, sources, titles
+from jobsearch import collect as C, db, decide as D, listing as L, lists, measure as M, places as P, reading as R, sources, titles
 from jobsearch.sources import Board
 
 PREFS = {**D.DEFAULTS, 'show_areas': ['New York', 'Remote']}
@@ -239,17 +239,55 @@ class Failures(Case):
             text = M.summary(self.s)
         self.assertRegex(text, r'BLOCKED US[^\n]*: 1\n  Tesla: in the browser: Access Denied page: https://www.tesla.com')
         self.assertIn('DOWN OR NOT READ, for him to check himself: 0', text)
+        with self.s.run('seen'):  # blocked after the first page: some jobs are saved, and he still hears about it
+            C.seen(self.s, boards, 'browser:tesla', [posting(5)], False, '; blocked: Access Denied from page 2')
+        with mock.patch.object(M.sources, 'boards', lambda: boards), mock.patch.object(M.sources, 'pages', dict):
+            self.assertRegex(M.summary(self.s), r'BLOCKED US[^\n]*: 1\n  Tesla: read 1 in the browser; blocked: Access Denied from page 2')
 
     def test_any_board_a_script_cannot_read_goes_to_the_browser(self):
         boards = [Board('browser:cursor', 'Cursor', 1), Board('gem:groq', 'Groq', 4), Board('gem:fine', 'Fine', 1), Board('wd:none', 'NoPage', 2)]
         self.collect(boards, lambda s: ('full', [posting(1)], '') if s == 'gem:fine' else ('blocked', [], 'refused'))
         with mock.patch.object(C.paths, 'VAR', self.dir), self.s.run('sites-to-open'):
-            made = C.sites_to_open(self.s, boards, {'Cursor': 'https://cursor.com/careers'})
+            made = C.sites_to_open(self.s, boards, {'Cursor': 'https://cursor.com/careers'}) + C.sites_to_open(self.s, boards, {}, failed=True)
         got = [x for p in made for x in json.load(open(p))]
         self.assertEqual({x['spec']: x['page'] for x in got}, {'browser:cursor': 'https://cursor.com/careers', 'gem:groq': 'https://jobs.gem.com/groq'})
         with self.s.run('seen'):  # a browser read of a script's board saves jobs but closes none
             C.seen(self.s, boards, 'gem:groq', [{'title': 'Software Engineer', 'loc': 'New York', 'url': 'https://jobs.gem.com/groq/1'}], True)
         self.assertEqual(self.s.one("SELECT last_outcome FROM boards WHERE spec = 'gem:groq'")[0], 'partial')
+
+    def test_finished_sites_are_saved_once(self):
+        boards = [Board(f'browser:{n}', n, 3) for n in ('ross', 'miax', 'slow', 'down', 'odd')]
+        pages = {b.company: f'https://{b.company}.com/careers' for b in boards}
+        self.collect([BOARD], lambda _: ('full', [posting(1)], ''))
+        job = lambda n, **k: {'title': f'Engineer {n}', 'loc': 'Austin, TX', 'url': f'https://ross.com/jobs/{n}', **k}
+        done = {'done': True, 'every_page': True, 'total': None, 'problem': None, 'why': '', 'page': None}
+        with mock.patch.object(sources, 'pages', lambda: pages):
+            with self.s.run('sites-to-open'):
+                lists = C.sites_to_open(self.s, boards, pages)
+            todo = {x['company']: x['save_to'] for p in lists for x in json.load(open(p))}
+            self.assertEqual(set(todo), set(pages))
+            for name, got in {'ross': {**done, 'total': 2, 'jobs': [job(1), job(2)], 'page': 'https://jobs.ross.com/all'},
+                              'miax': {**done, 'jobs': [job(1, url=''), job(2, url=''), job(2, url='')]},  # none has a link of its own
+                              'slow': {**done, 'done': False, 'jobs': [job(7)]}, 'down': {**done, 'problem': 'failed', 'why': 'iCIMS is down', 'jobs': []}, 'odd': []}.items():
+                json.dump(got, open(todo[name], 'w'))
+            with self.s.run('save-sites'):
+                self.assertEqual([x.split(':')[0] for x in C.save_sites(self.s, boards)], [todo['odd']])
+            state = {r['company']: (r['last_outcome'], r['last_note']) for r in self.s.all('SELECT * FROM boards')}
+            self.assertEqual([state[n][0] for n in ('ross', 'miax', 'slow', 'down')], ['full', 'full', None, 'failed'])
+            self.assertIn('iCIMS is down', state['down'][1])
+            self.assertEqual(sources.page_of(boards[0], pages), 'https://jobs.ross.com/all', 'a page an agent corrected is used from then on')
+            links = [r['url'] for r in self.s.all("SELECT url FROM jobs WHERE company = 'miax' ORDER BY url")]
+            self.assertEqual(links, [f'https://miax.com/careers#job-engineer-{n}-austin-tx' for n in ('1', '2')] + ['https://miax.com/careers#job-engineer-2-austin-tx-2'])
+            with self.s.run('sites-to-open'):  # an interrupted run opens only what is left
+                self.assertEqual({x['company'] for p in C.sites_to_open(self.s, boards, pages) for x in json.load(open(p))}, {'slow', 'odd'})
+            with self.s.run('save-sites'):
+                C.save_sites(self.s, boards, unfinished=True)
+            self.assertEqual(self.s.one("SELECT last_outcome FROM boards WHERE company = 'slow'")[0], 'partial')
+
+    def test_links_that_differ_after_the_question_mark_are_different_jobs(self):
+        got = C.with_links([{'title': 'Engineer', 'loc': '', 'url': f'https://a.com/job.aspx?ID={n}'} for n in (1, 2, 2)], 'https://a.com')
+        self.assertEqual([j['url'] for j in got], ['https://a.com/job.aspx?ID=1#job-id-1', 'https://a.com/job.aspx?ID=2#job-id-2'])
+        self.assertEqual(len({sources.key(j['url']) for j in got}), 2)
 
     def test_ashby_posting_with_the_api_off_is_not_closed(self):
         page = 'window.__appData = {"posting": {"descriptionHtml": "<p>' + TEXT * 3 + '</p>", "locationName": "Austin, TX"}};'
@@ -399,8 +437,51 @@ class Runs(Case):
     def test_two_runs_cannot_overlap(self):
         other = db.Store(self.s.path)
         self.addCleanup(other.close)
-        with self.s.run('a'), self.assertRaises(db.Busy), other.run('b'):
+        with self.s.run('collect'), self.assertRaises(db.Busy), other.run('describe'):
             pass
+        with mock.patch.object(db, 'WAIT', 0), self.s.run('import'), self.assertRaises(db.Busy), other.run('export'):
+            pass
+
+    def test_handshake_runs_beside_everything_but_itself(self):
+        other = db.Store(self.s.path)
+        self.addCleanup(other.close)
+        self.assertFalse(other.busy('handshake'))
+        with self.s.run('handshake'):
+            self.assertTrue(other.busy('handshake'))
+            for command in ('collect', 'describe', 'import'):
+                with other.run(command):
+                    pass
+            with self.assertRaises(db.Busy), other.run('handshake'):
+                pass
+        self.assertFalse(other.busy('handshake'))
+        self.assertEqual({r['outcome'] for r in self.s.all('SELECT outcome FROM runs')}, {'ok'})
+
+    def test_handshake_keeps_what_it_saved_when_it_stops(self):
+        board = Board('handshake:', 'Handshake', 5)
+        job = lambda n: {'title': 'Software Engineer', 'loc': 'Austin, TX', 'date': lists.since(), 'text': 'x' * 90, 'label': '', 'company': f'Tiny {n}',
+                         'url': f'https://app.joinhandshake.com/public/jobs/{n}'}
+
+        def parts(spec, known):
+            self.known = sorted(known)
+            yield [job(12000001)], 'opened 1 of 2'
+            raise self.end
+        self.end = KeyboardInterrupt()
+        with self.assertRaises(KeyboardInterrupt), self.s.run('handshake'):
+            C.handshake(self.s, [board], parts, log=lambda *_: None)
+        self.end = lists.Blocked('HTTP 403')
+        with self.s.run('handshake'):
+            C.handshake(self.s, [board], parts, log=lambda *_: None)
+        self.assertEqual(len(self.known), 1)  # the second run knows what the stopped one saved
+        self.assertEqual(self.s.one("SELECT last_outcome FROM boards WHERE spec = 'handshake:'")[0], 'blocked')
+
+    def test_work_is_handed_out_while_boards_are_read(self):
+        other = db.Store(self.s.path)
+        self.addCleanup(other.close)
+        with self.s.run('collect'):
+            with other.run('import'):
+                other.count('x')
+            self.assertEqual(self.s.one("SELECT outcome FROM runs WHERE command = 'collect'")[0], 'running')
+        self.assertEqual([r['outcome'] for r in self.s.all('SELECT outcome FROM runs')], ['ok', 'ok'])
 
     def test_crash_inside_a_board_saves_none_of_it(self):
         with self.assertRaises(KeyError), self.s.run('collect'):
@@ -750,6 +831,38 @@ class Measures(Case):
         self.assertGreater(max(s.kept['a']), 100)
 
 
+class Eightfold(unittest.TestCase):
+    """12 new US jobs, 1 abroad, 2 saved: one still there, one gone."""
+    def read(self, listed, known, live=(), pages=()):
+        E, asked = sources.eightfold, []
+        job = lambda n: {'title': f'Engineer {n}', 'loc': 'Austin, TX', 'date': '', 'url': f'https://x.eightfold.ai/careers/job/{n}'}
+
+        def one(host, domain, n):
+            asked.append(n)
+            return job(n) if n in live else None
+        page = lambda off: ([job(n) for n in pages[off:off + 10]], len(pages))
+        with mock.patch.object(E, 'sitemap', lambda *_: listed), mock.patch.object(E, 'one', one), mock.patch.object(E, 'lists', lambda *_: [page]):
+            outcome, jobs, _ = E.read('eightfold:x.eightfold.ai/x.com', {n: (job(n), f) for n, f in known.items()})
+        return outcome, {E.number(j['url']) for j in jobs}, asked
+
+    def test_only_new_jobs_are_looked_up(self):
+        n = [str(1000000 + i) for i in range(100)]
+        listed = {**{x: '-engineer-austin-texas-united-states' for x in n}, '2000000': '-engineer-pune-india'}
+        known = {**dict.fromkeys(n[:98], False), '3000000': True, '3000001': True, n[0]: True, **dict.fromkeys(n[1:5], True)}
+        outcome, got, asked = self.read(listed, known, live={n[99], '3000001'}, pages=[n[98]] + n[:98])
+        self.assertEqual((outcome, asked), ('full', [n[99], '3000000', '3000001']))
+        self.assertEqual(got, set(n) | {'3000001'})  # not the one abroad, nor the one that is gone
+
+    def test_a_board_never_read_is_read_to_its_end(self):
+        n = [str(1000000 + i) for i in range(95)]
+        outcome, got, asked = self.read({x: '-united-states' for x in n}, dict.fromkeys(n[:50], False), pages=n)
+        self.assertEqual((outcome, len(got), asked), ('full', 95, []))
+
+    def test_an_empty_file_means_reading_the_pages(self):
+        with mock.patch.object(sources.eightfold.boardread, 'read', lambda _: mock.Mock(full=True, jobs=[], note='pages')):
+            self.assertEqual(self.read({}, {'1000000': True})[0], 'full')
+
+
 class Queue(unittest.TestCase):
     def test_deadline_stops_new_work(self):
         got = list(C.fan_out([1, 2], lambda _: 'gh', lambda _: ('full',), C.Breaker(), time.monotonic() - 1))
@@ -816,7 +929,7 @@ class Judging(Case):
 
     def test_no_title_is_turned_down_by_keywords(self):
         self.judge_by('fit')
-        self.read('full', [posting(1, 'Release Engineer, Internal Tooling', text=TEXT), posting(2, 'Registered Nurse'), posting(3, 'Cashier', loc='Pune, India')])
+        self.read('full', [{**posting(1, 'Release Engineer, Internal Tooling', text=TEXT), 'date': db.now()[:10]}, posting(2, 'Registered Nurse'), posting(3, 'Cashier', loc='Pune, India')])
         self.assertIsNone(self.job(1))
         P.save(self.s, 'Pune, India', {'where': 'out', 'areas': []}, 'x', db.now())
         self.assertEqual(set(R.waiting_titles(self.s, FIT)), {'release engineer, internal tooling', 'registered nurse'})
@@ -948,6 +1061,181 @@ class TwoTexts(Case):
         self.save(self.PAGE + ' Related Jobs Software Engineer, 2+ years of experience required.', 'page')
         self.save(self.PAGE + ' Related Jobs Data Engineer, 5+ years of experience required.', 'page')
         self.assertEqual(self.events('job.edited'), [])
+
+
+class PublicLists(Case):
+    LIST = Board('builtin:', 'Built In', 5)
+
+    def setUp(self):
+        super().setUp()
+        for name, value in (('load_companies', [{'id': 1, 'name': 'Acme', 'tier': 1, 'keys': ['acme']}]),):
+            p = mock.patch(f'common.{name}', lambda v=value: v)
+            p.start()
+            self.addCleanup(p.stop)
+
+    def item(self, n, company='Acme Inc.', title='Software Engineer', **k):
+        return {**posting(n, title), 'url': f'https://builtin.com/job/x/{90000 + n}', 'company': company, **k}
+
+    def rows(self, where="spec = 'builtin:'"):
+        return self.s.all(f'SELECT * FROM jobs WHERE {where} ORDER BY key')
+
+    def test_job_is_saved_under_its_own_company_and_tier(self):
+        self.read('partial', [self.item(1), self.item(2, 'Tiny Startup')], board=self.LIST)
+        self.assertEqual([(r['company'], r['tier']) for r in self.rows()], [('Acme', 1), ('Tiny Startup', 5)])
+
+    def test_own_board_wins_over_the_list(self):
+        self.read('full', [posting(1)])
+        self.read('partial', [self.item(1), self.item(2, title='Data Engineer')], board=self.LIST)
+        self.assertEqual(self.rows(), [])  # the first is on its board; the second would be, if it were open
+        self.assertEqual(self.job(1)['spec'], 'gh:acme')
+
+    def test_employer_link_is_kept_even_when_its_board_was_read(self):
+        self.read('full', [posting(1)])
+        self.read('partial', [{**posting(7, 'Data Engineer'), 'company': 'Acme'}, {**posting(1), 'company': 'Acme'}], board=Board('github:', 'GitHub', 5))
+        self.assertEqual([r['key'] for r in self.rows("spec = 'github:'")], [key(7)])
+        self.assertEqual(self.job(1)['spec'], 'gh:acme')
+
+    def test_list_copy_closes_once_the_board_has_the_job(self):
+        self.read('partial', [self.item(1)], board=self.LIST)
+        self.read('full', [posting(1)])
+        with self.s.run('collect'):
+            C.close_doubles(self.s)
+        self.assertTrue(self.rows()[0]['closed'])
+        self.assertIsNone(self.job(1)['closed'])
+
+    def test_missing_from_a_list_closes_nothing_and_a_closed_job_stays_closed(self):
+        for _ in range(4):
+            self.read('partial', [self.item(1, 'Tiny')], 24, self.LIST)
+        self.read('partial', [], 24, self.LIST)
+        self.assertIsNone(self.rows()[0]['closed'])
+        with self.s.run('describe'):
+            C.close(self.s, self.rows()[0]['key'], 'its page says so')
+        self.read('partial', [self.item(1, 'Tiny')], board=self.LIST)
+        self.assertTrue(self.rows()[0]['closed'])
+
+    def test_same_job_on_two_lists_is_saved_once(self):
+        self.read('partial', [self.item(1, 'Tiny, Inc.')], board=self.LIST)
+        self.read('partial', [{**self.item(1, 'Tiny'), 'url': 'https://app.joinhandshake.com/public/jobs/12000001'},
+                              {**self.item(1, 'Tiny', loc='Austin, TX'), 'url': 'https://app.joinhandshake.com/public/jobs/12000002'}], board=Board('handshake:', 'Handshake', 5))
+        self.assertEqual([r['loc'] for r in self.rows("spec = 'handshake:'")], ['Austin, TX'])
+
+    def test_lead_becomes_the_employers_posting(self):
+        lead = 'https://jobright.ai/jobs/info/6b1ac2e049662caa721ad3f'
+        self.read('partial', [{**self.item(n, f'Tiny {n}'), 'url': lead + str(n)} for n in (1, 2, 3)], board=Board('jobright:', 'newgrad-jobs.com', 5))
+        with self.s.run('leads'):
+            made = C.leads(self.s)
+        with open(made[0]) as f:
+            ids = [x['id'] for x in json.load(f)]
+        self.assertEqual(len(ids), 3)
+        with self.s.run('to-open'):
+            self.assertEqual(C.to_open(self.s), [])  # we may not read the lead's own page
+        with self.s.run('found'):
+            C.found(self.s, {ids[0]: 'https://jobs.lever.co/tiny/0a0a0a0a-0a0a-0a0a-0a0a-0a0a0a0a0a0a', ids[1]: '', ids[2]: 'https://www.linkedin.com/jobs/view/1'})
+        still = self.rows('closed IS NULL')
+        self.assertEqual({r['key'] for r in still}, {'0a0a0a0a-0a0a-0a0a-0a0a-0a0a0a0a0a0a', ids[2]})
+
+    def test_lists_never_go_to_browser_agents(self):
+        self.read('blocked', [], board=self.LIST)
+        with self.s.run('sites-to-open'):
+            self.assertEqual(C.sites_to_open(self.s, [self.LIST], {}, failed=True), [])
+
+
+class ListPages(Case):
+    def test_one_failing_site_does_not_stop_the_github_lists(self):
+        rows = [{'url': f'https://bad.example/{n}', 'spec': 'github:', 'title': 'x'} for n in range(40)] + [{'url': 'https://good.example/1', 'spec': 'github:', 'title': 'x'}]
+        with self.s.run('describe'), mock.patch.dict(sources.WORKERS, {'github': 1}):
+            got = list(C.read_pages(self.s, rows, lambda url, *a: ('failed' if 'bad' in url else 'ok', '', {}), time.monotonic() + 60, 'descriptions', 'pages', print))
+        self.assertEqual(sum(g is None for _, g in got), 40 - C.POSTING_FAILS)
+        self.assertEqual([g[0] for r, g in got if 'good' in r['url']], ['ok'])
+
+
+class ReadingLists(unittest.TestCase):
+    def test_built_in_dates(self):
+        import datetime as dt
+        day = dt.date(2026, 12, 30)
+        for words, want in (('6 Days Ago', '2026-12-24'), ('An Hour Ago', '2026-12-30'), ('15 Minutes Ago', '2026-12-30'), ('Yesterday', '2026-12-29'),
+                            ('One Month Ago', 'on or before 2026-11-30'), ('Reposted 8 Days Ago', 'on or before 2026-12-22'), ('Reposted 4 Months Ago', 'on or before 2026-09-01')):
+            self.assertEqual(lists.when(words, day), want, words)
+
+    def handshake(self, open_now, known, broken=None, old=(), size=200):
+        asked = []
+
+        def get(_, url):
+            if url.endswith('.xml'):
+                return '<loc>https://x/1/</loc>'
+            if url == 'https://x/1/':
+                return ''.join(f'<loc>https://app.joinhandshake.com/public/jobs/{n}</loc>' for n in open_now)
+            n = int(url.split('/')[-1])
+            asked.append(n)
+            if n == broken:
+                raise lists.Blocked('HTTP 403')
+            if broken == 'down' and 104 in asked[:-1]:
+                raise lists.Failed('timed out')
+            return '<script type="application/ld+json">' + json.dumps({'@type': 'JobPosting', 'title': 'Software Engineer', 'description': 'x' * 90, 'datePosted': '2020-01-01' if n in old else lists.since(),
+                                                                      'hiringOrganization': {'name': 'Tiny'}}) + '</script>'
+        with mock.patch.object(lists, 'get', get):
+            got = list(lists.handshake({n: ({'url': f'https://app.joinhandshake.com/public/jobs/{n}', 'title': 'Old', 'company': 'Tiny'}, True) for n in known}, size))
+        self.parts = [[lists.number(j['url']) for j in jobs] for jobs, _ in got]
+        return sorted(set(asked)), sorted(n for p in self.parts for n in p), got[-1][1]
+
+    def test_handshake_opens_only_new_postings(self):
+        self.assertEqual(self.handshake([100, 200, 300], [50, 200])[:2], ([300], [200, 300]))  # 50 is gone, 100 was turned away before
+
+    def test_handshake_goes_back_one_week_and_no_further(self):
+        numbers = list(range(1000, 2000))
+        asked, got, _ = self.handshake(numbers, [], old=range(1000, 1700))
+        self.assertEqual(got, list(range(1700, 2000)))
+        self.assertLess(len([n for n in asked if n < 1700]), 12)
+        self.assertEqual(self.handshake(numbers, [1200], old=range(1000, 1700))[1], [1200, *range(1700, 2000)])  # after a long gap too
+
+    def test_handshake_hands_over_as_it_goes(self):
+        self.handshake(list(range(100, 105)), [], size=2)
+        self.assertEqual(self.parts, [[100, 101], [102, 103], [104]])
+
+    def test_one_bad_page_does_not_stop_the_search_for_the_week(self):
+        def page(n):
+            if n == 5:
+                raise lists.Failed('timed out')
+            return {'datePosted': lists.since() if n >= 7 else '2020-01-01'}
+        with mock.patch.object(lists, 'on_page', page):
+            self.assertEqual(lists.week_start(list(range(10))), 7)
+
+    def test_handshake_stops_when_nothing_loads(self):
+        asked, got, note = self.handshake(list(range(100, 200)), [50], broken='down')
+        self.assertEqual((got, 119 in asked, 120 in asked), ([100, 101, 102, 103, 104], True, False))
+        self.assertIn('; stopped: timed out', note)
+
+    def test_only_the_last_week_is_taken(self):
+        jobs = [{'title': 'x', 'company': 'c', 'url': d or 'none', 'date': d} for d in (lists.since(), 'on or before ' + lists.since(), '2020-01-01', 'on or before 2020-01-01', '')]
+        with mock.patch.object(lists, 'builtin', lambda known: (jobs, 'read 5')):
+            _, got, note = lists.read('builtin:', {})
+        self.assertEqual([j['date'] for j in got], [lists.since(), 'on or before ' + lists.since()])
+        self.assertIn('3 left out as older than 7 days, 1 of them without a date', note)
+
+    def test_handshake_keeps_what_it_read_before_a_block(self):
+        asked, got, note = self.handshake(list(range(100, 110)), [50], broken=109)
+        self.assertEqual((asked[-1], got), (109, list(range(100, 109))))
+        self.assertIn('; blocked: ', note)
+
+    def test_jobs_told_apart_only_after_the_question_mark(self):
+        for a, b in (('https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=267cfc8f-e6d3-499b-8a38-c6abe8ee3d82&jobId=9206_1', 'https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=267cfc8f-e6d3-499b-8a38-c6abe8ee3d82&jobId=9207_1'),
+                     ('https://recruiting2.ultipro.com/goo/JobBoard/75022464-9dbd-43d2-af44-2840603d5823/OpportunityDetail?opportunityId=88b9', 'https://recruiting2.ultipro.com/goo/JobBoard/75022464-9dbd-43d2-af44-2840603d5823/OpportunityDetail?opportunityId=0ed8'),
+                     ('https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25&siteid=5&PageType=JobDetails&jobid=305', 'https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25&siteid=5&PageType=JobDetails&jobid=306'),
+                     ('https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a&id=8b', 'https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a&id=8c')):
+            self.assertNotEqual(sources.key(a), sources.key(b))
+        self.assertEqual(sources.key('https://boards.greenhouse.io/embed/job_app?for=x&token=7918610'), sources.key('https://boards.greenhouse.io/x/jobs/7918610'))
+
+    def test_built_in_end_date_is_not_a_deadline(self):
+        page = '<script type="application/ld&#x2B;json">' + json.dumps({'@graph': [{'@type': 'JobPosting', 'title': 'x', 'description': 'y', 'validThrough': '2020-01-01'}]}) + '</script>'
+        with mock.patch.object(lists, 'get', lambda *a: page):
+            self.assertEqual(lists.posting('https://builtin.com/job/x/1')[0], 'y')
+            self.assertEqual(lists.posting('https://app.joinhandshake.com/public/jobs/1')[0], 'closed')
+
+    def test_link_loses_only_its_tracking(self):
+        self.assertEqual(lists.clean_link('https://apply.workable.com/acme/j/EE42775BE3/apply?utm_source=x'), 'https://apply.workable.com/acme/j/EE42775BE3')
+        self.assertEqual(lists.clean_link('https://www.amazon.jobs/jobs/1063/apply'), 'https://www.amazon.jobs/jobs/1063/apply')
+        self.assertEqual(lists.clean_link('https://a.com/j?gh_jid=5&utm_source=Simplify&ref=x'), 'https://a.com/j?gh_jid=5')
+        self.assertEqual(lists.clean_link('https://a.com/j?ref=x'), 'https://a.com/j')
 
 
 if __name__ == '__main__':

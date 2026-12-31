@@ -137,6 +137,8 @@ def row(r, new, f, why=False):
     notes = ['internship'] * bool(f.get('internship'))
     if f.get('sponsorship', 'no' if r['no_sponsor'] else '') == 'no':
         notes.append('no sponsorship')
+    if sources.lists.is_list(r['spec']):
+        notes.append(f'via {sources.lists.name(r["spec"])}')
     if r['last_seen'] < later(-24 * STALE_DAYS):
         notes.append(f'last seen {day(r["last_seen"][:10])}')
     return (f'| {day(r["posted"])} | {day(r["first_seen"][:10])}{" **new**" if new else ""} | {cell(r["company"])} | '

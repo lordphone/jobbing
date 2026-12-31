@@ -11,6 +11,7 @@ import threading
 import time
 
 from . import paths, places, sources, titles
+import common
 from .decide import LISTED
 from .db import later, now, pack, unpack
 
@@ -259,6 +260,7 @@ def dropped_lately(store, prefs):
 def reconsider(store, prefs):
     """Take back dropped postings that today's title filter or an agent's answer about the place lets through."""
     samples = Samples()
+    store.places = None  # agents may have sorted places while the boards were being read
     with store.tx():
         for r in dropped_lately(store, prefs):
             if not places.in_range(store, r['loc']):
@@ -268,6 +270,64 @@ def reconsider(store, prefs):
             store.do('UPDATE jobs SET first_seen = ?, last_seen = ? WHERE key = ?', r['first_seen'], r['last_seen'], r['key'])
             store.do('DELETE FROM dropped WHERE key = ?', r['key'])
             store.count('dropped postings taken back')
+
+
+OWN_DAYS = 7  # a company's own board, read in full this recently, settles what it has open
+
+
+def own_boards_jobs(store, companies):
+    """What the companies' own boards have shown: {(company, title)}, open or not, and the companies whose board was read in full lately."""
+    marks, names = ','.join('?' * len(companies)), list(companies)
+    here = ' AND '.join(f"spec NOT LIKE '{k}:%'" for k in sources.lists.SITES)
+    have = {(r['company'], common.norm_title(r['title'])) for t in ('jobs', 'dropped')
+            for r in store.all(f'SELECT DISTINCT company, title FROM {t} WHERE company IN ({marks}) AND {here}', *names)}
+    read = {r['company'] for r in store.all(f'SELECT company FROM boards WHERE company IN ({marks}) AND last_full > ? AND {here}', *names, later(-24 * OWN_DAYS))}
+    return have, read
+
+
+def from_list(store, board, jobs):
+    """The jobs of a public list that no company's own board covers, as (board under the job's own company, job)."""
+    index, by_id = common.build_index(common.load_companies()), {c['id']: c for c in common.load_companies()}
+    named = []
+    for j in jobs:
+        c = by_id.get(common.match(index, j['company']))
+        named.append((c['name'] if c else j['company'], c['tier'] if c else board.tier, j))
+    have, read = own_boards_jobs(store, {c for c, _, _ in named})
+    others = {(common.norm(r['company']), common.norm_title(r['title']), city(r['loc'])) for k in sources.lists.SITES if f'{k}:' != board.spec
+              for r in store.all('SELECT company, title, loc FROM jobs WHERE closed IS NULL AND spec = ?', f'{k}:')}
+    out = {}
+    for company, tier, j in named:
+        key, title = sources.key(j['url']), common.norm_title(j['title'])
+        row = store.one('SELECT spec, closed FROM jobs WHERE key = ?', key) or store.one('SELECT spec, NULL closed FROM dropped WHERE key = ?', key)
+        if row and not sources.lists.is_list(row['spec']) or (company, title) in have:
+            why = "on the company's own board"
+        elif row and row['closed']:  # lists lag behind: the posting's own page said it is closed
+            why = 'closed'
+        elif board.spec != 'github:' and company in read:  # no link to the employer's posting, and the employer doesn't list it
+            why = "not on the company's own board"
+        elif not row and (common.norm(company), title, city(j['loc'])) in others:
+            why = 'on another list'
+        else:
+            out[key] = sources.Board(board.spec, company, tier), j
+            continue
+        store.count(f'{board.company}: left out, {why}')
+    store.count(f'{board.company}: kept', len(out))
+    return list(out.values())
+
+
+def city(loc):
+    return re.split(r'[;,]', loc or '')[0].strip().lower()
+
+
+def close_doubles(store):
+    """A company's own board may show a job only after a list did: keep the board's."""
+    for k in sources.lists.SITES:
+        rows = store.all('SELECT key, company, title FROM jobs WHERE closed IS NULL AND spec = ?', f'{k}:')
+        have, _ = own_boards_jobs(store, {r['company'] for r in rows})
+        with store.tx():
+            for r in rows:
+                if (r['company'], common.norm_title(r['title'])) in have:
+                    close(store, r['key'], "the company's own board has it")
 
 
 def judge_read(prev, outcome, n):
@@ -286,7 +346,10 @@ def save_read(store, board, outcome, jobs, note, secs, samples):
         prev = store.one('SELECT * FROM boards WHERE spec = ?', board.spec)
         outcome = judge_read(prev, outcome, len(jobs))
         t = now()
-        seen = {save_job(store, board, j, samples) for j in jobs if j.get('url') and j.get('title')}
+        rows = [(board, j) for j in jobs if j.get('url') and j.get('title')]
+        if sources.lists.is_list(board.spec):
+            rows = from_list(store, board, [j for _, j in rows])
+        seen = {save_job(store, b, j, samples) for b, j in rows}
         if outcome == 'full':
             if not prev['miss_at'] or prev['miss_at'] <= later(-MISS_GAP_HOURS):
                 store.do('UPDATE boards SET miss_at = ? WHERE spec = ?', t, board.spec)
@@ -311,16 +374,27 @@ def save_read(store, board, outcome, jobs, note, secs, samples):
         return outcome
 
 
+def saved_jobs(store, spec):
+    """{job number: (the job as its list gave it, True when we follow it)} for every job of a board that is saved, wanted or not."""
+    rows = store.all("SELECT company, title, COALESCE(list_loc, '') loc, url, posted, label, 1 follow FROM jobs WHERE spec = ? AND closed IS NULL", spec)
+    rows += store.all('SELECT company, title, loc, url, posted, label, 0 follow FROM dropped WHERE spec = ?', spec)
+    out = {}
+    for r in rows:
+        out.setdefault(sources.eightfold.number(r['url']), ({'company': r['company'], 'title': r['title'], 'loc': r['loc'], 'url': r['url'], 'date': r['posted'], 'label': r['label']}, bool(r['follow'])))
+    return out
+
+
 def collect(store, boards, read=sources.read_board, only=None, seconds=None, pause=45, log=print):
     """Read every board, then give the ones that failed for a passing reason a second, slower try."""
     sync_boards(store, boards)
     rows = {r['spec']: r for r in store.all('SELECT * FROM boards WHERE active = 1')}
-    boards = [b for b in boards if sources.kind(b.spec) != 'browser']
+    boards = [b for b in boards if sources.kind(b.spec) != 'browser' and b.spec != sources.lists.HANDSHAKE]  # those have their own commands
     todo = [b for b in boards if not only or only & {b.company, *b.names}]
     todo = sorted(todo,
                   # slow boards first, but quick ones first where one at a time is read, so a huge board can't use up the time
                   key=lambda b: (rows[b.spec]['secs'] or 5) * (1 if sources.WORKERS.get(sources.kind(b.spec)) == 1 else -1))
     breaker, samples, deadline = Breaker(), Samples(), time.monotonic() + (seconds or float('inf'))
+    sources.KNOWN.update({b.spec: saved_jobs(store, b.spec) for b in todo if sources.kind(b.spec) == 'eightfold'})
 
     def timed(b):
         start = time.monotonic()
@@ -361,11 +435,30 @@ def collect(store, boards, read=sources.read_board, only=None, seconds=None, pau
     for kind in sorted(breaker.open):
         store.event('system.stopped', kind, why=f'refused {breaker.streak[kind]} times in a row')
         store.count('job systems stopped')
+    close_doubles(store)
+    samples.save(store)
+
+
+def handshake(store, boards, parts=sources.lists.parts, log=functools.partial(print, flush=True)):
+    """Read Handshake beside everything else, saving as it goes, so nothing waits for it and a run that stops loses minutes."""
+    sync_boards(store, boards)
+    board = next(b for b in boards if b.spec == sources.lists.HANDSHAKE)
+    samples, start, outcome = Samples(), time.monotonic(), 'partial'
+    took = lambda: round(time.monotonic() - start, 1)
+    try:
+        for jobs, note in parts(board.spec, saved_jobs(store, board.spec)):
+            save_read(store, board, 'partial', jobs, note, took(), samples)
+            log(f'  {note}')
+    except sources.boardread.Failed as e:
+        outcome = sources.classify(e)
+        save_read(store, board, outcome, [], str(e)[:200], took(), samples)
+    store.count(f'boards {outcome}')
+    close_doubles(store)
     samples.save(store)
 
 
 # ---- descriptions that the board's list doesn't include ----
-def seen(store, boards, spec, jobs, full):
+def seen(store, boards, spec, jobs, full, stopped=''):
     """Save what an agent read in the browser: [{title, loc, url, text?, date?}]. The same checks and the same closing rules
     as any other board; `full` only when every page of the list was read."""
     sync_boards(store, boards)
@@ -380,7 +473,7 @@ def seen(store, boards, spec, jobs, full):
     if len({sources.key(j['url']) for j in jobs}) < len(jobs):
         raise ValueError('two jobs have the same link')
     samples = Samples()
-    outcome = save_read(store, board, 'full' if full else 'partial', jobs, f'read {len(jobs)} in the browser', 0, samples)
+    outcome = save_read(store, board, 'full' if full else 'partial', jobs, f'read {len(jobs)} in the browser' + stopped, 0, samples)
     samples.save(store)
     store.count(f'boards {outcome}')
 
@@ -398,34 +491,100 @@ def not_read(store, boards, spec, outcome, why):
 REFUSED = ('blocked', 'throttled', 'missing', 'failed')
 
 
-def sites_to_open(store, boards, pages, size=8):
-    """Write lists of the job boards an agent has to read in the browser, because no script can or the script just failed.
-    One list per agent, each with different sites."""
+def sites_folder():
+    d = os.path.join(paths.VAR, 'browser', 'sites')
+    os.makedirs(os.path.join(d, 'saved'), exist_ok=True)
+    return d
+
+
+def sites_to_open(store, boards, pages, failed=False, size=4):
+    """Write lists of the job boards an agent has to read in the browser this run, longest first: those no script can read, or with
+    `failed` those a script just couldn't. One list per agent, and one agent per site."""
+    if not failed:
+        save_sites(store, boards)  # what an interrupted run left
     sync_boards(store, boards)
     rows = {r['spec']: r for r in store.all('SELECT * FROM boards WHERE active = 1')}
-    due = []
+    start, due = run_start(store), []
     for b in boards:
-        r, page = rows[b.spec], sources.page_of(b, pages)
-        stale = (r['last_ok'] or '') < run_start(store)
-        if stale and page and (sources.kind(b.spec) == 'browser' or r['last_outcome'] in REFUSED):
+        r, page, by_hand = rows[b.spec], sources.page_of(b, pages), sources.kind(b.spec) == 'browser'
+        tried = (r['last_try'] or '') >= start
+        if sources.lists.is_list(b.spec):  # an agent's answer has one company per site
+            continue
+        if page and by_hand != failed and (not tried if by_hand else tried and r['last_outcome'] in REFUSED and not (r['last_note'] or '').startswith('in the browser')):
             due.append((b, page))
-    folder = os.path.join(paths.VAR, 'browser', 'sites')
-    os.makedirs(folder, exist_ok=True)
+    folder, name = sites_folder(), 'failed' if failed else 'list'
     for old in os.listdir(folder):
-        os.remove(os.path.join(folder, old))
-    host = lambda x: re.sub(r'^https?://(?:www\.)?([^/]+).*', r'\1', x[1])
-    due.sort(key=host)  # one agent per site
-    made, group = [], []
-    for i, x in enumerate(due):
-        group.append({'spec': x[0].spec, 'company': x[0].company, 'page': x[1],
-                      'save_to': os.path.join(folder, 'read-' + re.sub(r'\W+', '-', x[0].spec) + '.json')})
-        if i + 1 == len(due) or len(group) >= size and host(due[i + 1]) != host(x):
-            made.append(os.path.join(folder, f'list-{len(made) + 1}.json'))
-            with open(made[-1], 'w') as f:
-                json.dump(group, f, indent=1, ensure_ascii=False)
-            group = []
+        if old.startswith(f'{name}-'):
+            os.remove(os.path.join(folder, old))
+    sites = collections.defaultdict(list)
+    for x in due:
+        sites[re.sub(r'^https?://(?:www\.)?([^/]+).*', r'\1', x[1])].append(x)
+    long = lambda group: -sum(rows[b.spec]['good_count'] or 50 for b, _ in group)
+    made, part = [], []
+    groups = sorted(sites.values(), key=long)
+    for i, group in enumerate(groups):
+        part += group
+        if len(part) < size and i + 1 < len(groups):
+            continue
+        made.append(os.path.join(folder, f'{name}-{len(made) + 1}.json'))
+        with open(made[-1], 'w') as f:
+            json.dump([{'spec': b.spec, 'company': b.company, 'page': page, 'save_to': os.path.join(folder, 'read-' + re.sub(r'\W+', '-', b.spec) + '.json')}
+                       for b, page in part], f, indent=1, ensure_ascii=False)
+        part = []
     store.count('sites to open', len(due))
     return made
+
+
+def with_links(jobs, page):
+    """Give each job without a link of its own one that names it, on the page that shows it."""
+    times, out, used = collections.Counter(j.get('url') for j in jobs), [], collections.Counter()
+    for j in map(dict, jobs):
+        if not j.get('url') or times[j['url']] > 1 and len({x['title'] for x in jobs if x.get('url') == j['url']}) > 1:
+            name = re.sub(r'\W+', '-', f'{j["title"]} {j.get("loc") or ""}'.lower()).strip('-')
+            used[name] += 1
+            j['url'] = (f'{page.partition("#")[0]}#job-{name}' + (f'-{used[name]}' if used[name] > 1 else ''))
+        out.append(j)
+    links = collections.defaultdict(set)
+    for j in out:
+        links[sources.key(j['url'])].add(j['url'])
+    for j in out:  # links that differ only after a "?" or "#" would count as one job
+        if len(links[sources.key(j['url'])]) > 1:
+            j['url'] += '#job-' + re.sub(r'\W+', '-', re.split(r'[?#]', j['url'], maxsplit=1)[-1].lower()).strip('-')
+    return list({sources.key(j['url']): j for j in out if (j.get('title') or '').strip()}.values())
+
+
+def save_sites(store, boards, unfinished=False):
+    """Save every site agents have finished since the last call, each once. unfinished: also what a stopped agent left."""
+    by_spec, pages, folder, bad = {re.sub(r'\W+', '-', b.spec): b for b in boards}, sources.pages(), sites_folder(), []
+    for name in sorted(os.listdir(folder)):
+        path, board = os.path.join(folder, name), by_spec.get(name[5:-5]) if name.startswith('read-') else None
+        if board is None:
+            continue
+        try:
+            with open(path) as f:
+                got = json.load(f)
+            if not isinstance(got, dict) or not isinstance(got.get('jobs'), list):
+                raise ValueError('not {done, jobs, ...}')
+            if not got.get('done') and not unfinished:
+                continue
+            page = got.get('page') if re.match(r'https://\S+$', got.get('page') or '') else ''
+            jobs = with_links(got['jobs'], page or sources.page_of(board, pages))
+            if got.get('problem') and not jobs:
+                not_read(store, boards, board.spec, 'blocked' if got['problem'] == 'blocked' else 'failed', str(got.get('why') or got['problem']))
+            else:
+                every = bool(got.get('done') and got.get('every_page') and not got.get('problem')) and got.get('total') in (None, len(jobs))
+                stopped = f'; {"blocked" if got["problem"] == "blocked" else "stopped"}: {got.get("why")}'[:200] if got.get('problem') else ''
+                seen(store, boards, board.spec, jobs, every, stopped)
+            if page:  # the company list had the wrong page: use this one from now on
+                found = {**sources.found_pages(), board.spec: page}
+                with open(os.path.join(paths.VAR, 'pages.json'), 'w') as f:
+                    json.dump(found, f, indent=1)
+        except (ValueError, AttributeError, TypeError, KeyError) as e:
+            bad.append(f'{path}: {e}')
+            continue
+        os.replace(path, os.path.join(folder, 'saved', name))
+    store.count('sites with an unusable answer', len(bad))
+    return bad
 
 
 def texts(store, found):
@@ -448,7 +607,7 @@ def to_open(store, size=40, limit=None):
     """Write lists of the pages an agent has to open: listed jobs whose page a script just couldn't check, then jobs without a
     description on sites that refuse scripts or that a script tried and couldn't read."""
     areas = functools.partial(places.areas, store)
-    rows = store.all("""SELECT * FROM jobs WHERE closed IS NULL AND title_ok = 1 AND desc_hash IS NULL AND (spec LIKE 'browser:%' OR spec = 'ibm:' OR desc_fails > 0
+    rows = store.all("""SELECT * FROM jobs WHERE closed IS NULL AND title_ok = 1 AND desc_hash IS NULL AND url NOT LIKE 'https://jobright.ai/%' AND (spec LIKE 'browser:%' OR spec = 'ibm:' OR desc_fails > 0
                         OR spec IN (SELECT subject FROM events WHERE kind = 'system.stopped' AND ts > ?))""", later(-24))
     check = [r for r in store.all("""SELECT j.* FROM jobs j JOIN decisions d ON d.job_key = j.key LEFT JOIN boards b ON b.spec = j.spec
         WHERE j.closed IS NULL AND d.verdict IN ('yes', 'stretch') AND j.desc_hash IS NOT NULL AND j.desc_at < ? AND j.spec NOT LIKE 'browser:%'
@@ -469,6 +628,40 @@ def to_open(store, size=40, limit=None):
             json.dump([{'title': r['title'], 'url': r['url']} for r in rows[i:i + size]], f, indent=1, ensure_ascii=False)
     store.count('pages to open', len(rows))
     return made
+
+
+def leads(store, size=15, limit=None):
+    """Write lists of the jobs we know only from newgrad-jobs.com, whose pages we may not read: an agent finds the employer's own posting."""
+    rows = [r for r in store.all("SELECT * FROM jobs WHERE closed IS NULL AND title_ok = 1 AND url LIKE 'https://jobright.ai/%' ORDER BY posted DESC") if places.worth_reading(store, r['loc'])]
+    folder, made = os.path.join(paths.VAR, 'browser', 'leads'), []
+    os.makedirs(folder, exist_ok=True)
+    for old in os.listdir(folder):
+        os.remove(os.path.join(folder, old))
+    rows = rows[:limit]
+    for i in range(0, len(rows), size):
+        made.append(os.path.join(folder, f'{i // size + 1}.json'))
+        with open(made[-1], 'w') as f:
+            json.dump([{'id': r['key'], 'company': r['company'], 'title': r['title'], 'location': r['loc'], 'save_to': made[-1][:-5] + '-found.json'}
+                       for r in rows[i:i + size]], f, indent=1, ensure_ascii=False)
+    store.count('leads to find', len(rows))
+    return made
+
+
+def found(store, answers):
+    """Swap each lead for the employer's posting an agent found: {id: link, or "" when the company doesn't list it}."""
+    samples = Samples()
+    for key, url in answers.items():
+        r = store.one("SELECT * FROM jobs WHERE key = ? AND closed IS NULL AND url LIKE 'https://jobright.ai/%'", key)
+        good = isinstance(url, str) and (url == '' or re.match(r'https://\S+$', url) and not re.search(r'jobright\.ai|linkedin\.com|indeed\.com|glassdoor\.', url))
+        if r is None or not good:
+            store.count('leads refused')
+            store.event('lead.refused', key, why='no such lead' if r is None else f'not the employer\'s link: {str(url)[:200]}')
+            continue
+        with store.tx():
+            if url and not store.one('SELECT 1 FROM jobs WHERE key = ?', sources.key(url)) and not store.one('SELECT 1 FROM dropped WHERE key = ?', sources.key(url)):
+                save_job(store, sources.Board(r['spec'], r['company'], r['tier']), {'title': r['title'], 'loc': r['loc'], 'url': url, 'date': r['posted']}, samples)
+            close(store, key, f'the employer\'s posting: {url}' if url else "not on the company's own site")
+        store.count('leads found' if url else 'leads the company does not list')
 
 
 NAVIGATED = re.compile(r'navigated to (\S+)')
@@ -530,15 +723,18 @@ def pages(store, logs):
 def read_pages(store, todo, read, deadline, what, pages, log):
     """Open each posting's own page. Yields (row, answer), or (row, None) when it wasn't tried. A company or a job system whose
     pages keep failing is left alone for the rest of the run."""
-    systems = Breaker(dict.fromkeys(sources.WORKERS, 2 * POSTING_FAILS), bad=('failed',))  # more than one company can use up alone
+    systems = Breaker({**dict.fromkeys(sources.WORKERS, 2 * POSTING_FAILS), 'github': 0, 'jobright': 0}, bad=('failed',))  # more than one company can use up alone
     boards = Breaker({}, bad=('failed',), default=POSTING_FAILS)  # one company's pages can fail while its job system is fine
 
+    def board(r):  # these lists' links lead to hundreds of sites
+        return sources.old.board_of(r['url']) or re.sub(r'^https?://([^/]+).*', r'\1', r['url']) if r['spec'] in ('github:', 'jobright:') else r['spec']
+
     def one(r):
-        if r['spec'] in sources.PAGES_NEED_BROWSER or not boards.allows(r['spec']):
+        if r['spec'] in sources.PAGES_NEED_BROWSER or not boards.allows(board(r)):
             return None
         got = read(r['url'], r['spec'], r['title'])
         if r['spec']:
-            boards.record(r['spec'], got[0])
+            boards.record(board(r), got[0])
         return got
     store.count(f'{what} wanted', len(todo))
     for n, (r, got) in enumerate(fan_out(todo, lambda r: sources.kind(r['spec']), one, systems, deadline, workers=4), 1):
@@ -570,8 +766,10 @@ def describe(store, read=sources.read_posting, seconds=None, limit=None, log=pri
     # a listed job's page is opened on every run, so a closed one leaves the list; the rest every 6 weeks, to notice edits
     rows = store.all('''SELECT j.*, d.verdict FROM jobs j LEFT JOIN decisions d ON d.job_key = j.key LEFT JOIN boards b ON b.spec = j.spec
         WHERE j.closed IS NULL AND j.title_ok = 1 AND (j.desc_at IS NULL OR j.desc_at < CASE WHEN d.verdict IN ('yes', 'stretch') THEN ? ELSE ? END)
-          AND j.spec NOT LIKE 'browser:%'
+          AND j.spec NOT LIKE 'browser:%' AND j.url NOT LIKE 'https://jobright.ai/%'
           AND COALESCE(b.last_outcome, '') NOT IN ('blocked', 'throttled', 'missing')''', run_start(store), later(-24 * 42))
+    if store.busy('handshake'):  # two programs on its site would go twice as fast as we may; the next describe opens these
+        rows = [r for r in rows if r['spec'] != sources.lists.HANDSHAKE]
     old = later(-24 * 42)
     rows = [r for r in rows if r['spec'] not in sources.PAGES_NEED_BROWSER and (places.worth_reading(store, r['loc']) or not r['desc_at'] or r['desc_at'] < old)]
     rows.sort(key=lambda r: (r['verdict'] not in LISTED or not areas(r['loc']), r['desc_at'] is not None, not areas(r['loc']), r['key']))
@@ -584,6 +782,8 @@ def describe(store, read=sources.read_posting, seconds=None, limit=None, log=pri
         store.count(f'descriptions {outcome}')
         with store.tx():
             if outcome == 'ok':
+                if sources.lists.is_list(r['spec']):  # a list shows only its newest jobs, so the page is what says it is still open
+                    store.do('UPDATE jobs SET last_seen = ? WHERE key = ?', now(), r['key'])
                 if r['desc_fails']:
                     store.count('descriptions recovered')
                 loc = better_place(r['loc'], extra.get('loc'))

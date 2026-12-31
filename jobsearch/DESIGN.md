@@ -19,13 +19,18 @@ It is built beside the old search (`.agents/skills/new-grad-timeline`, `full-sea
 | Step | Command | Who | Uses Claude |
 |---|---|---|---|
 | Read boards, drop the plainly irrelevant | `collect` | script | no |
-| Sort locations, then doubtful titles | `export places` / `titles`, workflow `read-jobs.js`, `import` | agents | yes |
+| Read public lists of many companies' jobs | `collect`, and `handshake` for that one (`lists.py`) | script | no |
+| Find the employer's posting for newgrad-jobs.com jobs | `leads`, `found` | agents | yes |
+| Read job lists no script can | `sites-to-open`, workflow `read-sites.js` (8 browser agents), `save-sites` | agents | yes |
+| Sort locations, then titles | `export places` / `titles`, workflow `read-jobs.js`, `import` | agents | yes |
 | Fetch descriptions, reopen listed jobs | `describe` | script | no |
 | Read and judge postings | `export jobs`, workflow, `import` | agents | yes |
 | Decide and write the list | `publish` | script | no |
 | Report and measure | `summary`, `report`, `health`, `why <url>` | script | no |
 
-The skill `.agents/skills/job-search` runs all of it. Agents read every open posting, however old, in his areas or
+The steps overlap. Commands that visit job boards (`collect`, `describe`) never run together, except `handshake`, which has a lane of its own because its first read takes hours, and saves every 200 pages; the short ones that hand out and save
+work run beside them, one after another. Eightfold boards are read from their sitemap, one file with every open job, and pages are
+opened only for new ones (`eightfold.py`). The skill `.agents/skills/job-search` runs all of it. Agents read every open posting, however old, in his areas or
 with an unclear location. (`since` and `undated_since` in `settings.json` can set a first day; neither is set.)
 
 ## Data (`jobsearch/var/jobs.db`, SQLite, not in git; a dated copy is kept for the last 7 days with a run)
@@ -52,10 +57,15 @@ with an unclear location. (`since` and `undated_since` in `settings.json` can se
 | Posting edited while an agent reads it | the answer is refused and the new text is read |
 | Page or board doesn't load | second, slower try at the end of the run; then the browser. The next run tries it again. Known jobs stay, with the date last seen |
 | A shared job system throttles | a circuit breaker stops that system for this run; other systems go on |
+| The company list has the wrong careers page | the agent finds the right one and it is used from then on (`var/pages.json`) |
+| A job has no link of its own | it is saved with its page's link and its name |
+| Handshake's read stops partway | what it saved stays, and the next `handshake` goes on from there |
 | Script can't read or is refused | an agent reads it in the browser: `sites-to-open` for job lists, `to-open` for postings |
 | Browser is stopped too (CAPTCHA, block page, sign-in) | stop; it is listed under "needs you". Never worked around |
 | Board suddenly far smaller | `suspicious`: nothing closes until a second read at least 6 h later agrees |
 | Job missing from a board | closed only after two full reads in a row without it |
+| Job missing from a public list | nothing: a list shows only part of what is open. The posting's own page closes it (`describe`) |
+| A public list and a company's own board show the same job | the company's board wins; the list's copy is left out, or closed if it came first |
 | Agent skips a job, or its quote isn't in the posting | the answer is refused and the job stays unread |
 | Crash or sleep | every board commits on its own; the next run marks the dead run `crashed` and goes on |
 | List would lose over 20% of its jobs | `publish` stops and says why; `--force` publishes |
