@@ -43,3 +43,13 @@ Every bullet reworded so an outsider gets it on one read. Replaces the item note
 - ZenAI scoring is worded as the aim, not a proven match. CMU research credits the PhD researchers.
 - "Spoken" row renamed "Languages".
 - Page fill: 1 page, last content yMax 765.34 pt, unused 0.74 pt, rendered and checked.
+
+## Update 2026-12-31 — outdated lines fixed (his request)
+Targeted fixes, not a full rebuild. Replaces the notes above where they differ.
+- LinkedIn link now linkedin.com/in/lordphone (from the current preamble).
+- Alerts: dropped 34% → 4% (interview-only); now says 11 days on live traffic before launch.
+- Digest: ~5,000 users instead of 5,026 and 81%.
+- "Sole backend author" → "sole backend owner".
+- Backend: dropped the ~1,450 test count; added the production deploy and CI checks.
+- pj-jobbing removed (his rule: leave off every resume); replaced with pj-ear.
+- Page fill: 1 page, bottom margin 25.92 pt, last content yMax 765.94 pt, unused 0.14 pt, rendered and checked.

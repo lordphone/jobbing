@@ -15,12 +15,12 @@ Selected Coursework: Large Language Models in Practice, Algorithms, Operating Sy
 \section{Work Experience}
 \role{NewsBreak}{AI Engineer Intern}{May -- August 2026}{Mountain View, CA}
 \begin{itemize}
-  \item Designed and launched personalized breaking-news alerts that use LLMs to score each story and catch duplicates; cut low-value alerts from 34\% to 4\% while testing on live traffic before launch.
+  \item Designed and launched personalized breaking-news alerts that use LLMs to score each story and catch duplicates; tested them on live traffic for 11 days before sending any to users.
   \item Hand-graded the LLM's scores, found it rated stories where nothing had happened almost as high as real news, and added a check to filter them out.
-  \item Shipped a personalized morning digest written by an LLM, with points linked to their source stories; it reached 5{,}026 users, about 81\% of the app's total.
+  \item Shipped a personalized morning digest written by an LLM, with points linked to their source stories; it was seen by $\sim$5{,}000 users.
   \item Built an AI search assistant that retrieves articles with RAG, answers follow-up questions by calling tools, and takes every link from the server, so the model cannot make one up.
-  \item Launched \href{https://apps.apple.com/app/id6762649287}{SportsBreak} on the App Store about 20 days into the internship as its primary iOS engineer (SwiftUI) and sole backend author; it grew to 1{,}119 peak daily active users.
-  \item Took the backend (FastAPI, MongoDB, AWS EKS) from its first commit to 89 REST endpoints, with $\sim$1{,}450 automated tests checking every merge.
+  \item Launched \href{https://apps.apple.com/app/id6762649287}{SportsBreak} on the App Store about 20 days into the internship as its primary iOS engineer (SwiftUI) and sole backend owner; it grew to 1{,}119 peak daily active users.
+  \item Took the backend (FastAPI, MongoDB) from its first commit to 89 REST endpoints, deployed it to production on AWS Kubernetes (EKS), and added automated tests, linting, and type checks in CI.
 \end{itemize}
 
 \role{Haddee Education}{Engineering Lead}{June -- September 2025}{San Diego, CA}
@@ -38,7 +38,7 @@ Selected Coursework: Large Language Models in Practice, Algorithms, Operating Sy
 \section{Projects \& Research}
 \begin{itemize}
   \item \textbf{codingplans:} Creating a website that shows which AI coding subscriptions are worth paying for; tested Z.AI, MiniMax, and Kimi plans for hidden cost-cutting, such as weaker caching or compressed models.
-  \item \textbf{\href{https://github.com/lordphone/jobbing}{jobbing}:} Developed an AI job-search system with Claude Code, where agents research $\sim$1{,}900 companies and a Python validator checks every report and sends failures back for a rerun.
+  \item \textbf{\href{https://github.com/lordphone/ear}{Ear}:} Created a native macOS dictation app in Swift that transcribes speech on-device with NVIDIA speech models and types it live into any app.
   \item \textbf{Control \& Learning Group} (CMU, February -- June 2026): Used LLMs to turn natural-language instructions into formal safety rules; worked with PhD researchers on an adaptive safety method that outperformed Adaptive MPC, an established control method, in vehicle simulations.
   \item \textbf{\href{https://github.com/lordphone/my-av}{my-av}:} Trained a PyTorch model that predicts steering angle and speed from 1-second video clips, using 33 hours of driving footage.
 \end{itemize}
