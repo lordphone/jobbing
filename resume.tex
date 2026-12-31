@@ -1,5 +1,6 @@
 % Base: general software engineering, United States
 \documentclass[11pt, letterpaper]{article}
+% f{}i keeps the letters separate in the PDF text, so a search for "Certified" finds it.
 \input{shared/preamble}
 
 \begin{document}
@@ -8,55 +9,56 @@
 
 \section{Education}
 \edu{Carnegie Mellon University}{M.S.\ in Software Engineering \ $|$ \ GPA: 4.0 / 4.0}{Expected May 2027}{}
-Selected Coursework: Distributed Systems, Software Refactoring, Machine Learning, LLM Systems\\[1pt]
+Selected Coursework: Distributed Systems, Machine Learning, LLM Systems, Software Refactoring\\[1pt]
 \edu{University of Wisconsin--Madison}{B.S.\ in Computer Science \& B.S.\ in Computer Engineering \ $|$ \ GPA: 3.72 / 4.0}{May 2024}{}
-Selected Coursework: Algorithms, Operating Systems, Software Engineering, Computer Architecture
+Selected Coursework: Algorithms, Data Structures, Operating Systems, Software Engineering
 
 \section{Work Experience}
 \role{NewsBreak}{Software Engineering Intern}{May -- August 2026}{Mountain View, CA}
 \begin{itemize}
-  \item Shipped \href{https://apps.apple.com/app/id6762649287}{SportsBreak} to the App Store as the team's primary iOS engineer and sole backend owner; the app reached $\sim$6{,}000 installs and 1{,}119 peak daily active users.
-  \item Built the app's FastAPI and MongoDB backend from its first commit to 89 REST endpoints on AWS Kubernetes (EKS), with automated tests, linting, and type checks in CI.
-  \item Cut loading the World feed from 25--30 network requests to one backend call, and replaced per-user cached copies with one shared copy so memory no longer grew with every user.
-  \item Built a personalized breaking-news alert pipeline that scores articles with an LLM and filters out duplicate stories; tested it on production traffic for 11 days before sending alerts to users.
-  \item Built an LLM search feature that answers sports questions with cited sources and handles follow-ups; combined keyword and vector search, and matched team names so plain-English questions find the right articles.
+  \item Shipped \href{https://apps.apple.com/app/id6762649287}{SportsBreak}, a SwiftUI sports news app, to the App Store as primary iOS engineer and sole backend owner on a team of about six; it reached $\sim$6{,}000 installs and 1{,}119 peak daily users.
+  \item Built the app's Python backend (FastAPI, MongoDB) from scratch, deployed it to production on AWS Kubernetes (EKS) in the f{}irst week, and added automated tests, linting, and type checks in CI.
+  \item Launched LLM search (RAG) that answers sports questions with cited sources and calls tools for scores and standings on follow-ups, plus a personalized morning news digest seen by $\sim$5{,}000 users.
+  \item Built a breaking-news alert pipeline that scores articles with an LLM and drops duplicates; tested it on production traf{}f{}ic and f{}ixed low-value alerts by f{}iltering out articles where nothing had happened.
+  \item Cut loading a news feed from 25--30 network requests to one backend call, and built a server-driven UI so new content sections can go live without an App Store release.
+  \item Added live scores to the iOS lock screen. When updates silently stopped, traced it to one stuck Kubernetes job that blocked every later run, and added time limits so it cannot block the schedule again.
 \end{itemize}
 
 \vspace{1pt}
 \role{Haddee Education}{Engineering Lead}{June -- September 2025}{San Diego, CA}
 \begin{itemize}
-  \item Led an 8-intern team through Agile sprints to ship a React, Next.js, FastAPI, and Supabase web app from 0$\to$1 on GCP App Engine; led PR reviews and mentored interns on Git workflows and testing.
-  \item Designed the schemas and REST APIs for LangChain resume parsing, resume suggestions, and job matching.
+  \item Led an 8-intern team to build and ship an AI resume and job-matching web app (React, Next.js, FastAPI, Supabase) on GCP App Engine; reviewed pull requests and mentored interns on Git and testing.
+  \item Designed database schemas and REST APIs for LangChain resume parsing, suggestions, and job matching.
 \end{itemize}
 
 \vspace{1pt}
 \role{ZenAI --- MiraclePlus (Formerly YC China) F23}{Full Stack Developer}{September -- December 2023}{Beijing, China}
 \begin{itemize}
-  \item Built a VC-backed startup's LLM mock-interview web app from 0$\to$1 as the sole engineer in React, Next.js, Supabase, and PostgreSQL; owned auth, session state, and database interactions.
-  \item Demoed the product and iterated with clients until three 200--500-person companies signed contracts.
+  \item Created a VC-backed startup's LLM mock-interview web app from scratch as the app's only engineer (React, Next.js, Supabase, PostgreSQL), and worked with recruiters to match its scoring to real hiring.
+  \item Demoed the app and iterated with clients until three companies of 200--500 people signed contracts.
 \end{itemize}
 
 \section{Research Experience}
 \role{Control \& Learning Group --- Carnegie Mellon University}{Graduate Researcher $|$ Advisor: Prof.\ Yorie Nakahira}{February -- June 2026}{}
 \begin{itemize}
-  \item Developed an Online Adaptive Probabilistic Safety Certificate (PSC) with PhD researchers; outperformed Adaptive MPC in 3-DOF vehicle simulations under environmental uncertainty.
-  \item Mapped natural-language instructions to formal safety specs with multi-turn LLMs and implemented Bayesian estimators for real-time road-friction adaptation (LuGre tire models).
+  \item Developed a vehicle safety method with PhD researchers that outperformed adaptive MPC on simulated ice.
+  \item Used LLMs to translate natural-language instructions into formal safety specif{}ications, and implemented Bayesian estimators that adapt to road friction in real time.
+\end{itemize}
+
+\section{Projects \& Leadership}
+\begin{itemize}
+  \item \textbf{\href{https://github.com/lordphone/ear}{Ear}:} Created a macOS dictation app in Swift that runs NVIDIA speech models on-device.
+  \item \textbf{\href{https://github.com/lordphone/my-av}{my-av}:} Trained a PyTorch model on 33 hours of driving video to predict steering and speed.
+  \item \textbf{ECE Leadership \& Engagement Fellow} (CMU, Aug 2026 -- present): Own budgeting, marketing, and outreach for company-sponsored hackathons, mock interviews, alumni mixers, and game nights.
 \end{itemize}
 
 \section{Skills}
 \begin{tabularx}{\textwidth}{@{}l @{\hspace{7pt}} >{\raggedright\arraybackslash}X@{}}
   \textbf{Languages} & Python, TypeScript, JavaScript, Java, Go, Swift, SQL, C, Bash \\[1pt]
-  \textbf{Frameworks} & FastAPI, Pydantic, React, Next.js, SwiftUI, Express, LangChain, Firebase, Supabase \\[1pt]
-  \textbf{Data \& AI} & MongoDB, PostgreSQL, MySQL, Redis Streams, PyTorch, RAG, LLM agents, Langfuse \\[1pt]
-  \textbf{Cloud \& DevOps} & AWS, GCP, Kubernetes (EKS), Docker, Helm, Jenkins, GitHub~Actions, Prometheus \\[1pt]
-  \textbf{Practices} & REST APIs, pytest, Unit Testing, CI/CD, Agile/Scrum, Git, Jira \\[1pt]
-  \textbf{Certifications} & AWS Certified Solutions Architect -- Associate, AWS Certified Cloud Practitioner \\
+  \textbf{Frameworks} & FastAPI, React, Next.js, SwiftUI, LangChain, PyTorch, Firebase, Supabase, pytest \\[1pt]
+  \textbf{Data \& AI} & PostgreSQL, MongoDB, MySQL, RAG, LLM agents, Langfuse, Claude Code \\[1pt]
+  \textbf{Cloud \& DevOps} & AWS, GCP, Kubernetes (EKS), Docker, Helm, Jenkins, GitHub~Actions, Prometheus, Linux \\[1pt]
+  \textbf{Certif{}ications} & AWS Certif{}ied Solutions Architect -- Associate, AWS Certif{}ied Cloud Practitioner \\
 \end{tabularx}
-
-\section{Projects \& Leadership}
-\begin{itemize}
-  \item \textbf{\href{https://github.com/lordphone/my-av}{my-av}:} Built a PyTorch CNN-GRU that predicts steering angle and speed from 20-frame (1s) video; processed 33 hours of Comma2k19 and trained on local CUDA and GCP Vertex AI.
-  \item \textbf{ECE Leadership \& Engagement Fellow} (CMU, Aug 2026 -- present): Own budgeting, marketing, and outreach for ECE student programs --- company-sponsored hackathons, alumni events, and tech event outings.
-\end{itemize}
 
 \end{document}

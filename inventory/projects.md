@@ -10,9 +10,9 @@ facts:
 - CMU
 - Aug 2026 -- present
 - owns budgeting, marketing, and outreach for ECE student programs
-- company-sponsored hackathons, alumni events, tech event outings
+- company-sponsored hackathons, mock interviews, alumni mixers and events, game nights, tech event outings (mock interviews, mixers and game nights added by him, 2026-12-30)
 approved:
-- default: **ECE Leadership & Engagement Fellow** (CMU, Aug 2026 -- present): Own budgeting, marketing, and outreach for ECE student programs — company-sponsored hackathons, alumni events, and tech event outings.
+- default: **ECE Leadership & Engagement Fellow** (CMU, Aug 2026 -- present): Own budgeting, marketing, and outreach for ECE student programs, including company-sponsored hackathons, mock interviews, alumni mixers, and game nights.
 
 ## pj-my-av
 
@@ -46,6 +46,35 @@ note: source paste was cut off after "transmitting real-time data to"; Jetson is
 approved:
 - default: **Wisconsin Autonomous:** Integrated wheel-speed encoders on the competition rover and streamed real-time data to the onboard NVIDIA Jetson.
 - encoders: **Wisconsin Autonomous:** Integrated wheel-speed encoders with voltage-to-frequency converters and streamed real-time data to the onboard NVIDIA Jetson.
+
+## pj-ear
+
+tags: swift, macos, systems, ml
+facts:
+- https://github.com/lordphone/ear
+- Ear: a native Mac dictation app that replaces Apple's built-in dictation; press the mic (F5) key, talk, and the words are typed into whatever app is in front
+- solo project; first commit 2026-12-21, in progress; built with AI coding tools
+- Swift, SwiftUI; macOS 14+, Apple Silicon; source-available
+- speech is transcribed on the device, on the Neural Engine, with NVIDIA's Parakeet (English) or Nemotron (25 European languages) 0.6B models, run through the open-source FluidAudio library; he did not train or convert the models
+- live mode types about 0.6, 1.1 or 2.1 seconds behind speech; a second mode types everything on stop
+- Enter, clicks or arrow keys pressed mid-sentence are held until the last words are typed, then replayed in order; a 2-second limit means input can never get stuck
+- the models invented words like "Uh" from silence, so it checks for real speech before typing anything
+- switched audio recording to AVCaptureSession after AirPods changing sample rate broke or froze the first version
+- if the microphone disconnects mid-dictation, it keeps recording on the default one
+- bug: the model dropped a word that started at the very first sample; fixed by feeding 0.4 s of silence first
+- bug: resampling each ~0.1 s buffer on its own restarted the filter at every seam; replaced with one continuous conversion for the whole recording
+- bug: typing outside the text box turned "Testing" into "gTesting" in Chromium-based apps, which report only the last letter of a longer piece of text; fixed by sending the first letter as its own key press
+- bug: the last words were lost after stopping, because typed text passes through the same event tap that catches Enter, and the tap was removed too soon
+- remaps the dictation key with `hidutil` only while the app runs, never overwrites someone's existing remaps, and restores the key on quit
+- dictated text is never written to logs in release builds
+- optional setting pauses music and videos while dictating and resumes them after; it checks which apps are playing sound first, so it never starts something by accident
+- bug: clicking away while a long message was still being transcribed lost the message; now it is typed at the new spot if none of it was typed yet
+- custom shortcuts, microphone picker, model download and delete, launch at login
+- unit tests for shortcuts, speech detection and typing; one opt-in end-to-end test with a real model
+note: call it Ear (his choice, 2026-12-30). No users or accuracy numbers recorded. Public on GitHub since 2026-12-30. Facts read from the code and all 53 commits up to then.
+approved:
+- default: **[Ear](https://github.com/lordphone/ear):** Built a native macOS dictation app in Swift that transcribes speech on-device with NVIDIA speech models and types it live into any app, holding Enter and clicks until the last words are in.
+- debugging: **[Ear](https://github.com/lordphone/ear):** Built a native macOS dictation app in Swift with on-device speech recognition; fixed audio and typing bugs such as recording failures when AirPods changed sample rate and last words lost when dictation stopped.
 
 ## pj-codingplans
 

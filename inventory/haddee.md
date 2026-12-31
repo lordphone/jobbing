@@ -4,7 +4,7 @@
 - dates: June -- September 2025
 - location: San Diego, CA
 - company: education company; this product was one of their ventures
-- product: web app (not native mobile)
+- product: AI resume and job-matching web app (not native mobile); confirmed by him, 2026-12-30
 - stack: React, Next.js, FastAPI, Supabase, LangChain, GCP App Engine
 
 ## hd-lead-mvp
@@ -18,7 +18,7 @@ facts:
 - shipped on GCP App Engine
 - Agile sprints
 approved:
-- default: Led an 8-intern team to take a React, Next.js, FastAPI, and Supabase web app from 0→1 and ship it on GCP App Engine.
+- default: Led an 8-intern team to build and ship an AI resume and job-matching web app (React, Next.js, FastAPI, Supabase) on GCP App Engine; reviewed pull requests and mentored interns on Git and testing.
 - agile: Led an 8-intern team through Agile sprints to ship a React, Next.js, FastAPI, and Supabase MVP on GCP App Engine.
 - directed: Directed an 8-intern engineering team through Agile sprints to ship a production React, Next.js, FastAPI, and Supabase MVP on GCP App Engine.
 
