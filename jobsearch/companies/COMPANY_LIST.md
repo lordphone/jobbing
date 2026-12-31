@@ -1,0 +1,2374 @@
+# Company List
+
+2231 companies.
+
+A company owned by another company gets its own entry if it hires under its own name, like Tinder, Slack, Twitch, X, or Hulu. Only merge entries that are the same company listed twice.
+
+Tiers rank how much a new-grad offer is worth having: how hard it is to get, how strong it looks on a resume, how interesting the engineering is, and pay. Industry is not tier; within each tier, companies are grouped under `###` industry headings.
+
+1. **Dream:** the hardest offers to get. Frontier AI labs, the top quant firms, and the most selective big tech companies.
+2. **Elite:** the rest of big tech, top AI startups and unicorns, top-tier quant, SpaceX/Anduril/Waymo/Palantir.
+3. **Strong:** well-known companies with strong engineering and good pay, hot startups, and solid quant shops.
+4. **Solid:** real tech companies and good tech teams at well-known names, with less selectivity or prestige.
+5. **Fallback:** banks, consulting, traditional companies, legacy enterprise, and hardware vendors where software is not the main product.
+
+## 1. Dream (25)
+
+### FAANG+ / Big Tech
+
+- Google
+- Meta
+- Apple
+- Netflix
+- Nvidia
+
+### AI labs & AI-first
+
+- OpenAI
+- Anthropic
+- SpaceXAI (xAI)
+- Cursor
+- Cognition
+- Safe Superintelligence (SSI)
+- Thinking Machines Lab
+
+### Late-stage / unicorns
+
+- Stripe
+- Databricks
+
+### Quant / trading
+
+- Jane Street
+- Citadel
+- Citadel Securities
+- Two Sigma
+- Hudson River Trading
+- Jump Trading
+- D.E. Shaw
+- Five Rings
+- Renaissance Technologies
+- XTX Markets
+- Radix Trading
+
+## 2. Elite (58)
+
+### FAANG+ / Big Tech
+
+- Amazon/AWS
+- Microsoft
+- LinkedIn
+- Tesla
+- Uber
+- Airbnb
+- ByteDance / TikTok
+
+### AI labs & AI-first
+
+- Perplexity
+- Harvey
+- Glean
+- ElevenLabs
+- Sierra
+- Replit
+- Decagon
+- Together AI
+- Figure
+- Runway
+- Fireworks AI
+- Mistral AI
+- Physical Intelligence
+- Reflection AI
+- Baseten
+- Modal
+- Midjourney
+- Black Forest Labs
+- Skild AI
+- World Labs
+- Isomorphic Labs
+- Periodic Labs
+
+### Late-stage / unicorns
+
+- Snowflake
+- Ramp
+- Plaid
+- Robinhood
+- Coinbase
+- Rippling
+- Figma
+- Notion
+- DoorDash
+- Roblox
+- Vercel
+- Datadog
+- Applied Intuition
+- Neuralink
+- Linear
+
+### Quant / trading
+
+- Optiver
+- IMC Trading
+- Susquehanna International Group (SIG)
+- Tower Research Capital
+- DRW
+- The Voleon Group
+- G-Research
+- PDT Partners
+- Headlands Technologies
+
+### Enterprise software & security
+
+- Palantir
+
+### Auto, aerospace & defense
+
+- Waymo
+- SpaceX
+- Anduril
+
+### Consumer, media, gaming & retail tech
+
+- Valve
+
+## 3. Strong (210)
+
+### FAANG+ / Big Tech
+
+- Oracle
+- Salesforce
+- Adobe
+- Snap
+- Pinterest
+- GitHub
+- X Development
+
+### AI labs & AI-first
+
+- Mercor
+- Hugging Face
+- Cohere
+- Luma AI
+- Poolside
+- Abridge
+- OpenEvidence
+- Lovable
+- Gamma
+- Clay
+- SandboxAQ
+- Suno
+- Surge AI
+- LangChain
+- Anyscale
+- 1X Technologies
+- Ai2 (Allen Institute for AI)
+- Warp
+- Augment Code
+- OpenRouter
+- Chan Zuckerberg Initiative (CZI)
+- Project Prometheus
+- Exa
+- Liquid AI
+- Hebbia
+- Legora
+- Distyl AI
+- Xaira Therapeutics
+- Lila Sciences
+- Magic (magic.dev)
+- Factory AI
+- Cartesia
+- Sesame
+- Ideogram
+- Essential AI
+- Scale AI
+- Character.AI
+- fal
+- Parallel Web Systems
+- CodeRabbit
+- Inferact
+
+### Late-stage / unicorns
+
+- Chime
+- Reddit
+- Instacart
+- Lyft
+- Duolingo
+- Dropbox
+- Asana
+- Superhuman (Grammarly)
+- Cloudflare
+- MongoDB
+- Atlassian
+- Shopify
+- Affirm
+- Samsara
+- Verkada
+- Gusto
+- CoreWeave
+- Toast
+- Navan
+- Whatnot
+- Circle
+- The Trade Desk
+- AppLovin
+- Confluent
+- Airtable
+- Discord
+- Canva
+- Block
+- ClickHouse
+- Faire
+- Oura
+- Supabase
+- Polymarket
+- Kalshi
+- Chainalysis
+- Flock Safety
+- Carta
+- Benchling
+- Postman
+- Cockroach Labs
+- Zapier
+- Webflow
+- Kraken (Payward)
+- Framer
+- Helion
+- Miro
+- Docker, Inc.
+- Tailscale
+- Commonwealth Fusion Systems
+- Weights & Biases
+- Fireblocks
+- Persona
+- Sigma Computing
+- Base Power
+- TRM Labs
+- Hex
+- Brex
+- Retool
+- n8n
+
+### Quant / trading
+
+- Akuna Capital
+- Virtu Financial
+- Point72
+- Millennium
+- Bridgewater
+- AQR
+- Chicago Trading Company (CTC)
+- Balyasny Asset Management
+- Old Mission Capital
+- WorldQuant
+- Squarepoint Capital
+- Flow Traders
+- Man Group
+- Marshall Wace
+- Qube Research & Technologies (QRT)
+- Quantlab Financial
+- Hyannis Port Research (HPR)
+- Engineers Gate
+- Voloridge
+- Teza Technologies
+- Aquatic Capital Management
+- Wintermute
+- TGS Management
+- Vatic Labs
+- Arrowstreet Capital
+
+### Banks, payments & financial data
+
+- Intuit
+- Bloomberg
+- Mercury
+
+### Enterprise software & security
+
+- ServiceNow
+- Workday
+- Palo Alto Networks
+- CrowdStrike
+- Zscaler
+- Okta
+- Twilio
+- HubSpot
+- Rubrik
+- Snyk
+- 1Password
+- Grafana Labs
+- Abnormal AI
+- Vanta
+- Harness
+- LaunchDarkly
+- Sentry
+- Sourcegraph
+- Temporal Technologies
+- dbt Labs
+- PlanetScale
+- ngrok
+- GitLab
+- Elastic
+- SentinelOne
+- JetBrains
+- Render
+- Slack
+- Wiz
+- Cyera
+- Island
+- Chainguard
+- Cribl
+- Ironclad
+- WorkOS
+- Drata
+
+### Chips, hardware & infrastructure
+
+- AMD
+- Qualcomm
+- Arm
+- Synopsys
+- Cadence
+- Arista
+- Pure Storage
+- Cerebras
+- Lambda
+- Crusoe
+- PsiQuantum
+- Lightmatter
+- Tenstorrent
+- Etched
+- Boston Dynamics
+- VAST Data
+- MatX
+
+### Auto, aerospace & defense
+
+- Zoox
+- Aurora Innovation
+- Nuro
+- Rivian
+- Zipline
+- Redwood Materials
+- Skydio
+- Shield AI
+- Wayve
+- Wing
+- Vannevar Labs
+- Waabi
+- Varda Space
+- CHAOS Industries
+- Nominal
+- Axon Enterprise
+
+### Consumer, media, gaming & retail tech
+
+- Spotify
+- Epic Games
+- Twitch
+- Riot Games
+- Rockstar Games
+- Pixar Animation Studios
+
+## 4. Solid (710)
+
+### FAANG+ / Big Tech
+
+- IBM
+- X
+- Tencent
+- Alibaba Group
+
+### AI labs & AI-first
+
+- Inflection AI
+- Snorkel AI
+- Hippocratic AI
+- Tempus AI
+- Synthesia
+- HeyGen
+- Writer
+- AssemblyAI
+- Pika
+- StackBlitz (Bolt.new)
+- DeepL
+- Genspark
+- Jasper
+- Descript
+- Deepgram
+- Agility Robotics
+- Otter.ai
+- Speechify
+- Stability AI
+- Lightning AI
+- Labelbox
+- LlamaIndex
+- You.com
+- Fireflies.ai
+- EvenUp
+- EliseAI
+- Weaviate
+- Cresta
+- Captions
+- Speak
+- Eightfold AI
+- PathAI
+- Hume AI
+- Arize AI
+- Domino Data Lab
+- PolyAI
+- Insitro
+- Generate Biomedicines
+- Runpod
+- Ambience Healthcare
+- Recursion Pharmaceuticals
+- Contextual AI
+- AI21 Labs
+- Clera
+- Giga AI
+- Retell AI
+- Pinecone
+- Imbue
+- C3.ai
+- Uniphore
+- Reevo
+- Brain Co.
+- Aurelian
+- Encord
+- Mechanize
+- InstaLILY
+- Netic
+- Lightfield
+- Goaly
+- Hive
+- Magical
+- Raydar
+- Ivo
+- Sim
+- Genesis Therapeutics
+- Gumloop
+- Endeavor AI
+- Nooks
+- Boson AI
+- Faros AI
+- Preference Model
+- Ambral
+- Hyphenate
+- NextToken
+- Rhoda AI
+- Strada
+- Natoma
+- Julius AI
+- FlexAI
+- Nuance Labs
+- Relling
+- Ande
+- Composio
+- Viggle AI
+- H2O.ai
+- Pathos
+- Kobalt Labs
+- Vals AI
+- NTT DATA AIVista
+- Ollama
+- Polished Snow
+- Embedding VC
+- Parasail
+- Zaimler
+- Ema
+- Impiricus
+- Parambil
+- Baba
+- Horizon Intelligence Labs
+- Monogram
+- Orbital
+- Senseye
+- Actively AI
+- Cognitiv
+
+### Late-stage / unicorns
+
+- Box
+- SoFi
+- Flexport
+- StubHub
+- Klaviyo
+- Ripple
+- Remitly
+- Squarespace
+- Deel
+- Automattic
+- Ro
+- Fivetran
+- Lyra Health
+- Checkr
+- ClickUp
+- Handshake
+- MoonPay
+- Calendly
+- Motive (formerly KeepTruckin)
+- OpenSea
+- Consensys
+- Hinge Health
+- Intercom
+- Patreon
+- ID.me
+- CLEAR (Clear Secure)
+- Chainlink Labs
+- Uniswap Labs
+- Acorns
+- Strava
+- Solana Labs
+- Tools for Humanity (World)
+- AngelList
+- Opendoor
+- Lemonade
+- Flatiron Health
+- Zocdoc
+- Public.com
+- Crypto.com
+- BitGo
+- Netlify
+- Verily
+- Tipalti
+- FalconX
+- Commure
+- Metropolis
+- Dataminr
+- Tekion
+- Innovaccer
+- Airwallex
+- Alchemy
+- Omada Health
+- Via Transportation
+- Clio
+- Apptronik
+- Monzo
+- Rokt
+- Eight Sleep
+- Maven Clinic
+- Grow Therapy
+- Garner Health
+- Clipboard Health
+- Traba
+- DailyPay
+- Sardine
+- SentiLink
+- SingleStore
+- Olo
+- Zip
+- Hudl
+- Fervo Energy
+- EquipmentShare
+- Gecko Robotics
+- LayerZero Labs
+- Valon
+- Alpaca
+- Imprint
+- Illumio
+- Coalition
+- Clear Street
+- Spring Health
+- Included Health
+- Next Insurance
+- Ethos
+- Doximity
+- Headway
+- Color Health
+- Yugabyte
+- Airbyte
+- Egnyte
+- project44
+- Truveta
+- Citizen Health
+- Collaborative Robotics
+- Field AI
+- Cambridge Mobile Telematics
+- GoDaddy
+- N1
+- Watershed
+- Solace Health
+- MLabs
+- Candid Health
+- Promise
+- Loop
+- Aptos Labs
+- Arch (arch.co)
+- Remi
+- Human Interest
+- Atoms
+- Meow
+- Authentic
+- Agave
+- SuperApp
+- D3
+- Sola
+- Rilla
+- Zingage
+
+### Quant / trading
+
+- Schonfeld Strategic Advisors
+- Brevan Howard
+- Elliott Investment Management
+- Tudor Investment Corporation
+- PEAK6
+- Belvedere Trading
+- Wolverine Trading
+- Geneva Trading
+- Walleye Capital
+- Verition Fund Management
+- Jain Global
+- Trexquant
+- DV Trading
+- Maven Securities
+- GTS
+- ExodusPoint
+- Graham Capital Management
+- Group One Trading
+- Simplex Trading
+- XR Trading
+- Magnetar Capital
+- TransMarket Group
+- Valkyrie Trading
+- BlackEdge Capital
+- 3Red Partners
+- Castleton Commodities International
+- Alphataraxia
+- Edgehog Trading
+- Ellipsis Labs
+- Boerboel
+- Connor, Clark & Lunn
+- Tanius Technology
+- Da Vinci (Da Vinci Derivatives)
+- Rothera
+
+### Banks, payments & financial data
+
+- Capital One
+- Visa
+- Mastercard
+- PayPal
+- Nasdaq
+- Intercontinental Exchange (ICE)
+- CME Group
+- Bilt
+- AlphaSense
+- iCapital
+- Addepar
+- Checkout.com
+- Revolut
+- Klarna
+- Wealthfront
+- Gemini (Gemini Space Station, Inc.)
+- Galaxy Digital
+- Wise
+- Upstart
+- Tradeweb Markets
+- Interactive Brokers
+- OKX
+- Credit Karma
+- Marqeta
+- Adyen
+- Betterment
+- Nu Holdings (Nubank)
+- IEX Group
+- Anchorage Digital
+- Paxos
+- Bullish
+- Figure Technology Solutions
+- EarnIn
+- FactSet
+- Greenlight Financial Technology
+- eToro
+- Cboe Global Markets
+- NerdWallet
+- Payoneer
+- Webull
+- Upgrade
+- MarketAxess
+- Clearwater Analytics
+- Flywire
+- Blend
+- Dave
+- Kikoff
+- Perpay
+- Parafin
+- Orderly Network
+- DriveWealth
+- Nium
+- Opto Investments
+- Vestwell
+- Gauntlet Networks
+- TXSE (Texas Stock Exchange)
+- Hedge (Hedge Specialty)
+- tastytrade
+
+### Enterprise software & security
+
+- SAP
+- Autodesk
+- Docusign
+- Zoom Communications
+- Epic Systems
+- Veeva
+- Qualtrics
+- Fortinet
+- Netskope
+- Gong
+- Workato
+- ThoughtSpot
+- Cohesity
+- Lattice
+- Algolia
+- Neo4j
+- Redis
+- Celonis
+- ServiceTitan
+- Kong
+- Zoho
+- Amplitude
+- Mixpanel
+- CircleCI
+- Greenhouse
+- UiPath
+- Esri
+- Procore Technologies
+- PagerDuty
+- Red Hat
+- Canonical
+- New Relic
+- monday.com
+- Braze
+- Expensify
+- Apollo.io
+- MathWorks
+- Wolfram Research
+- Bitwarden
+- Splunk
+- Tableau
+- CyberArk
+- Armis
+- Twilio Segment
+- Attentive
+- Dataiku
+- Starburst
+- Komodo Health
+- Everlaw
+- AppFolio
+- JFrog
+- Orca Security
+- Socure
+- Forter
+- Pylon
+- Kitware
+- OpenEye
+- Tanium
+- DataRobot
+- OneTrust
+- Arctic Wolf
+- Dialpad
+- Cloudinary
+- BrowserStack
+- BILL Holdings (Bill.com)
+- Jamf
+- Workiva
+- Smartsheet
+- Zendesk
+- Freshworks
+- Sprout Social
+- Check Point Software Technologies
+- Wix.com
+- Dynatrace
+- Couchbase
+- Tenable
+- Rapid7
+- Qualys
+- Stack Overflow
+- HackerRank
+- CodeSignal
+- Mailchimp
+- Semrush
+- Contentful
+- Druva
+- NinjaOne
+- Cato Networks
+- Axonius
+- Pendo
+- AppsFlyer
+- Darktrace
+- Sumo Logic
+- Agora
+- Keeper Security
+- Huntress
+- Sysdig
+- Uncountable
+- Alarm.com
+- Vectra AI
+- D2L
+- SpruceID
+- Cogent Security
+- Baselayer
+- iManage
+- FloQast
+- DataVisor
+- Prefect (formerly Dagster Labs)
+- Lumos
+- Maybern
+- FourKites
+- Aledade
+- Stackline
+- ExtraHop
+- Jellyfish
+- Astronomer
+- Pulley
+- Plusgrade
+- Chalk
+- Aviatrix
+- BRM
+- Alation
+- Qumulo
+- Cylake
+- Secureframe
+- Mural
+- Flexcompute
+- Trunk Tools
+- Feathery
+- Artera
+- Bluesight
+- FullStory
+- Relativity
+- WhiteMatter
+- Mendix
+- Identity Digital
+
+### Chips, hardware & infrastructure
+
+- Intel
+- Broadcom
+- Marvell
+- Cisco
+- NetApp
+- Nutanix
+- Akamai
+- Garmin
+- Samsung Research America
+- SambaNova Systems
+- Vultr
+- SiFive
+- Formlabs
+- Astera Labs
+- Quantinuum
+- Altera
+- F5
+- Fastly
+- IonQ
+- Nebius Group
+- DigitalOcean
+- Sony (Sony Electronics / Sony Corporation of America)
+- Ubiquiti
+- Credo Technology Group
+- Ampere Computing
+- Dolby Laboratories
+- MediaTek
+- Magic Leap
+- Juniper Networks
+- Ansys
+- Ayar Labs
+- d-Matrix
+- Ambarella
+- QuEra Computing
+- Infleqtion
+- Graphcore
+- Symbotic
+- Rigetti Computing
+- Groq
+- D-Wave Quantum
+- Backblaze
+- Freeform
+- Diligent Robotics
+- Lumafield
+- Nexthop.ai
+- Fab2
+- Monarch Quantum
+- TetraMem
+
+### Auto, aerospace & defense
+
+- Lucid
+- Firefly Aerospace
+- The Boring Company
+- Pony.ai
+- Motional
+- Kodiak AI
+- Boom Supersonic
+- Archer Aviation
+- Planet Labs PBC (Planet)
+- NASA Jet Propulsion Laboratory (JPL)
+- Lawrence Livermore National Laboratory (LLNL)
+- Joby Aviation
+- Axiom Space
+- MITRE
+- Mobileye
+- QuantumScape
+- Los Alamos National Laboratory (LANL)
+- Oak Ridge National Laboratory (ORNL)
+- Torc Robotics
+- May Mobility
+- PlusAI
+- Stack AV
+- Avride
+- Slate Auto
+- Hermeus
+- Wisk
+- HRL Laboratories
+- Gatik
+- Epirus
+- Serve Robotics
+- Beta Technologies
+- Divergent Technologies
+- Ursa Major
+- SLAC National Accelerator Laboratory
+- Latitude AI
+- Bot Auto
+- WeRide
+- Ouster
+- Radiant
+- Northwood Space
+- Rendezvous Robotics
+- Scout AI
+- Isembard
+- Coco Robotics
+- Rivet Industries
+- Noble Machines
+- Cyngn
+
+### Consumer, media, gaming & retail tech
+
+- Walmart Global Tech
+- Disney
+- Electronic Arts
+- Take-Two Interactive
+- Unity Technologies
+- Sony Interactive Entertainment (PlayStation)
+- Expedia Group
+- Booking Holdings
+- eBay
+- DraftKings
+- The New York Times
+- Roku
+- Chewy
+- Match Group
+- Fanatics
+- Yahoo
+- Yelp
+- Nintendo
+- Wayfair
+- Activision Blizzard
+- Hulu
+- Peloton
+- SeatGeek
+- Nextdoor
+- Carvana
+- Quince
+- Niantic Spatial
+- Gopuff
+- Hopper
+- Houzz
+- StockX
+- GOAT Group
+- Noom
+- WHOOP
+- Thumbtack
+- Calm
+- Wonder
+- Ibotta
+- Coursera
+- Quora
+- Redfin (Rocket Companies)
+- Turo
+- Rover
+- Poshmark (Naver)
+- IXL Learning
+- PrizePicks
+- Underdog (Underdog Fantasy)
+- Sonos
+- Scopely
+- Bumble
+- Crunchyroll
+- Tubi
+- FanDuel (Flutter Entertainment)
+- Mozilla
+- JD.com
+- DiDi Global
+- Coupang
+- Indeed
+- Udemy
+- Eventbrite
+- Hims & Hers Health
+- Warby Parker
+- OfferUp
+- Quizlet
+- Bungie
+- Taboola
+- GoodRx
+- Headspace
+- Khan Academy
+- Brilliant.org
+- Zynga (Take-Two Interactive)
+- ZeniMax Media / Bethesda (Microsoft)
+- NetEase Games
+- HoYoverse
+- Chess.com
+- Lucasfilm / Industrial Light & Magic
+- Fubo
+- Audible
+- Vivid Seats
+- Substack
+- Medium
+- Wikimedia Foundation
+- Scribd, Inc.
+- Grindr
+- Life360
+- Lime
+- Temu (PDD Holdings)
+- Shein
+- Mercari
+- ThredUp
+- Stitch Fix
+- Upwork
+- Fiverr
+- Brave Software
+- DuckDuckGo
+- SoundCloud
+- Plex
+- Rent the Runway
+- The Farmer's Dog
+- Grab
+- Tinder
+- DreamWorks Animation
+- Priceline
+- KAYAK
+- OpenTable
+- Agoda
+- Ring
+- IMDb
+- MNTN
+- Liftoff
+- Jam City
+- Sportradar
+- Skyscanner
+- Magnite
+- Criteo
+- StackAdapt
+- Genius Sports
+- Playtika
+- NewsBreak
+- Etsy
+- Zillow
+- Ubisoft
+- Tripadvisor
+- Groupon
+- CarGurus
+- Ancestry (Blackstone-owned)
+- Grubhub (owned by Wonder)
+- Vimeo (owned by Bending Spoons)
+- Angi
+- Taskrabbit (IKEA-owned)
+- ZipRecruiter
+- LiveRamp
+- DoubleVerify
+- Integral Ad Science
+- Zeta Global
+- Wanderlog
+- Shipt
+- Cape
+- Fetch
+- Slice
+- Demiurge Studios
+- Empowerly
+- Triumph Labs
+- Disco
+
+### Traditional companies with large tech orgs
+
+- GEICO
+- Intuitive Surgical
+- Oscar Health
+- Genentech
+- Illumina
+- AST SpaceMobile
+- Ginkgo Bioworks
+- Guardant Health
+- Natera
+- Broad Institute
+- TerraPower
+- Oklo
+- TAE Technologies
+- Argonne National Laboratory
+- Lawrence Berkeley National Laboratory (Berkeley Lab)
+- Fermi National Accelerator Laboratory (Fermilab)
+- Brookhaven National Laboratory
+- National Laboratory of the Rockies (formerly NREL)
+- Kairos Power
+
+## 5. Fallback (1228)
+
+### AI labs & AI-first
+
+- Turing
+- Invisible Technologies
+- Collinear AI
+- Fuku
+- Teserac
+- Avathon
+- Corgi
+- neurohire.ai
+- Keplar
+- RoadRunner
+- WebAI
+
+### Late-stage / unicorns
+
+- Compass
+- Carbon Health
+- Root Insurance
+- Hippo
+- Clover Health
+- Better (Better.com)
+- Jerry
+
+### Quant / trading
+
+- StoneX Group
+
+### Banks, payments & financial data
+
+- Bank of America
+- Citi
+- Wells Fargo
+- Fidelity Investments
+- Charles Schwab
+- Vanguard
+- S&P Global
+- Moody's
+- State Street
+- BNY
+- Barclays
+- Deutsche Bank
+- UBS
+- Fiserv
+- FIS
+- Global Payments / Worldpay
+- Truist
+- U.S. Bank
+- HSBC
+- Fannie Mae
+- Freddie Mac
+- TIAA
+- PNC Financial Services
+- Principal Financial Group
+- Synchrony Financial
+- Ally Financial
+- Fifth Third Bank
+- Edward Jones
+- Raymond James Financial
+- LPL Financial
+- Citizens (Citizens Financial Group)
+- KeyBank (KeyCorp)
+- M&T Bank
+- Huntington Bank (Huntington Bancshares)
+- Regions Financial (Regions Bank)
+- Northern Trust
+- TD Bank (TD Bank Group)
+- RBC (Royal Bank of Canada)
+- BMO (Bank of Montreal)
+- CIBC
+- MUFG
+- Mizuho Financial Group
+- Santander (Santander US)
+- BBVA
+- ING
+- Jefferies
+- Stifel Financial
+- Houlihan Lokey
+- Ameriprise Financial
+- T. Rowe Price
+- Franklin Templeton
+- Invesco
+- PIMCO
+- Wellington Management
+- Dimensional Fund Advisors
+- Neuberger Berman
+- AllianceBernstein
+- Apollo Global Management
+- Ares Management
+- Brookfield Corporation / Brookfield Asset Management
+- Bain Capital
+- General Atlantic
+- Vista Equity Partners
+- Equifax
+- Experian
+- TransUnion
+- Morningstar
+- Dun & Bradstreet
+- Verisk
+- LSEG (London Stock Exchange Group)
+- Depository Trust & Clearing Corporation (DTCC)
+- FINRA
+- Broadridge Financial Solutions
+- Western Union
+- Early Warning Services (Zelle)
+- LendingClub
+- OneMain Financial
+- Rocket Companies
+- Sallie Mae (SLM Corporation)
+- Navy Federal Credit Union
+- NCR Voyix
+- MSCI
+- PitchBook (Morningstar)
+- FICO
+- Macquarie Group
+- Nomura
+- BNP Paribas
+- Capital Group
+- Jack Henry & Associates
+- Lazard
+- Evercore
+- Empower
+- Shift4
+- MoneyGram
+- LendingTree
+- Prosper Marketplace
+- MoneyLion (Gen Digital)
+- The Carlyle Group
+- TPG Inc.
+- First Citizens BancShares (Silicon Valley Bank, a division of First Citizens Bank)
+- Scotiabank (Bank of Nova Scotia)
+- Cantor Fitzgerald
+- Miami International Holdings (MIAX)
+- Options Clearing Corporation (OCC)
+- Apex Fintech Solutions
+- SS&C Technologies
+- Q2
+- nCino
+- Corpay
+- WEX
+- Pennymac
+- United Wholesale Mortgage
+- Bread Financial
+- Envestnet
+- SEI Investments
+- ACI Worldwide
+- Finastra
+- Varo Bank
+- Western Alliance
+- Prelim
+- Global Lending Services
+- Axos Bank
+- AssetMark
+- ION Group
+- Blackhawk Network
+- Veterans United Home Loans
+- Nelnet
+- Snap Finance
+- Alkami Technology
+- JPMorgan Chase
+- Goldman Sachs
+- Morgan Stanley
+- American Express
+- BlackRock
+- Blackstone
+- KKR
+- Sun Life
+- Intact
+- Horace Mann
+- Allied Solutions
+- Western & Southern Financial Group
+- AmTrust Financial
+- Pathward
+- IBC Bank
+- Texas Capital Bank
+- First Financial Bank
+- Ascensus
+- American Century Investments
+- Encore Capital Group
+- Integrity Marketing Group
+- Cincinnati Financial
+- GMO
+- Yodlee
+- Cetera Financial Group
+- Jackson Financial
+- Frost Bank
+- CSI (Computer Services, Inc.)
+- Old Republic Title
+- Brown & Brown Insurance
+- Built Technologies
+- Supernova Technology
+- Further
+- MSU Federal Credit Union
+- CPI Card Group
+- Star Mountain Capital
+- Merchants Insurance Group
+- K1 Investment Management
+- Bertram Capital Management
+- Investure
+- Deluxe
+- Broadview Federal Credit Union
+- NationsBenefits
+- GreatAmerica Financial Services
+
+### Enterprise software & security
+
+- ADP
+- SailPoint
+- Automation Anywhere
+- Proofpoint
+- Gen Digital
+- McAfee
+- Trend Micro
+- Sophos
+- Veeam Software
+- Commvault
+- Appian
+- Pegasystems
+- PTC
+- Anaplan
+- Tyler Technologies
+- Manhattan Associates
+- Blue Yonder (Panasonic subsidiary)
+- Epicor
+- Ivanti
+- Guidewire Software
+- RingCentral
+- Progress Software
+- Alteryx
+- Cloudera
+- athenahealth
+- Thomson Reuters
+- RELX (LexisNexis, Elsevier)
+- Wolters Kluwer
+- PowerSchool
+- Strategy (formerly MicroStrategy)
+- ZoomInfo
+- Avalara
+- Instructure (Canvas)
+- Teradata
+- Qlik
+- Varonis
+- Citrix (Cloud Software Group)
+- SolarWinds
+- OpenText
+- Medallia
+- Genesys
+- Coupa Software
+- Dayforce
+- Paycom
+- Paylocity
+- Infor
+- Dassault Systèmes
+- Paychex
+- UKG
+- TriNet
+- SurveyMonkey
+- Commerce.com (formerly BigCommerce)
+- Optimizely
+- Boomi
+- SUSE
+- LastPass
+- Barracuda Networks
+- MuleSoft
+- Kaseya
+- Talkdesk
+- OneStream
+- Waystar
+- Collibra
+- Outreach
+- Salesloft (formerly Clari)
+- Ping Identity
+- KnowBe4
+- Mimecast
+- DigiCert
+- Entrust
+- ReliaQuest
+- InterSystems
+- Bandwidth
+- Bentley Systems
+- Hexagon
+- AVEVA
+- AspenTech
+- PointClickCare
+- Clarivate
+- Diligent
+- OpenGov
+- Perforce
+- Yext
+- BlackLine
+- Yardi
+- RealPage
+- Sprinklr
+- Five9
+- NICE
+- Zuora
+- Justworks
+- Icertis
+- Seismic
+- Gainsight
+- Veracode
+- Checkmarx
+- BeyondTrust
+- Quantcast
+- minware
+- DAT Freight & Analytics
+- Cotiviti
+- WellSky
+- Netsmart
+- Harris Computer
+- National Information Solutions Cooperative (NISC)
+- Flashpoint
+- Pattern Data
+- SAS Institute
+- VMware
+- TeleTracking
+- Softheon
+- OneImaging
+- Cisive
+- DuCharme, McMillen & Associates
+- SOTI
+- Jonas Software
+- Tavern Research
+- CWILL
+- Subsplash
+- Mintel
+- Vail Systems
+- Asure Software
+- Everfox
+- Acxiom
+- Inductive Automation
+- OCLC
+- Marigold
+- Nextech Systems
+- Merative
+- Lightcast
+- PDI Technologies
+- Rocket Software
+- Global Relay
+- EBSCO
+- Vermont Information Processing
+- Remodel Health
+- Cision
+- Trend Health Partners
+- Koddi
+- Perseus Group
+- Strive Health
+- Omnicell
+- iTradeNetwork
+- Ascend Analytics
+- HHAeXchange
+- Zelus Analytics
+- Confluence Technologies
+- Exiger
+- R1 RCM
+- Versaterm
+- Bombora
+- Ensora Health
+- Planview
+- CDK Global
+- Applied Systems
+- Constant Contact
+- Mirantis
+- iPipeline
+- Abacus Insights
+- Storable
+- Realm
+- Didero
+- ZettaSquared
+- Comscore
+- Datacor
+- Digital.ai
+- RainFocus
+- Journal Technologies
+- Takt
+- Miraterra
+- Minitab
+- USAN
+- Quantiq
+- Starbridge
+- Serko
+- Encore
+- NetScout
+- Litera
+- Smarter Agent
+- Evio
+- Gravitate
+- Rocscience
+- Intelliguard
+- Third Wave Systems
+- Engrain
+
+### Chips, hardware & infrastructure
+
+- HP
+- HPE
+- Dell
+- Western Digital
+- Sandisk
+- Seagate
+- Supermicro
+- Keysight
+- Equinix
+- Lenovo
+- Motorola Solutions
+- Corning
+- SK hynix
+- Ciena
+- GlobalFoundries
+- Lumentum
+- Microchip Technology
+- NXP Semiconductors
+- onsemi
+- Renesas Electronics
+- Tokyo Electron
+- Zebra Technologies
+- Nokia
+- LG Electronics
+- Canon (Canon U.S.A.)
+- Panasonic
+- Hitachi (incl. Hitachi Vantara, GlobalLogic)
+- Foxconn (Hon Hai Technology Group)
+- Jabil
+- Digital Realty
+- Vertiv
+- Ericsson
+- Logitech
+- Extreme Networks
+- Infineon Technologies
+- STMicroelectronics
+- Skyworks Solutions
+- Lattice Semiconductor
+- Wolfspeed
+- Kioxia
+- Teradyne
+- Amphenol
+- TE Connectivity
+- Enphase Energy
+- Synaptics
+- Netgear
+- TP-Link
+- Corsair Gaming
+- Razer
+- Xerox
+- iRobot
+- ZT Systems
+- Axcelis Technologies
+- Cirrus Logic
+- CommScope
+- Coherent
+- Entegris
+- FormFactor
+- MKS Instruments
+- Monolithic Power Systems
+- Onto Innovation
+- Qorvo
+- Rambus
+- Semtech
+- Silicon Labs
+- Allegro MicroSystems
+- Tektronix
+- Viavi Solutions
+- Flex
+- Arlo Technologies
+- CyrusOne
+- QTS Data Centers
+- Vantage Data Centers
+- TD Synnex
+- Arrow Electronics
+- Avnet
+- Teledyne
+- Trimble
+- Itron
+- Schweitzer Engineering Laboratories
+- Markforged
+- Cognex
+- Texas Instruments
+- Micron
+- Applied Materials
+- Lam Research
+- KLA
+- Samsung Semiconductor
+- Analog Devices
+- ASML
+- TSMC
+- 10x Genomics
+- Nidec
+- Daifuku
+- AutoStore
+- Thorlabs
+- ASM International
+- Hyve Solutions
+- Adtran
+- SirenOpt
+- Aerotech
+- Integrated Biosciences
+- InterDigital
+- Bitdeer
+- Forge Nano
+- DEKA
+- AlphaOne Robotics
+- Compunetix
+- Ayo Semiconductor
+- Nextpower
+- Pendar Technologies
+- Biointellisense
+- Hottinger Brüel & Kjaer
+- Celestica
+
+### Auto, aerospace & defense
+
+- Ford
+- Boeing
+- Lockheed Martin
+- Honeywell Aerospace
+- GE Aerospace
+- L3Harris
+- Toyota
+- Aptiv
+- NIO
+- XPENG
+- Faraday Future Intelligent Electric
+- Hyundai Motor Group
+- Nissan
+- Subaru
+- DENSO
+- Magna International
+- BorgWarner
+- HARMAN
+- PACCAR
+- Daimler Truck
+- Oshkosh Corporation
+- Polaris Inc.
+- Thales
+- Airbus
+- Saab
+- Rolls-Royce (aerospace; Rolls-Royce North America)
+- Curtiss-Wright
+- Parsons Corporation
+- Bosch (Robert Bosch GmbH; Bosch USA / Bosch Research Sunnyvale)
+- Mercedes-Benz Research & Development North America
+- BMW Group
+- Volkswagen Group of America
+- Honda
+- Stellantis
+- ChargePoint
+- EVgo
+- Electrify America
+- Iridium Communications
+- Virgin Galactic
+- The Goodyear Tire & Rubber Company
+- Spirit AeroSystems
+- Karman Space & Defense
+- Howmet Aerospace
+- Moog
+- Sierra Nevada Corporation
+- Battelle
+- CAE
+- Gulfstream
+- Analytical Mechanics Associates
+- Altamira Technologies
+- GM
+- Scout Motors
+- Ultra (Ultra Electronics)
+- Gentex
+- Stellar Science
+- Innovative Defense Technologies
+- Applied Research Associates
+- Williams International
+- Performance Software
+- METECS
+- Intuitive Research and Technology Corporation
+- ATA Engineering
+- World View (World View Enterprises)
+- Orbis Operations
+- PlanetiQ
+
+### Consumer, media, gaming & retail tech
+
+- Target
+- Home Depot
+- Lowe's
+- Nike
+- Paramount Skydance
+- Fox Corporation
+- NBCUniversal
+- Nordstrom
+- Marriott International
+- Starbucks
+- Warner Bros. Discovery
+- Costco
+- Hilton
+- Albertsons Companies
+- Publix Super Markets
+- The TJX Companies
+- Best Buy
+- Macy's, Inc.
+- Gap Inc.
+- Kohl's
+- CarMax
+- Dollar General
+- Live Nation Entertainment (Ticketmaster)
+- CoStar Group
+- Bose
+- Dyson
+- SharkNinja
+- SiriusXM
+- iHeartMedia
+- Warner Music Group
+- Universal Music Group
+- Sony Music Entertainment
+- Sony Pictures Entertainment
+- Condé Nast
+- Hearst
+- Dow Jones
+- Financial Times
+- Forbes
+- Axios
+- TelevisaUnivision
+- TKO Group Holdings (WWE / UFC)
+- National Basketball Association (NBA)
+- Major League Baseball (MLB)
+- NASCAR
+- Formula 1 (Liberty Media)
+- Sphere Entertainment Co.
+- MSG Entertainment (Madison Square Garden Entertainment)
+- Caesars Entertainment
+- MGM Resorts International
+- Las Vegas Sands
+- BetMGM
+- bet365
+- Hard Rock Digital (Hard Rock Bet)
+- PENN Entertainment
+- Realtor.com (Move, Inc., News Corp)
+- 23andMe (owned by TTAM Research Institute since 2025)
+- WebMD (Internet Brands)
+- Rakuten
+- Depop
+- H-E-B
+- Meijer
+- Wawa
+- 7-Eleven, Inc.
+- Staples
+- AutoZone
+- O'Reilly Automotive
+- BJ's Wholesale Club
+- Williams-Sonoma, Inc.
+- RH (Restoration Hardware)
+- URBN (Urban Outfitters, Anthropologie, Free People)
+- J.Crew Group
+- PVH Corp.
+- VF Corporation
+- Skechers
+- Columbia Sportswear
+- L.L.Bean
+- Abercrombie & Fitch Co.
+- Foot Locker (part of Dick's Sporting Goods)
+- Bass Pro Shops (incl. Cabela's)
+- Academy Sports + Outdoors
+- Chick-fil-A
+- Chipotle Mexican Grill
+- Domino's Pizza
+- Papa John's International
+- Dutch Bros Coffee
+- Wingstop
+- Hasbro (incl. Wizards of the Coast)
+- Mattel
+- The LEGO Group
+- Royal Caribbean Group
+- Four Seasons Hotels and Resorts
+- Choice Hotels International
+- Accor
+- Life Time Group Holdings
+- Topgolf
+- Nielsen
+- Omnicom Group (merged with IPG in 2025)
+- WPP
+- DIRECTV
+- Sephora (LVMH)
+- REI
+- Tapestry (Coach, Kate Spade)
+- Chegg
+- Getty Images Holdings
+- Shutterstock (merging with Getty Images)
+- Wizards of the Coast
+- The Pokémon Company International
+- Teladoc Health
+- News Corp
+- The Washington Post
+- AMC Networks
+- GoPro
+- The RealReal
+- Lululemon
+- Ulta Beauty
+- Dick's Sporting Goods
+- Levi Strauss & Co.
+- Care.com (IAC)
+- Sabre Corporation
+- Pluralsight
+- Codecademy (Skillsoft)
+- Turnitin
+- 2U (edX)
+- College Board
+- ETS (Educational Testing Service)
+- SimpliSafe
+- Wyze Labs
+- NFL (National Football League)
+- Vizio (Walmart)
+- The Weather Company
+- Vox Media
+- BuzzFeed
+- AOL
+- Rumble
+- Newegg
+- GameStop
+- Adidas
+- Under Armour
+- New Balance
+- American Eagle Outfitters
+- Petco
+- JCPenney (Catalyst Brands)
+- Saks Global
+- The ODP Corporation (Office Depot)
+- Carnival Corporation
+- Norwegian Cruise Line Holdings
+- Wyndham Hotels & Resorts
+- Vail Resorts
+- Hertz
+- Cars.com (Cars Commerce)
+- Edmunds
+- Sweetgreen
+- L'Oréal USA
+- Ralph Lauren
+- Victoria's Secret & Co.
+- Bath & Body Works
+- PetSmart
+- IKEA (Ingka Group, US)
+- HelloFresh
+- Wynn Resorts
+- National Hockey League (NHL)
+- PGA TOUR
+- The Associated Press (AP)
+- USA TODAY Co. (formerly Gannett)
+- Lionsgate Studios
+- NPR
+- ESPN
+- Nexstar Media
+- Light & Wonder
+- Arc'teryx
+- Red Ventures
+- Epsilon
+- Amadeus (US)
+- Cox Automotive
+- iSpot.tv
+- QuinStreet
+- Varsity Brands
+- Pogo Technologies
+- Texas Sports Academy
+- O'Reilly Auto Parts
+- Loblaw Companies
+- Nexxen
+- Zoro
+- 84.51°
+- Sinclair
+- Study.com
+- Bask Health
+- Pure
+- Foundation Health
+- Kira Learning
+- edmentum
+- BodySpec
+- Bags
+- Sorenson
+- Constructive Dialogue Institute
+- Appodeal
+- Madhive
+- Miami HEAT
+- OUTFRONT Media
+- Zendrop
+- Multi Media
+
+### Consulting & IT services
+
+- Accenture
+- Deloitte
+- PwC
+- EY
+- KPMG
+- Bain
+- Capgemini
+- Infosys
+- Guidehouse
+- Cognizant
+- CDW
+- DXC Technology
+- Ingram Micro
+- Publicis Groupe (incl. Publicis Sapient)
+- Grant Thornton
+- RSM US
+- Baker Tilly
+- Crowe
+- Protiviti (Robert Half subsidiary)
+- Kearney
+- AlixPartners
+- FTI Consulting
+- Gartner
+- Kyndryl
+- Unisys
+- Atos
+- CACI International
+- Jacobs Solutions
+- WTW (Willis Towers Watson)
+- Wipro
+- ZS Associates
+- Slalom
+- West Monroe
+- EPAM Systems
+- HCLTech
+- Tech Mahindra
+- Publicis Sapient
+- Oliver Wyman
+- CGI
+- Rackspace Technology
+- NTT DATA
+- Genpact
+- TEKsystems (Allegis Group)
+- RAND Corporation
+- Robert Half
+- Tata Consultancy Services (TCS)
+- Huron
+- Ankura
+- Capco
+- EXL
+- Persistent Systems
+- Hexaware
+- Synechron
+- Conduent
+- LTIMindtree
+- Virtusa
+- Globant
+- Perficient
+- World Wide Technology (WWT)
+- Insight Enterprises
+- Mphasis
+- Concentrix
+- L.E.K. Consulting
+- Prosidian Consulting
+- Analytic Partners
+- Sev1Tech
+- Datalab USA
+- WebFX
+- AHEAD
+- PMG
+- Quest Global
+- Centific
+- MetroStar
+- Trace3
+- McKinsey
+- BCG X
+- Thoughtworks
+- Konrad Group
+- Akima
+- LMI
+- Axle
+- ICF
+- Urban Science
+- Jahnel Group
+- Pariveda Solutions
+- CapTech Consulting
+- 66 Degrees
+- CrossCountry Consulting
+- Codazen
+- IMEG
+- CliftonLarsonAllen
+- Fujitsu
+- RoviSys
+- NewRocket
+- Atomic Object
+- EAi Technologies
+- SEP
+- Techstra Solutions
+- Zensar
+- The Brattle Group
+- Hardin Design
+- Milliman
+- MetaPhase
+- ActioNet
+- DMC Engineering
+- SZNS Solutions
+- Myriad360
+- Perr&Knight
+- WonderBotz
+- Eide Bailly
+- Sparksoft
+- Udig
+- Resultant
+- Harbor
+- Marcus Thomas
+- Ryan
+- eClerx
+- TOGA Technology
+- Sigla
+- Nebo
+- Elliott Davis
+- Gainwell Technologies
+- CleanSlate Technology Group
+
+### Traditional companies with large tech orgs
+
+- Verizon
+- AT&T
+- T-Mobile
+- Comcast
+- Optum (UnitedHealth Group)
+- CVS Health
+- Johnson & Johnson
+- FedEx
+- Delta
+- United Airlines
+- State Farm
+- Progressive
+- Liberty Mutual
+- USAA
+- John Deere
+- Caterpillar
+- P&G
+- ExxonMobil
+- Travelers
+- Cox
+- McDonald's
+- Cummins
+- Boston Scientific
+- Honeywell Technologies
+- Southwest Airlines
+- UPS
+- Humana
+- Allstate
+- Chevron
+- American Airlines
+- Nationwide
+- Elevance Health
+- Cigna
+- Kaiser Permanente
+- Charter Communications (Spectrum)
+- Walgreens
+- Kroger
+- Siemens
+- McKesson
+- Cardinal Health
+- Cencora
+- Centene
+- HCA Healthcare
+- PepsiCo
+- The Coca-Cola Company
+- Pfizer
+- Merck & Co. (MSD)
+- Eli Lilly and Company
+- AbbVie
+- Bristol Myers Squibb
+- Amgen
+- Gilead Sciences
+- Thermo Fisher Scientific
+- Abbott Laboratories
+- Medtronic
+- Stryker
+- GE Vernova
+- GE HealthCare
+- Johnson Controls
+- Emerson Electric
+- 3M
+- Union Pacific
+- Lumen Technologies
+- Optimum Communications (formerly Altice USA)
+- Sysco
+- MetLife
+- Prudential Financial
+- New York Life Insurance Company
+- AIG (American International Group)
+- Northwestern Mutual
+- MassMutual
+- The Hartford
+- Aflac
+- Marsh McLennan
+- Aon plc
+- NextEra Energy
+- Duke Energy
+- Medline Industries
+- Kenvue
+- Ross Stores
+- Avis Budget Group
+- Enterprise Mobility (formerly Enterprise Holdings)
+- U-Haul (U-Haul Holding Company)
+- AstraZeneca
+- Roche
+- GSK
+- Moderna
+- Novartis
+- Regeneron
+- Sanofi
+- Takeda Pharmaceutical
+- Danaher
+- Agilent Technologies
+- BD (Becton, Dickinson and Company)
+- Baxter International
+- Dexcom
+- Insulet
+- MiniMed
+- Edwards Lifesciences
+- Philips (Royal Philips)
+- Hologic
+- ResMed
+- Zimmer Biomet
+- IQVIA
+- Labcorp
+- Molina Healthcare
+- Blue Shield of California
+- Highmark Health
+- Cleveland Clinic
+- Mass General Brigham
+- Northwell Health
+- Chubb
+- Farmers Insurance (Farmers Group, Zurich Insurance Group)
+- American Family Insurance
+- Lincoln Financial
+- Pacific Life
+- Voya Financial
+- Guardian Life Insurance Company of America
+- Markel Group
+- CNA Financial
+- Zurich Insurance Group (Zurich North America)
+- Shell plc (Shell USA)
+- bp
+- Phillips 66
+- Marathon Petroleum
+- Valero Energy
+- Halliburton
+- Baker Hughes
+- Southern Company
+- Pacific Gas and Electric Company (PG&E)
+- Edison International (Southern California Edison)
+- Constellation Energy
+- Dominion Energy
+- ABB
+- Rockwell Automation
+- Eaton Corporation
+- Carrier Global
+- Trane Technologies
+- Otis Worldwide
+- Illinois Tool Works (ITW)
+- Stanley Black & Decker
+- Milwaukee Tool (Techtronic Industries)
+- GE Appliances (a Haier company)
+- Wabtec (Westinghouse Air Brake Technologies)
+- Dow Inc.
+- Corteva Agriscience
+- Ecolab
+- Sherwin-Williams
+- PPG Industries
+- Nucor
+- Koch Inc. (Koch Industries)
+- Mars, Incorporated
+- Mondelez International
+- The Kraft Heinz Company
+- The Hershey Company
+- Unilever
+- Nestlé
+- The Clorox Company
+- Tyson Foods
+- Anheuser-Busch (AB InBev)
+- W.W. Grainger (Grainger)
+- CSX Corporation
+- Norfolk Southern
+- A.P. Moller-Maersk
+- XPO, Inc.
+- C.H. Robinson
+- Ryder System
+- JetBlue Airways
+- WM (Waste Management)
+- EchoStar (DISH, Boost Mobile, Sling)
+- Iron Mountain
+- JLL (Jones Lang LaSalle)
+- Cushman & Wakefield
+- Lennar
+- H&R Block
+- ADT
+- Cintas
+- Zoetis
+- Novo Nordisk
+- Schneider Electric
+- Alaska Airlines (Alaska Air Group)
+- Pearson
+- McGraw Hill
+- CBRE Group
+- Yum! Brands
+- Hyatt Hotels Corporation
+- IHG Hotels & Resorts
+- Viasat
+- Parker Hannifin
+- Whirlpool Corporation
+- Sunrun
+- ConocoPhillips
+- SLB
+- Dollar Tree
+- Tractor Supply Company
+- Inspire Brands
+- Restaurant Brands International
+- Wendy's
+- Darden Restaurants
+- Ahold Delhaize USA
+- The Estée Lauder Companies
+- J.B. Hunt Transport Services
+- DHL (DHL Group, US)
+- Amtrak
+- Mayo Clinic
+- Biogen
+- Vertex Pharmaceuticals
+- Bayer
+- Boehringer Ingelheim
+- Arthur J. Gallagher & Co.
+- Allianz (Allianz Life / Allianz Global Investors US)
+- Mutual of Omaha
+- John Hancock (Manulife)
+- Transamerica (Aegon)
+- Unum Group
+- Erie Insurance Group (Erie Indemnity)
+- Stanford Health Care
+- Ascension
+- Cedars-Sinai
+- Mount Sinai Health System
+- NYU Langone Health
+- Memorial Sloan Kettering Cancer Center
+- Quest Diagnostics
+- Align Technology
+- DuPont de Nemours
+- BASF
+- Linde plc
+- Cargill
+- ADM (Archer Daniels Midland)
+- CNH (CNH Industrial)
+- General Mills
+- Keurig Dr Pepper
+- Colgate-Palmolive
+- Kimberly-Clark
+- Molson Coors Beverage Company
+- Constellation Brands
+- BNSF Railway
+- Exelon
+- Consolidated Edison (Con Edison)
+- Aramark
+- Siemens Healthineers
+- Health Care Service Corporation (HCSC)
+- Intermountain Health
+- Providence
+- Sutter Health
+- UPMC
+- CommonSpirit Health
+- Uline
+- American Electric Power
+- DaVita
+- Genuine Parts Company
+- Auto-Owners Insurance
+- Berkshire Hathaway Energy
+- Xylem
+- Wellmark
+- BlueCross BlueShield of South Carolina
+- World Kinect
+- Acuity Inc.
+- AAA Club Alliance
+- Mercury Insurance
+- Westinghouse Electric Company
+- ASSA ABLOY
+- Viridien
+- Primetals Technologies
+- Caris Life Sciences
+- NOV
+- Wood Mackenzie
+- Barry-Wehmiller
+- Vizient
+- Eversource Energy
+- BlueCross BlueShield of Tennessee
+- Arkansas Blue Cross and Blue Shield
+- ERCOT
+- NRG Energy
+- Airgas
+- Niagara Bottling
+- CLEAResult
+- TDS Telecom
+- MultiCare Health System
+- U.S. Venture
+- ZOLL Medical
+- Medpace
+- Blue Cross Blue Shield of Arizona
+- Daikin Applied
+- LivaNova
+- MillerKnoll
+- Evolent
+- Canadian Tire
+- Smithfield Foods
+- Insperity
+- Cleveland-Cliffs
+- Sonepar
+- Terex
+- Exelixis
+- Pentair
+- Bio-Techne
+- Alliant Energy
+- Extra Space Storage
+- MedImpact
+- D.R. Horton
+- GuideWell Mutual
+- Globus Medical
+- Allegion
+- Sentry Insurance
+- Dillard's
+- RLI
+- Empire State Realty Trust
+- CDPHP
+- McMaster-Carr
+- Prime Controls
+- 84 Lumber
+- Laborie Medical Technologies
+- Zepto Life Technology
+- Empower Pharmacy
+- Rise Internet
+- Acuity Insurance
+- Vertex Service Partners
+- TransCore
+- Calyx Containers
+- Meyer Distributing
+- Zotec Partners
+- CHEP
+- Blue Cross Blue Shield of Massachusetts
+- Oceaneering
+- Clean Harbors
+- Daikin Comfort
+- Specialized
+- KSB
+- Promega
+- Stuller
+- Oxbridge Health
+- Mead & Hunt
+- Simpson Strong-Tie
+- FedEx Freight
+- Bruno Independent Living Aids
+- NetJets
+- CoorsTek
+- Republic Services
+- Trafigura
+- Little Caesars
+- Nabors
+- Vermeer
+- Diesel Laptops
+- Gorbel
+- New Jersey Resources
+- Nova Biomedical
+- Tandem Diabetes Care
+- CHS

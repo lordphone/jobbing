@@ -10,10 +10,8 @@ import re
 import urllib.error
 import urllib.request
 
-from . import paths  # puts the shared scripts on the path
-import boardread
-import common
-from boardread import Blocked, Failed, J, ago, day, text
+from . import boardread, common, paths
+from .boardread import Blocked, Failed, J, ago, day, text
 
 SITES = {'builtin': ('Built In', 'https://builtin.com/jobs/dev-engineering/entry-level'),
          'handshake': ('Handshake', 'https://joinhandshake.com/find-jobs/'),
@@ -266,10 +264,15 @@ def found_before(new=None):
     except FileNotFoundError:
         have = {}
     if new:
-        with open(path + '.tmp', 'w') as f:
-            json.dump({**have, **new}, f, indent=0)
-        os.replace(path + '.tmp', path)
+        save('short_links.json', {**have, **new})
     return have
+
+
+def save(name, data):
+    path = os.path.join(paths.VAR, name)
+    with open(path + '.tmp', 'w') as f:
+        json.dump(data, f, indent=0)
+    os.replace(path + '.tmp', path)
 
 
 def github(known, resolve=final_link):
@@ -302,6 +305,7 @@ def github(known, resolve=final_link):
         else:
             unknown += 1
     found_before(new)
+    save('public_lists.json', [(j['company'], j['title'], j['url']) for j in out.values() if common.is_role(j['title'])])  # `health` checks our boards against them
     return list(out.values()), f'read {len(out)}' + (f'; {unknown} short links led nowhere' if unknown else '')
 
 

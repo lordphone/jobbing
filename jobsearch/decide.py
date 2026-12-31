@@ -1,7 +1,5 @@
 """Facts and preferences in, a decision out. No network, no database, no agents."""
-from . import paths, titles
-
-import common
+from . import common, paths, titles
 
 # judging: 'rules' applies the fixed rules to the facts; 'fit' takes the agent's own judgment, except for three hard rules
 DEFAULTS = {'max_required_years': 2, 'roles': ['software', 'adjacent'], 'class_year': 2027, 'judging': 'rules', 'since': '', 'undated_since': ''}

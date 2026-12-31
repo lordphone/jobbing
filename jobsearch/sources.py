@@ -5,15 +5,7 @@ import json
 import os
 import re
 
-from . import paths
-import boardread
-import common
-import sweep as old
-from sweep_apply import owner
-
-from . import eightfold, lists, websites
-
-boardread.DEEP = True  # this search reads every board to the end; the old one keeps its page limits
+from . import boardread, common, eightfold, lists, paths, postings, websites
 
 Board = collections.namedtuple('Board', 'spec company tier names', defaults=((),))
 
@@ -33,7 +25,7 @@ AFTER_MARK = ((r'workforcenow\.adp\.com/.*recruitment\.html', 'jobId'), (r'[\w.-
 
 
 def key(url):
-    """One key per posting, whichever link shows it. The old search's keys, except where they merged different postings."""
+    """One key per posting, whichever link shows it. `pkey`, except where that would merge different postings."""
     m = re.search(r'//(?:www\.)?([^?]+).*#job-([\w-]+)$', url or '')
     if m:  # a page that lists jobs without a link of their own
         return f'{m[1].rstrip("/").lower()}#{m[2]}'
@@ -56,7 +48,7 @@ def key(url):
     m = re.search(r'//jobs\.jobvite\.com/(?:[^/]+/)+job/(\w+)', url or '')
     if m:  # Jobvite's ids differ by case alone
         return f'jobvite:{m[1]}'
-    return old.pkey(url)
+    return postings.pkey(url)
 
 
 def boards():
@@ -71,10 +63,10 @@ def browser_spec(company):
 def scripted():
     tier = {c['name']: c['tier'] for c in common.load_companies()}
     out = []
-    for s, cs in old.specs().items():
+    for s, cs in postings.specs().items():
         if s in REPLACED:
             continue
-        c = owner(s, cs)  # a board several companies share belongs to the one it is named after
+        c = postings.owner(s, cs)  # a board several companies share belongs to the one it is named after
         out.append(Board(s, c, tier.get(c, 5), tuple(cs)))
     out += [Board(s, c, tier.get(c, 5), (c,)) for s, c in own_boards()]
     return out
@@ -92,14 +84,14 @@ REPLACED = {'ashby:magic.dev'}  # gone; web:magic reads the company's own page
 
 
 def own_boards():
-    """Boards only this search reads: companies' own pages, and shared systems the old search had no address for."""
+    """Boards the company list doesn't name: companies' own pages, and shared systems the company list has no address for."""
     return [(f'web:{n}', c) for n, (c, _) in websites.SITES.items()] + [('ashby:whatnot', 'Whatnot')] + [(s, c) for s, (c, _) in BROWSER.items()]
 
 
 def unscripted():
     """Companies with a careers page and no board a script can read: (company, tier, page)."""
     have = {c for b in scripted() for c in b.names}
-    with open(os.path.join(paths.TIMELINE, 'sources.csv')) as f:
+    with open(os.path.join(paths.COMPANIES, 'sources.csv')) as f:
         return [(r['Company'], int(r['Tier']), r['Jobs page']) for r in csv.DictReader(f) if r['Company'] not in have]
 
 
@@ -109,7 +101,7 @@ HOSTED = {'gem': 'https://jobs.gem.com/', 'ashby': 'https://jobs.ashbyhq.com/', 
 
 def pages():
     """The careers page of each company, from the company list."""
-    with open(os.path.join(paths.TIMELINE, 'sources.csv')) as f:
+    with open(os.path.join(paths.COMPANIES, 'sources.csv')) as f:
         return {r['Company']: r['Jobs page'] for r in csv.DictReader(f)}
 
 
@@ -204,9 +196,9 @@ def read_posting(url, spec, title=''):
         if lists.is_list(spec) and re.match(r'https://(?:builtin\.com|app\.joinhandshake\.com)/', url):
             text, extra = lists.posting(url)
         elif lists.is_list(spec):  # the employer's own link: its address says which job system it is
-            text, extra = old.text_of({'url': url, 'spec': old.board_of(url) or 'gh:'})
+            text, extra = postings.text_of({'url': url, 'spec': postings.board_of(url) or 'gh:'})
         else:
-            text, extra = (websites.posting(url), {}) if kind(spec) == 'web' else old.text_of({'url': url, 'spec': spec})
+            text, extra = (websites.posting(url), {}) if kind(spec) == 'web' else postings.text_of({'url': url, 'spec': spec})
     except Exception as e:  # one odd page must not stop a run; the reason is logged with the job
         return 'failed', '', {'error': f'{type(e).__name__}: {str(e)[:150]}'}
     if text in ('closed', 'missing'):

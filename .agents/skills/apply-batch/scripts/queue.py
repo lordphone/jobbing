@@ -2,11 +2,11 @@
 """Queue for applying to many postings at once. State lives in applications/queue.json; the human view is
 applications/QUEUE.md (rewritten on every command). Run from the repo root.
 
-  queue.py targets [--exclude "Apple,Microsoft"] [--drafts-since YYYY-MM-DD] [-- recent.py args]
-        build the queue from recent.py's table: drop excluded companies, classify each posting's application
+  queue.py targets [--exclude "Apple,Microsoft"] [--drafts-since YYYY-MM-DD] [-- `jobsearch recent` args]
+        build the queue from the job search's list (python3 -m jobsearch recent): drop excluded companies, classify each posting's application
         system, and number them (deadline first, then tier). Every posting starts as `check`: this script never
         decides that he already applied, an agent does (SKILL.md, step 1). --drafts-since also queues every TRACKER.md draft dated that day or later, so a
-        resumed run keeps postings that have aged out of recent.py's window
+        resumed run keeps postings that have aged out of the list's window
   queue.py draft ID SLUG  the posting has a draft in TRACKER.md: resume that folder instead of building a new one
   queue.py built ID SLUG  the entry's resume is in applications/SLUG: add its tracker_row.md to TRACKER.md
   queue.py next [N]       print the next N entries ready for a form agent (built, guest form), default 5
@@ -23,16 +23,16 @@ REPO = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), 
 Q = os.path.join(REPO, 'applications', 'queue.json')
 MD = os.path.join(REPO, 'applications', 'QUEUE.md')
 TRACKER = os.path.join(REPO, 'applications', 'TRACKER.md')
-RECENT = os.path.join(REPO, '.agents', 'skills', 'full-search', 'scripts', 'recent.py')
+RECENT = [sys.executable, '-W', 'ignore', '-m', 'jobsearch', 'recent', '--json']  # run from REPO
 STATES = ['check', 'new', 'building', 'built', 'signin', 'running', 'blocked', 'submitted', 'skipped']
 
 # Application systems. Guest forms an agent can finish alone; sign-in systems need his account first.
 ATS = [('greenhouse', r'greenhouse|gh_jid|careerpuck'), ('ashby', r'ashbyhq'), ('lever', r'lever\.co'),
        ('smartrecruiters', r'smartrecruiters'), ('rippling', r'rippling'), ('dover', r'dover\.com'),
        ('workday', r'myworkdayjobs'), ('icims', r'icims|careers\.amd\.com|careers\.planview\.com'),
-       ('oracle', r'oraclecloud'), ('successfactors', r'sapsf\.com|successfactors'), ('avature', r'avature|jobs\.intuit\.com|careers\.synopsys\.com'),
+       ('oracle', r'oraclecloud'), ('successfactors', r'sapsf\.com|successfactors'), ('avature', r'avature|jobs\.intuit\.com|careers\.synopsys\.com'), ('handshake', r'joinhandshake'),
        ('other', r'.')]
-SIGNIN = {'workday', 'icims', 'oracle', 'avature', 'successfactors'}
+SIGNIN = {'workday', 'icims', 'oracle', 'avature', 'successfactors', 'handshake'}
 
 
 def ats(url):
@@ -78,22 +78,14 @@ def cmd_targets(args):
         args = args[:args.index('--')]
     if '--exclude' in args:
         excl = [x.strip().lower() for x in args[args.index('--exclude') + 1].split(',') if x.strip()]
-    out = subprocess.run([sys.executable, RECENT] + rest, capture_output=True, text=True, check=True).stdout
+    out = subprocess.run(RECENT + rest, cwd=REPO, stdout=subprocess.PIPE, text=True, check=True).stdout
     q = []
-    for l in out.split('\n'):
-        if not l.startswith('| ') or l.startswith('| Posted'):
+    for j in json.loads(out):
+        if any(e in j['company'].lower() for e in excl):
             continue
-        c = cells(l)
-        m = re.match(r'\[(.*)\]\((.*)\)', c[3])
-        if not m:
-            continue
-        role, url = m.groups()
-        company = c[2]
-        if any(e in company.lower() for e in excl):
-            continue
-        r = {'company': company, 'role': role, 'url': url, 'tier': int(c[4]), 'location': c[5],
-             'deadline': c[6] if c[6] != '—' else '', 'ats': ats(url), 'state': 'check', 'slug': '', 'note': ''}
-        q.append(r)
+        maybe = 'maybe the same as: ' + '; '.join(j['maybe_applied']) if j['maybe_applied'] else ''  # a hint for the agent that checks
+        q.append({**{k: j[k] for k in ('company', 'role', 'url', 'tier', 'location', 'deadline')},
+                  'ats': ats(j['url']), 'state': 'check', 'slug': '', 'note': maybe})
     if '--drafts-since' in args:
         since = args[args.index('--drafts-since') + 1]
         for t in tracker_rows().values():

@@ -85,6 +85,9 @@ ALTER TABLE decisions ADD COLUMN rules_why TEXT;
 """, """
 -- {source: signature}: the same posting reads differently in the board's list and on its page, so each is compared only with itself
 ALTER TABLE jobs ADD COLUMN desc_sigs TEXT NOT NULL DEFAULT '{}';
+""", """
+-- an agent's answer to whether a job is one he applied to under another link. same: 1, 0, or NULL when it couldn't tell
+CREATE TABLE compared (job_key TEXT NOT NULL, application TEXT NOT NULL, same INTEGER, why TEXT NOT NULL, at TEXT NOT NULL, PRIMARY KEY (job_key, application));
 """]
 
 

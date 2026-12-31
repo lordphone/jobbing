@@ -10,8 +10,7 @@ import re
 import threading
 import time
 
-from . import paths, places, sources, titles
-import common
+from . import common, paths, places, sources, titles
 from .decide import LISTED
 from .db import later, now, pack, unpack
 
@@ -104,7 +103,7 @@ class Samples:
 # ---- descriptions ----
 def signature(title, text):
     """A hash of every line a saved fact can rest on. New words elsewhere (an office move, a slogan) don't change it."""
-    o = sources.old
+    o = sources.postings
     keep = {re.sub(r'\W+', ' ', x).strip().lower() for x in o.sentences(text)
             if any(p.search(x) for p in (o.KEEP, o.ELIG, o.NOSPONSOR, o.DEADLINE, o.DUTIES, o.CODE))}
     return hashlib.sha256('\n'.join([title.lower(), *sorted(keep)]).encode()).hexdigest()[:20]
@@ -117,7 +116,7 @@ def better_place(have, new):
     """The new place, unless it says less than the one we have ("Canada" for "Toronto, ON, Canada")."""
     if not have or not new:
         return new or have
-    less = sources.old.place(new) == 'maybe' or COUNTRY.fullmatch(new) or set(words(new)) < set(words(have))
+    less = sources.postings.place(new) == 'maybe' or COUNTRY.fullmatch(new) or set(words(new)) < set(words(have))
     return have if less else new
 
 
@@ -146,7 +145,7 @@ def save_description(store, key, text, source):
         if row['sig'] and row['sig'] != sig:
             store.event('job.edited', key, field='description', before=row['desc_hash'], after=h, source=source)
             store.count('descriptions changed')
-            if sources.old.req_hash(row['title'], before) != sources.old.req_hash(row['title'], text):
+            if sources.postings.req_hash(row['title'], before) != sources.postings.req_hash(row['title'], text):
                 forget_old_verdict(store, key)
     store.do('UPDATE jobs SET desc_hash = ?, sig = ? WHERE key = ?', h, sig, key)
 
@@ -223,7 +222,7 @@ def save_job(store, board, j, samples):
                 forget_old_verdict(store, key)
         # a new place counts only when the list itself changed: otherwise the fuller one from the posting's page stays
         moved = j['loc'] and j['loc'] != row['list_loc'] and (row['list_loc'] or not row['loc'])
-        loc = j['loc'] if moved and not (sources.old.place(j['loc']) == 'maybe' and row['loc']) else row['loc']
+        loc = j['loc'] if moved and not (sources.postings.place(j['loc']) == 'maybe' and row['loc']) else row['loc']
         if loc != row['loc']:
             store.event('job.edited', key, field='loc', before=row['loc'], after=loc)
         store.do('UPDATE jobs SET spec = ?, company = ?, tier = ?, title = ?, title_ok = ?, loc = ?, list_loc = ?, url = ?, label = ?, posted = ?, '
@@ -727,7 +726,7 @@ def read_pages(store, todo, read, deadline, what, pages, log):
     boards = Breaker({}, bad=('failed',), default=POSTING_FAILS)  # one company's pages can fail while its job system is fine
 
     def board(r):  # these lists' links lead to hundreds of sites
-        return sources.old.board_of(r['url']) or re.sub(r'^https?://([^/]+).*', r'\1', r['url']) if r['spec'] in ('github:', 'jobright:') else r['spec']
+        return sources.postings.board_of(r['url']) or re.sub(r'^https?://([^/]+).*', r'\1', r['url']) if r['spec'] in ('github:', 'jobright:') else r['spec']
 
     def one(r):
         if r['spec'] in sources.PAGES_NEED_BROWSER or not boards.allows(board(r)):

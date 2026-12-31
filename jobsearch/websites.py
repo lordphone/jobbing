@@ -3,7 +3,7 @@ import html
 import json
 import re
 
-import boardread as B
+from . import boardread as B
 
 J, text, Failed = B.J, B.text, B.Failed
 

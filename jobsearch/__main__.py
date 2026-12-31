@@ -61,11 +61,25 @@ def parser():
     i.add_argument('--reader', required=True, help='the model that read them')
     pb = add('publish', 'decide again and write jobsearch/LIST.md')
     pb.add_argument('--force', action='store_true')
+    add('applied-to-check', 'list the jobs an agent has to compare with his applications')
+    co = add('compared', 'save what agents answered to applied-to-check')
+    co.add_argument('files', nargs='+')
+    rc = add('recent', 'the table of open jobs he has not applied to')
+    rc.add_argument('--days', type=int, default=7, help='posted, or without a date discovered, in this many days')
+    rc.add_argument('--max-tier', type=int, default=5)
+    rc.add_argument('--any-location', action='store_true', help='also outside his areas; most of those no agent has read, so few are judged')
+    rc.add_argument('--posted', action='store_true', help='only jobs whose own posted date is in the window')
+    rc.add_argument('--all', action='store_true', help='every open one, by tier')
+    rc.add_argument('--stretches', action='store_true', help='stretches too, not only good fits')
+    rc.add_argument('--json', action='store_true', help='for a script')
+    rc.add_argument('--out', help='write it to this file')
     r = add('report', 'what a run did')
     r.add_argument('run', nargs='?', type=int)
     add('summary', 'what happened since the boards were last read, added up')
     add('health', 'is it working? exits 1 when a measure fails')
     add('queue', 'what is waiting for agents, and boards that need a browser')
+    tx1 = add('text', "print a posting's saved description")
+    tx1.add_argument('url')
     w = add('why', 'the full history of one posting')
     w.add_argument('url')
     t = add('title', 'what the title filter does with a title')
@@ -147,6 +161,12 @@ def run(store, a):
             print('not returned yet:', left)
     elif a.command == 'publish':
         listing.publish(store, preferences(), force=a.force)
+    elif a.command == 'applied-to-check':
+        listing.redecide(store, preferences())  # jobs agents read since the last list count too
+        print('\n'.join(listing.to_check(store)))
+    elif a.command == 'compared':
+        for name in a.files:
+            listing.compared(store, name)
     elif a.command == 'label':
         if not measure.label(store, a.url, a.good == 'yes', ' '.join(a.reason)):
             print('this posting was never saved' + (', so it counts as a miss' if a.good == 'yes' else ''))
@@ -163,6 +183,23 @@ def show(store, a):
         print(measure.report(store, a.run))
     elif a.command == 'summary':
         print(measure.summary(store))
+    elif a.command == 'text':
+        r = store.one('SELECT * FROM jobs WHERE key = ?', sources.key(a.url))
+        if not r or not r['desc_hash']:
+            print('no description saved' if r else 'this posting was never saved')
+            return 1
+        print(f'{r["company"]}: {r["title"]}\n{r["loc"]}\nposted {r["posted"] or "unknown"}, page last read {r["desc_at"]}'
+              + (f', CLOSED {r["closed"]}' if r['closed'] else '') + f'\n\n{reading.body(store, r)}')
+    elif a.command == 'recent':
+        what, rows = listing.recent(store, preferences(), a.days, a.max_tier, a.any_location, a.posted, a.all, a.stretches)
+        text = json.dumps(listing.as_data(rows), indent=1, ensure_ascii=False) if a.json else listing.table(what, rows)
+        if a.json:
+            print(what, file=sys.stderr)  # the script gets clean data; whoever runs it still sees what was left out
+        if a.out:
+            with open(a.out, 'w') as f:
+                f.write(text + '\n')
+        else:
+            print(text)
     elif a.command == 'why':
         print(measure.why(store, a.url))
     elif a.command == 'title':
@@ -205,7 +242,7 @@ def main(argv=None):
     a = parser().parse_args(argv)
     store = Store()
     try:
-        if a.command in ('report', 'summary', 'why', 'title', 'health', 'sheet', 'queue', 'drops', 'check', 'undescribed'):
+        if a.command in ('report', 'summary', 'why', 'title', 'health', 'sheet', 'queue', 'recent', 'text', 'drops', 'check', 'undescribed'):
             return show(store, a)
         with store.run(a.command, **{k: v for k, v in vars(a).items() if k != 'command' and v not in (None, False)}) as s:
             run(s, a)

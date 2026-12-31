@@ -2,9 +2,7 @@
 import json
 import re
 
-from . import titles
-
-import common
+from . import common, titles
 
 AREAS = tuple(common.AREAS)
 WHERE = ('in', 'out', 'unknown')

@@ -291,7 +291,7 @@ class Failures(Case):
 
     def test_ashby_posting_with_the_api_off_is_not_closed(self):
         page = 'window.__appData = {"posting": {"descriptionHtml": "<p>' + TEXT * 3 + '</p>", "locationName": "Austin, TX"}};'
-        with mock.patch.object(sources.old, 'text_of', return_value=('closed', {})):
+        with mock.patch.object(sources.postings, 'text_of', return_value=('closed', {})):
             with mock.patch.object(sources.boardread, 'fetch', return_value=page):
                 self.assertEqual(sources.read_posting('https://jobs.ashbyhq.com/x/1', 'ashby:x')[0], 'ok')
             with mock.patch.object(sources.boardread, 'fetch', return_value='window.__appData = {"posting": null};'):
@@ -301,7 +301,7 @@ class Failures(Case):
         long = 'Conception de logiciels embarques avec toute une equipe. ' * 20
         for page, want in ((f'<h1>Data Engineer</h1><p>{long}</p>', 'ok'), (f'<h1>Other Job</h1><p>{long}</p>', 'failed'), ('<h1>Data Engineer</h1>', 'failed'),
                            ('Data Engineer {"a": "b", "c": "d"}' * 40, 'failed'), (f'Data Engineer is no longer accepting applications. {long}', 'closed'), (None, 'closed')):
-            with mock.patch.object(sources.old, 'text_of', return_value=(None, {})), mock.patch.object(sources.boardread, 'fetch', return_value=page):
+            with mock.patch.object(sources.postings, 'text_of', return_value=(None, {})), mock.patch.object(sources.boardread, 'fetch', return_value=page):
                 self.assertEqual(sources.read_posting('https://x.com/job/1', 'sf:x.com', 'Data Engineer')[0], want, str(page)[:40])
 
     def test_changed_careers_page_is_a_failure_not_an_empty_board(self):
@@ -707,13 +707,74 @@ class Listing(Case):
         with open(self.out) as f:
             self.assertNotIn('/1000)', f.read())
 
-    def test_applied_by_id_or_title_under_another_link(self):
+    def similar(self):
+        """Two jobs that look like applications under other links: one by its title, one by a number."""
         with open(self.tracker, 'a') as f:
-            f.write('| 2026-12-01 | Acme | Platform Engineer | https://elsewhere.com/x | applied | — | | | |\n'
+            f.write('| 2026-12-01 | Acme | Platform Engineer | https://elsewhere.com/x | applied | — | acme-platform | | |\n'
                     '| 2026-12-01 | Parent of Acme | Other | https://elsewhere.com/y | rejected | — | | | 87654321; note |\n')
         self.s.do("UPDATE jobs SET title = 'Platform Engineer' WHERE key = ?", key(5))
         self.s.do("UPDATE jobs SET url = 'https://acme.com/jobs/87654321' WHERE key = ?", key(6))
-        self.assertEqual(self.publish(), 37)
+
+    def compare(self, **answers):
+        """An agent's round: {application id: same}."""
+        with self.s.run('applied-to-check'):
+            made = L.to_check(self.s, self.tracker)
+        for name in made:
+            pairs = json.load(open(name))
+            with open(pairs[0]['save_to'], 'w') as f:
+                json.dump({p['id']: {'same': answers[p['application']['id']], 'why': 'read both'} for p in pairs if p['application']['id'] in answers}, f)
+            with self.s.run('compared'):
+                L.compared(self.s, pairs[0]['save_to'])
+        return made
+
+    def test_a_script_never_decides_he_applied_under_another_link(self):
+        self.publish()
+        self.similar()
+        self.assertEqual(self.publish(), 39)
+        self.assertIn('maybe the same as your applied of Dec 1, Platform Engineer', self.text())
+
+    def test_an_agent_decides_it_and_is_asked_once(self):
+        self.publish()
+        self.similar()
+        other = '2026-12-01 Parent of Acme Other'
+        self.compare(**{'acme-platform': True, other: False})
+        self.assertEqual(self.publish(), 38)
+        self.assertNotIn('maybe the same', self.text())
+        self.assertEqual(self.compare(), [])
+
+    def test_an_unsure_agent_leaves_the_job_with_its_note(self):
+        self.publish()
+        self.similar()
+        self.compare(**{'acme-platform': None})
+        self.assertEqual(self.publish(), 39)
+        self.assertIn('maybe the same', self.text())
+        self.assertEqual(len(self.compare()), 1, 'the pair nobody answered is asked again')
+
+    def recent(self, **k):
+        return L.recent(self.s, PREFS, tracker=self.tracker, **k)
+
+    def test_recent_shows_the_window_and_what_the_last_run_added(self):
+        self.publish()
+        self.s.do("UPDATE jobs SET posted = '2026-01-01'")
+        self.s.do("UPDATE jobs SET posted = ? WHERE key = ?", db.now()[:10], key(7))
+        self.s.do("UPDATE published SET at = '2026-01-01 00:00:00'")
+        self.assertEqual([r['key'] for r in self.recent()[1]], [key(7)])
+        self.s.do('UPDATE published SET keys = ?', json.dumps([key(n) for n in range(40) if n != 8]))
+        self.assertEqual({(r['key'], r['new']) for r in self.recent()[1]}, {(key(7), False), (key(8), True)})
+        self.assertEqual(len(self.recent(everything=True)[1]), 39)
+
+    def test_recent_says_how_many_stretches_it_leaves_out(self):
+        self.publish()
+        self.s.do("UPDATE decisions SET verdict = 'stretch' WHERE job_key = ?", key(7))
+        what, rows = self.recent(everything=True)
+        self.assertEqual(len(rows), 38)
+        self.assertIn('Left out: 1 stretches', what)
+        self.assertEqual(len(self.recent(everything=True, stretches=True)[1]), 39)
+
+    def test_recent_gives_scripts_plain_dates(self):
+        self.publish()
+        self.s.do("UPDATE jobs SET ends = '2027-01-05' WHERE key = ?", key(7))
+        self.assertIn('2027-01-05', {j['deadline'] for j in L.as_data(self.recent(everything=True)[1])})
 
     def test_marks_and_order(self):
         self.s.do("UPDATE jobs SET title = 'Software Engineer, New Grad' WHERE key = ?", key(9))
@@ -881,7 +942,7 @@ class Queue(unittest.TestCase):
                          sources.key('https://campus-americas.icims.com/jobs/25813/software-engineer%2c-2027-graduate-u.s./job'))
 
     def test_shared_board_goes_to_the_company_it_is_named_after(self):
-        with mock.patch.object(sources.old, 'specs', return_value={'gh:spacex': ['SpaceXAI (xAI)', 'SpaceX']}):
+        with mock.patch.object(sources.postings, 'specs', return_value={'gh:spacex': ['SpaceXAI (xAI)', 'SpaceX']}):
             b = sources.boards()[0]
         self.assertEqual((b.company, b.names), ('SpaceX', ('SpaceXAI (xAI)', 'SpaceX')))
 
@@ -1063,13 +1124,22 @@ class TwoTexts(Case):
         self.assertEqual(self.events('job.edited'), [])
 
 
+class OnItsOwn(unittest.TestCase):
+    def test_nothing_but_the_one_time_import_names_the_old_search(self):
+        folder = os.path.dirname(L.__file__)
+        for name in sorted(os.listdir(folder)):
+            if name.endswith('.py') and name != 'legacy.py':
+                with open(os.path.join(folder, name)) as f:
+                    self.assertNotRegex(f.read(), r"new-grad-timeline|full-search|'timeline'|sys\.path", name)
+
+
 class PublicLists(Case):
     LIST = Board('builtin:', 'Built In', 5)
 
     def setUp(self):
         super().setUp()
         for name, value in (('load_companies', [{'id': 1, 'name': 'Acme', 'tier': 1, 'keys': ['acme']}]),):
-            p = mock.patch(f'common.{name}', lambda v=value: v)
+            p = mock.patch(f'jobsearch.common.{name}', lambda v=value: v)
             p.start()
             self.addCleanup(p.stop)
 

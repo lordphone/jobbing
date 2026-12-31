@@ -1,4 +1,6 @@
-"""Bring over what the old search knows. Run once, on an empty database; it reads the old files and changes none."""
+"""Bring over what the old search knows: the one place that reads its files, and it changes none. Done on December 23; only an empty
+database would need it again, and nothing else depends on it."""
+import hashlib
 import json
 import os
 
@@ -7,13 +9,24 @@ from .collect import save_description, sync_boards
 from .listing import Applications
 
 
+OLD = os.path.join(paths.REPO, 'timeline', 'data')
+TEXTS = os.path.join(os.environ.get('TMPDIR', '/tmp'), 'newgrad-sweep')  # descriptions the old search fetched lately
+
+
+def old_text(key):
+    try:
+        return load(os.path.join(TEXTS, hashlib.sha1(key.encode()).hexdigest() + '.json')).get('text') or ''
+    except (OSError, ValueError, AttributeError):
+        return ''
+
+
 def load(path):
     with open(path) as f:
         return json.load(f)
 
 
 def bring_over(store, boards, data=None):
-    data = data or os.path.join(paths.TIMELINE, 'data')
+    data = data or OLD
     if store.one('SELECT 1 FROM jobs LIMIT 1'):
         raise RuntimeError('the database already has jobs')
     ledger, cover = load(os.path.join(data, 'ledger.json')), load(os.path.join(data, 'coverage.json'))
@@ -45,7 +58,7 @@ def bring_over(store, boards, data=None):
                      e.get('ends') or '', bool(e.get('nospon')))
             store.event('job.imported', key, old_verdict=e['v'], old_by=e['by'], old_why=e['why'], first=e['first'])
             store.count('jobs brought over')
-            text = (sources.old.load(sources.old.tcache(old_key), None) or {}).get('text') or ''
+            text = old_text(old_key)
             if len(text) >= 80:
                 save_description(store, key, text, 'legacy')
                 store.count('descriptions brought over')

@@ -8,8 +8,7 @@
 import functools
 import re
 
-from . import paths  # also puts the shared scripts on the path
-import sweep as old
+from . import paths, postings
 
 PLAIN_SENIOR = re.compile(r'\b(?:senior|sr|principal|director|manager|mgr|vp|vice president|head of|chief|supervisor|president|distinguished)\b', re.I)
 JUNIOR = re.compile(r'new.?grad|junior|\bjr\b|entry|early.?career|graduate|campus|associate|\bi\b|\b1\b', re.I)
@@ -51,7 +50,7 @@ def without_student(title):
 def first_cut(title, label='', students=False):
     """(answer, why). students: internships and past class years are judged by the kind of work, like any other title."""
     t = clean(title)
-    why = old.title_verdict(re.sub(r'\b(?:early|late|growth)[- ]stage\b', ' ', title, flags=re.I))  # "stage" alone is a French internship
+    why = postings.title_verdict(re.sub(r'\b(?:early|late|growth)[- ]stage\b', ' ', title, flags=re.I))  # "stage" alone is a French internship
     if not why:
         return 'pass', 'names a software job'
     if students and why.startswith(('intern', 'a past class')):
@@ -73,7 +72,7 @@ def first_cut(title, label='', students=False):
         return 'drop', 'title names a higher level'
     if not TECHNICAL.search(t) or OTHER_STAFF.search(t):
         return 'drop', 'no technical word in the title'
-    if OTHER_FIELD.search(t) or old.NOTSOFT.search(t) and not SOFT_TOOLS.search(t):
+    if OTHER_FIELD.search(t) or postings.NOTSOFT.search(t) and not SOFT_TOOLS.search(t):
         return 'drop', 'title names another field'
     if re.search(r'\b(?:iii|iv|v|[3-9]|l[4-9])\b(?!-)|\b(?:lead|architect)\b', t, re.I) and not JUNIOR.search(t):
         return 'drop', 'title names a higher level'
@@ -121,4 +120,4 @@ COUNTRIES = {c.lower() for c in ('Afghanistan|Albania|Algeria|Angola|Azerbaijan|
 def in_range(loc):
     """False only when every place named is clearly somewhere he can't work."""
     here = [p for p in (loc or '').split(';') if p.strip().rpartition(',')[2].strip().lower() not in COUNTRIES]
-    return old.place(';'.join(here)) != 'no' if here else False
+    return postings.place(';'.join(here)) != 'no' if here else False

@@ -76,7 +76,7 @@ def outside_check(store):
     have = {r['key'] for r in store.all('SELECT key, spec FROM jobs') if not sources.lists.is_list(r['spec'])}  # the lists can't vouch for themselves
     hit, missed, uncovered = 0, [], 0
     for company, title, url in public_lists():
-        spec = sources.old.board_of(url).lower()
+        spec = sources.postings.board_of(url).lower()
         if not spec or spec not in fresh:
             uncovered += 1
         elif sources.key(url) in have:
@@ -161,7 +161,7 @@ def why(store, url):
         lines += [f'{j["company"]}: {j["title"]} ({j["loc"]})', f'  key {key}, last seen {j["last_seen"]}' + (f', closed {j["closed"]}: {j["closed_why"]}' if j['closed'] else ''),
                   f'  now: {d["verdict"]}, {d["why"]} (from {d["basis"]})' if d else '  not decided yet', '']
     else:
-        spec = sources.old.board_of(url)
+        spec = sources.postings.board_of(url)
         b = store.one('SELECT * FROM boards WHERE lower(spec) = ?', spec.lower()) if spec else None
         lines += [f'No saved job with key {key}.', f'  its board {spec}: last tried {b["last_try"]}, {b["last_outcome"]} ({b["last_note"]})' if b else
                   '  its board is not one a script reads', "  If the board was read in full, the title or place filter dropped it: see `title <words>`."]

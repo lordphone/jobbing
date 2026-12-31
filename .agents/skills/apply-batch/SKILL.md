@@ -1,7 +1,7 @@
 ---
 name: apply-batch
 description: >-
-  Applies to many postings in one run: builds the list from recent.py,
+  Applies to many postings in one run: builds the list from the job search,
   tailors every resume in parallel, then fills and submits the forms with at
   most 5 application tabs open at once, keeping applications/QUEUE.md current and notifying him the
   moment anything needs him. Use when he asks to apply to a list, "all of
@@ -16,10 +16,10 @@ This skill coordinates. `new-application` sets up each application, `resume` wri
 
 ## 1. Build the queue
 
-Run `python3 $AB/queue.py targets --exclude "<companies he ruled out>" -- <recent.py args>`.
-- It reads the `recent.py` table, drops excluded companies, labels each posting by application system, and numbers the postings: deadline first, then tier. Every posting starts as `check`.
+Run `python3 $AB/queue.py targets --exclude "<companies he ruled out>" -- <recent args>`.
+- It reads the job search's list (`python3 -W ignore -m jobsearch recent`; `--help` shows its arguments: `--days 7`, `--max-tier 5`, `--stretches`, `--all`...). By default that is good fits only. Tell him how many stretches that leaves out, and add `--stretches` when he wants them. A link the tracker has already is not in it. It drops excluded companies, labels each posting by application system, and numbers the postings: deadline first, then tier. Every posting starts as `check`.
 - **An agent decides what he already applied to, never a script** (his rule, 2026-12-29). A script that looked for ID numbers in links skipped jobs he had never applied to. Nothing marked `check` gets a resume or a form.
-  - Start one agent per 60 or so `check` entries, keeping each company's postings together. Give it the entries (ID, company, role, location, link). It may use any command to look things up (search `applications/TRACKER.md` for a company, its parent or its former names, open a posting or a `jd.md`), but the verdict is its own reading of the rows, never a command's match. It changes no file, and returns a verdict, the matching row and a one-line reason for every entry.
+  - Start one agent per 60 or so `check` entries, keeping each company's postings together. Give it the entries (ID, company, role, location, link, and the note, which names applications that look alike: a hint, not a verdict). It may use any command to look things up (search `applications/TRACKER.md` for a company, its parent or its former names, open a posting or a `jd.md`), but the verdict is its own reading of the rows, never a command's match. It changes no file, and returns a verdict, the matching row and a one-line reason for every entry.
   - **Same job:** the same posting, or the same role at the same company posted again under a new link. Company names can differ (a parent company, "formerly", a recruiter's client).
   - **Not the same job:** another role, team, level or location at that company. Shared numbers in two links prove nothing: they are often the ID of the whole careers site. When title and location leave doubt, it opens both postings (or the folder's `jd.md`) and compares them.
   - Record each verdict yourself, so two agents never write the queue at once:
@@ -38,11 +38,11 @@ Run `python3 $AB/queue.py targets --exclude "<companies he ruled out>" -- <recen
 - Split the `new` entries into batches of about 5 postings, keeping the same company in one batch. Start one background agent per batch.
 - Each agent follows `new-application` steps 1, 2 and 4 (step 2 runs the `resume` skill), with these changes, because other agents run at the same time:
   - **Tracker:** don't edit `TRACKER.md` and don't commit. Write the row you would have added to `applications/<slug>/tracker_row.md` (status `draft`).
-  - **Fetching JDs:** don't use a browser, because the form agents own Chrome. Use `.agents/skills/new-grad-timeline/scripts/jobs.py detail <url>`, the ATS JSON APIs, then curl or WebFetch.
+  - **Fetching JDs:** don't use a browser, because the form agents own Chrome. Use `python3 -W ignore -m jobsearch text <url>`, which prints the saved description, then the ATS JSON APIs, then curl or WebFetch.
   - **Dead postings:** if a posting is filled, gone, a shell, or blocked by a bot check, skip it and report why.
   - **Shared files:** keep any helper scripts in your own scratch folder, not a shared one.
 - Give each agent its entries' queue IDs, and have it report the folder it made for each ID. As it reports back, run `queue.py built ID SLUG` for each one, and mark skipped postings with `queue.py set`.
-- Postings whose application system needs a sign-in (Workday, iCIMS, Oracle, Avature) land in `signin`.
+- Postings whose application system needs a sign-in (Workday, iCIMS, Oracle, Avature, Handshake) land in `signin`.
 - **Check before asking him to sign in** (his rule, 2026-11-12). The ATS label is only a guess: some Workday tenants (Robert Half) take guest applications, and Oracle may need only an email and a code. For each `signin` entry, open the posting in its own Chrome tab and click through Apply / Apply Manually until the page actually demands a sign-in or account. If the form opens without one, move the entry back to `built`. Ask him to sign in only for tabs that really stopped at a sign-in page, and name each by its tab title.
 
 ## 3. Fill forms, at most 5 tabs open

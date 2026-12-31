@@ -3,7 +3,7 @@ name: job-search
 description: >-
   Runs the new job search from start to finish: reads every company's job board by script, has agents sort locations and
   titles, fetches descriptions, has agents read and judge each new posting, and updates jobsearch/LIST.md. Use when he says
-  "run the job search", "job search", or asks for new jobs from the new search. "Full search" is a different skill (full-search).
+  "run the job search", "job search", or asks for new jobs from the new search. "Full search" is a different skill (full-search), an older search kept as a backup.
 ---
 
 # Job search
@@ -76,7 +76,8 @@ Never write or fix an answer yourself to make it pass.
    file (at most 3 at a time) with `jobsearch/prompts/pages.md`, then `pages <their logs>`. At most one agent per site, about one page a minute, and stop
    that site at its first refusal or CAPTCHA; the next run tries it again. `leads` lists newgrad-jobs.com jobs that passed the title and place
    checks: one Sonnet agent per file (at most 3 at a time) with `jobsearch/prompts/leads.md`, then `found <their files>` and `describe`. Then a last round of `places`, `titles` and `jobs`.
-6. **Update the list again.** `publish`. If Handshake is still going, tell him it is, and when it ends do one more `describe` (it skips Handshake's pages while `handshake`
+6. **Compare with his applications, then update the list again.** `applied-to-check` lists the jobs that look like ones in his tracker under another
+   link: one Sonnet agent per file with `jobsearch/prompts/applied.md`, then `compared <their files>`. Each pair is asked about once. Then `publish`. If Handshake is still going, tell him it is, and when it ends do one more `describe` (it skips Handshake's pages while `handshake`
    runs), a round of `places`, `titles` and `jobs`, and `publish`.
 7. **Check.** `summary`, then `health`. A command that failed is fixed or reported, never left out of the reply.
 
@@ -89,6 +90,7 @@ Short and plain:
 - how many new jobs are on the list, and the new good fits as the table from `jobsearch/LIST.md` (Posted, Discovered, Company, Role, Tier,
   Location, Deadline, Why), at most 20 rows, with a link to the list for the rest;
 - how many jobs closed;
+- the jobs left out because an agent found he had applied under another link, each with the application it matched;
 - **every company that blocked us, always, by name**, with the reason and a link to its careers page, so he can search it himself.
   `summary` lists them. Then, separately, the companies whose site was down, and those whose list was read but not some job pages;
 - what else failed or is left: postings not read, any `FAIL` in `health`.

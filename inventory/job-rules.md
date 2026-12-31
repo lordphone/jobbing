@@ -37,7 +37,9 @@ One test for every title. "Engineer I", "Engineer II" and plain "Engineer" all g
 - the lowest **required** experience is at most `max_required_years`. "2+", "1-3", "2-7" and "master's + 1" pass. "3+" fails. Preferred years are ignored;
 - it states no years, and something else shows it is open to juniors: learning or mentored duties, several levels hired including junior, or entry-level pay. With no sign either way, leave it out.
 
-**Never:** internships, co-ops, PhD-only jobs, jobs only for returning interns.
+**Internships and co-ops** count when he could realistically get one. They don't when they require returning to school afterward.
+
+**Never:** PhD-only jobs, jobs only for returning interns.
 
 ## 3. Graduation date
 
@@ -55,7 +57,7 @@ He is a Canadian citizen on an F-1 visa, not a U.S. person.
 ## 5. Location
 
 - **Saved:** every job in the US, the Toronto, Vancouver and Quebec areas, or remote from any of them.
-- **Shown:** tables and reports list only the jobs in `show_areas`, unless he asks for more. Everything else stays saved in `timeline/postings.csv`.
+- **Shown:** tables and reports list only the jobs in `show_areas`, unless he asks for more. Everything else stays saved in the search's own data.
 
 ## 6. Order
 
@@ -69,6 +71,22 @@ Entry-level titles come before untitled roles within the same tier and date, so 
 - A job an earlier run counted is dropped only when it is gone or a rule here plainly rules it out.
 
 ## How it is enforced
+
+There are two searches, and neither uses the other's code or company list. Both read this file.
+
+**The job search** (`jobsearch/`, the one in use):
+
+| Where | What it does |
+|---|---|
+| `jobsearch/common.py` | reads the settings; the area patterns |
+| `jobsearch/prompts/jobs-fit.md` | how agents judge each posting. Change it when a rule here changes |
+| `jobsearch/prompts/titles-fit.md`, `places.md` | how agents sort titles and locations |
+| `jobsearch/decide.py` | the hard rules no judgment can override: citizenship, clearance, PhD only |
+| `python3 -m jobsearch recent` | the tables: areas and order |
+
+After changing a rule: run its tests (`python3 -W ignore -m unittest discover -s jobsearch/tests -t .`). A changed prompt applies to postings read after it.
+
+**The full search** (`full-search`, `new-grad-timeline`, kept as a backup). Its scripts still leave out internships.
 
 | Where | What it does |
 |---|---|

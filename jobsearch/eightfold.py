@@ -3,8 +3,8 @@ share one rate limit (pages every 2 seconds were never refused, one a second was
 import re
 import urllib.parse
 
-import boardread
-from boardread import Failed, J, day
+from . import boardread
+from .boardread import Failed, J, day
 
 NEARBY = re.compile(r'united-states|-usa?(?:-|$)|canada|remote')  # in a link's words: may be a job in the US or Canada
 DRY = 3            # pages in a row without a new job before looking for the rest one by one

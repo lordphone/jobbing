@@ -31,7 +31,7 @@ def shorten(text):
     """The start of the posting, and any later sentence about requirements or eligibility."""
     if len(text) <= TEXT:
         return text
-    late = [s for s in sources.old.sentences(text[TEXT:]) if sources.old.KEEP.search(s)]
+    late = [s for s in sources.postings.sentences(text[TEXT:]) if sources.postings.KEEP.search(s)]
     return text[:TEXT] + ' [...] ' + ' '.join(late)
 
 
@@ -73,7 +73,7 @@ def waiting_titles(store, prefs=None):
             if t in said or t in out:
                 continue
             if loc not in fits:  # "3 Locations" may include one of his
-                fits[loc] = ok(store, loc) or places.known(store, loc) is None and sources.old.place(loc) == 'maybe'
+                fits[loc] = ok(store, loc) or places.known(store, loc) is None and sources.postings.place(loc) == 'maybe'
             if fits[loc] and titles.parked(r['title'], r['label']):
                 out[t] = r
     return out
