@@ -1,0 +1,56 @@
+% Basis --- Member of Technical Staff (All Levels)
+\documentclass[11pt, letterpaper]{article}
+\input{../../shared/preamble}
+
+\begin{document}
+
+\header{New York, NY}
+
+\section{Education}
+\edu{Carnegie Mellon University}{M.S.\ in Software Engineering \ $|$ \ GPA: 4.0 / 4.0}{Expected May 2027}{}
+Selected Coursework: Large Language Model Systems, Distributed Systems, Machine Learning\\[1pt]
+\edu{University of Wisconsin--Madison}{B.S.\ in Computer Science \& B.S.\ in Computer Engineering \ $|$ \ GPA: 3.72 / 4.0}{May 2024}{}
+Selected Coursework: Large Language Models in Practice, Operating Systems, Algorithms, Software Engineering
+
+\section{Work Experience}
+\role{NewsBreak}{AI Engineer Intern}{May -- August 2026}{Mountain View, CA}
+\begin{itemize}
+  \item Built the follow-up mode of an LLM search feature, where the model chooses among five tools for articles, games, scores, and standings, within step and time limits; the server looks up every cited source, which keeps the model from inventing links.
+  \item Designed a news-alert pipeline that judges each article against its topic's recent history, limits each user to two alerts a day, and uses an LLM to avoid alerting twice on the same story.
+  \item Tested my first breaking-news detector on production traffic, found that it flagged stories hours too late, and replaced it with LLM scoring of each article on arrival.
+  \item Graded alerts by hand and found that LLM importance scores alone could not separate real events from articles where nothing had happened, so I added a check that filters those out.
+  \item Helped debug another team's LLM pipeline in which about 65\% of runs were failing, using Langfuse traces to find a reasoning loop with no output limit.
+  \item Built the FastAPI and MongoDB backend for \href{https://apps.apple.com/app/id6762649287}{SportsBreak}, an iOS app with $\sim$6{,}000 installs, from its first commit to 89 REST endpoints on AWS Kubernetes (EKS), with automated tests and type checks in CI.
+\end{itemize}
+
+\role{Haddee Education}{Engineering Lead}{June -- September 2025}{San Diego, CA}
+\begin{itemize}
+  \item Led an 8-intern team to build and ship an AI resume and job-matching web app in React, Next.js, FastAPI, and Supabase on GCP App Engine; reviewed pull requests and mentored interns on Git and testing.
+  \item Designed the database schemas and REST APIs for its LangChain features: resume parsing, improvement suggestions, and AI job matching.
+\end{itemize}
+
+\role{ZenAI --- MiraclePlus (Formerly YC China) F23}{Full Stack Developer}{September -- December 2023}{Beijing, China}
+\begin{itemize}
+  \item Engineered a VC-backed startup's LLM mock-interview web app from 0$\to$1 as its only engineer in React, Next.js, Supabase, and PostgreSQL, owning authentication, session state, and database interactions.
+  \item Improved the AI scoring from user-testing sessions, and worked with recruiters so it matched real hiring.
+  \item Demoed the product and iterated with clients until three 200--500-person companies signed contracts.
+\end{itemize}
+
+\section{Projects \& Research}
+\begin{itemize}
+  \item \textbf{codingplans:} Building a website that rates LLM coding plans; bought plans from Z.AI, MiniMax, and Kimi and tested caching and long-context recall to show which ones heavily quantized their models.
+  \item \textbf{Control \& Learning Group} (CMU, Feb -- June 2026): Mapped natural-language instructions to formal safety specifications with multi-turn LLMs, and implemented Bayesian estimators for real-time road friction.
+  \item \textbf{\href{https://github.com/lordphone/ear}{Ear}:} Created a native macOS dictation app in Swift, using AI coding tools, that transcribes speech on-device with NVIDIA speech models and types it live into any app.
+  \item \textbf{\href{https://github.com/lordphone/my-av}{my-av}:} Trained a PyTorch CNN-GRU on 33 hours of driving footage to predict steering angle and speed from 1-second video clips, using local CUDA and GCP Vertex AI.
+\end{itemize}
+
+\section{Skills}
+\begin{tabularx}{\textwidth}{@{}l @{\hspace{7pt}} >{\raggedright\arraybackslash}X@{}}
+  \textbf{AI \& Agents} & LLM tool calling / agents, Claude Code, MCP, RAG, hybrid retrieval, LangChain, Langfuse \\[1pt]
+  \textbf{Languages} & Python, TypeScript, JavaScript, SQL, Go, Java, Swift, C \\[1pt]
+  \textbf{Backend \& Web} & FastAPI, Pydantic, asyncio, PostgreSQL, MongoDB, pytest, React, Next.js \\[1pt]
+  \textbf{Cloud \& Tools} & AWS, GCP, Kubernetes (EKS), Docker, Terraform, GitHub Actions, Prometheus \\[1pt]
+  \textbf{Certifications} & AWS Certified Solutions Architect -- Associate, AWS Certified Cloud Practitioner \\
+\end{tabularx}
+
+\end{document}

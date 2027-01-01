@@ -403,3 +403,17 @@ Lordphone Wen
 ```text
 I'd like to work on event planning software where the person building it also talks to the planners and checks the data afterward. I did part of that last summer on SportsBreak, a sports news app. Some searches people had typed were coming back with nothing, so I matched the names in each question to the names the app uses, and all 20 logged searches I tested then got the right result. I also graded our breaking-news alerts by hand and found that stories where nothing had happened scored as high as real events. I added a check for that, and low-value alerts dropped from 34% to 4% in a trial before launch. I tracked usage in Amplitude, so PostHog would be new to me.
 ```
+
+---
+
+## Oratomic
+
+- question: Why are you excited about Oratomic's mission?
+- company: Oratomic (Software and AI Engineer)
+- date: 2027-01-01
+- author: Claude
+- story: `cm-nl-safety`, `cm-psc` (inventory/cmu-research.md)
+
+```text
+I don't have a quantum background. What draws me is the job your posting describes, building software and AI tools that help researchers get to a fault-tolerant machine. I did a smaller version of that last year at CMU, working with PhD researchers on keeping vehicles safe when road conditions change. I used LLMs to turn plain-language instructions into formal safety rules, and our method beat an established controller in simulations that included ice. I'd like to do that kind of work on a computer nobody has managed to build yet.
+```

@@ -10,7 +10,7 @@ Agent-built cache that could never hit.
 
 - inventory: `nb-catalog-cache`
 - types: working with AI tools, reviewing code, performance, production issue, lesson learned
-- used with: (company not recorded, 2026-09-23); Quora (Full Stack SWE New Grad, 2026-10-20, written); Cursor (SWE New Grad 2027, 2026-11-11, written, project you're proud of); Netic (SWE Product New Grad, 2026-12-27, written, most impressive thing built); Machina (2026-12-27, written, AI agent use)
+- used with: (company not recorded, 2026-09-23); Quora (Full Stack SWE New Grad, 2026-10-20, written); Cursor (SWE New Grad 2027, 2026-11-11, written, project you're proud of); Netic (SWE Product New Grad, 2026-12-27, written, most impressive thing built); Machina (2026-12-27, written, AI agent use); Basis (2027-01-01, written, why you)
 
 **STAR**
 - S: NewsBreak, SportsBreak app. An agent wrote the catalog cache for the main content page; clean code, I wrote tests.

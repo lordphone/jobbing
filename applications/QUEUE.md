@@ -2,7 +2,7 @@
 
 Rewritten by `.agents/skills/apply-batch/scripts/queue.py`. Edit queue.json through the script, not by hand.
 
-Submitted 27 · Running 0 · Needs you 21 · Ready 10 · To build 1 · Skipped 4
+Submitted 32 · Running 0 · Needs you 21 · Ready 10 · To check 0 · To build 1 · Skipped 4
 
 ## Needs you (12)
 
@@ -50,7 +50,7 @@ Open the posting in Chrome, sign in or create the account, leave the tab open, a
 
 - **MUFG** — Forward Deployed Engineer, Scaled Agentic Quality Platform (SAQP), Analyst (Evergreen): paused until he picks jobs
 
-## Submitted (27)
+## Submitted (32)
 
 - **Nvidia** — System Software Engineer - New College Grad 2027 (closes 2026-12-25): confirmed on page and by email 2026-12-22
 - **Cerebras** — Compute Technologies Software Engineer (closes 2026-12-31): Handshake: Applied on December 27, 2026
@@ -79,6 +79,11 @@ Open the posting in Chrome, sign in or create the account, leave the tab open, a
 - **Aspen AI** — Founding Software Engineer (closes 2027-01-21): Greenhouse: Thanks for applying to Aspen AI!
 - **Uncountable** — Full-Stack Software Engineer (closes 2026-12-29): Ashby: Your application was successfully submitted
 - **Dyneti Technologies** — Software Engineer (closes 2026-12-31): Ashby: Your application was successfully submitted
+- **IncForm** — Junior Applied AI Engineer: Ashby: Your application was successfully submitted
+- **Basis** — Member of Technical Staff (All Levels): Ashby: Your application was successfully submitted
+- **Oratomic** — Software and AI Engineer: Ashby: Your application was successfully submitted
+- **Achievers** — Junior Software Engineer: Lever: Application submitted!
+- **Bland** — Internal Platform Engineer: Ashby: Thanks for applying!
 
 ## Skipped (4)
 

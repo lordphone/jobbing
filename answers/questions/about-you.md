@@ -69,3 +69,51 @@ Lordphone is a CMU master's student in Software Engineering (4.0 GPA, graduating
 ```text
 I'm finishing an M.S. in Software Engineering at Carnegie Mellon (May 2027). On my own I built a PyTorch CNN-GRU that predicts steering and speed from one second of driving video, trained on 33 hours of Comma2k19 locally and on Vertex AI. At NewsBreak I built an LLM scoring pipeline, ran it in shadow on production traffic for 11 days, and cut filler alerts from 34% to 4% before launch.
 ```
+
+---
+
+## Basis: why you
+
+- question: Why you? (Your chance to stand out)
+- company: Basis (Member of Technical Staff, All Levels)
+- date: 2027-01-01
+- author: Claude
+- story: `nb-agentic-search`, `nb-llm-pipeline`, [agent-cache](../stories.md#agent-cache); `za-mock-interview`, `za-demos-contracts` (inventory/zenai.md)
+
+```text
+Last summer at NewsBreak I built two LLM features for a sports news app. One is a search assistant that picks its own tools to answer follow-up questions. It can only cite an article by number and the server looks up the link, so it can't make one up. The other sends breaking-news alerts. When I graded the model's scores by hand, articles where nothing had happened scored about the same as real news, so I added a separate check for whether something happened. I ran the pipeline on live traffic for 11 days before it sent anyone an alert.
+
+I mostly directed coding agents and reviewed what they built. One of them wrote a cache that looked clean and passed my tests, but it kept a full copy of nearly the same data for every user. I changed it so everyone shares one copy.
+
+In 2023 I was the only engineer on an LLM mock interview app at a startup called ZenAI. I worked with recruiters on how it should score people, and three companies signed contracts for it.
+```
+
+---
+
+## Oratomic: good fit
+
+- question: Why would you be a good fit for Oratomic and this role?
+- company: Oratomic (Software and AI Engineer)
+- date: 2027-01-01
+- author: Claude
+- story: `nb-agentic-search`, `nb-fastapi-backend`, `nb-eks-standup` (inventory/newsbreak.md); `pj-my-av` (inventory/projects.md)
+
+```text
+Most of what I've built lately is LLM tools and the backend under them. At NewsBreak I built a search assistant that chooses which tools to call to answer a follow-up question, and it can only cite articles the server has looked up. I also built the app's FastAPI backend from its first commit and deployed it on Kubernetes.
+
+Outside work I trained a PyTorch model that predicts steering angle and speed from one second of driving video, and built the data pipeline for 33 hours of footage. My undergraduate degrees are in computer science and computer engineering. I haven't worked on quantum hardware or software, so I'd be learning that part from your team.
+```
+
+---
+
+## Bland: a habit friends would make fun of
+
+- question: What’s a habit you have that your friends would make fun of? (Be specific. We value authenticity over polish)
+- company: Bland (Internal Platform Engineer)
+- date: 2027-01-01
+- author: Claude
+- story: profile.md personal; `pj-badminton-courts` (inventory/projects.md)
+
+```text
+I use Claude Code for almost anything I do on my computer, and it has spread to badminton. I host a group of CMU players every weekend, and I built a tool with AI just to make sure we get courts.
+```
