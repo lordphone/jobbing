@@ -129,7 +129,9 @@ def run(store, a):
     elif a.command == 'not-read':
         collect.not_read(store, sources.boards(), a.spec, a.outcome, ' '.join(a.why))
     elif a.command == 'sites-to-open':
-        print('\n'.join(collect.sites_to_open(store, sources.boards(), sources.pages(), a.failed)))
+        lists = collect.sites_to_open(store, sources.boards(), sources.pages(), a.failed)
+        for i, part in enumerate(collect.by_session(lists, 0 if a.failed else paths.settings()['browser_helpers'])):
+            print(f'helper {i}:' if i else 'this session:', json.dumps(part))
     elif a.command == 'save-sites':
         print('\n'.join(collect.save_sites(store, sources.boards(), a.unfinished)))
     elif a.command == 'leads':

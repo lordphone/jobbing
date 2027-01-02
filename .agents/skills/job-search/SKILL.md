@@ -55,6 +55,20 @@ Sorting and judging hand work out the same way, one **round** at a time per kind
 
 Never write or fix an answer yourself to make it pass.
 
+## Helper sessions
+
+A session's browser holds 9 tabs, and every session has its own browser. So the browser sites are read by this session and `browser_helpers` more
+(`jobsearch/settings.json`; he chose 3). With 8 lists or fewer, `sites-to-open` gives them all to this session.
+
+- **Start** one per `helper` line with `start_session`: `user_asked` (this is his standing request), `fresh`, `use_worktree: false`, a Sonnet model, named `sites-1`, `sites-2`...
+  Its brief: his request, quoted; the repo and its lists; open `https://example.com` with `preview_start` and leave that tab open; call the Workflow tool with
+  `read-sites.js` and `approval`, `repo` and `lists`; if the result names lists in `not_finished`, call it once more with those; then report the result. It runs no `jobsearch` command, edits
+  no file, commits nothing and starts no session.
+- **Its agents only write files.** This session alone runs `save-sites`, which picks up every session's files, so the database has one writer.
+- **Don't run `sites-to-open` again while a helper works:** it rewrites the lists. A helper's first note may only say that its agents have started; it is done when it reports the workflow's result.
+- **If one can't start or stops early,** leave its sites for step 5. Nothing is lost: what its agents finished is saved.
+- **Archive** each one when it is done and its sites are saved (he asked for that). Handshake signed in is never read by a helper.
+
 ## Steps
 
 1. **Start both readers at once.**
@@ -62,9 +76,10 @@ Never write or fix an answer yourself to make it pass.
      full reads without it. Most boards take about 20 minutes together; a few slow systems go on longer in their own lanes. Nothing
      waits for them. Run nothing else that calls job boards meanwhile (`describe` refuses to start until `collect` ends).
    - Handshake: `handshake`, in the background too, a few seconds after `collect` (which must have started), also with `caffeinate -i`. **Nothing waits for it**, `describe` included.
-   - Browser: then, `sites-to-open`. Open the pane with `preview_start` on `https://example.com` and leave
+   - Browser: then, `sites-to-open`. It prints the lists for this session and for each helper session ("Helper sessions" below): start the helpers first.
+     For this session's lists, open the pane with `preview_start` on `https://example.com` and leave
      that tab open. Then call the Workflow tool with `scriptPath: <repo>/.claude/workflows/read-sites.js` and `approval`, `repo` and `lists` (the
-     files it printed). It keeps 8 agents going, which is all the tabs the browser has. A site gets 30 minutes: then what was read is kept,
+     files printed for this session). It keeps 8 agents going, which is all the tabs a session's browser has. A site gets 30 minutes: then what was read is kept,
      nothing is closed, and `summary` names it. An agent that hangs is given up after 75 minutes and another takes over its list without the site it was stuck on. The script can't
      stop a hung agent, which keeps its tab: if the result names any in `hung`, stop that workflow's task before the next one. Lists in `not_finished` were left for lack of tabs: run them again.
 2. **Sort and judge while they read.** Every 10 minutes or so until the boards and the browser are done (and every half hour while only Handshake is left), and once more after: `save-sites`, then a round of `places`
@@ -77,7 +92,8 @@ Never write or fix an answer yourself to make it pass.
 4. **Give him the list** with `publish` as soon as the quick boards, the browser sites and their jobs are through, or after an hour, whichever is first. Tell him
    in a line what is still being read. If it says `Held`, too many jobs would vanish at once: find out why with `report` and tell him. Don't
    use `--force` on your own.
-5. **Finish the rest.** When the browser agents are done, `save-sites --unfinished`. Then Handshake signed in: `school` prints where to stop; one Sonnet
+5. **Finish the rest.** When the browser agents are done, here and in every helper, `save-sites --unfinished` and archive the helpers. `sites-to-open` then
+   lists the sites a helper never got to, if any: read those here. Then Handshake signed in: `school` prints where to stop; one Sonnet
    agent with `jobsearch/prompts/school.md` and that; then `school <that agent's log>` copies the jobs, with `--problem blocked --why "..."` if it was stopped. If it met a sign-in page, ask him to
    sign in again. A bot check goes in the reply with the companies that blocked us, and nothing else of Handshake is opened signed in this run. `to-open` lists postings only a browser can open: one Sonnet agent per
    file (at most 3 at a time) with `jobsearch/prompts/pages.md`, then `pages <their logs>`. At most one agent per site, about one page a minute, and stop

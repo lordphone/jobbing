@@ -288,6 +288,22 @@ class Failures(Case):
             C.seen(self.s, boards, 'gem:groq', [{'title': 'Software Engineer', 'loc': 'New York', 'url': 'https://jobs.gem.com/groq/1'}], True)
         self.assertEqual(self.s.one("SELECT last_outcome FROM boards WHERE spec = 'gem:groq'")[0], 'partial')
 
+    def test_long_sites_are_spread_over_lists_and_sessions(self):
+        boards = [Board(f'browser:s{n}', f's{n}', 3) for n in range(41)]
+        with mock.patch.object(C.paths, 'VAR', self.dir), self.s.run('sites-to-open'):
+            C.sync_boards(self.s, boards)
+            for n, b in enumerate(boards):
+                self.s.do('UPDATE boards SET good_count = ? WHERE spec = ?', 1000 - n, b.spec)
+            made = C.sites_to_open(self.s, boards, {b.company: f'https://{b.company}.com/jobs' for b in boards})
+        got = [[x['company'] for x in json.load(open(p))] for p in made]
+        self.assertEqual([x[0] for x in got], [f's{n}' for n in range(11)])  # the 11 longest lead a list each
+        self.assertEqual(sorted(x for p in got for x in p), sorted(b.company for b in boards))
+        parts = C.by_session(made, 3)
+        self.assertEqual([len(p) for p in parts], [3, 3, 3, 2])
+        self.assertEqual(sorted(x for p in parts for x in p), sorted(made))
+        self.assertEqual(C.by_session(made[:8], 3), [made[:8]])
+        self.assertEqual(C.by_session([], 3), [[]])
+
     def test_finished_sites_are_saved_once(self):
         boards = [Board(f'browser:{n}', n, 3) for n in ('ross', 'miax', 'slow', 'down', 'odd')]
         pages = {b.company: f'https://{b.company}.com/careers' for b in boards}

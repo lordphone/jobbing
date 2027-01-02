@@ -49,7 +49,7 @@ script can read it; an agent then reads its page in the browser.
 | Read boards, drop the plainly irrelevant | `collect` | script | no |
 | Read public lists of many companies' jobs | `collect`, and `handshake` for that one (`lists.py`) | script | no |
 | Find the employer's posting for newgrad-jobs.com jobs | `leads`, `found` | agents | yes |
-| Read job lists no script can | `sites-to-open`, workflow `read-sites.js` (8 browser agents), `save-sites` | agents | yes |
+| Read job lists no script can | `sites-to-open`, workflow `read-sites.js` (8 browser agents a session, in this one and `browser_helpers` others), `save-sites` | agents | yes |
 | Sort locations, then titles | `export places` / `titles`, workflow `read-jobs.js`, `import` | agents | yes |
 | Fetch descriptions, reopen listed jobs | `describe` | script | no |
 | Read and judge postings | `export jobs`, workflow, `import` | agents | yes |

@@ -571,8 +571,8 @@ def sites_folder():
 
 
 def sites_to_open(store, boards, pages, failed=False, size=4):
-    """Write lists of the job boards an agent has to read in the browser this run, longest first: those no script can read, or with
-    `failed` those a script just couldn't. One list per agent, and one agent per site."""
+    """Write lists of the job boards an agent has to read in the browser this run: those no script can read, or with `failed` those a script
+    just couldn't. One list per agent, and one agent per site. Every list starts with one of the longest sites, so no agent gets two of them in a row."""
     if not failed:
         save_sites(store, boards)  # what an interrupted run left
     sync_boards(store, boards)
@@ -593,19 +593,25 @@ def sites_to_open(store, boards, pages, failed=False, size=4):
     for x in due:
         sites[re.sub(r'^https?://(?:www\.)?([^/]+).*', r'\1', x[1])].append(x)
     long = lambda group: -sum(rows[b.spec]['good_count'] or 50 for b, _ in group)
-    made, part = [], []
-    groups = sorted(sites.values(), key=long)
-    for i, group in enumerate(groups):
-        part += group
-        if len(part) < size and i + 1 < len(groups):
-            continue
-        made.append(os.path.join(folder, f'{name}-{len(made) + 1}.json'))
+    made, groups = [], sorted(sites.values(), key=long)
+    n = -(-len(groups) // size)
+    for i in range(n):
+        part = [x for group in groups[i::n] for x in group]
+        made.append(os.path.join(folder, f'{name}-{i + 1}.json'))
         with open(made[-1], 'w') as f:
             json.dump([{'spec': b.spec, 'company': b.company, 'page': page, 'save_to': os.path.join(folder, 'read-' + re.sub(r'\W+', '-', b.spec) + '.json')}
                        for b, page in part], f, indent=1, ensure_ascii=False)
-        part = []
     store.count('sites to open', len(due))
     return made
+
+
+TABS = 8  # a session's browser holds 9 tabs, and one stays open to keep it alive
+
+
+def by_session(lists, helpers):
+    """The lists each session reads, this one's first. Every session has a browser of its own; a few lists aren't worth starting others for."""
+    n = helpers + 1 if len(lists) > TABS else 1
+    return [lists[i::n] for i in range(n)]
 
 
 def with_links(jobs, page):
