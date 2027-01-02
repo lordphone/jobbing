@@ -88,6 +88,13 @@ ALTER TABLE jobs ADD COLUMN desc_sigs TEXT NOT NULL DEFAULT '{}';
 """, """
 -- an agent's answer to whether a job is one he applied to under another link. same: 1, 0, or NULL when it couldn't tell
 CREATE TABLE compared (job_key TEXT NOT NULL, application TEXT NOT NULL, same INTEGER, why TEXT NOT NULL, at TEXT NOT NULL, PRIMARY KEY (job_key, application));
+""", """
+-- postings whose answer was refused: not handed out again while the description is the one the agent read
+CREATE TABLE held (job_key TEXT PRIMARY KEY REFERENCES jobs(key), desc_hash TEXT NOT NULL, why TEXT NOT NULL, at TEXT NOT NULL);
+INSERT INTO held SELECT j.key, j.desc_hash, json_extract(e.data, '$.why'), e.ts
+  FROM jobs j JOIN descriptions d ON d.hash = j.desc_hash
+  JOIN events e ON e.id = (SELECT MAX(id) FROM events WHERE subject = j.key AND kind = 'answer.refused')
+  WHERE j.closed IS NULL AND e.ts >= d.added AND json_extract(e.data, '$.why') NOT LIKE 'the posting changed%';
 """]
 
 
@@ -133,6 +140,7 @@ class Store:
         self.run_id = None
         self.stats = {}
         self.places = None  # places.py fills it
+        self.titles = {}  # collect.job_list fills it
         self._migrate()
 
     def _migrate(self):

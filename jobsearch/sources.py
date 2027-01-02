@@ -173,6 +173,17 @@ def plain_page(url, title):
     return judge_page(websites.visible(t), title)
 
 
+def slug(text):
+    return re.sub(r'\W+', '-', text.lower()).strip('-')
+
+
+def made_up(url):
+    """True for the link `with_links` gives a job that has none: it opens the company's whole job list. A real link that got a
+    "#job-" mark only to tell it from others repeats there what follows its own "?" or "#"."""
+    page, mark, name = url.rpartition('#job-')
+    return bool(mark) and name != slug(re.split(r'[?#]', page, maxsplit=1)[-1])
+
+
 def judge_page(body, title):
     """The page's words when they are this job's posting, 'closed' when it says so, else ''."""
     if GONE.search(body[:300]):  # a closed job's page often no longer names it

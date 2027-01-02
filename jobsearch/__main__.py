@@ -90,7 +90,7 @@ def parser():
     la.add_argument('reason', nargs='*')
     s = add('sheet', 'postings for him to judge')
     s.add_argument('-n', type=int, default=20)
-    add('undescribed', 'every open job without a description, and why')
+    add('undescribed', 'every open job without a description or held back from agents, and why')
     dr = add('drops', 'sampled titles the filter dropped, for checking by eye')
     dr.add_argument('-n', type=int, default=30)
     jd = add('judge-drop', 'say whether a sampled drop was right')
@@ -233,6 +233,7 @@ def show(store, a):
         print(f'waiting, posted since {prefs["since"]}:' if prefs['since'] else 'waiting, any posting date:')
         print(f'  locations to sort: {where:,}\n  titles to sort: {names:,}\n  descriptions to fetch: {blank:,}')
         print(f'  postings to read: {read:,}, about {read * TOKENS / 1e6:.1f} million tokens')
+        print(f'  held back, their answer was refused and the description is the same: {len(reading.held(store)):,} (`undescribed` lists them)')
         print(f'{"older or " if prefs["since"] else ""}outside his areas, not read unless he asks: {len(reading.waiting(store)) - len(todo):,}')
         print('\n'.join(measure.unread_boards(store)))
     return 0

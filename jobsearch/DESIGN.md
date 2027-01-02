@@ -103,7 +103,7 @@ on the list, with a note naming the application.
 | Job missing from a board | closed only after two full reads in a row without it |
 | Job missing from a public list | nothing: a list shows only part of what is open. The posting's own page closes it (`describe`) |
 | A public list and a company's own board show the same job | the company's board wins; the list's copy is left out, or closed if it came first |
-| Agent skips a job, or its quote isn't in the posting | the answer is refused and the job stays unread |
+| Agent skips a job, or its quote isn't in the posting | a skipped job is handed out again. A refused one is held, and counted, until its description changes |
 | Crash or sleep | every board commits on its own; the next run marks the dead run `crashed` and goes on |
 | List would lose over 20% of its jobs | `publish` stops and says why; `--force` publishes |
 

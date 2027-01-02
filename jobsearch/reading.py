@@ -55,9 +55,17 @@ def waiting(store, catch_up=False, prefs=None):
     """Open jobs with a description no reader has seen. catch_up adds those only the old search judged. With prefs, only recent
     ones in his areas or whose place nobody knows yet."""
     rows = open_jobs(store, f'''title_ok = 1 AND desc_hash IS NOT NULL {'' if catch_up else 'AND old_verdict IS NULL'}
-        AND NOT EXISTS (SELECT 1 FROM facts f WHERE f.job_key = j.key AND f.role = 'main' AND f.sig = j.sig)''', prefs)
+        AND NOT EXISTS (SELECT 1 FROM facts f WHERE f.job_key = j.key AND f.role = 'main' AND f.sig = j.sig)
+        AND NOT EXISTS (SELECT 1 FROM held h WHERE h.job_key = j.key AND h.desc_hash = j.desc_hash)''', prefs)
     ok = places.worth_reading if prefs else places.in_range
     return sorted((r for r in rows if ok(store, r['loc'])), key=lambda r: rank(store, r))
+
+
+def held(store):
+    """Open jobs whose answer was refused and whose description hasn't changed since, each with why: no agent gets them again until it does."""
+    return store.all('''SELECT j.*, h.why held_why FROM jobs j JOIN held h ON h.job_key = j.key AND h.desc_hash = j.desc_hash
+        WHERE j.closed IS NULL AND j.title_ok = 1
+          AND NOT EXISTS (SELECT 1 FROM facts f WHERE f.job_key = j.key AND f.role = 'main' AND f.sig = j.sig) ORDER BY j.tier, j.company, j.title''')
 
 
 def waiting_titles(store, prefs=None):
@@ -251,7 +259,7 @@ def accept_place(store, loc, a, reader):
 
 
 def import_batches(store, reader):
-    """Store every answer that passes, for each batch that has an output file. What fails goes back in the queue."""
+    """Store every answer that passes, for each batch that has an output file. A refused posting waits for a new description (`held`); what is missing goes back in the queue."""
     left, unsorted = [], collections.defaultdict(list)
     for r in store.all('SELECT key, title FROM jobs WHERE title_ok IS NULL'):
         unsorted[titles.clean(r['title'])].append(r['key'])
@@ -309,6 +317,8 @@ def accept_job(store, item, a, reader, role):
     for r in rows:
         if why:
             store.event('answer.refused', r['key'], why=why, reader=reader)
+            if role == 'main':
+                store.do('INSERT OR REPLACE INTO held (job_key, desc_hash, why, at) VALUES (?, ?, ?, ?)', r['key'], r['desc_hash'], why, now())
             continue
         data = json.dumps({k: v for k, v in a.items() if k != 'id'}, ensure_ascii=False)
         store.do('INSERT INTO facts (job_key, sig, desc_hash, reader, prompt, role, at, data) VALUES (?, ?, ?, ?, ?, ?, ?, ?)',

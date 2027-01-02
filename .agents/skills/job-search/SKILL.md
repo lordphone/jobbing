@@ -46,8 +46,9 @@ Sorting and judging hand work out the same way, one **round** at a time per kind
 1. `export <kind> --limit <n>`. It prints `workflow args: {...}`. An empty `batches` list means nothing is waiting: skip to the next step.
 2. Call the Workflow tool with `scriptPath: <repo>/.claude/workflows/read-jobs.js` and those args plus
    `approval` (his request, quoted) and `repo`. Leave `model` out: it uses Sonnet.
-3. `import --reader sonnet`. It checks every answer, stores the good ones and puts the rest back in the queue.
-4. If anything was refused or not returned, export, run and import once more. After that, leave it and report it. A batch that was
+3. `import --reader sonnet`. It checks every answer and stores the good ones. What an agent skipped goes back in the queue. A posting whose answer was
+   refused is held: no agent gets it again until its description changes. `queue` and `summary` count those, and `undescribed` lists them with why.
+4. If anything was not returned, export, run and import once more. After that, leave it and report it. A batch that was
    never returned can be handed out again only after 12 hours.
 
 Never write or fix an answer yourself to make it pass.
@@ -61,7 +62,9 @@ Never write or fix an answer yourself to make it pass.
    - Handshake: `handshake`, in the background too, a few seconds after `collect` (which must have started), also with `caffeinate -i`. **Nothing waits for it**, `describe` included.
    - Browser: then, `sites-to-open`. Open the pane with `preview_start` on `https://example.com` and leave
      that tab open. Then call the Workflow tool with `scriptPath: <repo>/.claude/workflows/read-sites.js` and `approval`, `repo` and `lists` (the
-     files it printed). It keeps 8 agents going, which is all the tabs the browser has.
+     files it printed). It keeps 8 agents going, which is all the tabs the browser has. A site gets 30 minutes: then what was read is kept,
+     nothing is closed, and `summary` names it. An agent that hangs is given up after 75 minutes and another takes over its list without the site it was stuck on. The script can't
+     stop a hung agent, which keeps its tab: if the result names any in `hung`, stop that workflow's task before the next one. Lists in `not_finished` were left for lack of tabs: run them again.
 2. **Sort and judge while they read.** Every 10 minutes or so until the boards and the browser are done (and every half hour while only Handshake is left), and once more after: `save-sites`, then a round of `places`
    (`--limit 500000`), a round of `titles` (`--limit 500000`) and a round of `jobs` (a limit that covers everything waiting). Places first: a title is
    sorted only when the place could suit him. Agents sort every title; keywords turn none down. Don't stop to ask about cost.
@@ -92,7 +95,7 @@ Short and plain:
 - how many jobs closed;
 - the jobs left out because an agent found he had applied under another link, each with the application it matched;
 - **every company that blocked us, always, by name**, with the reason and a link to its careers page, so he can search it himself.
-  `summary` lists them. Then, separately, the companies whose site was down, and those whose list was read but not some job pages;
+  `summary` lists them. Then, separately, the companies whose site was down, those read only partly, and those whose list was read but not some job pages;
 - what else failed or is left: postings not read, any `FAIL` in `health`.
 
 Don't commit.

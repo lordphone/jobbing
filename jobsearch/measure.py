@@ -6,7 +6,7 @@ import math
 import random
 import statistics
 
-from . import places, sources
+from . import places, reading, sources
 from .db import later, now
 from .decide import LISTED, decide
 from .lists import public_jobs
@@ -35,16 +35,17 @@ def share(name, k, n, target, note=''):
 
 
 def undescribed(store):
-    """Every open job without a description, best companies first, each with the reason: [(job, why)]."""
+    """Every open job without a description, best companies first, each with the reason: [(job, why)]. Then those held back from agents."""
     out = []
     for j in store.all('SELECT * FROM jobs WHERE closed IS NULL AND title_ok = 1 AND desc_hash IS NULL ORDER BY tier, company, title'):
         failed = store.one("SELECT data FROM events WHERE kind = 'description.failed' AND subject = ? ORDER BY id DESC LIMIT 1", j['key'])
         board = store.one('SELECT last_outcome FROM boards WHERE spec = ?', j['spec'])
-        why = ('its site refuses scripts: an agent has to open it in the browser' if (j['spec'] or '').startswith('browser:') or j['spec'] in sources.PAGES_NEED_BROWSER else
+        why = ('its site has no page of its own for each job' if sources.made_up(j['url']) else
+               'its site refuses scripts: an agent has to open it in the browser' if (j['spec'] or '').startswith('browser:') or j['spec'] in sources.PAGES_NEED_BROWSER else
                f'failed {j["desc_fails"]} times: {json.loads(failed["data"]).get("why", "")}' if failed else
                f'its board is {board["last_outcome"]}' if board and board['last_outcome'] in ('blocked', 'throttled', 'missing') else 'not tried yet')
         out.append((j, why))
-    return out
+    return out + [(j, f'held, its answer was refused: {j["held_why"]}') for j in reading.held(store)]
 
 
 def newest_labels(store, source):
@@ -208,16 +209,19 @@ def to_check(store):
     from . import collect
     boards, pages = {b.spec: b for b in sources.boards()}, sources.pages()
     rows = store.all('SELECT * FROM boards WHERE active = 1 AND COALESCE(last_ok, \'\') < ? ORDER BY company', collect.run_start(store))
-    partway = store.all("SELECT * FROM boards WHERE active = 1 AND last_ok >= ? AND last_note LIKE '%; blocked: %' ORDER BY company", collect.run_start(store))
+    partway, cut = (store.all('SELECT * FROM boards WHERE active = 1 AND last_ok >= ? AND last_note LIKE ? ORDER BY company', collect.run_start(store), f'%; {x}: %') for x in ('blocked', 'stopped'))
     out = []
     for head, those in (('BLOCKED US', [r for r in rows if r['last_outcome'] in ('blocked', 'throttled')] + partway),
-                        ('DOWN OR NOT READ', [r for r in rows if r['last_outcome'] not in ('blocked', 'throttled')])):
+                        ('DOWN OR NOT READ', [r for r in rows if r['last_outcome'] not in ('blocked', 'throttled')]),
+                        ('READ ONLY PARTLY', cut)):
         out.append(f'{head}, for him to check himself: {len(those)}')
         out += [f'  {r["company"]}: {r["last_note"] or "not tried"}: {sources.page_of(boards[r["spec"]], pages) if r["spec"] in boards else ""}' for r in those]
     pages_blocked = store.all("""SELECT company, COUNT(*) n, MIN(url) url FROM jobs WHERE closed IS NULL AND title_ok = 1 AND desc_hash IS NULL
                                  AND spec IN (SELECT spec FROM boards WHERE last_ok IS NOT NULL) GROUP BY company ORDER BY n DESC""")
     out.append(f'LIST READ, BUT NOT THESE JOB PAGES: {sum(r["n"] for r in pages_blocked)} at {len(pages_blocked)} companies')
-    return out + [f'  {r["company"]}: {r["n"]}, such as {r["url"]}' for r in pages_blocked]
+    out += [f'  {r["company"]}: {r["n"]}, such as {r["url"]}' for r in pages_blocked]
+    held = reading.held(store)
+    return out + [f'HELD BACK FROM AGENTS until the description changes: {len(held)} jobs. Their last answer was refused; `undescribed` says why'] * bool(held)
 
 
 def unread_boards(store):

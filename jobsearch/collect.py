@@ -121,7 +121,20 @@ def better_place(have, new):
 
 
 RELATED = re.compile(r'\b(?:related|similar|recommended|other open) (?:jobs|positions|openings|roles)\b', re.I)
+MANY = 30  # a page that names this many of the company's other jobs is its job list; postings name 21 at most beside their own
 SHORTER = 0.5  # a new text under this share of the one we have is a summary, not an edit
+
+
+def job_list(store, row, text):
+    """Why a page is the company's whole job list and not this job's posting, or ''."""
+    if sources.made_up(row['url']):
+        return 'the job has no page of its own: its link opens the whole job list'
+    text, own = ' '.join(text.lower().split()), ' '.join(row['title'].lower().split())
+    if row['company'] not in store.titles:  # once per company: these tables are big
+        others = store.all('SELECT title FROM jobs WHERE company = ? AND closed IS NULL UNION SELECT title FROM dropped WHERE company = ?', row['company'], row['company'])
+        store.titles[row['company']] = {' '.join(r['title'].lower().split()) for r in others}
+    n = sum(' ' in t and t not in own and t in text for t in store.titles[row['company']])
+    return f'the page is a job list: it names {n} other jobs of the company' if n >= MANY else ''
 
 
 def save_description(store, key, text, source):
@@ -539,7 +552,7 @@ def with_links(jobs, page):
     times, out, used = collections.Counter(j.get('url') for j in jobs), [], collections.Counter()
     for j in map(dict, jobs):
         if not j.get('url') or times[j['url']] > 1 and len({x['title'] for x in jobs if x.get('url') == j['url']}) > 1:
-            name = re.sub(r'\W+', '-', f'{j["title"]} {j.get("loc") or ""}'.lower()).strip('-')
+            name = sources.slug(f'{j["title"]} {j.get("loc") or ""}')
             used[name] += 1
             j['url'] = (f'{page.partition("#")[0]}#job-{name}' + (f'-{used[name]}' if used[name] > 1 else ''))
         out.append(j)
@@ -548,7 +561,7 @@ def with_links(jobs, page):
         links[sources.key(j['url'])].add(j['url'])
     for j in out:  # links that differ only after a "?" or "#" would count as one job
         if len(links[sources.key(j['url'])]) > 1:
-            j['url'] += '#job-' + re.sub(r'\W+', '-', re.split(r'[?#]', j['url'], maxsplit=1)[-1].lower()).strip('-')
+            j['url'] += '#job-' + sources.slug(re.split(r'[?#]', j['url'], maxsplit=1)[-1])
     return list({sources.key(j['url']): j for j in out if (j.get('title') or '').strip()}.values())
 
 
@@ -588,9 +601,11 @@ def texts(store, found):
     """Save descriptions an agent copied in the browser: {link: text}, or "CLOSED" when the page itself says so."""
     for url, text in found.items():
         row = store.one('SELECT * FROM jobs WHERE key = ?', sources.key(url))
-        if row is None or not isinstance(text, str) or text != 'CLOSED' and len(text) < 300:
+        why = ('no such job' if row is None else '' if text == 'CLOSED' else 'too short' if not isinstance(text, str) or len(text) < 300 else
+               job_list(store, row, text))
+        if why:
             store.count('descriptions refused')
-            store.event('description.refused', url, why='no such job' if row is None else 'too short')
+            store.event('description.refused', url, why=why)
             continue
         with store.tx():
             if text == 'CLOSED':
@@ -702,13 +717,15 @@ def pages(store, logs):
                             store.count('pages of no known job')
                             continue
                         got = sources.judge_page(f'{m[1]}\n{m[3]}', row['title'])  # some sites show the title only in the page's heading
+                        why = 'the page does not show this job' if not got else job_list(store, row, got) if got != 'closed' or sources.made_up(row['url']) else ''
                         with store.tx():
-                            if got == 'closed':
+                            if why:
+                                got = ''
+                                store.event('description.refused', row['key'], why=why)
+                            elif got == 'closed':
                                 close(store, row['key'], "the posting's own page says it is closed")
-                            elif got:
-                                save_description(store, row['key'], got, 'page')
                             else:
-                                store.event('description.refused', row['key'], why='the page does not show this job')
+                                save_description(store, row['key'], got, 'page')
                             store.count('pages closed' if got == 'closed' else 'pages saved' if got else 'pages refused')
 
 
@@ -771,6 +788,8 @@ def describe(store, read=sources.read_posting, seconds=None, limit=None, log=pri
             store.count('descriptions not tried')
             continue
         outcome, text, extra = got
+        if outcome == 'ok' and (why := job_list(store, r, text)):
+            outcome, extra = 'failed', {'error': why}
         store.count(f'descriptions {outcome}')
         with store.tx():
             if outcome == 'ok':

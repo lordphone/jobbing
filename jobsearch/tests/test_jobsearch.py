@@ -170,6 +170,39 @@ class Failures(Case):
         self.assertEqual([bool(self.job(n)['desc_hash']) for n in (1, 2, 3)], [True, True, False])
         self.assertEqual(len(self.events('description.refused')), 1)
 
+    def test_a_job_list_is_not_a_description(self):
+        real = ('https://x.com/roles?role=w-1A#job-role-w-1a', 'https://x.com/a/#/job/7#job-job-7', 'https://x.com/jobs/7')
+        self.assertEqual([sources.made_up(u) for u in real], [False] * 3)
+        jobs = C.with_links([{'title': 'Data Engineer', 'loc': 'Austin', 'url': ''}, {'title': 'Data Engineer', 'loc': 'Austin', 'url': ''},
+                             {'title': 'One', 'url': 'https://x.com/v?jk=1'}, {'title': 'Two', 'url': 'https://x.com/v?jk=2'}], 'https://x.com/jobs')
+        self.assertEqual([sources.made_up(j['url']) for j in jobs], [True, True, False, False])
+        names = [f'Engineer Number{n}x' for n in range(C.MANY + 1)]
+        self.collect([BOARD], lambda _: ('full', [posting(n, title=t) for n, t in enumerate(names)], ''))
+        self.assertEqual(C.job_list(self.s, self.job(1), 'Engineer Number1x ' + TEXT + ' '.join(names[:9])), '', 'a few related jobs are fine')
+        self.assertIn('names 30 other', C.job_list(self.s, self.job(1), ' '.join(names)))
+        with self.s.run('describe'):
+            C.describe(self.s, read=lambda *a: ('ok', ' '.join(names) * 3, {}), log=lambda *_: None)
+            C.texts(self.s, {posting(1)['url']: ' '.join(names) * 3})
+        self.assertIsNone(self.job(1)['desc_hash'])
+        self.assertEqual(self.job(1)['desc_fails'], 1)
+        self.assertIn('names 30 other', dict((j['key'], w) for j, w in M.undescribed(self.s))[key(1)])
+
+    def test_a_site_stopped_partway_is_named_and_closes_nothing(self):
+        board = Board('browser:slow', 'Slow Co', 3)
+        with self.s.run('collect'):
+            C.sync_boards(self.s, [board])
+        with mock.patch.object(sources, 'boards', lambda: [board]), mock.patch.object(sources, 'pages', lambda: {'browser:slow': 'https://slow.co/jobs'}):
+            for jobs, problem in (([1, 2], None), ([1], 'failed')):
+                with open(os.path.join(C.sites_folder(), 'read-browser-slow.json'), 'w') as f:
+                    json.dump({'done': True, 'every_page': not problem, 'total': None, 'problem': problem, 'why': 'stopped after 30 minutes' if problem else '', 'page': None,
+                               'jobs': [{'title': f'Engineer {n}', 'loc': 'Austin', 'url': f'https://slow.co/jobs/{n}00'} for n in jobs]}, f)
+                with self.s.run('save-sites'):
+                    self.assertEqual(C.save_sites(self.s, [board]), [])
+            self.assertEqual(self.s.one('SELECT COUNT(*), SUM(misses) FROM jobs WHERE closed IS NULL')[:], (2, 0))
+            said = M.to_check(self.s)
+        self.assertIn('READ ONLY PARTLY, for him to check himself: 1', said)
+        self.assertTrue(any('Slow Co' in x and '30 minutes' in x for x in said))
+
     def test_long_results_kept_in_their_own_file_are_followed(self):
         kept = os.path.join(self.dir, 'tool-results', 'x.json')
         os.makedirs(os.path.dirname(kept))
@@ -553,7 +586,7 @@ class Reading(Case):
         self.assertEqual(R.facts_of(self.s, key(1))['min_years'], 1)
         self.assertEqual(R.waiting(self.s), [])
 
-    def test_bad_answers_are_refused_and_the_job_stays_unread(self):
+    def test_bad_answers_are_refused_and_the_job_waits_for_a_new_description(self):
         for bad in (facts(min_years=1, quotes={'min_years': '1+ years of Java'}),           # invented words
                     facts(min_years=3, quotes={'min_years': '1+ years of experience'}),     # the quote says something else
                     facts(clearance='required'),                                            # no quote
@@ -561,7 +594,22 @@ class Reading(Case):
             stats = self.answer({'id': key(1), **bad})
             self.assertEqual(stats['answers refused'], 1, bad)
             self.assertIsNone(R.facts_of(self.s, key(1)))
-        self.assertEqual(len(R.waiting(self.s)), 1)
+            self.assertEqual(R.waiting(self.s), [], 'not handed out again')
+            self.assertEqual([j['key'] for j in R.held(self.s)], [key(1)])
+            self.assertIn('held', M.undescribed(self.s)[0][1])
+            self.s.do('DELETE FROM held')
+        self.answer({'id': key(1), 'unreadable': 'garbled'})
+        self.read('full', [posting(1, text=TEXT.replace('1+ years', '2+ years'))])
+        self.assertEqual((len(R.waiting(self.s)), R.held(self.s)), (1, []), 'a new description is read')
+
+    def test_jobs_refused_before_held_existed_are_held(self):
+        self.s.event('answer.refused', key(1), why='garbled')
+        sql = db.MIGRATIONS[-1]
+        self.s.db.executescript('DROP TABLE held;' + sql)
+        self.assertEqual([j['held_why'] for j in R.held(self.s)], ['garbled'])
+        self.s.do('UPDATE descriptions SET added = ?', db.later(1))
+        self.s.db.executescript('DROP TABLE held;' + sql)
+        self.assertEqual(R.held(self.s), [], 'the description is newer than the refusal')
 
     def test_skipped_job_goes_back_in_the_queue(self):
         self.assertEqual(self.answer()['answers missing'], 1)
