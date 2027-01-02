@@ -1261,6 +1261,62 @@ class PublicLists(Case):
                               {**self.item(1, 'Tiny', loc='Austin, TX'), 'url': 'https://app.joinhandshake.com/public/jobs/12000002'}], board=Board('handshake:', 'Handshake', 5))
         self.assertEqual([r['loc'] for r in self.rows("spec = 'handshake:'")], ['Austin, TX'])
 
+    def test_signed_in_list_is_copied_from_the_log(self):
+        import datetime as dt
+        page = """Title: Jobs | Handshake
+URL: https://app.joinhandshake.com/job-search?page=1
+Source element: <main>
+---
+2 jobs found
+Tiny
+Software Engineer
+$80K/yr · Full-time
+CMU collection
+Austin, TX + 7
+∙
+3d ago
+Other, Inc.
+Nurse
+Full-time
+Promoted
+∙
+Remote
+∙
+New
+
+Tab Context:"""
+        links = """- button "Tiny Software Engineer $80K/yr · Full-time CMU collection Austin, TX + 7 3d ago" [ref_1] href="/job-search/11?page=1"
+- button "Save Nurse" [ref_2]"""
+        jobs, lost = C.school_list([page, links], dt.date(2027, 1, 1))
+        self.assertEqual(jobs, [{'id': 11, 'company': 'Tiny', 'title': 'Software Engineer', 'loc': 'Austin, TX + 7', 'posted': '2026-12-29'}])
+        self.assertEqual(len(lost), 1)  # seen without its link
+
+    def test_signed_in_handshake_jobs(self):
+        boards, today = [Board('school:', 'Handshake, signed in', 5)], db.now()[:10]
+        seen = {'jobs': [{'id': n, 'company': f'Tiny {n}', 'title': 'Software Engineer', 'loc': 'Austin, TX', 'posted': p} for n, p in ((1, today), (2, 'on or before ' + today), (3, '2020-01-01'))], 'problem': None}
+        with mock.patch.object(C.paths, 'VAR', self.dir):
+            with self.s.run('school'):
+                C.school(self.s, boards, {**seen, 'problem': 'blocked', 'why': 'bot check'})
+            self.assertEqual(C.school_stop(), 'a week')  # a read that was stopped doesn't count
+            self.assertEqual({r['url'] for r in self.rows("spec = 'school:'")}, {lists.SIGNED_IN + '1', lists.SIGNED_IN + '2'})
+            with self.s.run('school'):
+                C.school(self.s, boards, seen)
+            self.assertEqual(C.school_stop(), 'the jobs of the last read: 1 2 3')
+            with self.s.run('describe'):  # the second has no public page
+                C.describe(self.s, read=lambda url, *_: ('ok', 'x' * 900, {}) if url == lists.PUBLIC + '1' else ('closed', '', {}), log=lambda *_: None)
+            self.assertEqual([(r['url'], r['closed'], bool(r['desc_hash'])) for r in self.rows("spec = 'school:'")], [(lists.PUBLIC + '1', None, True), (lists.SIGNED_IN + '2', None, False)])
+            with self.s.run('to-open'):
+                made = C.to_open(self.s)
+            with open(made[0]) as f:
+                self.assertEqual([x['url'] for x in json.load(f)], [lists.SIGNED_IN + '2'])
+
+    def test_places_not_shown_may_be_in_his_areas(self):
+        P = C.places
+        for loc in ('Chicago, IL + 21', 'Chicago, IL', 'New York, NY + 2'):
+            P.save(self.s, loc, {'where': 'in', 'areas': [x for x in P.common.RULES['show_areas'][:1] if 'New York' in loc]}, 't', db.now())
+        self.assertEqual([P.unknown(self.s, x) for x in ('Chicago, IL + 21', 'Chicago, IL', 'New York, NY + 2')], [True, False, False])
+        self.assertTrue(P.worth_reading(self.s, 'Chicago, IL + 21'))
+
     def test_lead_becomes_the_employers_posting(self):
         lead = 'https://jobright.ai/jobs/info/6b1ac2e049662caa721ad3f'
         self.read('partial', [{**self.item(n, f'Tiny {n}'), 'url': lead + str(n)} for n in (1, 2, 3)], board=Board('jobright:', 'newgrad-jobs.com', 5))

@@ -44,6 +44,10 @@ def parser():
     pg = add('pages', "save the postings agents opened, copied from the agents' logs")
     pg.add_argument('logs', nargs='+')
     add('handshake', "read Handshake's postings of the last week, beside everything else")
+    sc = add('school', "save what an agent read on Handshake signed in as him, copied from its log; without a log, print where the agent should stop")
+    sc.add_argument('log', nargs='?')
+    sc.add_argument('--problem', choices=('blocked', 'failed'), help="it didn't get that far: a bot check or sign-in page, or anything else")
+    sc.add_argument('--why', help='the problem in a few words')
     d = add('describe', 'fetch missing and old descriptions')
     d.add_argument('--seconds', type=int, help='stop after this long; without it, every page is opened')
     d.add_argument('--limit', type=int)
@@ -109,6 +113,12 @@ def run(store, a):
         collect.reconsider(store, preferences())
     elif a.command == 'handshake':
         collect.handshake(store, sources.boards())
+        collect.reconsider(store, preferences())
+    elif a.command == 'school':
+        if not a.log:
+            print(f'stop at {collect.school_stop()}')
+            return
+        collect.school(store, sources.boards(), {**collect.school_log(a.log), 'problem': a.problem, 'why': a.why})
         collect.reconsider(store, preferences())
     elif a.command == 'seen':
         with open(a.file) as f:

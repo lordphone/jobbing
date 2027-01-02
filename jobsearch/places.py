@@ -6,6 +6,7 @@ from . import common, titles
 
 AREAS = tuple(common.AREAS)
 WHERE = ('in', 'out', 'unknown')
+MORE = re.compile(r'\+ ?\d+$')  # "Chicago, IL + 21"
 
 
 def clean(loc):
@@ -18,7 +19,10 @@ def known(store, loc):
         return 'unknown', ()
     if store.places is None:
         store.places = {r['loc']: (r['place'], tuple(json.loads(r['areas']))) for r in store.all('SELECT * FROM places')}
-    return store.places.get(clean(loc))
+    got = store.places.get(clean(loc))
+    if got and MORE.search(clean(loc)) and not set(got[1]) & set(common.RULES['show_areas']):
+        return 'unknown', got[1]  # one of the places not shown may be in his areas: the posting's page names them
+    return got
 
 
 def areas(store, loc):

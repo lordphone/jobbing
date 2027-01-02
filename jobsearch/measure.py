@@ -41,7 +41,7 @@ def undescribed(store):
         failed = store.one("SELECT data FROM events WHERE kind = 'description.failed' AND subject = ? ORDER BY id DESC LIMIT 1", j['key'])
         board = store.one('SELECT last_outcome FROM boards WHERE spec = ?', j['spec'])
         why = ('its site has no page of its own for each job' if sources.made_up(j['url']) else
-               'its site refuses scripts: an agent has to open it in the browser' if (j['spec'] or '').startswith('browser:') or j['spec'] in sources.PAGES_NEED_BROWSER else
+               'its site refuses scripts: an agent has to open it in the browser' if (j['spec'] or '').startswith('browser:') or j['spec'] in sources.PAGES_NEED_BROWSER or j['url'].startswith(sources.lists.SIGNED_IN) else
                f'failed {j["desc_fails"]} times: {json.loads(failed["data"]).get("why", "")}' if failed else
                f'its board is {board["last_outcome"]}' if board and board['last_outcome'] in ('blocked', 'throttled', 'missing') else 'not tried yet')
         out.append((j, why))

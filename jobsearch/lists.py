@@ -14,6 +14,7 @@ from .boardread import Blocked, Failed, J, ago, day, text
 
 SITES = {'builtin': ('Built In', 'https://builtin.com/jobs/dev-engineering/entry-level'),
          'handshake': ('Handshake', 'https://joinhandshake.com/find-jobs/'),
+         'school': ('Handshake, signed in', 'https://app.joinhandshake.com/job-search'),
          'jobright': ('newgrad-jobs.com', 'https://www.newgrad-jobs.com/'),
          'github': ('GitHub new-grad lists', 'https://github.com/SimplifyJobs/New-Grad-Positions')}
 LEAD = 'https://jobright.ai/'  # its robots.txt keeps Claude off its job pages, so these are only leads: an agent finds the employer's posting
@@ -136,6 +137,9 @@ def stopped(e):
 
 # ---- Handshake ----
 HANDSHAKE = 'handshake:'
+SCHOOL = 'school:'  # what Handshake shows him signed in: an agent reads that list in the browser
+SIGNED_IN = 'https://app.joinhandshake.com/jobs/'  # a posting's link for someone signed in. No script may open it: signed out, it looks closed
+PUBLIC = 'https://app.joinhandshake.com/public/jobs/'  # and for everyone, when it isn't only for his school
 GIVE_UP = 15  # pages in a row that don't load
 
 
@@ -170,6 +174,11 @@ def week_start(numbers):
     return low
 
 
+def signed_in(j):
+    """A job an agent saw while signed in: {id, company, title, loc, posted}."""
+    return {**J(j['title'], j.get('loc') or '', j.get('posted') or '', f"{SIGNED_IN}{int(j['id'])}"), 'company': j['company']}
+
+
 def handshake(known, size=200):
     """Its public file names every public posting by number only, so each new one of the last week is opened once, oldest first.
     Yields (jobs, note) every `size` pages: what is saved so far is safe, and a run that stops goes on from there."""
@@ -195,7 +204,7 @@ def handshake(known, size=200):
             continue  # one page that doesn't load
         opened, bad = opened + 1, 0
         if d:
-            out.append({**J(d['title'], places_of(d), day(d.get('datePosted')), f'https://app.joinhandshake.com/public/jobs/{n}', text(d.get('description'))),
+            out.append({**J(d['title'], places_of(d), day(d.get('datePosted')), f'{PUBLIC}{n}', text(d.get('description'))),
                         'company': text((d.get('hiringOrganization') or {}).get('name'))})
         if opened % size == 0:
             yield out, said()

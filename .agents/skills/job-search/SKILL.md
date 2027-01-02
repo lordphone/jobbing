@@ -33,6 +33,8 @@ boards have no cutoff). A repost counts by the day it was reposted; a job withou
 - **Handshake**: its public postings, without signing in. Each new one is opened once: about 3,000 a day, half an hour. The first run, or one after a week's gap,
   opens the whole week: about 24,000, some 4 hours. It saves every 200 pages (about 2 minutes), so step 2's rounds can take what is there, and if it stops, running
   `handshake` again goes on from there. It gives up after 15 pages in a row that don't load. Jobs shown only to his school aren't there.
+- **Handshake, signed in as him** (`school`): an agent pages through its newest full-time jobs, whatever the title, in the built-in browser, where he signed in, with
+  normal clicks only (his rule), back to the last read and at most a week. It stops at the first bot check, and his account is never used in another way.
 - **newgrad-jobs.com**: the newest 50 jobs per field. These are only leads: step 5 finds the employer's own posting.
 - **GitHub new-grad lists**: Simplify, speedyapply and vanshb03.
 
@@ -75,7 +77,9 @@ Never write or fix an answer yourself to make it pass.
 4. **Give him the list** with `publish` as soon as the quick boards, the browser sites and their jobs are through, or after an hour, whichever is first. Tell him
    in a line what is still being read. If it says `Held`, too many jobs would vanish at once: find out why with `report` and tell him. Don't
    use `--force` on your own.
-5. **Finish the rest.** When the browser agents are done, `save-sites --unfinished`. `to-open` lists postings only a browser can open: one Sonnet agent per
+5. **Finish the rest.** When the browser agents are done, `save-sites --unfinished`. Then Handshake signed in: `school` prints where to stop; one Sonnet
+   agent with `jobsearch/prompts/school.md` and that; then `school <that agent's log>` copies the jobs, with `--problem blocked --why "..."` if it was stopped. If it met a sign-in page, ask him to
+   sign in again. A bot check goes in the reply with the companies that blocked us, and nothing else of Handshake is opened signed in this run. `to-open` lists postings only a browser can open: one Sonnet agent per
    file (at most 3 at a time) with `jobsearch/prompts/pages.md`, then `pages <their logs>`. At most one agent per site, about one page a minute, and stop
    that site at its first refusal or CAPTCHA; the next run tries it again. `leads` lists newgrad-jobs.com jobs that passed the title and place
    checks: one Sonnet agent per file (at most 3 at a time) with `jobsearch/prompts/leads.md`, then `found <their files>` and `describe`. Then a last round of `places`, `titles` and `jobs`.

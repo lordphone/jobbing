@@ -1,5 +1,6 @@
 """Read job boards and save what they show. A failed read never changes a job."""
 import collections
+import datetime as dt
 import concurrent.futures as cf
 import functools
 import hashlib
@@ -400,7 +401,7 @@ def collect(store, boards, read=sources.read_board, only=None, seconds=None, pau
     """Read every board, then give the ones that failed for a passing reason a second, slower try."""
     sync_boards(store, boards)
     rows = {r['spec']: r for r in store.all('SELECT * FROM boards WHERE active = 1')}
-    boards = [b for b in boards if sources.kind(b.spec) != 'browser' and b.spec != sources.lists.HANDSHAKE]  # those have their own commands
+    boards = [b for b in boards if sources.kind(b.spec) != 'browser' and b.spec not in (sources.lists.HANDSHAKE, sources.lists.SCHOOL)]  # those have their own commands
     todo = [b for b in boards if not only or only & {b.company, *b.names}]
     todo = sorted(todo,
                   # slow boards first, but quick ones first where one at a time is read, so a huge board can't use up the time
@@ -467,6 +468,66 @@ def handshake(store, boards, parts=sources.lists.parts, log=functools.partial(pr
     store.count(f'boards {outcome}')
     close_doubles(store)
     samples.save(store)
+
+
+def school_stop():
+    """Where an agent stops in the signed-in list: at the newest jobs of the last read that got to its end, at most a week ago. Ages don't show it: the page calls days of jobs "New"."""
+    last = paths.load('school.json', {})
+    return 'the jobs of the last read: ' + ' '.join(map(str, last['top'])) if last and last['day'] >= sources.lists.since() else 'a week'
+
+
+CARD = re.compile(r'(?:.* · )?(?:Full-time|Part-time|Internship|On campus|Cooperative education|Experiential learning|Volunteer|Fellowship|Graduate school)(?: · .*)?', re.I)
+LINKED = re.compile(r'button "(.*?)" \[ref_\d+\] href="/job-search/(\d+)')
+AGE = re.compile(r'(\d+)(h|d|wk|mo|yr) ago')
+DAYS = {'h': 0, 'd': 1, 'wk': 7, 'mo': 30, 'yr': 365}
+
+
+def school_list(texts, today):
+    """The jobs on the signed-in list pages an agent had on its screen, from its log: the cards' words, and each card's number from its link."""
+    texts, out, lost = list(texts), {}, set()
+    links = {(m[1], int(m[2])) for t in texts for m in LINKED.finditer(t)}
+    for t in texts:
+        for page in PAGE.finditer(t):
+            lines = [x.strip() for x in page[3].split('\n') if x.strip()] if '/job-search' in page[2] else []
+            cards = [i for i, x in enumerate(lines) if i > 1 and CARD.fullmatch(x)]
+            for i, end in zip(cards, [c - 2 for c in cards[1:]] + [len(lines)]):
+                company, title, rest = lines[i - 2], lines[i - 1], [x for x in lines[i + 1:end] if x not in ('∙', 'Promoted', 'CMU collection')]
+                name = f'{company} {title} '
+                ids = {n for label, n in links if (name + lines[i]).startswith(label) or (label + ' ').startswith(name + lines[i])}
+                if not ids:
+                    lost.add(name)
+                age = next((m for x in rest if (m := AGE.fullmatch(x))), None)
+                day = today - dt.timedelta(int(age[1]) * DAYS[age[2]] if age else 0)
+                for n in ids:
+                    out[n] = {'id': n, 'company': company, 'title': title, 'loc': rest[0] if rest and not AGE.fullmatch(rest[0]) and rest[0] not in ('New', 'Under 10 applicants') else '', 'posted': ('' if age else 'on or before ') + day.isoformat()}  # "New" covers days
+    return list(out.values()), lost
+
+
+def school_log(path):
+    """What `school` saves, from the log of the agent that read the list."""
+    with open(path) as f:
+        jobs, lost = school_list((t for line in f for t in tool_texts(json.loads(line))), dt.date.today())
+    return {'jobs': jobs, 'lost': len(lost)}
+
+
+def school(store, boards, got):
+    """Save what an agent saw on Handshake signed in as him: {jobs: [{id, company, title, loc, posted}], problem, why}."""
+    sync_boards(store, boards)
+    board = next(b for b in boards if b.spec == sources.lists.SCHOOL)
+    have = lambda n: any(store.one(f'SELECT 1 FROM {t} WHERE key = ?', sources.key(f'{sources.lists.SIGNED_IN}{n}')) for t in ('jobs', 'dropped'))  # its public link has the same key
+    new = [j for j in {int(j['id']): j for j in got['jobs']}.values() if not have(j['id'])]
+    problem, why = got.get('problem'), str(got.get('why') or got.get('problem'))[:150]
+    if problem and not got['jobs']:
+        return not_read(store, boards, board.spec, 'blocked' if problem == 'blocked' else 'failed', why)
+    jobs, note = sources.lists.last_week([sources.lists.signed_in(j) for j in new], f'read {len(got["jobs"])} signed in, {len(new)} new', {})
+    store.count('jobs on a page without their link', got.get('lost', 0))
+    samples = Samples()
+    save_read(store, board, 'partial', jobs, note + (f'; {"blocked" if problem == "blocked" else "stopped"}: {why}' if problem else ''), 0, samples)
+    samples.save(store)
+    store.count('boards partial')
+    close_doubles(store)
+    if not problem:
+        paths.save('school.json', {'day': now()[:10], 'top': [int(j['id']) for j in got['jobs'][:25]]})  # its first page
 
 
 # ---- descriptions that the board's list doesn't include ----
@@ -633,11 +694,11 @@ def to_open(store, size=40, limit=None):
     """Write lists of the pages an agent has to open: listed jobs whose page a script just couldn't check, then jobs without a
     description on sites that refuse scripts or that a script tried and couldn't read."""
     areas = functools.partial(places.areas, store)
-    rows = store.all("""SELECT * FROM jobs WHERE closed IS NULL AND title_ok = 1 AND desc_hash IS NULL AND url NOT LIKE 'https://jobright.ai/%' AND (spec LIKE 'browser:%' OR spec = 'ibm:' OR desc_fails > 0
+    rows = store.all("""SELECT * FROM jobs WHERE closed IS NULL AND title_ok = 1 AND desc_hash IS NULL AND url NOT LIKE 'https://jobright.ai/%' AND (spec LIKE 'browser:%' OR spec = 'ibm:' OR url LIKE 'https://app.joinhandshake.com/jobs/%' OR desc_fails > 0
                         OR spec IN (SELECT subject FROM events WHERE kind = 'system.stopped' AND ts > ?))""", later(-24))
     check = [r for r in store.all("""SELECT j.* FROM jobs j JOIN decisions d ON d.job_key = j.key LEFT JOIN boards b ON b.spec = j.spec
         WHERE j.closed IS NULL AND d.verdict IN ('yes', 'stretch') AND j.desc_hash IS NOT NULL AND j.desc_at < ? AND j.spec NOT LIKE 'browser:%'
-          AND (j.desc_fails > 0 OR b.last_outcome IN ('blocked', 'throttled', 'missing')
+          AND (j.desc_fails > 0 OR j.url LIKE 'https://app.joinhandshake.com/jobs/%' OR b.last_outcome IN ('blocked', 'throttled', 'missing')
                OR j.spec IN (SELECT subject FROM events WHERE kind = 'system.stopped' AND ts > ?))""", run_start(store), later(-24))
              if areas(r['loc']) and r['spec'] not in sources.PAGES_NEED_BROWSER]
     rows.sort(key=common.posted_or_found, reverse=True)
@@ -775,21 +836,30 @@ def describe(store, read=sources.read_posting, seconds=None, limit=None, log=pri
     # a listed job's page is opened on every run, so a closed one leaves the list; the rest every 6 weeks, to notice edits
     rows = store.all('''SELECT j.*, d.verdict FROM jobs j LEFT JOIN decisions d ON d.job_key = j.key LEFT JOIN boards b ON b.spec = j.spec
         WHERE j.closed IS NULL AND j.title_ok = 1 AND (j.desc_at IS NULL OR j.desc_at < CASE WHEN d.verdict IN ('yes', 'stretch') THEN ? ELSE ? END)
-          AND j.spec NOT LIKE 'browser:%' AND j.url NOT LIKE 'https://jobright.ai/%'
+          AND j.spec NOT LIKE 'browser:%' AND j.url NOT LIKE 'https://jobright.ai/%' AND (j.desc_hash IS NULL OR j.url NOT LIKE 'https://app.joinhandshake.com/jobs/%')
           AND COALESCE(b.last_outcome, '') NOT IN ('blocked', 'throttled', 'missing')''', run_start(store), later(-24 * 42))
     if store.busy('handshake'):  # two programs on its site would go twice as fast as we may; the next describe opens these
-        rows = [r for r in rows if r['spec'] != sources.lists.HANDSHAKE]
+        rows = [r for r in rows if r['spec'] not in (sources.lists.HANDSHAKE, sources.lists.SCHOOL)]
     old = later(-24 * 42)
     rows = [r for r in rows if r['spec'] not in sources.PAGES_NEED_BROWSER and (places.worth_reading(store, r['loc']) or not r['desc_at'] or r['desc_at'] < old)]
     rows.sort(key=lambda r: (r['verdict'] not in LISTED or not areas(r['loc']), r['desc_at'] is not None, not areas(r['loc']), r['key']))
+    rows = [dict(r) for r in rows[:limit]]
+    school = {r['key'] for r in rows if r['url'].startswith(sources.lists.SIGNED_IN)}  # most have a public page too: try that one
+    for r in rows:
+        r['url'] = r['url'].replace(sources.lists.SIGNED_IN, sources.lists.PUBLIC)
     deadline = time.monotonic() + (seconds or float('inf'))
-    for r, got in read_pages(store, [dict(r) for r in rows[:limit]], read, deadline, 'descriptions', 'posting pages', log):
+    for r, got in read_pages(store, rows, read, deadline, 'descriptions', 'posting pages', log):
         if got is None:
             store.count('descriptions not tried')
             continue
         outcome, text, extra = got
         if outcome == 'ok' and (why := job_list(store, r, text)):
             outcome, extra = 'failed', {'error': why}
+        if r['key'] in school:
+            if outcome != 'ok':  # not closed: an agent opens it signed in
+                store.count('only his school sees')
+                continue
+            store.do('UPDATE jobs SET url = ? WHERE key = ?', r['url'], r['key'])
         store.count(f'descriptions {outcome}')
         with store.tx():
             if outcome == 'ok':

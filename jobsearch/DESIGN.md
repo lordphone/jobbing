@@ -96,6 +96,7 @@ on the list, with a note naming the application.
 | A shared job system throttles | a circuit breaker stops that system for this run; other systems go on |
 | The company list has the wrong careers page | the agent finds the right one and it is used from then on (`var/pages.json`) |
 | A job has no link of its own | it is saved with its page's link and its name |
+| Handshake, signed in, shows a bot check | the agent stops, `school` saves what it had, and the next run reads back to the last complete read, at most a week |
 | Handshake's read stops partway | what it saved stays, and the next `handshake` goes on from there |
 | Script can't read or is refused | an agent reads it in the browser: `sites-to-open` for job lists, `to-open` for postings |
 | Browser is stopped too (CAPTCHA, block page, sign-in) | stop; it is listed under "needs you". Never worked around |
