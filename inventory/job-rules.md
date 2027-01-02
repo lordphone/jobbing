@@ -58,6 +58,7 @@ He is a Canadian citizen on an F-1 visa, not a U.S. person.
 
 - **Saved:** every job in the US, the Toronto, Vancouver and Quebec areas, or remote from any of them.
 - **Shown:** tables and reports list only the jobs in `show_areas`, unless he asks for more. Everything else stays saved in the search's own data.
+- **Last week only** (his rule, 2027-01-01): a list shows only jobs posted within the last 7 days. A job with no posted date is shown only if it was discovered within the last 7 days. This also drops older-posted jobs that `recent` adds because the last run found them.
 
 ## 6. Order
 
